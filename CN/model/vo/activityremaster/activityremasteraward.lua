@@ -77,4 +77,23 @@ slot0.IsEquipmentSkin = function(slot0)
 	return slot1[1] == DROP_TYPE_EQUIPMENT_SKIN
 end
 
+slot0.GetDropStatic = function(slot0)
+	slot1 = pg.activity_limit_item_guide_re[slot0]
+	slot3 = slot1.drop_id
+
+	if slot1.type == DROP_TYPE_SHIP then
+		return Drop.Create({
+			slot2,
+			ShipGroup.getDefaultShipConfig(slot3).id,
+			0
+		})
+	else
+		return Drop.Create({
+			slot2,
+			slot3,
+			0
+		})
+	end
+end
+
 return slot0

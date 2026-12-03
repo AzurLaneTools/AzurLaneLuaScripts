@@ -202,7 +202,35 @@ pg.activity_limit_item_guide_re.all = {
 	10225,
 	10226,
 	10227,
-	10228
+	10228,
+	10230,
+	10231,
+	10232,
+	10233,
+	10234,
+	10235,
+	10236,
+	10237,
+	10238,
+	10239,
+	10240,
+	10241,
+	10242,
+	10243,
+	10244,
+	10245,
+	10246,
+	10247,
+	10248,
+	10249,
+	10250,
+	10251,
+	10252,
+	10253,
+	10254,
+	10255,
+	10256,
+	10257
 }
 pg.activity_limit_item_guide_re.get_id_list_by_activity = {
 	[2] = {
@@ -418,6 +446,36 @@ pg.activity_limit_item_guide_re.get_id_list_by_activity = {
 		10226,
 		10227,
 		10228
+	},
+	[9] = {
+		10230,
+		10231,
+		10232,
+		10233,
+		10234,
+		10235,
+		10236,
+		10237,
+		10238,
+		10239,
+		10240,
+		10241,
+		10242,
+		10243,
+		10244,
+		10245,
+		10246,
+		10247,
+		10248,
+		10249,
+		10250,
+		10251,
+		10252,
+		10253,
+		10254,
+		10255,
+		10256,
+		10257
 	}
 }
 pg.base = pg.base or {}
@@ -3842,6 +3900,484 @@ end)()
 					"scene task"
 				},
 				"完成「起舞于天原之上」纪念任务获得"
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.activity_limit_item_guide_re[10230] = {
+		activity = 9,
+		count = 1,
+		type = 4,
+		id = 10230,
+		drop_id = 10716,
+		link_params = {
+			{
+				2,
+				{
+					"scene get boat",
+					{
+						projectName = "new",
+						page = 1
+					}
+				},
+				"限时建造获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10231] = {
+		activity = 9,
+		count = 1,
+		type = 4,
+		id = 10231,
+		drop_id = 10110,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop",
+					{
+						warp = "activity"
+					}
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10232] = {
+		activity = 9,
+		count = 1,
+		type = 4,
+		id = 10232,
+		drop_id = 10725,
+		link_params = {
+			{
+				2,
+				{
+					"scene get boat",
+					{
+						projectName = "new",
+						page = 1
+					}
+				},
+				"限时建造获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10233] = {
+		activity = 9,
+		count = 1,
+		type = 4,
+		id = 10233,
+		drop_id = 970209,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop",
+					{
+						warp = "activity"
+					}
+				},
+				"商店兑换获得"
+			},
+			{
+				2,
+				{
+					"scene get boat",
+					{
+						projectName = "new",
+						page = 1
+					}
+				},
+				"限时建造获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10234] = {
+		activity = 9,
+		count = 1,
+		type = 4,
+		id = 10234,
+		drop_id = 10235,
+		link_params = {
+			{
+				2,
+				{
+					"scene get boat",
+					{
+						projectName = "new",
+						page = 1
+					}
+				},
+				"限时建造获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10235] = {
+		activity = 9,
+		count = 1,
+		type = 4,
+		id = 10235,
+		drop_id = 10155,
+		link_params = {
+			{
+				3,
+				1000141,
+				"「响彻于天穹之音」活动奖励"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10236] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10236,
+		drop_id = 4258,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10237] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10237,
+		drop_id = 4259,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10238] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10238,
+		drop_id = 4260,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10239] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10239,
+		drop_id = 4261,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10240] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10240,
+		drop_id = 4262,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10241] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10241,
+		drop_id = 4263,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10242] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10242,
+		drop_id = 4264,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10243] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10243,
+		drop_id = 4265,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10244] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10244,
+		drop_id = 4266,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10245] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10245,
+		drop_id = 4267,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10246] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10246,
+		drop_id = 4268,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10247] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10247,
+		drop_id = 4269,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10248] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10248,
+		drop_id = 4270,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10249] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10249,
+		drop_id = 4271,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10250] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10250,
+		drop_id = 4272,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10251] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10251,
+		drop_id = 4273,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10252] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10252,
+		drop_id = 4274,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10253] = {
+		activity = 9,
+		count = 0,
+		type = 9,
+		id = 10253,
+		drop_id = 4275,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop"
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10254] = {
+		activity = 9,
+		count = 1,
+		type = 5,
+		id = 10254,
+		drop_id = 323,
+		link_params = {
+			{
+				2,
+				{
+					"scene task"
+				},
+				"完成活动任务"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10255] = {
+		activity = 9,
+		count = 1,
+		type = 14,
+		id = 10255,
+		drop_id = 337,
+		link_params = {
+			{
+				3,
+				1000148,
+				"「作战准备 越界实验」活动奖励"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10256] = {
+		activity = 9,
+		count = 1,
+		type = 3,
+		id = 10256,
+		drop_id = 17280,
+		link_params = {
+			{
+				2,
+				{
+					"scene shop",
+					{
+						warp = "activity"
+					}
+				},
+				"商店兑换获得"
+			}
+		}
+	}
+	pg.base.activity_limit_item_guide_re[10257] = {
+		activity = 9,
+		count = 1,
+		type = 8,
+		id = 10257,
+		drop_id = 65785,
+		link_params = {
+			{
+				2,
+				{
+					"scene task"
+				},
+				"完成「响彻于天穹之音」纪念任务获得"
 			}
 		}
 	}

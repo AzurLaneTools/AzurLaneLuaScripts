@@ -242,6 +242,7 @@ pg.activity_event_pt.all = {
 	51135,
 	51404,
 	51607,
+	51167,
 	51303,
 	1020,
 	1021,
@@ -427,6 +428,8 @@ pg.activity_event_pt.all = {
 	1000101,
 	1000121,
 	1000137,
+	1000141,
+	1000157,
 	8142
 }
 pg.base = pg.base or {}
@@ -44851,6 +44854,58 @@ end)()
 			0
 		}
 	}
+	pg.base.activity_event_pt[51167] = {
+		convert_resource_type = 0,
+		pic_list = "",
+		type = 8,
+		convert_pay = "",
+		end_time = "",
+		buff_group = "",
+		buff_time = "",
+		id_2 = 51167,
+		link_id = 0,
+		unlock_story = "",
+		target_buff = "",
+		drop_display = "",
+		pt_list = "",
+		id = 51167,
+		pt = 66134,
+		target = {
+			1,
+			2,
+			3,
+			4
+		},
+		drop_client = {
+			{
+				8,
+				67007,
+				1
+			},
+			{
+				8,
+				67008,
+				1
+			},
+			{
+				8,
+				67009,
+				1
+			},
+			{
+				15,
+				613,
+				1
+			}
+		},
+		allplayer = {},
+		day_unlock = {
+			0,
+			0,
+			0,
+			0
+		}
+	}
 	pg.base.activity_event_pt[51303] = {
 		convert_resource_type = 0,
 		pic_list = "",
@@ -59665,6 +59720,8 @@ end)()
 			7
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_event_pt[40313] = {
 		convert_resource_type = 0,
 		pic_list = "",
@@ -59698,8 +59755,6 @@ end)()
 			0
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_event_pt[40323] = {
 		convert_resource_type = 0,
 		pic_list = "",
@@ -80244,6 +80299,8 @@ end)()
 			0
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_event_pt[45050] = {
 		convert_resource_type = 0,
 		pic_list = "",
@@ -80275,8 +80332,6 @@ end)()
 			0
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_event_pt[50130] = {
 		convert_resource_type = 0,
 		pic_list = "",
@@ -85118,6 +85173,307 @@ end)()
 		pt_list = "",
 		id = 1000137,
 		pt = 221015,
+		target = {},
+		drop_client = {},
+		allplayer = {
+			0.1
+		},
+		day_unlock = {}
+	}
+	pg.base.activity_event_pt[1000141] = {
+		convert_resource_type = 0,
+		pic_list = "",
+		type = 8,
+		convert_pay = "",
+		end_time = "",
+		buff_group = "",
+		buff_time = "",
+		id_2 = 1000141,
+		link_id = 0,
+		unlock_story = "",
+		target_buff = "",
+		drop_display = "",
+		pt_list = "",
+		id = 1000141,
+		pt = 221017,
+		target = {
+			100,
+			300,
+			500,
+			700,
+			1000,
+			1500,
+			2000,
+			2500,
+			3000,
+			3500,
+			4000,
+			4500,
+			5000,
+			5500,
+			6000,
+			6500,
+			7000,
+			7500,
+			8000,
+			8500,
+			9000,
+			9500,
+			10000,
+			11000,
+			12500,
+			15000,
+			17500,
+			20000,
+			22500,
+			25000,
+			27500,
+			30000,
+			35000,
+			40000,
+			45000,
+			50000
+		},
+		drop_client = {
+			{
+				8,
+				220008,
+				1
+			},
+			{
+				1,
+				1,
+				3000
+			},
+			{
+				2,
+				15008,
+				200
+			},
+			{
+				1,
+				1,
+				3000
+			},
+			{
+				2,
+				15008,
+				300
+			},
+			{
+				1,
+				1,
+				4000
+			},
+			{
+				2,
+				16003,
+				2
+			},
+			{
+				2,
+				15008,
+				300
+			},
+			{
+				8,
+				220008,
+				1
+			},
+			{
+				2,
+				15008,
+				300
+			},
+			{
+				2,
+				16023,
+				2
+			},
+			{
+				2,
+				15008,
+				300
+			},
+			{
+				4,
+				101551,
+				1
+			},
+			{
+				8,
+				220008,
+				2
+			},
+			{
+				2,
+				15008,
+				500
+			},
+			{
+				8,
+				220008,
+				2
+			},
+			{
+				2,
+				16013,
+				2
+			},
+			{
+				8,
+				220008,
+				2
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				30114,
+				5
+			},
+			{
+				8,
+				220008,
+				2
+			},
+			{
+				8,
+				68703,
+				5
+			},
+			{
+				4,
+				101551,
+				1
+			},
+			{
+				2,
+				15017,
+				3
+			},
+			{
+				2,
+				15014,
+				5
+			},
+			{
+				4,
+				100021,
+				1
+			},
+			{
+				2,
+				30114,
+				5
+			},
+			{
+				4,
+				101551,
+				1
+			},
+			{
+				2,
+				15021,
+				3
+			},
+			{
+				2,
+				42076,
+				3
+			},
+			{
+				8,
+				68703,
+				5
+			},
+			{
+				4,
+				101551,
+				1
+			},
+			{
+				2,
+				30114,
+				10
+			},
+			{
+				2,
+				30015,
+				1
+			},
+			{
+				8,
+				68703,
+				5
+			},
+			{
+				2,
+				30015,
+				1
+			}
+		},
+		allplayer = {
+			0.1
+		},
+		day_unlock = {
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0,
+			0
+		}
+	}
+	pg.base.activity_event_pt[1000157] = {
+		convert_resource_type = 0,
+		pic_list = "",
+		type = 8,
+		convert_pay = "",
+		end_time = "",
+		buff_group = "",
+		buff_time = "",
+		id_2 = 1000157,
+		link_id = 0,
+		unlock_story = "",
+		target_buff = "",
+		drop_display = "",
+		pt_list = "",
+		id = 1000157,
+		pt = 221018,
 		target = {},
 		drop_client = {},
 		allplayer = {

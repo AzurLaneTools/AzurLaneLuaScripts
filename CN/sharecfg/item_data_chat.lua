@@ -22,6 +22,7 @@ pg.item_data_chat.all = {
 	610,
 	611,
 	612,
+	613,
 	10001,
 	10002,
 	10003,
@@ -189,6 +190,14 @@ pg.base.item_data_chat = {}
 		id = 612,
 		time_limit_type = 0,
 		desc = "数据奔涌，胜负尽在此刻！\n<color=#A7A7AAFF>通过参与「特别竞拍时刻」活动获取</color>",
+		scene = {}
+	}
+	pg.base.item_data_chat[613] = {
+		name = "长风絮语",
+		time_second = 0,
+		id = 613,
+		time_limit_type = 0,
+		desc = "长风有几句悄悄话，只想说给你听~\n<color=#A7A7AAFF>通过参与「人气投票·心意回礼」活动获取</color>",
 		scene = {}
 	}
 	pg.base.item_data_chat[10001] = {

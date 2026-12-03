@@ -30,7 +30,9 @@ pg.world_collection_file_group.all = {
 	1500,
 	1510,
 	1800,
-	1900
+	1900,
+	5000,
+	5010
 }
 pg.base = pg.base or {}
 pg.base.world_collection_file_group = {}
@@ -453,6 +455,35 @@ pg.base.world_collection_file_group = {}
 			19004,
 			19005,
 			19006
+		}
+	}
+	pg.base.world_collection_file_group[5000] = {
+		id_2 = "500",
+		name = "理事会之星I",
+		name_abbreviate = "29",
+		type = 3,
+		id = 5000,
+		child = {
+			50001,
+			50002,
+			50003,
+			50004,
+			50005,
+			50006
+		}
+	}
+	pg.base.world_collection_file_group[5010] = {
+		id_2 = "501",
+		name = "理事会之星II",
+		name_abbreviate = "30",
+		type = 3,
+		id = 5010,
+		child = {
+			50101,
+			50102,
+			50103,
+			50104,
+			50105
 		}
 	}
 end)()

@@ -139143,6 +139143,357 @@ _G.pg.base.item_data_statistics[68384] = {
 }
 
 
+_G.pg.base.item_data_statistics[68403] = {
+	open_directly = 1,
+	name = "换装抵扣礼包(落于王座之花)",
+	type = 17,
+	display = "购买后可获得<color=#92fc63FF>{namecode:161}</color>换装<color=#92fc63FF>落于王座之花</color>的钻石抵扣券等道具",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/skin_ticket_package",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "88552",
+	id = 68403,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			68406,
+			1
+		},
+		{
+			2,
+			68409,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68404] = {
+	open_directly = 1,
+	name = "换装抵扣礼包(不会消失的换装魔法)",
+	type = 17,
+	display = "购买后可获得<color=#92fc63FF>{namecode:231}</color>换装<color=#92fc63FF>不会消失的换装魔法</color>的钻石抵扣券等道具",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/skin_ticket_package",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "88553",
+	id = 68404,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			68407,
+			1
+		},
+		{
+			2,
+			68410,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68405] = {
+	open_directly = 1,
+	name = "换装抵扣礼包(至福的侍奉)",
+	type = 17,
+	display = "购买后可获得<color=#92fc63FF>贝尔法斯特</color>换装<color=#92fc63FF>至福的侍奉</color>的钻石抵扣券等道具",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/skin_ticket_package",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "88554",
+	id = 68405,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			68408,
+			1
+		},
+		{
+			2,
+			68411,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68406] = {
+	open_directly = 0,
+	name = "换装抵扣券(落于王座之花)",
+	type = 1,
+	display = "持有此道具时，购买<color=#92fc63FF>{namecode:161}</color>换装<color=#92fc63FF>落于王座之花</color>时可消耗此道具，并抵扣300钻石\n<color=#ff5c5c>道具有效期：自获得后～2026年12月9日 23:59，过期后此道具将消失，并自动转化为300钻石</color>",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_shop_discount",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/limit_skin_300",
+	order = 1,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 1,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 68406,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {
+		14,
+		300
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			71044
+		},
+		300
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68407] = {
+	open_directly = 0,
+	name = "换装抵扣券(不会消失的换装魔法)",
+	type = 1,
+	display = "持有此道具时，购买<color=#92fc63FF>{namecode:231}</color>换装<color=#92fc63FF>不会消失的换装魔法</color>时可消耗此道具，并抵扣300钻石\n<color=#ff5c5c>道具有效期：自获得后～2026年12月9日 23:59，过期后此道具将消失，并自动转化为300钻石</color>",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_shop_discount",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/limit_skin_300",
+	order = 1,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 1,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 68407,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {
+		14,
+		300
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			71045
+		},
+		300
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68408] = {
+	open_directly = 0,
+	name = "换装抵扣券(至福的侍奉)",
+	type = 1,
+	display = "持有此道具时，购买<color=#92fc63FF>贝尔法斯特</color>换装<color=#92fc63FF>至福的侍奉</color>时可消耗此道具，并抵扣300钻石\n<color=#ff5c5c>道具有效期：自获得后～2026年12月9日 23:59，过期后此道具将消失，并自动转化为300钻石</color>",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_shop_discount",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/limit_skin_300",
+	order = 1,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 1,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 68408,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {
+		14,
+		300
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			71046
+		},
+		300
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68409] = {
+	open_directly = 0,
+	name = "换装体验券(落于王座之花)",
+	type = 1,
+	display = "使用后可前往换装体验兑换界面，界面内可以选择兑换<color=#92fc63FF>{namecode:161}</color>换装<color=#92fc63FF>落于王座之花</color>的2天换装体验资格\n<color=#ff5c5c>道具有效期：自获得后～2026年12月9日 23:59，过期后此道具将消失</color>",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_skin_exp",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/limit_skinticket",
+	order = 1,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 1,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 68409,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {
+		1,
+		0
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		90564
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68410] = {
+	open_directly = 0,
+	name = "换装体验券(不会消失的换装魔法)",
+	type = 1,
+	display = "使用后可前往换装体验兑换界面，界面内可以选择兑换<color=#92fc63FF>{namecode:231}</color>换装<color=#92fc63FF>不会消失的换装魔法</color>的2天换装体验资格\n<color=#ff5c5c>道具有效期：自获得后～2026年12月9日 23:59，过期后此道具将消失</color>",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_skin_exp",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/limit_skinticket",
+	order = 1,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 1,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 68410,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {
+		1,
+		0
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		90565
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[68411] = {
+	open_directly = 0,
+	name = "换装体验券(至福的侍奉)",
+	type = 1,
+	display = "使用后可前往换装体验兑换界面，界面内可以选择兑换<color=#92fc63FF>贝尔法斯特</color>换装<color=#92fc63FF>至福的侍奉</color>的2天换装体验资格\n<color=#ff5c5c>道具有效期：自获得后～2026年12月9日 23:59，过期后此道具将消失</color>",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_skin_exp",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/limit_skinticket",
+	order = 1,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 1,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 68411,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {
+		1,
+		0
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		90566
+	},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[68385] = {
 	open_directly = 1,
 	name = "换装抵扣礼包(水上微醺)",
@@ -145585,6 +145936,80 @@ _G.pg.base.item_data_statistics[81452] = {
 			1,
 			14,
 			60
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81463] = {
+	open_directly = 1,
+	name = "恋天使的呼唤",
+	type = 17,
+	display = "等你很久了哦，指挥官~这里是恋天使构造的秘密空间，是独属于恋人的二人世界。能进入这里就说明……你的心已经属于我了呢，嘿嘿~ ",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daofeng_8",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908112",
+	id = 81463,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			301296,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81464] = {
+	open_directly = 1,
+	name = "白羽的祈祷",
+	type = 17,
+	display = "愿主人在穿越密林时，前路皆化坦途，平安抵达黛朵身边……啊，是主人？黛朵刚刚还在心中祈愿，您竟真的如回应般出现了呢……",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daiduo_3",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908113",
+	id = 81464,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			202042,
+			1
 		}
 	},
 	price = {},

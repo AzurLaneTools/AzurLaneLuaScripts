@@ -76,6 +76,7 @@ slot0.PlayReFluxCG = function(slot0, slot1)
 end
 
 slot0.SkipToReFluxActivity = function(slot0)
+	getProxy(RefluxProxy):SetAutoPopFlag(true)
 	pg.m02:sendNotification(GAME.GO_SCENE, SCENE.REFLUX)
 end
 

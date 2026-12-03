@@ -67,6 +67,9 @@ slot0.init = function(slot0)
 	GetImageSpriteFromAtlasAsync(slot1:getIcon(), "", slot0.rtNShopRes:Find("icon/Image"), false)
 	setText(slot0.rtNShopRes:Find("icon/name"), slot1:getName())
 
+	slot0.btnPurchase = slot0.rtNShop:Find("frame/content/purchase/btnPurchase")
+	slot0.btnCancel = slot0.rtNShop:Find("frame/content/purchase/mode/btnCancel")
+	slot0.shopPurchase = WorldShopPurchase.New(slot0, slot0.rtNShop:Find("frame/content/purchase"))
 	slot0.rtTop = slot0.rtBlurPanel:Find("adapt/top")
 	slot0.btnBack = slot0.rtTop:Find("title/back_button")
 	slot0.rtTopTitle = slot0.rtTop:Find("title")
@@ -137,6 +140,10 @@ slot0.didEnter = function(slot0)
 	onButton(slot0, slot0.btnDockyard, function ()
 		uv0:emit(WorldPortMediator.OnOpenBay)
 	end, SFX_PANEL)
+	onButton(slot0, slot0.btnPurchase, function ()
+		uv0.shopPurchase:setShop(uv0.nGoodsPortDic[uv0.nShopPortId])
+		uv0.shopPurchase:Switch()
+	end)
 	slot0:UpdatePainting(slot0:GetPaintingInfo())
 	slot0:UpdateTaskTip()
 	slot0:UpdateCDTip()
@@ -150,6 +157,10 @@ slot0.didEnter = function(slot0)
 
 	slot0:SetPage(slot0.contextData.page or WorldPortLayer.PageMain)
 	slot0:EaseInUI()
+end
+
+slot0.updateShopGoodList = function(slot0)
+	slot0:UpdateNShopGoods(slot0.nShopPortId or slot0.port.id)
 end
 
 slot0.onBackPressed = function(slot0)
@@ -500,6 +511,10 @@ slot0.OnUpdateNGoods = function(slot0, slot1, slot2, slot3, slot4)
 		setText(slot6:Find("count_contain/count"), slot5:GetPurchasableCnt() .. "/" .. slot5:GetLimitGoodCount())
 		setActive(slot6:Find("mask"), not slot5:canPurchase())
 		setActive(slot6:Find("new"), false)
+
+		if slot0.shopPurchase:IsOn() then
+			slot0.shopPurchase:Switch()
+		end
 	else
 		slot0:SetPageDirty(uv0.PageNShop)
 	end
@@ -537,6 +552,10 @@ end
 
 slot0.UpdatePage = function(slot0)
 	slot1 = slot0.page
+
+	if slot0.shopPurchase and slot0.shopPurchase:IsOn() and slot1 ~= uv0.PageNShop then
+		slot0.shopPurchase:Switch()
+	end
 
 	slot0:DisplayTopUI(slot1)
 	setActive(slot0.rtTasks, slot1 == uv0.PageTask)
@@ -669,6 +688,8 @@ slot0.UpdateNShopPorts = function(slot0)
 				uv0.atlas:UpdatePortMarkNShop(uv1, false)
 				uv0:UpdateNShopTip()
 				uv0:UpdateNShopGoods(uv1)
+				uv0.shopPurchase:setShop(uv0.nGoodsPortDic[uv0.nShopPortId])
+				uv0.shopPurchase:Reset()
 			end
 		end, SFX_PANEL)
 		triggerToggle(slot7, slot6 == slot0.port.id)
@@ -725,9 +746,36 @@ slot0.UpdateNShopGoods = function(slot0, slot1)
 					setText(slot2:Find("lock/Image/Text"), i18n("word_sell_lock"))
 					setActive(slot2:Find("lock"), uv3 < uv1)
 					setActive(slot2:Find("new"), slot3.buyCount == 0 and uv4 < uv1 and uv1 <= uv3)
+					setActive(slot2:Find("select"), uv1 <= uv3 and uv2.shopPurchase:IsOn())
+					setActive(slot2:Find("select/on"), uv2.shopPurchase:isInShoppingCart(slot3.id))
 					onButton(uv2, slot2, function ()
-						(uv0:GetLimitGoodCount() > 1 and uv1.multiWindow or uv1.singleWindow):ExecuteAction("Open", uv0, function (slot0, slot1)
-							uv0:emit(WorldPortMediator.OnBuyNShopGoods, slot0, slot1)
+						if uv0.shopPurchase:IsOn() then
+							slot0 = uv0.shopPurchase
+
+							slot0:updateShoppingCart(uv1, function ()
+								slot0 = uv0.shopPurchase:isInShoppingCart(uv1.id)
+
+								setActive(uv2:Find("select/on"), slot0)
+
+								if slot0 then
+									setText(uv2:Find("count_contain/count"), string.format("%d/%d", uv0.shopPurchase:getGoodBuyCount(uv1.id), uv1:GetPurchasableCnt()))
+									setText(uv2:Find("count_contain/label"), i18n("world_shop_purchase_count"))
+								else
+									setText(uv2:Find("count_contain/count"), uv1:GetPurchasableCnt() .. "/" .. uv1:GetLimitGoodCount())
+									setText(uv2:Find("count_contain/label"), i18n("activity_shop_exchange_count"))
+								end
+							end)
+
+							return
+						end
+
+						(uv1:GetLimitGoodCount() > 1 and uv0.multiWindow or uv0.singleWindow):ExecuteAction("Open", uv1, function (slot0, slot1)
+							uv0:emit(WorldPortMediator.OnBuyNShopGoods, {
+								[slot0.id] = {
+									vo = slot0,
+									buyCount = slot1
+								}
+							})
 						end)
 					end, SFX_PANEL)
 				end

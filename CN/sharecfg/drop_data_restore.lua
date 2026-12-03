@@ -574,6 +574,8 @@ pg.drop_data_restore.all = {
 	663,
 	664,
 	665,
+	687,
+	688,
 	1020,
 	1142,
 	1143,
@@ -692,7 +694,8 @@ pg.drop_data_restore.all = {
 	30003,
 	30004,
 	30005,
-	30006
+	30006,
+	30007
 }
 pg.base = pg.base or {}
 pg.base.drop_data_restore = {}
@@ -5847,6 +5850,24 @@ end)()
 		drop_id = "998334",
 		target_id = 101532
 	}
+	pg.base.drop_data_restore[687] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 687,
+		resource_num = 980,
+		drop_id = "0",
+		target_id = 301296
+	}
+	pg.base.drop_data_restore[688] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 688,
+		resource_num = 980,
+		drop_id = "0",
+		target_id = 202042
+	}
 	pg.base.drop_data_restore[1020] = {
 		target_type = 7,
 		resource_type = 1,
@@ -6090,6 +6111,8 @@ end)()
 		drop_id = "0",
 		target_id = 10460
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[1364] = {
 		target_type = 21,
 		resource_type = 15014,
@@ -6108,8 +6131,6 @@ end)()
 		drop_id = "0",
 		target_id = 10440
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[1381] = {
 		target_type = 21,
 		resource_type = 15014,
@@ -6919,5 +6940,14 @@ end)()
 		resource_num = 2000,
 		drop_id = "0",
 		target_id = 336
+	}
+	pg.base.drop_data_restore[30007] = {
+		target_type = 14,
+		resource_type = 1,
+		type = 1,
+		id = 30007,
+		resource_num = 2000,
+		drop_id = "0",
+		target_id = 337
 	}
 end)()

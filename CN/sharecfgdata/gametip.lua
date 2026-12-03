@@ -12592,7 +12592,7 @@ _G.pg.base.gametip.buildship_light_tip = {
 
 
 _G.pg.base.gametip.buildship_special_tip = {
-	tip = "{namecode:294} 等角色 建造追加！"
+	tip = "{namecode:88} 建造追加！"
 }
 
 
@@ -24369,6 +24369,11 @@ _G.pg.base.gametip.noacceleration_tips = {
 
 _G.pg.base.gametip.word_shipskin = {
 	tip = "特殊"
+}
+
+
+_G.pg.base.gametip.word_medal = {
+	tip = "纪念章"
 }
 
 
@@ -52462,6 +52467,205 @@ _G.pg.base.gametip.windfog_skin_stroy_finish = {
 }
 
 
+_G.pg.base.gametip.icon_frame_prefix = {
+	tip = "头像框"
+}
+
+
+_G.pg.base.gametip.chat_frame_prefix = {
+	tip = "聊天框"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainTaskPanel_pt_progress = {
+	tip = "当前:"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainPage_title = {
+	tip = "人气投票-心意回礼"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainPage_desc = {
+	tip = [[
+<color=#5c83ac>活动期间可领取，以人气投票2025投票第一名
+[长风]、[金狮]、[阿尔萨斯]
+为主题制作的<color=#1450d4>特殊外观奖励</color>
+完成活动任务，累积<icon name=pt w=0.4 h=0.4/>还可获得<color=#1450d4>过场图</color>等奖励</color>]]
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_title = {
+	tip = "每日挑战"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_subtitle = {
+	tip = "轮流开放"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_tips = {
+	tip = "可获得物资、舰艇教材、装备箱等多种养成资源"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_title = {
+	tip = "限时建造"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_tips = {
+	tip = "$1、$2限时建造概率提升！"
+}
+
+
+_G.pg.base.gametip.guide_build_title = {
+	tip = "建造"
+}
+
+
+_G.pg.base.gametip.guide_build_tips = {
+	tip = "使用心智魔方和物资，拓展舰队规模"
+}
+
+
+_G.pg.base.gametip.guide_trade_title = {
+	tip = "贸易许可证"
+}
+
+
+_G.pg.base.gametip.guide_trade_tips = {
+	tip = "购买后立即获得500钻,30日内每天获得资源"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_title = {
+	tip = "换装商店"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_tips = {
+	tip = "购买限时换装"
+}
+
+
+_G.pg.base.gametip.guide_exercise_title = {
+	tip = "演习"
+}
+
+
+_G.pg.base.gametip.guide_exercise_tips = {
+	tip = "可获得活动角色及物资"
+}
+
+
+_G.pg.base.gametip.guide_minigame_title = {
+	tip = "游戏屋"
+}
+
+
+_G.pg.base.gametip.guide_minigame_tips = {
+	tip = "可获得角色换装或外观装备"
+}
+
+
+_G.pg.base.gametip.guide_cruise_title = {
+	tip = "世界巡游"
+}
+
+
+_G.pg.base.gametip.guide_cruise_tips = {
+	tip = "可获得多种养成资源、META舰船、魔方等"
+}
+
+
+_G.pg.base.gametip.guide_technology_title = {
+	tip = "军部研究室"
+}
+
+
+_G.pg.base.gametip.guide_technology_tips = {
+	tip = "可获得角色蓝图、装备设计图、物资等"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_title = {
+	tip = "战术学院"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_tips = {
+	tip = "可提升角色技能等级"
+}
+
+
+_G.pg.base.gametip.guide_equipment_title = {
+	tip = "装备研发"
+}
+
+
+_G.pg.base.gametip.guide_equipment_tips = {
+	tip = "可研发获得高级装备"
+}
+
+
+_G.pg.base.gametip.guide_main_title = {
+	tip = "主线"
+}
+
+
+_G.pg.base.gametip.guide_main_tips = {
+	tip = "可获得角色、物资及多种养成资源"
+}
+
+
+_G.pg.base.gametip.guide_world_title = {
+	tip = "大型作战"
+}
+
+
+_G.pg.base.gametip.guide_world_tips = {
+	tip = "可获得魔方、图纸及多种养成资源"
+}
+
+
+_G.pg.base.gametip.manuals_dont_remind_today = {
+	tip = "今日不再显示"
+}
+
+
+_G.pg.base.gametip.guide_activity_title = {
+	tip = "活动汇总"
+}
+
+
+_G.pg.base.gametip.guide_skin_activity_title = {
+	tip = "换装签到"
+}
+
+
+_G.pg.base.gametip.guide_limited_activity_title = {
+	tip = "限时活动"
+}
+
+
+_G.pg.base.gametip.guide_normal_activity_title = {
+	tip = "常驻活动"
+}
+
+
+_G.pg.base.gametip.word_reward_preview = {
+	tip = "奖励预览"
+}
+
+
+_G.pg.base.gametip.guide_activity_link = {
+	tip = "前往"
+}
+
+
 _G.pg.base.gametip.SkinDiscountHelp_BlackFriday2026 = {
 	tip = {
 		{
@@ -52744,4 +52948,14 @@ _G.pg.base.gametip.auto_battle_series_finish_tip = {
 
 _G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
 	tip = "完成一次多队出击后开启"
+}
+
+
+_G.pg.base.gametip.monthsign_timer = {
+	tip = "<color=#A9F548>每日0时（GMT+8)刷新，仅本页签到计入累签</color>"
+}
+
+
+_G.pg.base.gametip.world_shop_purchase_count = {
+	tip = "兑换数量"
 }

@@ -4216,6 +4216,15 @@ pg.skill_data_display.all = {
 	1013072,
 	1019170,
 	1019171,
+	1011331,
+	1011332,
+	1011333,
+	1011810,
+	1011811,
+	1011812,
+	1011813,
+	1013101,
+	1013102,
 	1012311,
 	1012312,
 	1012500,
@@ -4313,7 +4322,11 @@ pg.skill_data_display.all = {
 	1090493,
 	1090494,
 	1090495,
-	1090511
+	1090511,
+	1090520,
+	1090522,
+	1090523,
+	1090530
 }
 pg.base = pg.base or {}
 pg.base.skill_data_display = {}
@@ -21251,6 +21264,42 @@ end)()
 		id = 1019171,
 		name = "{namecode:164}流·一致斩 +"
 	}
+	pg.base.skill_data_display[1011331] = {
+		id = 1011331,
+		name = "荣光的一番舰 +"
+	}
+	pg.base.skill_data_display[1011332] = {
+		id = 1011332,
+		name = "荣光的一番舰 +"
+	}
+	pg.base.skill_data_display[1011333] = {
+		id = 1011333,
+		name = "荣光的一番舰 +"
+	}
+	pg.base.skill_data_display[1011810] = {
+		id = 1011810,
+		name = "战无不胜 +"
+	}
+	pg.base.skill_data_display[1011811] = {
+		id = 1011811,
+		name = "战无不胜 +"
+	}
+	pg.base.skill_data_display[1011812] = {
+		id = 1011812,
+		name = "战无不胜 +"
+	}
+	pg.base.skill_data_display[1011813] = {
+		id = 1011813,
+		name = "战无不胜 +"
+	}
+	pg.base.skill_data_display[1013101] = {
+		id = 1013101,
+		name = "火翼燎原 +"
+	}
+	pg.base.skill_data_display[1013102] = {
+		id = 1013102,
+		name = "火翼燎原 +"
+	}
 	pg.base.skill_data_display[1012311] = {
 		id = 1012311,
 		name = "先进火控系统 +"
@@ -21567,6 +21616,8 @@ end)()
 		id = 1090421,
 		name = "火力全开·威严"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090422] = {
 		id = 1090422,
 		name = "火力全开·威严"
@@ -21603,8 +21654,6 @@ end)()
 		id = 1090471,
 		name = "快速装填·{namecode:34}"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090481] = {
 		id = 1090481,
 		name = "袖珍战列舰·{namecode:429}"
@@ -21644,5 +21693,21 @@ end)()
 	pg.base.skill_data_display[1090511] = {
 		id = 1090511,
 		name = "狼群战术-{namecode:417}"
+	}
+	pg.base.skill_data_display[1090520] = {
+		id = 1090520,
+		name = "狼群战术-{namecode:419}"
+	}
+	pg.base.skill_data_display[1090522] = {
+		id = 1090522,
+		name = "狼群战术-{namecode:419}"
+	}
+	pg.base.skill_data_display[1090523] = {
+		id = 1090523,
+		name = "狼群战术-{namecode:419}"
+	}
+	pg.base.skill_data_display[1090530] = {
+		id = 1090530,
+		name = "炮术指挥·先锋·伦敦"
 	}
 end)()

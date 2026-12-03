@@ -50,7 +50,8 @@ slot0.GetSpecailBtns = function()
 		MainActDelegationBtn,
 		MainIslandActDelegationBtn,
 		MainVoteEntranceBtn,
-		MainActCompensatBtn
+		MainActCompensatBtn,
+		MainManualsBtn
 	}
 end
 

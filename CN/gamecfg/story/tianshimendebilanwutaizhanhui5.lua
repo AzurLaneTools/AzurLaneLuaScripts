@@ -1093,7 +1093,7 @@ return {
 			bgName = "bg_2.5ds_cg1",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			actorName = "美莉艾拉 天使空降队/理理沙",
+			actorName = "莉莉艾露 天使空降队/理理沙",
 			hidePaintObj = true,
 			say = "美花莉……能在这个充满奇迹的地方，和这群温暖的同伴们一起闪耀……",
 			typewriter = {

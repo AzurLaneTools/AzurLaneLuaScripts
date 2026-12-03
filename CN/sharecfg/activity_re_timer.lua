@@ -3,7 +3,8 @@ pg.activity_re_timer = rawget(pg, "activity_re_timer") or setmetatable({
 	__name = "activity_re_timer"
 }, confNEO)
 pg.activity_re_timer.all = {
-	1
+	1,
+	2
 }
 pg.base = pg.base or {}
 pg.base.activity_re_timer = {}
@@ -31,6 +32,37 @@ pg.base.activity_re_timer = {}
 					2026,
 					10,
 					15
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_re_timer[2] = {
+		id = 2,
+		is_maintain = 1,
+		timer = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					10
 				},
 				{
 					12,

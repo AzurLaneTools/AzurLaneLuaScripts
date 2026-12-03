@@ -7,7 +7,8 @@ pg.gift_group.all = {
 	"code2026051402",
 	"code2026051403",
 	"GA84",
-	"code2026052801"
+	"code2026052801",
+	"GA85"
 }
 pg.base = pg.base or {}
 pg.base.gift_group = {}
@@ -239,6 +240,47 @@ pg.base.gift_group = {}
 					2026,
 					7,
 					31
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.gift_group.GA85 = {
+		id = "GA85",
+		drop_list = {
+			{
+				2,
+				81463,
+				1
+			},
+			{
+				2,
+				81464,
+				1
+			}
+		},
+		active_time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2029,
+					12,
+					22
 				},
 				{
 					23,
