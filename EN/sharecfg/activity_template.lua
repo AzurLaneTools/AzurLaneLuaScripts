@@ -1324,7 +1324,9 @@ pg.activity_template.all = {
 	51614,
 	51615,
 	51616,
+	51691,
 	51163,
+	51165,
 	51301,
 	51302,
 	51303,
@@ -2283,7 +2285,25 @@ pg.activity_template.all = {
 	1000136,
 	1000137,
 	1000138,
-	1000140
+	1000140,
+	1000141,
+	1000142,
+	1000143,
+	1000144,
+	1000145,
+	1000146,
+	1000147,
+	1000148,
+	1000149,
+	1000150,
+	1000151,
+	1000152,
+	1000153,
+	1000154,
+	1000155,
+	1000156,
+	1000157,
+	1000158
 }
 pg.activity_template.get_id_list_by_type = {
 	[0] = {
@@ -2401,7 +2421,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000067,
 		1000087,
 		1000107,
-		1000127
+		1000127,
+		1000147
 	},
 	{
 		2,
@@ -2487,7 +2508,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000071,
 		1000091,
 		1000109,
-		1000131
+		1000131,
+		1000151
 	},
 	{
 		4
@@ -2535,7 +2557,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000055,
 		1000075,
 		1000095,
-		1000135
+		1000135,
+		1000155
 	},
 	[11] = {
 		5078,
@@ -2697,7 +2720,9 @@ pg.activity_template.get_id_list_by_type = {
 		1000103,
 		1000104,
 		1000123,
-		1000124
+		1000124,
+		1000143,
+		1000144
 	},
 	[13] = {
 		4724,
@@ -2970,7 +2995,9 @@ pg.activity_template.get_id_list_by_type = {
 		51602,
 		51606,
 		51611,
+		51691,
 		51163,
+		51165,
 		51301,
 		51306,
 		51307,
@@ -3117,7 +3144,10 @@ pg.activity_template.get_id_list_by_type = {
 		1000125,
 		1000134,
 		1000138,
-		1000140
+		1000140,
+		1000145,
+		1000154,
+		1000158
 	},
 	[14] = {
 		4877,
@@ -3213,7 +3243,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000062,
 		1000082,
 		1000102,
-		1000122
+		1000122,
+		1000142
 	},
 	[15] = {
 		6027,
@@ -3549,7 +3580,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000069,
 		1000089,
 		1000108,
-		1000129
+		1000129,
+		1000149
 	},
 	[19] = {
 		1093,
@@ -3767,7 +3799,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000066,
 		1000086,
 		1000106,
-		1000126
+		1000126,
+		1000146
 	},
 	[29] = {
 		5201,
@@ -4127,7 +4160,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000050,
 		1000070,
 		1000090,
-		1000130
+		1000130,
+		1000150
 	},
 	[59] = {
 		30209
@@ -4448,7 +4482,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000072,
 		1000092,
 		1000110,
-		1000132
+		1000132,
+		1000152
 	},
 	[82] = {
 		30864,
@@ -4531,7 +4566,8 @@ pg.activity_template.get_id_list_by_type = {
 		1000048,
 		1000068,
 		1000088,
-		1000128
+		1000128,
+		1000148
 	},
 	[88] = {
 		50043
@@ -4644,7 +4680,8 @@ pg.activity_template.get_id_list_by_type = {
 		51155,
 		1000053,
 		1000093,
-		1000133
+		1000133,
+		1000153
 	},
 	[111] = {
 		5260,
@@ -4678,7 +4715,8 @@ pg.activity_template.get_id_list_by_type = {
 		51134,
 		1000056,
 		1000096,
-		1000136
+		1000136,
+		1000156
 	},
 	[116] = {
 		5523
@@ -4772,7 +4810,9 @@ pg.activity_template.get_id_list_by_type = {
 		1000098,
 		1000101,
 		1000121,
-		1000137
+		1000137,
+		1000141,
+		1000157
 	},
 	[800] = {
 		990009,
@@ -55662,6 +55702,48 @@ end)()
 			}
 		}
 	}
+	pg.base.activity_template[51691] = {
+		mark = 20261203,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51691,
+		page_core = "",
+		config_data = {
+			29214
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					9
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
 	pg.base.activity_template[51163] = {
 		mark = 20261008,
 		page_info = "",
@@ -55676,6 +55758,52 @@ end)()
 		page_core = "",
 		config_data = {
 			27619
+		}
+	}
+	pg.base.activity_template[51165] = {
+		mark = 20261203,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51165,
+		page_core = "",
+		config_data = {
+			12025,
+			12026,
+			12027,
+			12028,
+			12029
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
 		}
 	}
 	pg.base.activity_template[51301] = {
@@ -60025,6 +60153,8 @@ end)()
 			ui_name = "NewServerLoginPage"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[8101] = {
 		mark = 20250424,
 		page_info = "",
@@ -60110,8 +60240,6 @@ end)()
 			ui_name = "NewServerLoginPage"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[8112] = {
 		mark = 20251120,
 		page_info = "",
@@ -64770,6 +64898,8 @@ end)()
 		id = 30030,
 		page_core = ""
 	}
+end)()
+(function ()
 	pg.base.activity_template[30031] = {
 		mark = 20181115,
 		page_info = "",
@@ -64870,8 +65000,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30033] = {
 		mark = 20181122,
 		page_info = "",
@@ -67854,6 +67982,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30133] = {
 		mark = 20190520,
 		page_info = "",
@@ -67911,8 +68041,6 @@ end)()
 			14394
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30135] = {
 		mark = 20190523,
 		page_info = "",
@@ -70611,6 +70739,8 @@ end)()
 			7
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30236] = {
 		mark = 20191010,
 		page_info = "",
@@ -70641,8 +70771,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30238] = {
 		mark = 20191017,
 		time = "stop",
@@ -73455,6 +73583,8 @@ end)()
 			15367
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30340] = {
 		mark = 20200227,
 		time = "stop",
@@ -73502,8 +73632,6 @@ end)()
 			1310051
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30342] = {
 		mark = 20200227,
 		page_info = "",
@@ -75947,6 +76075,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30440] = {
 		mark = 20200624,
 		page_info = "",
@@ -75998,8 +76128,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30442] = {
 		mark = 20200709,
 		page_info = "",
@@ -78574,6 +78702,8 @@ end)()
 			{}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30540] = {
 		mark = 20200312,
 		page_info = "",
@@ -78608,8 +78738,6 @@ end)()
 			{}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30542] = {
 		mark = 20200507,
 		page_info = "",
@@ -83376,6 +83504,8 @@ end)()
 			ui_name = "NewServerLoginPage"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30868] = {
 		mark = 20230406,
 		page_info = "",
@@ -83507,8 +83637,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30870] = {
 		mark = 20230420,
 		page_info = "",
@@ -88996,6 +89124,8 @@ end)()
 			bg = 2
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1000032] = {
 		mark = 20261008,
 		page_info = "",
@@ -89028,8 +89158,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1000041] = {
 		mark = 20261008,
 		time = "stop",
@@ -91561,5 +91689,572 @@ end)()
 		id = 1000140,
 		page_core = "",
 		config_data = {}
+	}
+	pg.base.activity_template[1000141] = {
+		mark = 20261203,
+		time = "stop",
+		type = 174,
+		login_pop = 0,
+		config_id = 1000141,
+		is_show = 2,
+		title_res_tag = "HelenaCoreActivity_subtitle_5",
+		id = 1000141,
+		page_core = "ActivityRemasterCoreActivityAdaptUI",
+		config_data = {},
+		page_info = {
+			class_name = "HelenaPtRePage",
+			ui_name = "HelenaPtRePage"
+		},
+		config_client = {
+			shopLinkActID = 1000142,
+			highValueItemSort = {
+				13,
+				23,
+				28,
+				32,
+				36
+			}
+		}
+	}
+	pg.base.activity_template[1000142] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 14,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		title_res_tag = "",
+		id = 1000142,
+		page_core = "",
+		config_data = {
+			100261,
+			100262,
+			100263,
+			100264,
+			100265,
+			100266,
+			100267,
+			100268,
+			100269,
+			100270,
+			100271,
+			100272,
+			100273,
+			100274,
+			100275,
+			100276,
+			100277,
+			100278,
+			100279,
+			100280,
+			100281,
+			100282,
+			100283,
+			100284,
+			100285,
+			100286,
+			100287,
+			100288,
+			100289,
+			100290,
+			100291,
+			100292,
+			100293,
+			100294,
+			100295,
+			100296,
+			100297
+		},
+		config_client = {
+			"commonbg/bg_pt_aersasi",
+			{
+				1,
+				1,
+				1,
+				1
+			},
+			PT_ACT = 1000141,
+			use_secretary = false,
+			painting = "kelifulan_alter_pt"
+		}
+	}
+	pg.base.activity_template[1000143] = {
+		mark = 20261203,
+		time = "stop",
+		type = 12,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 1,
+		title_res_tag = "HelenaCoreActivity_subtitle_4",
+		id = 1000143,
+		page_core = "ActivityRemasterCoreActivityAdaptUI",
+		config_data = {
+			1990001,
+			1990002,
+			1990003,
+			1990021,
+			1990022,
+			1990023
+		},
+		page_info = {
+			class_name = "HelenaMainRePage",
+			ui_name = "HelenaMainRePage"
+		},
+		config_client = {
+			task_id = 10000534,
+			entrance_bg = "activitybanner/temp1068",
+			PT_ACT = 1000141,
+			AwardPreviewPos = {
+				-500,
+				-68,
+				0
+			}
+		}
+	}
+	pg.base.activity_template[1000144] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 12,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		title_res_tag = "",
+		id = 1000144,
+		page_core = "",
+		config_data = {
+			1990004,
+			1990005,
+			1990006,
+			1990024,
+			1990025,
+			1990026,
+			1990041,
+			1990051,
+			1990052
+		},
+		config_client = {
+			PT_ACT = 1000141,
+			task_id = 10000533,
+			entrance_bg = "activitybanner/temp1068"
+		}
+	}
+	pg.base.activity_template[1000145] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000145,
+		page_core = "",
+		config_data = {
+			10000515,
+			10000516,
+			10000517,
+			10000518,
+			10000519,
+			10000520,
+			10000521,
+			10000522,
+			10000523,
+			10000524,
+			10000525,
+			10000526,
+			10000527,
+			10000528,
+			10000529,
+			10000530,
+			10000531,
+			10000532,
+			10000533,
+			10000534,
+			10000535,
+			10000536,
+			10000537
+		}
+	}
+	pg.base.activity_template[1000146] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 27,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000146,
+		page_core = "",
+		config_data = {
+			{
+				31928,
+				100
+			}
+		}
+	}
+	pg.base.activity_template[1000147] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 1,
+		login_pop = 0,
+		config_id = 16,
+		is_show = 0,
+		title_res_tag = "",
+		id = 1000147,
+		page_core = "",
+		config_data = {
+			{
+				107161,
+				10000
+			},
+			{
+				107251,
+				200
+			},
+			{
+				9702091,
+				50
+			},
+			{
+				102351,
+				250
+			}
+		},
+		config_client = {
+			id = 16,
+			bg = "buildingbg/bg_build_re_1000147",
+			buildship_tip = "Get Lexington II guaranteed with every 200 event builds (can be done up to 4 times)!",
+			rate_tip = {
+				"<color=#ff5e39>Ultra Rare</color>: 1.2%",
+				"<color=#ffde38>Super Rare</color>: 7%",
+				"<color=#d797ff>Elite</color>: 12%",
+				"<color=#3dc6ff>Rare</color>: 51%",
+				"Common: 28.8%",
+				" ",
+				"<color=#ff5e39>Lexington II</color>: 1.2%(<color=#92fc63>up!</color>)",
+				" ",
+				"<color=#ffde38>Cowpens</color>: 2%(<color=#92fc63>up!</color>)",
+				" ",
+				"<color=#ffde38>Cleveland META</color>: 0.5%",
+				" ",
+				"<color=#d797ff>Pasadena</color>: 2.5%(<color=#92fc63>up!</color>)"
+			}
+		}
+	}
+	pg.base.activity_template[1000148] = {
+		mark = 20261203,
+		time = "stop",
+		type = 87,
+		login_pop = 0,
+		config_id = 100007,
+		is_show = 4,
+		config_client = "",
+		title_res_tag = "HelenaCoreActivity_subtitle_2",
+		id = 1000148,
+		page_core = "ActivityRemasterCoreActivityAdaptUI",
+		config_data = {},
+		page_info = {
+			class_name = "HelenaFrameRePage",
+			ui_name = "HelenaFrameRePage"
+		}
+	}
+	pg.base.activity_template[1000149] = {
+		mark = 20261203,
+		time = "stop",
+		type = 18,
+		login_pop = 0,
+		config_id = 3,
+		is_show = 5,
+		title_res_tag = "HelenaCoreActivity_subtitle_3",
+		id = 1000149,
+		page_core = "ActivityRemasterCoreActivityAdaptUI",
+		config_data = {
+			{
+				10000501,
+				10000502
+			},
+			{
+				10000503,
+				10000504
+			},
+			{
+				10000505,
+				10000506
+			},
+			{
+				10000507,
+				10000508
+			},
+			{
+				10000509,
+				10000510
+			},
+			{
+				10000511,
+				10000512
+			},
+			{
+				10000513,
+				10000514
+			}
+		},
+		page_info = {
+			class_name = "HelenaLoginRePage",
+			ui_name = "HelenaLoginRePage"
+		},
+		config_client = {
+			firstStory = "ZHIMEIHAOSHIJIE1",
+			story = {
+				{
+					"ZHIMEIHAOSHIJIE2"
+				},
+				{
+					"ZHIMEIHAOSHIJIE3"
+				},
+				{
+					"ZHIMEIHAOSHIJIE4"
+				},
+				{
+					"ZHIMEIHAOSHIJIE5"
+				},
+				{
+					"ZHIMEIHAOSHIJIE6"
+				},
+				{
+					"ZHIMEIHAOSHIJIE7"
+				},
+				{
+					"ZHIMEIHAOSHIJIE8"
+				}
+			}
+		}
+	}
+	pg.base.activity_template[1000150] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 58,
+		login_pop = 0,
+		config_id = 38,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000150,
+		page_core = "",
+		config_data = {}
+	}
+	pg.base.activity_template[1000151] = {
+		mark = 20261203,
+		time = "stop",
+		type = 3,
+		login_pop = 0,
+		config_id = 1008,
+		is_show = 6,
+		title_res_tag = "ActivityRemasterCore_re7_2",
+		id = 1000151,
+		page_core = "ActivityRemasterCoreActivityAdaptUI",
+		config_data = {},
+		page_info = {
+			class_name = "ActivityRemasterLoginPage",
+			ui_name = "ActivityRemasterLoginPage"
+		},
+		config_client = {
+			bg = 8
+		}
+	}
+	pg.base.activity_template[1000152] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 80,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		title_res_tag = "",
+		id = 1000152,
+		page_core = "",
+		config_data = {
+			16
+		},
+		config_client = {
+			220008
+		}
+	}
+	pg.base.activity_template[1000153] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 110,
+		login_pop = 0,
+		config_id = 16,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000153,
+		page_core = "",
+		config_data = {}
+	}
+	pg.base.activity_template[1000154] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000154,
+		page_core = "",
+		config_data = {
+			10000553,
+			10000554,
+			10000555,
+			10000556,
+			10000557
+		}
+	}
+	pg.base.activity_template[1000155] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 10,
+		login_pop = 0,
+		config_id = 1000147,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000155,
+		page_core = "",
+		config_data = {}
+	}
+	pg.base.activity_template[1000156] = {
+		mark = 20261203,
+		time = "stop",
+		type = 115,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 3,
+		title_res_tag = "HelenaCoreActivity_subtitle_6",
+		id = 1000156,
+		page_core = "ActivityRemasterCoreActivityAdaptUI",
+		config_data = {},
+		page_info = {
+			class_name = "HelenaUrExchangeRePage",
+			ui_name = "HelenaUrExchangeRePage"
+		},
+		config_client = {
+			expedition = 9806,
+			activitytime = 1000142,
+			PT_ACT_UR = 1000157,
+			PT_ACT = 1000141,
+			shopId = 1000142,
+			taskConfig = {
+				{
+					1,
+					"SP Stage First Clear",
+					{
+						10000524
+					}
+				},
+				{
+					2,
+					"Daily SP Clear",
+					{
+						1990041
+					}
+				},
+				{
+					3,
+					"Random Daily Missions",
+					{
+						10000538,
+						10000539,
+						10000540,
+						10000541,
+						10000542,
+						10000543,
+						10000544,
+						10000545,
+						10000546,
+						10000547,
+						10000548,
+						10000549,
+						10000550,
+						10000551,
+						10000552
+					}
+				},
+				{
+					4,
+					"Challenge Missions",
+					{
+						10000553,
+						10000554,
+						10000555,
+						10000556,
+						10000557
+					}
+				},
+				{
+					6,
+					"Event Exchange",
+					{
+						100264
+					}
+				}
+			},
+			goodsId = {
+				100261,
+				100262
+			}
+		}
+	}
+	pg.base.activity_template[1000157] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 174,
+		login_pop = 0,
+		config_id = 1000157,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000157,
+		page_core = "",
+		config_data = {}
+	}
+end)()
+(function ()
+	pg.base.activity_template[1000158] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 1000158,
+		page_core = "",
+		config_data = {
+			10000451,
+			10000452,
+			10000453,
+			10000454,
+			10000455,
+			10000456,
+			10000457,
+			10000458,
+			10000459,
+			10000460
+		}
 	}
 end)()

@@ -397,7 +397,17 @@ slot9 = function(slot0, slot1)
 
 	setActive(slot0._countDescTxt, slot0.settings.numUpdate ~= nil)
 	SetActive(slot0.singleItemIntro, slot9 == nil)
-	setText(slot0._sigleItemPanel:Find("display_panel/name_container/name/Text"), slot1.name or slot2:getConfig("name") or "")
+
+	slot10 = slot1.name or slot2:getConfig("name") or ""
+	slot11 = ""
+
+	if slot2.type == DROP_TYPE_ICON_FRAME then
+		slot11 = i18n("icon_frame_prefix") .. "-"
+	elseif slot2.type == DROP_TYPE_CHAT_FRAME then
+		slot11 = i18n("chat_frame_prefix") .. "-"
+	end
+
+	setText(slot0._sigleItemPanel:Find("display_panel/name_container/name/Text"), slot11 .. slot10)
 	UpdateOwnDisplay(slot0._sigleItemPanel:Find("left/own"), slot2)
 	RegisterDetailButton(slot0, slot0._sigleItemPanel:Find("left/detail"), slot2)
 
@@ -416,10 +426,10 @@ slot9 = function(slot0, slot1)
 	setText(slot8, slot1.subIntro or slot1.extendDesc or "")
 
 	if slot1.enabelYesBtn ~= nil then
-		slot11 = slot0._btnContainer:GetChild(1)
+		slot12 = slot0._btnContainer:GetChild(1)
 
-		setButtonEnabled(slot11, slot1.enabelYesBtn)
-		eachChild(slot11, function (slot0)
+		setButtonEnabled(slot12, slot1.enabelYesBtn)
+		eachChild(slot12, function (slot0)
 			GetOrAddComponent(slot0, typeof(CanvasGroup)).alpha = uv0.enabelYesBtn and 1 or 0.3
 		end)
 	end

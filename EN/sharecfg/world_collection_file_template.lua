@@ -169,7 +169,18 @@ pg.world_collection_file_template.all = {
 	19003,
 	19004,
 	19005,
-	19006
+	19006,
+	50001,
+	50002,
+	50003,
+	50004,
+	50005,
+	50006,
+	50101,
+	50102,
+	50103,
+	50104,
+	50105
 }
 pg.base = pg.base or {}
 pg.base.world_collection_file_template = {}
@@ -3451,5 +3462,332 @@ Let us start with what we know as fact. Following the Second Samos Standoff, a g
 Some who have never experienced it may simply write it off as some sort of mass hysteria, but I would like to reject that belief. In reality, the conflict between the Revolutionary Front and Oceanic Federation did not escalate, resulting in no World War ■■■ breaking out. However, despite this, the recollections of Syncope sufferers all corroborate each other, and by organizing the accounts of a large number of patients, we can reconstruct the full picture of what happened during this "Great War".
 
 I do not know whether World War ■■■ should be called history, prophecy, or a glimpse into a parallel dimension. What I can say with confidence, however, is that understanding its full story will be extremely beneficial. As we now know, it was triggered by the Second Samos Standoff, with leaders on both sides pressing the button to ignite the irreversible war between the Revolutionary Front and Oceanic Federation, walking humanity down the path of world war and total ruination......]]
+	}
+	pg.base.world_collection_file_template[50001] = {
+		group_ID = 1,
+		name = "Council Standing Committee Member No. 11",
+		subTitle = "",
+		pic = "",
+		id = 50001,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Anzeel
+[Registered Alias]
+"The Creator"
+[Registered Signature]
+Hope is always out there. But sometimes, it's up to us to make the effort to find it.
+[Biographical Information]
+Dr. Anzeel, a pioneering scientist from the Eagle Union, served as honorary chairwoman of the Cube Standardization Summit and is recognized for laying the foundation for Wisdom Cube research and the KAN-SEN program. She was the first to recognize the independent research value of Wisdom Cubes, and starting with Project Dusk, she was able to create the world's first KAN-SEN, "Code G", thereby ushering in the Age of KAN-SEN.
+
+Subsequently, she■■■■■■■■■■■■■■■KAN-SEN human rights■■■■■■■■■■Aoste's team and■■■■■■■■■■ANTI-X Program (A.K.A. "Antiochus Project")■■■■■■■■■■■■■■■"special assistant"■■■■■■■■■■The "Mysterious One", permanent member of the Council■■■■■■■■■■
+Following the Richard Incident, Anzeel was convicted and sentenced to prison, but would later be rescued by a group of friends. Afterward, she joined TORCH, a secret organization founded by Aoste, and continued to fight for the survival of humans and KAN-SEN alike.
+■■■■■■■■■■Following the birth of Laplace's Demon■■■■■■■■■■Following the Second Samos Standoff■■■■■■■■■■did not personally experience the Mass Syncope incident■■■■■■■■■■As the war escalated, Anzeel spearheaded several frontier KAN-SEN equipment research and modification projects, including the Type II rigging.■■■■■■■■■■Proposed the concept of "blueprint ships"■■■■■■■■■■"Newbud Project"■■■■■■■■■■Creation of non-conventional KAN-SEN■■■■■■■■■■Conducted research on conceptual anchoring■■■■■■■■■■
+......
+Regarding the vote on Project Undercurrent: Voted in FAVOR
+......
+As the situation continued to deteriorate, Anzeel■■■■■■■■■■participated in controlled METAmorphosis research■■■■■■■■■■participated in the "Arbiter Project"■■■■■■■■■■insisted on a different path known as "Cognitive Awakening"■■■■■■■■■■
+......
+Regarding the vote on restarting the Magister Plan: Voted in FAVOR
+......
+After the Magister Plan was restarted, Anzeel also restarted Project Dusk along with ■■■■
+......
+Following the defeat of Operation Ragnarok, she volunteered to lead a decoy mission to the LI Defensive Line as part of the Final Magistration. By drawing in X's main forces deployed in the Atlantic and holding off their advance, she was able to buy time for the subsequent retreat. ■■■■■■■■■■"And so, the Creator was unmade."■■■■■■■■■■
+......
+"Beyond the longest dusk, a glimmer of light still remains."
+......]]
+	}
+	pg.base.world_collection_file_template[50002] = {
+		group_ID = 2,
+		name = "Council Standing Committee Member No. 1",
+		subTitle = "",
+		pic = "",
+		id = 50002,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Aoste
+[Registered Alias]
+"The Magister"
+[Registered Signature]
+Looking for collaborators on the Arbiter Project.
+[Biographical Information]
+Aoste, born in the Eagle Union, was a colleague of "Creator" Anzeel during their university days. Unlike the other genius researchers of his generation, he was seen as more rational and cautious, excelling in risk management and assessing situations from their worst-case scenario. He was also known for his extraordinary enthusiasm when it came to naming people and systems alike; many of his preferred code names would end up being used in the Antiochus Project, and even some of the aliases later adopted by several members of the Council were originally his ideas.
+......
+After completing his studies, Aoste joined the military's research division and soon obtained his first doctorate. Initially, his research primarily focused on applications of E-Cube technology, but his actual responsibilities were incredibly broad. As he rose through the ranks, he built close cooperative relationships within the military, high-level legislative bodies, and numerous R&D companies, ultimately becoming the de facto leader of Eagle Union's E-Cube and AI weapon research and development systems.
+......
+Over his many years of research, he would create the Antiochus Operational System for the Oceanic Federation. Said system originally began as an AI-powered combat fleet, but would later undergo continuous updates and expansions until it branched out into several specialized subprograms including the Nodal Program, the Command Program, the War Protocols, and the Arbiter Program. Eventually, it would become one of the Council's most formidable tools against X.
+......
+Following the Richard Incident, while working to rescue Anzeel, he secretly established TORCH (Threat Object Research and Control Headquarters) for the purpose of ■■■■■■■■■■■■■■■with the "Mysterious One"■■■■■■■■■■■■■■■developed the Wisdom Cube safety lock ■■■■■■■■■■■■■■■ integration■■■■■■■■■■■■■■■ reform ■■■■■■■■■■■■■■■ one of the Council's most important advances ■■■■■■■■■■■■■■■
+......
+■■■■■■■■■■■■■■■Following the Second Samos Standoff■■■■■■■■■■■■■■■suffered from syncope■■■■■■■■■■■■■■■ Mass Syncope Incident ■■■■■■■■■■■■■■■ proposed the Magister Plan■■■■■■■■■■■■■■■
+......
+As the war against X intensified, Aoste continued to expand the size of the Antiochus fleet ■■■■■■■■■■■■■■■promotion■■■■■■■■■■■■■■■Council■■■■■■■■■■■■■■■concentration of power■■■■■■■■■■■■■■■
+......
+Following the Spectral Moon incident■■■■■■■■■■■■■■■the search for Silver Fox■■■■■■■■■■■■■■■Test Site α■■■■■■■■■■■■■■■restart of the Magister Plan■■■■■■■■■■■■■■■
+......
+Regarding the vote on commencing Operation Ragnarok: Voted in FAVOR
+......
+During the execution of the Final Magistration, Aoste led his troops to defend the Gate of Judgment, the bunker located at the South Pole, until evacuation was complete.
+■■■■■■■■■■■■■■■"And so, the Magister was unmade."■■■■■■■■■■■■■■■
+......
+■■■■■■■■■■■■■■■"Zero... I leave humanity's past in your hands."■■■■■■■■■■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50003] = {
+		group_ID = 3,
+		name = "Council Standing Committee Member No. 2",
+		subTitle = "",
+		pic = "",
+		id = 50003,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Stephen Jr.
+[Registered Alias]
+"The Dark Doctor"
+[Registered Signature]
+Show me a black hole, and I'll show you––
+[Biographical Information]
+Stephen Jr. is a major contributor to the Royal Islands' academic world. His father, Stephen Sr., served as both president of the Royal Academy and chairman of the Royal Cube Research Association. Stephen Jr. himself would become one of the pioneers of Cube research. Within the Council, he is considered a highly active thought leader, possessing remarkable theoretical intuition and a seemingly endless well of bold ideas. Unlike many of the other Council members, he chose the alias of "Dark Doctor" on his own.
+......
+Following the Richard Incident, Stephen Jr. joined the negotiation team, representing the Royal Parliament in talks with KAN-SEN representatives now affiliated with the Royal Navy, including Queen Elizabeth and King George V. He ultimately secured a settlement for the Royal Navy that was more lenient than the Oceanic Federation's established principles. Upon learning of Anzeel's imprisonment, he even devised a series of rescue plans that would employ more "forceful" measures; thankfully, Anzeel was safely rescued before such plans became necessary.
+......
+While the various factions cooperated to advance the War Protocols project, he liaised with Aoste's team and jointly developed War Protocol Enlightenment.
+......
+As the war against X intensified, he proposed the concept known as "Reordination" and launched the Dimensional Ordering Engine project as an attempt to resolve the root cause of the X threat.
+......
+Following the Spectral Moon Incident, he collaborated with Ludwig to develop a series of META research projects, including the ■■■■■■ Zero project. He became an advocate of the practical application of controllable META technology.
+......
+As the situation deteriorated around the world, he collaborated with the "Professor" and the "Mysterious One" to advance the Mirror ■■■■ plan, ultimately giving rise to the "Mirror Sea" technology that would become foundational to the Magister Plan's reboot.
+......
+During the execution of the Final Magistration, Stephen Jr. initially intended to retreat to Europa along with his fleet. However, upon confirming that his fleet was no longer in any condition to return, he changed plans and entered the SUIHUO doomsday bunker. ■■■■■■"And there he would lie eternally."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50004] = {
+		group_ID = 4,
+		name = "Council Standing Committee Member No. 13",
+		subTitle = "",
+		pic = "",
+		id = 50004,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Sophia
+[Registered Alias]
+"Silver Fox"
+[Registered Signature]
+I've erased the information I entered. It'll be more fun to guess what was originally there.
+[Biographical Information]
+Sophia, from the Northern Parliament, was one of the youngest geniuses of the previous Council era. Even during the height of the Iron Curtain, she forged deep friendships with Aoste, Anzeel, and others based on their shared research ideals. Intelligent, cunning, and quick-witted, she excels at finding breakthroughs for even the most complex situations along with their unknown variables, making her the go-to for any issues that arise at the bleeding edge.
+......
+During her time at the Northern Parliament Academy of Sciences, Sophia spearheaded Project Dawn. This project sought to analyze the mechanisms of spatial intrusion by reverse-engineering X's unknown arrival paths, and based on that, develop early warning systems and countermeasures. In carrying out this project, she promoted multiple phased experiments and polar-region construction projects, then collaborated with Mikhail to advance the R&D of Cube-based weapons. As a result, Project Dawn evolved from a mere research initiative into a foundational systems-development project combining the critical fields of reconnaissance, experimentation, and defense.
+......
+After the Richard Incident, Sophia wielded her influence to significantly shape the conclusions of the Revolutionary Front's KAN-SEN Threat Assessment■■■■■■■■She was also among the first to join TORCH after its founding.
+......
+As the war against X intensified, Project Dawn's importance continued to grow, and its results became increasingly evident. Through this plan, the Council gradually gained the ability to predict X's force concentration and attack patterns. Simultaneously, this progress was utilized to advance the Microlayer Transference Project, which would formally be applied in the development of the Transboundary Device.
+......
+As Project Dawn was proceeding smoothly, Sophia, along with the Council's 5th Task Force under her, suddenly vanished without a trace during a crucial experiment to verify a certain outcome.
+......
+After Sophia's disappearance, her seat and authority were never passed down, and the Council's Standing Committee was instead expanded to 23 seats on an interim basis.
+......
+At the time of the execution of the Final Magistration, the whereabouts of Sophia and the 5th Task Force remained unknown. The Council, however, never stopped searching for them. ■■■■■■■■ "The Gate of Dawn will become the brightest beacon, guiding the Silver Fox's return home." ■■■■■■■■"She shall know that there is no escaping fate."■■■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50005] = {
+		group_ID = 5,
+		name = "Council Standing Committee Member No. 19",
+		subTitle = "",
+		pic = "",
+		id = 50005,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Li Hua
+[Registered Alias]
+"Our Friend"
+[Registered Signature]
+Fate never ceases; thus must we continually strive to better ourselves.
+[Biographical Information]
+Li Hua, a scientist from the Dragon Empery, is a physicist, mathematician, technology director, and one of the key architects of the Council's orbital weaponry and space engineering systems. He was never one to flaunt his extraordinary talent, instead maintaining a calm, restrained demeanor that combined an engineering researcher's rigor with a traditional Empery scholar's dignity.
+......
+From the beginning of his scientific career, Li Hua focused his research primarily on orbital platforms and spacecraft in low-Earth orbit. As E-Cube and Wisdom Cube technology matured and their unique properties in higher-dimensional space were gradually uncovered, he would go on to form lasting academic relationships with both Aoste's and Anzeel's teams.
+.....
+Following the Richard Incident, he organized several high-level academic conferences to support Dr. Anzeel and became a key figure in passing the Empery's KAN-SEN Protection Act.
+......
+While the various factions cooperated to advance the War Protocols project, he liaised with Aoste's team and jointly developed War Protocol Moon.
+......
+During the five golden years following the Mass Syncope Incident, he was actively involved in the fields of orbital and space engineering. He found success in the Tianqiong Plan, which aimed to construct a large base in low-Earth orbit combining operational, observational, and space exploration functions; the Hengtian Plan, which established orbital fire control and inter-theater strike capabilities, thus elevating orbital weapons to core strategic importance; and the Yunti Project, which was aimed at building a wartime orbital logistics network. At the same time, he used the Wangshu Project as a springboard to push forward with initial lunar development research.
+......
+As the war against X intensified, the various factions came together to launch the Moonguard Plan. The plan involved constructing bases across the lunar surface and deploying strategic weaponry to gradually transform the moon into a planetary defense stronghold. Li Hua was deeply involved in this effort, leading the Empery's scientific research team.
+......
+After the Moonguard Plan came to an end following the Spectral Moon Incident, Li Hua joined ■■■■■■■■■■■■■■■■■■■■■■■■
+......
+As the situation deteriorated around the world, he joined the Librarium Project and later participated in Project Flint, a concerted effort led by the Dragon Empery. A doomsday bunker, SUIHUO, was constructed deep in the Himalayas, aimed at preserving as much of humanity's technological systems as possible in the hope that it could become the "flint" that reignites human civilization.
+......
+At the time of the execution of the Final Magistration, Li Hua remained inside the SUIHUO doomsday bunker. ■■■■■■"And there he would lie eternally."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50006] = {
+		group_ID = 6,
+		name = "Council Standing Committee Member No. 21",
+		subTitle = "",
+		pic = "",
+		id = 50006,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Mikhail
+[Registered Alias]
+"The Winter General"
+[Registered Signature]
+Before the front lines march upon you, you must march upon the front lines.
+[Biographical Information]
+Mikhail, hailing from the Northern Parliament, was already a distinguished Revolutionary Front fleet admiral even before the establishment of the Council. Though taciturn by nature and not particularly ostentatious, he was the embodiment of tenacity and iron will, a central figure who consistently fought on even the most perilous fronts. In private settings, Stephen Jr. would refer to five figures – "The Winter General", "The Mysterious One", "The Trailblazer", "Golden Hawk", and "The Swordbearer" – as the Four Heavenly Kings of the Council's vanguard.
+......
+Initially, Mikhail participated in the Snowhare Plan as a representative of the Revolutionary Front, studying samples of the Tunguska meteorite. For a long time thereafter, he would continue to focus on the combination of E-Cubes and meteorite samples, along with their practical applications. Such efforts drove numerous R&D projects, notably those involving Cube-powered heavy combat machinery. This allowed the Revolutionary Front to gradually develop their own line of Cube-powered weapons distinct from Antiochus.
+......
+While the various factions cooperated to advance the War Protocols project, he liaised with Aoste's team and jointly developed War Protocol Scythe.
+......
+During the time when Sophia led Project Dawn, Mikhail participated as a collaborator, taking part in numerous weapons tests and facility deployments. After Sophia and the 5th Task Force disappeared during an experimental accident, he took over what remained of Project Dawn and, to address the ongoing situation at the time, transformed it into a polar region-specific project with greater emphasis on defense and strategic priorities. He then participated in the Worldgate Project. When said project was shut down, he further advanced the fortifications of the polar infrastructure, transforming its core facilities into a sprawling group of war fortresses that would later become the Gate of Dawn bunker.
+......
+Regarding the vote on commencing Operation Ragnarok: Voted in OPPOSITION
+......
+At the time of the execution of the Final Magistration, Mikhail was in charge of defending the Gate of Dawn bunker. As a critical destination for the evacuation of "Laplace's Demon", the Gate of Dawn was forced to operate continuously at maximum output, and consequently became the target of X's most ferocious attacks. The bunker could not be allowed to fall until the evacuation index had reached its minimum. After that, each additional minute the defenders held out would provide greater security for the initial deployment of the Experimental Field Project. Therefore, Mikhail concentrated his forces, along with all of the Northern Parliament's KAN-SEN, at the bunker for what would be a long, harrowing siege. ■■■■■■"Fight. Fight until the last light has faded."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50101] = {
+		group_ID = 1,
+		name = "Council Standing Committee Member No. 14",
+		subTitle = "",
+		pic = "",
+		id = 50101,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Ludwig
+[Registered Alias]
+"The Virtuoso"
+[Registered Signature]
+Talent shines brightest when it is restrained. Only within the law can we find true freedom.
+[Biographical Information]
+Ludwig was born into Iron Blood nobility and was a seasoned politician and master strategist. His codename, "The Virtuoso", was no mere romantic embellishment – it stemmed from his ability to manage complex interests and vast strategic resources, much like how one would conduct an orchestra. He was renowned for his ability to rearrange even the most uncontrollable technologies and projects into a stable, orderly framework.
+......
+Following the Richard Incident, Ludwig demonstrated his exceptional political maneuvering, preventing Iron Blood KAN-SEN from being disarmed via temporary concessions. Even as a wave of rejection against Wisdom Cubes and their derivative technologies swept across the world, he pushed forward a series of KAN-SEN rigging R&D projects.
+......
+While the various factions cooperated to advance the War Protocols project, he liaised with Aoste's team and jointly developed War Protocol Fortress.
+......
+As the war against X reached a stalemate, longstanding conflicts among the various factions within the command structure became increasingly apparent. Ludwig promoted the Vereinheitlichung Initiative, an attempt to unify combat operations across multiple theaters, branches of service, and factions into a single strategic concerto. The success of this initiative stabilized the coalition operations that had been looking increasingly wobbly at the time, further cementing the Council's authority.
+......
+Ludwig showed consistent interest in the military applications of META-augmented forces and promoted a series of METAmorphosis research projects, including the "Silent Symphony" plan. He was a strong advocate for the practical application of controllable META-enhanced technology.
+......
+After Project Dawn was cancelled and the Amahara Project proved unsuccessful, Ludwig led the Worldgate Project, building on the research results of the prior two projects. Working closely with "The Magister" Aoste, "The Professor" Albert, "The Sage" Nicholas, and the "Dark Doctor" Stephen Jr., he attempted to create a stable teleportation gate to a different spacetime. Though this project ultimately failed to overcome a significant bottleneck, the research data it produced profoundly influenced how the Council would approach its final plan.
+......
+Regarding the vote on commencing Operation Ragnarok: Voted in FAVOR
+......
+Following the defeat of Operation Ragnarok, Ludwig relaunched Operation Elegie. During the execution of the Final Magistration, Ludwig led his forces, along with all of Iron Blood's KAN-SEN, in a devastating assault that eliminated more than 95% of X's forces in the Bering Sea and the surrounding waters and airspace in a short period of time. This greatly eased the pressure on the Gate of Dawn, leaving an indelible mark on the final evacuation operation. ■■■■■■"And so, he fell into the ocean's eternal embrace."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50102] = {
+		group_ID = 2,
+		name = "Council Standing Committee Member No. 12",
+		subTitle = "",
+		pic = "",
+		id = 50102,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Eutopia Savoy
+[Registered Alias]
+"The Swordbearer"
+[Registered Signature]
+Bear the sword not to flaunt one's power, but to protect those who cannot protect themselves.
+[Biographical Information]
+Eutopia Savoy was born in the Republic of Sardegna, a land where piety and freedom coexist in harmony. After joining the military, she rose through the ranks of the Oceanic Federation, eventually becoming a member of the Council. "Savoy" is a noble surname, and among the registered members of the Standing Committee, she is the only one to retain such an illustrious name. She was neither the brightest scientific mind nor the most accomplished military strategist, yet she was someone who could always rise to meet the moment. Like a knight left behind by the inexorable march of time, she fought stubbornly and unwaveringly to uphold the beliefs dear to her heart, until the very end.
+......
+Following the Richard Incident, she participated in the ensuing investigation as a member of the Investigation Committee, submitting a report favorable to John Archer and Anzeel's team. Even as the turmoil surrounding the KAN-SEN question continued to escalate, she worked tirelessly to influence the policies of various countries within the Federation regarding the decommissioning of KAN-SEN. She played a crucial role in rescuing Anzeel from prison and was also one of the founding members of TORCH.
+......
+While Aoste was developing the next generation of Antiochus personalities, she collaborated on several projects, including Project H, Project M, and Project E. In the subsequent Arbiter Project, she played a key role in implementing and testing a series of Arbiters, including The Hierophant, The Magician, and The Empress.
+......
+Eutopia was among the first to systematically study the unique form of energy known as "conceptualization". Her "Sanctuary" project provided a crucial foundation for the R&D of Antiochus's specialized weapons.
+......
+As the situation deteriorated around the world, Eutopia narrowed the scope of her research projects, concentrating on fleet command and leading direct attacks against X. She participated in a series of special military operations, including ■■■■■■■■■■■■■■■■.
+......
+After the decision was made to restart the Magister Plan, she joined Project ARK, the doomsday bunker plan, seeking a way for humanity to survive deep within the planet.
+......
+Following the defeat of Operation Ragnarok, Eutopia led her remaining forces to the ARK doomsday bunker, where she would remain until the execution of the Final Magistration. ■■■■■■"And there she would lie eternally."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50103] = {
+		group_ID = 3,
+		name = "Council Standing Committee Member No. 16",
+		subTitle = "",
+		pic = "",
+		id = 50103,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Ryouko Amahara
+[Registered Alias]
+"Madame Sakura"
+[Registered Signature]
+Cherry blossoms that fall, cherry blossoms that remain – all are cherry blossoms that must fall.
+[Biographical Information]
+Ryouko Amahara was initially only the acting president of the Amahara Foundation, a powerful family-run financial conglomerate. However, through her capability and foresight, she became one of the individuals who effectively controlled the economy and politics of the Sakura Empire. In her later years, her research shifted into the realms of the mind and consciousness, seeking a path for humanity's survival beyond the limitations of flesh. She was one of the few people who truly grasped the intersection of capital, power, technology, and faith.
+......
+Ryouko Amahara was a crucial behind-the-scenes patron who backed many of the independent research efforts led by Anzeel's and Aoste's teams. Following the Richard Incident, she protected the Sakura Empire's KAN-SEN as much as possible using the methods she had available to her, while also participating in the operation to free Anzeel. She was one of the founding members of TORCH.
+......
+As the situation changed, Ryouko Amahara gradually shifted her research focus to the mind, consciousness, and meteorite samples. She attempted to open an entirely new line of research outside the confines of the material world, accumulating a wealth of findings through projects such as "Ukiyo" and "Suigetsu Kyouka".
+......
+Following the Spectral Moon Incident, she formally initiated the Sky Realm of Amahara Plan. Originally intended to create a mental space capable of safely housing all of human consciousness, the project eventually expanded into an effort to build a spiritual paradise, a pure land for humans to exist above the material world so that even if all flesh were lost, humanity would continue to exist as spiritual beings. To ensure that the Sky Realm of Amahara would be completely isolated from the chain of destruction on the surface world, she worked together with other permanent committee members to form ■■■■■■■■■■■■, a special space unit. She transferred War Protocol Inverted Tide under her command to the flagship Amahara and integrated its mainframe with the Sky Realm of Amahara, thus transforming it into the Sky Realm Administrative Terminal – Inverted Tide.
+......
+During the execution of the Final Magistration, Ryouko Amahara activated the Sky Realm of Amahara aboard the orbiting "Amahara". Carrying those who had chosen to seek paradise's protection, she left the planet's orbit. ■■■■■■"At long last, she chose to become one with the sun."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50104] = {
+		group_ID = 4,
+		name = "Council Standing Committee Member No. 4",
+		subTitle = "",
+		pic = "",
+		id = 50104,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Colette
+[Registered Alias]
+"The Traveler"
+[Registered Signature]
+My destination is the vast sea of stars.
+[Biographical Information]
+Colette initially joined the OXS Trade Alliance as an engineer. She quickly rose through the ranks, becoming OXS's Chief Engineer and Director of Technology. For many years, she dedicated herself to designing and building aircraft and developing high-performance engines for the aerospace industry. She became a key engineer in the Council's aerospace and advanced engine development efforts and was one of the most action-oriented members of the Standing Committee. Throughout the year, she would travel between various research facilities, but her gaze was always fixed on the distant stars beyond. And so, the title of "The Traveler" was bestowed upon her.
+......
+Even before becoming Chief Engineer, she was deeply involved in numerous studies on the weaponization of E-Cubes, and through these projects, she became acquainted with Anzeel and Aoste. Following the Richard Incident, she participated in the rescue operations to free Anzeel. She was also one of the founding members of TORCH.
+......
+As the Council's authority continued to expand, she spearheaded Project Skytrekker, integrating multiple flight platforms, propulsion systems, and high-altitude combat technologies into a unified framework and laying the foundation for the Council's standard hovering battleships. Subsequently, she collaborated with Aoste's team to develop the M-type E-Cube, which combined military-grade weaponry with advanced propulsion systems. This provided critical technical support for further advances in aerospace platforms and highly mobile combat units.
+......
+As the situation continued to deteriorate around the world, she joined Project EVA led by "The Sage" Nicholas, attempting to construct a safe, self-sufficient bunker capable of stable long-term operation. Ultimately, EVA would become one of three doomsday bunkers left to the Council when the war effort collapsed.
+......
+During the execution of the Final Magistration, Colette remained inside doomsday bunker EVA. ■■■■■■"And there she would lie eternally."■■■■■■]]
+	}
+	pg.base.world_collection_file_template[50105] = {
+		group_ID = 5,
+		name = "Council Standing Committee Member No. 7",
+		subTitle = "",
+		pic = "",
+		id = 50105,
+		is_classified = 0,
+		content = [[
+[Registered Name]
+Princess Maria
+[Registered Alias]
+"The Princess"
+[Registered Signature]
+The beautiful Iberian Federation always welcomes her friends.
+[Biographical Information]
+Princess Maria was a member of the Iberian royal family. When the threat of X first surfaced, she was one of the few who began to seriously consider the preservation of civilization and the survival of life after the apocalypse. In this respect, she unexpectedly resonated with the concept of the Magister Plan proposed by Aoste during the early days. Thereafter, she continued to place this plan at the core of her actions. Even after becoming a permanent member of the committee and having full access to all available options, she remained steadfast from beginning to end in placing "the people" above all else.
+......
+After the Mass Syncope Incident, she collaborated with Stephen Jr. and Ryouko Amahara to advance the White Tower Project, a plan that sought to investigate the cause of mass syncope while also providing counseling and treatment for the psychological harm it had caused.
+......
+During the war against X, she launched Project Seed, an attempt to preserve the basic resources required to restore ecosystems and rebuild civilization in the future. This project included multiple preliminary studies on species samples, rare crops, and a biological gene bank. Under Maria's influence, the Council would continue to keep multiple proposals for the future preservation of life and civilization on its agenda, even when the tide of the all-out war was most strongly in its favor.
+......
+Regarding the vote on Project Undercurrent: Voted in FAVOR
+......
+As the situation deteriorated around the world, she worked alongside Ludwig, Aoste, and others to advance the Librarium Project, an initiative designed to preserve the achievements of human civilization, ensuring that should humanity ever meet its demise, its legacies would not be lost along with the world itself. Later, she also participated in Project ARK, integrating it with Project Seed in a unified effort to preserve biological material by establishing a genetic repository in a deep underground bunker. Ultimately, Ark would become one of the three remaining doomsday bunkers held by the Council as the war effort collapsed.
+......
+Regarding the vote on restarting the Magister Plan: Voted in OPPOSITION
+......
+During the execution of the Final Magistration, Maria did not have time to return to the ARK doomsday bunker. Instead, she led her fleet back to Iberia and fought alongside those who had chosen not to take refuge in a doomsday bunker. ■■■■■■"And so, she fell asleep beneath the earth, along with her people."■■■■■■]]
 	}
 end)()

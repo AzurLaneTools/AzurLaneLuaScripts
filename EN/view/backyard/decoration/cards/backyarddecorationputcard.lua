@@ -6,7 +6,8 @@ slot1 = {
 	"word_floorpaper",
 	"word_wall",
 	"word_collection",
-	"word_shipskin"
+	"word_shipskin",
+	"word_medal"
 }
 
 slot2 = function(slot0)

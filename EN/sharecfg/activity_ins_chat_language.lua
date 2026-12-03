@@ -12427,6 +12427,85 @@ pg.activity_ins_chat_language.all = {
 	12836,
 	12837,
 	12838,
+	12908,
+	12909,
+	12910,
+	12911,
+	12912,
+	12913,
+	12914,
+	12915,
+	12916,
+	12917,
+	12918,
+	12919,
+	12920,
+	12921,
+	12922,
+	12923,
+	12924,
+	12925,
+	12926,
+	12927,
+	12928,
+	12929,
+	12930,
+	12931,
+	12932,
+	12933,
+	12934,
+	12935,
+	12936,
+	12937,
+	12938,
+	12939,
+	12940,
+	12941,
+	12942,
+	12943,
+	12944,
+	12945,
+	12946,
+	12947,
+	12948,
+	12949,
+	12950,
+	12951,
+	12952,
+	12953,
+	12954,
+	12955,
+	12956,
+	12957,
+	12958,
+	12959,
+	12960,
+	12961,
+	12962,
+	12963,
+	12964,
+	12965,
+	12966,
+	12967,
+	12968,
+	12969,
+	12970,
+	12971,
+	12972,
+	12973,
+	12974,
+	12975,
+	12976,
+	12977,
+	12978,
+	12979,
+	12980,
+	12981,
+	12982,
+	12983,
+	12984,
+	12985,
+	12986,
 	12430,
 	12431,
 	12432,
@@ -122090,6 +122169,690 @@ end)()
 		id = 12838,
 		flag = 4
 	}
+	pg.base.activity_ins_chat_language[12908] = {
+		param = "Commander, may I have a moment of your time? There is something I'd like to consult with you about.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12908,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12909] = {
+		param = "Do I perhaps come across a little cold and uncaring in our interactions?",
+		ship_group = 90701,
+		type = 1,
+		id = 12909,
+		flag = 0,
+		option = {
+			{
+				1,
+				"Well, uh…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12910] = {
+		param = "Well, uh... I mean, you don't mince words a lot of the time. Not in a bad way, of course.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12910,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12911] = {
+		param = "Is that so? It seems my concerns were not unfounded, then.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12911,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12912] = {
+		param = "As one tasked with judging sin, I have grown used to treating wrongdoers in a cold way.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12912,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12913] = {
+		param = "But you're a moral and decent person. Definitely not someone I should treat as a wrongdoer.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12913,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12914] = {
+		param = "It was unfair of me to project my usual manner of speech when dealing with you.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12914,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12915] = {
+		param = "In retrospect...",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12915,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12916] = {
+		param = "Now that I think about it, I don't usually use many reassuring \"extra\" words.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12916,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12917] = {
+		param = "Maybe that contributes to that feeling of coldness.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12917,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12918] = {
+		param = "How do you think I could improve on this? I would value your input.",
+		ship_group = 90701,
+		type = 1,
+		id = 12918,
+		flag = 1,
+		option = {
+			{
+				2,
+				"How about…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12919] = {
+		param = "How about using a softer tone when you speak? Maybe add some kind of filler words?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12919,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12920] = {
+		param = "Maybe \"sup\" or \"yo\", or throw in some emotes to help yourself stand out?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12920,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12921] = {
+		param = "Filler words, you say...?",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12921,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12922] = {
+		param = "All right. If it'll make me come across as more amenable, I will try it.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12922,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12923] = {
+		param = "Okay. Let's begin.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12923,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12924] = {
+		param = "Let me formulate my sentences for a moment.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12924,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12925] = {
+		param = "48",
+		ship_group = 90701,
+		option = "",
+		type = 4,
+		id = 12925,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12926] = {
+		param = "Sup, Commander~ Good work out there today!",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12926,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12927] = {
+		param = "You ought to take a little break~ Go ahead and do that right now, yo~",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12927,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12928] = {
+		param = "(╬ Ò﹏Ó) If you don't listen to me and take a break, I'll have to smite you, yo~",
+		ship_group = 90701,
+		type = 1,
+		id = 12928,
+		flag = 2,
+		option = {
+			{
+				3,
+				"Uh…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12929] = {
+		param = "Uh... That does feel a little weird.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12929,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12930] = {
+		param = "Weird, you say? I suppose I can't simply copy a style that isn't mine.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12930,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12931] = {
+		param = "Switching up speech patterns may be more difficult than I anticipated.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12931,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12932] = {
+		param = "But I'm not about to give up just yet.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12932,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12933] = {
+		param = "I will keep sending more messages until I come across the solution.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12933,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12934] = {
+		param = "If we keep interacting more, I will definitely be able to find a proper way to talk.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12934,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12935] = {
+		param = "It might not amount to much more than idle chatter, so I ask for your understanding. I would be grateful to have your support through this.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12935,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12936] = {
+		param = "Once again, thank you, Commander.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12936,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12937] = {
+		param = "Commander, let's go on a date.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12937,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12938] = {
+		param = "Please reply as soon as you read this message.",
+		ship_group = 90701,
+		type = 1,
+		id = 12938,
+		flag = 0,
+		option = {
+			{
+				1,
+				"That's a little sudden."
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12939] = {
+		param = "That's a little sudden.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12939,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12940] = {
+		param = "I would like to deepen our bond.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12940,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12941] = {
+		param = "That's also the reason I wanted to come across as more approachable through my messages too.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12941,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12942] = {
+		param = "But I realized that texting is limited for this purpose.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12942,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12943] = {
+		param = "So I'd like to see you as soon as possible.",
+		ship_group = 90701,
+		type = 1,
+		id = 12943,
+		flag = 1,
+		option = {
+			{
+				2,
+				"Anywhere in particular you wanna go?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12944] = {
+		param = "Anywhere in particular you wanna go?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12944,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12945] = {
+		param = "Yes. Some kind of haunted house, if that's okay?",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12945,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12946] = {
+		param = "I would like to show you a more stereotypically girly side of myself.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12946,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12947] = {
+		param = "I could act nervous, flustered... Maybe even cute as I lean on you for support.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12947,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12948] = {
+		param = "The idea seemed a little difficult to me, so I found reading materials as reference.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12948,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12949] = {
+		param = "And according to what I read, an environment filled with tension and excitement, like a haunted house, is likely to trigger something called the \"suspension bridge effect.\"",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12949,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12950] = {
+		param = "Or \"misattribution of arousal,\" which makes it easier to develop a sense of reliance between people, it seems.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12950,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12951] = {
+		param = "There is also this \"wall slam\" phenomenon I read about.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12951,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12952] = {
+		param = "If you back me up against a wall, slam your hand beside my head, and stare into my eyes, it's bound to raise my heart rate. Perhaps even make me blush.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12952,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12953] = {
+		param = "So if you pin me up against a wall in a haunted house...",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12953,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12954] = {
+		param = "You might very well see a whole new me. Maybe you would even find me cute as well.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12954,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12955] = {
+		param = "103",
+		ship_group = 90701,
+		type = 4,
+		id = 12955,
+		flag = 2,
+		option = {
+			{
+				3,
+				"Hold on."
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12956] = {
+		param = "Hold on. What in the world did you read?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12956,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12957] = {
+		param = "Shoujo manga. I've acquired a fair amount of them.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12957,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12958] = {
+		param = "I've bookmarked the pages that seemed promising, so I'd like to recreate them together with you today.",
+		ship_group = 90701,
+		type = 1,
+		id = 12958,
+		flag = 3,
+		option = {
+			{
+				4,
+				"Could we go for dinner first?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12959] = {
+		param = "How about we leave that aside for a moment... Could we go for dinner first?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12959,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12960] = {
+		param = "Yes, I wouldn't mind dinner.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12960,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12961] = {
+		param = "What's more, I think there's a famous romantic ritual that involves feeding each other dessert.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12961,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12962] = {
+		param = "I'll be waiting for your call later today, Commander.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12962,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12963] = {
+		param = "Commander, there is something I need to report.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12963,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12964] = {
+		param = "After all the time we've spent together, I realize something incredibly bad.",
+		ship_group = 90701,
+		type = 1,
+		id = 12964,
+		flag = 0,
+		option = {
+			{
+				1,
+				"What's up?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12965] = {
+		param = "What's up?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12965,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12966] = {
+		param = "My heart is supposed to be an instrument to discern the sins of others at all times, yet a sin has started to take root within it.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12966,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12967] = {
+		param = "Every single day I find myself wanting to spend more time together with you.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12967,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12968] = {
+		param = "Even as I watch you working late into the night.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12968,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12969] = {
+		param = "All I can think about is wanting you by my side. Just being together.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12969,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12970] = {
+		param = "It's gotten to the point I wish I could have all of your time to myself.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12970,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12971] = {
+		param = "This is none other than the sin of greed. I would know better than anyone.",
+		ship_group = 90701,
+		type = 1,
+		id = 12971,
+		flag = 1,
+		option = {
+			{
+				2,
+				"But…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12972] = {
+		param = "But wanting to be with someone you care about can't be a sin, don't you think?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12972,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12973] = {
+		param = "...How could you just accept my sin so nonchalantly, Commander?",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12973,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12974] = {
+		param = "It seems my sin didn't stop with me. It has stained you as well.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12974,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12975] = {
+		param = "And now that you're trying to run cover for me...",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12975,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12976] = {
+		param = "From this moment on, you are my accomplice.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12976,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12977] = {
+		param = "To prevent this sin from spreading throughout the port, we must seclude ourselves in voluntary isolation.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12977,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12978] = {
+		param = "As such, I have reserved a private theater and enough dessert for the two of us.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12978,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12979] = {
+		param = "My accomplice, come meet me by the entrance right away.",
+		ship_group = 90701,
+		type = 1,
+		id = 12979,
+		flag = 2,
+		option = {
+			{
+				3,
+				"Have you been…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12980] = {
+		param = "Wait a minute... Have you been planning this from the start?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12980,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12981] = {
+		param = "Whatever do you mean by that? Not at all.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12981,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12982] = {
+		param = "I am simply trying to contain this greed that seems to grow more unruly by the day.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12982,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12983] = {
+		param = "Reading too much into things is no good, my accomplice.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12983,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12984] = {
+		param = "Now, you better come downstairs quick.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12984,
+		flag = 3
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[12985] = {
+		param = "Or else, I'll just keep waiting for you down here.",
+		ship_group = 90701,
+		option = "",
+		type = 1,
+		id = 12985,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12986] = {
+		param = "66",
+		ship_group = 90701,
+		option = "",
+		type = 4,
+		id = 12986,
+		flag = 3
+	}
 	pg.base.activity_ins_chat_language[12430] = {
 		param = "Commander, have you ever looked at the sea at night?",
 		ship_group = 89902,
@@ -122757,8 +123520,6 @@ end)()
 		id = 12506,
 		flag = 3
 	}
-end)()
-(function ()
 	pg.base.activity_ins_chat_language[12507] = {
 		param = "Just like you hold on to the promise of tomorrow, you keep a place for me in your heart.",
 		ship_group = 89902,
@@ -122937,6 +123698,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_chat_language[12528] = {
 		param = "Okay, so first, we need to think of a way to get it off.",
 		ship_group = 0,
@@ -123629,8 +124392,6 @@ end)()
 		id = 12606,
 		flag = 1
 	}
-end)()
-(function ()
 	pg.base.activity_ins_chat_language[12607] = {
 		param = "As the founder of this committee, allow me to set an example.",
 		ship_group = 70213,
@@ -123819,6 +124580,8 @@ end)()
 		id = 12627,
 		flag = 0
 	}
+end)()
+(function ()
 	pg.base.activity_ins_chat_language[12628] = {
 		param = "Reviewed! Approved for implementation!",
 		ship_group = 70213,
@@ -124516,8 +125279,6 @@ end)()
 		id = 12706,
 		flag = 1
 	}
-end)()
-(function ()
 	pg.base.activity_ins_chat_language[12707] = {
 		param = "...",
 		ship_group = 70511,
@@ -124691,6 +125452,8 @@ end)()
 		id = 12727,
 		flag = 2
 	}
+end)()
+(function ()
 	pg.base.activity_ins_chat_language[12728] = {
 		param = "...No, I should not rejoice yet.",
 		ship_group = 70511,
@@ -125348,8 +126111,6 @@ end)()
 		id = 12886,
 		flag = 2
 	}
-end)()
-(function ()
 	pg.base.activity_ins_chat_language[12887] = {
 		param = "No toys of that sort, either.",
 		ship_group = 70213,

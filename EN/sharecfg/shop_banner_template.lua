@@ -56,6 +56,7 @@ pg.base.shop_banner_template = {}
 (function ()
 	pg.base.shop_banner_template[10] = {
 		name = "banner_big",
+		time = "stop",
 		type = 2,
 		time_lable = 1,
 		pic_overlay = "",
@@ -63,32 +64,6 @@ pg.base.shop_banner_template = {}
 		id = 10,
 		relation_param = "",
 		order = 10,
-		time = {
-			{
-				{
-					2026,
-					11,
-					24
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					9
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		param = {
 			"scene skinshop",
 			{}

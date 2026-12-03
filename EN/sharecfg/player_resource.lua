@@ -581,14 +581,18 @@ pg.player_resource.all = {
 	768,
 	777,
 	778,
-	783,
-	784,
-	785,
-	786,
 	779,
 	780,
 	781,
 	782,
+	783,
+	784,
+	785,
+	786,
+	787,
+	788,
+	789,
+	790,
 	760,
 	761,
 	762,
@@ -1451,6 +1455,15 @@ pg.player_resource.get_id_list_by_name = {
 	limit_skinticket132 = {
 		785
 	},
+	limit_skinticket133 = {
+		787
+	},
+	limit_skinticket134 = {
+		788
+	},
+	limit_skinticket135 = {
+		789
+	},
 	limit_skinticket14 = {
 		473
 	},
@@ -2071,6 +2084,9 @@ pg.player_resource.get_id_list_by_name = {
 	},
 	skinTicket13 = {
 		184
+	},
+	skinTicket130 = {
+		790
 	},
 	skinTicket14 = {
 		185
@@ -5790,6 +5806,26 @@ end)()
 		name = "battery_nico",
 		itemid = 68756
 	}
+	pg.base.player_resource[779] = {
+		id = 779,
+		name = "limit_skinticket127",
+		itemid = 68391
+	}
+	pg.base.player_resource[780] = {
+		id = 780,
+		name = "limit_skinticket128",
+		itemid = 68392
+	}
+	pg.base.player_resource[781] = {
+		id = 781,
+		name = "limit_skinticket129",
+		itemid = 68393
+	}
+	pg.base.player_resource[782] = {
+		id = 782,
+		name = "skinTicket128",
+		itemid = 67004
+	}
 	pg.base.player_resource[783] = {
 		id = 783,
 		name = "limit_skinticket130",
@@ -5810,25 +5846,25 @@ end)()
 		name = "skinTicket129",
 		itemid = 67005
 	}
-	pg.base.player_resource[779] = {
-		id = 779,
-		name = "limit_skinticket127",
-		itemid = 68391
+	pg.base.player_resource[787] = {
+		id = 787,
+		name = "limit_skinticket133",
+		itemid = 68409
 	}
-	pg.base.player_resource[780] = {
-		id = 780,
-		name = "limit_skinticket128",
-		itemid = 68392
+	pg.base.player_resource[788] = {
+		id = 788,
+		name = "limit_skinticket134",
+		itemid = 68410
 	}
-	pg.base.player_resource[781] = {
-		id = 781,
-		name = "limit_skinticket129",
-		itemid = 68393
+	pg.base.player_resource[789] = {
+		id = 789,
+		name = "limit_skinticket135",
+		itemid = 68411
 	}
-	pg.base.player_resource[782] = {
-		id = 782,
-		name = "skinTicket128",
-		itemid = 67004
+	pg.base.player_resource[790] = {
+		id = 790,
+		name = "skinTicket130",
+		itemid = 67006
 	}
 	pg.base.player_resource[760] = {
 		id = 760,
@@ -5880,6 +5916,8 @@ end)()
 		name = "skinTicketkr1",
 		itemid = 99954
 	}
+end)()
+(function ()
 	pg.base.player_resource[957] = {
 		id = 957,
 		name = "kr_union14_pt",
@@ -5900,8 +5938,6 @@ end)()
 		name = "contribution_worldboss926",
 		itemid = 59141
 	}
-end)()
-(function ()
 	pg.base.player_resource[2003] = {
 		id = 2003,
 		name = "worldboss926_ticket",
@@ -6382,6 +6418,8 @@ end)()
 		name = "skin_rerun_pt",
 		itemid = 59099
 	}
+end)()
+(function ()
 	pg.base.player_resource[40275] = {
 		id = 40275,
 		name = "Twouxiang_pt",
@@ -6402,8 +6440,6 @@ end)()
 		name = "skinTicket40461",
 		itemid = 59245
 	}
-end)()
-(function ()
 	pg.base.player_resource[45037] = {
 		id = 45037,
 		name = "jiujiu_twfk",

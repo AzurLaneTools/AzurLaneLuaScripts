@@ -480,6 +480,7 @@ pg.ship_skin_words_extra.all = {
 	405010,
 	408040,
 	101480,
+	202040,
 	103120,
 	11800010,
 	11800020,
@@ -33560,6 +33561,74 @@ end)()
 			{
 				1100,
 				"Lately, just being with you makes ideas flash in my mind like lightning strikes... And so, I think we need to spend even more time together!"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[202040] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 202040,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"Welcome home, Master. Yes, I'm doing quite well today! Ah... It brings me such joy to know that you care! I'm ready to serve you with all my energy today! Please, ask for anything!"
+			}
+		},
+		home = {
+			{
+				1100,
+				"I noticed that you smiled as soon as you saw me. Did something good happen to you today? Huh? I-it was my coming to greet you? Ahh...! *blush*"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Ah... M-Master, could you keep doing that for a little longer?"
+			}
+		},
+		detail = {
+			{
+				1100,
+				"I have faith that you would never abandon me... That's why I will always give you my eternal love and wholehearted service!"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"If you're tired, please lean on me. I'm willing to hold you any time!|Dinner, a bath, a massage, and then... No matter the aspect, I must serve you to your satisfaction.|My reason for being is to serve you wholeheartedly, Master. So please... Leave everything to me!"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"You've praised me again... Thank you! I will endeavour even more, Master!"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"M-Master, it is my honour to have your favour... Let me make you a cup of tea, and then, we'll have all the time we want..."
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Master, could you tell me that you love me again? Ah, I could never tire of hearing those words... I love you, Master, more than any words could say. I will always, always... be your most loyal maid!"
 			}
 		}
 	}

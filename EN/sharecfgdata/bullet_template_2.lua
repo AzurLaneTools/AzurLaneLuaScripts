@@ -14364,6 +14364,60 @@ _G.pg.base.bullet_template_2[183955] = {
 }
 
 
+_G.pg.base.bullet_template_2[183956] = {
+	range_offset = 10,
+	modle_ID = "kuasheHE",
+	type = 1,
+	velocity = 18,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "CAHit",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 3,
+	id = 183956,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.7
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
 _G.pg.base.bullet_template_2[184011] = {
 	range_offset = 10,
 	modle_ID = "hudiezidan_blue",
@@ -17684,6 +17738,201 @@ _G.pg.base.bullet_template_2[168407] = {
 	extra_param = {
 		gravity = -0.05,
 		barragePriority = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171058] = {
+	range_offset = 20,
+	modle_ID = "shuilei01",
+	type = 3,
+	velocity = 0,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/torpedo-hit",
+	miss_fx = "",
+	miss_sfx = "",
+	alert_fx = "TorAlert",
+	hit_fx = "TorpedoHit3",
+	range = 120,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 4,
+	id = 171058,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1.3
+	},
+	DMG_font = {
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			1.3
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		3,
+		3,
+		3
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		diveFilter = {
+			2
+		},
+		tag = {
+			"U522MINE"
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171059] = {
+	range_offset = 20,
+	modle_ID = "Torpedo01",
+	type = 3,
+	velocity = 6,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/torpedo-hit",
+	miss_fx = "",
+	miss_sfx = "",
+	alert_fx = "TorAlert",
+	hit_fx = "TorpedoHit3",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 4,
+	id = 171059,
+	random_damage_rate = 0,
+	damage_type = {
+		0.8,
+		1,
+		1.3
+	},
+	DMG_font = {
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			1.3
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 3
+	},
+	attach_buff = {
+		{
+			rant = 3000,
+			buff_id = 1090527,
+			group_level = 1
+		}
+	},
+	extra_param = {
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171060] = {
+	range_offset = 15,
+	modle_ID = "kuashetuowei",
+	type = 2,
+	velocity = 15,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "AlertArea",
+	hit_fx = "ShellHit",
+	range = 130,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 171060,
+	random_damage_rate = 0,
+	damage_type = {
+		0.7,
+		1,
+		0.9
+	},
+	DMG_font = {
+		{
+			4,
+			0.9
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 16
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = -0.05,
+		randomOffsetX = 20,
+		randomOffsetZ = 20,
 		diveFilter = {
 			2
 		}

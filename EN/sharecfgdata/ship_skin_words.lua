@@ -23413,6 +23413,43 @@ _G.pg.base.ship_skin_words[202041] = {
 }
 
 
+_G.pg.base.ship_skin_words[202042] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Welcome home, Master. I missed you more than you can imagine. *sniffle*... I know you'd never break a promise, but I can't help but worry.",
+	unlock = "May your path through the forest be safe and unobstructed, so that you may reach my side unharmed... Oh, Master? I was just saying a prayer for you, and you really appeared... It's as if you came to grant my prayer.",
+	touch2 = "Master...? N-now? Okay... I am always happy to accept everything you have to give me.",
+	mission = "",
+	vote = "",
+	drop_descrip = "May your path through the forest be safe and unobstructed, so that you may reach my side unharmed... Oh, Master? I was just saying a prayer for you, and you really appeared... It's as if you came to grant my prayer.",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "I feel your love and affection, Master! I want to be by your side forever... and never miss a moment.",
+	main = "Master, would you like to pray with me? It calms the heart and helps you think.|Come to think of it, I am an angel now... Master, if you hug me, you might get an angelic blessing... A-a little tighter, perhaps? Don't let go...|When you're having a rough time, please confide in me. I want to share your burdens.",
+	touch = "Are my prayers helping you, Master?",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 202042,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "M-Master, what do you think of my halo? Do you like it? I-I'll gladly take it off and give it to you! Please, take it!",
+	feeling2 = "",
+	login = "May my beloved Master be forever blessed with happiness... Ah. Did you hear my prayer? I-if it doesn't trouble you, I like to pray for you every day...",
+	detail = "Is this outfit... to your liking? Of course... No matter how I am dressed, I will always be your most faithful maid, Master!",
+	couple_encourage = {}
+}
+
+
 _G.pg.base.ship_skin_words[202070] = {
 	hp_warning = "Aieeee! Pl-please settle down!",
 	feeling3 = "Commander, you need not work yourself so hard, you know? Why not let, say... One of my maid sisters take some of your workload... Hmm?",
@@ -39346,6 +39383,43 @@ _G.pg.base.ship_skin_words[301295] = {
 	feeling2 = "",
 	login = "Urgh... My arms itch... as do my feet... I'll just stretch while nobody's look– C-Commander?! Why, no, I haven't moved! Not a single muscle!",
 	detail = "Perhaps I could just sleep until the contest ends... What? You still move unconsciously when you sleep? Oh, then I'd better stay sharp!",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[301296] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Welcome back, dearest. Let's spend the free time we've got like lovers should! Hmm... for example, why don't you lay your head on my lap?",
+	unlock = "I've been waiting for you, Commander. This secret space was created by the Angel of Love: a special domain reserved for lovers. You being here means only one thing... Your heart already belongs to me! Hehehe...",
+	touch2 = "C-couples do this, right? Ah... Dearest...",
+	mission = "",
+	vote = "",
+	drop_descrip = "I've been waiting for you, Commander. This secret space was created by the Angel of Love: a special domain reserved for lovers. You being here means only one thing... Your heart already belongs to me! Hehehe...",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "Dearest... I was actually scared that my call might not reach you, or that you wouldn't notice it... but I'm not worried about that anymore! I just know we would have met with or without love's arrow, and we're destined to become the world's happiest couple!",
+	main = "It feels so wonderful to bathe in that lake over there. Why not try it for yourself, dearest? Hm? You're embarrassed to get changed? W-we're lovers, so you don't have to worry about such a thing!| Hmph! I am the angel of love! The Angel of Love! Not the angel of bunnies! Don't get that wrong, dearest!|Why I set this place up like this? W-well, um, you can feel the romance, and... I-it doesn't matter, okay?!",
+	touch = "Would you braid my hair for me? Hm? It already looks pretty this way? If you say so, hehe~",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 301296,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Hmph, you shouldn't touch an angel's hair without permission. But then, you're my lover so... you can touch it as much as you want!",
+	feeling2 = "",
+	login = "Commander, did you know that you heard my call because you were shot by love's arrow? What I'm saying is... can I call you my dearest from now on?!",
+	detail = "How did I know you'd wind up here? It's because I can sense you the second you hear my voice! I think it's called telepathy... or maybe it's because, as lovers, our hearts are perfectly in sync!",
 	couple_encourage = {}
 }
 

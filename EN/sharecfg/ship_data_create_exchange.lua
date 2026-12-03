@@ -49,7 +49,8 @@ pg.ship_data_create_exchange.all = {
 	1000047,
 	1000067,
 	1000087,
-	1000127
+	1000127,
+	1000147
 }
 pg.base = pg.base or {}
 pg.base.ship_data_create_exchange = {}
@@ -439,6 +440,14 @@ pg.base.ship_data_create_exchange = {}
 		id = 1000127,
 		exchange_ship_id = {
 			307161
+		}
+	}
+	pg.base.ship_data_create_exchange[1000147] = {
+		exchange_request = 200,
+		exchange_available_times = 4,
+		id = 1000147,
+		exchange_ship_id = {
+			107161
 		}
 	}
 end)()

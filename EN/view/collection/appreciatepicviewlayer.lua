@@ -66,6 +66,12 @@ slot0.addListener = function(slot0)
 		uv0:removeLike(uv0.curPicInfo)
 	end, SFX_PANEL)
 	onButton(slot0, slot0.galleryPicImg, function ()
+		if uv0:isPicInfoLocked(uv0.curPicInfo) then
+			GalleryConst.CheckLockTip(uv0.curPicInfo.id)
+
+			return
+		end
+
 		uv0:openFullScreenLayer()
 	end, SFX_PANEL)
 	onButton(slot0, slot0.mangaPicImg, function ()
@@ -163,24 +169,42 @@ slot0.openFullScreenLayer = function(slot0)
 	}))
 end
 
-slot0.switchToPrePic = function(slot0)
-	if slot0.curIndex > 1 then
-		slot0.curIndex = slot0.curIndex - 1
-		slot0.curPicInfo = slot0.picInfoList[slot0.curIndex]
+slot0.findNearestUnlockedIndex = function(slot0, slot1)
+	slot2 = slot0.curIndex + slot1
 
-		slot0:updatePanel()
-		existCall(slot0.onPicSwitch, slot0.curPicInfo)
+	while slot2 >= 1 and slot2 <= #slot0.picInfoList do
+		if not slot0:isPicInfoLocked(slot0.picInfoList[slot2]) then
+			return slot2
+		end
+
+		slot2 = slot2 + slot1
+	end
+
+	return nil
+end
+
+slot0.switchToPic = function(slot0, slot1)
+	slot0.curIndex = slot1
+	slot0.curPicInfo = slot0.picInfoList[slot1]
+
+	slot0:updatePanel()
+	existCall(slot0.onPicSwitch, slot0.curPicInfo)
+end
+
+slot0.switchToPrePic = function(slot0)
+	if slot0:findNearestUnlockedIndex(-1) then
+		slot0:switchToPic(slot1)
 	end
 end
 
 slot0.switchToNextPic = function(slot0)
-	if slot0.curIndex < #slot0.picInfoList then
-		slot0.curIndex = slot0.curIndex + 1
-		slot0.curPicInfo = slot0.picInfoList[slot0.curIndex]
-
-		slot0:updatePanel()
-		existCall(slot0.onPicSwitch, slot0.curPicInfo)
+	if slot0:findNearestUnlockedIndex(1) then
+		slot0:switchToPic(slot1)
 	end
+end
+
+slot0.isPicInfoLocked = function(slot0, slot1)
+	return slot1.type == AppreciatePicConst.TYPE_GALLERY and GalleryConst.isLocked(slot1.id)
 end
 
 slot0.isPicInfoUsed = function(slot0, slot1)

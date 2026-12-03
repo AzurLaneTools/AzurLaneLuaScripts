@@ -191024,7 +191024,8 @@ _G.pg.base.equip_data_statistics[171191] = {
 	ammo_info = {},
 	equip_info = {},
 	weapon_id = {
-		171191
+		171191,
+		171193
 	},
 	skill_id = {},
 	hidden_skill_id = {},

@@ -4176,6 +4176,15 @@ pg.skill_data_display.all = {
 	1013072,
 	1019170,
 	1019171,
+	1011331,
+	1011332,
+	1011333,
+	1011810,
+	1011811,
+	1011812,
+	1011813,
+	1013101,
+	1013102,
 	1012311,
 	1012312,
 	1012500,
@@ -4273,7 +4282,11 @@ pg.skill_data_display.all = {
 	1090493,
 	1090494,
 	1090495,
-	1090511
+	1090511,
+	1090520,
+	1090522,
+	1090523,
+	1090530
 }
 pg.base = pg.base or {}
 pg.base.skill_data_display = {}
@@ -21049,6 +21062,42 @@ end)()
 		id = 1019171,
 		name = "Kitakaze Style - Horizon Splitter+"
 	}
+	pg.base.skill_data_display[1011331] = {
+		id = 1011331,
+		name = "Roaring Glory+"
+	}
+	pg.base.skill_data_display[1011332] = {
+		id = 1011332,
+		name = "Roaring Glory+"
+	}
+	pg.base.skill_data_display[1011333] = {
+		id = 1011333,
+		name = "Roaring Glory+"
+	}
+	pg.base.skill_data_display[1011810] = {
+		id = 1011810,
+		name = "Fight to Win!+"
+	}
+	pg.base.skill_data_display[1011811] = {
+		id = 1011811,
+		name = "Fight to Win!+"
+	}
+	pg.base.skill_data_display[1011812] = {
+		id = 1011812,
+		name = "Fight to Win!+"
+	}
+	pg.base.skill_data_display[1011813] = {
+		id = 1011813,
+		name = "Fight to Win!+"
+	}
+	pg.base.skill_data_display[1013101] = {
+		id = 1013101,
+		name = "Blazing Burst Wings+"
+	}
+	pg.base.skill_data_display[1013102] = {
+		id = 1013102,
+		name = "Blazing Burst Wings+"
+	}
 	pg.base.skill_data_display[1012311] = {
 		id = 1012311,
 		name = "Swift Analysis+"
@@ -21125,6 +21174,8 @@ end)()
 		id = 1090121,
 		name = "Piercing Shells – Z46"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090141] = {
 		id = 1090141,
 		name = "Artillery Cover - Saratoga"
@@ -21161,8 +21212,6 @@ end)()
 		id = 1090211,
 		name = "Emergency Maneuvers - Fortune"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090220] = {
 		id = 1090220,
 		name = "Reload Command - Königsberg"
@@ -21442,5 +21491,21 @@ end)()
 	pg.base.skill_data_display[1090511] = {
 		id = 1090511,
 		name = "Wolf Pack - U-73"
+	}
+	pg.base.skill_data_display[1090520] = {
+		id = 1090520,
+		name = "Wolf Pack Tactics - U-522"
+	}
+	pg.base.skill_data_display[1090522] = {
+		id = 1090522,
+		name = "Wolf Pack Tactics - U-522"
+	}
+	pg.base.skill_data_display[1090523] = {
+		id = 1090523,
+		name = "Wolf Pack Tactics - U-522"
+	}
+	pg.base.skill_data_display[1090530] = {
+		id = 1090530,
+		name = "Artillery Command: Vanguard - London"
 	}
 end)()

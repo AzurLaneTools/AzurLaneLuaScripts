@@ -181969,7 +181969,7 @@ A medal based on the Anchorage National Observatory.
 ——You peeled back the Veil and traversed the firmament.
 ——The past and the present are connected in this moment.
 ——A new era has begun.]],
-	type = 98,
+	type = 0,
 	is_world = 0,
 	shop_id = -1,
 	replace_item = 0,
@@ -190373,6 +190373,33 @@ _G.pg.base.item_virtual_data_statistics[66133] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[66134] = {
+	drop_gold_max = 0,
+	name = "",
+	display = "",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51167,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/xunliandianshu_2025toupiao",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 66134,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[67001] = {
 	drop_gold_max = 0,
 	name = "Training Points",
@@ -190478,6 +190505,123 @@ _G.pg.base.item_virtual_data_statistics[67005] = {
 	index = {},
 	shiptrans_id = {},
 	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67006] = {
+	drop_gold_max = 0,
+	name = "Rental Outfit Voucher",
+	display = "Allows you to rent and equip an available outfit for a ship of your choice for a limited time.",
+	type = 98,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skinTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67006,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67007] = {
+	drop_gold_max = 0,
+	name = "过场图：予你",
+	display = "2025人气投票·心意回礼活动奖励。可在主界面右下角切换出「收藏」-「插画」中查看并选用。",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	icon = "Props/guochangtu",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67007,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	album_config = {
+		2,
+		5140901
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67008] = {
+	drop_gold_max = 0,
+	name = "过场图：此夜",
+	display = "2025人气投票·心意回礼活动奖励。可在主界面右下角切换出「收藏」-「插画」中查看并选用。",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	icon = "Props/guochangtu",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67008,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	album_config = {
+		2,
+		5140901
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67009] = {
+	drop_gold_max = 0,
+	name = "过场图：回眸",
+	display = "2025人气投票·心意回礼活动奖励。可在主界面右下角切换出「收藏」-「插画」中查看并选用。",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	icon = "Props/guochangtu",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67009,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	album_config = {
+		2,
+		5140901
+	}
 }
 
 
@@ -278145,6 +278289,33 @@ _G.pg.base.item_virtual_data_statistics[220007] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[220008] = {
+	drop_gold_max = 0,
+	name = "Shipbuilding Support Ticket",
+	display = "A limited construction ticket for use during the \"A Note Through the Firmament\" rerun event. Removed after the event ends.",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000152,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/buildTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 22,
+	id = 220008,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[221001] = {
 	drop_gold_max = 0,
 	name = "Incident Records",
@@ -278569,6 +278740,87 @@ _G.pg.base.item_virtual_data_statistics[221016] = {
 	drop_oil_max = 0,
 	virtual_type = 103,
 	id = 221016,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221017] = {
+	drop_gold_max = 0,
+	name = "Council's Mark",
+	display = "\"A Note Through the Firmament\" Capsule Rerun event currency. Removed after the event ends.",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000141,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65781",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 221017,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221018] = {
+	drop_gold_max = 0,
+	name = "Miraculous Idea (UR Voucher)",
+	display = "\"A Note Through the Firmament\" Capsule Rerun UR exchange item. Removed after the event ends.",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000157,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65782",
+	order = 0,
+	rarity = 3,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 221018,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221019] = {
+	drop_gold_max = 0,
+	name = "Training Pt",
+	display = "Event portrait frame exchange currency. Removed after the event ends.",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65761",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 221019,
 	display_icon = {},
 	price = {},
 	index = {},

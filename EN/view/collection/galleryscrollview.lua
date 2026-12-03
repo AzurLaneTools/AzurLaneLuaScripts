@@ -97,6 +97,10 @@ slot0.openPicViewLayer = function(slot0, slot1)
 		return
 	end
 
+	if GalleryConst.CheckLockTip(slot2.id) then
+		return
+	end
+
 	LoadContextCommand.LoadLayerOnTopContext(Context.New({
 		mediator = AppreciatePicViewMediator,
 		viewComponent = AppreciatePicViewLayer,
@@ -114,8 +118,9 @@ slot0.openPicViewLayer = function(slot0, slot1)
 			end
 
 			for slot3, slot4 in pairs(uv0.cardTFList) do
-				if slot4 then
-					uv0:updateCardUsedTag(uv0:getPicInfoForShowByIndex(slot3), slot4)
+				if slot4 and uv0:getPicInfoForShowByIndex(slot3) then
+					uv0:updateCardUsedTag(slot5, slot4)
+					uv0:updateCardNewTag(slot5, slot4)
 				end
 			end
 		end
@@ -155,6 +160,14 @@ slot0.updateCard = function(slot0, slot1, slot2)
 	setText(slot7:Find("Text"), "#" .. slot3)
 	slot0:updateCardImg(slot4, slot2)
 	slot0:updateCardUsedTag(slot4, slot2)
+	GalleryConst.UpdateCardLockState(slot2, slot4.id, "LockMask")
+	slot0:updateCardNewTag(slot4, slot2)
+end
+
+slot0.updateCardNewTag = function(slot0, slot1, slot2)
+	if not IsNil(slot2:Find("NewTag")) then
+		setActive(slot3, AppreciatePicConst.isNewPicInfo(slot1))
+	end
 end
 
 slot0.updateCardImg = function(slot0, slot1, slot2)
@@ -188,6 +201,11 @@ slot0.updateEmptyCard = function(slot0, slot1)
 	setActive(slot1:Find("BlackMask"), true)
 	setActive(slot1:Find("CardNum"), false)
 	setActive(slot1:Find("UsedTag"), false)
+
+	if not IsNil(slot1:Find("LockMask")) then
+		setActive(slot7, false)
+	end
+
 	slot0:updateCardImg(slot2, slot1)
 	slot0:updateEmptyCardDownloadState(slot1)
 end

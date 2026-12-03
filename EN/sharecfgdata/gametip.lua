@@ -13054,7 +13054,7 @@ _G.pg.base.gametip.buildship_light_tip = {
 
 
 _G.pg.base.gametip.buildship_special_tip = {
-	tip = "Unzen added to standard build pool!"
+	tip = "Zuihou added to standard build pool!"
 }
 
 
@@ -24654,6 +24654,11 @@ _G.pg.base.gametip.word_shipskin = {
 }
 
 
+_G.pg.base.gametip.word_medal = {
+	tip = "Commemoration"
+}
+
+
 _G.pg.base.gametip.settings_sound_title_bgm = {
 	tip = " BGM Volume"
 }
@@ -33388,7 +33393,7 @@ _G.pg.base.gametip.equip_share_label_8 = {
 
 
 _G.pg.base.gametip.equip_share_label_9 = {
-	tip = "OpSi"
+	tip = "Operation Siren"
 }
 
 
@@ -52643,6 +52648,186 @@ _G.pg.base.gametip.windfog_skin_stroy_finish = {
 }
 
 
+_G.pg.base.gametip.icon_frame_prefix = {
+	tip = "Portrait Frame"
+}
+
+
+_G.pg.base.gametip.chat_frame_prefix = {
+	tip = "Chat Frame"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_title = {
+	tip = "Daily Challenge"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_subtitle = {
+	tip = "Available on a rotating basis"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_tips = {
+	tip = "Obtain various training materials such as Coins, Skill Books, and Tech Boxes."
+}
+
+
+_G.pg.base.gametip.guide_build_limit_title = {
+	tip = "Limited Construction"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_tips = {
+	tip = "Rate UP for $1 and $2!"
+}
+
+
+_G.pg.base.gametip.guide_build_title = {
+	tip = "Construction"
+}
+
+
+_G.pg.base.gametip.guide_build_tips = {
+	tip = "Spend Wisdom Cubes and Coins to expand your fleet!"
+}
+
+
+_G.pg.base.gametip.guide_trade_title = {
+	tip = "Trade License"
+}
+
+
+_G.pg.base.gametip.guide_trade_tips = {
+	tip = "Purchase to immediately obtain 500 Gems. Then a resource package will be sent to you daily for 30 days."
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_title = {
+	tip = "Skin Shop"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_tips = {
+	tip = "Browse limited-edition outfits."
+}
+
+
+_G.pg.base.gametip.guide_exercise_title = {
+	tip = "Exercise"
+}
+
+
+_G.pg.base.gametip.guide_exercise_tips = {
+	tip = "Challenge other fleets to obtain Coins and event characters!"
+}
+
+
+_G.pg.base.gametip.guide_minigame_title = {
+	tip = "Arcade"
+}
+
+
+_G.pg.base.gametip.guide_minigame_tips = {
+	tip = "Play minigames to obtain Skins and Gear Skin Boxes."
+}
+
+
+_G.pg.base.gametip.guide_cruise_title = {
+	tip = "Cruise Missions"
+}
+
+
+_G.pg.base.gametip.guide_cruise_tips = {
+	tip = "Complete seasonal missions to obtain training materials, Wisdom Cubes, and META characters."
+}
+
+
+_G.pg.base.gametip.guide_technology_title = {
+	tip = "Research Academy"
+}
+
+
+_G.pg.base.gametip.guide_technology_tips = {
+	tip = "Complete research missions to obtain blueprints, gear designs, Coins, and more."
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_title = {
+	tip = "Tactical Class"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_tips = {
+	tip = "Raise the level of your characters' skills."
+}
+
+
+_G.pg.base.gametip.guide_equipment_title = {
+	tip = "Gear Lab"
+}
+
+
+_G.pg.base.gametip.guide_equipment_tips = {
+	tip = "Develop high-rarity equipment."
+}
+
+
+_G.pg.base.gametip.guide_main_title = {
+	tip = "Main Campaign"
+}
+
+
+_G.pg.base.gametip.guide_main_tips = {
+	tip = "Play through the main story to obtain training materials, Coins, and character drops."
+}
+
+
+_G.pg.base.gametip.guide_world_title = {
+	tip = "Operation Siren"
+}
+
+
+_G.pg.base.gametip.guide_world_tips = {
+	tip = "Reclaim the seas to obtain Wisdom Cubes, Blueprints, and a variety of rare materials."
+}
+
+
+_G.pg.base.gametip.manuals_dont_remind_today = {
+	tip = "Don't display again today"
+}
+
+
+_G.pg.base.gametip.guide_activity_title = {
+	tip = "Event Bulletin"
+}
+
+
+_G.pg.base.gametip.guide_skin_activity_title = {
+	tip = "Available Skins"
+}
+
+
+_G.pg.base.gametip.guide_limited_activity_title = {
+	tip = "Limited Event"
+}
+
+
+_G.pg.base.gametip.guide_normal_activity_title = {
+	tip = "Permanent Event"
+}
+
+
+_G.pg.base.gametip.word_reward_preview = {
+	tip = "Rewards"
+}
+
+
+_G.pg.base.gametip.guide_activity_link = {
+	tip = "Proceed"
+}
+
+
 _G.pg.base.gametip.SkinDiscountHelp_BlackFriday2026 = {
 	tip = {
 		{
@@ -52892,4 +53077,14 @@ _G.pg.base.gametip.auto_battle_series_finish_tip = {
 
 _G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
 	tip = "Unlocked by completing a Coalition Battle."
+}
+
+
+_G.pg.base.gametip.monthsign_timer = {
+	tip = "<color=#A9F548>Refreshes daily at midnight; you must check into this page for cumulative logins to count.</color>"
+}
+
+
+_G.pg.base.gametip.world_shop_purchase_count = {
+	tip = "Stock"
 }
