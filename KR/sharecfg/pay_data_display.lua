@@ -149,6 +149,7 @@ pg.pay_data_display.all = {
 	1028,
 	1029,
 	1030,
+	1031,
 	1304,
 	2001,
 	2002,
@@ -496,6 +497,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		1028,
 		1029,
 		1030,
+		1031,
 		1304
 	},
 	[6] = {
@@ -17289,6 +17291,87 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
+	pg.base.pay_data_display[1031] = {
+		picture = "battlepass_1",
+		name = "특허 투어 패스(26 초겨울)",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "특허 투어 패스(26 초겨울)",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 12000,
+		descrip_extra = "※ 월드 투어 클리어 시 추가 보상 획득 가능",
+		limit_group = 0,
+		id = 1031,
+		type_order = 6,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift218",
+		extra_gem = 0,
+		descrip = "구매 시 월드 투어의 투어 PT 1,500 획득 및 SP 보상 오픈",
+		airijp_id = "com.yostarjp.azurlane.seasonpass32",
+		name_display = "특허 투어 패스(26 초겨울)",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 4,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				8,
+				59599,
+				1500
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					8
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					2,
+					7
+				},
+				{
+					22,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				8,
+				59599,
+				1500
+			}
+		},
+		sub_display = {
+			7032,
+			1500
+		},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {}
+	}
 	pg.base.pay_data_display[1304] = {
 		picture = "battlepass_winter_1",
 		name = "봄날 특허 투어 패스",
@@ -21988,6 +22071,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[2056] = {
 		picture = "tech5_promotion",
 		name = "PR 특별 계획함 Ⅴ기 강화 유닛 세트",
@@ -22052,8 +22137,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[2057] = {
 		picture = "ui6",
 		name = "전투 UI·닌자",

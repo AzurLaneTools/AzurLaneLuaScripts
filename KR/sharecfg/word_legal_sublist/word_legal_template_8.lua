@@ -186,7 +186,18 @@ temp = function()
 	uv0["케"] = {
 		["르"] = {
 			["생"] = {
-				this = true
+				this = true,
+				["·"] = {
+					M = {
+						E = {
+							T = {
+								A = {
+									this = true
+								}
+							}
+						}
+					}
+				}
 			}
 		}
 	}

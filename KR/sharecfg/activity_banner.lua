@@ -51,7 +51,11 @@ pg.activity_banner.all = {
 	1061,
 	1062,
 	1063,
-	1064
+	1064,
+	1065,
+	1066,
+	1067,
+	1068
 }
 pg.activity_banner.get_id_list_by_type = {
 	[2] = {
@@ -91,7 +95,11 @@ pg.activity_banner.get_id_list_by_type = {
 		1061,
 		1062,
 		1063,
-		1064
+		1064,
+		1065,
+		1066,
+		1067,
+		1068
 	},
 	[3] = {
 		8
@@ -158,15 +166,37 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[2] = {
-		time = "stop",
 		type = 2,
 		id = 2,
 		pic = "temp2",
 		param = {
-			"scene get boat",
+			"scene skinshop",
+			{}
+		},
+		time = {
 			{
-				projectName = "new",
-				page = 1
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		}
 	}
@@ -291,15 +321,36 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[7] = {
-		time = "stop",
 		type = 2,
 		id = 7,
 		pic = "temp7",
 		param = {
-			"scene equip",
+			"dorm 3d select"
+		},
+		time = {
 			{
-				designPage = 2,
-				warp = "WARP_TO_DESIGN"
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					9
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		}
 	}
@@ -336,25 +387,75 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[9] = {
-		time = "stop",
 		type = 2,
 		id = 9,
 		pic = "temp9",
 		param = {
-			"scene equip",
+			"scene level",
 			{
-				designPage = 2,
-				warp = "WARP_TO_DESIGN"
+				open_remaster = true,
+				isEX = true
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					12,
+					0,
+					0
+				}
 			}
 		}
 	}
 	pg.base.activity_banner[10] = {
-		time = "stop",
 		type = 2,
 		id = 10,
-		pic = "temp19",
+		pic = "temp11",
 		param = {
 			"crusing"
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
 		}
 	}
 	pg.base.activity_banner[90] = {
@@ -366,7 +467,7 @@ pg.base.activity_banner = {}
 	}
 	pg.base.activity_banner[91] = {
 		param = "",
-		time = "",
+		time = "stop",
 		type = 9,
 		id = 91,
 		pic = "temp98"
@@ -380,10 +481,35 @@ pg.base.activity_banner = {}
 	}
 	pg.base.activity_banner[99] = {
 		param = "",
-		time = "stop",
 		type = 12,
 		id = 99,
-		pic = "limit_skin"
+		pic = "limit_skin",
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
 	}
 	pg.base.activity_banner[100] = {
 		param = "饺子|广受欢迎的传统特色食物！<color=#6dd329>（提高经验加成5%，持续60分钟）</color>",
@@ -795,6 +921,55 @@ pg.base.activity_banner = {}
 		type = 2,
 		id = 1064,
 		pic = "temp1063",
+		param = {
+			"scene shop",
+			{
+				warp = "shopstreet"
+			}
+		}
+	}
+	pg.base.activity_banner[1065] = {
+		time = "stop",
+		type = 2,
+		id = 1065,
+		pic = "temp1065",
+		param = {
+			"scene get boat",
+			{
+				projectName = "new",
+				page = 1
+			}
+		}
+	}
+	pg.base.activity_banner[1066] = {
+		time = "stop",
+		type = 2,
+		id = 1066,
+		pic = "temp998",
+		param = {
+			"scene charge",
+			{
+				wrap = 2
+			}
+		}
+	}
+	pg.base.activity_banner[1067] = {
+		time = "stop",
+		type = 2,
+		id = 1067,
+		pic = "temp1066",
+		param = {
+			"scene core activity",
+			{
+				coreName = "TianYuTianYuanCoreActivityReUI"
+			}
+		}
+	}
+	pg.base.activity_banner[1068] = {
+		time = "stop",
+		type = 2,
+		id = 1068,
+		pic = "temp1067",
 		param = {
 			"scene shop",
 			{

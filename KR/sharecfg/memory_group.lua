@@ -284,6 +284,7 @@ pg.memory_group.all = {
 	381,
 	382,
 	383,
+	384,
 	501,
 	502,
 	503,
@@ -7664,6 +7665,22 @@ end)()
 			5632
 		}
 	}
+	pg.base.memory_group[384] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 50662,
+		title = "모항 패션 컬렉션: 설레는 진료 시간",
+		auto_unlock = "",
+		subtype = 3,
+		id = 384,
+		group_id = "",
+		memories = {
+			5641,
+			5642,
+			5643
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		icon = "title_chara_mingshi",
@@ -8093,6 +8110,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[521] = {
 		ship_group = 40304,
 		icon = "title_chara_deyizhi",
@@ -8115,8 +8134,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[522] = {
 		ship_group = 10802,
 		icon = "title_chara_daqinghuayu",
@@ -10295,6 +10312,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[622] = {
 		ship_group = 49910,
 		icon = "title_chara_meikelunbao",
@@ -10317,8 +10336,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[623] = {
 		ship_group = 60508,
 		icon = "title_chara_lafeier",

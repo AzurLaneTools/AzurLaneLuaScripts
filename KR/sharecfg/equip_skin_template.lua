@@ -1640,6 +1640,10 @@ pg.equip_skin_template.all = {
 	2130,
 	2131,
 	2132,
+	2133,
+	2134,
+	2135,
+	2136,
 	3001,
 	3002,
 	3003,
@@ -71046,7 +71050,7 @@ end)()
 		double_char_bone = "",
 		orbit_rotate_ui = "",
 		orbit_combat_anima_change = "",
-		themeid = 117,
+		themeid = 110,
 		bullet_name = "zidan_shouqiangdanchao",
 		orbit_hidden_action = "",
 		miss_sfx = "",
@@ -71089,7 +71093,7 @@ end)()
 		double_char_bone = "",
 		orbit_rotate_ui = "",
 		orbit_combat_anima_change = "",
-		themeid = 117,
+		themeid = 110,
 		bullet_name = "yulei_fugushouqiang",
 		orbit_hidden_action = "",
 		miss_sfx = "",
@@ -71131,7 +71135,7 @@ end)()
 		double_char_bone = "",
 		orbit_rotate_ui = "",
 		orbit_combat_anima_change = "",
-		themeid = 117,
+		themeid = 110,
 		bullet_name = "paodan_heijiaochangpian",
 		orbit_hidden_action = "",
 		miss_sfx = "",
@@ -71173,7 +71177,7 @@ end)()
 		double_char_bone = "",
 		orbit_rotate_ui = "",
 		orbit_combat_anima_change = "",
-		themeid = 117,
+		themeid = 110,
 		bullet_name = "",
 		miss_sfx = "",
 		rarity = 4,
@@ -71211,6 +71215,191 @@ end)()
 			{
 				-10,
 				100
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[2133] = {
+		orbit_slg = "",
+		name = "흥겨운 음표 탄환",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "96857",
+		orbit_rotate = "",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 110,
+		bullet_name = "zidan_yinfu3",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 2133,
+		hit_sfx = "",
+		desc = "리듬을 타고 걱정은 댄스 플로어 밖에 벗어 두자!",
+		derivate_boom = "",
+		orbit_ui = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			1,
+			2,
+			3
+		},
+		weapon_ids = {
+			101,
+			101
+		}
+	}
+	pg.base.equip_skin_template[2134] = {
+		orbit_slg = "",
+		name = "재즈 트럼펫 어뢰",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "96858",
+		orbit_rotate = "",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 110,
+		bullet_name = "yulei_yinfuxiaohao",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 2134,
+		hit_sfx = "",
+		desc = "빠빠~ 빠라빠~",
+		derivate_boom = "",
+		orbit_ui = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			5,
+			13
+		},
+		weapon_ids = {
+			107,
+			107
+		}
+	}
+	pg.base.equip_skin_template[2135] = {
+		orbit_slg = "",
+		name = "반짝이는 포스터 포탄",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "96859",
+		orbit_rotate = "",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 110,
+		bullet_name = "paodan_faguanghaibao",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 2135,
+		hit_sfx = "",
+		desc = "스포트라이트가 켜지면, 주인공은 눈에 띌 수밖에 없지!",
+		derivate_boom = "",
+		orbit_ui = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			4,
+			11
+		},
+		weapon_ids = {
+			24000,
+			24000,
+			24000
+		}
+	}
+	pg.base.equip_skin_template[2136] = {
+		orbit_slg = "",
+		name = "별밤의 무대",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "96860",
+		orbit_rotate = false,
+		orbit_combat = "shebei_huatongwutai",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 110,
+		bullet_name = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 2136,
+		hit_sfx = "",
+		desc = "막이 오르자 시작되는, 그대에게 바치는 별밤의 선율.",
+		derivate_boom = "",
+		orbit_ui = "shebei_huatongwutaiui",
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 1,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				-0.15,
+				-2.33,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				-3,
+				8.7
 			}
 		},
 		orbit_hidden_action = {
@@ -74079,6 +74268,8 @@ end)()
 			"wash"
 		}
 	}
+end)()
+(function ()
 	pg.base.equip_skin_template[3090] = {
 		orbit_slg = "",
 		name = "적목철수 포탄",

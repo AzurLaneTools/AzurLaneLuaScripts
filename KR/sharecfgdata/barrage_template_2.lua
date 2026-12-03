@@ -3998,6 +3998,46 @@ _G.pg.base.barrage_template_2[171164] = {
 }
 
 
+_G.pg.base.barrage_template_2[171201] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 3,
+	delta_angle = 0,
+	primal_repeat = 5,
+	offset_z = -9,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 171201,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_2[171202] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = -3,
+	delta_angle = 0,
+	primal_repeat = 7,
+	offset_z = 12,
+	first_delay = 0.4,
+	random_angle = false,
+	senior_repeat = 2,
+	id = 171202,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
 _G.pg.base.barrage_template_2[183881] = {
 	offset_prioritise = false,
 	delta_offset_x = 0,
@@ -4953,6 +4993,86 @@ _G.pg.base.barrage_template_2[184721] = {
 	senior_repeat = 1,
 	id = 184721,
 	senior_delay = 1,
+	angle = -20,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_2[185011] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = -15,
+	primal_repeat = 4,
+	offset_z = 0,
+	first_delay = 0.6,
+	random_angle = false,
+	senior_repeat = 2,
+	id = 185011,
+	senior_delay = 0.8,
+	angle = 20,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_2[185012] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = -15,
+	primal_repeat = 3,
+	offset_z = 0,
+	first_delay = 0.3,
+	random_angle = false,
+	senior_repeat = 2,
+	id = 185012,
+	senior_delay = 0.8,
+	angle = 30,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_2[185013] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = -15,
+	primal_repeat = 2,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 2,
+	id = 185013,
+	senior_delay = 0.8,
+	angle = 40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_2[185021] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 3,
+	delta_angle = 20,
+	primal_repeat = 3,
+	offset_z = -6,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 185021,
+	senior_delay = 1.2,
 	angle = -20,
 	trans_ID = -1
 }

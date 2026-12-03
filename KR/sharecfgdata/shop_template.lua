@@ -11112,6 +11112,42 @@ _G.pg.base.shop_template[43064] = {
 }
 
 
+_G.pg.base.shop_template[43065] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 4,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "8000功勋兑换朝凪",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 8000,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 4,
+	akashi_pick = 0,
+	time = "always",
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 3,
+	id = 43065,
+	genre = "arena_shop",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		301901
+	},
+	time_new = {}
+}
+
+
 _G.pg.base.shop_template[50002] = {
 	group_type = 0,
 	package_sort_id = 0,
@@ -28390,6 +28426,67 @@ _G.pg.base.shop_template[60824] = {
 				2026,
 				7,
 				22
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[60825] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 2,
+	second_text = "",
+	type_order = 2,
+	first_icon = "",
+	desc = "1119美服黑五皮肤捆绑销售礼包",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 0,
+	group_buy_count = 0,
+	tag = 2,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 60825,
+	genre = "gift_package_act",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		40146
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
 			},
 			{
 				23,
@@ -80808,7 +80905,7 @@ _G.pg.base.shop_template[71207] = {
 	second_text = "",
 	type_order = 0,
 	first_icon = "",
-	desc = "购买皮肤:250912白凤L2D",
+	desc = "购买皮肤:250912白凤L2D+",
 	group_limit = 0,
 	package_tag = "",
 	resource_num = 1260,
@@ -91463,6 +91560,189 @@ _G.pg.base.shop_template[71423] = {
 				2026,
 				12,
 				9
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[71424] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "购买皮肤:261119那不勒斯L2D+",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 1180,
+	group_buy_count = 0,
+	tag = 2,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 5,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 71424,
+	genre = "skin_shop",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		699022
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[71425] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "购买皮肤:261119新奥尔良特殊SPINE",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 1030,
+	group_buy_count = 0,
+	tag = 2,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 5,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 71425,
+	genre = "skin_shop",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		103122
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[71426] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "购买皮肤:261119伴尔维SPINE",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 980,
+	group_buy_count = 0,
+	tag = 2,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 4,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 71426,
+	genre = "skin_shop",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		807023
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
 			},
 			{
 				23,
@@ -111809,6 +112089,189 @@ _G.pg.base.shop_template[90551] = {
 }
 
 
+_G.pg.base.shop_template[90561] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "20261119限时皮肤体验：那不勒斯",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 1,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 172800,
+	discount = 0,
+	resource_type = 786,
+	id = 90561,
+	genre = "skin_shop_timelimit",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		699022
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[90562] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "20261119限时皮肤体验：新奥尔良",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 1,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 2,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 172800,
+	discount = 0,
+	resource_type = 786,
+	id = 90562,
+	genre = "skin_shop_timelimit",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		103122
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[90563] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "20261119限时皮肤体验：伴尔维",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 1,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 3,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 172800,
+	discount = 0,
+	resource_type = 786,
+	id = 90563,
+	genre = "skin_shop_timelimit",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		807023
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				3
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2026,
+				12,
+				23
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
 _G.pg.base.shop_template[90527] = {
 	group_type = 0,
 	package_sort_id = 0,
@@ -119311,6 +119774,72 @@ _G.pg.base.shop_template[105015] = {
 }
 
 
+_G.pg.base.shop_template[105016] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 6,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-柏换装",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 880,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 105016,
+	genre = "cruise_skin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			1
+		}
+	},
+	effect_args = {
+		301124
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
 _G.pg.base.shop_template[106001] = {
 	group_type = 3,
 	package_sort_id = 0,
@@ -123271,6 +123800,402 @@ _G.pg.base.shop_template[106060] = {
 }
 
 
+_G.pg.base.shop_template[106061] = {
+	group_type = 3,
+	package_sort_id = 0,
+	type = 9,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-秘术法球子弹",
+	group_limit = 4,
+	package_tag = "",
+	resource_num = 100,
+	group_buy_count = 1,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 10,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 106061,
+	genre = "cruise_gearskin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			9
+		}
+	},
+	effect_args = {
+		2065
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[106062] = {
+	group_type = 3,
+	package_sort_id = 0,
+	type = 9,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-冰霜魔爪鱼雷",
+	group_limit = 4,
+	package_tag = "",
+	resource_num = 100,
+	group_buy_count = 1,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 10,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 106062,
+	genre = "cruise_gearskin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			9
+		}
+	},
+	effect_args = {
+		2066
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[106063] = {
+	group_type = 3,
+	package_sort_id = 0,
+	type = 9,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-永续型魔法盾（设备）",
+	group_limit = 4,
+	package_tag = "",
+	resource_num = 100,
+	group_buy_count = 1,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 10,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 106063,
+	genre = "cruise_gearskin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			9
+		}
+	},
+	effect_args = {
+		2067
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[106064] = {
+	group_type = 3,
+	package_sort_id = 0,
+	type = 9,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-火焰巨龙飞机(鱼雷)",
+	group_limit = 4,
+	package_tag = "",
+	resource_num = 100,
+	group_buy_count = 1,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 10,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 106064,
+	genre = "cruise_gearskin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			9
+		}
+	},
+	effect_args = {
+		2068
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[106065] = {
+	group_type = 3,
+	package_sort_id = 0,
+	type = 9,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-火焰巨龙飞机(战斗)",
+	group_limit = 4,
+	package_tag = "",
+	resource_num = 100,
+	group_buy_count = 1,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 10,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 106065,
+	genre = "cruise_gearskin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			9
+		}
+	},
+	effect_args = {
+		2069
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[106066] = {
+	group_type = 3,
+	package_sort_id = 0,
+	type = 9,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "通行证复刻-火焰巨龙飞机(轰炸)",
+	group_limit = 4,
+	package_tag = "",
+	resource_num = 100,
+	group_buy_count = 1,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	group = 10,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 14,
+	id = 106066,
+	genre = "cruise_gearskin",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			9
+		}
+	},
+	effect_args = {
+		2070
+	},
+	time = {
+		{
+			{
+				2026,
+				12,
+				8
+			},
+			{
+				0,
+				0,
+				0
+			}
+		},
+		{
+			{
+				2034,
+				10,
+				1
+			},
+			{
+				23,
+				59,
+				59
+			}
+		}
+	},
+	time_new = {}
+}
+
+
 _G.pg.base.shop_template[260101] = {
 	group_type = 2,
 	package_sort_id = 0,
@@ -125512,8 +126437,8 @@ _G.pg.base.shop_template[270304] = {
 		{
 			{
 				2026,
-				2,
-				26
+				12,
+				3
 			},
 			{
 				0,
@@ -125524,8 +126449,8 @@ _G.pg.base.shop_template[270304] = {
 		{
 			{
 				2026,
-				3,
-				2
+				12,
+				9
 			},
 			{
 				23,

@@ -1193,6 +1193,8 @@ pg.activity_template.all = {
 	50658,
 	50659,
 	50660,
+	50661,
+	50662,
 	50836,
 	50837,
 	51001,
@@ -1320,6 +1322,7 @@ pg.activity_template.all = {
 	51615,
 	51616,
 	51163,
+	7000,
 	51301,
 	51302,
 	51303,
@@ -1328,6 +1331,7 @@ pg.activity_template.all = {
 	51306,
 	51307,
 	51688,
+	51690,
 	7001,
 	7004,
 	7005,
@@ -1357,6 +1361,7 @@ pg.activity_template.all = {
 	7029,
 	7030,
 	7031,
+	7032,
 	7102,
 	7104,
 	7113,
@@ -1732,6 +1737,7 @@ pg.activity_template.all = {
 }
 pg.activity_template.get_id_list_by_type = {
 	[0] = {
+		7000,
 		20135,
 		20560
 	},
@@ -2310,6 +2316,7 @@ pg.activity_template.get_id_list_by_type = {
 		51301,
 		51306,
 		51307,
+		51690,
 		1103,
 		1104,
 		1105,
@@ -2986,6 +2993,7 @@ pg.activity_template.get_id_list_by_type = {
 		7029,
 		7030,
 		7031,
+		7032,
 		20873,
 		20913,
 		20969
@@ -3375,7 +3383,8 @@ pg.activity_template.get_id_list_by_type = {
 		50235,
 		50290,
 		50301,
-		50412
+		50412,
+		50662
 	},
 	[87] = {
 		4903,
@@ -3600,7 +3609,8 @@ pg.activity_template.get_id_list_by_type = {
 	},
 	[131] = {
 		50242,
-		50660
+		50660,
+		50661
 	},
 	[132] = {
 		50256
@@ -50145,6 +50155,119 @@ end)()
 			}
 		}
 	}
+	pg.base.activity_template[50661] = {
+		mark = 20261119,
+		page_info = "",
+		type = 131,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		title_res_tag = "",
+		id = 50661,
+		page_core = "",
+		config_data = {
+			{
+				699022,
+				807023,
+				103122
+			},
+			907705
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		config_client = {
+			packageID = 60825,
+			drop = {
+				2,
+				15006,
+				1
+			}
+		}
+	}
+	pg.base.activity_template[50662] = {
+		mark = 20261119,
+		type = 86,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 3,
+		title_res_tag = "BlackFriday2026CoreActivityUI_subtitle_3",
+		id = 50662,
+		page_core = "BlackFriday2026CoreActivityUI",
+		config_data = {
+			27817,
+			27818,
+			27819
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackFriday2026SkinMagazinePage",
+			ui_name = "BlackFriday2026SkinMagazinePage"
+		},
+		config_client = {
+			story = {
+				{
+					"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN2"
+				},
+				{
+					"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN3"
+				},
+				{
+					"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN1"
+				}
+			}
+		}
+	}
 	pg.base.activity_template[50836] = {
 		mark = 20260430,
 		time = "stop",
@@ -50567,6 +50690,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[51021] = {
 		mark = 20260612,
 		type = 74,
@@ -50650,8 +50775,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[51011] = {
 		mark = 20260528,
 		type = 18,
@@ -55618,6 +55741,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[51161] = {
 		mark = 20260908,
 		page_info = "",
@@ -55698,8 +55823,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[51162] = {
 		mark = 20260917,
 		page_info = "",
@@ -56650,6 +56773,49 @@ end)()
 			}
 		}
 	}
+	pg.base.activity_template[7000] = {
+		mark = 20261119,
+		type = 0,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 1,
+		config_client = "",
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
+		id = 7000,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		},
+		page_info = {
+			class_name = "LevelDropUpPage",
+			ui_name = "LevelDropUpPage"
+		}
+	}
 	pg.base.activity_template[51301] = {
 		mark = 20261112,
 		type = 13,
@@ -57124,6 +57290,48 @@ end)()
 		},
 		config_client = {
 			itemid = 42065
+		}
+	}
+	pg.base.activity_template[51690] = {
+		mark = 20261119,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51690,
+		page_core = "",
+		config_data = {
+			29213
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
 		}
 	}
 	pg.base.activity_template[7001] = {
@@ -59021,6 +59229,59 @@ end)()
 			ui_name = "CrusingDisplayActPage31"
 		}
 	}
+	pg.base.activity_template[7032] = {
+		mark = 20261124,
+		type = 54,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 14,
+		config_client = "",
+		title_res_tag = "CrusingDisplayAct",
+		id = 7032,
+		page_core = "",
+		config_data = {
+			310,
+			311,
+			312,
+			313,
+			314,
+			315,
+			316,
+			317,
+			318
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					8
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					2,
+					7
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "CrusingDisplayActPage2",
+			ui_name = "CrusingDisplayActPage32"
+		}
+	}
 	pg.base.activity_template[7102] = {
 		mark = 20240222,
 		time = "stop",
@@ -60907,6 +61168,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1105] = {
 		mark = 20251204,
 		page_info = "",
@@ -61487,8 +61750,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1110] = {
 		mark = 20251204,
 		page_info = "",
@@ -65740,6 +66001,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[20993] = {
 		mark = 20230323,
 		page_info = "",
@@ -65957,8 +66220,6 @@ end)()
 			ui_name = "For2022DaysLoginPage"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[20998] = {
 		mark = 20240314,
 		type = 3,
@@ -69123,6 +69384,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[990007] = {
 		mark = 20260205,
 		page_info = "",
@@ -69317,8 +69580,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[990014] = {
 		mark = 20260319,
 		page_info = "",
@@ -72486,6 +72747,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1000101] = {
 		mark = 20261008,
 		time = "stop",
@@ -72715,8 +72978,6 @@ end)()
 			21819
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1000106] = {
 		mark = 20261008,
 		page_info = "",

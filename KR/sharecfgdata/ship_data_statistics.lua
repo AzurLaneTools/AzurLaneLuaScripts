@@ -463065,6 +463065,526 @@ _G.pg.base.ship_data_statistics[9701134] = {
 }
 
 
+_G.pg.base.ship_data_statistics[9701141] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "케르생·META",
+	huntingrange_level = 0,
+	star = 2,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 9701141,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Soobrazitelny.META",
+	oxy_cost = 0,
+	skin_id = 9701140,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		309,
+		27,
+		56,
+		30,
+		0,
+		77,
+		0,
+		58,
+		62,
+		43,
+		44,
+		47
+	},
+	attrs_growth = {
+		6264,
+		337,
+		747,
+		411,
+		0,
+		534,
+		0,
+		787,
+		952,
+		0,
+		0,
+		632
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.2,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"KersaintMETA"
+	},
+	gift_dislike = {
+		180003,
+		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701142] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "케르생·META",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 9701142,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Soobrazitelny.META",
+	oxy_cost = 0,
+	skin_id = 9701140,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		384,
+		34,
+		70,
+		37,
+		0,
+		77,
+		0,
+		58,
+		62,
+		43,
+		44,
+		59
+	},
+	attrs_growth = {
+		6264,
+		337,
+		747,
+		411,
+		0,
+		534,
+		0,
+		787,
+		952,
+		0,
+		0,
+		632
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.25,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"KersaintMETA"
+	},
+	gift_dislike = {
+		180003,
+		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701143] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "케르생·META",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 9701143,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Soobrazitelny.META",
+	oxy_cost = 0,
+	skin_id = 9701140,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		535,
+		47,
+		97,
+		52,
+		0,
+		77,
+		0,
+		58,
+		62,
+		43,
+		44,
+		82
+	},
+	attrs_growth = {
+		6264,
+		337,
+		747,
+		411,
+		0,
+		534,
+		0,
+		787,
+		952,
+		0,
+		0,
+		632
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.35,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"KersaintMETA"
+	},
+	gift_dislike = {
+		180003,
+		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701144] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "케르생·META",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 9701144,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Soobrazitelny.META",
+	oxy_cost = 0,
+	skin_id = 9701140,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		761,
+		67,
+		139,
+		74,
+		0,
+		77,
+		0,
+		58,
+		62,
+		43,
+		44,
+		117
+	},
+	attrs_growth = {
+		6264,
+		337,
+		747,
+		411,
+		0,
+		534,
+		0,
+		787,
+		952,
+		0,
+		0,
+		632
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.4,
+		1.4,
+		0.75
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"KersaintMETA"
+	},
+	gift_dislike = {
+		180003,
+		180009
+	}
+}
+
+
 _G.pg.base.ship_data_statistics[9702011] = {
 	nationality = 97,
 	oxy_max = 0,

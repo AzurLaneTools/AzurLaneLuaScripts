@@ -905,7 +905,8 @@ pg.ship_data_group.all = {
 	30063,
 	30064,
 	30065,
-	30066
+	30066,
+	30067
 }
 pg.ship_data_group.get_id_list_by_group_type = {
 	[10000] = {
@@ -3176,6 +3177,9 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	[970113] = {
 		30066
 	},
+	[970114] = {
+		30067
+	},
 	[970201] = {
 		30003
 	},
@@ -4524,7 +4528,8 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		30063,
 		30064,
 		30065,
-		30066
+		30066,
+		30067
 	}
 }
 pg.base = pg.base or {}
@@ -19954,9 +19959,20 @@ end)()
 		trans_skill = {},
 		description = {
 			{
-				"한정 이벤트: 어리석은 자의 천칭",
+				"이벤트: 만월이 밝아오기 전에",
 				{
 					""
+				},
+				0
+			},
+			{
+				"소형함 건조",
+				{
+					"GETBOAT",
+					{
+						projectName = "light",
+						page = 1
+					}
 				},
 				0
 			}
@@ -19986,9 +20002,19 @@ end)()
 		trans_skill = {},
 		description = {
 			{
-				"한정 이벤트: 어리석은 자의 천칭",
+				"이벤트: 만월이 밝아오기 전에",
 				{
 					""
+				},
+				0
+			},
+			{
+				"연습 상점(랜덤 출현)",
+				{
+					"SHOP",
+					{
+						warp = "supplies"
+					}
 				},
 				0
 			}
@@ -20407,9 +20433,20 @@ end)()
 		trans_skill = {},
 		description = {
 			{
-				"한정 이벤트: 어리석은 자의 천칭",
+				"이벤트: 만월이 밝아오기 전에",
 				{
 					""
+				},
+				0
+			},
+			{
+				"소형함 건조",
+				{
+					"GETBOAT",
+					{
+						projectName = "light",
+						page = 1
+					}
 				},
 				0
 			}
@@ -21773,9 +21810,31 @@ end)()
 		trans_skill = {},
 		description = {
 			{
-				"한정 이벤트: 어리석은 자의 천칭",
+				"이벤트: 만월이 밝아오기 전에",
 				{
 					""
+				},
+				0
+			},
+			{
+				"대형함 건조, 특형함 건조",
+				{
+					"GETBOAT",
+					{
+						projectName = "special",
+						page = 1
+					}
+				},
+				0
+			},
+			{
+				"상설 UR 함선 교환",
+				{
+					"GETBOAT",
+					{
+						projectName = "heavy",
+						page = 1
+					}
 				},
 				0
 			}
@@ -22729,9 +22788,20 @@ end)()
 		trans_skill = {},
 		description = {
 			{
-				"한정 이벤트: 어리석은 자의 천칭",
+				"이벤트: 만월이 밝아오기 전에",
 				{
 					""
+				},
+				0
+			},
+			{
+				"대형함 건조",
+				{
+					"GETBOAT",
+					{
+						projectName = "heavy",
+						page = 1
+					}
 				},
 				0
 			}
@@ -41435,6 +41505,41 @@ end)()
 					"METACHARACTER",
 					{
 						autoOpenShipConfigID = 9701131
+					}
+				},
+				0
+			}
+		}
+	}
+	pg.base.ship_data_group[30067] = {
+		nationality = 97,
+		type = 1,
+		trans_type = 0,
+		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970114,
+		index_id = 30067,
+		code = 30067,
+		share_group_id = {},
+		property_hexagon = {
+			"A",
+			"C",
+			"E",
+			"A",
+			"D",
+			"D"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"이벤트: 월드 투어",
+				{
+					"METACHARACTER",
+					{
+						autoOpenShipConfigID = 9701141
 					}
 				},
 				0

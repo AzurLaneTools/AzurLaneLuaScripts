@@ -4434,6 +4434,9 @@ pg.memory_template.all = {
 	5625,
 	5631,
 	5632,
+	5641,
+	5642,
+	5643,
 	10000,
 	10001,
 	10002,
@@ -84558,6 +84561,60 @@ end)()
 			"TIANSHIMENDEBILANWUTAIRICHANG2"
 		}
 	}
+	pg.base.memory_template[5641] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "미숙한 견습생의 검사",
+		condition = "「모항 패션 컬렉션: 설레는 진료 시간」의 나폴리 스토리 오픈",
+		story = "SHISHANGTEKANXINDONGZHENLIAOSHIJIAN1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5641,
+		icon = "memory_gangqushishangtekan",
+		is_open = 0,
+		unlock_pre = {
+			"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN1"
+		}
+	}
+	pg.base.memory_template[5642] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "진료 시간의 밀회",
+		condition = "「모항 패션 컬렉션: 설레는 진료 시간」의 뉴올리언스 스토리 오픈",
+		story = "SHISHANGTEKANXINDONGZHENLIAOSHIJIAN2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5642,
+		icon = "memory_gangqushishangtekan",
+		is_open = 0,
+		unlock_pre = {
+			"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN2"
+		}
+	}
+	pg.base.memory_template[5643] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "행운을 부르는 순백의 속삭임",
+		condition = "「모항 패션 컬렉션: 설레는 진료 시간」의 팽르베 스토리 오픈",
+		story = "SHISHANGTEKANXINDONGZHENLIAOSHIJIAN3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5643,
+		icon = "memory_gangqushishangtekan",
+		is_open = 0,
+		unlock_pre = {
+			"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN3"
+		}
+	}
 	pg.base.memory_template[10000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85764,6 +85821,8 @@ end)()
 			"TACT50008"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10082] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85818,8 +85877,6 @@ end)()
 			"CESHIJQ7"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87566,6 +87623,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA16"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20097] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87620,8 +87679,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA19"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20100] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89368,6 +89425,8 @@ end)()
 			"TANSUOZHEXINZHIXUYU2"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20198] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89422,8 +89481,6 @@ end)()
 			"TANSUOZHEXINZHIXUYU5"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20201] = {
 		ship_group = 0,
 		subtitle = "",

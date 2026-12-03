@@ -20,6 +20,7 @@ pg.item_data_battleui.all = {
 	115,
 	116,
 	117,
+	119,
 	201,
 	202,
 	203,
@@ -284,6 +285,21 @@ pg.base.item_data_battleui = {}
 		desc = "옛 거리 곳곳에 번지는 화약 냄새, 탄창과 탄흔이 무언의 선율을 연주한다. 전투에 한 줄기 우아함과 위험한 기운을 더한다.",
 		id = 117,
 		icon = "117",
+		scene = {},
+		rare_display = {
+			1
+		}
+	}
+	pg.base.item_data_battleui[119] = {
+		name = "재즈의 빛",
+		key = "SkinNormal_20261203",
+		display_icon = "ui_119",
+		unlock = "월드 투어·32기에서 획득",
+		is_unlock = 1,
+		rare = 3,
+		desc = "화려하게 빛나는 레트로한 맛, 경쾌하게 터져 나오는 자유로운 재즈의 감성 . 막은 이미 올랐다―― 자, 이제 당신만의 무대를 펼쳐라!",
+		id = 119,
+		icon = "119",
 		scene = {},
 		rare_display = {
 			1

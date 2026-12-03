@@ -3709,6 +3709,13 @@ pg.skill_data_display.all = {
 	802362,
 	802365,
 	802367,
+	802413,
+	802420,
+	802421,
+	802431,
+	802432,
+	802435,
+	802437,
 	902201,
 	1010140,
 	1010143,
@@ -19180,6 +19187,34 @@ end)()
 		id = 802367,
 		name = "흔들리는 불빛의 힘-소브라지텔니 II"
 	}
+	pg.base.skill_data_display[802413] = {
+		id = 802413,
+		name = "죄악에 대한 심판입니다"
+	}
+	pg.base.skill_data_display[802420] = {
+		id = 802420,
+		name = "죄 먹는 자가 파멸을 가져오리"
+	}
+	pg.base.skill_data_display[802421] = {
+		id = 802421,
+		name = "죄 먹는 자가 파멸을 가져오리"
+	}
+	pg.base.skill_data_display[802431] = {
+		id = 802431,
+		name = "염추의 재 - 케르생Ⅰ"
+	}
+	pg.base.skill_data_display[802432] = {
+		id = 802432,
+		name = "염추의 재 - 케르생Ⅰ"
+	}
+	pg.base.skill_data_display[802435] = {
+		id = 802435,
+		name = "염추의 재 - 케르생Ⅱ"
+	}
+	pg.base.skill_data_display[802437] = {
+		id = 802437,
+		name = "염추의 재 - 케르생Ⅱ"
+	}
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
 		name = "환상의 고리"
@@ -19532,6 +19567,8 @@ end)()
 		id = 200457,
 		name = "기관 시스템 IX=XV 연계 지원 접속"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200458] = {
 		id = 200458,
 		name = "기관 시스템 IX=XV 연계 지원 접속"
@@ -19560,8 +19597,6 @@ end)()
 		id = 200500,
 		name = "알렉시스 케리브 (뉴 오더)"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200512] = {
 		id = 200512,
 		name = "메카 지원"
@@ -19934,6 +19969,8 @@ end)()
 		id = 201133,
 		name = "석산 꽃의 바다"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201135] = {
 		id = 201135,
 		name = "여우의 울부짖음"
@@ -19962,8 +19999,6 @@ end)()
 		id = 201172,
 		name = "백귀의 그림자·제2권"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201173] = {
 		id = 201173,
 		name = "백귀의 그림자·제3권"
@@ -20336,6 +20371,8 @@ end)()
 		id = 1011624,
 		name = "운명의 주사위 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1011625] = {
 		id = 1011625,
 		name = "운명의 주사위 +"
@@ -20364,8 +20401,6 @@ end)()
 		id = 1090031,
 		name = "대공 배치·몬트필리어"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090032] = {
 		id = 1090032,
 		name = "대공 배치·몬트필리어"
@@ -20738,6 +20773,8 @@ end)()
 		id = 1013020,
 		name = "얼어붙은 칼날+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1013021] = {
 		id = 1013021,
 		name = "얼어붙은 칼날+"
@@ -20766,8 +20803,6 @@ end)()
 		id = 1010960,
 		name = "특형 네임쉽! +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1010961] = {
 		id = 1010961,
 		name = "특형 네임쉽! +"
@@ -21140,6 +21175,8 @@ end)()
 		id = 1090091,
 		name = "달라진 기억·카보우르"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090092] = {
 		id = 1090092,
 		name = "달라진 기억·카보우르"
@@ -21168,8 +21205,6 @@ end)()
 		id = 1090150,
 		name = "부상 전투·쉬르쿠프"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090151] = {
 		id = 1090151,
 		name = "부상 전투·쉬르쿠프"

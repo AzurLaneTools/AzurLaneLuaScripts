@@ -190560,6 +190560,61 @@ _G.pg.base.equip_data_statistics[171162] = {
 }
 
 
+_G.pg.base.equip_data_statistics[171201] = {
+	name = "专属弹幕-凯尔圣METAI",
+	tech = 1,
+	speciality = "<[NA]>",
+	type = 1,
+	rarity = 1,
+	value_2 = 0,
+	icon = "1",
+	value_1 = "0",
+	descrip = "技能弹幕",
+	nationality = 0,
+	ammo = 10,
+	value_3 = 0,
+	id = 171201,
+	torpedo_ammo = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {},
+	weapon_id = {
+		171201
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		1,
+		19,
+		20,
+		21
+	},
+	part_sub = {
+		2,
+		3,
+		4,
+		5,
+		8,
+		13,
+		18
+	},
+	equip_parameters = {},
+	label = {}
+}
+
+
+_G.pg.base.equip_data_statistics[171202] = {
+	name = "专属弹幕-凯尔圣METAII",
+	base = 171201,
+	id = 171202,
+	weapon_id = {
+		171202
+	},
+	hidden_skill_id = {}
+}
+
+
 _G.pg.base.equip_data_statistics[180000] = {
 	name = "弗里茨副炮",
 	tech = 1,

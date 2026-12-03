@@ -8326,6 +8326,64 @@ _G.pg.base.weapon_property_2[171162] = {
 }
 
 
+_G.pg.base.weapon_property_2[171201] = {
+	torpedo_ammo = 0,
+	type = 2,
+	fire_fx = "CLFire",
+	recover_time = 0.5,
+	charge_param = "",
+	shakescreen = 0,
+	aim_type = 0,
+	action_index = "attack",
+	axis_angle = 0,
+	expose = 0,
+	angle = 360,
+	range = 50,
+	damage = 12,
+	corrected = 125,
+	min_range = 0,
+	id = 171201,
+	attack_attribute_ratio = 100,
+	fire_fx_loop_type = 1,
+	attack_attribute = 1,
+	reload_max = 400,
+	queue = 1,
+	search_type = 1,
+	effect_move = 0,
+	suppress = 0,
+	spawn_bound = "cannon",
+	fire_sfx = "battle/cannon-155mm",
+	auto_aftercast = 0,
+	initial_over_heat = 0,
+	bullet_ID = {
+		171201
+	},
+	barrage_ID = {
+		171201
+	},
+	oxy_type = {
+		1
+	},
+	search_condition = {
+		1
+	},
+	precast_param = {}
+}
+
+
+_G.pg.base.weapon_property_2[171202] = {
+	damage = 20,
+	base = 171201,
+	id = 171202,
+	bullet_ID = {
+		171201
+	},
+	barrage_ID = {
+		171202
+	}
+}
+
+
 _G.pg.base.weapon_property_2[180025] = {
 	torpedo_ammo = 0,
 	type = 2,
@@ -21471,4 +21529,224 @@ _G.pg.base.weapon_property_2[184960] = {
 	id = 184960,
 	damage = 100,
 	base = 184951
+}
+
+
+_G.pg.base.weapon_property_2[185011] = {
+	torpedo_ammo = 0,
+	type = 1,
+	fire_fx = "CLFire",
+	recover_time = 0,
+	charge_param = "",
+	shakescreen = 0,
+	aim_type = 0,
+	action_index = "attack",
+	axis_angle = 0,
+	expose = 0,
+	angle = 360,
+	range = 120,
+	damage = 15,
+	corrected = 100,
+	min_range = 0,
+	id = 185011,
+	attack_attribute_ratio = 100,
+	fire_fx_loop_type = 3,
+	attack_attribute = 1,
+	reload_max = 5000,
+	queue = 1,
+	search_type = 1,
+	effect_move = 0,
+	suppress = 0,
+	spawn_bound = "cannon",
+	fire_sfx = "battle/cannon-155mm",
+	auto_aftercast = 0,
+	initial_over_heat = 0,
+	bullet_ID = {
+		185011,
+		185011,
+		185011
+	},
+	barrage_ID = {
+		185011,
+		185012,
+		185013
+	},
+	oxy_type = {
+		1
+	},
+	search_condition = {
+		1
+	},
+	precast_param = {}
+}
+
+
+_G.pg.base.weapon_property_2[185012] = {
+	id = 185012,
+	damage = 16,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185013] = {
+	id = 185013,
+	damage = 17,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185014] = {
+	id = 185014,
+	damage = 18,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185015] = {
+	id = 185015,
+	damage = 19,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185016] = {
+	id = 185016,
+	damage = 20,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185017] = {
+	id = 185017,
+	damage = 21,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185018] = {
+	id = 185018,
+	damage = 22,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185019] = {
+	id = 185019,
+	damage = 23,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185020] = {
+	id = 185020,
+	damage = 24,
+	base = 185011
+}
+
+
+_G.pg.base.weapon_property_2[185021] = {
+	torpedo_ammo = 0,
+	type = 3,
+	fire_fx = "",
+	recover_time = 0,
+	charge_param = "",
+	shakescreen = 0,
+	aim_type = 0,
+	action_index = "",
+	axis_angle = 0,
+	expose = 0,
+	angle = 60,
+	range = 90,
+	damage = 37,
+	corrected = 100,
+	min_range = 0,
+	id = 185021,
+	attack_attribute_ratio = 100,
+	fire_fx_loop_type = 1,
+	attack_attribute = 2,
+	reload_max = 3000,
+	queue = 1,
+	search_type = 1,
+	effect_move = 0,
+	suppress = 0,
+	spawn_bound = "torpedo",
+	fire_sfx = "",
+	auto_aftercast = 0,
+	initial_over_heat = 0,
+	bullet_ID = {
+		185021
+	},
+	barrage_ID = {
+		185021
+	},
+	oxy_type = {
+		1
+	},
+	search_condition = {
+		1
+	},
+	precast_param = {}
+}
+
+
+_G.pg.base.weapon_property_2[185022] = {
+	id = 185022,
+	damage = 39,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185023] = {
+	id = 185023,
+	damage = 41,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185024] = {
+	id = 185024,
+	damage = 43,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185025] = {
+	id = 185025,
+	damage = 45,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185026] = {
+	id = 185026,
+	damage = 47,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185027] = {
+	id = 185027,
+	damage = 49,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185028] = {
+	id = 185028,
+	damage = 51,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185029] = {
+	id = 185029,
+	damage = 53,
+	base = 185021
+}
+
+
+_G.pg.base.weapon_property_2[185030] = {
+	id = 185030,
+	damage = 55,
+	base = 185021
 }

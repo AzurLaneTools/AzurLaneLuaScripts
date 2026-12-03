@@ -17090,6 +17090,37 @@ _G.pg.base.item_data_statistics[21066] = {
 }
 
 
+_G.pg.base.item_data_statistics[21067] = {
+	open_directly = 0,
+	name = "결정: 케르생·META",
+	type = 4,
+	display = "케르생·META의 능력을 상승시키는 아이템. META 연구실의 한계돌파에서 사용 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21067",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21067,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[21101] = {
 	open_directly = 0,
 	name = "결정화 내열강",
@@ -32863,6 +32894,58 @@ _G.pg.base.item_data_statistics[30437] = {
 		{
 			9,
 			2132,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30438] = {
+	open_directly = 1,
+	name = "무작위 장비스킨",
+	type = 11,
+	display = "크루즈 보상 장비스킨을 무작위로 하나 획득 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxshijiexunyou",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "111232",
+	id = 30438,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			2133,
+			1
+		},
+		{
+			9,
+			2134,
+			1
+		},
+		{
+			9,
+			2135,
+			1
+		},
+		{
+			9,
+			2136,
 			1
 		}
 	},
@@ -54841,6 +54924,43 @@ _G.pg.base.item_data_statistics[40145] = {
 			99902
 		}
 	}
+}
+
+
+_G.pg.base.item_data_statistics[40146] = {
+	open_directly = 1,
+	name = "설레는 진료 특별 패키지",
+	type = 17,
+	display = "한정 스킨과 서약의 반지 획득 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 50661,
+	is_world = 0,
+	icon = "Props/black5bundle3",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 40146,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			15006,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
 }
 
 

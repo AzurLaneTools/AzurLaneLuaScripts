@@ -102,7 +102,9 @@ pg.skill_world_display.all = {
 	802301,
 	802302,
 	802361,
-	802362
+	802362,
+	802431,
+	802432
 }
 pg.base = pg.base or {}
 pg.base.skill_world_display = {}
@@ -4500,6 +4502,22 @@ pg.base.skill_world_display = {}
 		desc_get = "",
 		id = 802362,
 		desc = "[대형 작전]\n자신의 주포 공격을 10회 할 때마다 특수 탄막 II를 전개한다. 엘리트 함대 혹은 보스 함대와 교전할 경우, 자신이 받는 피해가 6% 감소한다.",
+		desc_get_add = {},
+		desc_add = {}
+	}
+end)()
+(function ()
+	pg.base.skill_world_display[802431] = {
+		desc_get = "",
+		id = 802431,
+		desc = "[대형 작전]\n주포 공격을 15회 실시할 때마다 특수 탄막Ⅰ을 전개한다. 엘리트 함대 혹은 보스 함대와 교전할 경우, 자신이 받는 피해를 2% 경감한다.",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802432] = {
+		desc_get = "",
+		id = 802432,
+		desc = "[대형 작전]\n주포 공격을 10회 실시할 때마다 특수 탄막Ⅱ를 전개한다. 엘리트 함대 혹은 보스 함대와 교전할 경우, 자신이 받는 피해를 6% 경감한다.",
 		desc_get_add = {},
 		desc_add = {}
 	}
