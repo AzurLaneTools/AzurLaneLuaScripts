@@ -45,7 +45,8 @@ slot0.Ctor = function(slot0)
 		MainPrevPeriodCrusingChargeTipSequence.New(),
 		MainCalcHxSequence.New(),
 		MainGuideSequence.New(),
-		MainOpenSystemSequence.New()
+		MainOpenSystemSequence.New(),
+		MainManualsSequence.New()
 	}
 end
 

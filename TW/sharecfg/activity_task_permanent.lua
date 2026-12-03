@@ -48,6 +48,13 @@ pg.base.activity_task_permanent = {}
 			35004,
 			35005,
 			35006
+		},
+		drop_display = {
+			{
+				7,
+				305021,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6001] = {
@@ -81,6 +88,13 @@ pg.base.activity_task_permanent = {}
 			35024,
 			35025,
 			35026
+		},
+		drop_display = {
+			{
+				7,
+				101061,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6002] = {
@@ -101,6 +115,13 @@ pg.base.activity_task_permanent = {}
 			35031,
 			35032,
 			35033
+		},
+		drop_display = {
+			{
+				7,
+				201232,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6003] = {
@@ -134,6 +155,13 @@ pg.base.activity_task_permanent = {}
 			35051,
 			35052,
 			35053
+		},
+		drop_display = {
+			{
+				7,
+				201101,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6004] = {
@@ -161,6 +189,13 @@ pg.base.activity_task_permanent = {}
 			35065,
 			35066,
 			35067
+		},
+		drop_display = {
+			{
+				7,
+				301642,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6005] = {
@@ -188,10 +223,17 @@ pg.base.activity_task_permanent = {}
 			35079,
 			35080,
 			35081
+		},
+		drop_display = {
+			{
+				7,
+				305023,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6006] = {
-		gametip = "可獲得曼非斯限定換裝“Mystical Night”",
+		gametip = "可獲得曼非斯限定換裝「Mystical Night」",
 		banner_route = "permanent_mengfeisi",
 		gametip_extra = "最快7日獲得",
 		task_extra = "",
@@ -200,7 +242,14 @@ pg.base.activity_task_permanent = {}
 		id = 6006,
 		activity_group = 1000,
 		over_task_id = "",
-		eliminate_task_id = {}
+		eliminate_task_id = {},
+		drop_display = {
+			{
+				7,
+				102162,
+				1
+			}
+		}
 	}
 	pg.base.activity_task_permanent[6007] = {
 		gametip = "可獲得若葉限定換裝「限時聖誕Wakaba」",
@@ -227,6 +276,13 @@ pg.base.activity_task_permanent = {}
 			35093,
 			35094,
 			35095
+		},
+		drop_display = {
+			{
+				7,
+				301231,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6008] = {
@@ -254,6 +310,13 @@ pg.base.activity_task_permanent = {}
 			35107,
 			35108,
 			35109
+		},
+		drop_display = {
+			{
+				7,
+				301641,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6009] = {
@@ -275,6 +338,13 @@ pg.base.activity_task_permanent = {}
 			35115,
 			35116,
 			35117
+		},
+		drop_display = {
+			{
+				7,
+				101051,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6010] = {
@@ -287,7 +357,14 @@ pg.base.activity_task_permanent = {}
 		id = 6010,
 		activity_group = 1000,
 		over_task_id = "",
-		eliminate_task_id = {}
+		eliminate_task_id = {},
+		drop_display = {
+			{
+				7,
+				107032,
+				1
+			}
+		}
 	}
 	pg.base.activity_task_permanent[6011] = {
 		gametip = "可獲得標槍限定換裝「微速前進！」",
@@ -318,6 +395,13 @@ pg.base.activity_task_permanent = {}
 			35133,
 			35134,
 			35135
+		},
+		drop_display = {
+			{
+				7,
+				201214,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6012] = {
@@ -349,6 +433,13 @@ pg.base.activity_task_permanent = {}
 			35151,
 			35152,
 			35153
+		},
+		drop_display = {
+			{
+				7,
+				408051,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6013] = {
@@ -376,6 +467,13 @@ pg.base.activity_task_permanent = {}
 			35165,
 			35166,
 			35167
+		},
+		drop_display = {
+			{
+				7,
+				108032,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6014] = {
@@ -403,6 +501,13 @@ pg.base.activity_task_permanent = {}
 			35179,
 			35180,
 			35181
+		},
+		drop_display = {
+			{
+				7,
+				301014,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6015] = {
@@ -430,6 +535,13 @@ pg.base.activity_task_permanent = {}
 			35193,
 			35194,
 			35195
+		},
+		drop_display = {
+			{
+				7,
+				101271,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6016] = {
@@ -463,6 +575,13 @@ pg.base.activity_task_permanent = {}
 			35213,
 			35214,
 			35215
+		},
+		drop_display = {
+			{
+				7,
+				401231,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6018] = {
@@ -483,6 +602,13 @@ pg.base.activity_task_permanent = {}
 			35220,
 			35221,
 			35222
+		},
+		drop_display = {
+			{
+				5,
+				191,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6020] = {
@@ -510,6 +636,13 @@ pg.base.activity_task_permanent = {}
 			35255,
 			35256,
 			35257
+		},
+		drop_display = {
+			{
+				7,
+				301651,
+				1
+			}
 		}
 	}
 	pg.base.activity_task_permanent[6042] = {
@@ -522,7 +655,14 @@ pg.base.activity_task_permanent = {}
 		id = 6042,
 		activity_group = 1000,
 		over_task_id = "",
-		eliminate_task_id = {}
+		eliminate_task_id = {},
+		drop_display = {
+			{
+				7,
+				901011,
+				1
+			}
+		}
 	}
 	pg.base.activity_task_permanent[50522] = {
 		gametip = "",
@@ -530,6 +670,7 @@ pg.base.activity_task_permanent = {}
 		gametip_extra = "",
 		task_extra = "",
 		over_pt = 0,
+		drop_display = "",
 		activity_name = "",
 		id = 50522,
 		activity_group = 2000,

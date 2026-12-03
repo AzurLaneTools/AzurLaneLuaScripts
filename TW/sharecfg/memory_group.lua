@@ -277,6 +277,8 @@ pg.memory_group.all = {
 	382,
 	383,
 	384,
+	385,
+	386,
 	501,
 	502,
 	503,
@@ -7396,6 +7398,52 @@ end)()
 			5643
 		}
 	}
+	pg.base.memory_group[385] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51402,
+		title = "真理學院的轉學生",
+		auto_unlock = "",
+		subtype = 2,
+		id = 385,
+		group_id = "",
+		memories = {
+			5651,
+			5652,
+			5653,
+			5654,
+			5655,
+			5656,
+			5657,
+			5658,
+			5659,
+			5660,
+			5661,
+			5662,
+			5663,
+			5664,
+			5665,
+			5666,
+			5667
+		}
+	}
+	pg.base.memory_group[386] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51412,
+		title = "港區時尚特刊：美麗水世界",
+		auto_unlock = "",
+		subtype = 3,
+		id = 386,
+		group_id = "",
+		memories = {
+			5671,
+			5672,
+			5673
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		icon = "title_chara_mingshi",
@@ -7957,6 +8005,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[527] = {
 		ship_group = 10212,
 		icon = "title_chara_huonululu",
@@ -8001,8 +8051,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[529] = {
 		ship_group = 30118,
 		icon = "title_chara_buzhihuo",

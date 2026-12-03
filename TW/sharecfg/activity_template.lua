@@ -1313,7 +1313,6 @@ pg.activity_template.all = {
 	51615,
 	51616,
 	51163,
-	7000,
 	51301,
 	51302,
 	51303,
@@ -1321,7 +1320,21 @@ pg.activity_template.all = {
 	51305,
 	51306,
 	51307,
+	51401,
+	51402,
+	51403,
+	51404,
+	51405,
+	51406,
+	51407,
+	51408,
+	51409,
+	51410,
+	51412,
+	51413,
+	51689,
 	51690,
+	7000,
 	7104,
 	7305,
 	7501,
@@ -1338,6 +1351,8 @@ pg.activity_template.all = {
 	8041,
 	8125,
 	8126,
+	8140,
+	8141,
 	1092,
 	1093,
 	1094,
@@ -2718,6 +2733,7 @@ pg.activity_template.get_id_list_by_type = {
 		51103,
 		51147,
 		51612,
+		51401,
 		40189,
 		40214,
 		40230,
@@ -2809,6 +2825,7 @@ pg.activity_template.get_id_list_by_type = {
 		8019,
 		8040,
 		8125,
+		8140,
 		40165,
 		40177,
 		40337,
@@ -3336,6 +3353,10 @@ pg.activity_template.get_id_list_by_type = {
 		51301,
 		51306,
 		51307,
+		51405,
+		51406,
+		51409,
+		51689,
 		51690,
 		1103,
 		1104,
@@ -3780,6 +3801,7 @@ pg.activity_template.get_id_list_by_type = {
 		51138,
 		51157,
 		51603,
+		51407,
 		40175,
 		40184,
 		40207,
@@ -4088,6 +4110,7 @@ pg.activity_template.get_id_list_by_type = {
 		50422,
 		50493,
 		50810,
+		51413,
 		40228,
 		40276,
 		40284,
@@ -4233,6 +4256,7 @@ pg.activity_template.get_id_list_by_type = {
 		51140,
 		51610,
 		51614,
+		51408,
 		40190,
 		40215,
 		40221,
@@ -4296,6 +4320,7 @@ pg.activity_template.get_id_list_by_type = {
 		8020,
 		8041,
 		8126,
+		8141,
 		40419,
 		40425,
 		40621,
@@ -5213,6 +5238,7 @@ pg.activity_template.get_id_list_by_type = {
 		50301,
 		50412,
 		50662,
+		51412,
 		41180,
 		41308
 	},
@@ -5305,6 +5331,7 @@ pg.activity_template.get_id_list_by_type = {
 		50351,
 		50522,
 		51071,
+		51402,
 		41301
 	},
 	[94] = {
@@ -5313,6 +5340,7 @@ pg.activity_template.get_id_list_by_type = {
 		50014,
 		50352,
 		51072,
+		51403,
 		41302
 	},
 	[95] = {
@@ -5353,6 +5381,7 @@ pg.activity_template.get_id_list_by_type = {
 		51152,
 		51615,
 		51302,
+		51410,
 		41271
 	},
 	[104] = {
@@ -5488,6 +5517,7 @@ pg.activity_template.get_id_list_by_type = {
 	},
 	[174] = {
 		51607,
+		51404,
 		1000001,
 		1000021,
 		1000041,
@@ -64240,49 +64270,6 @@ end)()
 			}
 		}
 	}
-	pg.base.activity_template[7000] = {
-		mark = 20261124,
-		type = 0,
-		login_pop = 0,
-		config_id = 0,
-		is_show = 1,
-		config_client = "",
-		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
-		id = 7000,
-		page_core = "",
-		config_data = {},
-		time = {
-			"timer",
-			{
-				{
-					2026,
-					11,
-					24
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					10
-				},
-				{
-					14,
-					59,
-					59
-				}
-			}
-		},
-		page_info = {
-			class_name = "LevelDropUpPage",
-			ui_name = "LevelDropUpPage"
-		}
-	}
 	pg.base.activity_template[51301] = {
 		mark = 20261119,
 		type = 13,
@@ -64714,6 +64701,670 @@ end)()
 			}
 		}
 	}
+	pg.base.activity_template[51401] = {
+		mark = 20261203,
+		page_info = "",
+		type = 1,
+		login_pop = 0,
+		config_id = 4,
+		is_show = 0,
+		title_res_tag = "",
+		id = 51401,
+		page_core = "",
+		config_data = {
+			{
+				702131,
+				200
+			},
+			{
+				705101,
+				200
+			}
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		config_client = {
+			id = 4,
+			bg = "loadingbg/bg_build_4_act",
+			buildship_tip = "莫洛托夫、錫諾普 建造機率UP！",
+			rate_tip = {
+				"<color=#ffde38>超稀有艦船</color>：7%",
+				"<color=#d797ff>精銳艦船</color>：12%",
+				"<color=#3dc6ff>稀有艦船</color>：51%",
+				"普通艦船：30%",
+				"<color=#ffde38>莫洛托夫</color>：2%(<color=#92fc63>up!</color>)",
+				" ",
+				"<color=#ffde38>錫諾普</color>：2%(<color=#92fc63>up!</color>)"
+			}
+		}
+	}
+	pg.base.activity_template[51402] = {
+		mark = 20261203,
+		type = 93,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 1,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_1",
+		id = 51402,
+		page_core = "VeritasAcademyCoreActivityUI",
+		config_data = {
+			7001,
+			7002,
+			7003,
+			7004,
+			7005
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "VeritasAcademyMainPage",
+			ui_name = "VeritasAcademyMainPage"
+		},
+		config_client = {
+			is_showMedal = true,
+			shopItemID = 71427,
+			medal_group_id = 51409,
+			mediator = "BossRushVeritasAcademyMediator",
+			PTID = 66133,
+			scene = "BossRushVeritasAcademyScene",
+			task_id = 29207,
+			entrance_bg = "activitybanner/temp10",
+			tasks = {
+				29207
+			},
+			storys = {
+				188,
+				189,
+				190,
+				191,
+				192,
+				193,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204
+			},
+			storybg = {},
+			levelbg = {},
+			storybgm = {
+				{
+					1,
+					"story-richang-afterschool"
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51403] = {
+		mark = 20261203,
+		page_info = "",
+		type = 94,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_data = "0",
+		config_client = "",
+		title_res_tag = "",
+		id = 51403,
+		page_core = "",
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51404] = {
+		mark = 20261203,
+		type = 174,
+		login_pop = 0,
+		config_id = 51404,
+		is_show = 2,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_2",
+		id = 51404,
+		page_core = "VeritasAcademyCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "VeritasAcademyPtPage",
+			ui_name = "VeritasAcademyPtPage"
+		},
+		config_client = {
+			highValueItemSort = {
+				11,
+				19,
+				23,
+				29,
+				33,
+				37
+			}
+		}
+	}
+	pg.base.activity_template[51405] = {
+		mark = 20261203,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51405,
+		page_core = "",
+		config_data = {
+			29201,
+			29202,
+			29203,
+			29204,
+			29205,
+			29206,
+			29207,
+			29208,
+			29209,
+			29210,
+			29211
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51406] = {
+		mark = 20261203,
+		page_info = "",
+		time = "stop",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51406,
+		page_core = "",
+		config_data = {
+			23888
+		}
+	}
+	pg.base.activity_template[51407] = {
+		mark = 20261203,
+		page_info = "",
+		type = 16,
+		login_pop = 0,
+		config_id = 66133,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51407,
+		page_core = "",
+		config_data = {
+			8,
+			100
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51408] = {
+		mark = 20261203,
+		page_info = "",
+		type = 27,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51408,
+		page_core = "",
+		config_data = {
+			{
+				31916,
+				100
+			}
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51409] = {
+		mark = 20261203,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51409,
+		page_core = "",
+		config_data = {
+			25748,
+			25749,
+			25750,
+			25751,
+			25752,
+			25753,
+			25754,
+			25755,
+			25756
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51410] = {
+		mark = 20261203,
+		type = 103,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 3,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
+		id = 51410,
+		page_core = "VeritasAcademyCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "VeritasAcademyCollectPage",
+			ui_name = "VeritasAcademyCollectPage",
+			sub_ui = {
+				"VeritasAcademyCollectMsgBox"
+			}
+		},
+		config_client = {
+			furniture_theme_link = {
+				2,
+				{
+					"scene court yard",
+					{}
+				}
+			},
+			equipskin_box_link = {
+				drop_type = 2,
+				drop_id = 30390,
+				list = {
+					{
+						2,
+						{
+							"scene shop",
+							{
+								warp = "shopstreet"
+							}
+						},
+						"軍需商店兌換"
+					}
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51412] = {
+		mark = 20261203,
+		type = 86,
+		login_pop = 0,
+		config_id = 1,
+		is_show = 4,
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_3",
+		id = 51412,
+		page_core = "VeritasAcademyCoreActivityUI",
+		config_data = {
+			27820,
+			27821,
+			27822
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "VeritasAcademySkinMagazinePage",
+			ui_name = "VeritasAcademySkinMagazinePage"
+		},
+		config_client = {
+			story = {
+				{
+					"SHISHANGTEKANMEILISHUISHIJIE2"
+				},
+				{
+					"SHISHANGTEKANMEILISHUISHIJIE1"
+				},
+				{
+					"SHISHANGTEKANMEILISHUISHIJIE3"
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51413] = {
+		mark = 20261203,
+		page_info = "",
+		type = 21,
+		login_pop = 0,
+		config_id = 3,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51413,
+		page_core = "",
+		config_data = {
+			68771,
+			68772,
+			68773,
+			68774
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51689] = {
+		mark = 20261203,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51689,
+		page_core = "",
+		config_data = {
+			29212
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
 	pg.base.activity_template[51690] = {
 		mark = 20261124,
 		page_info = "",
@@ -64754,6 +65405,49 @@ end)()
 					59
 				}
 			}
+		}
+	}
+	pg.base.activity_template[7000] = {
+		mark = 20261124,
+		type = 0,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 1,
+		config_client = "",
+		title_res_tag = "VeritasAcademyCoreActivity_subtitle_4",
+		id = 7000,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					11,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "LevelDropUpPage",
+			ui_name = "LevelDropUpPage"
 		}
 	}
 	pg.base.activity_template[7104] = {
@@ -65678,6 +66372,91 @@ end)()
 					2026,
 					5,
 					21
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[8140] = {
+		mark = 20261203,
+		type = 3,
+		login_pop = 0,
+		config_id = 111,
+		is_show = 51,
+		config_client = "",
+		title_res_tag = "newserver_main",
+		id = 8140,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "NewServerLoginPage",
+			ui_name = "NewServerLoginPage"
+		}
+	}
+	pg.base.activity_template[8141] = {
+		mark = 20261203,
+		page_info = "",
+		type = 30,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 8141,
+		page_core = "",
+		config_data = {
+			103
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
 				},
 				{
 					14,
@@ -67669,6 +68448,8 @@ end)()
 			{}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[2030] = {
 		mark = 20181220,
 		page_info = "",
@@ -67924,8 +68705,6 @@ end)()
 			{}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[2047] = {
 		mark = 20200723,
 		page_info = "",
@@ -70869,6 +71648,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40212] = {
 		mark = 20201231,
 		time = "stop",
@@ -71233,8 +72014,6 @@ end)()
 			10
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40227] = {
 		mark = 20210121,
 		page_info = "",
@@ -73644,6 +74423,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40313] = {
 		mark = 20210520,
 		type = 74,
@@ -74212,8 +74993,6 @@ end)()
 			linkActID = 40328
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40328] = {
 		mark = 20210527,
 		page_info = "",
@@ -77418,6 +78197,8 @@ end)()
 			entrance_bg = "activitybanner/temp15"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40415] = {
 		mark = 20210923,
 		type = 74,
@@ -78084,8 +78865,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40430] = {
 		mark = 20210923,
 		page_info = "",
@@ -81282,6 +82061,8 @@ end)()
 			17333
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40520] = {
 		mark = 20220127,
 		time = "stop",
@@ -81879,8 +82660,6 @@ end)()
 			linkActID = 40543
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40535] = {
 		mark = 20220217,
 		type = 74,
@@ -84726,6 +85505,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40628] = {
 		mark = 20220505,
 		page_info = "",
@@ -85319,8 +86100,6 @@ end)()
 			16650
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40630] = {
 		mark = 20220526,
 		type = 74,
@@ -87458,6 +88237,8 @@ end)()
 			entrance_bg = "activitybanner/temp10"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40792] = {
 		mark = 20220915,
 		page_info = "",
@@ -87772,8 +88553,6 @@ end)()
 			ui_name = "DaFengJKSkinPage"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40809] = {
 		mark = 20220915,
 		time = "stop",
@@ -90135,6 +90914,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40983] = {
 		mark = 20221222,
 		page_info = "",
@@ -90623,8 +91404,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[41001] = {
 		mark = 20221215,
 		page_info = "",
@@ -93198,6 +93977,8 @@ end)()
 			ui_name = "OutPostPtRePage"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[41118] = {
 		mark = 20230406,
 		page_info = "",
@@ -93772,8 +94553,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[41135] = {
 		mark = 20230406,
 		page_info = "",
@@ -96759,6 +97538,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[41267] = {
 		mark = 20230803,
 		time = "stop",
@@ -97388,8 +98169,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[41289] = {
 		mark = 20230817,
 		page_info = "",
@@ -101209,6 +101988,8 @@ end)()
 			41376
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[41376] = {
 		mark = 20240403,
 		page_info = "",
@@ -101714,8 +102495,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[45013] = {
 		mark = 20200917,
 		page_info = "",
@@ -105370,6 +106149,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[45099] = {
 		mark = 20260924,
 		type = 56,
@@ -106510,8 +107291,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[45914] = {
 		mark = 20240530,
 		type = 54,
@@ -110146,6 +110925,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1000050] = {
 		mark = 20261022,
 		page_info = "",
@@ -110562,8 +111343,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1000087] = {
 		mark = 20261022,
 		page_info = "",

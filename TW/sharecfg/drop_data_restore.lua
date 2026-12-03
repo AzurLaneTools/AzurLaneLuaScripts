@@ -433,6 +433,8 @@ pg.drop_data_restore.all = {
 	663,
 	664,
 	665,
+	687,
+	688,
 	1142,
 	1143,
 	1145,
@@ -4781,6 +4783,24 @@ end)()
 		drop_id = "998334",
 		target_id = 101532
 	}
+	pg.base.drop_data_restore[687] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 687,
+		resource_num = 980,
+		drop_id = "0",
+		target_id = 301296
+	}
+	pg.base.drop_data_restore[688] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 688,
+		resource_num = 980,
+		drop_id = "0",
+		target_id = 202042
+	}
 	pg.base.drop_data_restore[1142] = {
 		target_type = 7,
 		resource_type = 1,
@@ -5393,6 +5413,8 @@ end)()
 		drop_id = "998578",
 		target_id = 301941
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[1448] = {
 		target_type = 7,
 		resource_type = 14,
@@ -5411,8 +5433,6 @@ end)()
 		drop_id = "998578",
 		target_id = 301295
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[1450] = {
 		target_type = 7,
 		resource_type = 14,
@@ -6295,6 +6315,8 @@ end)()
 		drop_id = "4932",
 		target_id = 305141
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[10021] = {
 		target_type = 7,
 		resource_type = 14,
@@ -6313,8 +6335,6 @@ end)()
 		drop_id = "4932",
 		target_id = 499021
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10023] = {
 		target_type = 7,
 		resource_type = 14,
@@ -7197,6 +7217,8 @@ end)()
 		drop_id = "998101",
 		target_id = 301842
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[10121] = {
 		target_type = 7,
 		resource_type = 14,
@@ -7215,8 +7237,6 @@ end)()
 		drop_id = "998101",
 		target_id = 408101
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10123] = {
 		target_type = 7,
 		resource_type = 14,
@@ -8099,6 +8119,8 @@ end)()
 		drop_id = "998106",
 		target_id = 105031
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[10221] = {
 		target_type = 7,
 		resource_type = 14,
@@ -8117,8 +8139,6 @@ end)()
 		drop_id = "998107",
 		target_id = 319013
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10223] = {
 		target_type = 7,
 		resource_type = 14,

@@ -137,7 +137,8 @@ pg.medal_template.all = {
 	200211,
 	200221,
 	200231,
-	200241
+	200241,
+	200251
 }
 pg.base = pg.base or {}
 pg.base.medal_template = {}
@@ -3094,6 +3095,27 @@ end)()
 		rank = 1,
 		id = 200241,
 		explain1 = "「颶風與霧靄迴廊」",
+		explain2 = "活動紀念"
+	}
+	pg.base.medal_template[200251] = {
+		target_id = "51409",
+		name = "真理學院紀念勳章",
+		target_num = 8,
+		type = 0,
+		is_out_of_print = 0,
+		count_inherit = 0,
+		desc = "雲海間浮島靜懸，學院的鐘聲悠悠回蕩。魔法光輝照亮前行的道路，一場相遇改變故事的走向。歡迎來到真理學院",
+		next = 0,
+		icon = "9251",
+		page = 2,
+		target_type = 131,
+		start = 0,
+		hide = 0,
+		label = "l_9251",
+		condition = "收集8個「真理學院的轉學生」紀念貼紙。",
+		rank = 1,
+		id = 200251,
+		explain1 = "「真理學院的轉學生」",
 		explain2 = "活動紀念"
 	}
 end)()

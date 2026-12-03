@@ -1228,6 +1228,21 @@ pg.expedition_activity_template.all = {
 	2074013,
 	2075013,
 	2076013,
+	2079101,
+	2079201,
+	2079202,
+	2079301,
+	2079302,
+	2079303,
+	2079401,
+	2079402,
+	2079403,
+	2079404,
+	2079501,
+	2079502,
+	2079503,
+	2079504,
+	2079505,
 	3000013,
 	3000113,
 	3000213,
@@ -12730,103 +12745,79 @@ end)()
 	}
 	pg.base.expedition_activity_template[1990013] = {
 		id = 1990013,
-		bonus_rate = 0,
+		bonus_rate = 5,
 		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50281,
-				596,
+				1000143,
+				8,
+				221017,
 				30
-			},
-			{
-				50261,
-				595,
-				10
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1990113] = {
 		id = 1990113,
-		bonus_rate = 0,
+		bonus_rate = 5,
 		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50281,
-				596,
+				1000143,
+				8,
+				221017,
 				40
-			},
-			{
-				50261,
-				595,
-				10
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1990213] = {
 		id = 1990213,
-		bonus_rate = 0,
+		bonus_rate = 5,
 		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50281,
-				596,
+				1000143,
+				8,
+				221017,
 				50
-			},
-			{
-				50261,
-				595,
-				10
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1991013] = {
 		id = 1991013,
-		bonus_rate = 0,
+		bonus_rate = 5,
 		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				60
-			},
-			{
-				50261,
-				595,
-				12
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1991113] = {
 		id = 1991113,
-		bonus_rate = 0,
+		bonus_rate = 5,
 		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				70
-			},
-			{
-				50261,
-				595,
-				12
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1991213] = {
 		id = 1991213,
-		bonus_rate = 0,
+		bonus_rate = 5,
 		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				80
-			},
-			{
-				50261,
-				595,
-				12
 			}
 		}
 	}
@@ -12834,103 +12825,79 @@ end)()
 (function ()
 	pg.base.expedition_activity_template[1992013] = {
 		id = 1992013,
-		bonus_rate = 0,
-		bonus_time = 0,
+		bonus_rate = 3,
+		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50281,
-				596,
+				1000143,
+				8,
+				221017,
 				90
-			},
-			{
-				50261,
-				595,
-				14
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1992113] = {
 		id = 1992113,
-		bonus_rate = 0,
-		bonus_time = 0,
+		bonus_rate = 3,
+		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50281,
-				596,
+				1000143,
+				8,
+				221017,
 				100
-			},
-			{
-				50261,
-				595,
-				14
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1992213] = {
 		id = 1992213,
-		bonus_rate = 0,
-		bonus_time = 0,
+		bonus_rate = 3,
+		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50281,
-				596,
+				1000143,
+				8,
+				221017,
 				110
-			},
-			{
-				50261,
-				595,
-				14
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1993013] = {
 		id = 1993013,
-		bonus_rate = 0,
-		bonus_time = 0,
+		bonus_rate = 3,
+		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				120
-			},
-			{
-				50261,
-				595,
-				16
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1993113] = {
 		id = 1993113,
-		bonus_rate = 0,
-		bonus_time = 0,
+		bonus_rate = 3,
+		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				150
-			},
-			{
-				50261,
-				595,
-				16
 			}
 		}
 	}
 	pg.base.expedition_activity_template[1993213] = {
 		id = 1993213,
-		bonus_rate = 0,
-		bonus_time = 0,
+		bonus_rate = 3,
+		bonus_time = 1,
 		pt_drop_display = {
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				180
-			},
-			{
-				50261,
-				595,
-				16
 			}
 		}
 	}
@@ -12940,19 +12907,16 @@ end)()
 		bonus_time = 0,
 		pt_drop_display = {
 			{
-				50282,
-				597,
-				5
+				1000144,
+				8,
+				221018,
+				10
 			},
 			{
-				50282,
-				596,
+				1000144,
+				8,
+				221017,
 				800
-			},
-			{
-				50261,
-				595,
-				18
 			}
 		}
 	}
@@ -14245,6 +14209,96 @@ end)()
 				800
 			}
 		}
+	}
+	pg.base.expedition_activity_template[2079101] = {
+		id = 2079101,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079201] = {
+		id = 2079201,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079202] = {
+		id = 2079202,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079301] = {
+		id = 2079301,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079302] = {
+		id = 2079302,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079303] = {
+		id = 2079303,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079401] = {
+		id = 2079401,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079402] = {
+		id = 2079402,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079403] = {
+		id = 2079403,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079404] = {
+		id = 2079404,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079501] = {
+		id = 2079501,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079502] = {
+		id = 2079502,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079503] = {
+		id = 2079503,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079504] = {
+		id = 2079504,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2079505] = {
+		id = 2079505,
+		bonus_rate = 0,
+		pt_drop_display = "",
+		bonus_time = 0
 	}
 	pg.base.expedition_activity_template[3000013] = {
 		id = 3000013,

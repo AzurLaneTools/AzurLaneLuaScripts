@@ -535,7 +535,13 @@ slot0.getBannerDisplays = function(slot0)
 		end
 	end
 
-	return slot1
+	return _.select(slot1, function (slot0)
+		if slot0.platform and type(slot1) == "table" and #slot1 > 0 then
+			return table.contains(slot1, PLATFORM)
+		end
+
+		return true
+	end)
 end
 
 slot0.getActiveBannerByType = function(slot0, slot1)

@@ -41155,7 +41155,6 @@ end)()
 		effect_breakout = 1199013,
 		effect_desc = "突破至5星|鑑賞解鎖：技能、郵件、委託完成",
 		effect_attr = "",
-		effect_base = "",
 		effect_preload = "",
 		need_lv = 30,
 		effect_equipment_proficiency = "",
@@ -41172,6 +41171,11 @@ end)()
 			0,
 			0,
 			196
+		},
+		effect_base = {
+			2,
+			1,
+			2
 		},
 		effect_dialog = {
 			"skill",

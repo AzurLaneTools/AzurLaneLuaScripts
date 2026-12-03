@@ -4,6 +4,7 @@ pg.gift_group = rawget(pg, "gift_group") or setmetatable({
 }, confNEO)
 pg.gift_group.all = {
 	"GA84",
+	"GA85",
 	"code2026092401",
 	"code2026092402"
 }
@@ -38,6 +39,47 @@ pg.base.gift_group = {}
 					2027,
 					5,
 					19
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.gift_group.GA85 = {
+		id = "GA85",
+		drop_list = {
+			{
+				2,
+				81463,
+				1
+			},
+			{
+				2,
+				81464,
+				1
+			}
+		},
+		active_time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2029,
+					12,
+					22
 				},
 				{
 					23,

@@ -136,43 +136,8 @@ pg.base.activity_banner = {}
 			{
 				{
 					2026,
-					11,
-					19
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
 					12,
-					2
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		}
-	}
-	pg.base.activity_banner[2] = {
-		type = 2,
-		id = 2,
-		pic = "temp2",
-		param = {
-			"scene skinshop",
-			{}
-		},
-		time = {
-			{
-				{
-					2026,
-					11,
-					24
+					3
 				},
 				{
 					0,
@@ -194,6 +159,44 @@ pg.base.activity_banner = {}
 			}
 		}
 	}
+	pg.base.activity_banner[2] = {
+		type = 2,
+		id = 2,
+		pic = "temp2",
+		param = {
+			"scene get boat",
+			{
+				projectName = "new",
+				page = 1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
 	pg.base.activity_banner[3] = {
 		type = 2,
 		id = 3,
@@ -208,8 +211,8 @@ pg.base.activity_banner = {}
 			{
 				{
 					2026,
-					11,
-					19
+					12,
+					3
 				},
 				{
 					0,
@@ -219,9 +222,9 @@ pg.base.activity_banner = {}
 			},
 			{
 				{
-					2026,
-					12,
-					2
+					2027,
+					4,
+					14
 				},
 				{
 					23,
@@ -238,15 +241,15 @@ pg.base.activity_banner = {}
 		param = {
 			"scene core activity",
 			{
-				coreName = "TwoPointFiveCoreActivityUI"
+				coreName = "VeritasAcademyCoreActivityUI"
 			}
 		},
 		time = {
 			{
 				{
 					2026,
-					11,
-					19
+					12,
+					3
 				},
 				{
 					0,
@@ -258,7 +261,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					3
+					17
 				},
 				{
 					14,
@@ -269,7 +272,6 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[5] = {
-		time = "stop",
 		type = 2,
 		id = 5,
 		pic = "temp5",
@@ -277,6 +279,32 @@ pg.base.activity_banner = {}
 			"scene charge",
 			{
 				wrap = 2
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		}
 	}
@@ -319,6 +347,43 @@ pg.base.activity_banner = {}
 		id = 7,
 		pic = "temp7",
 		param = {
+			"scene shop",
+			{
+				warp = "shopstreet"
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[8] = {
+		type = 2,
+		id = 8,
+		pic = "temp8",
+		param = {
 			"crusing"
 		},
 		time = {
@@ -342,40 +407,6 @@ pg.base.activity_banner = {}
 				},
 				{
 					23,
-					59,
-					59
-				}
-			}
-		}
-	}
-	pg.base.activity_banner[8] = {
-		type = 2,
-		id = 8,
-		pic = "temp8",
-		param = {
-			"dorm 3d select"
-		},
-		time = {
-			{
-				{
-					2026,
-					11,
-					24
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					2
-				},
-				{
-					14,
 					59,
 					59
 				}
@@ -425,8 +456,8 @@ pg.base.activity_banner = {}
 			{
 				{
 					2026,
-					11,
-					24
+					12,
+					3
 				},
 				{
 					0,

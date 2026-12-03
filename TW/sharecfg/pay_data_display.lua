@@ -118,6 +118,7 @@ pg.pay_data_display.all = {
 	2096,
 	2097,
 	2098,
+	2099,
 	4001,
 	4002,
 	4003,
@@ -365,6 +366,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		2096,
 		2097,
 		2098,
+		2099,
 		4001,
 		4002,
 		4003,
@@ -12142,6 +12144,125 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[2099] = {
+		picture = "boxSkill",
+		name = "艦艇教材禮包（2026秋）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "艦艇教材禮包（2026秋）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 100,
+		descrip_extra = "*禮包將會寄到信箱，請注意查收。",
+		limit_group = 0,
+		id = 2099,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.package66",
+		extra_gem = 0,
+		descrip = "可獲得大量教材獎勵",
+		airijp_id = "com.yostarjp.azurlane.package131",
+		name_display = "艦艇教材禮包（2026秋）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 4,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				16004,
+				1
+			},
+			{
+				2,
+				16014,
+				1
+			},
+			{
+				2,
+				16024,
+				1
+			},
+			{
+				2,
+				16003,
+				3
+			},
+			{
+				2,
+				16013,
+				3
+			},
+			{
+				2,
+				16023,
+				3
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					3
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					4,
+					14
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				16004,
+				1
+			},
+			{
+				2,
+				16014,
+				1
+			},
+			{
+				2,
+				16024,
+				1
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40023,
+				1
+			}
+		}
+	}
 	pg.base.pay_data_display[4001] = {
 		picture = "TWAndroid_l",
 		name = "GP限時補給 ",
@@ -21366,6 +21487,8 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[4911] = {
 		picture = "battlepass_1",
 		name = "特許巡遊憑證（十二期）",
@@ -21452,8 +21575,6 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[4912] = {
 		picture = "battlepass_1",
 		name = "特許巡遊憑證（十三期）",

@@ -40,6 +40,11 @@ pg.activity_series_enemy.all = {
 	6003,
 	6004,
 	6005,
+	7001,
+	7002,
+	7003,
+	7004,
+	7005,
 	1002001,
 	1002002,
 	1002003
@@ -2724,6 +2729,333 @@ pg.base.activity_series_enemy = {}
 			{
 				"huali_2",
 				2
+			}
+		},
+		defeat_story = {},
+		defeat_story_count = {},
+		use_oil_limit = {
+			0,
+			0
+		},
+		ex_count = {
+			8000,
+			20,
+			0.2,
+			1000,
+			0.8
+		}
+	}
+	pg.base.activity_series_enemy[7001] = {
+		oil = 0,
+		name = "學生宿舍",
+		type = 1,
+		pre_chapter = 0,
+		chapter_name = "簡單",
+		pos_x = "0",
+		pos_y = "0",
+		count = 0,
+		ex_count = "",
+		additional_awards_display = "",
+		profiles = "位於校園西側的學生宿舍。只屬於青春的心事正在這里悄悄萌芽。",
+		collection_group_id = 104,
+		whether_singlefight = 0,
+		id = 7001,
+		limitation = {},
+		expedition_id = {
+			2079101
+		},
+		boss_icon = {
+			{
+				"beili_2",
+				1
+			}
+		},
+		pass_awards_display = {
+			{
+				8,
+				66133,
+				40
+			},
+			{
+				2,
+				200867,
+				0
+			},
+			{
+				2,
+				59001,
+				0
+			},
+			{
+				2,
+				54012,
+				0
+			}
+		},
+		defeat_story = {},
+		defeat_story_count = {},
+		use_oil_limit = {
+			0,
+			0
+		}
+	}
+	pg.base.activity_series_enemy[7002] = {
+		oil = 0,
+		name = "飛艇碼頭",
+		type = 1,
+		pre_chapter = 7001,
+		chapter_name = "普通",
+		pos_x = "0",
+		pos_y = "0",
+		count = 0,
+		ex_count = "",
+		profiles = "飛艇靜靜停泊在雲海邊的碼頭，從這裡出發，開始一場天空之上的約會吧。",
+		collection_group_id = 105,
+		whether_singlefight = 1,
+		id = 7002,
+		limitation = {},
+		expedition_id = {
+			2079201,
+			2079202
+		},
+		boss_icon = {
+			{
+				"beili_2",
+				1
+			},
+			{
+				"yingxiong_2",
+				1
+			}
+		},
+		pass_awards_display = {
+			{
+				8,
+				66133,
+				140
+			},
+			{
+				2,
+				200868,
+				0
+			},
+			{
+				2,
+				59001,
+				0
+			},
+			{
+				2,
+				54017,
+				0
+			}
+		},
+		additional_awards_display = {
+			{
+				8,
+				66133,
+				25
+			},
+			{
+				1,
+				1,
+				0
+			}
+		},
+		defeat_story = {},
+		defeat_story_count = {},
+		use_oil_limit = {
+			0,
+			0
+		}
+	}
+	pg.base.activity_series_enemy[7003] = {
+		oil = 0,
+		name = "教學樓",
+		type = 1,
+		pre_chapter = 7002,
+		chapter_name = "困難",
+		pos_x = "0",
+		pos_y = "0",
+		count = 0,
+		ex_count = "",
+		profiles = "陽光灑滿教學樓的長廊，每一間教室都珍藏著歡笑與悸動的青春回憶。",
+		collection_group_id = 106,
+		whether_singlefight = 1,
+		id = 7003,
+		limitation = {},
+		expedition_id = {
+			2079301,
+			2079302,
+			2079303
+		},
+		boss_icon = {
+			{
+				"maliyahuanghou",
+				5
+			},
+			{
+				"moluotuofu",
+				2
+			},
+			{
+				"xinuopu",
+				5
+			}
+		},
+		pass_awards_display = {
+			{
+				8,
+				66133,
+				360
+			},
+			{
+				2,
+				200869,
+				0
+			},
+			{
+				2,
+				59001,
+				0
+			},
+			{
+				2,
+				54017,
+				0
+			}
+		},
+		additional_awards_display = {
+			{
+				8,
+				66133,
+				60
+			},
+			{
+				1,
+				1,
+				0
+			}
+		},
+		defeat_story = {},
+		defeat_story_count = {},
+		use_oil_limit = {
+			25,
+			16
+		}
+	}
+	pg.base.activity_series_enemy[7004] = {
+		oil = 0,
+		name = "星象觀測台",
+		type = 2,
+		pre_chapter = 7003,
+		chapter_name = "S.P",
+		pos_x = "0",
+		pos_y = "0",
+		count = 1,
+		ex_count = "",
+		additional_awards_display = "",
+		profiles = "用於星象學研究的星象觀測台。今晚的夜空格外清澈，想好要和誰一起在這裡看星星了嗎？",
+		collection_group_id = 107,
+		whether_singlefight = 0,
+		id = 7004,
+		limitation = {},
+		expedition_id = {
+			2079401,
+			2079402,
+			2079403,
+			2079404
+		},
+		boss_icon = {
+			{
+				"beili_2",
+				1
+			},
+			{
+				"yingxiong_2",
+				1
+			},
+			{
+				"maliyahuanghou",
+				5
+			},
+			{
+				"moluotuofu",
+				2
+			}
+		},
+		pass_awards_display = {
+			{
+				8,
+				66133,
+				800
+			},
+			{
+				2,
+				200870,
+				0
+			},
+			{
+				2,
+				59001,
+				0
+			},
+			{
+				2,
+				54016,
+				0
+			}
+		},
+		defeat_story = {},
+		defeat_story_count = {},
+		use_oil_limit = {
+			40,
+			16
+		}
+	}
+	pg.base.activity_series_enemy[7005] = {
+		oil = 0,
+		name = "圖書館",
+		type = 3,
+		pre_chapter = 7004,
+		chapter_name = "E.X",
+		pos_x = "0",
+		pos_y = "0",
+		count = 0,
+		additional_awards_display = "",
+		profiles = "表面普通的圖書館，地下卻隱藏著學院的禁書庫。此處塵封的禁忌知識，正靜靜等待再次解封。",
+		pass_awards_display = "",
+		collection_group_id = 0,
+		whether_singlefight = 0,
+		id = 7005,
+		limitation = {},
+		expedition_id = {
+			2079501,
+			2079502,
+			2079503,
+			2079504,
+			2079505
+		},
+		boss_icon = {
+			{
+				"beili_2",
+				1
+			},
+			{
+				"yingxiong_2",
+				1
+			},
+			{
+				"maliyahuanghou",
+				5
+			},
+			{
+				"moluotuofu",
+				2
+			},
+			{
+				"xinuopu",
+				5
 			}
 		},
 		defeat_story = {},

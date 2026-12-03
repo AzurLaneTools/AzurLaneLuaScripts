@@ -84,12 +84,12 @@ pg.base.voice_bgm = {}
 	pg.base.voice_bgm.LoginScene = {
 		default_bgm = "login",
 		special_bgm = "",
-		bgm = "theme-25ds-az"
+		bgm = "login"
 	}
 	pg.base.voice_bgm.NewMainScene = {
 		default_bgm = "main",
 		special_bgm = "",
-		bgm = "theme-25ds-az"
+		bgm = "main"
 	}
 	pg.base.voice_bgm.HoloLiveLinkGameView = {
 		default_bgm = "holo-fff-inst",
@@ -2334,6 +2334,31 @@ end)()
 		special_bgm = "",
 		bgm = "danmachi-3"
 	}
+	pg.base.voice_bgm.VeritasAcademyMainPage = {
+		default_bgm = "story-richang-afterschool",
+		special_bgm = "",
+		bgm = "story-richang-afterschool"
+	}
+	pg.base.voice_bgm.VeritasAcademyPtPage = {
+		default_bgm = "theme-warmwinter-daily",
+		special_bgm = "",
+		bgm = "theme-warmwinter-daily"
+	}
+	pg.base.voice_bgm.VeritasAcademyCollectPage = {
+		default_bgm = "story-richang-afterschool",
+		special_bgm = "",
+		bgm = "story-richang-afterschool"
+	}
+	pg.base.voice_bgm.VeritasAcademySkinMagazinePage = {
+		default_bgm = "story-magicschool-pv",
+		special_bgm = "",
+		bgm = "story-magicschool-pv"
+	}
+	pg.base.voice_bgm.BossRushVeritasAcademyScene = {
+		default_bgm = "story-enzecheng-theme",
+		special_bgm = "",
+		bgm = "story-enzecheng-theme"
+	}
 	pg.base.voice_bgm.ClemenceauMainRePage = {
 		default_bgm = "theme-clemenceau",
 		special_bgm = "",
@@ -2684,6 +2709,8 @@ end)()
 		special_bgm = "",
 		bgm = "theme-threat-typeV"
 	}
+end)()
+(function ()
 	pg.base.voice_bgm.YidaliV5FramePage = {
 		default_bgm = "story-shenguang-holy",
 		special_bgm = "",
@@ -2709,8 +2736,6 @@ end)()
 		special_bgm = "",
 		bgm = "doa_story1"
 	}
-end)()
-(function ()
 	pg.base.voice_bgm.DOACharacterGiftPage = {
 		default_bgm = "doa_huanzhuang",
 		special_bgm = "",
@@ -3151,6 +3176,11 @@ end)()
 		special_bgm = "",
 		bgm = "story-richang"
 	}
+	pg.base.voice_bgm.BayardCatchupPage = {
+		default_bgm = "theme-designshipVI",
+		special_bgm = "",
+		bgm = "theme-designshipVI"
+	}
 	pg.base.voice_bgm.BlackFriday2026SkinMagazinePage = {
 		default_bgm = "story-fantasyland-light",
 		special_bgm = "",
@@ -3181,6 +3211,8 @@ end)()
 		special_bgm = "",
 		bgm = "theme-25ds-az"
 	}
+end)()
+(function ()
 	pg.base.voice_bgm.TwoPointFiveAwardPage = {
 		default_bgm = "story-richang-lightsweet",
 		special_bgm = "",

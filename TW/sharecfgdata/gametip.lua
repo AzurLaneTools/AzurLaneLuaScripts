@@ -23505,6 +23505,11 @@ _G.pg.base.gametip.word_shipskin = {
 }
 
 
+_G.pg.base.gametip.word_medal = {
+	tip = "紀念章"
+}
+
+
 _G.pg.base.gametip.settings_sound_title_bgm = {
 	tip = " 背景音樂"
 }
@@ -36939,7 +36944,7 @@ _G.pg.base.gametip.help_starLightAlbum = {
  ※ 活動進行時，指揮官可在<color=#92fc63>活動頁面或回憶介面</color>通過指定入口進入「紀念貼紙」收集頁面；
  ※ 活動結束後指揮官將只能通過<color=#92fc63>回憶介面</color>指定入口進入「紀念貼紙」收集頁面；
  ※ 「紀念貼紙」可以通過完成對應活動任務獲取；
- ※ 獎勵領取介面將延長至11月18日24時；]]
+ ※ 獎勵領取介面將延長至12月23日24時；]]
 		}
 	}
 }
@@ -50303,21 +50308,21 @@ _G.pg.base.gametip.auto_battle_help = {
 			info = [[
 <color=#92fc63>作戰委託</color>說明:
 
-作戰委託系統是透過自動委託的方式通關已攻略關卡的系統，對目標關卡執行作戰委託後，等待倒數結束，即可收穫委託獎勵。作戰委託倒數計時在玩家離線時<color=#92fc63>不會暫停</color>，將繼續保持計時。
+作戰委託系統是通過自動委託的方式通關已攻略關卡的系統，對目標關卡執行作戰委託後，等待倒計時結束，即可收獲委託獎勵。作戰委託倒計時在玩家離線時<color=#92fc63>不會暫停</color>，將繼續保持計時。
 1 作戰委託系統僅能委託完成過一次<color=#92fc63>未中斷且全程自律的連續作戰</color>的關卡。
-2 單次作戰委託所需等待時間為目標關卡一次<color=#92fc63>未中斷且全程自律的連續作戰</color>通關的最短時間（<color=#92fc63>艦隊跨射不會影響時間統計</color>，僅紀錄功能上線後的通關時間）。
-3 每日可獲得<color=#92fc63>8小時作戰委託可用時間</color>，委託可用時間耗盡後，將無法進行作戰委託。每次進行作戰委託時，將<color=#92fc63>消耗與等待時間相同</color>的委託可用時間，剩餘時間<color=#92fc63>不足1次委託所需時間時，仍可完成最後一次委託</color>。委託可用時間會在<color=#92fc63>每天0時</color>重設。
+2 單次作戰委託所需等待時間為目標關卡一次<color=#92fc63>未中斷且全程自律的連續作戰</color>通關的最短時間（<color=#92fc63>艦隊跨射不會影響時間統計</color>，僅記錄功能上線後的通關時間）。
+3 每日可獲得<color=#92fc63>8小時作戰委託可用時間</color>，委託可用時間耗盡後，將無法進行作戰委託。每次進行作戰委託時，將<color=#92fc63>消耗與等待時間相同</color>的委託可用時間，剩餘時間<color=#92fc63>不足1次委託所需時間時，仍可完成最後一次委託</color>。委託可用時間會在<color=#92fc63>每天0時</color>重置。
 4 作戰委託<color=#92fc63>期間無法出擊主線關卡、活動關卡以及活動檔案</color>。
 5 作戰委託產出大講堂熟練度，使用<color=#92fc63>作戰全權委託書可以為一次作戰委託追加額外產出</color>。
 
 <color=#92fc63>作戰全權委託書</color>介紹：
 
-1 作戰全權委託書是用於<color=#92fc63>增加作戰委託產出</color>的物品，使用後可為<color=#92fc63>一次作戰委託</color>追加額外產出。可透過<color=#92fc63>每日任務</color>等途徑取得
-2 在使用作戰全權委託書追加產出的同時，還需要支付一定數量的<color=#92fc63>石油資源</color>。
+1 作戰全權委託書是用於<color=#92fc63>增加作戰委託產出</color>的物品，使用後可為<color=#92fc63>一次作戰委託</color>追加額外產出。可通過<color=#92fc63>每日任務</color>等途徑獲取
+2 在使用作戰全權委託書追加產出的同時，還需要支付一定數量的<color=#92fc63>石油資源</color>，消耗石油數量依據關卡固定，不受通關記錄所用隊伍影響。
 3 作戰全權委託書追加的額外產出將<color=#92fc63>基於關卡通關獎勵</color>，不同關卡會有不同的通關獎勵，包括<color=#92fc63>角色、物資、材料、活動掉落</color>等。
 4 使用作戰全權委託書的作戰委託會為<color=#92fc63>部分任務增加任務進度</color>。
 5 使用作戰全權委託書的作戰委託將有機率出現<color=#92fc63>緊急委託</color>，一次作戰委託最多出現一個。
-6 作戰全權委託書也可在「兌換可用時間」介面中用於<color=#92fc63>增加當日的作戰委託可用時間</color>，每本作戰全權委託書可增加<color=#92fc63>1小時</color>的委託可用時間。]]
+6 作戰全權委託書還可在「兌換可用時間」界面中用於<color=#92fc63>增加當日的作戰委託可用時間</color>，每本作戰全權委託書可增加<color=#92fc63>1小時</color>的委託可用時間。]]
 		}
 	}
 }
@@ -50893,6 +50898,186 @@ _G.pg.base.gametip.windfog_skin_stroy_finish = {
 }
 
 
+_G.pg.base.gametip.icon_frame_prefix = {
+	tip = "頭像框"
+}
+
+
+_G.pg.base.gametip.chat_frame_prefix = {
+	tip = "聊天框"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_title = {
+	tip = "每日挑戰"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_subtitle = {
+	tip = "輪流開放"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_tips = {
+	tip = "可獲得物資、艦艇教材、裝備箱等多種養成資源"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_title = {
+	tip = "限時建造"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_tips = {
+	tip = "$1、$2限時建造機率提升！"
+}
+
+
+_G.pg.base.gametip.guide_build_title = {
+	tip = "建造"
+}
+
+
+_G.pg.base.gametip.guide_build_tips = {
+	tip = "使用心智魔方和物資，拓展艦隊規模"
+}
+
+
+_G.pg.base.gametip.guide_trade_title = {
+	tip = "貿易許可證"
+}
+
+
+_G.pg.base.gametip.guide_trade_tips = {
+	tip = "購買後立即獲得500鑽，30日內每天獲得資源"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_title = {
+	tip = "換裝商店"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_tips = {
+	tip = "購買限時換裝"
+}
+
+
+_G.pg.base.gametip.guide_exercise_title = {
+	tip = "演習"
+}
+
+
+_G.pg.base.gametip.guide_exercise_tips = {
+	tip = "可獲得活動角色及物資"
+}
+
+
+_G.pg.base.gametip.guide_minigame_title = {
+	tip = "遊戲屋"
+}
+
+
+_G.pg.base.gametip.guide_minigame_tips = {
+	tip = "可獲得角色換裝或外觀裝備"
+}
+
+
+_G.pg.base.gametip.guide_cruise_title = {
+	tip = "世界巡遊"
+}
+
+
+_G.pg.base.gametip.guide_cruise_tips = {
+	tip = "可獲得多種養成資源、META艦船、魔方等"
+}
+
+
+_G.pg.base.gametip.guide_technology_title = {
+	tip = "軍部研究室"
+}
+
+
+_G.pg.base.gametip.guide_technology_tips = {
+	tip = "可獲得角色藍圖、裝備設計圖、物資等"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_title = {
+	tip = "戰術學院"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_tips = {
+	tip = "可提升角色技能等級"
+}
+
+
+_G.pg.base.gametip.guide_equipment_title = {
+	tip = "裝備研發"
+}
+
+
+_G.pg.base.gametip.guide_equipment_tips = {
+	tip = "可研發獲得高級裝備"
+}
+
+
+_G.pg.base.gametip.guide_main_title = {
+	tip = "主線"
+}
+
+
+_G.pg.base.gametip.guide_main_tips = {
+	tip = "可獲得角色、物資及多種養成資源"
+}
+
+
+_G.pg.base.gametip.guide_world_title = {
+	tip = "大型作戰"
+}
+
+
+_G.pg.base.gametip.guide_world_tips = {
+	tip = "可獲得魔方、圖紙及多種養成資源"
+}
+
+
+_G.pg.base.gametip.manuals_dont_remind_today = {
+	tip = "今日不再顯示"
+}
+
+
+_G.pg.base.gametip.guide_activity_title = {
+	tip = "活動匯總"
+}
+
+
+_G.pg.base.gametip.guide_skin_activity_title = {
+	tip = "換裝簽到"
+}
+
+
+_G.pg.base.gametip.guide_limited_activity_title = {
+	tip = "限時活動"
+}
+
+
+_G.pg.base.gametip.guide_normal_activity_title = {
+	tip = "常駐活動"
+}
+
+
+_G.pg.base.gametip.word_reward_preview = {
+	tip = "獎勵預覽"
+}
+
+
+_G.pg.base.gametip.guide_activity_link = {
+	tip = "前往"
+}
+
+
 _G.pg.base.gametip.twopointfive_role_name_1 = {
 	tip = "美莉艾拉 天使空降隊/美花莉"
 }
@@ -50905,6 +51090,111 @@ _G.pg.base.gametip.twopointfive_role_name_2 = {
 
 _G.pg.base.gametip.combatUI_stick_set = {
 	tip = "開啟自律戰鬥時的輪盤顯示"
+}
+
+
+_G.pg.base.gametip.battlepass_main_tip_2612 = {
+	tip = "2026/12/1-2027/1/31期间，完成巡游任务累计<icon name=pt w=0.5 h=0.5/>可获取<color=#854747>「凯尔圣·META 」</color>在内的丰富奖励"
+}
+
+
+_G.pg.base.gametip.battlepass_main_help_2612 = {
+	tip = {
+		{
+			info = [[
+世界巡游(2026.12.1-2027.1.31)
+
+·<color=#92fc63>开放时间</color>
+ 2026.12.1 0点 ~ 2027.1.31 23:59:59
+
+·<color=#92fc63>巡游进度说明</color>
+（1）活动期间，指挥官通过完成巡游任务，可获取「巡游点数」。
+（2）巡游任务随时间开放解锁。
+（3）每获取100点「巡游点数」即可增加1巡游进度
+（4）巡游进度提升后可以获取相应等级的奖励，巡游进度最高可达100。
+
+·<color=#92fc63>奖励规则</color>
+巡游进度奖励分为两种：
+（1）基础巡游奖励：包含<color=#ff5c5c>「凯尔圣·META」</color>、<color=#ff5c5c>心智魔方</color>、<color=#ff5c5c>高级定向蓝图·九期</color>等奖励；
+ 当巡游达到指定进度时，指挥官可以直接领取相应的基础巡游奖励。
+（2）特许巡游奖励：包含<color=#ff5c5c>优可可洛换装「小恶魔女仆的限定芭菲 </color>」、<color=#ff5c5c>钻石</color>等奖励；
+ 购买「特许巡游凭证」，且巡游达到指定进度时，可以领取特许巡游奖励。
+ 注：购买「特许巡游凭证」后，不会影响基础巡游奖励的领取。
+
+·<color=#92fc63>「特许巡游凭证」说明</color>
+（1）「特许巡游凭证」可于「商店」-「优惠礼包」中购买，购买后可立刻获得<color=#ff5c5c>1500点</color>「巡游点数」同时解锁特许巡游奖励。
+（2）「特许巡游凭证」将于<color=#ff5c5c>活动结束前一小时</color>停止售卖(即01.31 22:59:59停止)，请指挥官注意购买时间。
+
+·<color=#92fc63>任务说明</color>
+巡游任务分为两种：
+（1）每周任务 
+ 巡游任务中共有8组每周任务。自活动开始后解锁第一周任务，之后每周一的0点解锁下一组每周任务
+（2）S.P.任务
+ S.P.任务为一组特殊任务，在活动开始后会直接处于全部解锁状态。
+（3）巡游任务在解锁后将自动接取，满足任务完成条件时，会自动完成并获取对应奖励。
+
+·<color=#92fc63>「巡游任务快速完成券」说明</color>
+（1）「巡游任务快速完成券」可以在巡游任务界面使用，花费一定数量的「巡游任务快速完成券」可以直接完成大部分巡游任务
+（2）在「巡游任务快速完成券」数量不足时，指挥官可花费钻石进行补齐
+（3）每个巡游任务需要消耗的完成券数量固定，与当前任务进度无关
+（4）「巡游任务快速完成券」不会随本期活动结束而消失
+
+·<color=#ff5c5c>特别提示</color>
+（1）在本期世界巡游活动结束后，所有巡游任务将会无法继续完成，所有巡游奖励将会无法继续领取，请各位指挥官务必注意活动结束时间，提前领取奖励。
+（2）巡游进度、[特许巡游凭证]仅对本期世界巡游活动生效]]
+		}
+	}
+}
+
+
+_G.pg.base.gametip.cruise_task_help_2612 = {
+	tip = {
+		{
+			info = [[
+巡游任务说明
+
+·<color=#92fc63>开放时间</color>
+ 2026.12.1 0点 ~ 2027.1.31 23:59:59
+
+·<color=#92fc63>巡游任务分为两种</color>
+（1）每周任务
+ 巡游任务中共有8组每周任务。自活动开始后解锁第一周任务，之后每周一的0点解锁下一组每周任务。
+（2）S.P.任务
+ S.P.任务为一组特殊任务，在活动开始后会直接处于全部解锁状态。
+（3）巡游任务在解锁后将自动接取，满足任务完成条件时，会自动完成并获取对应奖励
+
+·<color=#92fc63>「巡游任务快速完成券」说明</color>
+（1）「巡游任务快速完成券」可以在巡游任务界面使用，花费一定数量的「巡游任务快速完成券」可以直接完成每周巡游任务
+（2）在「巡游任务快速完成券」数量不足时，指挥官可花费钻石进行补齐
+（3）每个巡游任务需要消耗的「巡游任务快速完成券」数量和其提供的「巡游点数」相关，与当前任务进度无关
+（4）「巡游任务快速完成券」<color=#92fc63>不会随本期活动结束而消失</color>]]
+		}
+	}
+}
+
+
+_G.pg.base.gametip.cruise_title_2612 = {
+	tip = "世界巡遊·第三十二期"
+}
+
+
+_G.pg.base.gametip.guaitan_story_reward_count = {
+	tip = "通關全部劇情後可以獲得限定紀念外觀"
+}
+
+
+_G.pg.base.gametip.auto_chapter_unlock_tip_series = {
+	tip = "完成一次未被打斷且全程自律的出擊後開啟"
+}
+
+
+_G.pg.base.gametip.easter_egg_complate = {
+	tip = "已完成階段"
+}
+
+
+_G.pg.base.gametip.easter_egg_tips = {
+	tip = "收集空想彩蛋以獲得【守護者變身】獎勵"
 }
 
 
@@ -50935,4 +51225,52 @@ _G.pg.base.gametip.world_task_main = {
 
 _G.pg.base.gametip.world_task_notask = {
 	tip = "指揮官，目前還沒有接到任務哦"
+}
+
+
+_G.pg.base.gametip.zhenli_series_help = {
+	tip = {
+		{
+			info = [[
+<b>活動時間：</b>
+·<color=#92fc63>12.03-12.17維護；</color>
+·活動期間開啟限時活動「真理學院的轉學生」。
+
+<b>活動說明：</b>
+·本次作戰分為<color=#92fc63>【作戰模式】</color>和<color=#92fc63>【劇情模式】</color>。
+·在【作戰模式】中，指揮官可上陣多隻隊伍按照順序分別挑戰各個關卡，完成關卡內全部挑戰後視為關卡通關並獲得獎勵。
+·同時，部分關卡可切換<color=#92fc63>「單隊連戰」</color>、<color=#92fc63>「多隊出擊」</color>兩種模式：
+--「單隊連戰」為單隻隊伍挑戰各個關卡。選擇「單隊連戰」模式時，每個關卡開始前角色耐久值及各類狀態均將重置。
+--「多隊出擊」為不同隊伍挑戰各個關卡。選擇「多隊出擊」模式時，可獲得額外獎勵。
+
+·指揮官可以通過作戰模式獲取「羅曼蒂克聖杯」，累計收集「羅曼蒂克聖杯」可獲得角色<color=#92fc63>「瑪麗亞皇后」</color>、裝備<color=#92fc63>「魔導秘典」</color>在內的大量獎勵。
+
+·完成【劇情模式】的全部內容後，可獲得限定紀念外觀<color=#92fc63>「魔導之力」</color>。]]
+		}
+	}
+}
+
+
+_G.pg.base.gametip.auto_battle_series_tip = {
+	tip = "※完成一次多隊出擊後，使用作戰全權委托書的作戰委托將追加多隊出擊額外獎勵"
+}
+
+
+_G.pg.base.gametip.auto_battle_series_finish_tip = {
+	tip = "※已完成多隊出擊，使用作戰全權委托書的作戰委托已追加多隊出擊額外獎勵"
+}
+
+
+_G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
+	tip = "完成一次多隊出擊後開啟"
+}
+
+
+_G.pg.base.gametip.monthsign_timer = {
+	tip = "<color=#A9F548>每日0時（GMT+8）更新</color>"
+}
+
+
+_G.pg.base.gametip.world_shop_purchase_count = {
+	tip = "兌換數量"
 }

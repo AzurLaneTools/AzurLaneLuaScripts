@@ -394,6 +394,7 @@ pg.skill_data_template.all = {
 	61150,
 	61160,
 	61170,
+	61180,
 	7000,
 	9010,
 	9020,
@@ -1496,10 +1497,19 @@ pg.skill_data_template.all = {
 	152960,
 	152970,
 	152980,
+	152990,
+	153000,
 	153050,
 	153010,
 	153020,
 	153030,
+	153060,
+	153070,
+	153080,
+	153081,
+	153082,
+	153090,
+	153100,
 	18010,
 	18040,
 	18050,
@@ -2256,6 +2266,8 @@ pg.skill_data_template.all = {
 	30732,
 	30741,
 	30742,
+	30751,
+	30752,
 	101010,
 	101020,
 	101030,
@@ -14023,6 +14035,20 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61180] = {
+		desc_get = "",
+		name = "魔導秘典",
+		type = 0,
+		max_level = 0,
+		desc = "戰鬥開始後，使先鋒領艦在30秒內炮擊、雷擊屬性提高3%，受到的傷害降低3%",
+		id = 61180,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "萊茵演習",
@@ -14149,6 +14175,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[9050] = {
 		desc_get = "",
 		name = "LuckyE",
@@ -14210,8 +14238,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[9061] = {
 		desc_get = "",
 		name = "火力全開",
@@ -21260,6 +21286,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[10890] = {
 		desc_get = "自身受到傷害降低20.0%，在隊伍中(存活)時，隊伍內所有驅逐、輕巡魚雷暴擊率提高4.0%(滿級10.0%，額外提高暴擊傷害30.0%)",
 		name = "不屈之{namecode:39}",
@@ -21353,8 +21381,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[10900] = {
 		desc_get = "",
 		name = "救援組",
@@ -29715,6 +29741,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[11880] = {
 		desc_get = "自身裝備的主炮散佈範圍降低0.5點(滿級5點)，炮擊提高3%(滿級15%)，對驅逐艦命中率提高3%(滿級15%)",
 		name = "皇家傳奇",
@@ -29812,8 +29840,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[11890] = {
 		desc_get = "自身受到的點燃傷害降低5%(滿級15%)，被點燃時間減少3秒；若在戰鬥中受到傷害，導致血量低於25%後，接下來的10秒內，自身迴避率上升10 %(滿級30%)，該效果每場戰鬥只能發動1次。",
 		name = "光焰中的奇蹟",
@@ -39177,6 +39203,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[12950] = {
 		desc_get = "",
 		name = "The Fighting G",
@@ -39238,8 +39266,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[12960] = {
 		desc_get = "",
 		name = "守護之焰",
@@ -48656,6 +48682,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[13950] = {
 		desc_get = "",
 		name = "孤城的瞭望者",
@@ -48852,8 +48880,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[13960] = {
 		desc_get = "",
 		name = "鐵血之盾",
@@ -60046,6 +60072,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[14960] = {
 		desc_get = "",
 		name = "勝利意志",
@@ -60152,8 +60180,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[14970] = {
 		desc_get = "",
 		name = "偵測支援",
@@ -71805,6 +71831,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[15960] = {
 		desc_get = "",
 		name = "砥礪的女武神",
@@ -71956,8 +71984,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[15970] = {
 		desc_get = "",
 		name = "苦澀的抉擇",
@@ -83510,6 +83536,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[16970] = {
 		desc_get = "",
 		name = "指引希望的炮火",
@@ -83607,8 +83635,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[16980] = {
 		desc_get = "",
 		name = "教廷的審判",
@@ -94826,6 +94852,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[150030] = {
 		desc_get = "",
 		name = "戰鬥共識『裁決之怒』",
@@ -94887,8 +94915,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[150040] = {
 		desc_get = "",
 		name = "情感失控『臨界爆發』",
@@ -106152,6 +106178,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[151020] = {
 		desc_get = "",
 		name = "海空強襲",
@@ -106303,8 +106331,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[151030] = {
 		desc_get = "",
 		name = "光輝突進",
@@ -117926,6 +117952,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[152130] = {
 		desc_get = "",
 		name = "筆走龍蛇",
@@ -118158,8 +118186,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[152000] = {
 		desc_get = "",
 		name = "帝國的裁決者",
@@ -128826,6 +128852,299 @@ end)()
 			}
 		}
 	}
+	pg.base.skill_data_template[152990] = {
+		desc_get = "",
+		name = "懶散頹廢的麻煩鬼",
+		type = 3,
+		max_level = 10,
+		desc = "戰鬥中，自身主炮裝填所需時間增加25%，自身首次主炮開火時，增加一輪主炮底座，自身炮擊屬性提高$3，底座增加和屬性提升效果持續至戰鬥結束；自身累計受到最大耐久值5%的傷害時觸發，自身主炮開火時觸發一輪特殊彈幕$1(威力依據技能等級)，持續至戰鬥結束；自身主炮裝填期間每受到一次傷害，下次自身主炮開火期間自身炮擊和命中屬性提高$2（最高疊加5層）",
+		id = 152990,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"1.0%",
+				"3.0%"
+			},
+			{
+				"5.0%",
+				"15.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+0.2%"
+				},
+				{
+					"1.2%",
+					"+0.2%"
+				},
+				{
+					"1.4%",
+					"+0.2%"
+				},
+				{
+					"1.6%",
+					"+0.2%"
+				},
+				{
+					"1.8%",
+					"+0.2%"
+				},
+				{
+					"2.0%",
+					"+0.2%"
+				},
+				{
+					"2.2%",
+					"+0.2%"
+				},
+				{
+					"2.4%",
+					"+0.3%"
+				},
+				{
+					"2.7%",
+					"+0.3%"
+				},
+				{
+					"3.0%"
+				}
+			},
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153000] = {
+		desc_get = "",
+		name = "受罰妄想",
+		type = 2,
+		max_level = 10,
+		desc = "戰鬥中，自身航速降低10，自身承受先鋒領艦受到的$1傷害；在戰鬥中受到傷害，導致耐久首次低於60%後，每次受到傷害時進入妄想狀態，持續10秒（每20秒最多觸發一次）：妄想期間自身副炮無法開火，承受傷害對象擴大至全體先鋒艦隊成員，承受傷害量提升至$2；妄想結束後回復自身妄想期間承受傷害$3耐久",
+		id = 153000,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"10.0%"
+			},
+			{
+				"10.0%",
+				"15.0%"
+			},
+			{
+				"20.0%",
+				"50.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%",
+					"+0.5%"
+				},
+				{
+					"6.5%",
+					"+0.5%"
+				},
+				{
+					"7.0%",
+					"+0.5%"
+				},
+				{
+					"7.5%",
+					"+0.5%"
+				},
+				{
+					"8.0%",
+					"+0.5%"
+				},
+				{
+					"8.5%",
+					"+0.5%"
+				},
+				{
+					"9.0%",
+					"+1%"
+				},
+				{
+					"10.0%"
+				}
+			},
+			{
+				{
+					"10.0%",
+					"+0.4%"
+				},
+				{
+					"10.4%",
+					"+0.4%"
+				},
+				{
+					"10.8%",
+					"+0.7%"
+				},
+				{
+					"11.5%",
+					"+0.4%"
+				},
+				{
+					"11.9%",
+					"+0.4%"
+				},
+				{
+					"12.3%",
+					"+0.7%"
+				},
+				{
+					"13.0%",
+					"+0.6%"
+				},
+				{
+					"13.6%",
+					"+0.6%"
+				},
+				{
+					"14.2%",
+					"+0.8%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"20.0%",
+					"+3.3%"
+				},
+				{
+					"23.3%",
+					"+3.3%"
+				},
+				{
+					"26.6%",
+					"+3.3%"
+				},
+				{
+					"29.9%",
+					"+3.3%"
+				},
+				{
+					"33.2%",
+					"+3.3%"
+				},
+				{
+					"36.5%",
+					"+3.3%"
+				},
+				{
+					"39.8%",
+					"+3.3%"
+				},
+				{
+					"43.1%",
+					"+3.3%"
+				},
+				{
+					"46.4%",
+					"+3.6%"
+				},
+				{
+					"50.0%"
+				}
+			}
+		}
+	}
 	pg.base.skill_data_template[153050] = {
 		desc_get = "",
 		name = "水星之名",
@@ -129275,6 +129594,546 @@ end)()
 			}
 		}
 	}
+	pg.base.skill_data_template[153060] = {
+		desc_get = "",
+		name = "藝術就是爆炸！",
+		type = 1,
+		max_level = 10,
+		desc = "戰鬥開始時，自身炮擊、裝填屬性提高$1；戰鬥中，自身主炮開火時有$2機率觸發一輪特殊彈幕$3（威力依據技能等級），被特殊彈幕命中的敵方單位8秒內命中屬性降低10%",
+		id = 153060,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"40.0%",
+				"70.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"40.0%",
+					"+3.3%"
+				},
+				{
+					"43.3%",
+					"+3.3%"
+				},
+				{
+					"46.6%",
+					"+3.3%"
+				},
+				{
+					"49.9%",
+					"+3.3%"
+				},
+				{
+					"53.2%",
+					"+3.3%"
+				},
+				{
+					"56.5%",
+					"+3.3%"
+				},
+				{
+					"59.8%",
+					"+3.3%"
+				},
+				{
+					"63.1%",
+					"+3.3%"
+				},
+				{
+					"66.4%",
+					"+3.6%"
+				},
+				{
+					"70%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.skill_data_template[153070] = {
+		desc_get = "",
+		name = "獨來獨往的收藏家",
+		type = 3,
+		max_level = 10,
+		desc = "戰鬥開始時，若主力艦隊僅由自身組成，自身造成的傷害提高$1、首輪主炮裝填時間減少$2；若主力艦隊由至少兩名角色組成，自身受到的傷害降低$1",
+		id = 153070,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"50.0%",
+				"80.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"50.0%",
+					"+3.3%"
+				},
+				{
+					"53.3%",
+					"+3.3%"
+				},
+				{
+					"56.6%",
+					"+3.3%"
+				},
+				{
+					"59.9%",
+					"+3.3%"
+				},
+				{
+					"63.2%",
+					"+3.3%"
+				},
+				{
+					"66.5%",
+					"+3.3%"
+				},
+				{
+					"69.8%",
+					"+3.3%"
+				},
+				{
+					"73.1%",
+					"+3.3%"
+				},
+				{
+					"76.4%",
+					"+3.6%"
+				},
+				{
+					"80.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153080] = {
+		desc_get = "",
+		name = "锡诺普跨射底座-1",
+		type = 0,
+		max_level = 0,
+		desc = "",
+		id = 153080,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153081] = {
+		desc_get = "",
+		name = "锡诺普跨射底座-2",
+		type = 0,
+		max_level = 0,
+		desc = "",
+		id = 153081,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153082] = {
+		desc_get = "",
+		name = "锡诺普跨射底座-3",
+		type = 0,
+		max_level = 0,
+		desc = "",
+		id = 153082,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153090] = {
+		desc_get = "",
+		name = "革命的bullet",
+		type = 1,
+		max_level = 10,
+		desc = "提升自身裝備的主炮的索敵範圍和射程至80，自身對重型護甲敵人造成的傷害提高$1；戰鬥中，自身主炮每進行5次攻擊，發射一顆特殊子彈$2（威力依據技能等級）；特殊子彈每發射2次，觸發一輪特殊彈幕$2（威力依據技能等級，特殊彈幕將對命中的敵方單位造成特殊點燃效果，特殊點燃效果每秒結算一次，每次結算造成160點傷害，特殊點燃效果持續8秒）；每次觸發特殊彈幕後，清除自身受到的普通點燃狀態",
+		id = 153090,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"20.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.6%"
+				},
+				{
+					"6.6%",
+					"+1.6%"
+				},
+				{
+					"8.2%",
+					"+1.8%"
+				},
+				{
+					"10.0%",
+					"+1.6%"
+				},
+				{
+					"11.6%",
+					"+1.6%"
+				},
+				{
+					"13.2%",
+					"+1.8%"
+				},
+				{
+					"15.0%",
+					"+1.6%"
+				},
+				{
+					"16.6%",
+					"+1.6%"
+				},
+				{
+					"18.2%",
+					"+1.8%"
+				},
+				{
+					"20.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153100] = {
+		desc_get = "",
+		name = "革命互助同盟",
+		type = 2,
+		max_level = 10,
+		desc = "隊伍中存在其他北方聯合陣營角色，隊伍中北方聯合陣營角色受到的點燃傷害降低$1；戰鬥開始後每5秒或防空炮開火時，自身防空屬性提高$2，持續至戰鬥結束，防空屬性提高效果最多疊加3層，效果疊加至滿層時，回復全體先鋒的耐久5.0%（回復效果每場戰鬥僅能觸發一次），同時使自身受到的傷害降低$3，傷害降低效果持續至戰鬥結束",
+		id = 153100,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"1.5%",
+				"6.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"1.5%",
+					"+0.5%"
+				},
+				{
+					"2.0%",
+					"+0.5%"
+				},
+				{
+					"2.5%",
+					"+0.5%"
+				},
+				{
+					"3.0%",
+					"+0.5%"
+				},
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			}
+		}
+	}
 	pg.base.skill_data_template[18010] = {
 		desc_get = "",
 		name = "MKV型穿甲彈 +",
@@ -129566,8 +130425,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[18100] = {
 		desc_get = "戰鬥開始時，生成4面旋轉的護盾，每個護盾阻擋8發子彈，護盾持續<color=#92fc63FF>5</color>秒(滿級<color=#92fc63FF>15</color>秒)，每隔30秒再次生成該護盾",
 		name = "全方位裝甲 +",
@@ -138639,6 +139496,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[19540] = {
 		desc_get = "",
 		name = "探究之霧雨",
@@ -140023,8 +140882,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[19659] = {
 		desc_get = "",
 		name = "布雷斯特展示關卡用",
@@ -145466,6 +146323,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[20322] = {
 		desc_get = "",
 		name = "全彈發射II",
@@ -145606,8 +146465,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[21032] = {
 		desc_get = "",
 		name = "全彈發射II",
@@ -146868,6 +147725,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[22311] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -147008,8 +147867,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[23041] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -148270,6 +149127,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[28221] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -148410,8 +149269,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[28271] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -149676,6 +150533,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29401] = {
 		desc_get = "",
 		name = "專屬彈幕-確捷I",
@@ -149816,8 +150675,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29451] = {
 		desc_get = "",
 		name = "專屬彈幕-克里夫蘭(μ兵裝)I",
@@ -151082,6 +151939,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29921] = {
 		desc_get = "",
 		name = "專屬彈幕-朱塞佩·加里波底 I",
@@ -151222,8 +152081,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29971] = {
 		desc_get = "",
 		name = "專屬彈幕-古比雪夫I",
@@ -152484,6 +153341,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[30441] = {
 		desc_get = "",
 		name = "專屬彈幕-七省I",
@@ -152624,8 +153483,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[30491] = {
 		desc_get = "",
 		name = "專屬彈幕-維托里奧·庫尼貝爾蒂I",
@@ -153355,6 +154212,34 @@ end)()
 		max_level = 1,
 		desc = "主炮每進行20次攻擊，觸發專屬彈幕-水星號II",
 		id = 30742,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30751] = {
+		desc_get = "",
+		name = "專屬彈幕-莫洛托夫I",
+		type = 1,
+		max_level = 1,
+		desc = "主炮每進行12次攻擊，觸發專屬彈幕-莫洛托夫I",
+		id = 30751,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30752] = {
+		desc_get = "",
+		name = "專屬彈幕-莫洛托夫II",
+		type = 1,
+		max_level = 1,
+		desc = "主炮每進行8次攻擊，觸發專屬彈幕-莫洛托夫II",
+		id = 30752,
 		system_transform = {},
 		world_death_mark = {
 			1
@@ -156346,6 +157231,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[105020] = {
 		desc_get = "",
 		name = "二重存在之狐",
@@ -157435,8 +158322,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[105140] = {
 		desc_get = "",
 		name = "野性的二元論",
@@ -165445,6 +166330,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[108100] = {
 		desc_get = "",
 		name = "Amp Laser Circus",
@@ -166494,8 +167381,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[108250] = {
 		desc_get = "",
 		name = "那什麼光線！+",
@@ -173771,6 +174656,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[111090] = {
 		desc_get = "",
 		name = "神秘計劃",
@@ -174965,8 +175852,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[111120] = {
 		desc_get = "",
 		name = "鯛魚燒，超喜歡",
@@ -182913,6 +183798,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[190100] = {
 		desc_get = "",
 		name = "航路導引之風",
@@ -184091,8 +184978,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800060] = {
 		desc_get = "",
 		name = "戰憶之櫻",
@@ -187902,6 +188787,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800550] = {
 		desc_get = "",
 		name = "歷戰騎士的榮耀",
@@ -188400,8 +189287,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800610] = {
 		desc_get = "",
 		name = "命運的未來視",
@@ -193155,6 +194040,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801085] = {
 		desc_get = "",
 		name = "破敵之炬·金伯利I",
@@ -193770,8 +194657,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801161] = {
 		desc_get = "",
 		name = "構造之理·羅德尼I",
@@ -198825,6 +199710,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801637] = {
 		desc_get = "",
 		name = "逐光之焰·安德烈亞·多里亞II",
@@ -199404,8 +200291,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801705] = {
 		desc_get = "",
 		name = "破敵之炬·內華達I",
@@ -204098,6 +204983,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[802201] = {
 		desc_get = "",
 		name = "逐光之焰·{namecode:421}I",
@@ -204636,8 +205523,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[802301] = {
 		desc_get = "",
 		name = "逐光之焰·{namecode:446}I",
@@ -210104,6 +210989,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1017160] = {
 		desc_get = "",
 		name = "暗影無形 +",
@@ -211427,8 +212314,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1012940] = {
 		desc_get = "",
 		name = "For The Queen +",
@@ -224079,6 +224964,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1090130] = {
 		desc_get = "",
 		name = "快速裝填·{namecode:33}",
@@ -225416,8 +226303,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1090250] = {
 		desc_get = "",
 		name = "雷擊指揮·彗星",

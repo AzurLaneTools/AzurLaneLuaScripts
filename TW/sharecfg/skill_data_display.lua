@@ -2085,6 +2085,11 @@ pg.skill_data_display.all = {
 	152971,
 	152972,
 	152983,
+	152991,
+	152993,
+	152995,
+	153002,
+	153009,
 	153051,
 	153011,
 	153021,
@@ -2093,6 +2098,10 @@ pg.skill_data_display.all = {
 	153031,
 	153032,
 	153033,
+	153091,
+	153092,
+	153101,
+	153102,
 	18010,
 	18040,
 	18041,
@@ -12639,6 +12648,26 @@ end)()
 		id = 152983,
 		name = "來自水星的引航人 +"
 	}
+	pg.base.skill_data_display[152991] = {
+		id = 152991,
+		name = "懶散頹廢的麻煩鬼"
+	}
+	pg.base.skill_data_display[152993] = {
+		id = 152993,
+		name = "懶散頹廢的麻煩鬼"
+	}
+	pg.base.skill_data_display[152995] = {
+		id = 152995,
+		name = "懶散頹廢的麻煩鬼"
+	}
+	pg.base.skill_data_display[153002] = {
+		id = 153002,
+		name = "沉溺妄想"
+	}
+	pg.base.skill_data_display[153009] = {
+		id = 153009,
+		name = "受罰妄想"
+	}
 	pg.base.skill_data_display[153051] = {
 		id = 153051,
 		name = "水星之名"
@@ -12671,6 +12700,22 @@ end)()
 		id = 153033,
 		name = "超重型火力網 +"
 	}
+	pg.base.skill_data_display[153091] = {
+		id = 153091,
+		name = "Коктейль Молотова"
+	}
+	pg.base.skill_data_display[153092] = {
+		id = 153092,
+		name = "Molotovin leipäkori "
+	}
+	pg.base.skill_data_display[153101] = {
+		id = 153101,
+		name = "革命互助同盟"
+	}
+	pg.base.skill_data_display[153102] = {
+		id = 153102,
+		name = "革命互助同盟"
+	}
 	pg.base.skill_data_display[18010] = {
 		id = 18010,
 		name = "MKV型穿甲彈 +"
@@ -12679,6 +12724,8 @@ end)()
 		id = 18040,
 		name = "潛力爆發 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[18041] = {
 		id = 18041,
 		name = "潛力爆發 +"
@@ -12715,8 +12762,6 @@ end)()
 		id = 18150,
 		name = "Iron Sight Caliber +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[18180] = {
 		id = 18180,
 		name = "{namecode:164}流·六蓮雷 +"
@@ -13081,6 +13126,8 @@ end)()
 		id = 19141,
 		name = "兩手準備"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19150] = {
 		id = 19150,
 		name = "Iron Sight Caliber"
@@ -13117,8 +13164,6 @@ end)()
 		id = 19200,
 		name = "戰場嗅覺"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19210] = {
 		id = 19210,
 		name = "特殊炮擊訓練"
@@ -13483,6 +13528,8 @@ end)()
 		id = 19562,
 		name = "邪龍艦裝·守護之環"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19563] = {
 		id = 19563,
 		name = "邪龍艦裝·守護之環"
@@ -13519,8 +13566,6 @@ end)()
 		id = 19602,
 		name = "飛行試驗·一齊攻擊"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19603] = {
 		id = 19603,
 		name = "飛行試驗·一齊攻擊 +"
@@ -13885,6 +13930,8 @@ end)()
 		id = 20132,
 		name = "全彈發射II"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[20133] = {
 		id = 20133,
 		name = "全彈發射III"
@@ -13921,8 +13968,6 @@ end)()
 		id = 20232,
 		name = "全彈發射II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[20241] = {
 		id = 20241,
 		name = "全彈發射I"
@@ -14287,6 +14332,8 @@ end)()
 		id = 22251,
 		name = "全彈發射I"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[22252] = {
 		id = 22252,
 		name = "全彈發射II"
@@ -14323,8 +14370,6 @@ end)()
 		id = 23011,
 		name = "全彈發射I"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[23012] = {
 		id = 23012,
 		name = "全彈發射II"
@@ -14689,6 +14734,8 @@ end)()
 		id = 29032,
 		name = "專屬彈幕-威廉·D·波特II"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29041] = {
 		id = 29041,
 		name = "專屬彈幕-約翰斯頓I"
@@ -14725,8 +14772,6 @@ end)()
 		id = 29081,
 		name = "專屬彈幕-標槍I"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29082] = {
 		id = 29082,
 		name = "專屬彈幕-標槍II"
@@ -15091,6 +15136,8 @@ end)()
 		id = 29533,
 		name = "專屬彈幕-雷諾II"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29541] = {
 		id = 29541,
 		name = "专属弹幕-圣女贞德I"
@@ -15127,8 +15174,6 @@ end)()
 		id = 29691,
 		name = "专属弹幕-艾伦·萨姆纳I"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29692] = {
 		id = 29692,
 		name = "专属弹幕-艾伦·萨姆纳II"
@@ -15493,6 +15538,8 @@ end)()
 		id = 30671,
 		name = "專屬彈幕-科勒特I"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[30672] = {
 		id = 30672,
 		name = "專屬彈幕-科勒特II"
@@ -15529,8 +15576,6 @@ end)()
 		id = 39001,
 		name = "強化-II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[39002] = {
 		id = 39002,
 		name = "強化-III"
@@ -15895,6 +15940,8 @@ end)()
 		id = 105120,
 		name = "夢見好夢的「WAVE」"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[105131] = {
 		id = 105131,
 		name = "MP「2/3」"
@@ -15931,8 +15978,6 @@ end)()
 		id = 105153,
 		name = "ATK UP!"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[105154] = {
 		id = 105154,
 		name = "BOOST!"
@@ -16297,6 +16342,8 @@ end)()
 		id = 106549,
 		name = "鏢無虛發"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[106551] = {
 		id = 106551,
 		name = "鏢無虛發 +"
@@ -16333,8 +16380,6 @@ end)()
 		id = 106591,
 		name = "宅女的休閒時刻"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[107010] = {
 		id = 107010,
 		name = "冒失娘？"
@@ -16699,6 +16744,8 @@ end)()
 		id = 109061,
 		name = "祝福旋律"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[109062] = {
 		id = 109062,
 		name = "祝福旋律"
@@ -16735,8 +16782,6 @@ end)()
 		id = 109100,
 		name = "武裝魅惑"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[109110] = {
 		id = 109110,
 		name = "完美願望"
@@ -17101,6 +17146,8 @@ end)()
 		id = 111116,
 		name = "變形·刃 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[111120] = {
 		id = 111120,
 		name = "鯛魚燒，超喜歡"
@@ -17137,8 +17184,6 @@ end)()
 		id = 111154,
 		name = "不要過來！！"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[111156] = {
 		id = 111156,
 		name = "不要過來！！"
@@ -17503,6 +17548,8 @@ end)()
 		id = 115143,
 		name = "食時之城"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[115151] = {
 		id = 115151,
 		name = "神威靈裝·三番"
@@ -17539,8 +17586,6 @@ end)()
 		id = 115220,
 		name = "冰壁防禦"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[117019] = {
 		id = 117019,
 		name = "壓制：戰線構築"
@@ -17905,6 +17950,8 @@ end)()
 		id = 600149,
 		name = "守望相助-英王喬治五世"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[600150] = {
 		id = 600150,
 		name = "雙魚之絆"
@@ -17941,8 +17988,6 @@ end)()
 		id = 600171,
 		name = "生命之球"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[600172] = {
 		id = 600172,
 		name = "生命之球"
@@ -18307,6 +18352,8 @@ end)()
 		id = 800391,
 		name = "災厄還復來"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[800392] = {
 		id = 800392,
 		name = "災厄還復來"
@@ -18343,8 +18390,6 @@ end)()
 		id = 800431,
 		name = "目標與共識"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[800440] = {
 		id = 800440,
 		name = "看破與協作"
@@ -18709,6 +18754,8 @@ end)()
 		id = 801203,
 		name = "魔導書的審判"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[801204] = {
 		id = 801204,
 		name = "魔導書的審判"
@@ -18745,8 +18792,6 @@ end)()
 		id = 801262,
 		name = "逐光之焰·福煦II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[801294] = {
 		id = 801294,
 		name = "理事會制式MKXIII型外部軌道炮"
@@ -19111,6 +19156,8 @@ end)()
 		id = 802191,
 		name = "防護器械"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[802201] = {
 		id = 802201,
 		name = "逐光之焰·{namecode:421}I"
@@ -19147,8 +19194,6 @@ end)()
 		id = 802171,
 		name = "逐光之焰·{namecode:423}I"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[802172] = {
 		id = 802172,
 		name = "逐光之焰·{namecode:423}II"
@@ -19513,6 +19558,8 @@ end)()
 		id = 200349,
 		name = "行其諭"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200351] = {
 		id = 200351,
 		name = "信仰加護-Iris"
@@ -19549,8 +19596,6 @@ end)()
 		id = 200456,
 		name = "「機關系統IX=XV連協支援存取」"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200457] = {
 		id = 200457,
 		name = "「機關系統IX=XV連協支援存取」"
@@ -19915,6 +19960,8 @@ end)()
 		id = 201028,
 		name = "變革之路"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201030] = {
 		id = 201030,
 		name = "蒼藍之約"
@@ -19951,8 +19998,6 @@ end)()
 		id = 201132,
 		name = "雲開霧散"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201133] = {
 		id = 201133,
 		name = "盛放的彼岸花"
@@ -20317,6 +20362,8 @@ end)()
 		id = 1010731,
 		name = "鬼神 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1010732] = {
 		id = 1010732,
 		name = "鬼神 +"
@@ -20353,8 +20400,6 @@ end)()
 		id = 1010250,
 		name = "標槍突襲 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1010251] = {
 		id = 1010251,
 		name = "標槍突襲 +"
@@ -20719,6 +20764,8 @@ end)()
 		id = 1014070,
 		name = "除惡務盡 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1014071] = {
 		id = 1014071,
 		name = "除惡務盡 +"
@@ -20755,8 +20802,6 @@ end)()
 		id = 1013023,
 		name = "冰結鋒芒+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1013883] = {
 		id = 1013883,
 		name = "迅擊鐵翼 +"
@@ -21121,6 +21166,8 @@ end)()
 		id = 1090151,
 		name = "水面作戰·速科夫"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090170] = {
 		id = 1090170,
 		name = "穿甲防護·{namecode:57}"
@@ -21157,8 +21204,6 @@ end)()
 		id = 1090230,
 		name = "穿甲彈精通·{namecode:404}"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090231] = {
 		id = 1090231,
 		name = "穿甲彈精通·{namecode:404}"

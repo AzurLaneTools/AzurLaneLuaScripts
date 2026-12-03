@@ -30028,6 +30028,131 @@ _G.pg.base.item_data_statistics[30389] = {
 }
 
 
+_G.pg.base.item_data_statistics[30390] = {
+	open_directly = 1,
+	name = "外觀裝備箱(心動魔學院)",
+	type = 11,
+	display = "可以獲得一件隨機的心動魔學院風格外觀裝備",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxzhenlixueyuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "30387",
+	id = 30390,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4474,
+			1
+		},
+		{
+			9,
+			4475,
+			1
+		},
+		{
+			9,
+			4476,
+			1
+		},
+		{
+			9,
+			4477,
+			1
+		},
+		{
+			9,
+			4478,
+			1
+		},
+		{
+			9,
+			4479,
+			1
+		},
+		{
+			9,
+			4480,
+			1
+		},
+		{
+			9,
+			4481,
+			1
+		},
+		{
+			9,
+			4482,
+			1
+		},
+		{
+			9,
+			4483,
+			1
+		},
+		{
+			9,
+			4484,
+			1
+		},
+		{
+			9,
+			4485,
+			1
+		},
+		{
+			9,
+			4486,
+			1
+		},
+		{
+			9,
+			4487,
+			1
+		},
+		{
+			9,
+			4488,
+			1
+		},
+		{
+			9,
+			4489,
+			1
+		},
+		{
+			9,
+			4490,
+			1
+		},
+		{
+			9,
+			4491,
+			1
+		}
+	},
+	price = {
+		1,
+		7000
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[30401] = {
 	open_directly = 1,
 	name = "外觀裝備箱(世界巡遊)",
@@ -47219,6 +47344,219 @@ _G.pg.base.item_data_statistics[30573] = {
 		{
 			9,
 			4473,
+			1
+		}
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30574] = {
+	open_directly = 0,
+	name = "定向外觀裝備箱(心動魔學院)",
+	type = 13,
+	display = "使用後可從「光暗夜想曲」主題外觀裝備中任意選擇一種獲得1個",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop_appointed",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxzhenlixueyuanzixuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 30574,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4474,
+			1
+		},
+		{
+			9,
+			4475,
+			1
+		},
+		{
+			9,
+			4476,
+			1
+		},
+		{
+			9,
+			4477,
+			1
+		},
+		{
+			9,
+			4478,
+			1
+		},
+		{
+			9,
+			4479,
+			1
+		},
+		{
+			9,
+			4480,
+			1
+		},
+		{
+			9,
+			4481,
+			1
+		},
+		{
+			9,
+			4482,
+			1
+		},
+		{
+			9,
+			4483,
+			1
+		},
+		{
+			9,
+			4484,
+			1
+		},
+		{
+			9,
+			4485,
+			1
+		},
+		{
+			9,
+			4486,
+			1
+		},
+		{
+			9,
+			4487,
+			1
+		},
+		{
+			9,
+			4488,
+			1
+		},
+		{
+			9,
+			4489,
+			1
+		},
+		{
+			9,
+			4490,
+			1
+		},
+		{
+			9,
+			4491,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			9,
+			4474,
+			1
+		},
+		{
+			9,
+			4475,
+			1
+		},
+		{
+			9,
+			4476,
+			1
+		},
+		{
+			9,
+			4477,
+			1
+		},
+		{
+			9,
+			4478,
+			1
+		},
+		{
+			9,
+			4479,
+			1
+		},
+		{
+			9,
+			4480,
+			1
+		},
+		{
+			9,
+			4481,
+			1
+		},
+		{
+			9,
+			4482,
+			1
+		},
+		{
+			9,
+			4483,
+			1
+		},
+		{
+			9,
+			4484,
+			1
+		},
+		{
+			9,
+			4485,
+			1
+		},
+		{
+			9,
+			4486,
+			1
+		},
+		{
+			9,
+			4487,
+			1
+		},
+		{
+			9,
+			4488,
+			1
+		},
+		{
+			9,
+			4489,
+			1
+		},
+		{
+			9,
+			4490,
+			1
+		},
+		{
+			9,
+			4491,
 			1
 		}
 	},
@@ -103559,6 +103897,111 @@ _G.pg.base.item_data_statistics[81452] = {
 			60
 		}
 	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81463] = {
+	open_directly = 1,
+	name = "恋天使的呼唤",
+	type = 17,
+	display = "等你很久了哦，指挥官~这里是恋天使构造的秘密空间，是独属于恋人的二人世界。能进入这里就说明……你的心已经属于我了呢，嘿嘿~ ",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daofeng_8",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908112",
+	id = 81463,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			301296,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81464] = {
+	open_directly = 1,
+	name = "白羽的祈祷",
+	type = 17,
+	display = "愿主人在穿越密林时，前路皆化坦途，平安抵达黛朵身边……啊，是主人？黛朵刚刚还在心中祈愿，您竟真的如回应般出现了呢……",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daiduo_3",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908113",
+	id = 81464,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			202042,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81471] = {
+	open_directly = 0,
+	name = "兒童套餐玩具",
+	type = 1,
+	display = "兒童餐附贈的玩具，是她專門為你準備的 ——「無論你作何選擇，我都將一如既往地支持你、愛你~！」",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/ertongtaocanwanju",
+	order = 0,
+	rarity = 3,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 81471,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
 	price = {},
 	index = {},
 	shiptrans_id = {},

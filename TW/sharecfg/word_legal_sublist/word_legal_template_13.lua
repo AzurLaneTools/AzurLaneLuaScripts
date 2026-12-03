@@ -4,6 +4,23 @@ slot0.word_legal_template_13 = {}
 slot1 = slot0.word_legal_template_13
 
 temp = function()
+	uv0["四"] = {
+		["萬"] = {
+			["十"] = {
+				this = true
+			}
+		},
+		["糸"] = {
+			["乃"] = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["冒"] = {
 		["險"] = {
 			["加"] = {
@@ -477,18 +494,6 @@ temp()
 temp = function()
 	uv0["幻"] = {
 		["想"] = {
-			["號"] = {
-				this = true
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["珍"] = {
-		["珠"] = {
 			["號"] = {
 				this = true
 			}

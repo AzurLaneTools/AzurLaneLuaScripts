@@ -609,6 +609,7 @@ pg.fleet_tech_ship_template.all = {
 	70208,
 	70209,
 	70210,
+	70213,
 	79903,
 	70301,
 	70302,
@@ -621,6 +622,8 @@ pg.fleet_tech_ship_template.all = {
 	70507,
 	70508,
 	70509,
+	70510,
+	70511,
 	70701,
 	79901,
 	79902,
@@ -723,6 +726,7 @@ pg.fleet_tech_ship_template.all = {
 	970208,
 	970209,
 	970210,
+	970211,
 	970212,
 	970213,
 	970301,
@@ -13311,6 +13315,24 @@ end)()
 			2
 		}
 	}
+	pg.base.fleet_tech_ship_template[70213] = {
+		max_star = 6,
+		pt_level = 32,
+		add_level_attr = 2,
+		pt_upgrage = 42,
+		add_get_attr = 1,
+		add_level_value = 2,
+		class = 70204,
+		id = 70213,
+		add_get_value = 1,
+		pt_get = 20,
+		add_get_shiptype = {
+			2
+		},
+		add_level_shiptype = {
+			2
+		}
+	}
 	pg.base.fleet_tech_ship_template[79903] = {
 		max_star = 6,
 		pt_level = 50,
@@ -13560,6 +13582,50 @@ end)()
 		id = 70509,
 		add_get_value = 2,
 		pt_get = 44,
+		add_get_shiptype = {
+			4,
+			5,
+			10
+		},
+		add_level_shiptype = {
+			4,
+			5,
+			10
+		}
+	}
+	pg.base.fleet_tech_ship_template[70510] = {
+		max_star = 6,
+		pt_level = 66,
+		add_level_attr = 2,
+		pt_upgrage = 88,
+		add_get_attr = 1,
+		add_level_value = 1,
+		class = 70506,
+		id = 70510,
+		add_get_value = 2,
+		pt_get = 44,
+		add_get_shiptype = {
+			4,
+			5,
+			10
+		},
+		add_level_shiptype = {
+			4,
+			5,
+			10
+		}
+	}
+	pg.base.fleet_tech_ship_template[70511] = {
+		max_star = 5,
+		pt_level = 42,
+		add_level_attr = 2,
+		pt_upgrage = 56,
+		add_get_attr = 1,
+		add_level_value = 1,
+		class = 70505,
+		id = 70511,
+		add_get_value = 1,
+		pt_get = 28,
 		add_get_shiptype = {
 			4,
 			5,
@@ -15250,6 +15316,8 @@ end)()
 			24
 		}
 	}
+end)()
+(function ()
 	pg.base.fleet_tech_ship_template[960020] = {
 		max_star = 5,
 		pt_level = 10,
@@ -15316,8 +15384,6 @@ end)()
 			21
 		}
 	}
-end)()
-(function ()
 	pg.base.fleet_tech_ship_template[970102] = {
 		max_star = 5,
 		pt_level = 13,
@@ -15711,6 +15777,24 @@ end)()
 		id = 970210,
 		add_get_value = 1,
 		pt_get = 10,
+		add_get_shiptype = {
+			2
+		},
+		add_level_shiptype = {
+			2
+		}
+	}
+	pg.base.fleet_tech_ship_template[970211] = {
+		max_star = 6,
+		pt_level = 19,
+		add_level_attr = 8,
+		pt_upgrage = 26,
+		add_get_attr = 2,
+		add_level_value = 1,
+		class = 970211,
+		id = 970211,
+		add_get_value = 1,
+		pt_get = 13,
 		add_get_shiptype = {
 			2
 		},

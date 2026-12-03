@@ -609,19 +609,31 @@ slot0.readyToAchieve = function(slot0)
 			return false
 		end,
 		[ActivityConst.ACTIVITY_TYPE_TASK_POOL] = function (slot0)
-			slot2 = getProxy(TaskProxy)
+			slot1 = slot0:getConfig("config_client") or {}
+			slot2 = getProxy(ActivityProxy)
+
+			for slot6, slot7 in ipairs({
+				"pt_act",
+				"task_act"
+			}) do
+				if slot1[slot7] and slot8 ~= 0 and slot2:getActivityById(slot8) and slot9:readyToAchieve() then
+					return true
+				end
+			end
+
+			slot4 = getProxy(TaskProxy)
 
 			if slot0.data1 >= #slot0:getConfig("config_data") then
 				return false
 			end
 
-			slot3 = pg.TimeMgr.GetInstance()
+			slot5 = pg.TimeMgr.GetInstance()
 
-			if (slot3:DiffDay(slot0:getStartTime(), slot3:GetServerTime()) + 1) * slot0:getConfig("config_id") > #slot1 then
-				slot4 = #slot1 or slot4
+			if (slot5:DiffDay(slot0:getStartTime(), slot5:GetServerTime()) + 1) * slot0:getConfig("config_id") > #slot3 then
+				slot6 = #slot3 or slot6
 			end
 
-			return slot4 - slot0.data1 > 0 and _.any(slot1, function (slot0)
+			return slot6 - slot0.data1 > 0 and _.any(slot3, function (slot0)
 				return uv0:getTaskById(slot0) and slot1:isFinish()
 			end)
 		end,

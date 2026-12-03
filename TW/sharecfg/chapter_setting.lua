@@ -1810,6 +1810,9 @@ pg.chapter_setting.all = {
 	2200194,
 	2200195,
 	2200196,
+	2200201,
+	2200202,
+	2200203,
 	5100001,
 	5100002,
 	5100003,
@@ -10927,6 +10930,21 @@ end)()
 	}
 	pg.base.chapter_setting[2200196] = {
 		id = 2200196,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2200201] = {
+		id = 2200201,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2200202] = {
+		id = 2200202,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2200203] = {
+		id = 2200203,
 		expedite = 1,
 		hide = 0
 	}

@@ -8256,6 +8256,49 @@ pg.activity_ins_language.all = {
 	"op_reply_680_1_1",
 	"ins_op_680_1_2",
 	"op_reply_680_1_2",
+	"ins_681",
+	"ins_discuss_681_1",
+	"ins_reply_681_1_1",
+	"ins_reply_681_1_2",
+	"ins_reply_681_1_3",
+	"ins_reply_681_1_4",
+	"ins_reply_681_1_5",
+	"ins_reply_681_1_6",
+	"ins_discuss_681_2",
+	"ins_reply_681_2_1",
+	"ins_reply_681_2_2",
+	"ins_op_681_1_1",
+	"op_reply_681_1_1",
+	"ins_op_681_1_2",
+	"op_reply_681_1_2",
+	"ins_682",
+	"ins_discuss_682_1",
+	"ins_reply_682_1_1",
+	"ins_discuss_682_2",
+	"ins_reply_682_2_1",
+	"ins_discuss_682_3",
+	"ins_reply_682_3_1",
+	"ins_reply_682_3_2",
+	"ins_reply_682_3_3",
+	"ins_op_682_1_1",
+	"op_reply_682_1_1",
+	"ins_op_682_1_2",
+	"op_reply_682_1_2",
+	"ins_683",
+	"ins_discuss_683_1",
+	"ins_reply_683_1_1",
+	"ins_reply_683_1_2",
+	"ins_reply_683_1_3",
+	"ins_discuss_683_2",
+	"ins_reply_683_2_1",
+	"ins_reply_683_2_2",
+	"ins_reply_683_2_3",
+	"ins_reply_683_2_4",
+	"ins_reply_683_2_5",
+	"ins_op_683_1_1",
+	"op_reply_683_1_1",
+	"ins_op_683_1_2",
+	"op_reply_683_1_2",
 	"ins_20001",
 	"ins_discuss_20001_1",
 	"ins_reply_20001_1_1",
@@ -8771,6 +8814,44 @@ pg.activity_ins_language.all = {
 	"op_reply_20014_2_1",
 	"op_reply_20014_2_2",
 	"op_reply_20014_2_3",
+	"ins_20018",
+	"ins_discuss_20018_1",
+	"ins_discuss_20018_2",
+	"ins_discuss_20018_3",
+	"ins_reply_20018_3_1",
+	"ins_reply_20018_3_2",
+	"ins_reply_20018_3_3",
+	"ins_discuss_20018_4",
+	"ins_reply_20018_4_1",
+	"ins_reply_20018_4_2",
+	"ins_discuss_20018_5",
+	"ins_reply_20018_5_1",
+	"ins_reply_20018_5_2",
+	"ins_reply_20018_5_3",
+	"ins_reply_20018_5_4",
+	"ins_reply_20018_5_5",
+	"ins_discuss_20018_6",
+	"ins_reply_20018_6_1",
+	"ins_reply_20018_6_2",
+	"ins_discuss_20018_7",
+	"ins_reply_20018_7_1",
+	"ins_reply_20018_7_2",
+	"ins_reply_20018_7_3",
+	"ins_reply_20018_7_4",
+	"ins_reply_20018_7_5",
+	"ins_reply_20018_7_6",
+	"ins_reply_20018_7_7",
+	"ins_op_20018_1_1",
+	"op_reply_20018_1_1",
+	"op_reply_20018_1_2",
+	"op_reply_20018_1_3",
+	"op_reply_20018_1_4",
+	"op_reply_20018_1_5",
+	"ins_op_20018_1_2",
+	"op_reply_20018_2_1",
+	"op_reply_20018_2_2",
+	"op_reply_20018_2_3",
+	"op_reply_20018_2_4",
 	"ins_20017",
 	"ins_discuss_20017_1",
 	"ins_reply_20017_1_1",
@@ -33640,96 +33721,225 @@ end)()
 		value = "有指揮官幫忙的話，一定能輕鬆過關了！"
 	}
 	pg.base.activity_ins_language.ins_679 = {
-		value = ""
+		value = "港區衣服的設計也太驚豔了吧！在@柴郡小姐的幫助下買到了好多設計超新穎的衣服，連行李箱都快塞不下了，超感謝！"
 	}
 	pg.base.activity_ins_language.ins_discuss_679_1 = {
-		value = ""
+		value = "只是舉手之勞而已啦~不用謝，在和理理沙小姐一起看衣服的過程中我也有了新的靈感呢！"
 	}
 	pg.base.activity_ins_language.ins_reply_679_1_1 = {
-		value = ""
+		value = "新靈感？是新的可愛貓貓裝束嗎？"
 	}
 	pg.base.activity_ins_language.ins_reply_679_1_2 = {
-		value = ""
+		value = "嗯哼，就是這樣哦，不過現在還處於初步構思中~"
 	}
 	pg.base.activity_ins_language.ins_reply_679_1_3 = {
-		value = ""
+		value = "我會好好期待的！"
 	}
 	pg.base.activity_ins_language.ins_discuss_679_2 = {
-		value = ""
+		value = "老闆大氣喵，歡迎下次光臨喵，一次買十件打9.8折喵！"
 	}
 	pg.base.activity_ins_language.ins_reply_679_2_1 = {
-		value = ""
+		value = "啊哈哈……不愧是明石老闆。一定會再來的！"
 	}
 	pg.base.activity_ins_language.ins_discuss_679_3 = {
-		value = ""
+		value = "真好看……我也想買幾件，模特兒工作可能會用得上"
 	}
 	pg.base.activity_ins_language.ins_reply_679_3_1 = {
-		value = ""
+		value = "都是最新潮的穿搭呢，該掏出我的錢包了！"
 	}
 	pg.base.activity_ins_language.ins_reply_679_3_2 = {
-		value = ""
+		value = "好漂亮的衣服……想試試「(o°▿°)o」"
 	}
 	pg.base.activity_ins_language.ins_reply_679_3_3 = {
-		value = ""
+		value = "原來大家都喜歡，那就挑時間一起去吧~"
 	}
 	pg.base.activity_ins_language.ins_op_679_1_1 = {
-		value = ""
+		value = "這些衣服……在尺寸方面看起來會有些麻煩"
 	}
 	pg.base.activity_ins_language.op_reply_679_1_1 = {
-		value = ""
+		value = "確實都是很挑身材的衣服呢，不過我只是一部分自己穿，另一部分用來做參考，所有沒問題~"
 	}
 	pg.base.activity_ins_language.ins_op_679_1_2 = {
-		value = ""
+		value = "我還知道幾家折扣更低的寶藏店"
 	}
 	pg.base.activity_ins_language.op_reply_679_1_2 = {
-		value = ""
+		value = "欸？還有這種好地方？指揮官請務必告訴我！"
 	}
 	pg.base.activity_ins_language.ins_680 = {
-		value = ""
+		value = "去書店看了時尚雜誌，港區的模特兒都是這個等級的嗎？！"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_1 = {
-		value = ""
+		value = "哇，大家的裝扮和姿勢都特別能吸引目光呢！是珍貴的參考資料！"
 	}
 	pg.base.activity_ins_language.ins_reply_680_1_1 = {
-		value = ""
+		value = "只要勤加學習，我也能達到和港區大家一樣的水準……嗎？"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_2 = {
-		value = ""
+		value = "這雜誌啊，我也上過，衣服我還留著，妳想試試看嗎？"
 	}
 	pg.base.activity_ins_language.ins_reply_680_2_1 = {
-		value = ""
+		value = "謝謝，但還是不用了……"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_3 = {
-		value = ""
+		value = "其實我也有登上過雜誌封面喔！"
 	}
 	pg.base.activity_ins_language.ins_reply_680_3_1 = {
-		value = ""
+		value = "薩拉托加前輩登場的那期我當時在第一時間就買回來了，印象深刻！"
 	}
 	pg.base.activity_ins_language.ins_reply_680_3_2 = {
-		value = ""
+		value = "想看！可以借我看看嗎？我會很珍惜的！"
 	}
 	pg.base.activity_ins_language.ins_reply_680_3_3 = {
-		value = ""
+		value = "沒問題，有空的時候來白鷹宿舍玩吧"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_4 = {
-		value = ""
+		value = "美花莉對於雜誌很有興趣嗎？其實我之前就想約妳拍一期封面圖，但都沒找到機會……"
 	}
 	pg.base.activity_ins_language.ins_reply_680_4_1 = {
-		value = ""
+		value = "欸？真的可以嗎？我有空！我最近都有空！"
 	}
 	pg.base.activity_ins_language.ins_reply_680_4_2 = {
-		value = ""
+		value = "那我們來商量拍攝時間吧~"
 	}
 	pg.base.activity_ins_language.ins_op_680_1_1 = {
-		value = ""
+		value = "時尚雜誌在節慶的時候還會有特別主題的增刊哦"
 	}
 	pg.base.activity_ins_language.op_reply_680_1_1 = {
-		value = ""
+		value = "節慶主題增刊！我要去買來好好借鑒一下的！"
 	}
 	pg.base.activity_ins_language.ins_op_680_1_2 = {
-		value = ""
+		value = "美花莉會穿什麼樣的衣服登上雜誌？有點好奇"
 	}
 	pg.base.activity_ins_language.op_reply_680_1_2 = {
+		value = "現在還不能告訴指揮官哦，請拭目以待吧！"
+	}
+	pg.base.activity_ins_language.ins_681 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_681_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_1_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_1_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_681_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_681_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_681_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_681_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_681_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_681_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_682 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_682_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_682_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_682_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_682_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_682_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_682_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_682_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_682_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_682_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_682_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_682_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_682_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_683 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_683_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_683_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_2_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_683_2_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_683_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_683_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_683_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_683_1_2 = {
 		value = ""
 	}
 	pg.base.activity_ins_language.ins_20001 = {
@@ -33747,6 +33957,8 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20001_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20001_2_1 = {
 		value = ""
 	}
@@ -33876,8 +34088,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20002_9_1 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20002_9_2 = {
 		value = ""
 	}
@@ -34049,6 +34259,8 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20003_4 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20003_4_1 = {
 		value = ""
 	}
@@ -34178,8 +34390,6 @@ end)()
 	pg.base.activity_ins_language.ins_op_20006_1_1 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.op_reply_20006_1_1 = {
 		value = ""
 	}
@@ -34351,6 +34561,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20008_5_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20008_6 = {
 		value = ""
 	}
@@ -34480,8 +34692,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20011_7_1 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20011_7_2 = {
 		value = ""
 	}
@@ -34653,6 +34863,8 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20009_3 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20009_4 = {
 		value = ""
 	}
@@ -34782,8 +34994,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20010_9_1 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20010_9_2 = {
 		value = ""
 	}
@@ -34955,6 +35165,8 @@ end)()
 	pg.base.activity_ins_language.op_reply_20015_2_4 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.op_reply_20015_2_5 = {
 		value = ""
 	}
@@ -35084,8 +35296,6 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20016_2 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_discuss_20016_3 = {
 		value = ""
 	}
@@ -35257,6 +35467,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20014_10_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20014_10_3 = {
 		value = ""
 	}
@@ -35285,6 +35497,120 @@ end)()
 		value = ""
 	}
 	pg.base.activity_ins_language.op_reply_20014_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_20018 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_4_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_4_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_5_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_5_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_5_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_5_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_5_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_6_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_6_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20018_7 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20018_7_7 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_20018_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_1_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_20018_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20018_2_4 = {
 		value = ""
 	}
 	pg.base.activity_ins_language.ins_20017 = {
@@ -35386,8 +35712,6 @@ end)()
 	pg.base.activity_ins_language.ins_op_20017_1_2 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.op_reply_20017_2_1 = {
 		value = ""
 	}

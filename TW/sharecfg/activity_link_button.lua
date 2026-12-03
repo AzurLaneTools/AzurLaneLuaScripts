@@ -29,7 +29,9 @@ pg.activity_link_button.all = {
 	108,
 	109,
 	110,
-	129
+	121,
+	122,
+	125
 }
 pg.activity_link_button.get_id_list_by_name = {
 	event_Atelier = {
@@ -59,10 +61,12 @@ pg.activity_link_button.get_id_list_by_name = {
 		102
 	},
 	event_core = {
-		109
+		109,
+		122
 	},
 	event_core_2 = {
-		110
+		110,
+		125
 	},
 	event_dreamland = {
 		103
@@ -77,7 +81,8 @@ pg.activity_link_button.get_id_list_by_name = {
 		104
 	},
 	event_map = {
-		10
+		10,
+		121
 	},
 	event_map_sub = {
 		11
@@ -87,8 +92,7 @@ pg.activity_link_button.get_id_list_by_name = {
 	},
 	event_minigame = {
 		20,
-		108,
-		129
+		108
 	},
 	event_old_act = {
 		13
@@ -157,7 +161,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51601
+			51402
 		}
 	}
 	pg.base.activity_link_button[11] = {
@@ -476,13 +480,41 @@ pg.base.activity_link_button = {}
 			51201
 		}
 	}
-	pg.base.activity_link_button[129] = {
-		param = "BlackFriday2026CoreActivityUI",
-		name = "event_minigame",
-		text_pic = "text_event_minigame",
+	pg.base.activity_link_button[121] = {
+		param = "",
+		name = "event_map",
+		text_pic = "text_event_map",
+		type = 0,
+		pic = "event_map2",
+		id = 121,
+		group_id = 2,
+		order = 2,
+		time = {
+			"default",
+			51402
+		}
+	}
+	pg.base.activity_link_button[122] = {
+		param = "VeritasAcademyCoreActivityUI",
+		name = "event_core",
+		text_pic = "text_event_core",
 		type = 16,
-		pic = "event_minigame",
-		id = 129,
+		pic = "event_core2",
+		id = 122,
+		group_id = 1,
+		order = 1,
+		time = {
+			"default",
+			51404
+		}
+	}
+	pg.base.activity_link_button[125] = {
+		param = "BlackFriday2026CoreActivityUI",
+		name = "event_core_2",
+		text_pic = "text_event_core2",
+		type = 16,
+		pic = "event_20261119",
+		id = 125,
 		group_id = 1,
 		order = 1,
 		time = {
