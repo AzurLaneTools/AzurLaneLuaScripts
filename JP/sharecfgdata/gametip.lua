@@ -12955,7 +12955,7 @@ _G.pg.base.gametip.buildship_light_tip = {
 
 
 _G.pg.base.gametip.buildship_special_tip = {
-	tip = "「雲仙」常設実装！"
+	tip = "「瑞鳳」常設実装！"
 }
 
 
@@ -24723,6 +24723,11 @@ _G.pg.base.gametip.noacceleration_tips = {
 
 _G.pg.base.gametip.word_shipskin = {
 	tip = "SP"
+}
+
+
+_G.pg.base.gametip.word_medal = {
+	tip = "記念章"
 }
 
 
@@ -52931,6 +52936,205 @@ _G.pg.base.gametip.windfog_skin_stroy_finish = {
 }
 
 
+_G.pg.base.gametip.icon_frame_prefix = {
+	tip = "アイコンフレーム"
+}
+
+
+_G.pg.base.gametip.chat_frame_prefix = {
+	tip = "チャットフレーム"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainTaskPanel_pt_progress = {
+	tip = "当前:"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainPage_title = {
+	tip = "人气投票-心意回礼"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainPage_desc = {
+	tip = [[
+<color=#5c83ac>活动期间可领取，以人气投票2025投票第一名
+[长风]、[金狮]、[阿尔萨斯]
+为主题制作的<color=#1450d4>特殊外观奖励</color>
+完成活动任务，累积<icon name=pt w=0.4 h=0.4/>还可获得<color=#1450d4>过场图</color>等奖励</color>]]
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_title = {
+	tip = "デイリーチャレンジ"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_subtitle = {
+	tip = "日替わりで開放"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_tips = {
+	tip = "資金・教科書・装備箱など、様々な育成素材を入手できる"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_title = {
+	tip = "限定建造"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_tips = {
+	tip = "$1、$2の限定建造確率UP！"
+}
+
+
+_G.pg.base.gametip.guide_build_title = {
+	tip = "建造"
+}
+
+
+_G.pg.base.gametip.guide_build_tips = {
+	tip = "キューブと資金を使って、艦隊を拡充しよう"
+}
+
+
+_G.pg.base.gametip.guide_trade_title = {
+	tip = "貿易許可証"
+}
+
+
+_G.pg.base.gametip.guide_trade_tips = {
+	tip = "購入後すぐにダイヤ×500、さらに30日間毎日資源を入手"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_title = {
+	tip = "着せ替え"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_tips = {
+	tip = "期間限定の着せ替えを購入"
+}
+
+
+_G.pg.base.gametip.guide_exercise_title = {
+	tip = "演習"
+}
+
+
+_G.pg.base.gametip.guide_exercise_tips = {
+	tip = "イベントキャラや資金を入手できる"
+}
+
+
+_G.pg.base.gametip.guide_minigame_title = {
+	tip = "ゲームロビー"
+}
+
+
+_G.pg.base.gametip.guide_minigame_tips = {
+	tip = "着せ替えや装備外装を入手できる"
+}
+
+
+_G.pg.base.gametip.guide_cruise_title = {
+	tip = "シーズン任務"
+}
+
+
+_G.pg.base.gametip.guide_cruise_tips = {
+	tip = "様々な育成素材や「META」艦船、キューブなどを入手可能"
+}
+
+
+_G.pg.base.gametip.guide_technology_title = {
+	tip = "科学研究室"
+}
+
+
+_G.pg.base.gametip.guide_technology_tips = {
+	tip = "強化ユニット・装備設計図・資金などを入手できる"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_title = {
+	tip = "戦術教室"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_tips = {
+	tip = "キャラのスキルレベルを上げられる"
+}
+
+
+_G.pg.base.gametip.guide_equipment_title = {
+	tip = "兵装開発"
+}
+
+
+_G.pg.base.gametip.guide_equipment_tips = {
+	tip = "高レアリティの装備を開発できる"
+}
+
+
+_G.pg.base.gametip.guide_main_title = {
+	tip = "メイン海域"
+}
+
+
+_G.pg.base.gametip.guide_main_tips = {
+	tip = "キャラや資金、様々な育成素材を入手できる"
+}
+
+
+_G.pg.base.gametip.guide_world_title = {
+	tip = "セイレーン作戦"
+}
+
+
+_G.pg.base.gametip.guide_world_tips = {
+	tip = "キューブや設計図、様々な育成素材を入手できる"
+}
+
+
+_G.pg.base.gametip.manuals_dont_remind_today = {
+	tip = "今日はこれ以上表示しない"
+}
+
+
+_G.pg.base.gametip.guide_activity_title = {
+	tip = "イベント一覧"
+}
+
+
+_G.pg.base.gametip.guide_skin_activity_title = {
+	tip = "着せ替えログインボーナス"
+}
+
+
+_G.pg.base.gametip.guide_limited_activity_title = {
+	tip = "限定イベント"
+}
+
+
+_G.pg.base.gametip.guide_normal_activity_title = {
+	tip = "常設イベント"
+}
+
+
+_G.pg.base.gametip.word_reward_preview = {
+	tip = "報酬一覧"
+}
+
+
+_G.pg.base.gametip.guide_activity_link = {
+	tip = "確認"
+}
+
+
 _G.pg.base.gametip.SkinDiscountHelp_BlackFriday2026 = {
 	tip = {
 		{
@@ -53134,4 +53338,14 @@ _G.pg.base.gametip.auto_battle_series_finish_tip = {
 
 _G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
 	tip = "協同出撃でクリアして開放"
+}
+
+
+_G.pg.base.gametip.monthsign_timer = {
+	tip = "<color=#A9F548>毎日0時以降ログインスタンプ画面遷移時に日数が加算されます</color>"
+}
+
+
+_G.pg.base.gametip.world_shop_purchase_count = {
+	tip = "交換数"
 }

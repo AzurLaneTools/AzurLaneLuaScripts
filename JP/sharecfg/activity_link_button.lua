@@ -36,8 +36,10 @@ pg.activity_link_button.all = {
 	116,
 	121,
 	122,
+	123,
 	125,
-	129
+	129,
+	135
 }
 pg.activity_link_button.get_id_list_by_name = {
 	event_Atelier = {
@@ -67,7 +69,8 @@ pg.activity_link_button.get_id_list_by_name = {
 		109,
 		114,
 		116,
-		122
+		122,
+		123
 	},
 	event_core_2 = {
 		110,
@@ -95,7 +98,8 @@ pg.activity_link_button.get_id_list_by_name = {
 		111
 	},
 	event_map_sub = {
-		11
+		11,
+		135
 	},
 	event_medal = {
 		100
@@ -175,7 +179,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51402
+			51601
 		}
 	}
 	pg.base.activity_link_button[11] = {
@@ -465,17 +469,17 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[110] = {
-		param = "RapidSeasideCoreActivityUI",
+		param = "HurricaneTreasureCoreActivityUI",
 		name = "event_core_2",
 		text_pic = "text_event_core3",
 		type = 16,
 		pic = "event_core3",
 		id = 110,
-		group_id = 2,
-		order = 2,
+		group_id = 1,
+		order = 1,
 		time = {
 			"default",
-			51090
+			51616
 		}
 	}
 	pg.base.activity_link_button[111] = {
@@ -567,7 +571,7 @@ pg.base.activity_link_button = {}
 		name = "event_map",
 		text_pic = "text_event_map",
 		type = 0,
-		pic = "event_map2",
+		pic = "event_map",
 		id = 121,
 		group_id = 2,
 		order = 2,
@@ -588,6 +592,20 @@ pg.base.activity_link_button = {}
 		time = {
 			"default",
 			51130
+		}
+	}
+	pg.base.activity_link_button[123] = {
+		param = "PopularityVoteAwardCorePage",
+		name = "event_core",
+		text_pic = "text_event_core3",
+		type = 16,
+		pic = "event_core3",
+		id = 123,
+		group_id = 1,
+		order = 1,
+		time = {
+			"default",
+			51166
 		}
 	}
 	pg.base.activity_link_button[125] = {
@@ -616,6 +634,20 @@ pg.base.activity_link_button = {}
 		time = {
 			"default",
 			50662
+		}
+	}
+	pg.base.activity_link_button[135] = {
+		param = "0",
+		name = "event_map_sub",
+		text_pic = "text_event_map_sub",
+		type = 0,
+		pic = "event_map_sub",
+		id = 135,
+		group_id = 3,
+		order = 1,
+		time = {
+			"default",
+			51402
 		}
 	}
 end)()

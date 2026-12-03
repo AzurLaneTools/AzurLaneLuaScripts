@@ -74,22 +74,6 @@ slot0.getMusicExistStateByID = function(slot0, slot1)
 	return slot0.musicExistStateTable[slot1]
 end
 
-slot0.getSinglePicConfigByID = function(slot0, slot1)
-	if pg.gallery_config[slot1] then
-		return slot2
-	else
-		assert(false, "不存在的插画ID:" .. tostring(slot1))
-	end
-end
-
-slot0.getSingleMusicConfigByID = function(slot0, slot1)
-	if pg.music_collect_config[slot1] then
-		return slot2
-	else
-		assert(false, "不存在的音乐ID:" .. tostring(slot1))
-	end
-end
-
 slot0.updateGalleryRunData = function(slot0, slot1, slot2, slot3, slot4, slot5)
 	slot0.galleryRunData.dateValue = slot1 and slot1 or slot0.galleryRunData.dateValue
 	slot0.galleryRunData.sortValue = slot2 and slot2 or slot0.galleryRunData.sortValue
@@ -110,110 +94,6 @@ end
 
 slot0.getMusicRunData = function(slot0, slot1)
 	return slot0.musicRunData
-end
-
-slot0.isPicNeedUnlockByID = function(slot0, slot1)
-	slot2 = slot0:getPicUnlockMaterialByID(slot1)
-
-	if slot0:getSinglePicConfigByID(slot1) then
-		if slot3.unlock_level[1] == 1 and slot4[2] == 0 then
-			if #slot2 == 0 then
-				return false
-			else
-				return true
-			end
-		else
-			return true
-		end
-	else
-		assert(false, "不存在的插画ID:" .. slot1)
-	end
-end
-
-slot0.isMusicNeedUnlockByID = function(slot0, slot1)
-	slot2 = slot0:getMusicUnlockMaterialByID(slot1)
-
-	if slot0:getSingleMusicConfigByID(slot1) then
-		if slot3.unlock_level[1] == 1 and slot4[2] == 0 then
-			if #slot2 == 0 then
-				return false
-			else
-				return true
-			end
-		else
-			return true
-		end
-	else
-		assert(false, "不存在的音乐ID:" .. slot1)
-	end
-end
-
-slot0.getPicUnlockMaterialByID = function(slot0, slot1)
-	if slot0:getSinglePicConfigByID(slot1) then
-		slot4 = {}
-
-		for slot8, slot9 in ipairs(slot2.unlock_cost) do
-			slot4[#slot4 + 1] = {
-				type = slot9[1],
-				id = slot9[2],
-				count = slot9[3]
-			}
-		end
-
-		return slot4
-	else
-		assert(false, "不存在的插画ID:" .. slot1)
-	end
-end
-
-slot0.getMusicUnlockMaterialByID = function(slot0, slot1)
-	if slot0:getSingleMusicConfigByID(slot1) then
-		slot4 = {}
-
-		for slot8, slot9 in ipairs(slot2.unlock_cost) do
-			slot4[#slot4 + 1] = {
-				type = slot9[1],
-				id = slot9[2],
-				count = slot9[3]
-			}
-		end
-
-		return slot4
-	else
-		assert(false, "不存在的音乐ID:" .. slot1)
-	end
-end
-
-slot0.isPicNeedUnlockMaterialByID = function(slot0, slot1)
-	if #slot0:getPicUnlockMaterialByID(slot1) == 0 then
-		return false
-	else
-		return slot2
-	end
-end
-
-slot0.isMusicNeedUnlockMaterialByID = function(slot0, slot1)
-	if #slot0:getMusicUnlockMaterialByID(slot1) == 0 then
-		return false
-	else
-		return slot2
-	end
-end
-
-slot0.getPicUnlockTipTextByID = function(slot0, slot1)
-	if slot0:getSinglePicConfigByID(slot1) then
-		return slot2.illustrate
-	else
-		assert(false, "不存在的插画ID:" .. slot1)
-	end
-end
-
-slot0.getMusicUnlockTipTextByID = function(slot0, slot1)
-	if slot0:getSingleMusicConfigByID(slot1) then
-		return slot2.illustrate
-	else
-		assert(false, "不存在的音乐ID:" .. slot1)
-	end
 end
 
 slot0.getResultForVer = function(slot0)
@@ -311,40 +191,6 @@ slot0.isMusicUnlockedByID = function(slot0, slot1)
 		return true
 	else
 		return false
-	end
-end
-
-slot0.isPicUnlockableByID = function(slot0, slot1)
-	slot3 = getProxy(PlayerProxy):getData().level
-
-	if slot0:getSinglePicConfigByID(slot1) then
-		slot5 = slot4.unlock_level
-		slot7 = slot5[2]
-
-		if slot5[1] <= slot3 then
-			return true
-		elseif slot7 == GalleryConst.Still_Show_On_Lock then
-			return false, true
-		else
-			return false, false
-		end
-	end
-end
-
-slot0.isMusicUnlockableByID = function(slot0, slot1)
-	slot3 = getProxy(PlayerProxy):getData().level
-
-	if slot0:getSingleMusicConfigByID(slot1) then
-		slot5 = slot4.unlock_level
-		slot7 = slot5[2]
-
-		if slot5[1] <= slot3 then
-			return true
-		elseif slot7 == MusicCollectionConst.Still_Show_On_Lock then
-			return false, true
-		else
-			return false, false
-		end
 	end
 end
 

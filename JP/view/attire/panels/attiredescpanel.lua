@@ -75,22 +75,13 @@ slot0.UpdateIconDesc = function(slot0, slot1, slot2)
 		end)
 		slot0.startList:align(slot6:getStar())
 	elseif slot4 then
-		slot6 = PoolMgr.GetInstance()
+		LoadSpriteAsync("ChatFrame4Display/" .. slot1:getConfig("id"), function (slot0)
+			slot1 = uv0.icon:GetComponent(typeof(Image))
+			slot1.sprite = slot0
 
-		slot6:GetPrefab(slot1:getIcon(), slot1:getConfig("id") .. "_self", true, function (slot0)
-			uv0.loadedIcon = uv1
-			uv0.loadedIconTF = slot0
-
-			setParent(slot0, uv0.chatContainer, false)
-
-			tf(slot0).localPosition = Vector3(0, 0, 0)
-			findTF(slot0, "Text"):GetComponent(typeof(Text)).supportRichText = true
-
-			setText(findTF(slot0, "Text"), uv1:getConfig("desc"))
+			slot1:SetNativeSize()
 		end)
 	end
-
-	setActive(slot0.conditionTF, not slot4)
 end
 
 slot0.AddTimer = function(slot0, slot1, slot2)

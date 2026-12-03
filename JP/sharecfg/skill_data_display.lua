@@ -4209,6 +4209,15 @@ pg.skill_data_display.all = {
 	1013072,
 	1019170,
 	1019171,
+	1011331,
+	1011332,
+	1011333,
+	1011810,
+	1011811,
+	1011812,
+	1011813,
+	1013101,
+	1013102,
 	1012311,
 	1012312,
 	1012500,
@@ -4306,7 +4315,11 @@ pg.skill_data_display.all = {
 	1090493,
 	1090494,
 	1090495,
-	1090511
+	1090511,
+	1090520,
+	1090522,
+	1090523,
+	1090530
 }
 pg.base = pg.base or {}
 pg.base.skill_data_display = {}
@@ -21216,6 +21229,42 @@ end)()
 		id = 1019171,
 		name = "北風流・イッチ文字斬り +"
 	}
+	pg.base.skill_data_display[1011331] = {
+		id = 1011331,
+		name = "栄光轟く一番艦 +"
+	}
+	pg.base.skill_data_display[1011332] = {
+		id = 1011332,
+		name = "栄光轟く一番艦 +"
+	}
+	pg.base.skill_data_display[1011333] = {
+		id = 1011333,
+		name = "栄光轟く一番艦 +"
+	}
+	pg.base.skill_data_display[1011810] = {
+		id = 1011810,
+		name = "戦えば勝つ！ +"
+	}
+	pg.base.skill_data_display[1011811] = {
+		id = 1011811,
+		name = "戦えば勝つ！ +"
+	}
+	pg.base.skill_data_display[1011812] = {
+		id = 1011812,
+		name = "戦えば勝つ！ +"
+	}
+	pg.base.skill_data_display[1011813] = {
+		id = 1011813,
+		name = "戦えば勝つ！ +"
+	}
+	pg.base.skill_data_display[1013101] = {
+		id = 1013101,
+		name = "Flame-HEAT-Wing +"
+	}
+	pg.base.skill_data_display[1013102] = {
+		id = 1013102,
+		name = "Flame-HEAT-Wing +"
+	}
 	pg.base.skill_data_display[1012311] = {
 		id = 1012311,
 		name = "スウィフトアナライズ +"
@@ -21560,6 +21609,8 @@ end)()
 		id = 1090453,
 		name = "目標指示・魚雷-マッチレス"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090462] = {
 		id = 1090462,
 		name = "砲術指揮・グレンヴィル"
@@ -21596,8 +21647,6 @@ end)()
 		id = 1090493,
 		name = "装填指令·ペンサコーラ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090494] = {
 		id = 1090494,
 		name = "装填指令·ペンサコーラ"
@@ -21609,5 +21658,21 @@ end)()
 	pg.base.skill_data_display[1090511] = {
 		id = 1090511,
 		name = "ウルフパック-U-73"
+	}
+	pg.base.skill_data_display[1090520] = {
+		id = 1090520,
+		name = "ウルフパック U-522"
+	}
+	pg.base.skill_data_display[1090522] = {
+		id = 1090522,
+		name = "ウルフパック U-522"
+	}
+	pg.base.skill_data_display[1090523] = {
+		id = 1090523,
+		name = "ウルフパック U-522"
+	}
+	pg.base.skill_data_display[1090530] = {
+		id = 1090530,
+		name = "砲術指揮・前衛・ロンドン"
 	}
 end)()

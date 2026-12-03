@@ -184106,7 +184106,7 @@ _G.pg.base.item_virtual_data_statistics[65785] = {
 ——あなたはヴェールをめくり、天穹を越えた
 ——過去と未来はこの瞬間に繋いだ
 ——新たな時代がやってきた]],
-	type = 98,
+	type = 0,
 	is_world = 0,
 	shop_id = -1,
 	replace_item = 0,
@@ -192561,6 +192561,123 @@ _G.pg.base.item_virtual_data_statistics[67005] = {
 	index = {},
 	shiptrans_id = {},
 	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67006] = {
+	drop_gold_max = 0,
+	name = "試着貸出チケット",
+	display = "「試着貸出」対象になった着せ替えを一定期間使用可能にするチケット",
+	type = 98,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skinTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67006,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67007] = {
+	drop_gold_max = 0,
+	name = "过场图：予你",
+	display = "2025人气投票·心意回礼活动奖励。可在主界面右下角切换出「收藏」-「插画」中查看并选用。",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	icon = "Props/guochangtu",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67007,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	album_config = {
+		2,
+		5140901
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67008] = {
+	drop_gold_max = 0,
+	name = "过场图：此夜",
+	display = "2025人气投票·心意回礼活动奖励。可在主界面右下角切换出「收藏」-「插画」中查看并选用。",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	icon = "Props/guochangtu",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67008,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	album_config = {
+		2,
+		5140901
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67009] = {
+	drop_gold_max = 0,
+	name = "过场图：回眸",
+	display = "2025人气投票·心意回礼活动奖励。可在主界面右下角切换出「收藏」-「插画」中查看并选用。",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	icon = "Props/guochangtu",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67009,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	album_config = {
+		2,
+		5140901
+	}
 }
 
 
@@ -277995,6 +278112,33 @@ _G.pg.base.item_virtual_data_statistics[220007] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[220008] = {
+	drop_gold_max = 0,
+	name = "建造支援チケット",
+	display = "「天穹に響く音謡」の期間限定復刻にて入手可能。「天穹に響く音謡」限定建造を無料で1回行える（イベント終了時に削除されます）",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000152,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/buildTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 22,
+	id = 220008,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[221001] = {
 	drop_gold_max = 0,
 	name = "異常事件調査",
@@ -278419,6 +278563,87 @@ _G.pg.base.item_virtual_data_statistics[221016] = {
 	drop_oil_max = 0,
 	virtual_type = 103,
 	id = 221016,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221017] = {
+	drop_gold_max = 0,
+	name = "理事会PT",
+	display = "「天穹に響く音謡」軽量化復刻の通常交換に使用するアイテム。イベント終了後に削除されます",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000141,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65781",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 221017,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221018] = {
+	drop_gold_max = 0,
+	name = "URチケット",
+	display = "「天穹に響く音謡」軽量化復刻のUR艦船交換に使用するアイテム。イベント終了後に削除されます",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000157,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65782",
+	order = 0,
+	rarity = 3,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 221018,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221019] = {
+	drop_gold_max = 0,
+	name = "訓練Pt",
+	display = "アイコンフレームイベントの交換に使用するアイテム。イベント終了後に削除されます",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65761",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 221019,
 	display_icon = {},
 	price = {},
 	index = {},

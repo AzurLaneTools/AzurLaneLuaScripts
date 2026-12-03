@@ -381,7 +381,8 @@ pg.expedition_data_by_map.all = {
 	2200180,
 	2200181,
 	2200190,
-	2200191
+	2200191,
+	2200200
 }
 pg.expedition_data_by_map.get_id_list_by_type = {
 	{
@@ -576,7 +577,8 @@ pg.expedition_data_by_map.get_id_list_by_type = {
 		2200180,
 		2200181,
 		2200190,
-		2200191
+		2200191,
+		2200200
 	},
 	{
 		1080010,
@@ -14019,7 +14021,7 @@ end)()
 		ani_name = "Map_1990001",
 		ani_controller = "",
 		default_background = "star_level_bg_115",
-		on_activity = 50281,
+		on_activity = 1000143,
 		map_name = "levelscene_mapselect_part1",
 		cloud_suffix = "",
 		story_inactive_color = "162443",
@@ -14110,7 +14112,7 @@ end)()
 		ani_name = "Map_1990002",
 		ani_controller = "",
 		default_background = "star_level_bg_115",
-		on_activity = 50281,
+		on_activity = 1000143,
 		map_name = "levelscene_mapselect_part2",
 		cloud_suffix = "",
 		story_inactive_color = "162443",
@@ -14201,7 +14203,7 @@ end)()
 		ani_name = "Map_1990001",
 		ani_controller = "",
 		default_background = "star_level_bg_115",
-		on_activity = 50281,
+		on_activity = 1000143,
 		map_name = "levelscene_mapselect_part1",
 		cloud_suffix = "",
 		story_inactive_color = "162443",
@@ -14292,7 +14294,7 @@ end)()
 		ani_name = "Map_1990002",
 		ani_controller = "",
 		default_background = "star_level_bg_115",
-		on_activity = 50281,
+		on_activity = 1000143,
 		map_name = "levelscene_mapselect_part2",
 		cloud_suffix = "",
 		story_inactive_color = "162443",
@@ -14383,7 +14385,7 @@ end)()
 		ani_name = "Map_1990003",
 		ani_controller = "",
 		default_background = "star_level_bg_115",
-		on_activity = 50281,
+		on_activity = 1000143,
 		map_name = "levelscene_mapselect_sp",
 		cloud_suffix = "",
 		story_inactive_color = "162443",
@@ -14465,7 +14467,7 @@ end)()
 		ani_name = "Map_1990004",
 		ani_controller = "",
 		default_background = "star_level_bg_115",
-		on_activity = 50281,
+		on_activity = 1000143,
 		map_name = "levelscene_mapselect_ex",
 		cloud_suffix = "",
 		story_inactive_color = "162443",
@@ -26085,6 +26087,67 @@ end)()
 			},
 			{
 				2200196
+			}
+		}
+	}
+	pg.base.expedition_data_by_map[2200200] = {
+		map = 2200200,
+		name = "徒花咲かす彼岸|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 4,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_1840001",
+		ani_controller = "",
+		default_background = "",
+		on_activity = 0,
+		map_name = "levelscene_mapselect_normal",
+		cloud_suffix = "",
+		story_inactive_color = "",
+		bgm = "story-nailuo-theme",
+		ui_type = 10,
+		bg = "Map_1840001",
+		story_id = "",
+		destory_icon_suffix = "blue",
+		default_bgm = "",
+		uifx = "",
+		bind_map = 0,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2200201
+			},
+			{
+				2200202
+			},
+			{
+				2200203
 			}
 		}
 	}

@@ -85,6 +85,10 @@ slot0.openPicViewLayer = function(slot0, slot1)
 		return
 	end
 
+	if GalleryConst.CheckLockTip(slot2.id) then
+		return
+	end
+
 	LoadContextCommand.LoadLayerOnTopContext(Context.New({
 		mediator = AppreciatePicViewMediator,
 		viewComponent = AppreciatePicViewLayer,
@@ -117,6 +121,7 @@ slot0.updateCard = function(slot0, slot1, slot2)
 	setActive(slot7, true)
 	setText(slot7, string.format("%d", slot1))
 	setActive(slot2:Find("NewTag"), slot0:isPicNew(slot3))
+	GalleryConst.UpdateCardLockState(slot2, slot3.id, "Lock")
 	onButton(slot0.owner, slot2, function ()
 		uv0:openPicViewLayer(uv1)
 	end, SFX_PANEL)
@@ -154,6 +159,11 @@ slot0.updateEmptyCard = function(slot0, slot1)
 	slot0:updateCardImg(slot2, slot1:Find("Image"))
 	setActive(slot1:Find("NumText"), false)
 	setActive(slot1:Find("NewTag"), false)
+
+	if not IsNil(slot1:Find("Lock")) then
+		setActive(slot6, false)
+	end
+
 	slot0:updateEmptyCardDownloadState(slot1)
 end
 

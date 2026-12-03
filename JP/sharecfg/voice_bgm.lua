@@ -2554,6 +2554,36 @@ end)()
 		special_bgm = "",
 		bgm = "danmachi-3"
 	}
+	pg.base.voice_bgm.AEBCSStoryPage = {
+		default_bgm = "danmachi-3",
+		special_bgm = "",
+		bgm = "danmachi-3"
+	}
+	pg.base.voice_bgm.VeritasAcademyMainPage = {
+		default_bgm = "story-richang-afterschool",
+		special_bgm = "",
+		bgm = "story-richang-afterschool"
+	}
+	pg.base.voice_bgm.VeritasAcademyPtPage = {
+		default_bgm = "theme-warmwinter-daily",
+		special_bgm = "",
+		bgm = "theme-warmwinter-daily"
+	}
+	pg.base.voice_bgm.VeritasAcademyCollectPage = {
+		default_bgm = "story-richang-afterschool",
+		special_bgm = "",
+		bgm = "story-richang-afterschool"
+	}
+	pg.base.voice_bgm.VeritasAcademySkinMagazinePage = {
+		default_bgm = "story-magicschool-pv",
+		special_bgm = "",
+		bgm = "story-magicschool-pv"
+	}
+	pg.base.voice_bgm.BossRushVeritasAcademyScene = {
+		default_bgm = "story-enzecheng-theme",
+		special_bgm = "",
+		bgm = "story-enzecheng-theme"
+	}
 	pg.base.voice_bgm.ClemenceauMainRePage = {
 		default_bgm = "theme-clemenceau",
 		special_bgm = "",
@@ -2679,6 +2709,8 @@ end)()
 		special_bgm = "",
 		bgm = "theme-objectX-spread"
 	}
+end)()
+(function ()
 	pg.base.voice_bgm.HelenaLoginPage = {
 		default_bgm = "story-newsakura",
 		special_bgm = "",
@@ -2709,8 +2741,6 @@ end)()
 		special_bgm = "",
 		bgm = "theme-fushun-adventure"
 	}
-end)()
-(function ()
 	pg.base.voice_bgm.WinterFestival2025SkinMagazinePage = {
 		default_bgm = "story-fantasyland-summer",
 		special_bgm = "",
@@ -3181,6 +3211,8 @@ end)()
 		special_bgm = "",
 		bgm = "story-hospitalnight-outshow"
 	}
+end)()
+(function ()
 	pg.base.voice_bgm.EscapeManorPtPage = {
 		default_bgm = "story-hospitalnight-outshow",
 		special_bgm = "",
@@ -3211,8 +3243,6 @@ end)()
 		special_bgm = "",
 		bgm = "nier-ruinscity-b-2"
 	}
-end)()
-(function ()
 	pg.base.voice_bgm.NieRAutomataOmenPage = {
 		default_bgm = "nier-ruinscity-a-1",
 		special_bgm = "",
@@ -3443,6 +3473,176 @@ end)()
 		special_bgm = "",
 		bgm = "story-richang"
 	}
+	pg.base.voice_bgm.PittsburghPtRePage = {
+		default_bgm = "theme-designfleet-VII",
+		special_bgm = "",
+		bgm = "theme-designfleet-VII"
+	}
+	pg.base.voice_bgm.MetalWingMainRePage = {
+		default_bgm = "battle-eagleunion",
+		special_bgm = "",
+		bgm = "battle-eagleunion"
+	}
+	pg.base.voice_bgm.MeixiV5FrameRePage = {
+		default_bgm = "theme-akagi-inside",
+		special_bgm = "",
+		bgm = "theme-akagi-inside"
+	}
+	pg.base.voice_bgm.OutPostTaskRePage = {
+		default_bgm = "theme-akagi-inside",
+		special_bgm = "",
+		bgm = "theme-akagi-inside"
+	}
+	pg.base.voice_bgm.Jp7thPtRePage = {
+		default_bgm = "story-newsakura",
+		special_bgm = "",
+		bgm = "story-newsakura"
+	}
+	pg.base.voice_bgm.Japan2024AnniversaryMainRePage = {
+		default_bgm = "theme-amagi-cv",
+		special_bgm = "",
+		bgm = "theme-amagi-cv"
+	}
+	pg.base.voice_bgm.AnniV5FrameRePage = {
+		default_bgm = "story-nailuo-theme",
+		special_bgm = "",
+		bgm = "story-nailuo-theme"
+	}
+	pg.base.voice_bgm.AmagiACTaskRePage = {
+		default_bgm = "theme-starsea-core",
+		special_bgm = "",
+		bgm = "theme-starsea-core"
+	}
+	pg.base.voice_bgm.ActiveStarlightHomeRepage = {
+		default_bgm = "story-ironblood-strong",
+		special_bgm = "",
+		bgm = "story-ironblood-strong"
+	}
+	pg.base.voice_bgm.DexiV6FrameRePage = {
+		default_bgm = "story-ironblood-strong",
+		special_bgm = "",
+		bgm = "story-ironblood-strong"
+	}
+	pg.base.voice_bgm.DeXiV6TaskRePage = {
+		default_bgm = "theme-akagi-meta",
+		special_bgm = "",
+		bgm = "theme-akagi-meta"
+	}
+	pg.base.voice_bgm.UrExchangeZ52RePage = {
+		default_bgm = "story-richang-partynight",
+		special_bgm = "",
+		bgm = "story-richang-partynight"
+	}
+	pg.base.voice_bgm.RaphaelSPPtRePage = {
+		default_bgm = "story-shenguang-holy",
+		special_bgm = "",
+		bgm = "story-shenguang-holy"
+	}
+	pg.base.voice_bgm.CageRePage = {
+		default_bgm = "battle-shenguang-holy",
+		special_bgm = "",
+		bgm = "battle-shenguang-holy"
+	}
+	pg.base.voice_bgm.YidaliV4FrameRePage = {
+		default_bgm = "story-theme-sardinia",
+		special_bgm = "",
+		bgm = "story-theme-sardinia"
+	}
+	pg.base.voice_bgm.YidaliV4SkinRePage = {
+		default_bgm = "theme-marcopolo",
+		special_bgm = "",
+		bgm = "theme-marcopolo"
+	}
+	pg.base.voice_bgm.RosePtRePage = {
+		default_bgm = "story-egypt-mystic",
+		special_bgm = "",
+		bgm = "story-egypt-mystic"
+	}
+	pg.base.voice_bgm.TrinidadMainRePage = {
+		default_bgm = "theme-lion",
+		special_bgm = "",
+		bgm = "theme-lion"
+	}
+	pg.base.voice_bgm.HMSFrameRePage = {
+		default_bgm = "theme-glorious-meta",
+		special_bgm = "",
+		bgm = "theme-glorious-meta"
+	}
+	pg.base.voice_bgm.ExpeditionSkinRePage = {
+		default_bgm = "theme-camelot",
+		special_bgm = "",
+		bgm = "theme-camelot"
+	}
+	pg.base.voice_bgm.UrExTrafalgarRePage = {
+		default_bgm = "story-royalnavy-serious",
+		special_bgm = "",
+		bgm = "story-royalnavy-serious"
+	}
+	pg.base.voice_bgm.SecretsAbyssPtRePage = {
+		default_bgm = "theme-fushun-adventure",
+		special_bgm = "",
+		bgm = "theme-fushun-adventure"
+	}
+	pg.base.voice_bgm.SecretsAbyssMainRePage = {
+		default_bgm = "story-enzecheng-theme",
+		special_bgm = "",
+		bgm = "story-enzecheng-theme"
+	}
+	pg.base.voice_bgm.ForestVacationSkinRePage = {
+		default_bgm = "story-tulipa",
+		special_bgm = "",
+		bgm = "story-tulipa"
+	}
+	pg.base.voice_bgm.TianYuTianYuanPtRePage = {
+		default_bgm = "story-amahara-stage1",
+		special_bgm = "",
+		bgm = "story-amahara-stage1"
+	}
+	pg.base.voice_bgm.TianYuTianYuanMainRePage = {
+		default_bgm = "story-amahara-stage2",
+		special_bgm = "",
+		bgm = "story-amahara-stage2"
+	}
+	pg.base.voice_bgm.TianYuTianYuanFrameRePage = {
+		default_bgm = "theme-akagi-inside",
+		special_bgm = "",
+		bgm = "theme-akagi-inside"
+	}
+	pg.base.voice_bgm.TianYuTianYuanLoginRePage = {
+		default_bgm = "story-newsakura",
+		special_bgm = "",
+		bgm = "story-newsakura"
+	}
+	pg.base.voice_bgm.TianYuTianYuanURExchangeRePage = {
+		default_bgm = "story-amahara-stage3",
+		special_bgm = "",
+		bgm = "story-amahara-stage3"
+	}
+	pg.base.voice_bgm.HelenaPtRePage = {
+		default_bgm = "story-date-light",
+		special_bgm = "",
+		bgm = "story-date-light"
+	}
+	pg.base.voice_bgm.HelenaMainRePage = {
+		default_bgm = "story-weimu-link",
+		special_bgm = "",
+		bgm = "story-weimu-link"
+	}
+	pg.base.voice_bgm.HelenaFrameRePage = {
+		default_bgm = "theme-objectX-spread",
+		special_bgm = "",
+		bgm = "theme-objectX-spread"
+	}
+	pg.base.voice_bgm.HelenaLoginRePage = {
+		default_bgm = "story-newsakura",
+		special_bgm = "",
+		bgm = "story-newsakura"
+	}
+	pg.base.voice_bgm.HelenaUrExchangeRePage = {
+		default_bgm = "theme-fushun-adventure",
+		special_bgm = "",
+		bgm = "theme-fushun-adventure"
+	}
 	pg.base.voice_bgm.BayardCatchupPage = {
 		default_bgm = "theme-designshipVI",
 		special_bgm = "",
@@ -3497,35 +3697,5 @@ end)()
 		default_bgm = "theme-25ds-az",
 		special_bgm = "",
 		bgm = "theme-25ds-az"
-	}
-	pg.base.voice_bgm.AEBCSStoryPage = {
-		default_bgm = "danmachi-3",
-		special_bgm = "",
-		bgm = "danmachi-3"
-	}
-	pg.base.voice_bgm.VeritasAcademyMainPage = {
-		default_bgm = "story-richang-afterschool",
-		special_bgm = "",
-		bgm = "story-richang-afterschool"
-	}
-	pg.base.voice_bgm.VeritasAcademyPtPage = {
-		default_bgm = "theme-warmwinter-daily",
-		special_bgm = "",
-		bgm = "theme-warmwinter-daily"
-	}
-	pg.base.voice_bgm.VeritasAcademyCollectPage = {
-		default_bgm = "story-richang-afterschool",
-		special_bgm = "",
-		bgm = "story-richang-afterschool"
-	}
-	pg.base.voice_bgm.VeritasAcademySkinMagazinePage = {
-		default_bgm = "story-magicschool-pv",
-		special_bgm = "",
-		bgm = "story-magicschool-pv"
-	}
-	pg.base.voice_bgm.BossRushVeritasAcademyScene = {
-		default_bgm = "story-enzecheng-theme",
-		special_bgm = "",
-		bgm = "story-enzecheng-theme"
 	}
 end)()

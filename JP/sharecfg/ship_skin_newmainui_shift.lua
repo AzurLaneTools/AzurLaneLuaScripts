@@ -239,6 +239,8 @@ pg.ship_skin_newmainui_shift.all = {
 	1102012,
 	307088,
 	202338,
+	301296,
+	202042,
 	699022,
 	807023,
 	11800011,
@@ -11518,6 +11520,102 @@ end)()
 			0,
 			1,
 			0
+		}
+	}
+	pg.base.ship_skin_newmainui_shift[301296] = {
+		skin = 301296,
+		skin_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		l2d_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		spine_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		battle_result_display_shift = {
+			41,
+			-23.99996,
+			0,
+			1.1,
+			0
+		},
+		skin_shop_shift = {
+			190,
+			-57,
+			0,
+			1
+		},
+		formation_shift = {
+			0,
+			0,
+			0,
+			1,
+			0
+		},
+		skin_card_shift = {
+			0,
+			0,
+			0,
+			1,
+			0
+		}
+	}
+	pg.base.ship_skin_newmainui_shift[202042] = {
+		skin = 202042,
+		skin_shift = {
+			-96.8,
+			0,
+			0,
+			1
+		},
+		l2d_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		spine_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		battle_result_display_shift = {
+			0,
+			0,
+			0,
+			1,
+			345.2
+		},
+		skin_shop_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		formation_shift = {
+			0,
+			0,
+			0,
+			1,
+			344.92
+		},
+		skin_card_shift = {
+			0,
+			0,
+			0,
+			1,
+			349.79
 		}
 	}
 	pg.base.ship_skin_newmainui_shift[699022] = {

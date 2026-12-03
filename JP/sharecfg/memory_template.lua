@@ -4472,6 +4472,13 @@ pg.memory_template.all = {
 	5671,
 	5672,
 	5673,
+	5681,
+	5682,
+	5683,
+	5684,
+	5685,
+	5686,
+	5687,
 	10000,
 	10001,
 	10002,
@@ -85290,6 +85297,132 @@ end)()
 			"SHISHANGTEKANMEILISHUISHIJIE3"
 		}
 	}
+	pg.base.memory_template[5681] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "夢郷に旅立つ検査者",
+		condition = "「世話焼きの非番日」任務1を開放",
+		story = "BEILAOSENLIN1",
+		mask = "bg/bg_memory",
+		task = 500311,
+		year = 0,
+		id = 5681,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN1"
+		}
+	}
+	pg.base.memory_template[5682] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "休憩中のボア・ベロー",
+		condition = "「世話焼きの非番日」任務2を開放",
+		story = "BEILAOSENLIN2",
+		mask = "bg/bg_memory",
+		task = 500312,
+		year = 0,
+		id = 5682,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN2"
+		}
+	}
+	pg.base.memory_template[5683] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "早起きの健康料理",
+		condition = "「世話焼きの非番日」任務3を開放",
+		story = "BEILAOSENLIN3",
+		mask = "bg/bg_memory",
+		task = 500313,
+		year = 0,
+		id = 5683,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN3"
+		}
+	}
+	pg.base.memory_template[5684] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "世話されプティデジュネ",
+		condition = "「世話焼きの非番日」任務4を開放",
+		story = "BEILAOSENLIN4",
+		mask = "bg/bg_memory",
+		task = 500314,
+		year = 0,
+		id = 5684,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN4"
+		}
+	}
+	pg.base.memory_template[5685] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "無断残業禁止",
+		condition = "「世話焼きの非番日」任務5を開放",
+		story = "BEILAOSENLIN5",
+		mask = "bg/bg_memory",
+		task = 500315,
+		year = 0,
+		id = 5685,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN5"
+		}
+	}
+	pg.base.memory_template[5686] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "目を閉じた理由",
+		condition = "「世話焼きの非番日」任務6を開放",
+		story = "BEILAOSENLIN6",
+		mask = "bg/bg_memory",
+		task = 500316,
+		year = 0,
+		id = 5686,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN6"
+		}
+	}
+	pg.base.memory_template[5687] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "ずっと一緒のお世話",
+		condition = "「世話焼きの非番日」任務7を開放",
+		story = "BEILAOSENLIN7",
+		mask = "bg/bg_memory",
+		task = 500317,
+		year = 0,
+		id = 5687,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN7"
+		}
+	}
 	pg.base.memory_template[10000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85740,6 +85873,8 @@ end)()
 			"NICONICO3"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10025] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85866,8 +86001,6 @@ end)()
 			"TEACHER3"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10032] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87542,6 +87675,8 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA44"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20044] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87668,8 +87803,6 @@ end)()
 			"LINGHANGYUANHAOGANDU7"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20051] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89344,6 +89477,8 @@ end)()
 			"LINGYANGZHELAIFANGJISHI7"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20145] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89470,8 +89605,6 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA2"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20152] = {
 		ship_group = 0,
 		subtitle = "",

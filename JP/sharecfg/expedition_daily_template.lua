@@ -339,8 +339,8 @@ pg.base.expedition_daily_template = {}
 			{
 				{
 					2026,
-					9,
-					4
+					12,
+					3
 				},
 				{
 					0,
@@ -351,8 +351,8 @@ pg.base.expedition_daily_template = {}
 			{
 				{
 					2026,
-					9,
-					10
+					12,
+					9
 				},
 				{
 					23,

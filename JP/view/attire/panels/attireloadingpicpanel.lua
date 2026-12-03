@@ -412,7 +412,7 @@ slot0.initPicInfoList = function(slot0)
 	slot1 = {}
 
 	for slot5, slot6 in ipairs(pg.gallery_config.all) do
-		if checkABExist(GalleryConst.GetGalleryPicPathByID(slot6)) then
+		if checkABExist(GalleryConst.GetGalleryPicPathByID(slot6)) and GalleryConst.isUnlocked(slot6) then
 			table.insert(slot1, AppreciatePicConst.createPicInfo(AppreciatePicConst.TYPE_GALLERY, slot6))
 		end
 	end

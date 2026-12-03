@@ -128295,6 +128295,80 @@ _G.pg.base.item_data_statistics[81452] = {
 }
 
 
+_G.pg.base.item_data_statistics[81463] = {
+	open_directly = 1,
+	name = "ラブエンジェルコール",
+	type = 17,
+	display = "指揮官殿、待っていましたよ。ここは恋の天使が作った秘密の空間で、恋人同士だけの特別な領域――入れたということはつまり……あなたの心はもう島風のもの♪えへへ♡",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daofeng_8",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908112",
+	id = 81463,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			301296,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81464] = {
+	open_directly = 1,
+	name = "シロハネの祈り",
+	type = 17,
+	display = "ご主人様が深い森を進んでも阻まれず、無事にダイドーのそばにたどり着けるように……あ、ご主人様？今ご主人様のために祈りを捧げていたら、まさか本当にご主人様が現れるだなんて……",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daiduo_3",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908113",
+	id = 81464,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			202042,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[81471] = {
 	open_directly = 0,
 	name = "ハッピーオモチャ",

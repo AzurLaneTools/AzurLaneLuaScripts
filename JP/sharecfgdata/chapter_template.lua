@@ -239599,7 +239599,7 @@ _G.pg.base.chapter_template[1830001] = {
 	name = "ヘリング・パーティー！",
 	chapter_name = "A1",
 	type = 1,
-	act_id = 5521,
+	act_id = 1000003,
 	enter_story = "TIEYIQINGFENG2",
 	boss_refresh = 3,
 	event_skip = 0,
@@ -240322,7 +240322,7 @@ _G.pg.base.chapter_template[1830002] = {
 	name = "燃ゆる夢の防衛線",
 	chapter_name = "A2",
 	type = 1,
-	act_id = 5521,
+	act_id = 1000003,
 	enter_story = "TIEYIQINGFENG6",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -241052,7 +241052,7 @@ _G.pg.base.chapter_template[1830003] = {
 	name = "紅い影",
 	chapter_name = "A3",
 	type = 1,
-	act_id = 5521,
+	act_id = 1000003,
 	enter_story = "TIEYIQINGFENG15",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -241821,7 +241821,7 @@ _G.pg.base.chapter_template[1830004] = {
 	name = "氷龍破風",
 	chapter_name = "B1",
 	type = 1,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "TIEYIQINGFENG20",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -242739,7 +242739,7 @@ _G.pg.base.chapter_template[1830005] = {
 	name = "「天城」と名乗るもの",
 	chapter_name = "B2",
 	type = 1,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "TIEYIQINGFENG25",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -243534,7 +243534,7 @@ _G.pg.base.chapter_template[1830006] = {
 	name = "「天城」の形を偽りしもの",
 	chapter_name = "B3",
 	type = 1,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "TIEYIQINGFENG29",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -244454,7 +244454,7 @@ _G.pg.base.chapter_template[1830021] = {
 	name = "ヘリング・パーティー！",
 	chapter_name = "C1",
 	type = 2,
-	act_id = 5521,
+	act_id = 1000003,
 	enter_story = "TIEYIQINGFENG2",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -245219,7 +245219,7 @@ _G.pg.base.chapter_template[1830022] = {
 	name = "燃ゆる夢の防衛線",
 	chapter_name = "C2",
 	type = 2,
-	act_id = 5521,
+	act_id = 1000003,
 	enter_story = "TIEYIQINGFENG6",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -245991,7 +245991,7 @@ _G.pg.base.chapter_template[1830023] = {
 	name = "紅い影",
 	chapter_name = "C3",
 	type = 2,
-	act_id = 5521,
+	act_id = 1000003,
 	enter_story = "TIEYIQINGFENG15",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -246802,7 +246802,7 @@ _G.pg.base.chapter_template[1830024] = {
 	name = "氷龍破風",
 	chapter_name = "D1",
 	type = 2,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "TIEYIQINGFENG20",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -247765,7 +247765,7 @@ _G.pg.base.chapter_template[1830025] = {
 	name = "「天城」と名乗るもの",
 	chapter_name = "D2",
 	type = 2,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "TIEYIQINGFENG25",
 	boss_refresh = 6,
 	event_skip = 0,
@@ -248607,7 +248607,7 @@ _G.pg.base.chapter_template[1830026] = {
 	name = "「天城」の形を偽りしもの",
 	chapter_name = "D3",
 	type = 2,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "TIEYIQINGFENG29",
 	boss_refresh = 6,
 	event_skip = 0,
@@ -249574,7 +249574,7 @@ _G.pg.base.chapter_template[1830041] = {
 	name = "狐面の幻",
 	chapter_name = "SP",
 	type = 2,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "",
 	boss_refresh = 7,
 	event_skip = 0,
@@ -250414,7 +250414,7 @@ _G.pg.base.chapter_template[1830051] = {
 	name = "風と鋼と羽根と",
 	chapter_name = "EXTRA",
 	type = 2,
-	act_id = 5522,
+	act_id = 1000004,
 	enter_story = "",
 	boss_refresh = 0,
 	event_skip = 0,
@@ -251024,7 +251024,7 @@ _G.pg.base.chapter_template[1840001] = {
 	name = "霊山の異変",
 	chapter_name = "T1",
 	type = 1,
-	act_id = 5541,
+	act_id = 0,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -251685,7 +251685,7 @@ _G.pg.base.chapter_template[1840002] = {
 	name = "決戦兵器",
 	chapter_name = "T2",
 	type = 1,
-	act_id = 5541,
+	act_id = 0,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -252410,7 +252410,7 @@ _G.pg.base.chapter_template[1840003] = {
 	name = "青き誓いと共に",
 	chapter_name = "T3",
 	type = 1,
-	act_id = 5541,
+	act_id = 0,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -253261,7 +253261,7 @@ _G.pg.base.chapter_template[1840004] = {
 	name = "絶望のその先へ",
 	chapter_name = "TP",
 	type = 2,
-	act_id = 5541,
+	act_id = 0,
 	enter_story = "",
 	boss_refresh = 7,
 	event_skip = 0,
@@ -254037,7 +254037,7 @@ _G.pg.base.chapter_template[1850001] = {
 	name = "対局",
 	chapter_name = "A1",
 	type = 1,
-	act_id = 5562,
+	act_id = 1000023,
 	enter_story = "",
 	boss_refresh = 3,
 	event_skip = 0,
@@ -254695,7 +254695,7 @@ _G.pg.base.chapter_template[1850002] = {
 	name = "応戦",
 	chapter_name = "A2",
 	type = 1,
-	act_id = 5562,
+	act_id = 1000023,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -255431,7 +255431,7 @@ _G.pg.base.chapter_template[1850003] = {
 	name = "運命を変える",
 	chapter_name = "A3",
 	type = 1,
-	act_id = 5562,
+	act_id = 1000023,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -256099,7 +256099,7 @@ _G.pg.base.chapter_template[1850004] = {
 	name = "偽物真形",
 	chapter_name = "B1",
 	type = 1,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -256946,7 +256946,7 @@ _G.pg.base.chapter_template[1850005] = {
 	name = "心と想いと",
 	chapter_name = "B2",
 	type = 1,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -257800,7 +257800,7 @@ _G.pg.base.chapter_template[1850006] = {
 	name = "大団円",
 	chapter_name = "B3",
 	type = 1,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -258592,7 +258592,7 @@ _G.pg.base.chapter_template[1850021] = {
 	name = "対局",
 	chapter_name = "C1",
 	type = 2,
-	act_id = 5562,
+	act_id = 1000023,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -259291,7 +259291,7 @@ _G.pg.base.chapter_template[1850022] = {
 	name = "応戦",
 	chapter_name = "C2",
 	type = 2,
-	act_id = 5562,
+	act_id = 1000023,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -260068,7 +260068,7 @@ _G.pg.base.chapter_template[1850023] = {
 	name = "運命を変える",
 	chapter_name = "C3",
 	type = 2,
-	act_id = 5562,
+	act_id = 1000023,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -260777,7 +260777,7 @@ _G.pg.base.chapter_template[1850024] = {
 	name = "偽物真形",
 	chapter_name = "D1",
 	type = 2,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -261669,7 +261669,7 @@ _G.pg.base.chapter_template[1850025] = {
 	name = "心と想いと",
 	chapter_name = "D2",
 	type = 2,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 6,
 	event_skip = 0,
@@ -262570,7 +262570,7 @@ _G.pg.base.chapter_template[1850026] = {
 	name = "大団円",
 	chapter_name = "D3",
 	type = 2,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 6,
 	event_skip = 0,
@@ -263409,7 +263409,7 @@ _G.pg.base.chapter_template[1850041] = {
 	name = "「タワーはかく語りき」",
 	chapter_name = "SP",
 	type = 2,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 7,
 	event_skip = 0,
@@ -264036,7 +264036,7 @@ _G.pg.base.chapter_template[1850051] = {
 	name = "「ナラクと高天の狭間にて」",
 	chapter_name = "EXTRA",
 	type = 2,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 0,
 	event_skip = 0,
@@ -264490,7 +264490,7 @@ _G.pg.base.chapter_template[1850052] = {
 	name = "「ナラクと高天の狭間にて」",
 	chapter_name = "EXTRA",
 	type = 2,
-	act_id = 5563,
+	act_id = 1000024,
 	enter_story = "",
 	boss_refresh = 0,
 	event_skip = 0,
@@ -355553,7 +355553,7 @@ _G.pg.base.chapter_template[1990001] = {
 	name = "特殊実験場",
 	chapter_name = "A1",
 	type = 1,
-	act_id = 50281,
+	act_id = 1000143,
 	enter_story = "",
 	boss_refresh = 3,
 	event_skip = 0,
@@ -356343,7 +356343,7 @@ _G.pg.base.chapter_template[1990002] = {
 	name = "理事会艦隊",
 	chapter_name = "A2",
 	type = 1,
-	act_id = 50281,
+	act_id = 1000143,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -357136,7 +357136,7 @@ _G.pg.base.chapter_template[1990003] = {
 	name = "時空異常エリア",
 	chapter_name = "A3",
 	type = 1,
-	act_id = 50281,
+	act_id = 1000143,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -358123,7 +358123,7 @@ _G.pg.base.chapter_template[1990004] = {
 	name = "ヴェールでの戦い・上",
 	chapter_name = "B1",
 	type = 1,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -358960,7 +358960,7 @@ _G.pg.base.chapter_template[1990005] = {
 	name = "ヴェールでの戦い・中",
 	chapter_name = "B2",
 	type = 1,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -359797,7 +359797,7 @@ _G.pg.base.chapter_template[1990006] = {
 	name = "ヴェールでの戦い・下",
 	chapter_name = "B3",
 	type = 1,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -360828,7 +360828,7 @@ _G.pg.base.chapter_template[1990021] = {
 	name = "特殊実験場",
 	chapter_name = "C1",
 	type = 2,
-	act_id = 50281,
+	act_id = 1000143,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -361659,7 +361659,7 @@ _G.pg.base.chapter_template[1990022] = {
 	name = "理事会艦隊",
 	chapter_name = "C2",
 	type = 2,
-	act_id = 50281,
+	act_id = 1000143,
 	enter_story = "",
 	boss_refresh = 4,
 	event_skip = 0,
@@ -362493,7 +362493,7 @@ _G.pg.base.chapter_template[1990023] = {
 	name = "時空異常エリア",
 	chapter_name = "C3",
 	type = 2,
-	act_id = 50281,
+	act_id = 1000143,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -363521,7 +363521,7 @@ _G.pg.base.chapter_template[1990024] = {
 	name = "ヴェールでの戦い・上",
 	chapter_name = "D1",
 	type = 2,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 5,
 	event_skip = 0,
@@ -364403,7 +364403,7 @@ _G.pg.base.chapter_template[1990025] = {
 	name = "ヴェールでの戦い・中",
 	chapter_name = "D2",
 	type = 2,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 6,
 	event_skip = 0,
@@ -365285,7 +365285,7 @@ _G.pg.base.chapter_template[1990026] = {
 	name = "ヴェールでの戦い・下",
 	chapter_name = "D3",
 	type = 2,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 6,
 	event_skip = 0,
@@ -366360,7 +366360,7 @@ _G.pg.base.chapter_template[1990041] = {
 	name = "「天穹に響く音謡」",
 	chapter_name = "SP",
 	type = 2,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 7,
 	event_skip = 0,
@@ -367148,7 +367148,7 @@ _G.pg.base.chapter_template[1990051] = {
 	name = "越境実験NO3",
 	chapter_name = "EXTRA",
 	type = 2,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 0,
 	event_skip = 0,
@@ -367553,7 +367553,7 @@ _G.pg.base.chapter_template[1990052] = {
 	name = "越境実験NO3",
 	chapter_name = "EXTRA",
 	type = 2,
-	act_id = 50282,
+	act_id = 1000144,
 	enter_story = "",
 	boss_refresh = 0,
 	event_skip = 0,
@@ -789791,6 +789791,2243 @@ _G.pg.base.chapter_template[2200196] = {
 	land_based = {},
 	chapter_strategy = {
 		201550
+	},
+	wall_prefab = {},
+	alarm_cell = {},
+	weather_grids = {},
+	misc_arg = {}
+}
+
+
+_G.pg.base.chapter_template[2200201] = {
+	profiles = "想いが歪められ、溢れ出した穢れが結界を侵す。異変に巻き込まれた少女たちは反撃を始める。",
+	map = 2200200,
+	num_3 = 1,
+	oil = 10,
+	progress_boss = 100,
+	is_limit_move = 1,
+	ammo_submarine = 0,
+	special_operation_list = "",
+	icon_outline = 0,
+	story_refresh_boss = "",
+	is_ambush = 0,
+	count = 0,
+	air_dominance = 150,
+	bg = "",
+	bgm = "theme-misaka",
+	chapter_tag = 0,
+	id = 2200201,
+	pop_pic = "",
+	best_air_dominance = 195,
+	pos_x = "-0.37",
+	formation = 2200200,
+	is_ai = 1,
+	star_require_1 = 1,
+	pos_y = "-0.05",
+	num_1 = 1,
+	model = 2,
+	investigation_ratio = 0,
+	levelstage_bar = "",
+	num_2 = 6,
+	unlocklevel = 0,
+	chapter_fx = "",
+	uifx = "",
+	ItemTransformPattern = "",
+	name = "霊山の異変",
+	chapter_name = "T1",
+	type = 1,
+	act_id = 100001,
+	enter_story = "",
+	boss_refresh = 4,
+	event_skip = 0,
+	lose_condition_display = "lose_condition_display_quanmie",
+	is_air_attack = 0,
+	friendly_id = 0,
+	pre_story = 0,
+	mitigation_rate = 2,
+	mitigation_level = 5,
+	ammo_total = 5,
+	group_num = 2,
+	collection_team = 0,
+	enter_story_limit = "",
+	star_require_3 = 3,
+	support_group_num = 0,
+	difficulty = 6,
+	avoid_ratio = 12,
+	star_require_2 = 2,
+	time = 43200,
+	win_condition_display = "win_condition_display_qijian",
+	submarine_num = 1,
+	avoid_require = 0,
+	pre_chapter = {
+		{
+			0
+		}
+	},
+	scale = {
+		0.34,
+		0.53,
+		1.5
+	},
+	limitation = {},
+	property_limitation = {},
+	expedition_id_weight_list = {
+		{
+			1840001,
+			15,
+			0
+		},
+		{
+			1840002,
+			20,
+			0
+		},
+		{
+			1840003,
+			30,
+			1
+		},
+		{
+			1840004,
+			15,
+			0
+		},
+		{
+			1840005,
+			20,
+			0
+		},
+		{
+			1840006,
+			30,
+			1
+		},
+		{
+			1840007,
+			15,
+			0
+		},
+		{
+			1840008,
+			20,
+			0
+		},
+		{
+			1840009,
+			30,
+			1
+		}
+	},
+	ambush_expedition_list = {},
+	guarder_expedition_list = {},
+	elite_expedition_list = {
+		1840002,
+		1840005,
+		1840008
+	},
+	ai_expedition_list = {
+		1840301
+	},
+	boss_expedition_id = {
+		1840013
+	},
+	enemy_refresh = {
+		1,
+		1,
+		1,
+		1
+	},
+	elite_refresh = {
+		1,
+		0,
+		0
+	},
+	ai_refresh = {
+		1
+	},
+	use_oil_limit = {},
+	win_condition = {
+		{
+			1,
+			1
+		}
+	},
+	lose_condition = {
+		{
+			1,
+			0
+		}
+	},
+	icon = {
+		"chongying_m_zhanlie"
+	},
+	awards = {
+		{
+			2,
+			200244
+		},
+		{
+			2,
+			200238
+		},
+		{
+			2,
+			54012
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		}
+	},
+	grids = {
+		{
+			6,
+			8,
+			true,
+			0
+		},
+		{
+			6,
+			7,
+			true,
+			6
+		},
+		{
+			6,
+			6,
+			true,
+			0
+		},
+		{
+			6,
+			5,
+			true,
+			0
+		},
+		{
+			6,
+			4,
+			false,
+			0
+		},
+		{
+			6,
+			3,
+			true,
+			0
+		},
+		{
+			6,
+			2,
+			true,
+			6
+		},
+		{
+			6,
+			1,
+			true,
+			0
+		},
+		{
+			6,
+			0,
+			true,
+			0
+		},
+		{
+			5,
+			8,
+			true,
+			0
+		},
+		{
+			5,
+			7,
+			true,
+			0
+		},
+		{
+			5,
+			6,
+			true,
+			6
+		},
+		{
+			5,
+			5,
+			true,
+			0
+		},
+		{
+			5,
+			4,
+			true,
+			4
+		},
+		{
+			5,
+			3,
+			true,
+			0
+		},
+		{
+			5,
+			2,
+			true,
+			0
+		},
+		{
+			5,
+			1,
+			true,
+			6
+		},
+		{
+			5,
+			0,
+			true,
+			0
+		},
+		{
+			4,
+			8,
+			false,
+			0
+		},
+		{
+			4,
+			7,
+			true,
+			4
+		},
+		{
+			4,
+			6,
+			true,
+			0
+		},
+		{
+			4,
+			5,
+			true,
+			0
+		},
+		{
+			4,
+			4,
+			true,
+			16
+		},
+		{
+			4,
+			3,
+			true,
+			0
+		},
+		{
+			4,
+			2,
+			false,
+			0
+		},
+		{
+			4,
+			1,
+			false,
+			0
+		},
+		{
+			4,
+			0,
+			false,
+			0
+		},
+		{
+			3,
+			8,
+			false,
+			0
+		},
+		{
+			3,
+			7,
+			false,
+			0
+		},
+		{
+			3,
+			6,
+			true,
+			6
+		},
+		{
+			3,
+			5,
+			true,
+			0
+		},
+		{
+			3,
+			4,
+			true,
+			8
+		},
+		{
+			3,
+			3,
+			true,
+			0
+		},
+		{
+			3,
+			2,
+			true,
+			0
+		},
+		{
+			3,
+			1,
+			true,
+			0
+		},
+		{
+			3,
+			0,
+			true,
+			0
+		},
+		{
+			2,
+			8,
+			true,
+			1
+		},
+		{
+			2,
+			7,
+			true,
+			0
+		},
+		{
+			2,
+			6,
+			true,
+			0
+		},
+		{
+			2,
+			5,
+			true,
+			12
+		},
+		{
+			2,
+			4,
+			true,
+			0
+		},
+		{
+			2,
+			3,
+			true,
+			4
+		},
+		{
+			2,
+			2,
+			false,
+			0
+		},
+		{
+			2,
+			1,
+			true,
+			0
+		},
+		{
+			2,
+			0,
+			true,
+			6
+		},
+		{
+			1,
+			8,
+			true,
+			1
+		},
+		{
+			1,
+			7,
+			true,
+			0
+		},
+		{
+			1,
+			6,
+			true,
+			0
+		},
+		{
+			1,
+			5,
+			true,
+			0
+		},
+		{
+			1,
+			4,
+			true,
+			0
+		},
+		{
+			1,
+			3,
+			true,
+			6
+		},
+		{
+			1,
+			2,
+			false,
+			0
+		},
+		{
+			1,
+			1,
+			true,
+			6
+		},
+		{
+			1,
+			0,
+			true,
+			0
+		},
+		{
+			0,
+			8,
+			false,
+			0
+		},
+		{
+			0,
+			7,
+			false,
+			0
+		},
+		{
+			0,
+			6,
+			false,
+			0
+		},
+		{
+			0,
+			5,
+			true,
+			6
+		},
+		{
+			0,
+			4,
+			true,
+			0
+		},
+		{
+			0,
+			3,
+			true,
+			0
+		},
+		{
+			0,
+			2,
+			true,
+			6
+		},
+		{
+			0,
+			1,
+			true,
+			0
+		},
+		{
+			0,
+			0,
+			true,
+			0
+		}
+	},
+	float_items = {
+		{
+			6,
+			4,
+			"ruifeng_1x1_3",
+			2,
+			4
+		},
+		{
+			4,
+			0,
+			"ruifeng_3x1_2",
+			101,
+			3
+		},
+		{
+			3,
+			7,
+			"ruifeng_2x2_2",
+			53,
+			-44
+		},
+		{
+			1,
+			2,
+			"ruifeng_1x2_2",
+			-8,
+			-39
+		},
+		{
+			0,
+			6,
+			"ruifeng_3x1_1",
+			102,
+			6
+		}
+	},
+	ambush_event_ratio = {},
+	ambush_ratio_extra = {},
+	theme = {
+		"sea_ruifeng",
+		45,
+		20,
+		-283,
+		-317,
+		100,
+		100,
+		4,
+		4,
+		""
+	},
+	box_list = {},
+	random_box_list = {
+		4,
+		22,
+		102,
+		1004,
+		5001
+	},
+	box_refresh = {
+		0
+	},
+	box_auto_pick = {},
+	story_refresh = {},
+	defeat_story = {},
+	defeat_story_count = {},
+	npc_data = {},
+	risk_levels = {
+		{
+			5,
+			4
+		},
+		{
+			3,
+			2
+		},
+		{
+			1,
+			1
+		},
+		{
+			0,
+			0
+		}
+	},
+	land_based = {},
+	chapter_strategy = {
+		201021,
+		201027
+	},
+	wall_prefab = {},
+	alarm_cell = {},
+	weather_grids = {},
+	misc_arg = {}
+}
+
+
+_G.pg.base.chapter_template[2200202] = {
+	profiles = "竜宮城を経由して儀式の中心へと向かう武蔵。決死の一撃は執念を斬れずとも未来を切り開く。",
+	map = 2200200,
+	num_3 = 1,
+	oil = 10,
+	progress_boss = 100,
+	is_limit_move = 1,
+	ammo_submarine = 0,
+	special_operation_list = "",
+	icon_outline = 0,
+	story_refresh_boss = "",
+	is_ambush = 0,
+	count = 0,
+	air_dominance = 300,
+	bg = "",
+	bgm = "theme-musashi-marching",
+	chapter_tag = 0,
+	id = 2200202,
+	pop_pic = "",
+	best_air_dominance = 390,
+	pos_x = "-0.085",
+	formation = 2200200,
+	is_ai = 1,
+	star_require_1 = 1,
+	pos_y = "-0.22",
+	num_1 = 1,
+	model = 2,
+	investigation_ratio = 0,
+	levelstage_bar = "",
+	num_2 = 8,
+	unlocklevel = 0,
+	chapter_fx = "",
+	uifx = "",
+	ItemTransformPattern = "",
+	name = "決戦兵器",
+	chapter_name = "T2",
+	type = 1,
+	act_id = 100001,
+	enter_story = "",
+	boss_refresh = 4,
+	event_skip = 0,
+	lose_condition_display = "lose_condition_display_quanmie",
+	is_air_attack = 0,
+	friendly_id = 0,
+	pre_story = 0,
+	mitigation_rate = 2,
+	mitigation_level = 5,
+	ammo_total = 5,
+	group_num = 2,
+	collection_team = 0,
+	enter_story_limit = "",
+	star_require_3 = 3,
+	support_group_num = 0,
+	difficulty = 7,
+	avoid_ratio = 14,
+	star_require_2 = 2,
+	time = 43200,
+	win_condition_display = "win_condition_display_qijian",
+	submarine_num = 1,
+	avoid_require = 0,
+	pre_chapter = {
+		{
+			2200201
+		}
+	},
+	scale = {
+		0.49,
+		0.35,
+		1.5
+	},
+	limitation = {},
+	property_limitation = {},
+	expedition_id_weight_list = {
+		{
+			1841001,
+			15,
+			0
+		},
+		{
+			1841002,
+			20,
+			0
+		},
+		{
+			1841003,
+			30,
+			1
+		},
+		{
+			1841004,
+			15,
+			0
+		},
+		{
+			1841005,
+			20,
+			0
+		},
+		{
+			1841006,
+			30,
+			1
+		},
+		{
+			1841007,
+			15,
+			0
+		},
+		{
+			1841008,
+			20,
+			0
+		},
+		{
+			1841009,
+			30,
+			1
+		}
+	},
+	ambush_expedition_list = {},
+	guarder_expedition_list = {},
+	elite_expedition_list = {
+		1841002,
+		1841005,
+		1841008
+	},
+	ai_expedition_list = {
+		1841301,
+		1841302
+	},
+	boss_expedition_id = {
+		1841013
+	},
+	enemy_refresh = {
+		1,
+		1,
+		1,
+		1
+	},
+	elite_refresh = {
+		1,
+		1,
+		0
+	},
+	ai_refresh = {
+		2
+	},
+	use_oil_limit = {},
+	win_condition = {
+		{
+			1,
+			1
+		}
+	},
+	lose_condition = {
+		{
+			1,
+			0
+		}
+	},
+	icon = {
+		"chongying_m_hangmu"
+	},
+	awards = {
+		{
+			2,
+			200245
+		},
+		{
+			2,
+			200239
+		},
+		{
+			2,
+			54012
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		}
+	},
+	grids = {
+		{
+			6,
+			9,
+			false,
+			0
+		},
+		{
+			6,
+			8,
+			false,
+			0
+		},
+		{
+			6,
+			7,
+			false,
+			0
+		},
+		{
+			6,
+			6,
+			false,
+			0
+		},
+		{
+			6,
+			5,
+			false,
+			0
+		},
+		{
+			6,
+			4,
+			true,
+			4
+		},
+		{
+			6,
+			3,
+			true,
+			0
+		},
+		{
+			6,
+			2,
+			true,
+			0
+		},
+		{
+			6,
+			1,
+			true,
+			0
+		},
+		{
+			6,
+			0,
+			true,
+			6
+		},
+		{
+			5,
+			9,
+			false,
+			0
+		},
+		{
+			5,
+			8,
+			false,
+			0
+		},
+		{
+			5,
+			7,
+			true,
+			8
+		},
+		{
+			5,
+			6,
+			false,
+			0
+		},
+		{
+			5,
+			5,
+			false,
+			0
+		},
+		{
+			5,
+			4,
+			true,
+			0
+		},
+		{
+			5,
+			3,
+			true,
+			6
+		},
+		{
+			5,
+			2,
+			true,
+			0
+		},
+		{
+			5,
+			1,
+			true,
+			6
+		},
+		{
+			5,
+			0,
+			true,
+			0
+		},
+		{
+			4,
+			9,
+			true,
+			0
+		},
+		{
+			4,
+			8,
+			true,
+			12
+		},
+		{
+			4,
+			7,
+			true,
+			0
+		},
+		{
+			4,
+			6,
+			true,
+			12
+		},
+		{
+			4,
+			5,
+			true,
+			0
+		},
+		{
+			4,
+			4,
+			true,
+			0
+		},
+		{
+			4,
+			3,
+			false,
+			0
+		},
+		{
+			4,
+			2,
+			false,
+			0
+		},
+		{
+			4,
+			1,
+			false,
+			0
+		},
+		{
+			4,
+			0,
+			true,
+			0
+		},
+		{
+			3,
+			9,
+			true,
+			4
+		},
+		{
+			3,
+			8,
+			true,
+			0
+		},
+		{
+			3,
+			7,
+			true,
+			16
+		},
+		{
+			3,
+			6,
+			true,
+			0
+		},
+		{
+			3,
+			5,
+			true,
+			4
+		},
+		{
+			3,
+			4,
+			true,
+			0
+		},
+		{
+			3,
+			3,
+			true,
+			0
+		},
+		{
+			3,
+			2,
+			true,
+			0
+		},
+		{
+			3,
+			1,
+			true,
+			0
+		},
+		{
+			3,
+			0,
+			true,
+			0
+		},
+		{
+			2,
+			9,
+			true,
+			0
+		},
+		{
+			2,
+			8,
+			true,
+			0
+		},
+		{
+			2,
+			7,
+			true,
+			0
+		},
+		{
+			2,
+			6,
+			true,
+			0
+		},
+		{
+			2,
+			5,
+			true,
+			0
+		},
+		{
+			2,
+			4,
+			true,
+			0
+		},
+		{
+			2,
+			3,
+			true,
+			6
+		},
+		{
+			2,
+			2,
+			true,
+			0
+		},
+		{
+			2,
+			1,
+			true,
+			6
+		},
+		{
+			2,
+			0,
+			true,
+			0
+		},
+		{
+			1,
+			9,
+			false,
+			0
+		},
+		{
+			1,
+			8,
+			true,
+			1
+		},
+		{
+			1,
+			7,
+			true,
+			0
+		},
+		{
+			1,
+			6,
+			true,
+			1
+		},
+		{
+			1,
+			5,
+			false,
+			0
+		},
+		{
+			1,
+			4,
+			true,
+			6
+		},
+		{
+			1,
+			3,
+			false,
+			0
+		},
+		{
+			1,
+			2,
+			true,
+			4
+		},
+		{
+			1,
+			1,
+			false,
+			0
+		},
+		{
+			1,
+			0,
+			true,
+			6
+		},
+		{
+			0,
+			9,
+			true,
+			0
+		},
+		{
+			0,
+			8,
+			true,
+			0
+		},
+		{
+			0,
+			7,
+			true,
+			0
+		},
+		{
+			0,
+			6,
+			true,
+			0
+		},
+		{
+			0,
+			5,
+			false,
+			0
+		},
+		{
+			0,
+			4,
+			true,
+			0
+		},
+		{
+			0,
+			3,
+			true,
+			0
+		},
+		{
+			0,
+			2,
+			true,
+			0
+		},
+		{
+			0,
+			1,
+			true,
+			0
+		},
+		{
+			0,
+			0,
+			true,
+			0
+		}
+	},
+	float_items = {
+		{
+			6,
+			7,
+			"ruifeng_1x1_3",
+			-1,
+			6
+		},
+		{
+			5,
+			8,
+			"ruifeng_2x2_1",
+			54,
+			-48
+		},
+		{
+			5,
+			5,
+			"ruifeng_2x2_1",
+			54,
+			-48
+		},
+		{
+			4,
+			1,
+			"ruifeng_3x1_1",
+			104,
+			0
+		},
+		{
+			1,
+			9,
+			"ruifeng_1x1_1",
+			0,
+			0
+		},
+		{
+			1,
+			3,
+			"ruifeng_1x1_2",
+			0,
+			0
+		},
+		{
+			1,
+			1,
+			"ruifeng_1x1_2",
+			0,
+			0
+		},
+		{
+			0,
+			5,
+			"ruifeng_1x2_2",
+			0,
+			-36
+		}
+	},
+	ambush_event_ratio = {},
+	ambush_ratio_extra = {},
+	theme = {
+		"sea_ruifeng",
+		45,
+		20,
+		-415,
+		-333,
+		100,
+		100,
+		4,
+		4,
+		""
+	},
+	box_list = {},
+	random_box_list = {
+		4,
+		22,
+		102,
+		1004,
+		5001
+	},
+	box_refresh = {
+		0
+	},
+	box_auto_pick = {},
+	story_refresh = {},
+	defeat_story = {},
+	defeat_story_count = {},
+	npc_data = {},
+	risk_levels = {
+		{
+			5,
+			4
+		},
+		{
+			3,
+			2
+		},
+		{
+			1,
+			1
+		},
+		{
+			0,
+			0
+		}
+	},
+	land_based = {},
+	chapter_strategy = {
+		201021,
+		201024
+	},
+	wall_prefab = {},
+	alarm_cell = {},
+	weather_grids = {},
+	misc_arg = {}
+}
+
+
+_G.pg.base.chapter_template[2200203] = {
+	profiles = "故人に託された責任を果たし、大切な存在との絆を繋ぎ止める。例え己の命を犠牲にしてでも。",
+	map = 2200200,
+	num_3 = 1,
+	oil = 10,
+	progress_boss = 100,
+	is_limit_move = 1,
+	ammo_submarine = 0,
+	special_operation_list = "",
+	icon_outline = 0,
+	story_refresh_boss = "",
+	is_ambush = 0,
+	count = 0,
+	air_dominance = 700,
+	bg = "",
+	bgm = "battle-undermoon",
+	chapter_tag = 0,
+	id = 2200203,
+	pop_pic = "",
+	best_air_dominance = 910,
+	pos_x = "0.19",
+	formation = 2200200,
+	is_ai = 1,
+	star_require_1 = 1,
+	pos_y = "-0.05",
+	num_1 = 1,
+	model = 2,
+	investigation_ratio = 0,
+	levelstage_bar = "",
+	num_2 = 11,
+	unlocklevel = 0,
+	chapter_fx = "",
+	uifx = "",
+	ItemTransformPattern = "",
+	name = "青き誓いと共に",
+	chapter_name = "T3",
+	type = 1,
+	act_id = 100001,
+	enter_story = "",
+	boss_refresh = 5,
+	event_skip = 0,
+	lose_condition_display = "lose_condition_display_quanmie",
+	is_air_attack = 0,
+	friendly_id = 0,
+	pre_story = 0,
+	mitigation_rate = 2,
+	mitigation_level = 5,
+	ammo_total = 5,
+	group_num = 2,
+	collection_team = 0,
+	enter_story_limit = "",
+	star_require_3 = 3,
+	support_group_num = 0,
+	difficulty = 8,
+	avoid_ratio = 16,
+	star_require_2 = 2,
+	time = 43200,
+	win_condition_display = "win_condition_display_qijian",
+	submarine_num = 1,
+	avoid_require = 0,
+	pre_chapter = {
+		{
+			2200202
+		}
+	},
+	scale = {
+		0.61,
+		0.41,
+		1.5
+	},
+	limitation = {},
+	property_limitation = {},
+	expedition_id_weight_list = {
+		{
+			1842001,
+			15,
+			0
+		},
+		{
+			1842002,
+			20,
+			0
+		},
+		{
+			1842003,
+			30,
+			1
+		},
+		{
+			1842004,
+			15,
+			0
+		},
+		{
+			1842005,
+			20,
+			0
+		},
+		{
+			1842006,
+			30,
+			1
+		},
+		{
+			1842007,
+			15,
+			0
+		},
+		{
+			1842008,
+			20,
+			0
+		},
+		{
+			1842009,
+			30,
+			1
+		}
+	},
+	ambush_expedition_list = {},
+	guarder_expedition_list = {},
+	elite_expedition_list = {
+		1842002,
+		1842005,
+		1842008
+	},
+	ai_expedition_list = {
+		1842301,
+		1842302
+	},
+	boss_expedition_id = {
+		1842013
+	},
+	enemy_refresh = {
+		1,
+		1,
+		1,
+		1,
+		1
+	},
+	elite_refresh = {
+		1,
+		1,
+		1
+	},
+	ai_refresh = {
+		2,
+		1
+	},
+	use_oil_limit = {
+		22,
+		32,
+		15
+	},
+	win_condition = {
+		{
+			1,
+			1
+		}
+	},
+	lose_condition = {
+		{
+			1,
+			0
+		}
+	},
+	icon = {
+		"chicheng_x"
+	},
+	awards = {
+		{
+			2,
+			200246
+		},
+		{
+			2,
+			200240
+		},
+		{
+			2,
+			54013
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		}
+	},
+	grids = {
+		{
+			9,
+			8,
+			true,
+			0
+		},
+		{
+			9,
+			7,
+			false,
+			0
+		},
+		{
+			9,
+			6,
+			false,
+			0
+		},
+		{
+			9,
+			5,
+			true,
+			1
+		},
+		{
+			9,
+			4,
+			true,
+			0
+		},
+		{
+			9,
+			3,
+			true,
+			1
+		},
+		{
+			9,
+			2,
+			false,
+			0
+		},
+		{
+			9,
+			1,
+			true,
+			0
+		},
+		{
+			9,
+			0,
+			true,
+			0
+		},
+		{
+			8,
+			8,
+			true,
+			0
+		},
+		{
+			8,
+			7,
+			false,
+			0
+		},
+		{
+			8,
+			6,
+			false,
+			0
+		},
+		{
+			8,
+			5,
+			true,
+			0
+		},
+		{
+			8,
+			4,
+			true,
+			0
+		},
+		{
+			8,
+			3,
+			true,
+			0
+		},
+		{
+			8,
+			2,
+			false,
+			0
+		},
+		{
+			8,
+			1,
+			true,
+			4
+		},
+		{
+			8,
+			0,
+			true,
+			0
+		},
+		{
+			7,
+			8,
+			true,
+			0
+		},
+		{
+			7,
+			7,
+			true,
+			0
+		},
+		{
+			7,
+			6,
+			true,
+			4
+		},
+		{
+			7,
+			5,
+			true,
+			0
+		},
+		{
+			7,
+			4,
+			true,
+			12
+		},
+		{
+			7,
+			3,
+			true,
+			0
+		},
+		{
+			7,
+			2,
+			true,
+			0
+		},
+		{
+			7,
+			1,
+			true,
+			0
+		},
+		{
+			7,
+			0,
+			true,
+			6
+		},
+		{
+			6,
+			8,
+			false,
+			0
+		},
+		{
+			6,
+			7,
+			false,
+			0
+		},
+		{
+			6,
+			6,
+			false,
+			0
+		},
+		{
+			6,
+			5,
+			true,
+			12
+		},
+		{
+			6,
+			4,
+			false,
+			0
+		},
+		{
+			6,
+			3,
+			true,
+			12
+		},
+		{
+			6,
+			2,
+			true,
+			0
+		},
+		{
+			6,
+			1,
+			true,
+			4
+		},
+		{
+			6,
+			0,
+			false,
+			0
+		},
+		{
+			5,
+			8,
+			true,
+			0
+		},
+		{
+			5,
+			7,
+			true,
+			0
+		},
+		{
+			5,
+			6,
+			true,
+			0
+		},
+		{
+			5,
+			5,
+			true,
+			0
+		},
+		{
+			5,
+			4,
+			true,
+			4
+		},
+		{
+			5,
+			3,
+			true,
+			0
+		},
+		{
+			5,
+			2,
+			true,
+			0
+		},
+		{
+			5,
+			1,
+			true,
+			0
+		},
+		{
+			5,
+			0,
+			true,
+			0
+		},
+		{
+			4,
+			8,
+			true,
+			0
+		},
+		{
+			4,
+			7,
+			true,
+			6
+		},
+		{
+			4,
+			6,
+			true,
+			0
+		},
+		{
+			4,
+			5,
+			true,
+			0
+		},
+		{
+			4,
+			4,
+			true,
+			16
+		},
+		{
+			4,
+			3,
+			true,
+			0
+		},
+		{
+			4,
+			2,
+			true,
+			0
+		},
+		{
+			4,
+			1,
+			true,
+			6
+		},
+		{
+			4,
+			0,
+			true,
+			0
+		},
+		{
+			3,
+			8,
+			true,
+			6
+		},
+		{
+			3,
+			7,
+			true,
+			0
+		},
+		{
+			3,
+			6,
+			true,
+			6
+		},
+		{
+			3,
+			5,
+			true,
+			0
+		},
+		{
+			3,
+			4,
+			true,
+			8
+		},
+		{
+			3,
+			3,
+			true,
+			0
+		},
+		{
+			3,
+			2,
+			true,
+			6
+		},
+		{
+			3,
+			1,
+			true,
+			0
+		},
+		{
+			3,
+			0,
+			true,
+			6
+		},
+		{
+			2,
+			8,
+			false,
+			0
+		},
+		{
+			2,
+			7,
+			false,
+			0
+		},
+		{
+			2,
+			6,
+			false,
+			0
+		},
+		{
+			2,
+			5,
+			false,
+			0
+		},
+		{
+			2,
+			4,
+			false,
+			0
+		},
+		{
+			2,
+			3,
+			false,
+			0
+		},
+		{
+			2,
+			2,
+			false,
+			0
+		},
+		{
+			2,
+			1,
+			false,
+			0
+		},
+		{
+			2,
+			0,
+			false,
+			0
+		},
+		{
+			1,
+			8,
+			true,
+			0
+		},
+		{
+			1,
+			7,
+			true,
+			0
+		},
+		{
+			1,
+			6,
+			true,
+			0
+		},
+		{
+			1,
+			5,
+			false,
+			0
+		},
+		{
+			1,
+			4,
+			false,
+			0
+		},
+		{
+			1,
+			3,
+			false,
+			0
+		},
+		{
+			1,
+			2,
+			true,
+			0
+		},
+		{
+			1,
+			1,
+			true,
+			0
+		},
+		{
+			1,
+			0,
+			true,
+			0
+		},
+		{
+			0,
+			8,
+			true,
+			0
+		},
+		{
+			0,
+			7,
+			true,
+			0
+		},
+		{
+			0,
+			6,
+			true,
+			0
+		},
+		{
+			0,
+			5,
+			false,
+			0
+		},
+		{
+			0,
+			4,
+			false,
+			0
+		},
+		{
+			0,
+			3,
+			false,
+			0
+		},
+		{
+			0,
+			2,
+			true,
+			0
+		},
+		{
+			0,
+			1,
+			true,
+			0
+		},
+		{
+			0,
+			0,
+			true,
+			0
+		}
+	},
+	float_items = {
+		{
+			8,
+			6,
+			"ruifeng_2x2_1",
+			54,
+			-42
+		},
+		{
+			8,
+			2,
+			"ruifeng_1x2_1",
+			-6,
+			-43
+		},
+		{
+			6,
+			6,
+			"ruifeng_3x1_1",
+			108,
+			0
+		},
+		{
+			6,
+			4,
+			"ruifeng_1x1_1",
+			0,
+			0
+		},
+		{
+			6,
+			0,
+			"ruifeng_1x1_2",
+			0,
+			0
+		},
+		{
+			2,
+			6,
+			"ruifeng_3x1_2",
+			103,
+			4
+		},
+		{
+			2,
+			0,
+			"ruifeng_3x1_2",
+			101,
+			0
+		},
+		{
+			0,
+			3,
+			"ruifeng_sp01",
+			111,
+			-34
+		}
+	},
+	ambush_event_ratio = {},
+	ambush_ratio_extra = {},
+	theme = {
+		"sea_ruifeng",
+		45,
+		20,
+		-233,
+		146,
+		100,
+		100,
+		4,
+		4,
+		""
+	},
+	box_list = {},
+	random_box_list = {
+		5,
+		22,
+		103,
+		1004,
+		5001
+	},
+	box_refresh = {
+		0
+	},
+	box_auto_pick = {},
+	story_refresh = {},
+	defeat_story = {},
+	defeat_story_count = {},
+	npc_data = {},
+	risk_levels = {
+		{
+			5,
+			4
+		},
+		{
+			3,
+			2
+		},
+		{
+			1,
+			1
+		},
+		{
+			0,
+			0
+		}
+	},
+	land_based = {},
+	chapter_strategy = {
+		201022,
+		201029
 	},
 	wall_prefab = {},
 	alarm_cell = {},

@@ -5143,7 +5143,7 @@ end)()
 		desc = "ケーキとネコをテーマとしたメイドハウス。ぽかぽかであまーい香り♪",
 		deblocking = 1,
 		new = 0,
-		hot = 1,
+		hot = 0,
 		Cfg_2 = 8,
 		is_view = 1,
 		discount = 0,

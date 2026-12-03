@@ -82,7 +82,8 @@ pg.activity_7_day_sign.all = {
 	1004,
 	1005,
 	1006,
-	1007
+	1007,
+	1008
 }
 pg.base = pg.base or {}
 pg.base.activity_7_day_sign = {}
@@ -2404,6 +2405,26 @@ pg.base.activity_7_day_sign = {}
 			{
 				8,
 				220007,
+				3
+			}
+		}
+	}
+	pg.base.activity_7_day_sign[1008] = {
+		id = 1008,
+		front_drops = {
+			{
+				8,
+				220008,
+				3
+			},
+			{
+				8,
+				221017,
+				1000
+			},
+			{
+				8,
+				220008,
 				3
 			}
 		}
