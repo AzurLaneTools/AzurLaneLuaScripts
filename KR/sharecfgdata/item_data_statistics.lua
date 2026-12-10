@@ -30961,6 +30961,131 @@ _G.pg.base.item_data_statistics[30389] = {
 }
 
 
+_G.pg.base.item_data_statistics[30390] = {
+	open_directly = 1,
+	name = "장비스킨 상자(두근두근 마법학원)",
+	type = 11,
+	display = "장비스킨(두근두근 마법학원) 중 하나를 무작위로 획득할 수 있습니다.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxzhenlixueyuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "30387",
+	id = 30390,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4474,
+			1
+		},
+		{
+			9,
+			4475,
+			1
+		},
+		{
+			9,
+			4476,
+			1
+		},
+		{
+			9,
+			4477,
+			1
+		},
+		{
+			9,
+			4478,
+			1
+		},
+		{
+			9,
+			4479,
+			1
+		},
+		{
+			9,
+			4480,
+			1
+		},
+		{
+			9,
+			4481,
+			1
+		},
+		{
+			9,
+			4482,
+			1
+		},
+		{
+			9,
+			4483,
+			1
+		},
+		{
+			9,
+			4484,
+			1
+		},
+		{
+			9,
+			4485,
+			1
+		},
+		{
+			9,
+			4486,
+			1
+		},
+		{
+			9,
+			4487,
+			1
+		},
+		{
+			9,
+			4488,
+			1
+		},
+		{
+			9,
+			4489,
+			1
+		},
+		{
+			9,
+			4490,
+			1
+		},
+		{
+			9,
+			4491,
+			1
+		}
+	},
+	price = {
+		1,
+		7000
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[30401] = {
 	open_directly = 1,
 	name = "장비스킨 상자(월드 투어)",
@@ -48256,6 +48381,219 @@ _G.pg.base.item_data_statistics[30573] = {
 		{
 			9,
 			4473,
+			1
+		}
+	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30574] = {
+	open_directly = 0,
+	name = "선택 장비스킨 상자(두근두근 마법학원)",
+	type = 13,
+	display = "사용하면 장비스킨(두근두근 마법학원) 중 하나를 선택해서 획득할 수 있습니다.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop_appointed",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxzhenlixueyuanzixuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 30574,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4474,
+			1
+		},
+		{
+			9,
+			4475,
+			1
+		},
+		{
+			9,
+			4476,
+			1
+		},
+		{
+			9,
+			4477,
+			1
+		},
+		{
+			9,
+			4478,
+			1
+		},
+		{
+			9,
+			4479,
+			1
+		},
+		{
+			9,
+			4480,
+			1
+		},
+		{
+			9,
+			4481,
+			1
+		},
+		{
+			9,
+			4482,
+			1
+		},
+		{
+			9,
+			4483,
+			1
+		},
+		{
+			9,
+			4484,
+			1
+		},
+		{
+			9,
+			4485,
+			1
+		},
+		{
+			9,
+			4486,
+			1
+		},
+		{
+			9,
+			4487,
+			1
+		},
+		{
+			9,
+			4488,
+			1
+		},
+		{
+			9,
+			4489,
+			1
+		},
+		{
+			9,
+			4490,
+			1
+		},
+		{
+			9,
+			4491,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			9,
+			4474,
+			1
+		},
+		{
+			9,
+			4475,
+			1
+		},
+		{
+			9,
+			4476,
+			1
+		},
+		{
+			9,
+			4477,
+			1
+		},
+		{
+			9,
+			4478,
+			1
+		},
+		{
+			9,
+			4479,
+			1
+		},
+		{
+			9,
+			4480,
+			1
+		},
+		{
+			9,
+			4481,
+			1
+		},
+		{
+			9,
+			4482,
+			1
+		},
+		{
+			9,
+			4483,
+			1
+		},
+		{
+			9,
+			4484,
+			1
+		},
+		{
+			9,
+			4485,
+			1
+		},
+		{
+			9,
+			4486,
+			1
+		},
+		{
+			9,
+			4487,
+			1
+		},
+		{
+			9,
+			4488,
+			1
+		},
+		{
+			9,
+			4489,
+			1
+		},
+		{
+			9,
+			4490,
+			1
+		},
+		{
+			9,
+			4491,
 			1
 		}
 	},
@@ -117044,6 +117382,37 @@ _G.pg.base.item_data_statistics[81452] = {
 			60
 		}
 	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81471] = {
+	open_directly = 0,
+	name = "행복한 장난감",
+	type = 1,
+	display = "그녀가 준비해 준 어린이 세트의 사은품 장난감―― 「어느 쪽을 선택하든, 언제까지나 변함없이 널 응원하고 사랑할 거야! 」",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/ertongtaocanwanju",
+	order = 0,
+	rarity = 3,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 81471,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
 	price = {},
 	index = {},
 	shiptrans_id = {},

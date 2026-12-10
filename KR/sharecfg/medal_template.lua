@@ -137,7 +137,8 @@ pg.medal_template.all = {
 	200211,
 	200221,
 	200231,
-	200241
+	200241,
+	200251
 }
 pg.base = pg.base or {}
 pg.base.medal_template = {}
@@ -3094,6 +3095,27 @@ end)()
 		rank = 1,
 		id = 200241,
 		explain1 = "「템페스타와 안개 회랑」",
+		explain2 = "이벤트"
+	}
+	pg.base.medal_template[200251] = {
+		target_id = "51409",
+		name = "진리 학원 기념 훈장",
+		target_num = 8,
+		type = 0,
+		is_out_of_print = 0,
+		count_inherit = 0,
+		desc = "운해 위로 솟은 섬에 학원 종소리가 한가로이 울려 퍼진다. 마법의 빛에 이끌려 시작된 하나의 만남이 이야기를 움직인다. ――진리 학원에 오신 것을 환영합니다!",
+		next = 0,
+		icon = "9251",
+		page = 2,
+		target_type = 131,
+		start = 0,
+		hide = 0,
+		label = "l_9251",
+		condition = "「진리 학원의 전학생」 스티커 8개 수집",
+		rank = 1,
+		id = 200251,
+		explain1 = "「진리 학원의 전학생」",
 		explain2 = "이벤트"
 	}
 end)()

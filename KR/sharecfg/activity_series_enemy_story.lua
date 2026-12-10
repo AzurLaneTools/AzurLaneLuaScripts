@@ -180,7 +180,24 @@ pg.activity_series_enemy_story.all = {
 	184,
 	185,
 	186,
-	187
+	187,
+	188,
+	189,
+	190,
+	191,
+	192,
+	193,
+	194,
+	195,
+	196,
+	197,
+	198,
+	199,
+	200,
+	201,
+	202,
+	203,
+	204
 }
 pg.base = pg.base or {}
 pg.base.activity_series_enemy_story = {}
@@ -4538,6 +4555,468 @@ end)()
 		},
 		trigger_value = {
 			186
+		}
+	}
+	pg.base.activity_series_enemy_story[188] = {
+		name = "EPS-1 미소녀 게임, 시작!",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG1",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_156",
+		line = 0,
+		pass_awards = 0,
+		id = 188,
+		trigger_type = {
+			1
+		},
+		trigger_value = {
+			0
+		}
+	}
+	pg.base.activity_series_enemy_story[189] = {
+		name = "EPS-2 입학 첫날",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG2",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_zhenlixueyuan_1",
+		line = 0,
+		pass_awards = 0,
+		id = 189,
+		trigger_type = {
+			3
+		},
+		trigger_value = {
+			188
+		}
+	}
+	pg.base.activity_series_enemy_story[190] = {
+		name = "EPS-3 협력자",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG3",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_381",
+		line = 0,
+		pass_awards = 0,
+		id = 190,
+		trigger_type = {
+			3
+		},
+		trigger_value = {
+			189
+		}
+	}
+	pg.base.activity_series_enemy_story[191] = {
+		name = "EPS-4.1 방과 후 개인 레슨",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-1",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_501",
+		line = 0,
+		pass_awards = 0,
+		id = 191,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				190,
+				1,
+				{
+					192,
+					193
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[192] = {
+		name = "EPS-4.2 옥상의 점심시간",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-2",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_605",
+		line = 0,
+		pass_awards = 0,
+		id = 192,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				190,
+				2,
+				{
+					190,
+					193
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[193] = {
+		name = "EPS-4.3 위장 커플",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-3",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_178",
+		line = 0,
+		pass_awards = 0,
+		id = 193,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				190,
+				3,
+				{
+					191,
+					192
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[194] = {
+		name = "EPS-5 성배에 관한 소문",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG5",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_130",
+		line = 0,
+		pass_awards = 0,
+		id = 194,
+		trigger_type = {
+			6
+		},
+		trigger_value = {
+			{
+				191,
+				192,
+				193
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[195] = {
+		name = "EPS-6 소원과 괴물",
+		story = "2079601",
+		type = 3,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_311",
+		line = 0,
+		pass_awards = 0,
+		id = 195,
+		trigger_type = {
+			3
+		},
+		trigger_value = {
+			194
+		}
+	}
+	pg.base.activity_series_enemy_story[196] = {
+		name = "EPS-7 무도회와 선택",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG7",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_600",
+		line = 0,
+		pass_awards = 0,
+		id = 196,
+		trigger_type = {
+			3
+		},
+		trigger_value = {
+			195
+		}
+	}
+	pg.base.activity_series_enemy_story[197] = {
+		name = "EPS-8.1 단 한 곡의 리허설",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-1",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_600",
+		line = 0,
+		pass_awards = 0,
+		id = 197,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				196,
+				1,
+				{
+					198,
+					199
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[198] = {
+		name = "EPS-8.2 치맛자락에 흔들리는 마음",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-2",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_178",
+		line = 0,
+		pass_awards = 0,
+		id = 198,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				196,
+				2,
+				{
+					197,
+					199
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[199] = {
+		name = "EPS-8.3 지나간 날들을 찾아서",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-3",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_381",
+		line = 0,
+		pass_awards = 0,
+		id = 199,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				196,
+				3,
+				{
+					197,
+					198
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[200] = {
+		name = "EPS-9 졸업 전야",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG9",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_zhenlixueyuan_2",
+		line = 0,
+		pass_awards = 0,
+		id = 200,
+		trigger_type = {
+			6
+		},
+		trigger_value = {
+			{
+				197,
+				198,
+				199
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[201] = {
+		name = "EPS-10 그녀가 붙잡아 두려던 어제",
+		story = "2079602",
+		type = 3,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_177",
+		line = 0,
+		pass_awards = 0,
+		id = 201,
+		trigger_type = {
+			3
+		},
+		trigger_value = {
+			200
+		}
+	}
+	pg.base.activity_series_enemy_story[202] = {
+		name = "EPS-11. 세 번째 입학",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-1",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_highschool_future",
+		line = 0,
+		pass_awards = 0,
+		id = 202,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				201,
+				1,
+				{
+					203,
+					204
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[203] = {
+		name = "EPS-11.2 여왕 폐하의 근위대",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-2",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_highschool_future",
+		line = 0,
+		pass_awards = 0,
+		id = 203,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				201,
+				2,
+				{
+					202,
+					204
+				}
+			}
+		}
+	}
+	pg.base.activity_series_enemy_story[204] = {
+		name = "EPS-11.3 내일을 향해 춤추다",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-3",
+		type = 1,
+		change_prefab = "",
+		pos_x = "",
+		pos_y = "",
+		change_bgm = "story-richang-afterschool",
+		params = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_zhenlixueyuan_2",
+		line = 0,
+		pass_awards = 0,
+		id = 204,
+		trigger_type = {
+			5
+		},
+		trigger_value = {
+			{
+				201,
+				3,
+				{
+					202,
+					203
+				}
+			}
 		}
 	}
 end)()

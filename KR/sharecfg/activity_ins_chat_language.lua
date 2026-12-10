@@ -12514,7 +12514,317 @@ pg.activity_ins_chat_language.all = {
 	12514,
 	12515,
 	12516,
-	12517
+	12517,
+	12518,
+	12519,
+	12520,
+	12521,
+	12522,
+	12523,
+	12524,
+	12525,
+	12526,
+	12527,
+	12528,
+	12529,
+	12530,
+	12531,
+	12532,
+	12533,
+	12534,
+	12535,
+	12536,
+	12537,
+	12538,
+	12539,
+	12540,
+	12541,
+	12542,
+	12543,
+	12544,
+	12545,
+	12546,
+	12547,
+	12548,
+	12549,
+	12550,
+	12551,
+	12552,
+	12553,
+	12554,
+	12555,
+	12556,
+	12557,
+	12558,
+	12559,
+	12560,
+	12561,
+	12562,
+	12563,
+	12564,
+	12565,
+	12566,
+	12567,
+	12568,
+	12569,
+	12570,
+	12571,
+	12572,
+	12573,
+	12574,
+	12575,
+	12576,
+	12577,
+	12578,
+	12579,
+	12580,
+	12581,
+	12582,
+	12583,
+	12584,
+	12585,
+	12586,
+	12587,
+	12588,
+	12589,
+	12590,
+	12591,
+	12592,
+	12593,
+	12594,
+	12595,
+	12596,
+	12597,
+	12598,
+	12599,
+	12600,
+	12601,
+	12602,
+	12603,
+	12604,
+	12605,
+	12606,
+	12607,
+	12608,
+	12609,
+	12610,
+	12611,
+	12612,
+	12613,
+	12614,
+	12615,
+	12616,
+	12617,
+	12618,
+	12619,
+	12620,
+	12621,
+	12622,
+	12623,
+	12624,
+	12625,
+	12626,
+	12627,
+	12628,
+	12629,
+	12630,
+	12631,
+	12632,
+	12633,
+	12634,
+	12635,
+	12636,
+	12637,
+	12638,
+	12639,
+	12640,
+	12641,
+	12642,
+	12643,
+	12644,
+	12645,
+	12646,
+	12647,
+	12648,
+	12649,
+	12650,
+	12651,
+	12652,
+	12653,
+	12654,
+	12655,
+	12656,
+	12657,
+	12658,
+	12659,
+	12660,
+	12661,
+	12662,
+	12663,
+	12664,
+	12665,
+	12666,
+	12667,
+	12668,
+	12669,
+	12670,
+	12671,
+	12672,
+	12673,
+	12674,
+	12675,
+	12676,
+	12677,
+	12678,
+	12679,
+	12680,
+	12681,
+	12682,
+	12683,
+	12684,
+	12685,
+	12686,
+	12687,
+	12688,
+	12689,
+	12690,
+	12691,
+	12692,
+	12693,
+	12694,
+	12695,
+	12696,
+	12697,
+	12698,
+	12699,
+	12700,
+	12701,
+	12702,
+	12703,
+	12704,
+	12705,
+	12706,
+	12707,
+	12708,
+	12709,
+	12710,
+	12711,
+	12712,
+	12713,
+	12714,
+	12715,
+	12716,
+	12717,
+	12718,
+	12719,
+	12720,
+	12721,
+	12722,
+	12723,
+	12724,
+	12725,
+	12726,
+	12727,
+	12728,
+	12729,
+	12730,
+	12731,
+	12732,
+	12733,
+	12734,
+	12735,
+	12736,
+	12737,
+	12738,
+	12739,
+	12740,
+	12741,
+	12742,
+	12743,
+	12744,
+	12745,
+	12746,
+	12747,
+	12748,
+	12749,
+	12750,
+	12751,
+	12752,
+	12753,
+	12754,
+	12755,
+	12756,
+	12757,
+	12758,
+	12839,
+	12840,
+	12841,
+	12842,
+	12843,
+	12844,
+	12845,
+	12846,
+	12847,
+	12848,
+	12849,
+	12850,
+	12851,
+	12852,
+	12853,
+	12854,
+	12855,
+	12856,
+	12857,
+	12858,
+	12859,
+	12860,
+	12861,
+	12862,
+	12863,
+	12864,
+	12865,
+	12866,
+	12867,
+	12868,
+	12869,
+	12870,
+	12871,
+	12872,
+	12873,
+	12874,
+	12875,
+	12876,
+	12877,
+	12878,
+	12879,
+	12880,
+	12881,
+	12882,
+	12883,
+	12884,
+	12885,
+	12886,
+	12887,
+	12888,
+	12889,
+	12890,
+	12891,
+	12892,
+	12893,
+	12894,
+	12895,
+	12896,
+	12897,
+	12898,
+	12899,
+	12900,
+	12901,
+	12902,
+	12903,
+	12904,
+	12905,
+	12906,
+	12907
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_chat_language = {}
@@ -122546,5 +122856,2676 @@ end)()
 		type = 1,
 		id = 12517,
 		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12518] = {
+		param = "지휘관…… 아무래도 큰일 난 것 같아.",
+		ship_group = 70510,
+		type = 1,
+		id = 12518,
+		flag = 0,
+		option = {
+			{
+				1,
+				"무슨 일이야?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12519] = {
+		param = "무슨 일이야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12519,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12520] = {
+		param = "아끼던 오래된 구속구의 잠금장치가 망가져서…",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12520,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12521] = {
+		param = "내 몸을 꽉 조인 채로 아무리 해도 꼼짝도 안 해.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12521,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12522] = {
+		param = "하아…… 그래도 역시 오래 쓴 물건이 더 설레니까 어쩔 수 없나……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12522,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12523] = {
+		param = "새 물건은 너무 「말을 잘 듣거든」. 뭐든 고분고분해서 재미가 없어.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12523,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12524] = {
+		param = "반면 오래 쓴 물건은 마치 「성격」이라도 생긴 것처럼……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12524,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12525] = {
+		param = "예상치 못한 순간에 살짝 심술을 부리거든……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12525,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12526] = {
+		param = "이 아이는 좀 심술이 지나치긴 하지만.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12526,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12527] = {
+		param = "52",
+		ship_group = 70510,
+		type = 4,
+		id = 12527,
+		flag = 1,
+		option = {
+			{
+				2,
+				"우선……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12528] = {
+		param = "우선 그걸 풀 방법부터 생각해 보자……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12528,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12529] = {
+		param = "그건 나도 알지만",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12529,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12530] = {
+		param = "수집가라는 사람이 평소 관리를 게을리한 탓에",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12530,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12531] = {
+		param = "소중히 여기던 물건에게 「앙갚음」을 당하다니",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12531,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12532] = {
+		param = "이래서야 면목이 없어.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12532,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12533] = {
+		param = "이런 큰 실수를 저질렀는데 벌도 안 받고 넘어갈 수는 없겠지……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12533,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12534] = {
+		param = "지휘관, 따끔한 말로 호되게 혼내 줄래……?",
+		ship_group = 70510,
+		type = 1,
+		id = 12534,
+		flag = 2,
+		option = {
+			{
+				3,
+				"뭘 그렇게까지……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12535] = {
+		param = "뭘 그렇게까지…… 오래된 물건이라 세월이 지나면서 낡은 것뿐이잖아.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12535,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12536] = {
+		param = "으음…… 그렇게 담담하게 받아들이다니.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12536,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12537] = {
+		param = "너무 다정해…… 너무 다정해서 조금 아쉬울 정도야……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12537,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12538] = {
+		param = "관리를 소홀히 한 덕분에 드디어 제대로 「잔소리」를 들을 수 있겠다 싶었는데……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12538,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12539] = {
+		param = "혼내 주지 않을 거면, 대신 다른 걸 해 주면 안 될까?",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12539,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12540] = {
+		param = "예를 들면…… 나를 조금 칭찬해 준다거나?",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12540,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12541] = {
+		param = "꽉 조여져서 지금도 꼼짝 못 하고 괴로워하는 날 위로해 주는 셈 치고…… 응?",
+		ship_group = 70510,
+		type = 1,
+		id = 12541,
+		flag = 3,
+		option = {
+			{
+				4,
+				"시노프는 항상……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12542] = {
+		param = "시노프는 항상 오래된 서류를 분류할 때도 꼼꼼하게 해 주잖아.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12542,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12543] = {
+		param = "……으응~",
+		ship_group = 70510,
+		type = 1,
+		id = 12543,
+		flag = 4,
+		option = {
+			{
+				5,
+				"오래된 물건을 소중히 여기는 마음도……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12544] = {
+		param = "오래된 물건을 소중히 여기는 마음도…… 굉장히 좋은 것 같아.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12544,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12545] = {
+		param = "하아……!",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12545,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12546] = {
+		param = "고마워, 지휘관……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12546,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12547] = {
+		param = "정말…… 큰 도움이 됐어……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12547,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12548] = {
+		param = "307",
+		ship_group = 70510,
+		option = "",
+		type = 4,
+		id = 12548,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12549] = {
+		param = "지휘관…… 나 지금 너무 졸려…",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12549,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12550] = {
+		param = "111",
+		ship_group = 70510,
+		option = "",
+		type = 4,
+		id = 12550,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12551] = {
+		param = "이 서류 더미를 보고만 있어도 눈꺼풀이 점점 무거워져서……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12551,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12552] = {
+		param = "아까는 결국 서류 위에 엎드려서 잠깐 자 버렸어……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12552,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12553] = {
+		param = "아무래도 체질상 서류 작업이랑 안 맞나 봐…… 슬퍼……",
+		ship_group = 70510,
+		type = 1,
+		id = 12553,
+		flag = 0,
+		option = {
+			{
+				1,
+				"혹시 그냥……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12554] = {
+		param = "혹시 그냥 하기 싫은 거 아니야……?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12554,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12555] = {
+		param = "에헤헤…… 바로 들켜 버렸네……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12555,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12556] = {
+		param = "그래도 어쩔 수 없어~ 글자가 빼곡히 늘어선 걸 보면, 몸이 멋대로 절전 모드에 들어가 버리는걸……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12556,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12557] = {
+		param = "그러니까 지휘관, 시노프한테 조금 「특별한 도움」을 주지 않을래?",
+		ship_group = 70510,
+		type = 1,
+		id = 12557,
+		flag = 1,
+		option = {
+			{
+				2,
+				"뭘 해 주면 되는데?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12558] = {
+		param = "구체적으로 뭘 해 주면 되는데?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12558,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12559] = {
+		param = "음~ 지휘관이 평소 서류 작업할 때 쓰는 만년필 하나만 주면 안 될까?",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12559,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12560] = {
+		param = "지휘관이 쓰던 만년필을 쥐고 있으면, 성실하게 일할 힘을 조금이나마 빌릴 수 있을 것 같거든.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12560,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12561] = {
+		param = "그러면 서류를 다 끝낼 때까지 어떻게든 버티는 것도… 불가능하진 않을지도?",
+		ship_group = 70510,
+		type = 1,
+		id = 12561,
+		flag = 2,
+		option = {
+			{
+				3,
+				"좋아"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12562] = {
+		param = "좋아.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12562,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12563] = {
+		param = "정말 줘도 돼? 에헤헤…… 그럼 사양 않고 받을게~",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12563,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12564] = {
+		param = "걱정 마. 지휘관이 쓰던 물건이니까 정성껏 관리할게.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12564,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12565] = {
+		param = "몸에서 한시도 떼어 놓지 않고 가지고 다니면서, 지휘관이 남긴 온기를 계속 느낄 거야……",
+		ship_group = 70510,
+		type = 1,
+		id = 12565,
+		flag = 3,
+		option = {
+			{
+				4,
+				"미리 말해 두는데……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12566] = {
+		param = "미리 말해 두는데, 오래된 만년필은 잉크가 샐 수도 있어.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12566,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12567] = {
+		param = "괜찮아.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12567,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12568] = {
+		param = "혹시 잉크가 여기저기 묻어서 내 몸에 지워지지 않는 흔적을 남긴다면……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12568,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12569] = {
+		param = "그거 정말 멋지겠다♡",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12569,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12570] = {
+		param = "에헤헤…… 그렇게 생각하니까 지루한 서류 작업도 조금은 기대되기 시작했어……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12570,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12571] = {
+		param = "지휘관, 고마워~",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12571,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12572] = {
+		param = "지휘관, 나 정말 정말 나쁜 짓을 해 버렸어……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12572,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12573] = {
+		param = "그러니까 지휘관이 생각하는 가장 엄하고 거친 방법으로 실컷 벌을 내려줘…… 빠르면 빠를수록 좋아……",
+		ship_group = 70510,
+		type = 1,
+		id = 12573,
+		flag = 0,
+		option = {
+			{
+				1,
+				"무슨 일 있었어?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12574] = {
+		param = "무슨 일 있었어?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12574,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12575] = {
+		param = "나…… 도저히 참을 수가 없어서 지휘관한테 해서는 안 될 짓을……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12575,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12576] = {
+		param = "지휘관의 코트 한 벌을 몰래 내 방으로 가져갔어.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12576,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12577] = {
+		param = "지휘관의 흔적이랑 기운이 너무 좋아서, 그만…… 더럽혀 버렸어.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12577,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12578] = {
+		param = "이렇게 못된 짓을 한 데다 지휘관의 개인 물건까지 더럽혔으니……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12578,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12579] = {
+		param = "아무리 생각해도 지휘관한테 벌을 받아 마땅하겠지?",
+		ship_group = 70510,
+		type = 1,
+		id = 12579,
+		flag = 1,
+		option = {
+			{
+				2,
+				"그 코트는……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12580] = {
+		param = "그 코트는 버리려고 했던 거니까, 갖고 싶으면 줄게.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12580,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12581] = {
+		param = "뭐……?! 아, 안 돼. 이렇게 쉽게 용서 받을 수는 없어!",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12581,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12582] = {
+		param = "61",
+		ship_group = 70510,
+		option = "",
+		type = 4,
+		id = 12582,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12583] = {
+		param = "내가 이런 짓을 했는데 대충 넘어가면 지, 지휘관의 위엄이 망가지잖아!",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12583,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12584] = {
+		param = "벌받을 준비까지 전부 마쳐 놨단 말이야!",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12584,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12585] = {
+		param = "아끼던 구속 벨트로 날 의자에 단단히 묶어서 꼼짝도 못 하게 해 놨다고…!",
+		ship_group = 70510,
+		type = 1,
+		id = 12585,
+		flag = 2,
+		option = {
+			{
+				3,
+				"꼼짝도 못 한다면서……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12586] = {
+		param = "꼼짝도 못 한다면서 답장은 어떻게 하고 있는 거야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12586,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12587] = {
+		param = "에헤헤…… 발가락으로.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12587,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12588] = {
+		param = "이러니까 엄청 힘들고 발목도 뻐근해졌지만……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12588,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12589] = {
+		param = "이런 꼴사나운 모습으로 지휘관한테 벌을 달라고 조르고 있다고 생각하니……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12589,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12590] = {
+		param = "도저히 멈출 수가 없어……♡",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12590,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12591] = {
+		param = "부탁이야, 지휘관…… 어서 와 줘.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12591,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12592] = {
+		param = "어서 나한테 벌을 줘. 제발……",
+		ship_group = 70510,
+		type = 1,
+		id = 12592,
+		flag = 3,
+		option = {
+			{
+				4,
+				"안전을 위해서……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12593] = {
+		param = "안전을 위해서라도 확인하러 가야겠네……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12593,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12594] = {
+		param = "응…… 지휘관……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12594,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12595] = {
+		param = "여기서 얌전히 지휘관이 오길 기다리고 있을게……♡",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12595,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12596] = {
+		param = "지휘관 동지, 잠깐 괜찮을까?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12596,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12597] = {
+		param = "상호부조위원회의 포인트 관리 시스템을 확인해 봤는데, 지휘관 동지의 계정에 수상한 점이 있더라고.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12597,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12598] = {
+		param = "59",
+		ship_group = 70213,
+		option = "",
+		type = 4,
+		id = 12598,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12599] = {
+		param = "지휘관 동지의 상호부조 포인트가 아무리 그래도 너무 많아. 집계 과정에서 오류까지 났다니까.",
+		ship_group = 70213,
+		type = 1,
+		id = 12599,
+		flag = 0,
+		option = {
+			{
+				1,
+				"그렇게 많아?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12600] = {
+		param = "그렇게 많아?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12600,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12601] = {
+		param = "등록 시스템을 보니, 요즘 모두의 부탁을 닥치는 대로 도와주고 있더라.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12601,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12602] = {
+		param = "포인트 대부분은 도움을 받은 함선들이 등록해 준 거야.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12602,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12603] = {
+		param = "그리고 지휘관 동지가 포인트를 거의 사용하지 않는다는 것도 문제야.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12603,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12604] = {
+		param = "그렇게 나오면 곤란해.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12604,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12605] = {
+		param = "계속 쌓아 두기만 하고 안 쓰면, 서로 돕자는 이 제도가 제대로 돌아가지 않잖아.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12605,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12606] = {
+		param = "도움을 받은 함선들도 은혜를 갚을 기회가 있어야 하지 않겠어?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12606,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[12607] = {
+		param = "상호부조위원회를 처음 제안한 사람으로서, 우선 내가 본보기를 보여 줄게.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12607,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12608] = {
+		param = "지휘관 동지, 내가 도와줄 만한 일은 없을까?",
+		ship_group = 70213,
+		type = 1,
+		id = 12608,
+		flag = 1,
+		option = {
+			{
+				2,
+				"그렇다면……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12609] = {
+		param = "그렇다면…… 내일 결재할 서류를 처리해 주지 않을래?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12609,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12610] = {
+		param = "그건 벌써 정리해 뒀어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12610,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12611] = {
+		param = "마침 양식이 틀어진 서류도 몇 장 있길래 그것까지 고쳐 놨어.",
+		ship_group = 70213,
+		type = 1,
+		id = 12611,
+		flag = 2,
+		option = {
+			{
+				3,
+				"그렇다면……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12612] = {
+		param = "그렇다면 다음 주 물자 목록도 만들어 줬으면 좋겠어.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12612,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12613] = {
+		param = "그것도 이미 끝내 놨어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12613,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12614] = {
+		param = "목록 작성은 물론이고 창고 운송 일정도 잡아 뒀어.",
+		ship_group = 70213,
+		type = 1,
+		id = 12614,
+		flag = 3,
+		option = {
+			{
+				4,
+				"몰로토프에게 포인트를 지급할게"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12615] = {
+		param = "몰로토프에게 도움을 받았으니, 몰로토프에게 상호부조 포인트가 지급되도록 등록해 줘.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12615,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12616] = {
+		param = "음…… 잠깐, 뭐가 문제인지 알겠어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12616,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12617] = {
+		param = "지휘관 동지가 포인트를 안 쓰는 게 문제가 아니라…… 부탁할 만한 건 내가 다 처리를 해버려서 그런 거구나.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12617,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12618] = {
+		param = "……좋은 방법이 하나 떠올랐어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12618,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12619] = {
+		param = "오늘 하루 종일 앉아만 있었잖아? 마사지는 자신 있으니까, 뭉친 곳을 제대로 풀어 줄게.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12619,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12620] = {
+		param = "허락해 주면 지금 바로 그쪽으로 갈게.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12620,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12621] = {
+		param = "이것도 상호부조 포인트를 사용할 방법 중 하나야.",
+		ship_group = 70213,
+		type = 1,
+		id = 12621,
+		flag = 4,
+		option = {
+			{
+				5,
+				"그럼 부탁할게"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12622] = {
+		param = "그럼 부탁할게.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12622,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12623] = {
+		param = "좋아. 상호부조위원회 운영에 협조해 줘서 고마워, 지휘관 동지.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12623,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12624] = {
+		param = "상호부조 항목명은…… 「지휘관 동지 장시간 착석 전용 마사지 케어」라고 적어 둘게.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12624,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12625] = {
+		param = "몰로토프, 지휘관 동지와의 접속을 신청합니다아~",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12625,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12626] = {
+		param = "신청 사유: 좋아하는 사람이랑 이야기하고 싶으니까!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12626,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12627] = {
+		param = "44",
+		ship_group = 70213,
+		option = "",
+		type = 4,
+		id = 12627,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12628] = {
+		param = "확인! 승인! 실행을 허가한다!",
+		ship_group = 70213,
+		type = 1,
+		id = 12628,
+		flag = 0,
+		option = {
+			{
+				1,
+				"수신인을 잘못 지정한 거야?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12629] = {
+		param = "수신인을 잘못 지정한 거 아니야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12629,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12630] = {
+		param = "아니야, 결재 절차를 제대로 밟고 있는 것뿐이야~",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12630,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12631] = {
+		param = "게다가 신청자도 심사자도 승인자도 전부 나지. 효율적이지?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12631,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12632] = {
+		param = "후훗, 이게 바로 프로라는 거란다아~",
+		ship_group = 70213,
+		type = 1,
+		id = 12632,
+		flag = 1,
+		option = {
+			{
+				2,
+				"술을 너무 많이 마신 거 아니야?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12633] = {
+		param = "술을 너무 많이 마신 거 아니야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12633,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12634] = {
+		param = "조금 홀짝인 정도인데? 며…… 몇 잔이었더라? 내 잔이 증인이 되어 줄 거야!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12634,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12635] = {
+		param = "어머, 셋잔 세쟌 세잔……246!@$^ 자꾸 오타가… 세 잔이나 비웠네…!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12635,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12636] = {
+		param = "318",
+		ship_group = 70213,
+		option = "",
+		type = 4,
+		id = 12636,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12637] = {
+		param = "네네에~! 아무튼! 지금은 아주 멀쩡해!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12637,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12638] = {
+		param = "지휘관…… 기다리고 있어! 지금 집무실로 가서 같이 일할 거야아~",
+		ship_group = 70213,
+		type = 1,
+		id = 12638,
+		flag = 2,
+		option = {
+			{
+				3,
+				"취했으면 얼른 쉬는 게……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12639] = {
+		param = "취했으면 얼른 쉬는 게……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12639,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12640] = {
+		param = "지금 쉬면 지휘관 동지랑 이야기할 수 없잖아.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12640,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12641] = {
+		param = "게다가 지휘관 동지는 늘 남들한테는 쉬라고 하면서, 자기는 야근만 하고……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12641,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12642] = {
+		param = "그러면 안 돼! 지휘관이라면 솔선수범해서 본보기를 보여야지!",
+		ship_group = 70213,
+		type = 1,
+		id = 12642,
+		flag = 3,
+		option = {
+			{
+				4,
+				"몰로토프도 마찬가지……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12643] = {
+		param = "몰로토프도 남 말 할 처지는 아니잖아…… 일하는 동안 앉아만 있지 말고, 가끔은 일어나기도 하고 그래.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12643,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12644] = {
+		param = "좋아. 대신 지휘관 동지도 함께해야 해!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12644,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12645] = {
+		param = "지휘관 동지와 함께라면 귀찮지 않을 테니까.",
+		ship_group = 70213,
+		type = 1,
+		id = 12645,
+		flag = 4,
+		option = {
+			{
+				5,
+				"알겠어. 하지만……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12646] = {
+		param = "알겠어. 하지만 지금 중요한 건 몰로토프를 방까지 데려다주는 거겠지…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12646,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12647] = {
+		param = "네~! 지휘관 동지의 에스코트, 승인!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12647,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12648] = {
+		param = "겸사겸사 술도 같이 마셔 줘!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12648,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12649] = {
+		param = "219",
+		ship_group = 70213,
+		option = "",
+		type = 4,
+		id = 12649,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[12650] = {
+		param = "지휘관 동지, 파일을 확인해 줘.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12650,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12651] = {
+		param = "몰로토프가 파일을 업로드했습니다",
+		ship_group = 1,
+		type = 5,
+		id = 12651,
+		flag = 0,
+		option = {
+			{
+				1,
+				"다운로드"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12652] = {
+		param = "『몰로토프 동지의 개인 품행 개선 및 알코올 섭취 관리에 관한 결정』?",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 12652,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12653] = {
+		param = "혹시 저번에 만취했던 것 때문에 그래……?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12653,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12654] = {
+		param = "그래. 얼마 전 술기운에 지휘관 동지한테…… 조금 과하게 열정적인 메시지를 보내 버렸지.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12654,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12655] = {
+		param = "그래서 내 개인적인 품행을 엄격하게 개선할 필요가 있다고 판단했어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12655,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12656] = {
+		param = "따라서 오늘부터 금주를 시행하겠어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12656,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12657] = {
+		param = "알코올 섭취를 엄격하게 관리해서, 절대 한 방울도 남기지 않는 걸 목표로 할 거야.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12657,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12658] = {
+		param = "아니, 절대 한 방울도 마시지 않는 걸……",
+		ship_group = 70213,
+		type = 1,
+		id = 12658,
+		flag = 1,
+		option = {
+			{
+				2,
+				"그렇다면……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12659] = {
+		param = "그렇다면 몰로토프 방에 있는 술, 전부 회수해도 돼?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12659,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12660] = {
+		param = "잠깐! 그건…… 아무리 그래도 너무 급진적인 조치 아니야!?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12660,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12661] = {
+		param = "방에 술이 있다고 해서 꼭 마시는 건 아니잖아.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12661,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12662] = {
+		param = "수집용으로 모아 둔 것도 있고, 기념으로 간직하는 것도……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12662,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12663] = {
+		param = "당연히 마시고 싶어서 이러는 건 아니란 거 알지?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12663,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12664] = {
+		param = "전부 압수당하면…… 마음에 커다란 구멍이 뚫릴 것 같달까.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12664,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12665] = {
+		param = "업무 스트레스가 감당할 수 있는 수준이라면 자제할 수 있어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12665,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12666] = {
+		param = "혹시 모르니 추후 업무 일정을 확인해 볼게……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12666,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12667] = {
+		param = "윽, 이거 곤란하네…… 역시 스트레스가……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12667,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12668] = {
+		param = "이런 상황이라면 술을 조금 마셔서 스트레스를 푸는 편이 합리적이겠지?",
+		ship_group = 70213,
+		type = 1,
+		id = 12668,
+		flag = 2,
+		option = {
+			{
+				3,
+				"방금……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12669] = {
+		param = "방금 파일을 보냈잖아…… 금주를 결심한 지 얼마나 됐다고……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12669,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12670] = {
+		param = "……그, 그랬지.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12670,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12671] = {
+		param = "알코올은 정말 무서워…… 잠깐 방심했을 뿐인데 이렇게 의지를 흔들어 놓다니……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12671,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12672] = {
+		param = "평범한 대책으로는 부족한 것 같아. 지휘관 동지의 근거리 감독을 신청하겠어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12672,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12673] = {
+		param = "구체적으로는 당분간 24시간 내내 한순간도 떨어지지 않고 지휘관 동지와 함께 지내는 거야……",
+		ship_group = 70213,
+		type = 1,
+		id = 12673,
+		flag = 3,
+		option = {
+			{
+				4,
+				"좋아, 승인하지"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12674] = {
+		param = "좋아, 승인하지.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12674,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12675] = {
+		param = "……어? 이렇게 쉽게 승인해 준다고?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12675,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12676] = {
+		param = "그렇다면 성실하게 실행할게…… 다만 지휘관 동지에게 미리 한 가지 덧붙일 말이 있어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12676,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12677] = {
+		param = "아까 술 재고를 조사하면서…… 계획에 필요해서 조금 맛을 봤거든……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12677,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12678] = {
+		param = "그랬더니…… 내가 사랑하는 사람과 꼭 이야기하고 싶어져서……",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12678,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[12679] = {
+		param = "지휘관 각하, 한 가지 알려 줬으면 하는 게 있어.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12679,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12680] = {
+		param = "정서를 기르려면 어떤 방법이 가장 좋을까?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12680,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12681] = {
+		param = "요즘 여러 가지를 시도해 보고 있거든……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12681,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12682] = {
+		param = "클래식을 듣거나, 잠들기 전에 이야기를 읽거나, 아기 고양이와 놀아 주거나……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12682,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12683] = {
+		param = "마음이 차분해진다는 시집도 일부러 몇 권이나 찾아 읽어 봤지만…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12683,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12684] = {
+		param = "어느 것 하나 영 신통치 않아.",
+		ship_group = 70511,
+		type = 1,
+		id = 12684,
+		flag = 0,
+		option = {
+			{
+				1,
+				"정서 교육이라……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12685] = {
+		param = "평소에도 우아함 그 자체니까, 정서 교육 같은 건 필요 없을 것 같은데……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12685,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12686] = {
+		param = "어머……? 그렇게 말해주니 기쁜걸.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12686,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12687] = {
+		param = "다만 잘못 이해한 부분이 있는 것 같아…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12687,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12688] = {
+		param = "「정서 교육」이 필요한 건 내가 아니라, 내가 안고 있는 이 아이거든.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12688,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12689] = {
+		param = "요즘 조금 부산스러워져서……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12689,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12690] = {
+		param = "우아한 것들을 많이 접하게 해 주면 얌전해질 줄 알았는데.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12690,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12691] = {
+		param = "아무래도 내 방식이 이 아이 취향에 맞지 않나 봐.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12691,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12692] = {
+		param = "신기하게도 당신 곁에 있을 때만은 얌전했거든…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12692,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12693] = {
+		param = "아마 각하가 가진 무언가가 무척 마음에 든 모양이지…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12693,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12694] = {
+		param = "그래서 각하라면 좋은 방법을 알고 있을지도 모른다고 생각했어…",
+		ship_group = 70511,
+		type = 1,
+		id = 12694,
+		flag = 1,
+		option = {
+			{
+				2,
+				"그런 경험은……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12695] = {
+		param = "그런 경험은 없는데……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12695,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12696] = {
+		param = "바로 달래지 못하면 어떻게 되는 거야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12696,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12697] = {
+		param = "글쎄… 대략적으로 한번 계산해 볼게.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12697,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12698] = {
+		param = "모항의 건물은 전부 튼튼하니까, 2차 피해가 그렇게 넓게 번지지는 않을 거야.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12698,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12699] = {
+		param = "운이 좋다면",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12699,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12700] = {
+		param = "내가 지금 사는 곳의 잔해만 치우면 끝나겠지.",
+		ship_group = 70511,
+		type = 1,
+		id = 12700,
+		flag = 2,
+		option = {
+			{
+				3,
+				"이모티콘 [땀]"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12701] = {
+		param = "54",
+		ship_group = 0,
+		option = "",
+		type = 4,
+		id = 12701,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12702] = {
+		param = "지금 당장 그쪽으로 가야겠어!",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12702,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12703] = {
+		param = "각하라면 날 내버려 두지 않을 줄 알았어.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12703,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12704] = {
+		param = "올 때까지 이 아이는 최대한 달래 놓을게~",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12704,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12705] = {
+		param = "지휘관 각하, 계시려나?",
+		ship_group = 70511,
+		type = 1,
+		id = 12705,
+		flag = 0,
+		option = {
+			{
+				1,
+				"여기 있어"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12706] = {
+		param = "여기 있어.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12706,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[12707] = {
+		param = "……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12707,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12708] = {
+		param = "보고 싶어졌어.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12708,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12709] = {
+		param = "……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12709,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12710] = {
+		param = "메시지는 제대로 전송됐고…… 답장을 쓰고 중인가?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12710,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12711] = {
+		param = "지휘관 각하의 읽음 표시도 떴는데……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12711,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12712] = {
+		param = "어째서 답장이 오지 않는 걸까?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12712,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12713] = {
+		param = "무슨 문제가 생긴 건 아니겠지?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12713,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12714] = {
+		param = "아니면 내가 말실수라도 한 건가?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12714,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12715] = {
+		param = "……지금은 보기 싫어서 그래?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12715,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12716] = {
+		param = "내가 너무 귀찮게 굴어서 싫어진 걸까…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12716,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12717] = {
+		param = "……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12717,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12718] = {
+		param = "미안해. 답장을 안 해 주니까 또 혼자 이런저런 생각을 해 버렸어…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12718,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12719] = {
+		param = "중요한 일로 바빠서 답장할 틈이 없었던 거겠지.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12719,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12720] = {
+		param = "기다릴게. 얼마나 오래 걸리든 상관없어.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12720,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12721] = {
+		param = "아무리 오래 걸려도……",
+		ship_group = 70511,
+		type = 1,
+		id = 12721,
+		flag = 1,
+		option = {
+			{
+				2,
+				"미안……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12722] = {
+		param = "미안. 오늘은 일 때문에 바빴는데, 마무리하고 쉬다가……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12722,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12723] = {
+		param = "그대로 채팅 화면을 열어 둔 채 잠들어 버렸어……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12723,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12724] = {
+		param = "나와의 채팅 화면을 열어 둔 채로……?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12724,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12725] = {
+		param = "내 연락을 기다리다가",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12725,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12726] = {
+		param = "잠들어 버린 거야?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12726,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12727] = {
+		param = "각하는 그토록 나를 생각해 줬구나……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12727,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12728] = {
+		param = "……아니, 지금은 기뻐할 때가 아니야.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12728,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12729] = {
+		param = "책상에서 그대로 잠들면 안 돼.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12729,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12730] = {
+		param = "격무에 시달리면서 그런 식으로 자면 목을 다칠 수도 있어.",
+		ship_group = 70511,
+		type = 1,
+		id = 12730,
+		flag = 2,
+		option = {
+			{
+				3,
+				"그렇게 심각해……?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12731] = {
+		param = "그렇게 심각해……?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12731,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12732] = {
+		param = "심각하지! 그것도 아주 많이!",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12732,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12733] = {
+		param = "자기 자신을 소홀히 해서는 안 돼.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12733,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12734] = {
+		param = "아직 집무실에 있지? 바로 데리러 갈게.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12734,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12735] = {
+		param = "우선 내 방에서 푹 자도록 해.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12735,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12736] = {
+		param = "내 연락을 기다리다가 잠들어 버린 거라면",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12736,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12737] = {
+		param = "그 마음이 헛되지 않도록… 적어도 그에 대한 책임은 내가 지게 해 줄래?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12737,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12738] = {
+		param = "지휘관 각하, 오늘 업무가 끝난 뒤에 시간 좀 내 줄래?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12738,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12739] = {
+		param = "오늘 밤 멋진 불꽃놀이가 있거든.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12739,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12740] = {
+		param = "전망이 좋은 레스토랑에 자리를 예약해 뒀으니",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12740,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12741] = {
+		param = "불꽃놀이도 구경할 겸, 꼭 저녁 식사에 초대하고 싶어.",
+		ship_group = 70511,
+		type = 1,
+		id = 12741,
+		flag = 0,
+		option = {
+			{
+				1,
+				"응? 불꽃놀이?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12742] = {
+		param = "저녁 식사는 좋지만, 오늘 밤 불꽃놀이가 있다는 이야기는 못 들었는데……?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12742,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12743] = {
+		param = "공식 행사가 아니니까 그렇지.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12743,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12744] = {
+		param = "이번 불꽃놀이는 내가 개인적으로 여는 거야.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12744,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12745] = {
+		param = "비용도 전부 내가 부담하고",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12745,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12746] = {
+		param = "사용할 폭죽도 수집 창고에서 엄선한 것들이야.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12746,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12747] = {
+		param = "하나같이 소중한 보물이지만, 내 곁에서 오랫동안 빛을 보지 못했거든.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12747,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12748] = {
+		param = "원래 밤하늘에서 꽃을 피워야 할 아이들을 가장 어울리는 밤에 피어나게 해 주는 거야…… 멋지지 않아?",
+		ship_group = 70511,
+		type = 1,
+		id = 12748,
+		flag = 1,
+		option = {
+			{
+				2,
+				"기대되네"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12749] = {
+		param = "멋진 풍경을 볼 수 있을 것 같아서 기대되네.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12749,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12750] = {
+		param = "하지만 불꽃을 다 써 버리면 창고가 텅 비는 거 아니야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12750,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12751] = {
+		param = "각하와 멋진 풍경을 함께 나눌 수 있다면, 그것만으로 충분해.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12751,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12752] = {
+		param = "게다가 정리하다가 한 가지 깨달았어.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12752,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12753] = {
+		param = "각하와 관련된 수집품이 너무나도 적다는 걸…",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12753,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12754] = {
+		param = "그래서 이번 기회에 당신과 관련된 물건을 장식할 자리를 마련해 두고 싶어.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12754,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12755] = {
+		param = "물론 내가 가장 원하는 건……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12755,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12756] = {
+		param = "당신과 함께 보내는 시간이야.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12756,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12757] = {
+		param = "오늘 밤 사용한 식기는 깨끗이 씻어서 소중히 보관해 둘 테니……",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12757,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12758] = {
+		param = "시간이 되면 와 줘.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12758,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12839] = {
+		param = "동지 여러분",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12839,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12840] = {
+		param = "노스 유니온의 결속을 다지고 상호부조 정신을 널리 알리기 위해",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12840,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12841] = {
+		param = "모항 상호부조위원회에서 제1회 노스 유니온 상호부조 마켓을 진행하기로 했어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12841,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12842] = {
+		param = "마켓에 내놓고 싶은 물건이 있다면 각자 온라인으로 등록해 줘.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12842,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12843] = {
+		param = "상호부조 마켓? 좋은 생각이네~ 마침 최근 따뜻한 스웨터를 몇 벌 떴거든.",
+		ship_group = 70509,
+		option = "",
+		type = 1,
+		id = 12843,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12844] = {
+		param = "사이즈도 다양하게 준비했으니까 필요한 애들은 부담 없이 교환하러 와. 아, 지휘관 몫도 있어.",
+		ship_group = 70509,
+		option = "",
+		type = 1,
+		id = 12844,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12845] = {
+		param = "스웨터요? 오그네보이가 입을 귀여운 걸로 한 벌 예약할게요!",
+		ship_group = 70111,
+		option = "",
+		type = 1,
+		id = 12845,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12846] = {
+		param = "손뜨개라니 대단하네! 아, 파먀티도 아브로라랑 특별 기획을 준비했어!",
+		ship_group = 70202,
+		option = "",
+		type = 1,
+		id = 12846,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12847] = {
+		param = "네~ 다들 임무 중에 찍어 주신 예전 사진을 많이 찾았거든요. 기념으로 사진집을 만들어 볼까 해요.",
+		ship_group = 70201,
+		option = "",
+		type = 1,
+		id = 12847,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12848] = {
+		param = "후훗, 다 추억이 가득 담긴 귀중한 기록이야!",
+		ship_group = 70202,
+		option = "",
+		type = 1,
+		id = 12848,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12849] = {
+		param = "그리고…… 평소라면 절대 공개하고 싶지 않을 「흑역사」도 섞여 있단 말씀! 후후~♪",
+		ship_group = 70202,
+		option = "",
+		type = 1,
+		id = 12849,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12850] = {
+		param = "우와, 대선배님들이 제대로 나섰어!",
+		ship_group = 70108,
+		option = "",
+		type = 1,
+		id = 12850,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12851] = {
+		param = "역시 대선배님들, 인정사정 없네…!",
+		ship_group = 70106,
+		option = "",
+		type = 1,
+		id = 12851,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12852] = {
+		param = "모두의 그런 사진을 가지고 있다면…… 지휘관 사진도 있겠네?",
+		ship_group = 70107,
+		type = 1,
+		id = 12852,
+		flag = 0,
+		option = {
+			{
+				1,
+				"잠깐 뭐야"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12853] = {
+		param = "어쩌다 갑자기 내 얘기가 된 거지?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12853,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12854] = {
+		param = "역시 동지쨩은 인기가 많네.",
+		ship_group = 70104,
+		option = "",
+		type = 1,
+		id = 12854,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12855] = {
+		param = "지휘관이 찍힌 사진이면 마켓에서 훌륭한 거래 물품이…… 되겠지?",
+		ship_group = 70110,
+		option = "",
+		type = 1,
+		id = 12855,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12856] = {
+		param = "그래도 지휘관 동지의 일상 사진 정도는 다들 많이 보지 않았어?",
+		ship_group = 70207,
+		option = "",
+		type = 1,
+		id = 12856,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12857] = {
+		param = "후후, 본 적 없는 「사적인」 사진이 있으면 보고 싶어.",
+		ship_group = 70203,
+		option = "",
+		type = 1,
+		id = 12857,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12858] = {
+		param = "맞아! 눈이 휘둥그레질 만한 물건이 없다면 이 강구트도 비장의 술 제조법을 내놓지 않겠어!",
+		ship_group = 70501,
+		option = "",
+		type = 1,
+		id = 12858,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12859] = {
+		param = "지휘관 동지에 관한 것이라면…… 『지휘관 일상 행동 패턴 분석 노트』가 있습니다만.",
+		ship_group = 70502,
+		option = "",
+		type = 1,
+		id = 12859,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12860] = {
+		param = "관심 있으신 분 계신가요?",
+		ship_group = 70502,
+		option = "",
+		type = 1,
+		id = 12860,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12861] = {
+		param = "보고 싶어.",
+		ship_group = 70303,
+		option = "",
+		type = 1,
+		id = 12861,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12862] = {
+		param = "그런 대단한 물건이 있었다니……!",
+		ship_group = 79902,
+		option = "",
+		type = 1,
+		id = 12862,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12863] = {
+		param = "307",
+		ship_group = 79902,
+		option = "",
+		type = 4,
+		id = 12863,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12864] = {
+		param = "나한테는 『지휘관 생활 전방위 관측 기록』이 있어…… 전부 현장 조사로 얻은 정보야.",
+		ship_group = 70207,
+		option = "",
+		type = 1,
+		id = 12864,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12865] = {
+		param = "그것도 보고 싶어.",
+		ship_group = 70303,
+		option = "",
+		type = 1,
+		id = 12865,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12866] = {
+		param = "점점 일이 커지는데?!",
+		ship_group = 70112,
+		option = "",
+		type = 1,
+		id = 12866,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12867] = {
+		param = "41",
+		ship_group = 70112,
+		option = "",
+		type = 4,
+		id = 12867,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12868] = {
+		param = "다들 그렇게 나온다면……",
+		ship_group = 71801,
+		option = "",
+		type = 1,
+		id = 12868,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12869] = {
+		param = "나도 지난번 임무 중에 지휘관 동지의 고화질 사진을 「우연히」 몇 장 찍었거든. 그걸 내놓을 수도 있어.",
+		ship_group = 71801,
+		option = "",
+		type = 1,
+		id = 12869,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12870] = {
+		param = "잠깐, 동지들! 평소에 대체 무슨 정보를 수집하고 다니는 거야?!",
+		ship_group = 70204,
+		type = 1,
+		id = 12870,
+		flag = 1,
+		option = {
+			{
+				2,
+				"매일 나를 관찰하는 거야?"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12871] = {
+		param = "매일 나를 관찰하는 거야?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12871,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12872] = {
+		param = "아마도……",
+		ship_group = 70502,
+		option = "",
+		type = 1,
+		id = 12872,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12873] = {
+		param = "뭐, 대충 그런 셈이지?",
+		ship_group = 70207,
+		option = "",
+		type = 1,
+		id = 12873,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12874] = {
+		param = "그렇지 뭐……",
+		ship_group = 71801,
+		option = "",
+		type = 1,
+		id = 12874,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12875] = {
+		param = "지금 지휘관 동지는…… 곰 굴에 떨어진 토끼 같아.",
+		ship_group = 70102,
+		option = "",
+		type = 1,
+		id = 12875,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12876] = {
+		param = "어머나, 이런 정보가 밖으로 새어 나가면 큰일이야.",
+		ship_group = 70508,
+		option = "",
+		type = 1,
+		id = 12876,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12877] = {
+		param = "노스 유니온 자료실에 잘 보관해 둘까?",
+		ship_group = 70508,
+		option = "",
+		type = 1,
+		id = 12877,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12878] = {
+		param = "+1！",
+		ship_group = 70103,
+		option = "",
+		type = 1,
+		id = 12878,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12879] = {
+		param = "그만들 해, 이러다 지휘관 동지가 도망가겠어.",
+		ship_group = 70504,
+		option = "",
+		type = 1,
+		id = 12879,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12880] = {
+		param = "동지 여러분, 한 가지 주의 사항이 있는데…… 등록할 수 있는 건 어디까지나 각자의 불필요한 물품뿐이야! 동지 지휘관에 관한 수상한 정보를 거래 물품으로 내놓는 건 금지야!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12880,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12881] = {
+		param = "지휘관 게 안 된다면…… 내 비장의 물건은 어때?",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12881,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12882] = {
+		param = "가죽과 모피를 조합해서 기분 좋게 만들어 주는 소도구가 몇 개 있거든.",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12882,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12883] = {
+		param = "기분 좋게 만들어 주는 소도구……? 자세히 알려 줘.",
+		ship_group = 70209,
+		option = "",
+		type = 1,
+		id = 12883,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12884] = {
+		param = "그러니까, 작고 정교한 구속구인데……",
+		ship_group = 70510,
+		option = "",
+		type = 1,
+		id = 12884,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12885] = {
+		param = "？",
+		ship_group = 70303,
+		option = "",
+		type = 1,
+		id = 12885,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12886] = {
+		param = "시노프는 관리자에 의해 10분간 발언 금지 처분을 받았습니다.",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 12886,
+		flag = 2
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[12887] = {
+		param = "자, 그런 도구도 등록 금지야.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12887,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12888] = {
+		param = "뭔가 엄청 떠들썩한데, 무슨 일 있어?",
+		ship_group = 70113,
+		option = "",
+		type = 1,
+		id = 12888,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12889] = {
+		param = "아무것도 아니니, 오조르노이는 잠깐 다른데 보고 있어라.",
+		ship_group = 70302,
+		option = "",
+		type = 1,
+		id = 12889,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12890] = {
+		param = "엥…… 뭐라고……?",
+		ship_group = 70113,
+		option = "",
+		type = 1,
+		id = 12890,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12891] = {
+		param = "하아, 멀쩡한 물품 좀 내놓으면 안 될까?",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12891,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12892] = {
+		param = "그러면…… 내가 소장고에서 특별한 「알」을 하나 꺼내 줄게.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12892,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12893] = {
+		param = "설마 항상 품에 안고 다니는 그거 말하는 건 아니지……?!",
+		ship_group = 70506,
+		option = "",
+		type = 1,
+		id = 12893,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12894] = {
+		param = "그 엄청 큰 거? 그럼 엄청 큰 달걀 프라이도 만들 수 있겠다~",
+		ship_group = 79903,
+		option = "",
+		type = 1,
+		id = 12894,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12895] = {
+		param = "안 돼. 그건 폭탄이거든.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12895,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12896] = {
+		param = "포…… 폭탄?!",
+		ship_group = 70106,
+		option = "",
+		type = 1,
+		id = 12896,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12897] = {
+		param = "폭탄은…… 출품 대상이 아닐 것 같은데.",
+		ship_group = 70205,
+		option = "",
+		type = 1,
+		id = 12897,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12898] = {
+		param = "하지만 동시에 아주 귀중한 예술품이기도 해.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12898,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12899] = {
+		param = "저도 그 의견에 동의합니다! 폭발은 발명의 어머니니까요!",
+		ship_group = 70208,
+		option = "",
+		type = 1,
+		id = 12899,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12900] = {
+		param = "다른 분 중에 원하는 사람이 없다면, 올레그가 교환을 신청하겠습니다!",
+		ship_group = 70208,
+		option = "",
+		type = 1,
+		id = 12900,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12901] = {
+		param = "어머, 설마 이 가치를 알아보는 아이가 있을 줄이야.",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12901,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12902] = {
+		param = "외피 재료만으로도 건물 한 채랑은 교환할 수 있을 것 같은데, 어때?",
+		ship_group = 70511,
+		option = "",
+		type = 1,
+		id = 12902,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12903] = {
+		param = "건물 한 채?!",
+		ship_group = 70208,
+		option = "",
+		type = 1,
+		id = 12903,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12904] = {
+		param = "아무래도 사는 세상이 다른 것 같군요… 이만 실례하겠습니다!",
+		ship_group = 70208,
+		option = "",
+		type = 1,
+		id = 12904,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12905] = {
+		param = "……잠깐! 「노스 유니온 상호부조 마켓」에 새로운 규칙 두 가지를 추가하겠어.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12905,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12906] = {
+		param = "첫째, 개인의 사생활과 관련된 물건, 폭발을 일으킬 수 있는 위험물, 그리고 「특수한 용도」와 관련된 물품은 등록을 금지한다.",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12906,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12907] = {
+		param = "둘째, 지나치게 가치가 높은 귀중품을 등록하는 것도 금지야!",
+		ship_group = 70213,
+		option = "",
+		type = 1,
+		id = 12907,
+		flag = 2
 	}
 end)()

@@ -285,6 +285,8 @@ pg.memory_group.all = {
 	382,
 	383,
 	384,
+	385,
+	386,
 	501,
 	502,
 	503,
@@ -7681,6 +7683,52 @@ end)()
 			5643
 		}
 	}
+	pg.base.memory_group[385] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51402,
+		title = "진리 학원의 전학생",
+		auto_unlock = "",
+		subtype = 2,
+		id = 385,
+		group_id = "",
+		memories = {
+			5651,
+			5652,
+			5653,
+			5654,
+			5655,
+			5656,
+			5657,
+			5658,
+			5659,
+			5660,
+			5661,
+			5662,
+			5663,
+			5664,
+			5665,
+			5666,
+			5667
+		}
+	}
+	pg.base.memory_group[386] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51412,
+		title = "모항 패션 컬렉션: 예쁜 물 세계",
+		auto_unlock = "",
+		subtype = 3,
+		id = 386,
+		group_id = "",
+		memories = {
+			5671,
+			5672,
+			5673
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		icon = "title_chara_mingshi",
@@ -8066,6 +8114,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[519] = {
 		ship_group = 20604,
 		icon = "title_chara_banrenma",
@@ -8110,8 +8160,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[521] = {
 		ship_group = 40304,
 		icon = "title_chara_deyizhi",
@@ -10268,6 +10316,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[620] = {
 		ship_group = 20607,
 		icon = "title_chara_aerbien",
@@ -10312,8 +10362,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[622] = {
 		ship_group = 49910,
 		icon = "title_chara_meikelunbao",

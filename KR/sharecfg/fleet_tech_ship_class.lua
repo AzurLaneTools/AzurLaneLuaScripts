@@ -278,6 +278,8 @@ pg.fleet_tech_ship_class.all = {
 	70502,
 	70503,
 	70504,
+	70505,
+	70506,
 	70701,
 	70702,
 	70703,
@@ -358,6 +360,7 @@ pg.fleet_tech_ship_class.all = {
 	970111,
 	970112,
 	970113,
+	970114,
 	970201,
 	970202,
 	970203,
@@ -3671,7 +3674,8 @@ end)()
 		nation = 7,
 		ships = {
 			70204,
-			70207
+			70207,
+			70213
 		}
 	}
 	pg.base.fleet_tech_ship_class[70205] = {
@@ -3786,6 +3790,28 @@ end)()
 		nation = 7,
 		ships = {
 			70509
+		}
+	}
+	pg.base.fleet_tech_ship_class[70505] = {
+		shiptype = 5,
+		name = "임페라트리차 마리야급",
+		t_level = 5,
+		id = 70505,
+		t_level_1 = 136,
+		nation = 7,
+		ships = {
+			70511
+		}
+	}
+	pg.base.fleet_tech_ship_class[70506] = {
+		shiptype = 5,
+		name = "시노프",
+		t_level = 7,
+		id = 70506,
+		t_level_1 = 137,
+		nation = 7,
+		ships = {
+			70510
 		}
 	}
 	pg.base.fleet_tech_ship_class[70701] = {
@@ -4045,6 +4071,8 @@ end)()
 			80503
 		}
 	}
+end)()
+(function ()
 	pg.base.fleet_tech_ship_class[80601] = {
 		shiptype = 6,
 		name = "부아 벨루",
@@ -4067,8 +4095,6 @@ end)()
 			80602
 		}
 	}
-end)()
-(function ()
 	pg.base.fleet_tech_ship_class[80701] = {
 		shiptype = 7,
 		name = "베아른",
@@ -4546,7 +4572,7 @@ end)()
 		name = "헌터·META",
 		t_level = 3,
 		id = 970101,
-		t_level_1 = 1,
+		t_level_1 = 2,
 		nation = 97,
 		ships = {
 			970101
@@ -4557,7 +4583,7 @@ end)()
 		name = "포춘·META",
 		t_level = 3,
 		id = 970102,
-		t_level_1 = 2,
+		t_level_1 = 3,
 		nation = 97,
 		ships = {
 			970102
@@ -4579,7 +4605,7 @@ end)()
 		name = "킴벌리·META",
 		t_level = 1,
 		id = 970104,
-		t_level_1 = 1,
+		t_level_1 = 12,
 		nation = 97,
 		ships = {
 			970104
@@ -4612,7 +4638,7 @@ end)()
 		name = "그렌빌·META",
 		t_level = 3,
 		id = 970107,
-		t_level_1 = 16,
+		t_level_1 = 17,
 		nation = 97,
 		ships = {
 			970107
@@ -4634,7 +4660,7 @@ end)()
 		name = "유다치·META",
 		t_level = 1,
 		id = 970109,
-		t_level_1 = 15,
+		t_level_1 = 16,
 		nation = 97,
 		ships = {
 			970109
@@ -4645,7 +4671,7 @@ end)()
 		name = "듀이·META",
 		t_level = 1,
 		id = 970110,
-		t_level_1 = 16,
+		t_level_1 = 17,
 		nation = 97,
 		ships = {
 			970110
@@ -4667,7 +4693,7 @@ end)()
 		name = "브리스톨·META",
 		t_level = 3,
 		id = 970112,
-		t_level_1 = 23,
+		t_level_1 = 25,
 		nation = 97,
 		ships = {
 			970112
@@ -4678,10 +4704,21 @@ end)()
 		name = "소브라지텔니·META",
 		t_level = 4,
 		id = 970113,
-		t_level_1 = 6,
+		t_level_1 = 8,
 		nation = 97,
 		ships = {
 			970113
+		}
+	}
+	pg.base.fleet_tech_ship_class[970114] = {
+		shiptype = 1,
+		name = "케르생·META",
+		t_level = 3,
+		id = 970114,
+		t_level_1 = 27,
+		nation = 97,
+		ships = {
+			970114
 		}
 	}
 	pg.base.fleet_tech_ship_class[970201] = {
@@ -4689,7 +4726,7 @@ end)()
 		name = "헬레나·META",
 		t_level = 1,
 		id = 970201,
-		t_level_1 = 2,
+		t_level_1 = 3,
 		nation = 97,
 		ships = {
 			970201
@@ -4711,7 +4748,7 @@ end)()
 		name = "셰필드·META",
 		t_level = 1,
 		id = 970203,
-		t_level_1 = 1,
+		t_level_1 = 10,
 		nation = 97,
 		ships = {
 			970203
@@ -4722,7 +4759,7 @@ end)()
 		name = "라 갈리소니에르·META",
 		t_level = 3,
 		id = 970204,
-		t_level_1 = 3,
+		t_level_1 = 5,
 		nation = 97,
 		ships = {
 			970204
@@ -4755,7 +4792,7 @@ end)()
 		name = "파먀티 메르쿠리야·META",
 		t_level = 4,
 		id = 970207,
-		t_level_1 = 3,
+		t_level_1 = 5,
 		nation = 97,
 		ships = {
 			970207
@@ -4777,7 +4814,7 @@ end)()
 		name = "클리블랜드·META",
 		t_level = 1,
 		id = 970209,
-		t_level_1 = 17,
+		t_level_1 = 18,
 		nation = 97,
 		ships = {
 			970209
@@ -4788,7 +4825,7 @@ end)()
 		name = "쾰른·META",
 		t_level = 3,
 		id = 970210,
-		t_level_1 = 20,
+		t_level_1 = 22,
 		nation = 97,
 		ships = {
 			970210
@@ -4799,7 +4836,7 @@ end)()
 		name = "레겐스부르크·META",
 		t_level = 3,
 		id = 970211,
-		t_level_1 = 20,
+		t_level_1 = 21,
 		nation = 97,
 		ships = {
 			970211
@@ -4810,7 +4847,7 @@ end)()
 		name = "쾨니히스베르크·META",
 		t_level = 3,
 		id = 970212,
-		t_level_1 = 22,
+		t_level_1 = 24,
 		nation = 97,
 		ships = {
 			970212
@@ -4821,7 +4858,7 @@ end)()
 		name = "뉘른베르크·META",
 		t_level = 3,
 		id = 970213,
-		t_level_1 = 23,
+		t_level_1 = 26,
 		nation = 97,
 		ships = {
 			970213
@@ -4832,7 +4869,7 @@ end)()
 		name = "트렌토·META",
 		t_level = 4,
 		id = 970301,
-		t_level_1 = 1,
+		t_level_1 = 3,
 		nation = 97,
 		ships = {
 			970301
@@ -4865,7 +4902,7 @@ end)()
 		name = "위치타·META",
 		t_level = 1,
 		id = 970304,
-		t_level_1 = 12,
+		t_level_1 = 13,
 		nation = 97,
 		ships = {
 			970304
@@ -4898,7 +4935,7 @@ end)()
 		name = "그나이제나우·META",
 		t_level = 3,
 		id = 970401,
-		t_level_1 = 4,
+		t_level_1 = 1,
 		nation = 97,
 		ships = {
 			970401
@@ -4909,7 +4946,7 @@ end)()
 		name = "샤른호르스트·META",
 		t_level = 1,
 		id = 970402,
-		t_level_1 = 3,
+		t_level_1 = 7,
 		nation = 97,
 		ships = {
 			970402
@@ -4920,7 +4957,7 @@ end)()
 		name = "리펄스·META",
 		t_level = 1,
 		id = 970403,
-		t_level_1 = 4,
+		t_level_1 = 8,
 		nation = 97,
 		ships = {
 			970403
@@ -4931,7 +4968,7 @@ end)()
 		name = "리나운·META",
 		t_level = 1,
 		id = 970404,
-		t_level_1 = 5,
+		t_level_1 = 9,
 		nation = 97,
 		ships = {
 			970404
@@ -4964,7 +5001,7 @@ end)()
 		name = "후소·META",
 		t_level = 1,
 		id = 970501,
-		t_level_1 = 6,
+		t_level_1 = 4,
 		nation = 97,
 		ships = {
 			970501
@@ -4997,7 +5034,7 @@ end)()
 		name = "퀸 엘리자베스·META",
 		t_level = 3,
 		id = 970504,
-		t_level_1 = 5,
+		t_level_1 = 4,
 		nation = 97,
 		ships = {
 			970504
@@ -5030,7 +5067,7 @@ end)()
 		name = "줄리오 체사레·META",
 		t_level = 3,
 		id = 970507,
-		t_level_1 = 6,
+		t_level_1 = 12,
 		nation = 97,
 		ships = {
 			970507
@@ -5052,7 +5089,7 @@ end)()
 		name = "네바다·META",
 		t_level = 1,
 		id = 970509,
-		t_level_1 = 14,
+		t_level_1 = 15,
 		nation = 97,
 		ships = {
 			970509
@@ -5063,7 +5100,7 @@ end)()
 		name = "강구트·META",
 		t_level = 3,
 		id = 970510,
-		t_level_1 = 16,
+		t_level_1 = 20,
 		nation = 97,
 		ships = {
 			970510
@@ -5074,7 +5111,7 @@ end)()
 		name = "히요·META",
 		t_level = 1,
 		id = 970601,
-		t_level_1 = 7,
+		t_level_1 = 5,
 		nation = 97,
 		ships = {
 			970601
@@ -5085,7 +5122,7 @@ end)()
 		name = "준요·META",
 		t_level = 1,
 		id = 970602,
-		t_level_1 = 8,
+		t_level_1 = 6,
 		nation = 97,
 		ships = {
 			970602
@@ -5118,7 +5155,7 @@ end)()
 		name = "엘베·META",
 		t_level = 3,
 		id = 970605,
-		t_level_1 = 21,
+		t_level_1 = 23,
 		nation = 97,
 		ships = {
 			970605
@@ -5129,7 +5166,7 @@ end)()
 		name = "히류·META",
 		t_level = 1,
 		id = 970701,
-		t_level_1 = 9,
+		t_level_1 = 1,
 		nation = 97,
 		ships = {
 			970701
@@ -5140,18 +5177,20 @@ end)()
 		name = "아크 로열·META",
 		t_level = 1,
 		id = 970702,
-		t_level_1 = 10,
+		t_level_1 = 2,
 		nation = 97,
 		ships = {
 			970702
 		}
 	}
+end)()
+(function ()
 	pg.base.fleet_tech_ship_class[970703] = {
 		shiptype = 7,
 		name = "소류·META",
 		t_level = 4,
 		id = 970703,
-		t_level_1 = 3,
+		t_level_1 = 1,
 		nation = 97,
 		ships = {
 			970703
@@ -5162,7 +5201,7 @@ end)()
 		name = "베아른·META",
 		t_level = 4,
 		id = 970704,
-		t_level_1 = 5,
+		t_level_1 = 6,
 		nation = 97,
 		ships = {
 			970704
@@ -5173,20 +5212,18 @@ end)()
 		name = "다이호·META",
 		t_level = 4,
 		id = 970705,
-		t_level_1 = 3,
+		t_level_1 = 7,
 		nation = 97,
 		ships = {
 			970705
 		}
 	}
-end)()
-(function ()
 	pg.base.fleet_tech_ship_class[970706] = {
 		shiptype = 7,
 		name = "호넷·META",
 		t_level = 1,
 		id = 970706,
-		t_level_1 = 13,
+		t_level_1 = 14,
 		nation = 97,
 		ships = {
 			970706
@@ -5197,7 +5234,7 @@ end)()
 		name = "글로리어스·META",
 		t_level = 3,
 		id = 970707,
-		t_level_1 = 17,
+		t_level_1 = 16,
 		nation = 97,
 		ships = {
 			970707
@@ -5208,7 +5245,7 @@ end)()
 		name = "요크타운·META",
 		t_level = 2,
 		id = 970708,
-		t_level_1 = 1,
+		t_level_1 = 8,
 		nation = 97,
 		ships = {
 			970708
@@ -5219,7 +5256,7 @@ end)()
 		name = "빅토리어스·META",
 		t_level = 1,
 		id = 970709,
-		t_level_1 = 18,
+		t_level_1 = 20,
 		nation = 97,
 		ships = {
 			970709
@@ -5230,7 +5267,7 @@ end)()
 		name = "새러토가·META",
 		t_level = 1,
 		id = 970710,
-		t_level_1 = 1,
+		t_level_1 = 19,
 		nation = 97,
 		ships = {
 			970710

@@ -113,6 +113,11 @@ temp = function()
 				}
 			}
 		},
+		["노"] = {
+			["프"] = {
+				this = true
+			}
+		},
 		["만"] = {
 			["토"] = {
 				this = true

@@ -4437,6 +4437,26 @@ pg.memory_template.all = {
 	5641,
 	5642,
 	5643,
+	5651,
+	5652,
+	5653,
+	5654,
+	5655,
+	5656,
+	5657,
+	5658,
+	5659,
+	5660,
+	5661,
+	5662,
+	5663,
+	5664,
+	5665,
+	5666,
+	5667,
+	5671,
+	5672,
+	5673,
 	10000,
 	10001,
 	10002,
@@ -84615,6 +84635,366 @@ end)()
 			"SHISHANGTEKANXINDONGZHENLIAOSHIJIAN3"
 		}
 	}
+	pg.base.memory_template[5651] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 1,
+		title = "미소녀 게임, 시작!",
+		condition = "EPS-1 시작",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5651,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG1"
+		}
+	}
+	pg.base.memory_template[5652] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 2,
+		title = "입학 첫날",
+		condition = "EPS-2 시작",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5652,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG2"
+		}
+	}
+	pg.base.memory_template[5653] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 3,
+		title = "협력자",
+		condition = "EPS-3 시작",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5653,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG3"
+		}
+	}
+	pg.base.memory_template[5654] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 4.1,
+		title = "방과 후 개인 레슨",
+		condition = "EPS-3에서 몰로토프를 고르면 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5654,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG4-1"
+		}
+	}
+	pg.base.memory_template[5655] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 4.2,
+		title = "옥상의 점심시간",
+		condition = "EPS-3에서 임페라트리차 마리야를 고르면 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5655,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG4-2"
+		}
+	}
+	pg.base.memory_template[5656] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 4.3,
+		title = "위장 커플",
+		condition = "EPS-3에서 시노프를 고르면 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5656,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG4-3"
+		}
+	}
+	pg.base.memory_template[5657] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 5,
+		title = "성배에 관한 소문",
+		condition = "EPS-5 시작",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG5",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5657,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG5"
+		}
+	}
+	pg.base.memory_template[5658] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 6,
+		title = "소원과 괴물",
+		condition = "EPS-6 시작",
+		story = "2079601",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5658,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"2079601"
+		}
+	}
+	pg.base.memory_template[5659] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 7,
+		title = "무도회와 선택",
+		condition = "EPS-7 시작",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5659,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG7"
+		}
+	}
+	pg.base.memory_template[5660] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 8.1,
+		title = "단 한 곡의 리허설",
+		condition = "EPS-7에서 몰로토프를 고르면 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5660,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG8-1"
+		}
+	}
+	pg.base.memory_template[5661] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 8.2,
+		title = "치맛자락에 흔들리는 마음",
+		condition = "EPS-7에서 임페라트리차 마리야를 고르면 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5661,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG8-2"
+		}
+	}
+	pg.base.memory_template[5662] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 8.3,
+		title = "지나간 날들을 찾아서",
+		condition = "EPS-7에서 시노프를 고르면 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5662,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG8-3"
+		}
+	}
+	pg.base.memory_template[5663] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 9,
+		title = "졸업 전야",
+		condition = "EPS-9 시작",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5663,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG9"
+		}
+	}
+	pg.base.memory_template[5664] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 10,
+		title = "그녀가 붙잡아 두려던 어제",
+		condition = "EPS-10 시작",
+		story = "2079602",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5664,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng2",
+		is_open = 0,
+		unlock_pre = {
+			"2079602"
+		}
+	}
+	pg.base.memory_template[5665] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 11.1,
+		title = "세 번째 입학",
+		condition = "EPS-8.1, EPS-10 클리어 시 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5665,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG11-1"
+		}
+	}
+	pg.base.memory_template[5666] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 11.2,
+		title = "여왕 폐하의 근위대",
+		condition = "EPS-8.2, EPS-10 클리어 시 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5666,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG11-2"
+		}
+	}
+	pg.base.memory_template[5667] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 11.3,
+		title = "내일을 향해 춤추다",
+		condition = "EPS-8.3, EPS-10 클리어 시 오픈",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5667,
+		icon = "memory_zhenlixueyuandezhuanxiaosheng2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHENLIXUEYUANDEZHUANXIAOSHENG11-3"
+		}
+	}
+	pg.base.memory_template[5671] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "벌칙이 있는 밤의 유희 랩소디",
+		condition = "「모항 패션 컬렉션: 예쁜 물 세계」의 시노프 스토리 오픈",
+		story = "SHISHANGTEKANMEILISHUISHIJIE1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5671,
+		icon = "memory_gangqushishangtekan",
+		is_open = 0,
+		unlock_pre = {
+			"SHISHANGTEKANMEILISHUISHIJIE1"
+		}
+	}
+	pg.base.memory_template[5672] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "임시 포인트 서비스",
+		condition = "「모항 패션 컬렉션: 예쁜 물 세계」의 몰로토프 스토리 오픈",
+		story = "SHISHANGTEKANMEILISHUISHIJIE2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5672,
+		icon = "memory_gangqushishangtekan",
+		is_open = 0,
+		unlock_pre = {
+			"SHISHANGTEKANMEILISHUISHIJIE2"
+		}
+	}
+	pg.base.memory_template[5673] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "리듬 분수 애슬레틱!",
+		condition = "「모항 패션 컬렉션: 예쁜 물 세계」의 클레오파트라 스토리 오픈",
+		story = "SHISHANGTEKANMEILISHUISHIJIE3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5673,
+		icon = "memory_gangqushishangtekan",
+		is_open = 0,
+		unlock_pre = {
+			"SHISHANGTEKANMEILISHUISHIJIE3"
+		}
+	}
 	pg.base.memory_template[10000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85461,6 +85841,8 @@ end)()
 			"YINGHUA3"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10054] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85821,8 +86203,6 @@ end)()
 			"TACT50008"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10082] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87263,6 +87643,8 @@ end)()
 			"LINGHANGYUANTANXIN25"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20077] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87623,8 +88005,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA16"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20097] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89065,6 +89445,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA28"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20178] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89425,8 +89807,6 @@ end)()
 			"TANSUOZHEXINZHIXUYU2"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20198] = {
 		ship_group = 0,
 		subtitle = "",

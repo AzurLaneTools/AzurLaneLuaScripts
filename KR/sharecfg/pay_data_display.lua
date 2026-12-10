@@ -232,6 +232,7 @@ pg.pay_data_display.all = {
 	2096,
 	2097,
 	2098,
+	2099,
 	5011,
 	5012,
 	5013,
@@ -450,6 +451,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		2096,
 		2097,
 		2098,
+		2099,
 		5011,
 		5012,
 		5013,
@@ -24494,6 +24496,125 @@ end)()
 			{
 				2,
 				40092,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[2099] = {
+		picture = "boxSkill",
+		name = "스킬 교본 패키지(2026 가을)",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "스킬 교본 패키지(2026 가을)",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 4400,
+		descrip_extra = "※ 구매한 아이템은 우편함으로 발송됩니다.",
+		limit_group = 0,
+		id = 2099,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift219",
+		extra_gem = 0,
+		descrip = "구매하면 교본을 대량으로 획득 가능",
+		airijp_id = "com.yostarjp.azurlane.package131",
+		name_display = "스킬 교본 패키지(2026 가을)",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 4,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				16004,
+				1
+			},
+			{
+				2,
+				16014,
+				1
+			},
+			{
+				2,
+				16024,
+				1
+			},
+			{
+				2,
+				16003,
+				3
+			},
+			{
+				2,
+				16013,
+				3
+			},
+			{
+				2,
+				16023,
+				3
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					4,
+					28
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				16004,
+				1
+			},
+			{
+				2,
+				16014,
+				1
+			},
+			{
+				2,
+				16024,
+				1
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40023,
 				1
 			}
 		}

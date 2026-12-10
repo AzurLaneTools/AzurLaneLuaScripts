@@ -207,6 +207,7 @@ pg.furniture_data_template.all = {
 	350,
 	351,
 	353,
+	354,
 	100002,
 	100003,
 	100004,
@@ -3680,7 +3681,32 @@ pg.furniture_data_template.all = {
 	345105,
 	345106,
 	345107,
-	345108
+	345108,
+	346001,
+	346002,
+	346101,
+	346102,
+	346103,
+	346104,
+	346105,
+	346106,
+	346107,
+	346108,
+	346109,
+	346110,
+	346111,
+	346112,
+	346113,
+	346114,
+	346115,
+	346116,
+	346117,
+	346118,
+	346119,
+	346120,
+	346121,
+	346122,
+	346123
 }
 pg.furniture_data_template.get_id_list_by_themeId = {
 	[0] = {
@@ -3885,6 +3911,7 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		350,
 		351,
 		353,
+		354,
 		100002,
 		100003,
 		100004,
@@ -7619,6 +7646,33 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		345106,
 		345107,
 		345108
+	},
+	[146] = {
+		346001,
+		346002,
+		346101,
+		346102,
+		346103,
+		346104,
+		346105,
+		346106,
+		346107,
+		346108,
+		346109,
+		346110,
+		346111,
+		346112,
+		346113,
+		346114,
+		346115,
+		346116,
+		346117,
+		346118,
+		346119,
+		346120,
+		346121,
+		346122,
+		346123
 	}
 }
 pg.furniture_data_template.get_id_list_by_tag = {
@@ -9974,7 +10028,29 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		345104,
 		345105,
 		345106,
-		345107
+		345107,
+		346101,
+		346102,
+		346103,
+		346104,
+		346105,
+		346106,
+		346107,
+		346108,
+		346109,
+		346110,
+		346111,
+		346112,
+		346113,
+		346114,
+		346115,
+		346116,
+		346117,
+		346118,
+		346119,
+		346120,
+		346121,
+		346122
 	},
 	{
 		1108,
@@ -10263,7 +10339,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		342002,
 		343002,
 		344002,
-		345002
+		345002,
+		346002
 	},
 	{
 		1001,
@@ -10395,7 +10472,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		342001,
 		343001,
 		344001,
-		345001
+		345001,
+		346001
 	},
 	{
 		1301,
@@ -10912,6 +10990,7 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		337,
 		349,
 		350,
+		354,
 		100002,
 		100003,
 		100004,
@@ -11225,7 +11304,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		342117,
 		343119,
 		344119,
-		345108
+		345108,
+		346123
 	},
 	{
 		106,
@@ -11448,7 +11528,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		342002,
 		343002,
 		344002,
-		345002
+		345002,
+		346002
 	},
 	{
 		120,
@@ -13800,7 +13881,30 @@ pg.furniture_data_template.get_id_list_by_type = {
 		345105,
 		345106,
 		345107,
-		345108
+		345108,
+		346101,
+		346102,
+		346103,
+		346104,
+		346105,
+		346106,
+		346107,
+		346108,
+		346109,
+		346110,
+		346111,
+		346112,
+		346113,
+		346114,
+		346115,
+		346116,
+		346117,
+		346118,
+		346119,
+		346120,
+		346121,
+		346122,
+		346123
 	},
 	{
 		1108,
@@ -14089,7 +14193,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		342001,
 		343001,
 		344001,
-		345001
+		345001,
+		346001
 	},
 	{
 		1101,
@@ -14824,6 +14929,7 @@ pg.furniture_data_template.get_id_list_by_type = {
 		350,
 		351,
 		353,
+		354,
 		100002,
 		100004,
 		100005,
@@ -25150,6 +25256,50 @@ end)()
 		},
 		interAction_group = {}
 	}
+	pg.base.furniture_data_template[354] = {
+		can_rotate = 0,
+		describe = "전시용 비품이므로 이동하거나 분해하지 마세요.",
+		gain_by = "",
+		type = 7,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 0,
+		spine_extra = "",
+		level = 1,
+		rarity = 3,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "마도 장치",
+		advice = 0,
+		id = 354,
+		tag = 6,
+		comfortable = 0,
+		icon = "modaozhuangzhiicon",
+		size = {
+			3,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"modaozhuangzhi",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
 	pg.base.furniture_data_template[100002] = {
 		advice = 0,
 		name = "우정의 공기 펌프",
@@ -32029,6 +32179,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[200007] = {
 		advice = 0,
 		name = "서역 전당(다이호)",
@@ -32114,8 +32266,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[200008] = {
 		advice = 0,
 		name = "서역 전당(뉴저지)",
@@ -36229,6 +36379,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[5001] = {
 		can_rotate = 0,
 		describe = "강철로 플로링한 바닥.",
@@ -36264,8 +36416,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[5002] = {
 		can_rotate = 0,
 		describe = "잡다한 장식이 일절 없는, 세련된 디자인의 메탈 블러드식 벽지.",
@@ -40678,6 +40828,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[10301] = {
 		can_rotate = 0,
 		describe = "정원 풍경을 볼 수 있는 창문",
@@ -40716,8 +40868,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[10302] = {
 		can_rotate = 0,
 		describe = "작은 방 창문으로는 결코 바깥을 볼 수 없어요",
@@ -44969,6 +45119,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[14102] = {
 		can_rotate = 0,
 		describe = "어느 행성계의 8번째 유성 - 해왕성",
@@ -45020,8 +45172,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[14103] = {
 		can_rotate = 0,
 		describe = "어느 행성계의 6번째 유성 - 화성",
@@ -49846,6 +49996,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[18118] = {
 		can_rotate = 0,
 		describe = "슬라이누의 쿠션. (쿠션에 몸을) 묻고 싶다.",
@@ -49898,8 +50050,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[18119] = {
 		can_rotate = 0,
 		describe = "N기어를 형상화한 외장 배터리. 게임은 안 된다.",
@@ -54630,6 +54780,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[22113] = {
 		can_rotate = 0,
 		describe = "로열 네이비에서 흔히 볼 수 있는 아름다운 디자인의 가로등.",
@@ -54668,8 +54820,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[22114] = {
 		can_rotate = 0,
 		describe = "꽃잎이 떠있는 욕조. 들어가면 좋은 향기가 난다!",
@@ -59460,6 +59610,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[27122] = {
 		can_rotate = 0,
 		describe = "무지개 다리가 걸려있는 의자. 앉으면 푹신푹신하다.",
@@ -59522,8 +59674,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[27123] = {
 		can_rotate = 0,
 		describe = "물놀이 전에는 꼭 샤워하도록 해요!",
@@ -64134,6 +64284,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[30112] = {
 		can_rotate = 0,
 		describe = "꽈배기처럼 생긴 솜사탕",
@@ -64172,8 +64324,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[30113] = {
 		can_rotate = 0,
 		describe = "하늘색의 솜사탕",
@@ -68677,6 +68827,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[36112] = {
 		can_rotate = 0,
 		describe = "몸에 물을 끼얹어 씻기 위한 용도의 목욕 나무통",
@@ -68715,8 +68867,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[36113] = {
 		can_rotate = 0,
 		describe = "여관 입구에 놓여 있는 칸막이",
@@ -73201,6 +73351,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[39114] = {
 		can_rotate = 0,
 		describe = "이스트 글림풍의 병풍. 매화 자수는 누가 놓은 것일까?",
@@ -73239,8 +73391,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[39115] = {
 		can_rotate = 1,
 		describe = "\"이걸로 바닥에서 그릴 필요가 없어지겠군. 아타고, 붓을 가져와주지 않겠나?\" ",
@@ -77710,6 +77860,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[43101] = {
 		can_rotate = 1,
 		describe = "키즈나 아이가 직접 만든 이젤. 좋아하는 일러스트를 걸어둘 수 있다.",
@@ -77748,8 +77900,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[43102] = {
 		can_rotate = 0,
 		describe = "키즈나 아이가 경영하는 바에 있을 것 같은 소파와 테이블. 추천 메뉴는 진저 에일.",
@@ -82136,6 +82286,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[45303] = {
 		can_rotate = 0,
 		describe = "귀중한 사진을 넣어 책상 위에 올려봅시다~",
@@ -82174,8 +82326,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[45304] = {
 		can_rotate = 0,
 		describe = "심자 모형의 장식, 벽에 걸 수 있다",
@@ -86459,6 +86609,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[49301] = {
 		can_rotate = 0,
 		describe = "햇, 햇살이 너무 눈부셔… 벌써 아침인가…",
@@ -86497,8 +86649,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[49302] = {
 		can_rotate = 0,
 		describe = "고심 끝에 선택한 빈티지 풍의 벽걸이 양초~",
@@ -90863,6 +91013,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[55001] = {
 		can_rotate = 0,
 		describe = "hololive 사무소 스타일의 바닥",
@@ -90901,8 +91053,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[55002] = {
 		can_rotate = 0,
 		describe = "hololive 사무소 스타일의 벽지",
@@ -95197,6 +95347,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[58115] = {
 		can_rotate = 1,
 		describe = "사자춤의 포인트는 포스…쥬!",
@@ -95241,8 +95393,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[58116] = {
 		can_rotate = 1,
 		describe = "맛있는 음식 준비 중!",
@@ -99517,6 +99667,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[62109] = {
 		can_rotate = 0,
 		describe = "3개 1묶음인 예쁜 화단",
@@ -99555,8 +99707,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[62110] = {
 		can_rotate = 0,
 		describe = "꽃 장식이야말로 예술이네요",
@@ -103963,6 +104113,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[69114] = {
 		can_rotate = 0,
 		describe = "진료소 어디서든 볼 수 있는 의자. 앉으면 좀 딱딱한 느낌.",
@@ -104027,8 +104179,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[69115] = {
 		can_rotate = 0,
 		describe = "깨끗한 정수기, 안심하고 사용하세요.",
@@ -108666,6 +108816,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[73105] = {
 		can_rotate = 0,
 		describe = "각종 크리스마스 소품들로 가득해요.",
@@ -108704,8 +108856,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[73106] = {
 		can_rotate = 0,
 		describe = "부드러운 카펫을 밟아봐요.",
@@ -113030,6 +113180,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[77104] = {
 		can_rotate = 0,
 		describe = "눈꽃이 가득해 은빛 옷을 입은 듯한 나무",
@@ -113068,8 +113220,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[77105] = {
 		can_rotate = 0,
 		describe = "눈 덮인 수풀",
@@ -117375,6 +117525,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[81119] = {
 		can_rotate = 0,
 		describe = "교과서 66페이지 펴라쥬!",
@@ -117413,8 +117565,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[81120] = {
 		can_rotate = 0,
 		describe = "문구와 책이 가지런히 놓여 있는 책상.",
@@ -121930,6 +122080,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[85001] = {
 		can_rotate = 0,
 		describe = "어서 오세요! 주문은… 원래 드시던 걸로요?",
@@ -121965,8 +122117,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[85002] = {
 		can_rotate = 0,
 		describe = "어서 오세요! 주문은… 원래 드시던 걸로요?",
@@ -126080,6 +126230,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[89102] = {
 		can_rotate = 0,
 		describe = "부드럽고 편안해요~",
@@ -126142,8 +126294,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[89103] = {
 		can_rotate = 0,
 		describe = "안도의 따스한 불빛을 비춰줘요.",
@@ -130189,6 +130339,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[93001] = {
 		can_rotate = 0,
 		describe = "무더운 여름날의 시원한 파라다이스!",
@@ -130224,8 +130376,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[93002] = {
 		can_rotate = 0,
 		describe = "무더운 여름날의 시원한 파라다이스!",
@@ -134461,6 +134611,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[96106] = {
 		can_rotate = 1,
 		describe = "오늘의 추천 메뉴는——",
@@ -134499,8 +134651,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[96107] = {
 		can_rotate = 0,
 		describe = "놀다 지치면 쉬세요!",
@@ -138924,6 +139074,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[99121] = {
 		can_rotate = 0,
 		describe = "혼자 즐길 수 있는 작은 온천.",
@@ -138988,8 +139140,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[99123] = {
 		can_rotate = 0,
 		describe = "편안하게 목욕해요.",
@@ -143810,6 +143960,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[302301] = {
 		can_rotate = 0,
 		describe = "마음을 치유해 주는 부드러운 빛",
@@ -143848,8 +144000,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[302302] = {
 		can_rotate = 0,
 		describe = "기묘한 색채로 그려진 그림",
@@ -148180,6 +148330,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[306106] = {
 		can_rotate = 0,
 		describe = "VIP석이다쥬쥬!",
@@ -148232,8 +148384,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[306107] = {
 		can_rotate = 0,
 		describe = "풍선이 달린 음료 버킷",
@@ -152939,6 +153089,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[311101] = {
 		can_rotate = 0,
 		describe = "사양말고 마음껏 마셔라쥬쥬!",
@@ -153001,8 +153153,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[311102] = {
 		can_rotate = 0,
 		describe = "반짝반짝 빛나는 진주 만쥬 조각상.",
@@ -157863,6 +158013,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[316116] = {
 		advice = 0,
 		name = "배양 캡슐",
@@ -157932,8 +158084,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[316117] = {
 		can_rotate = 0,
 		describe = "폭신하고 부드러워서 다들 즐겨 사용하는 소파.",
@@ -162532,6 +162682,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[320305] = {
 		can_rotate = 0,
 		describe = "여기서 먼 우주를 내다볼 수 있다.",
@@ -162570,8 +162722,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[320306] = {
 		can_rotate = 0,
 		describe = "여기서 먼 우주를 내다볼 수 있다.",
@@ -167125,6 +167275,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[326104] = {
 		can_rotate = 0,
 		describe = "재료의 공명 범위를 넓힌다.",
@@ -167163,8 +167315,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[326105] = {
 		can_rotate = 0,
 		describe = "도구를 복제할 수 있다.",
@@ -171776,6 +171926,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[331109] = {
 		can_rotate = 0,
 		describe = "구름을 가르며, 공중함의 힘을 온몸으로 느끼자.",
@@ -171814,8 +171966,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[331110] = {
 		can_rotate = 0,
 		describe = "구름을 가르며, 공중함의 힘을 온몸으로 느끼자.",
@@ -176548,6 +176698,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[336109] = {
 		advice = 0,
 		name = "지휘 센터 워크 데스크",
@@ -176623,8 +176775,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[336110] = {
 		can_rotate = 0,
 		describe = "허리를 굽히고 몸을 비틀어서, 레이저를 피해라!",
@@ -181133,6 +181283,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[342106] = {
 		advice = 0,
 		name = "경기장 레드카펫",
@@ -181207,8 +181359,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[342107] = {
 		can_rotate = 0,
 		describe = "타이어로 만든 화분. 서킷의 분위기와 열대 지방의 정취를 절묘하게 조합했다.",
@@ -184672,6 +184822,1278 @@ end)()
 		followBone = {
 			"char",
 			-1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346001] = {
+		can_rotate = 0,
+		describe = "눈부신 햇살이 가득한 홀리데이 가든에 오신 것을 환영합니다! 반짝이는 파도와 즐거운 웃음소리에 둘러싸여 여유로운 하루를 보내시길~",
+		gain_by = "",
+		type = 4,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/dibanyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		size = "",
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 0,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 바닥",
+		advice = 0,
+		tag = 4,
+		id = 346001,
+		icon = "dibanycicon",
+		comfortable = 4,
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346002] = {
+		can_rotate = 0,
+		describe = "눈부신 햇살이 가득한 홀리데이 가든에 오신 것을 환영합니다! 반짝이는 파도와 즐거운 웃음소리에 둘러싸여 여유로운 하루를 보내시길~",
+		gain_by = "",
+		type = 1,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		size = "",
+		spine_extra = "",
+		level = 5,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 0,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 벽",
+		advice = 0,
+		id = 346002,
+		tag = 3,
+		comfortable = 4,
+		icon = "qiangbiycicon",
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"qiangbiyc",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346101] = {
+		can_rotate = 0,
+		describe = "얌전히 앉아 있어. 이제 맛있는 음식이 나오기만 기다리면 돼!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/bataiyiziyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 2,
+		name = "홀리데이 원형 의자",
+		advice = 0,
+		id = 346101,
+		tag = 1,
+		comfortable = 1,
+		icon = "bataiyiziycicon",
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					-13.4,
+					52.5
+				},
+				{
+					-1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346102] = {
+		can_rotate = 0,
+		describe = "먹을 것과 마실 것 모두 잔뜩 준비했어! 함께 즐기자!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/changzhuoyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 3,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 테이블",
+		advice = 0,
+		tag = 1,
+		id = 346102,
+		icon = "changzhuoycicon",
+		comfortable = 3,
+		size = {
+			2,
+			7
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346103] = {
+		advice = 0,
+		name = "홀리데이 대형 그릴",
+		count = 1,
+		type = 2,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "dashaokaotaiycicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 146,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 3,
+		belong = 1,
+		canputon = 0,
+		id = 346103,
+		comfortable = 3,
+		describe = "초대형 바비큐 그릴과 널찍한 테이블. 맛있는 바비큐 요리가 척척 만들어진다.",
+		dorm_id = 0,
+		tag = 1,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			2,
+			5
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dashaokaotaiyc",
+				"normal"
+			},
+			{},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"dance"
+					}
+				},
+				{
+					nil,
+					1
+				},
+				{
+					0
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		followBone = {
+			"char",
+			1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346104] = {
+		can_rotate = 0,
+		describe = "지붕만 봐도 제대로 찾아왔다는 걸 알 수 있지!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 바",
+		advice = 0,
+		id = 346104,
+		tag = 1,
+		comfortable = 4,
+		icon = "fangzibataiycicon",
+		size = {
+			6,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"fangzibataiyc",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346105] = {
+		can_rotate = 0,
+		describe = "주문한 바비큐 나왔어 쥬쥬! 뜨거우니 조심해 쥬쥬!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 직원 만쥬",
+		advice = 0,
+		id = 346105,
+		tag = 1,
+		comfortable = 2,
+		icon = "fuwujiuycicon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"fuwujiuyc",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346106] = {
+		can_rotate = 0,
+		describe = "화단 가장자리에 피어난 작고 하얀 꽃들도 휴일을 함께 즐기고 싶대!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/huatanyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 2,
+		name = "홀리데이 화단",
+		advice = 0,
+		tag = 1,
+		id = 346106,
+		icon = "huatanycicon",
+		comfortable = 2,
+		size = {
+			3,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346107] = {
+		can_rotate = 0,
+		describe = "보기만 해도 한 접시 더 먹고 싶어지는 비주얼!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 3,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 로스트",
+		advice = 0,
+		id = 346107,
+		tag = 1,
+		comfortable = 3,
+		icon = "kaorouycicon",
+		size = {
+			5,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"kaorouyc",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346108] = {
+		can_rotate = 0,
+		describe = "정원을 둘러싼 나무 아치형 울타리. 덩굴이 타고 올라가기 딱 좋을 것 같은…?",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/langanyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 2,
+		name = "홀리데이 울타리",
+		advice = 0,
+		tag = 1,
+		id = 346108,
+		icon = "langanycicon",
+		comfortable = 4,
+		size = {
+			9,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346109] = {
+		can_rotate = 0,
+		describe = "높낮이가 다른 나무 단. 그 위에 놓인 작은 분재도 운치 있게 느껴진다.",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/pentaiyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 계단형 받침대",
+		advice = 0,
+		tag = 1,
+		id = 346109,
+		icon = "pentaiycicon",
+		comfortable = 2,
+		size = {
+			1,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346110] = {
+		can_rotate = 0,
+		describe = "동그란 잎사귀 사이로 작은 꽃이 소담스럽게 피어 있다.",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/penzaiyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 2,
+		name = "홀리데이 화분",
+		advice = 0,
+		tag = 1,
+		id = 346110,
+		icon = "penzaiycicon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346111] = {
+		can_rotate = 0,
+		describe = "수영장에 빠뜨리지 않도록 잘 받아!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/qiuyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 배구공",
+		advice = 0,
+		tag = 1,
+		id = 346111,
+		icon = "qiuycicon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346112] = {
+		can_rotate = 0,
+		describe = "지글지글지글... 딱 알맞게 익었어! 요리 하나 완성이다 쥬쥬!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 요리사 만쥬",
+		advice = 0,
+		id = 346112,
+		tag = 1,
+		comfortable = 2,
+		icon = "shaokaojiuycicon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shaokaojiuyc",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346113] = {
+		can_rotate = 0,
+		describe = "작은 그릴이지만 정원을 고기 굽는 냄새로 가득 채운다.",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 미니 그릴",
+		advice = 0,
+		id = 346113,
+		tag = 1,
+		comfortable = 2,
+		icon = "shaokaoluycicon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shaokaoluyc",
+				"normal",
+				{
+					"action",
+					false
+				}
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346114] = {
+		can_rotate = 0,
+		describe = "고기만 굽지 말고 채소도 준비해야지!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/shucailanyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 채소",
+		advice = 0,
+		tag = 1,
+		id = 346114,
+		icon = "shucailanycicon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346115] = {
+		advice = 0,
+		name = "홀리데이 그네",
+		count = 1,
+		type = 2,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "shumuycicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 146,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 3,
+		belong = 1,
+		canputon = 0,
+		id = 346115,
+		comfortable = 3,
+		describe = "나무 그늘 아래에서 느긋하고 여유로운 시간을 보내자.",
+		dorm_id = 0,
+		tag = 1,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shumuycB",
+				"normal"
+			},
+			{
+				"shumuycT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"sit"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		followBone = {
+			"char",
+			-1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346116] = {
+		can_rotate = 0,
+		describe = "햇살 참 좋다~ 오늘은 푹 쉬자!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/yangyi1yc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 의자 1",
+		advice = 0,
+		id = 346116,
+		tag = 1,
+		comfortable = 2,
+		icon = "tangyi2ycicon",
+		size = {
+			2,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sleep",
+				{
+					4,
+					16
+				},
+				{
+					-1,
+					1
+				},
+				"yc/tangyi1yc_using"
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346117] = {
+		can_rotate = 0,
+		describe = "햇살 참 좋다~ 오늘은 푹 쉬자!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/tangyi2yc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 의자 2",
+		advice = 0,
+		id = 346117,
+		tag = 1,
+		comfortable = 2,
+		icon = "yangyi1ycicon",
+		size = {
+			2,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sleep",
+				{
+					4,
+					16
+				},
+				{
+					-1,
+					1
+				},
+				"yc/tangyi2yc_using"
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346118] = {
+		can_rotate = 0,
+		describe = "휴일에 마실 시원한 음료는 전부 여기 두기!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/yingliaoxiangyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 아이스박스",
+		advice = 0,
+		tag = 1,
+		id = 346118,
+		icon = "yingliaoxiangycicon",
+		comfortable = 2,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346119] = {
+		can_rotate = 0,
+		describe = "굵은 꼬치처럼 보이는데 의자라고?!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/yiziyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 꼬치 의자",
+		advice = 0,
+		id = 346119,
+		tag = 1,
+		comfortable = 2,
+		icon = "yiziycicon",
+		size = {
+			1,
+			7
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					3,
+					49
+				},
+				{
+					-1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346120] = {
+		advice = 0,
+		name = "홀리데이 수영장",
+		count = 1,
+		type = 2,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "yongchiycicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 146,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 1,
+		canputon = 0,
+		id = 346120,
+		comfortable = 4,
+		describe = "고민은 물 밖에 두고 풍덩 뛰어들자!",
+		dorm_id = 0,
+		tag = 1,
+		spine_action_replace = "",
+		size = {
+			12,
+			10
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"yongchiycB",
+				"normal"
+			},
+			{
+				"yongchiycT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"wash1",
+						nil,
+						"wash"
+					}
+				},
+				{
+					nil,
+					1
+				},
+				{
+					1
+				},
+				{
+					{
+						"wash1"
+					},
+					{
+						"wash2"
+					},
+					{
+						"wash3"
+					}
+				}
+			},
+			{
+				{
+					17,
+					155
+				},
+				{
+					261,
+					238
+				},
+				"yc/yongchiyc_mask1"
+			},
+			{
+				-20,
+				-150
+			},
+			{
+				1,
+				1
+			}
+		},
+		spine_extra = {
+			{
+				{
+					{
+						2,
+						152
+					},
+					{
+						261,
+						238
+					},
+					"yc/yongchiyc_mask1"
+				},
+				{
+					-5,
+					-158
+				},
+				{
+					1,
+					1
+				}
+			},
+			{
+				{
+					{
+						100.5,
+						147.8
+					},
+					{
+						849,
+						432
+					},
+					"yc/yongchiyc_mask"
+				},
+				{
+					-98,
+					-149
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		followBone = {
+			{
+				"char1",
+				-1
+			},
+			{
+				"char2",
+				1
+			},
+			{
+				"char3",
+				1
+			}
+		},
+		interAction_group = {}
+	}
+end)()
+(function ()
+	pg.base.furniture_data_template[346121] = {
+		can_rotate = 0,
+		describe = "오늘의 목적지? 없어! 그냥 둥실둥실 떠다닐 거야!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/yongquanyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 튜브",
+		advice = 0,
+		tag = 1,
+		id = 346121,
+		icon = "yongquanycicon",
+		comfortable = 2,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346122] = {
+		can_rotate = 0,
+		describe = "그리 크지는 않지만 오늘 먹거리는 전부 올려놓을 수 있어!",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "yc/yuanzhuoyc",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 146,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "홀리데이 소형 테이블",
+		advice = 0,
+		tag = 1,
+		id = 346122,
+		icon = "yuanzhuoycicon",
+		comfortable = 2,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[346123] = {
+		advice = 0,
+		name = "홀리데이 음료",
+		count = 1,
+		type = 2,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "yingliaotaiycicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "yc/",
+		is_3d_obj = 0,
+		themeId = 146,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 1,
+		canputon = 0,
+		id = 346123,
+		comfortable = 4,
+		describe = "건배로 기분 좋은 순간에 달콤함 더하기!",
+		dorm_id = 0,
+		tag = 7,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			8,
+			7
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"yingliaotaiycB",
+				"normal"
+			},
+			{
+				"yingliaotaiycT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"sit1",
+						nil,
+						"sit"
+					}
+				},
+				{
+					nil,
+					1
+				},
+				{
+					0
+				},
+				{
+					{
+						"sit2",
+						"sit3",
+						"sit4",
+						"sit5",
+						"sit6",
+						"sit7",
+						"sit8"
+					}
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		followBone = {
+			"char",
+			1
 		},
 		interAction_group = {}
 	}

@@ -4,6 +4,18 @@ slot0.word_legal_template_8 = {}
 slot1 = slot0.word_legal_template_8
 
 temp = function()
+	uv0["올"] = {
+		["레"] = {
+			["그"] = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["탈"] = {
 		["린"] = {
 			this = true
@@ -650,24 +662,6 @@ temp = function()
 									}
 								}
 							}
-						}
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["云"] = {
-		["仙"] = {
-			["（"] = {
-				["后"] = {
-					["排"] = {
-						["）"] = {
-							this = true
 						}
 					}
 				}

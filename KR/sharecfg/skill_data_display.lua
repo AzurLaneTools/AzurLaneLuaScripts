@@ -2076,6 +2076,11 @@ pg.skill_data_display.all = {
 	152971,
 	152972,
 	152983,
+	152991,
+	152993,
+	152995,
+	153002,
+	153009,
 	153051,
 	153011,
 	153021,
@@ -2084,6 +2089,10 @@ pg.skill_data_display.all = {
 	153031,
 	153032,
 	153033,
+	153091,
+	153092,
+	153101,
+	153102,
 	18010,
 	18040,
 	18041,
@@ -12621,6 +12630,26 @@ end)()
 		id = 152983,
 		name = "메르쿠리에서 찾아온 길잡이+"
 	}
+	pg.base.skill_data_display[152991] = {
+		id = 152991,
+		name = "퇴폐의 그렘린"
+	}
+	pg.base.skill_data_display[152993] = {
+		id = 152993,
+		name = "퇴폐의 그렘린"
+	}
+	pg.base.skill_data_display[152995] = {
+		id = 152995,
+		name = "퇴폐의 그렘린"
+	}
+	pg.base.skill_data_display[153002] = {
+		id = 153002,
+		name = "파라노야에 잠겨…"
+	}
+	pg.base.skill_data_display[153009] = {
+		id = 153009,
+		name = "피학의 파라노야"
+	}
 	pg.base.skill_data_display[153051] = {
 		id = 153051,
 		name = "메르쿠리의 이름으로"
@@ -12652,6 +12681,22 @@ end)()
 	pg.base.skill_data_display[153033] = {
 		id = 153033,
 		name = "초중화력 셀리미예+"
+	}
+	pg.base.skill_data_display[153091] = {
+		id = 153091,
+		name = "Коктейль Молотова"
+	}
+	pg.base.skill_data_display[153092] = {
+		id = 153092,
+		name = "Molotovin leipäkori "
+	}
+	pg.base.skill_data_display[153101] = {
+		id = 153101,
+		name = "혁명 상호부조 동맹"
+	}
+	pg.base.skill_data_display[153102] = {
+		id = 153102,
+		name = "혁명 상호부조 동맹"
 	}
 	pg.base.skill_data_display[18010] = {
 		id = 18010,
@@ -12697,6 +12742,8 @@ end)()
 		id = 18150,
 		name = "Iron Sight Caliber + "
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[18180] = {
 		id = 18180,
 		name = "키타카제류·6연뢰 +"
@@ -12733,8 +12780,6 @@ end)()
 		id = 18220,
 		name = "파괴의 교향곡 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[18222] = {
 		id = 18222,
 		name = "파괴의 교향곡 +"
@@ -13099,6 +13144,8 @@ end)()
 		id = 19200,
 		name = "전장 감각 "
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19210] = {
 		id = 19210,
 		name = "특수포격훈련 "
@@ -13135,8 +13182,6 @@ end)()
 		id = 19231,
 		name = "혼돈의 소나타 "
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19240] = {
 		id = 19240,
 		name = "암흑의 광상곡 "
@@ -13501,6 +13546,8 @@ end)()
 		id = 19602,
 		name = "비행 테스트·일제 공격"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19603] = {
 		id = 19603,
 		name = "비행 테스트 · 일제 공격+"
@@ -13537,8 +13584,6 @@ end)()
 		id = 19654,
 		name = "부활의 서사시"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19655] = {
 		id = 19655,
 		name = "부활의 서사시"
@@ -13903,6 +13948,8 @@ end)()
 		id = 20232,
 		name = "전탄 발사 - 포틀랜드급II"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[20241] = {
 		id = 20241,
 		name = "전탄 발사 - 뉴올리언스급I"
@@ -13939,8 +13986,6 @@ end)()
 		id = 21011,
 		name = "전탄 발사 - A급I"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[21012] = {
 		id = 21012,
 		name = "전탄 발사 - A급II"
@@ -14305,6 +14350,8 @@ end)()
 		id = 23031,
 		name = "전탄 발사 - 1936년형I"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[23032] = {
 		id = 23032,
 		name = "전탄 발사 - 1936년형II"
@@ -14341,8 +14388,6 @@ end)()
 		id = 23122,
 		name = "전탄 발사 - 라이프치히II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[23131] = {
 		id = 23131,
 		name = "전탄 발사I"
@@ -14707,6 +14752,8 @@ end)()
 		id = 29091,
 		name = "전탄 발사 - 뱀파이어I"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29092] = {
 		id = 29092,
 		name = "전탄 발사 - 뱀파이어II"
@@ -14743,8 +14790,6 @@ end)()
 		id = 29132,
 		name = "전탄 발사 - 유키카제II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29141] = {
 		id = 29141,
 		name = "전탄 발사 - 시마카제I"
@@ -15109,6 +15154,8 @@ end)()
 		id = 29751,
 		name = "특수 탄막-잉그레이엄I"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29752] = {
 		id = 29752,
 		name = "특수 탄막-잉그레이엄II"
@@ -15145,8 +15192,6 @@ end)()
 		id = 29813,
 		name = "전탄 발사III"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29841] = {
 		id = 29841,
 		name = "특수 탄막-엠덴I"
@@ -15511,6 +15556,8 @@ end)()
 		id = 78010,
 		name = "공중 지원"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[78102] = {
 		id = 78102,
 		name = "애쉬·환영 강습"
@@ -15547,8 +15594,6 @@ end)()
 		id = 78160,
 		name = "VIII=XIV 연계 교란 시스템"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[78172] = {
 		id = 78172,
 		name = "전탄 발사"
@@ -15913,6 +15958,8 @@ end)()
 		id = 106031,
 		name = "필살☆묵찌빠"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[106032] = {
 		id = 106032,
 		name = "필살☆묵찌빠"
@@ -15949,8 +15996,6 @@ end)()
 		id = 106070,
 		name = "수줍은 보조 소녀"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[106071] = {
 		id = 106071,
 		name = "수줍은 보조 소녀"
@@ -16315,6 +16360,8 @@ end)()
 		id = 107051,
 		name = "노력이 이뤄낸 풍경"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[107060] = {
 		id = 107060,
 		name = "바다의 날개와 함께"
@@ -16351,8 +16398,6 @@ end)()
 		id = 107102,
 		name = "치유계 타로②"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[107103] = {
 		id = 107103,
 		name = "치유계 타로③"
@@ -16717,6 +16762,8 @@ end)()
 		id = 109150,
 		name = "이터니티 블룸"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[109160] = {
 		id = 109160,
 		name = "이터니티 블룸 +"
@@ -16753,8 +16800,6 @@ end)()
 		id = 109176,
 		name = "엘리멘탈 링크"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[109177] = {
 		id = 109177,
 		name = "엘리멘탈 링크"
@@ -17119,6 +17164,8 @@ end)()
 		id = 112012,
 		name = "세계 초월·리미터 해제"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[112021] = {
 		id = 112021,
 		name = "세계 초월·리미터 해제+"
@@ -17155,8 +17202,6 @@ end)()
 		id = 112061,
 		name = "죽음의 심판"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[112062] = {
 		id = 112062,
 		name = "죽음의 심판"
@@ -17521,6 +17566,8 @@ end)()
 		id = 117053,
 		name = "중격파참"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[117059] = {
 		id = 117059,
 		name = "중격파참"
@@ -17557,8 +17604,6 @@ end)()
 		id = 118011,
 		name = "리리엘 치료 "
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[118018] = {
 		id = 118018,
 		name = "리리엘 치료 "
@@ -17923,6 +17968,8 @@ end)()
 		id = 800010,
 		name = "잿빛 화염"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[800020] = {
 		id = 800020,
 		name = "그림자 습격"
@@ -17959,8 +18006,6 @@ end)()
 		id = 800050,
 		name = "어두운 빛의 하나후다"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[800051] = {
 		id = 800051,
 		name = "어두운 빛의 하나후다"
@@ -18325,6 +18370,8 @@ end)()
 		id = 800473,
 		name = "파이어워크 리펄스"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[800480] = {
 		id = 800480,
 		name = "에버 버닝 플레임"
@@ -18361,8 +18408,6 @@ end)()
 		id = 800523,
 		name = "슬픈 환상의 수호"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[800540] = {
 		id = 800540,
 		name = "불꽃으로 주조된 칼날"
@@ -18727,6 +18772,8 @@ end)()
 		id = 801363,
 		name = "차고 이지러지는 달"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[801371] = {
 		id = 801371,
 		name = "하늘을 수놓는 비Ⅲ"
@@ -18763,8 +18810,6 @@ end)()
 		id = 801402,
 		name = "그림자를 몰아내는 휘광"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[801410] = {
 		id = 801410,
 		name = "용기가 이루는 기적"
@@ -19129,6 +19174,8 @@ end)()
 		id = 802371,
 		name = "빛나라★아이돌 엔트리!"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[802372] = {
 		id = 802372,
 		name = "빛나라★아이돌 엔트리!"
@@ -19165,8 +19212,6 @@ end)()
 		id = 802337,
 		name = "섬멸의 횃불 - 빅토리어스Ⅱ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[802341] = {
 		id = 802341,
 		name = "배틀 증폭 디바이스"
@@ -19531,6 +19576,8 @@ end)()
 		id = 200351,
 		name = "신앙 가호-아이리스"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200352] = {
 		id = 200352,
 		name = "신앙 가호-로열"
@@ -19567,8 +19614,6 @@ end)()
 		id = 200457,
 		name = "기관 시스템 IX=XV 연계 지원 접속"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200458] = {
 		id = 200458,
 		name = "기관 시스템 IX=XV 연계 지원 접속"
@@ -19933,6 +19978,8 @@ end)()
 		id = 201030,
 		name = "카가의 사명"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201091] = {
 		id = 201091,
 		name = "세계 샘플"
@@ -19969,8 +20016,6 @@ end)()
 		id = 201133,
 		name = "석산 꽃의 바다"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201135] = {
 		id = 201135,
 		name = "여우의 울부짖음"
@@ -20335,6 +20380,8 @@ end)()
 		id = 1011540,
 		name = "최후의 포화 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1011541] = {
 		id = 1011541,
 		name = "최후의 포화 +"
@@ -20371,8 +20418,6 @@ end)()
 		id = 1011624,
 		name = "운명의 주사위 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1011625] = {
 		id = 1011625,
 		name = "운명의 주사위 +"
@@ -20737,6 +20782,8 @@ end)()
 		id = 1019110,
 		name = "철갑 가공 유탄+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1019111] = {
 		id = 1019111,
 		name = "철갑 가공 유탄+"
@@ -20773,8 +20820,6 @@ end)()
 		id = 1013020,
 		name = "얼어붙은 칼날+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1013021] = {
 		id = 1013021,
 		name = "얼어붙은 칼날+"
@@ -21139,6 +21184,8 @@ end)()
 		id = 1012502,
 		name = "도전자의 포효+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090020] = {
 		id = 1090020,
 		name = "화력전개·카를스루에"
@@ -21175,8 +21222,6 @@ end)()
 		id = 1090091,
 		name = "달라진 기억·카보우르"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090092] = {
 		id = 1090092,
 		name = "달라진 기억·카보우르"

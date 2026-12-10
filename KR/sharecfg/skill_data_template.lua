@@ -394,6 +394,7 @@ pg.skill_data_template.all = {
 	61150,
 	61160,
 	61170,
+	61180,
 	7000,
 	9030,
 	9031,
@@ -1497,10 +1498,19 @@ pg.skill_data_template.all = {
 	152960,
 	152970,
 	152980,
+	152990,
+	153000,
 	153050,
 	153010,
 	153020,
 	153030,
+	153060,
+	153070,
+	153080,
+	153081,
+	153082,
+	153090,
+	153100,
 	18010,
 	18040,
 	18050,
@@ -2253,6 +2263,8 @@ pg.skill_data_template.all = {
 	30732,
 	30741,
 	30742,
+	30751,
+	30752,
 	101010,
 	101020,
 	101030,
@@ -14048,6 +14060,20 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61180] = {
+		desc_get = "",
+		name = "마도 비전",
+		type = 0,
+		max_level = 0,
+		desc = "전투 시작 후 30초 동안 선봉함대 선두 함선의 포격·뇌장이 3% 상승하고, 받는 피해량이 3% 경감된다.",
+		id = 61180,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "라인 연습",
@@ -14313,6 +14339,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[9071] = {
 		desc_get = "",
 		name = "대공 배치",
@@ -14419,8 +14447,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[9081] = {
 		desc_get = "",
 		name = "기함엄호",
@@ -21501,6 +21527,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[10910] = {
 		desc_get = "",
 		name = "신생 사쿠라 엠파이어 연합",
@@ -21607,8 +21635,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[10920] = {
 		desc_get = "주포 공격 시 30.0% (최대 60.0%) 확률로 발동되어, 8초 간 함대 내 순양전함 및 전함의 대미지를 5.0% (최대 20.0%) 상승시킨다.",
 		name = "T자 전법",
@@ -29915,6 +29941,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[11900] = {
 		desc_get = "",
 		name = "북극 항로의 수호자",
@@ -29976,8 +30004,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[11910] = {
 		desc_get = "",
 		name = "창공에 높이 솟는 매 ",
@@ -39296,6 +39322,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[12970] = {
 		desc_get = "",
 		name = "실전 지도",
@@ -39447,8 +39475,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[12980] = {
 		desc_get = "",
 		name = "하늘색 순양함",
@@ -48991,6 +49017,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[13970] = {
 		desc_get = "",
 		name = "완벽한 훈련",
@@ -49088,8 +49116,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[13980] = {
 		desc_get = "",
 		name = "하늘의 수호",
@@ -60304,6 +60330,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[14980] = {
 		desc_get = "",
 		name = "더 용맹하게",
@@ -60412,8 +60440,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[14985] = {
 		desc_get = "",
 		name = "더 용맹하게",
@@ -72108,6 +72134,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[15980] = {
 		desc_get = "",
 		name = "재치의 싸움",
@@ -72299,8 +72327,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[15990] = {
 		desc_get = "",
 		name = "단정한 출항",
@@ -83714,6 +83740,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[16990] = {
 		desc_get = "",
 		name = "축복받은 별의 인도",
@@ -83865,8 +83893,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[17000] = {
 		desc_get = "",
 		name = "축복받은 아이리스의 소망",
@@ -94872,6 +94898,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[150030] = {
 		desc_get = "",
 		name = "전투 프로토콜 \"거룩한 징벌\"",
@@ -94937,8 +94965,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[150040] = {
 		desc_get = "",
 		name = "감정 모듈 오작동 \"임계 폭발\"",
@@ -106169,6 +106195,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[151010] = {
 		desc_get = "",
 		name = "불량소녀 나가신다!",
@@ -106230,8 +106258,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[151020] = {
 		desc_get = "",
 		name = "씨에어 스트라이크",
@@ -117823,6 +117849,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[152120] = {
 		desc_get = "",
 		name = "선무경홍",
@@ -118010,8 +118038,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[152130] = {
 		desc_get = "",
 		name = "필주룡사",
@@ -128937,6 +128963,299 @@ end)()
 			}
 		}
 	}
+	pg.base.skill_data_template[152990] = {
+		desc_get = "",
+		name = "퇴폐의 그렘린",
+		type = 3,
+		max_level = 10,
+		desc = "전투 중 주포 장전 시간이 25% 증가하지만, 자신의 첫 번째 주포 공격 시 [전투 종료 시까지 주포 포좌 +1, 포격 $3 상승] 효과를 얻는다. \n전투 중 누적해서 내구 최대치의 5%에 해당하는 피해를 받으면 1회에 한해 발동하여, [전투 종료까지 주포 공격 시 특수 탄막 $1 전개(위력은 스킬 레벨에 따라 다름)] 효과를 얻는다. \n주포 장전 중 피해를 받을 때마다 다음 주포 공격 중에 [포격·명중 $2 상승] 효과를 얻는다(최대 5회까지).",
+		id = 152990,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"1.0%",
+				"3.0%"
+			},
+			{
+				"5.0%",
+				"15.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+0.2%"
+				},
+				{
+					"1.2%",
+					"+0.2%"
+				},
+				{
+					"1.4%",
+					"+0.2%"
+				},
+				{
+					"1.6%",
+					"+0.2%"
+				},
+				{
+					"1.8%",
+					"+0.2%"
+				},
+				{
+					"2.0%",
+					"+0.2%"
+				},
+				{
+					"2.2%",
+					"+0.2%"
+				},
+				{
+					"2.4%",
+					"+0.3%"
+				},
+				{
+					"2.7%",
+					"+0.3%"
+				},
+				{
+					"3.0%"
+				}
+			},
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153000] = {
+		desc_get = "",
+		name = "피학의 파라노야",
+		type = 2,
+		max_level = 10,
+		desc = "전투 중 항속이 10 감소하지만, 아군 선봉함대 선두 함선이 받는 피해량의 $1만큼을 대신 받는다. \n전투 중 피해를 받아 내구가 최대치의 60% 미만이 되면 1회에 한해 발동하여, [피해를 받을 시 10초 동안 [파라노야] 상태 돌입(이 효과는 20초에 1회만 발동 가능)] 효과를 얻는다. \n[파라노야] 상태에서는 부포 공격을 할 수 없지만, 대신 피해를 받는 대상이 아군 선봉함대 전체로 확대되며, 대신 받는 피해량은 $2만큼이 된다. [파라노야] 상태가 종료되면, 효과 지속 중 자신이 받은 피해량의 $3만큼 내구가 회복된다.",
+		id = 153000,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"10.0%"
+			},
+			{
+				"10.0%",
+				"15.0%"
+			},
+			{
+				"20.0%",
+				"50.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%",
+					"+0.5%"
+				},
+				{
+					"6.5%",
+					"+0.5%"
+				},
+				{
+					"7.0%",
+					"+0.5%"
+				},
+				{
+					"7.5%",
+					"+0.5%"
+				},
+				{
+					"8.0%",
+					"+0.5%"
+				},
+				{
+					"8.5%",
+					"+0.5%"
+				},
+				{
+					"9.0%",
+					"+1%"
+				},
+				{
+					"10.0%"
+				}
+			},
+			{
+				{
+					"10.0%",
+					"+0.4%"
+				},
+				{
+					"10.4%",
+					"+0.4%"
+				},
+				{
+					"10.8%",
+					"+0.7%"
+				},
+				{
+					"11.5%",
+					"+0.4%"
+				},
+				{
+					"11.9%",
+					"+0.4%"
+				},
+				{
+					"12.3%",
+					"+0.7%"
+				},
+				{
+					"13.0%",
+					"+0.6%"
+				},
+				{
+					"13.6%",
+					"+0.6%"
+				},
+				{
+					"14.2%",
+					"+0.8%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"20.0%",
+					"+3.3%"
+				},
+				{
+					"23.3%",
+					"+3.3%"
+				},
+				{
+					"26.6%",
+					"+3.3%"
+				},
+				{
+					"29.9%",
+					"+3.3%"
+				},
+				{
+					"33.2%",
+					"+3.3%"
+				},
+				{
+					"36.5%",
+					"+3.3%"
+				},
+				{
+					"39.8%",
+					"+3.3%"
+				},
+				{
+					"43.1%",
+					"+3.3%"
+				},
+				{
+					"46.4%",
+					"+3.6%"
+				},
+				{
+					"50.0%"
+				}
+			}
+		}
+	}
 	pg.base.skill_data_template[153050] = {
 		desc_get = "",
 		name = "메르쿠리의 이름으로",
@@ -129386,6 +129705,546 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
+	pg.base.skill_data_template[153060] = {
+		desc_get = "",
+		name = "폭발, 그것은 나의 예술",
+		type = 1,
+		max_level = 10,
+		desc = "전투 시작 시 포격·장전이 $1 상승한다. 전투 중 주포 공격 시 $2의 확률로 발동하여 특수 탄막 $3(을)를 전개한다(위력은 스킬 레벨에 따라 다름). 이 특수 탄막에 명중한 적은 8초 동안 명중이 10% 감소한다.",
+		id = 153060,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"40.0%",
+				"70.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"40.0%",
+					"+3.3%"
+				},
+				{
+					"43.3%",
+					"+3.3%"
+				},
+				{
+					"46.6%",
+					"+3.3%"
+				},
+				{
+					"49.9%",
+					"+3.3%"
+				},
+				{
+					"53.2%",
+					"+3.3%"
+				},
+				{
+					"56.5%",
+					"+3.3%"
+				},
+				{
+					"59.8%",
+					"+3.3%"
+				},
+				{
+					"63.1%",
+					"+3.3%"
+				},
+				{
+					"66.4%",
+					"+3.6%"
+				},
+				{
+					"70%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153070] = {
+		desc_get = "",
+		name = "수집, 그것은 나의 방식",
+		type = 3,
+		max_level = 10,
+		desc = "전투 시작 시 아군 주력함대에 자신만 편성되어 있다면, 자신이 가하는 피해량이 $1 증가하고, 첫 번째 주포 공격의 장전 시간이 $2 단축된다. 아군 주력함대에 자신 이외의 함선이 편성되어 있다면, 자신이 받는 피해량이 $1 경감된다.",
+		id = 153070,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"50.0%",
+				"80.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"50.0%",
+					"+3.3%"
+				},
+				{
+					"53.3%",
+					"+3.3%"
+				},
+				{
+					"56.6%",
+					"+3.3%"
+				},
+				{
+					"59.9%",
+					"+3.3%"
+				},
+				{
+					"63.2%",
+					"+3.3%"
+				},
+				{
+					"66.5%",
+					"+3.3%"
+				},
+				{
+					"69.8%",
+					"+3.3%"
+				},
+				{
+					"73.1%",
+					"+3.3%"
+				},
+				{
+					"76.4%",
+					"+3.6%"
+				},
+				{
+					"80.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153080] = {
+		desc_get = "",
+		name = "锡诺普跨射底座-1",
+		type = 0,
+		max_level = 0,
+		desc = "",
+		id = 153080,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153081] = {
+		desc_get = "",
+		name = "锡诺普跨射底座-2",
+		type = 0,
+		max_level = 0,
+		desc = "",
+		id = 153081,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153082] = {
+		desc_get = "",
+		name = "锡诺普跨射底座-3",
+		type = 0,
+		max_level = 0,
+		desc = "",
+		id = 153082,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153090] = {
+		desc_get = "",
+		name = "불릿 바스켓",
+		type = 1,
+		max_level = 10,
+		desc = "자신이 장비한 주포의 조준 범위와 사거리가 80이 되며, 중장갑 적에게 가하는 피해량이 $1 증가한다. 전투 중 자신의 주포 공격이 5회 누적될 때마다 특수탄 $2(을)를 1발 발사한다(위력은 스킬 레벨에 따라 다름). 이 특수탄을 2회 발사할 때마다 특수 탄막 $2(을)를 전개한다(위력은 스킬 레벨에 따라 다름). 이 스킬의 특수 탄막을 전개할 때마다 자신의 일반 점화 상태를 해제한다. 이 스킬의 특수 탄막이 명중한 적은 8초 동안 특수 점화 상태가 되며, 1초마다 160의 피해를 받는다.",
+		id = 153090,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"20.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.6%"
+				},
+				{
+					"6.6%",
+					"+1.6%"
+				},
+				{
+					"8.2%",
+					"+1.8%"
+				},
+				{
+					"10.0%",
+					"+1.6%"
+				},
+				{
+					"11.6%",
+					"+1.6%"
+				},
+				{
+					"13.2%",
+					"+1.8%"
+				},
+				{
+					"15.0%",
+					"+1.6%"
+				},
+				{
+					"16.6%",
+					"+1.6%"
+				},
+				{
+					"18.2%",
+					"+1.8%"
+				},
+				{
+					"20.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153100] = {
+		desc_get = "",
+		name = "혁명 상호부조 동맹",
+		type = 2,
+		max_level = 10,
+		desc = "아군 함대에 자신 이외의 노스 유니온 함선이 있을 경우, 아군 함대의 노스 유니온 함선이 받는 점화 피해량이 $1 경감된다. 전투 중 5초마다 또는 아군의 대공 공격 시 발동하며, 전투 종료 시까지 자신의 대공이 $2 상승한다(최대 3회). 해당 효과 3회 발동 시 1회 한정으로 전투 종료 시까지 자신이 받는 피해량이 $3 감소하고 아군 선봉함대의 내구가 각각 최대 내구의 5%만큼 회복된다.",
+		id = 153100,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"1.5%",
+				"6.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"1.5%",
+					"+0.5%"
+				},
+				{
+					"2.0%",
+					"+0.5%"
+				},
+				{
+					"2.5%",
+					"+0.5%"
+				},
+				{
+					"3.0%",
+					"+0.5%"
+				},
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			}
+		}
+	}
 	pg.base.skill_data_template[18010] = {
 		desc_get = "",
 		name = "MKV 철갑탄 +",
@@ -129614,8 +130473,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[18070] = {
 		desc_get = "",
 		name = "신화전승 +",
@@ -138656,6 +139513,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[19530] = {
 		desc_get = "",
 		name = "환희의 빛",
@@ -140004,8 +140863,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[19650] = {
 		desc_get = "",
 		name = "부활의 서사시",
@@ -145595,6 +146452,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[20321] = {
 		desc_get = "",
 		name = "전탄 발사I",
@@ -145735,8 +146594,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[21031] = {
 		desc_get = "",
 		name = "전탄 발사 - C급I",
@@ -146997,6 +147854,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[22282] = {
 		desc_get = "",
 		name = "전탄 발사Ⅱ",
@@ -147137,8 +147996,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[23032] = {
 		desc_get = "",
 		name = "전탄 발사 - 1936년형II",
@@ -148399,6 +149256,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[28212] = {
 		desc_get = "",
 		name = "전탄 발사II",
@@ -148539,8 +149398,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[28262] = {
 		desc_get = "",
 		name = "전탄 발사Ⅱ",
@@ -149805,6 +150662,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29412] = {
 		desc_get = "",
 		name = "전탄 발사-르 말랭II",
@@ -149945,8 +150804,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29462] = {
 		desc_get = "",
 		name = "특수 탄막 - 셰필드(μ장비)II",
@@ -151211,6 +152068,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29932] = {
 		desc_get = "",
 		name = "특수 탄막-{namecode:226}II",
@@ -151351,8 +152210,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29982] = {
 		desc_get = "",
 		name = "특수 탄막-스킬라II",
@@ -152613,6 +153470,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[30452] = {
 		desc_get = "",
 		name = "특수 탄막 - 꼬마 앵커리지Ⅱ",
@@ -152753,8 +153612,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[30502] = {
 		desc_get = "",
 		name = "특수 탄막-드미트리 돈스코이II",
@@ -153442,6 +154299,34 @@ end)()
 		max_level = 1,
 		desc = "주포 공격을 20회 실시할 때마다 특수 탄막 - 메르쿠리Ⅱ를 전개한다.",
 		id = 30742,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30751] = {
+		desc_get = "",
+		name = "특수 탄막 - 몰로토프Ⅰ",
+		type = 1,
+		max_level = 1,
+		desc = "주포 공격을 12회 실시할 때마다 특수 탄막 - 몰로토프Ⅰ을 전개한다.",
+		id = 30751,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30752] = {
+		desc_get = "",
+		name = "특수 탄막 - 몰로토프Ⅱ",
+		type = 1,
+		max_level = 1,
+		desc = "주포 공격을 8회 실시할 때마다 특수 탄막 - 몰로토프Ⅱ를 전개한다.",
+		id = 30752,
 		system_transform = {},
 		world_death_mark = {
 			1
@@ -156737,6 +157622,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[105070] = {
 		desc_get = "",
 		name = "해바라기의 약속 ",
@@ -157849,8 +158736,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[106040] = {
 		desc_get = "",
 		name = "필살☆대폭발",
@@ -165854,6 +166739,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[108150] = {
 		desc_get = "",
 		name = "하늘로 비상하자",
@@ -166948,8 +167835,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[108300] = {
 		desc_get = "",
 		name = "사운드라스 풀 버스트",
@@ -174326,6 +175211,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[111170] = {
 		desc_get = "",
 		name = "파렴치해!!  +",
@@ -175253,8 +176140,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[112020] = {
 		desc_get = "",
 		name = "세계 초월·리미터 해제+",
@@ -183424,6 +184309,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800010] = {
 		desc_get = "",
 		name = "잿빛 화염",
@@ -184183,8 +185070,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800085] = {
 		desc_get = "",
 		name = "섬멸의 횃불·아크 로열",
@@ -188003,6 +188888,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800590] = {
 		desc_get = "",
 		name = "진실의 발견",
@@ -188537,8 +189424,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800650] = {
 		desc_get = "",
 		name = "더 이상 울지 않아",
@@ -193256,6 +194141,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801125] = {
 		desc_get = "",
 		name = "일렁이는 불꽃 - 파먀티 메르쿠리야Ⅰ",
@@ -193826,8 +194713,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801192] = {
 		desc_get = "",
 		name = "빛을 쫓는 화염 - 뱀파이어Ⅱ",
@@ -198885,6 +199770,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801677] = {
 		desc_get = "",
 		name = "섬멸의 횃불 - 호넷Ⅱ",
@@ -199383,8 +200270,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801747] = {
 		desc_get = "",
 		name = "염추의 재·그렌빌Ⅱ",
@@ -204119,6 +205004,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[802232] = {
 		desc_get = "",
 		name = "염추의 재 - 엘베Ⅱ",
@@ -204788,8 +205675,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[802301] = {
 		desc_get = "",
 		name = "염추의 재 - 뉘른베르크Ⅰ",
@@ -209170,6 +210055,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1011670] = {
 		desc_get = "",
 		name = "서프라이즈 선물 +",
@@ -210450,8 +211337,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1010540] = {
 		desc_get = "",
 		name = "로열 네이비의 동맹+",
@@ -222846,6 +223731,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1010800] = {
 		desc_get = "",
 		name = "5항전+",
@@ -224507,8 +225394,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1090010] = {
 		desc_get = "",
 		name = "편대항모·글로리어스",

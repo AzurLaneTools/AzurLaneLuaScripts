@@ -2060,4 +2060,16 @@ end)()
 		actor_name = "미키타니 나나",
 		code = 530
 	}
+	pg.base.voice_actor_CN[531] = {
+		actor_name = "키쿠치 유리나",
+		code = 531
+	}
+	pg.base.voice_actor_CN[532] = {
+		actor_name = "아마네 유카리",
+		code = 532
+	}
+	pg.base.voice_actor_CN[533] = {
+		actor_name = "아츠치 아야카",
+		code = 533
+	}
 end)()

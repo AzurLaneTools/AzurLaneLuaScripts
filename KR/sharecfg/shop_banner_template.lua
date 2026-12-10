@@ -65,8 +65,8 @@ pg.base.shop_banner_template = {}
 			{
 				{
 					2026,
-					11,
-					5
+					12,
+					10
 				},
 				{
 					0,
@@ -77,8 +77,8 @@ pg.base.shop_banner_template = {}
 			{
 				{
 					2026,
-					11,
-					18
+					12,
+					23
 				},
 				{
 					23,
