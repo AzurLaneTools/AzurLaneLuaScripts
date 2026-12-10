@@ -99,7 +99,7 @@ slot0.Update = function(slot0, slot1, slot2, slot3, slot4)
 	slot0.shipSkinConfig = slot6[slot5]
 	slot0._icon.sprite = nil
 
-	LoadSpriteAsync("shipYardIcon/" .. slot6[slot5].prefab, function (slot0)
+	LoadSpriteAsync("shipYardIcon/" .. slot6[slot5].prefab, "", function (slot0)
 		if not IsNil(uv0._icon) then
 			uv0._icon.sprite = slot0
 		end
@@ -112,7 +112,7 @@ slot0.Update = function(slot0, slot1, slot2, slot3, slot4)
 		LoadSpriteAsync(Drop.New({
 			type = DROP_TYPE_RESOURCE,
 			id = slot1:getConfig("resource_type")
-		}):getIcon(), function (slot0)
+		}):getIcon(), "", function (slot0)
 			if IsNil(uv0._priceIcon) then
 				return
 			end
@@ -135,7 +135,7 @@ slot0.Update = function(slot0, slot1, slot2, slot3, slot4)
 			slot0.tagImg.enabled = uv3[slot16][1] and slot17 ~= ""
 
 			if slot0.tagImg.enabled then
-				slot0.tagImg.sprite = GetSpriteFromAtlas("ui/SkinShopUI_atlas", "tag_" .. slot17)
+				slot0.tagImg.sprite = LoadSprite("ui/SkinShopUI_atlas", "tag_" .. slot17)
 			end
 		end
 	end

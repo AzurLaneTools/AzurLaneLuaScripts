@@ -19,7 +19,7 @@ end
 slot0.OnShow = function(slot0, slot1)
 	slot2 = pg.island_technology_template[slot1]
 
-	LoadImageSpriteAsync("island/IslandTechnology/" .. slot2.tech_icon, slot0.iconTF, true)
+	LoadImageSpriteAsync("island/IslandTechnology/" .. slot2.tech_icon, "", slot0.iconTF, true)
 	setText(slot0.nameTF, slot2.tech_name)
 	setText(slot0.tipTF, slot2.complete_tips)
 	slot0:BlurPanel()

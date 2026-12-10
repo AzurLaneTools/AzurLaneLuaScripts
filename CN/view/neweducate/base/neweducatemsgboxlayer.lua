@@ -226,7 +226,7 @@ slot0.showShopBuyBox = function(slot0)
 
 	slot1 = pg.child2_shop[slot0.settings.shopId]
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot1.icon, slot0.goodsIcon)
+	LoadImageSpriteAsync("neweducateicon/" .. slot1.icon, "", slot0.goodsIcon)
 	setText(slot0.goodsName, slot1.name)
 
 	if slot1.goods_type == NewEducateGoods.TYPE.BENEFIT then

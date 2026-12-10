@@ -16,7 +16,7 @@ slot0.Flush = function(slot0, slot1)
 end
 
 slot0.FlushL2d = function(slot0)
-	if not getProxy(SettingsProxy):ShowL2dResetInMainScene() then
+	if not SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowL2dResetInMainScene) then
 		setActive(slot0._tf, false)
 
 		return

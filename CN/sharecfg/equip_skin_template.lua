@@ -1739,9 +1739,15 @@ pg.equip_skin_template.all = {
 	3089,
 	3090,
 	3091,
+	3092,
+	3093,
 	3096,
 	3097,
-	3098
+	3098,
+	3099,
+	3101,
+	3102,
+	3103
 }
 pg.base = pg.base or {}
 pg.base.equip_skin_template = {}
@@ -75872,6 +75878,91 @@ end)()
 			"wash"
 		}
 	}
+	pg.base.equip_skin_template[3092] = {
+		orbit_slg = "",
+		name = "欢庆喇叭子弹",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "99212",
+		orbit_rotate = "",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "zidan_caipianlaba",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3092,
+		hit_sfx = "",
+		desc = "叭叭~欢庆时光就要开始了~",
+		derivate_boom = "",
+		orbit_ui = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "zidan_caipianlaba_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			1,
+			2,
+			3
+		},
+		weapon_ids = {
+			101,
+			101
+		}
+	}
+	pg.base.equip_skin_template[3093] = {
+		orbit_slg = "",
+		name = "售罄啾牌鱼雷",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "99213",
+		orbit_rotate = "",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "yulei_jiujiudiaopai",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3093,
+		hit_sfx = "",
+		desc = "已经卖光啦，下次早点来啾~",
+		derivate_boom = "",
+		orbit_ui = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "yulei_jiujiudiaopai_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			5,
+			13
+		},
+		weapon_ids = {
+			107,
+			107
+		}
+	}
 	pg.base.equip_skin_template[3096] = {
 		orbit_slg = "",
 		name = "墨影喵喵",
@@ -75999,6 +76090,232 @@ end)()
 			24000,
 			24000,
 			24000
+		}
+	}
+	pg.base.equip_skin_template[3099] = {
+		orbit_slg = "",
+		name = "惊喜礼盘炮弹",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99219",
+		orbit_rotate = "",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		double_char_bone = "",
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "paodan_liwutuopanlan",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3099,
+		hit_sfx = "",
+		desc = "惊喜满满，一盘端不下~",
+		derivate_boom = "",
+		orbit_ui = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			4,
+			11
+		},
+		weapon_ids = {
+			24000,
+			24000,
+			24000
+		}
+	}
+	pg.base.equip_skin_template[3101] = {
+		orbit_slg = "",
+		name = "黑日法球",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99221",
+		orbit_rotate = false,
+		orbit_combat = "shebei_heirifaqiu",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3101,
+		hit_sfx = "",
+		desc = "或许蕴藏着「审判」的力量，又或许只是好看的装饰品？",
+		derivate_boom = "",
+		orbit_ui = "shebei_heirifaqiuui",
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				0.7,
+				-1.63,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				74.7,
+				38
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3102] = {
+		orbit_slg = "",
+		name = "心动购物车",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99222",
+		orbit_rotate = false,
+		orbit_combat = "shebei_gouwuchelan",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3102,
+		hit_sfx = "",
+		desc = "每一件都心动，每一件都带走~",
+		derivate_boom = "",
+		orbit_ui = "shebei_gouwuchelanui",
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				0.7,
+				-1.63,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				74.7,
+				38
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3103] = {
+		orbit_slg = "",
+		name = "浪漫星途",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99223",
+		orbit_rotate = false,
+		orbit_combat = "shebei_menghuanweimu",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3103,
+		hit_sfx = "",
+		desc = "和我一起踏上梦幻的浪漫星途吧，我的主角~！",
+		derivate_boom = "",
+		orbit_ui = "shebei_menghuanweimuui",
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 1,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				-0.11,
+				-1.83,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				-19.91,
+				52.3
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
 		}
 	}
 end)()

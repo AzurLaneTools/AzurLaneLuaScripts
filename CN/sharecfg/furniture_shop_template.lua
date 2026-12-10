@@ -3625,9 +3625,9 @@ pg.base.furniture_shop_template = {}
 		time = {
 			{
 				{
-					2025,
+					2026,
 					12,
-					11
+					10
 				},
 				{
 					0,
@@ -3637,14 +3637,14 @@ pg.base.furniture_shop_template = {}
 			},
 			{
 				{
-					2025,
+					2026,
 					12,
-					18
+					17
 				},
 				{
-					12,
-					0,
-					0
+					23,
+					59,
+					59
 				}
 			}
 		}
@@ -3662,8 +3662,8 @@ pg.base.furniture_shop_template = {}
 			{
 				{
 					2026,
-					5,
-					20
+					12,
+					10
 				},
 				{
 					0,
@@ -3674,8 +3674,8 @@ pg.base.furniture_shop_template = {}
 			{
 				{
 					2026,
-					5,
-					27
+					12,
+					17
 				},
 				{
 					23,
@@ -3697,9 +3697,9 @@ pg.base.furniture_shop_template = {}
 		time = {
 			{
 				{
-					2025,
-					5,
-					20
+					2026,
+					12,
+					10
 				},
 				{
 					0,
@@ -3709,9 +3709,9 @@ pg.base.furniture_shop_template = {}
 			},
 			{
 				{
-					2025,
-					5,
-					24
+					2026,
+					12,
+					17
 				},
 				{
 					23,

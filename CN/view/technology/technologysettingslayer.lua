@@ -109,8 +109,6 @@ slot0.willExit = function(slot0)
 	for slot4, slot5 in pairs(slot0.catchupPanels) do
 		slot5:willExit()
 	end
-
-	slot0.loader:Clear()
 end
 
 slot0.initData = function(slot0)
@@ -123,7 +121,6 @@ slot0.initData = function(slot0)
 	slot0.reSelectTag = false
 	slot0.actCatchup = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_BLUEPRINT_CATCHUP)
 	slot0.isShowActCatchup = slot0.actCatchup and not slot0.actCatchup:isEnd()
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.findUI = function(slot0)
@@ -362,9 +359,9 @@ end
 slot0.initActCatchupPage = function(slot0)
 	if slot0.isShowActCatchup then
 		slot1 = slot0.actCatchup
-		slot2 = slot0.loader
+		slot2 = slot0._loader
 
-		slot2:GetPrefab("ui/" .. slot1:getConfig("page_info").ui_name, "", function (slot0)
+		slot2:GetPrefab("ui/" .. slot1:getConfig("page_info").ui_name, "", true, function (slot0)
 			setParent(slot0, uv0.actCatchupPanel)
 			setLocalScale(slot0, {
 				x = 0.925,

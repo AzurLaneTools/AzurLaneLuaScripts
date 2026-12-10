@@ -435,12 +435,12 @@ slot0._updateGrid = function(slot0, slot1, slot2)
 		setActive(slot1:Find("plan"), not slot2:IsEmpty())
 
 		if slot2:IsPlan() or slot2:IsPlanOccupy() then
-			LoadImageSpriteAsync("educateprops/" .. slot2.data:getConfig("icon"), slot1:Find("plan/icon"), true)
+			LoadImageSpriteAsync("educateprops/" .. slot2.data:getConfig("icon"), "", slot1:Find("plan/icon"), true)
 			setScrollText(slot1:Find("plan/name_bg/Text"), slot2.data:getConfig("name"))
 		end
 
 		if slot2:IsEvent() or slot2:IsEventOccupy() then
-			LoadImageSpriteAsync("educateprops/" .. (slot2.data:getConfig("type_param")[1] or ""), slot1:Find("plan/icon"), true)
+			LoadImageSpriteAsync("educateprops/" .. (slot2.data:getConfig("type_param")[1] or ""), "", slot1:Find("plan/icon"), true)
 			setScrollText(slot1:Find("plan/name_bg/Text"), i18n("child_plan_event"))
 		end
 	end
@@ -502,7 +502,7 @@ slot0.initSelectPlans = function(slot0)
 end
 
 slot0.openSelectPanel = function(slot0, slot1, slot2)
-	LoadImageSpriteAtlasAsync("ui/educatescheduleui_atlas", slot1, slot0.selectPanelTF:Find("day/title"), true)
+	LoadImageSpriteAsync("ui/educatescheduleui_atlas", slot1, slot0.selectPanelTF:Find("day/title"), true)
 	setActive(slot0.selectPanelTF, true)
 	setActive(slot0.scheduleTF, false)
 

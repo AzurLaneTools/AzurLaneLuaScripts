@@ -160,10 +160,16 @@ slot0.UpdatePainting = function(slot0, slot1)
 	if slot0.groupId ~= slot1 then
 		slot0.groupId = slot1
 		slot2 = slot0._tf:Find("label"):GetComponent(typeof(Image))
-		slot2.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot0.groupId, "title" .. slot0:GetResSuffix())
+		slot2.sprite = LoadSprite("MetaWorldboss/" .. slot0.groupId, "title" .. slot0:GetResSuffix())
 
 		slot2:SetNativeSize()
-		setMetaPaintingPrefabAsync(slot0.painting, slot0.groupId, "lihuisha", function ()
+		slot0._loader:GetPaintingPrefab({
+			slot0.painting,
+			slot0.groupId,
+			"lihuisha",
+			nil,
+			"metapainting/"
+		}, true, function ()
 			uv0:OnPaintingLoad()
 		end)
 
@@ -327,11 +333,6 @@ slot0.RemoveGetAwardTimer = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	if slot0.groupId then
-		slot0:OnRetPaintingPrefab()
-		retMetaPaintingPrefab(slot0.painting, slot0.groupId)
-	end
-
 	slot0:RemoveGetAwardTimer()
 	slot0:RemoveListeners(slot0.proxy)
 	slot0:RemoveChallengeTimer()
@@ -345,9 +346,6 @@ slot0.OnDestroy = function(slot0)
 	if slot0:isShowing() then
 		slot0:Hide()
 	end
-end
-
-slot0.OnRetPaintingPrefab = function(slot0)
 end
 
 slot0.GetResSuffix = function(slot0)

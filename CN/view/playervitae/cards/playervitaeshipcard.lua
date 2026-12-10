@@ -188,15 +188,20 @@ slot0.UpdateShip = function(slot0, slot1)
 	end)
 	slot0.UIlist:align(slot1:getMaxStar())
 	setScrollText(slot0.nameTxt, slot1:GetColorName())
-	setPaintingPrefabAsync(slot0.paintingTr, slot1:getPainting(), "biandui", nil, {
-		skinID = slot1:getSkinId(),
-		rotateZ = slot0.paintingDefaultAngle.z
-	})
+	slot0:GetLoader():GetPaintingPrefab({
+		slot0.paintingTr,
+		slot1:getPainting(),
+		"biandui",
+		[6] = {
+			skinID = slot1:getSkinId(),
+			rotateZ = slot0.paintingDefaultAngle.z
+		}
+	}, true, nil)
 
 	slot4 = slot1:rarity2bgPrint()
 
 	GetImageSpriteFromAtlasAsync("bg/star_level_card_" .. slot4, "", slot0.bgImage)
-	setImageSprite(slot0.shipType, GetSpriteFromAtlas("shiptype", shipType2print(slot1:getShipType())))
+	setImageSprite(slot0.shipType, LoadSprite("shiptype", shipType2print(slot1:getShipType())))
 
 	slot6, slot7 = slot1:GetFrameAndEffect(true)
 
@@ -346,7 +351,7 @@ end
 
 slot0.OnDispose = function(slot0)
 	if slot0.displayShip then
-		retPaintingPrefab(slot0.paintingTr, slot1:getPainting())
+		slot0:GetLoader():RemoveInst(slot0.paintingTr)
 	end
 
 	ClearEventTrigger(slot0.eventTrigger)

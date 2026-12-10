@@ -48,7 +48,7 @@ slot0.Flush = function(slot0, slot1, slot2)
 	slot0.maxShapeId = slot0.shapeId + 3
 	slot0.nameTxt.text = slot1:GetName()
 
-	LoadSpriteAsync("island/IslandFurnitureIcon/" .. slot1:GetIcon(), function (slot0)
+	LoadSpriteAsync("island/IslandFurnitureIcon/" .. slot1:GetIcon(), "", function (slot0)
 		uv0.icon.sprite = slot0
 	end)
 	triggerToggle(slot0.mode, false)

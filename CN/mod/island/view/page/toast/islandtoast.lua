@@ -61,7 +61,7 @@ slot0.NextOne = function(slot0)
 	setActive(slot2, true)
 	setText(slot2:Find("Text"), slot1.content)
 
-	slot2:Find("icon"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/IslandUI_atlas", "notice_icon_" .. (slot1.type or uv0.TYPE_COMMON))
+	slot2:Find("icon"):GetComponent(typeof(Image)).sprite = LoadSprite("ui/IslandUI_atlas", "notice_icon_" .. (slot1.type or uv0.TYPE_COMMON))
 
 	slot0:AddTimer(slot2)
 end

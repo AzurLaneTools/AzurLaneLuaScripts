@@ -107,7 +107,7 @@ slot0.FlushPage = function(slot0)
 			slot10 = slot8:Find("desc")
 
 			setText(slot8:Find("name/Text"), slot0.groups[slot0.curIdx]:GetRoom(slot7):GetName())
-			setImageSprite(slot8:Find("icon"), GetSpriteFromAtlas("ui/linermainui_atlas", "area" .. slot7, true))
+			setImageSprite(slot8:Find("icon"), LoadSprite("ui/linermainui_atlas", "area" .. slot7, true))
 
 			if not table.contains(slot0.finishRoomIds, slot7) then
 				slot1 = true

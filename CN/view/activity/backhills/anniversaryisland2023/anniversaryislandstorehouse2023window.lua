@@ -1,11 +1,5 @@
 slot0 = class("AnniversaryIslandStoreHouse2023Window", import("view.base.BaseUI"))
 
-slot0.Ctor = function(slot0)
-	uv0.super.Ctor(slot0)
-
-	slot0.loader = AutoLoader.New()
-end
-
 slot0.getUIName = function(slot0)
 	return "AnniversaryIslandStoreHouse2023Window"
 end
@@ -24,7 +18,7 @@ slot0.preload = function(slot0, slot1)
 	table.ParallelIpairsAsync({
 		uv0
 	}, function (slot0, slot1, slot2)
-		uv0.loader:LoadBundle(slot1, slot2)
+		uv0._loader:StoreBundle(slot1, slot2)
 	end, slot1)
 end
 
@@ -81,8 +75,8 @@ slot0.UpdateView = function(slot0)
 end
 
 slot0.UpdateItem = function(slot0, slot1, slot2)
-	slot0.loader:GetSpriteQuiet(uv0, "icon_frame_" .. slot2:GetRarity(), slot1)
-	slot0.loader:GetSpriteQuiet(slot2:GetIconPath(), "", slot1:Find("Icon"))
+	slot0._loader:GetImageSprite(uv0, "icon_frame_" .. slot2:GetRarity(), slot1)
+	slot0._loader:GetImageSprite(slot2:GetIconPath(), "", slot1:Find("Icon"))
 
 	if not IsNil(slot1:Find("Text")) then
 		setText(slot1:Find("Text"), slot2.count)
@@ -90,7 +84,6 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
 end
 
 return slot0

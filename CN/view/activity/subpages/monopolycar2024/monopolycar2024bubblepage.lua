@@ -34,7 +34,7 @@ slot0.Show = function(slot0, slot1, slot2, slot3)
 	setActive(slot0._tf, true)
 	slot0.anim:Play("anim_monopolycar_bubble_show")
 
-	slot0.head.sprite = GetSpriteFromAtlas(slot0:GetUiAtlas(), slot2)
+	slot0.head.sprite = LoadSprite(slot0:GetUiAtlas(), slot2)
 
 	slot0.head:SetNativeSize()
 

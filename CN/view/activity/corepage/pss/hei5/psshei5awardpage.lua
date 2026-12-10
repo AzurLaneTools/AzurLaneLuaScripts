@@ -152,6 +152,15 @@ slot0.GetAllAward = function(slot0)
 			end)
 		end
 
+		if uv0:CheckSkinCoupon(slot0) then
+			table.insert(slot1, function (slot0)
+				pg.MsgboxMgr.GetInstance():ShowMsgBox({
+					content = i18n("shop_new_coupon_tip3"),
+					onYes = slot0
+				})
+			end)
+		end
+
 		seriesAsync(slot1, function ()
 			uv0:emit(PSSHei5Mediator.EVENT_GET_AWARD_ALL)
 		end)
@@ -177,6 +186,16 @@ slot0.GetAllAward = function(slot0)
 			slot1(slot2)
 		end
 	end
+end
+
+slot0.CheckSkinCoupon = function(slot0, slot1)
+	for slot5, slot6 in ipairs(slot1) do
+		if slot6:IsSkinCoupon(slot6) and (getProxy(ActivityProxy):getActivityById(slot6:getConfig("link_id")) and not slot7:isEnd() and slot7:GetCanUsageCnt() or 0) <= 0 then
+			return true
+		end
+	end
+
+	return false
 end
 
 slot0.CheckLimitMax = function(slot0, slot1)

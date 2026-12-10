@@ -19,7 +19,6 @@ end
 
 slot0.willExit = function(slot0)
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
-	slot0.resLoader:Clear()
 end
 
 slot0.onBackPressed = function(slot0)
@@ -35,7 +34,6 @@ slot0.initData = function(slot0)
 	slot0.typeAttrOrderListTable = nil
 	slot0.maxAdditionMap, slot0.typeOrderList, slot0.typeAttrOrderListTable = slot0.tecNationProxy:getTecBuff()
 	slot0.typeOrderList = ShipType.FilterOverQuZhuType(slot0.typeOrderList)
-	slot0.resLoader = AutoLoader.New()
 	slot0.curType = 0
 	slot0.typeToggleTable = {}
 	slot0.typeAttrTFTable = {}
@@ -142,9 +140,9 @@ slot0.updateTypeTF = function(slot0, slot1, slot2)
 	setText(slot2:Find("TypeNameUnSelect"), slot7)
 	setText(slot2:Find("TypeNameSelected"), slot7)
 
-	slot8 = slot0.resLoader
+	slot8 = slot0._loader
 
-	slot8:GetSprite("ShipType", "buffitem_tec_" .. slot6, slot2:Find("TypeImg"), false)
+	slot8:GetImageSprite("ShipType", "buffitem_tec_" .. slot6, slot2:Find("TypeImg"), false)
 	onToggle(slot0, slot2, function (slot0)
 		if slot0 and uv0.curType ~= uv1 then
 			if uv0:isChanged() then

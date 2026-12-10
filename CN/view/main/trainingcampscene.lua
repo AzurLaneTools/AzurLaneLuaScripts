@@ -226,7 +226,7 @@ slot0.updateNormalProgressPanel = function(slot0, slot1, slot2, slot3)
 	slot11:GetComponent(typeof(Slider)).value = slot4.progress / slot4:getConfig("target_num")
 	slot11 = slot0.normalProgressPanel
 	slot11 = slot11:Find("Icon")
-	slot11:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/trainingcampui_atlas", "panel_phase_award_" .. slot1)
+	slot11:GetComponent(typeof(Image)).sprite = LoadSprite("ui/trainingcampui_atlas", "panel_phase_award_" .. slot1)
 	slot12 = slot0.normalProgressPanel
 
 	setText(slot12:Find("TipText"), i18n("newplayer_notice_" .. 3 + slot1))

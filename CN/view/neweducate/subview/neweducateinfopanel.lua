@@ -52,8 +52,8 @@ slot0.OnLoaded = function(slot0)
 end
 
 slot0.OnInit = function(slot0)
-	LoadImageSpriteAsync("neweducateicon/" .. slot0.contextData.char:getConfig("child2_data_personality_icon")[1], slot0.personalityTF:Find("slider/handle/Image"), true)
-	LoadImageSpriteAsync("neweducateicon/" .. slot0.contextData.char:getConfig("personality_bar_icon"), slot0.personalityTF, true)
+	LoadImageSpriteAsync("neweducateicon/" .. slot0.contextData.char:getConfig("child2_data_personality_icon")[1], "", slot0.personalityTF:Find("slider/handle/Image"), true)
+	LoadImageSpriteAsync("neweducateicon/" .. slot0.contextData.char:getConfig("personality_bar_icon"), "", slot0.personalityTF, true)
 	onButton(slot0, slot0.showBtn, function ()
 		uv0:ShowPanel()
 	end, SFX_PANEL)
@@ -73,7 +73,7 @@ slot0.OnInit = function(slot0)
 		if slot0 == UIItemList.EventInit then
 			slot4 = pg.child2_attr[uv0.attrIds[slot1 + 1]]
 
-			LoadImageSpriteAsync("neweducateicon/" .. slot4.icon, slot2:Find("icon_bg/icon"))
+			LoadImageSpriteAsync("neweducateicon/" .. slot4.icon, "", slot2:Find("icon_bg/icon"))
 			setScrollText(slot2:Find("name_mask/name"), slot4.name)
 		elseif slot0 == UIItemList.EventUpdate then
 			uv0:OnUpdateAttrItem(slot1, slot2)
@@ -171,7 +171,7 @@ slot0.OnUpdateTalentItem = function(slot0, slot1, slot2)
 	setActive(slot2:Find("lock"), not slot3)
 
 	if slot3 then
-		LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon_little"), slot2:Find("unlock/icon"))
+		LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon_little"), "", slot2:Find("unlock/icon"))
 		setText(slot2:Find("unlock/name"), shortenString(slot3:getConfig("name"), 5))
 		setText(slot2:Find("unlock/info/content/name"), slot3:getConfig("name"))
 		setText(slot2:Find("unlock/info/content/desc"), slot3:getConfig("desc"))
@@ -196,7 +196,7 @@ slot0.OnUpdateStatusItem = function(slot0, slot1, slot2)
 	if slot2.name ~= tostring(slot0.status[slot1 + 1].id) then
 		slot2.name = slot3.id
 
-		LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon"), slot2:Find("icon"))
+		LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon"), "", slot2:Find("icon"))
 	end
 
 	setText(slot2:Find("time/Text"), slot3:getConfig("during_time") == -1 and i18n("child2_status_time2") or i18n("child2_status_time1", slot3:GetEndRound() - slot0.contextData.char:GetRoundData().round))
@@ -239,7 +239,7 @@ slot0.FlushTarot = function(slot0)
 	setActive(slot0.tarotIconTF, slot0.tarotId)
 
 	if slot0.tarotId then
-		LoadImageSpriteAsync("neweducateicon/" .. pg.child2_benefit_list[slot0.tarotId].item_icon_little, slot0.tarotIconTF)
+		LoadImageSpriteAsync("neweducateicon/" .. pg.child2_benefit_list[slot0.tarotId].item_icon_little, "", slot0.tarotIconTF)
 	end
 
 	setText(slot0.tarotNameTF, slot0.tarotId and pg.child2_benefit_list[slot0.tarotId].name or "EMPTY")

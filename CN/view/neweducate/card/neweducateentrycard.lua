@@ -18,8 +18,8 @@ slot0.Update = function(slot0, slot1)
 	slot0.descText.text = slot0.config.simple_desc
 	slot0.countText.text = ""
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot0.config.item_icon, slot0.iconTF, true)
-	LoadImageSpriteAtlasAsync("ui/neweducateentrycard_atlas", slot0.config.benefit_level > 1 and "bg_entry_2" or "bg_entry", slot0._tf:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot0.config.item_icon, "", slot0.iconTF, true)
+	LoadImageSpriteAsync("ui/neweducateentrycard_atlas", slot0.config.benefit_level > 1 and "bg_entry_2" or "bg_entry", slot0._tf:Find("icon"))
 end
 
 slot0.UpdateDescMode = function(slot0, slot1)
@@ -50,8 +50,8 @@ slot0.StaticShow = function(slot0, slot1)
 	setText(slot0:Find("name"), slot2.name)
 	setText(slot0:Find("desc/content/Text"), slot2.desc)
 	setText(slot0:Find("desc/content/effect"), "")
-	LoadImageSpriteAsync("neweducateicon/" .. slot2.item_icon, slot0:Find("icon/Image"), true)
-	LoadImageSpriteAtlasAsync("ui/neweducateentrycard_atlas", slot2.benefit_level > 1 and "bg_entry_2" or "bg_entry", slot0:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot2.item_icon, "", slot0:Find("icon/Image"), true)
+	LoadImageSpriteAsync("ui/neweducateentrycard_atlas", slot2.benefit_level > 1 and "bg_entry_2" or "bg_entry", slot0:Find("icon"))
 end
 
 return slot0

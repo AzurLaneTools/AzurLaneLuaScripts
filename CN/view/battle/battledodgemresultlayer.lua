@@ -81,8 +81,13 @@ slot0.showPainting = function(slot0)
 	SetActive(slot0._painting, true)
 
 	slot0.paintingName = "yanzhan"
+	slot4 = slot0._loader
 
-	setPaintingPrefabAsync(slot0._painting, slot0.paintingName, "jiesuan", function ()
+	slot4:GetPaintingPrefab({
+		slot0._painting,
+		slot0.paintingName,
+		"jiesuan"
+	}, true, function ()
 		if findTF(uv0._painting, "fitter").childCount > 0 then
 			ShipExpressionHelper.SetExpression(findTF(uv0._painting, "fitter"):GetChild(0), uv0.paintingName, "win_mvp")
 		end

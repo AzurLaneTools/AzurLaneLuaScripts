@@ -86,7 +86,7 @@ slot0.LoadInteractiveTool = function(slot0, slot1)
 		slot5 = pg.island_manage_restaurant[slot6].performance_param
 	end
 
-	slot0.objTfList[slot1] = Object.Instantiate(LoadAny(slot5, nil)).transform
+	slot0.objTfList[slot1] = LoadAny(slot5, nil).transform
 	GetOrAddComponent(slot0.objTfList[slot1], typeof(Animator)).runtimeAnimatorController = LoadAny(slot4.animator, nil, typeof(RuntimeAnimatorController))
 
 	setParent(slot0.objTfList[slot1], slot0._tf)

@@ -143,18 +143,18 @@ end
 
 slot0.LoadSculpture = function(slot0, slot1)
 	slot2 = slot0.activity
-	slot3 = ResourceMgr.Inst
 
-	slot3:getAssetAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_puzzle_whole", "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		slot1 = Object.Instantiate(slot0, uv0.container)
-		slot1.transform.localScale = uv0.activity:GetScale(uv0.id)
+	LoadAnyAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_puzzle_whole", "", nil, function (slot0)
+		setParent(slot0, uv0.frame)
 
-		uv0:InitSculpture(slot1.transform)
+		slot0.transform.localScale = uv0.activity:GetScale(uv0.id)
 
-		uv0.puzzle = slot1
+		uv0:InitSculpture(slot0.transform)
+
+		uv0.puzzle = slot0
 
 		uv1()
-	end), true, true)
+	end)
 end
 
 slot0.InitSculpture = function(slot0, slot1)
@@ -187,9 +187,8 @@ slot0.UpdateRole = function(slot0, slot1, slot2, slot3, slot4)
 
 	slot0:ClearChar()
 
-	slot5 = PoolMgr.GetInstance()
-
-	slot5:GetSpineChar("takegift_" .. slot1, true, function (slot0)
+	slot5 = slot0._loader
+	slot0.requestChar = slot5:GetSpineChar("takegift_" .. slot1, true, function (slot0)
 		slot0.transform:SetParent(uv0.roleImg.gameObject.transform.parent)
 
 		slot0.transform.localScale = Vector3(1, 1, 0)
@@ -213,23 +212,24 @@ slot0.UpdateRole = function(slot0, slot1, slot2, slot3, slot4)
 			uv4()
 		end
 	end)
-
 	slot0.charName = slot1
 end
 
 slot0.ClearChar = function(slot0)
-	if slot0.charName and slot0.charGo then
-		if slot0.spineAnimUI then
-			slot0.spineAnimUI:SetActionCallBack(nil)
+	if slot0.charName and slot0.charGo and slot0.spineAnimUI then
+		slot0.spineAnimUI:SetActionCallBack(nil)
 
-			slot0.spineAnimUI = nil
-		end
-
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.charName, slot0.charGo)
-
-		slot0.charName = nil
-		slot0.charGo = nil
+		slot0.spineAnimUI = nil
 	end
+
+	if slot0.requestChar then
+		slot0._loader:CancelRequest(slot0.requestChar)
+
+		slot0.requestChar = nil
+	end
+
+	slot0.charName = nil
+	slot0.charGo = nil
 end
 
 slot0.RegisterEvent = function(slot0)

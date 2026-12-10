@@ -31,7 +31,7 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 	slot4 = getProxy(IslandProxy):GetIsland():GetTechnologyAgency():GetTechnology(slot0.ids[slot1 + 1])
 
 	setText(slot2:Find("corner/Text"), slot4:getConfig("tech_level"))
-	LoadImageSpriteAsync("island/IslandTechnology/" .. slot4:getConfig("tech_icon"), slot2:Find("icon"), true)
+	LoadImageSpriteAsync("island/IslandTechnology/" .. slot4:getConfig("tech_icon"), "", slot2:Find("icon"), true)
 	setActive(slot2:Find("line"), slot1 + 1 ~= #slot0.ids)
 	setActive(slot2:Find("receive"), slot4:GetStatus() == IslandTechnology.STATUS.RECEIVE)
 	setActive(slot2:Find("studying"), slot5 == IslandTechnology.STATUS.STUDYING)

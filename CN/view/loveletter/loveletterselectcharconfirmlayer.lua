@@ -53,25 +53,17 @@ slot0.UpdatePainting = function(slot0)
 		return
 	end
 
-	if slot0.paint then
-		retPaintingPrefab(slot0.rtPainting, slot0.paint)
-
-		slot0.paint = nil
-	end
-
 	slot0.paint = slot1
 
-	setPaintingPrefabAsync(slot0.rtPainting, slot0.paint, "biandui")
+	slot0._loader:GetPaintingPrefab({
+		slot0.rtPainting,
+		slot0.paint,
+		"biandui"
+	}, true, nil)
 end
 
 slot0.willExit = function(slot0)
 	slot0:UnOverlayPanel(slot0._tf)
-
-	if slot0.paint then
-		retPaintingPrefab(slot0.rtPainting, slot0.paint)
-
-		slot0.paint = nil
-	end
 end
 
 return slot0

@@ -68,6 +68,7 @@ pg.item_data_frame.all = {
 	342,
 	343,
 	344,
+	345,
 	401,
 	402,
 	404,
@@ -94,6 +95,7 @@ pg.item_data_frame.all = {
 	613,
 	614,
 	615,
+	616,
 	1001,
 	1002,
 	1003,
@@ -691,7 +693,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 343,
 		time_limit_type = 0,
-		desc = "「哪怕只有一缕微光，我们也会向着希望生长」",
+		desc = "「哪怕只有一缕微光，我们也会向着希望生长」\n<color=#A7A7AA>「幽影迷城」活动获取</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[344] = {
@@ -700,7 +702,16 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 344,
 		time_limit_type = 0,
-		desc = "「收容并非终点，我们终将理解彼此。」",
+		desc = "「收容并非终点，我们终将理解彼此。」\n<color=#A7A7AA>「异常的日常进行中」活动获取</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[345] = {
+		name = "征服者之证",
+		gain_by = "致我的主角",
+		time_second = 0,
+		id = 345,
+		time_limit_type = 0,
+		desc = "通过后续活动获得",
 		scene = {}
 	}
 	pg.base.item_data_frame[401] = {
@@ -937,6 +948,15 @@ pg.base.item_data_frame = {}
 		desc = "全场目光向你看齐，你就是拍卖场无可争议的传说！\n<color=#A7A7AA>通过参与「特别竞拍时刻」获取</color>",
 		scene = {}
 	}
+	pg.base.item_data_frame[616] = {
+		name = "心动特卖",
+		gain_by = "",
+		time_second = 0,
+		id = 616,
+		time_limit_type = 0,
+		desc = "心动不必等，喜欢就带走吧~\n<color=#A7A7AA>通过参与「特别巡游 冬日赠礼」获取</color>",
+		scene = {}
+	}
 	pg.base.item_data_frame[1001] = {
 		name = "甜蜜邀约",
 		gain_by = "",
@@ -1009,6 +1029,8 @@ pg.base.item_data_frame = {}
 		desc = "电子炫光闪烁耀眼，是哪只兔兔在跟随光芒跃动呢？\n<color=#A7A7AA>通过提升「宿舍计划」中{namecode:199}的契合度等级获取</color>",
 		scene = {}
 	}
+end)()
+(function ()
 	pg.base.item_data_frame[1009] = {
 		name = "樱华树语",
 		gain_by = "",
@@ -1027,8 +1049,6 @@ pg.base.item_data_frame = {}
 		desc = "金色凤翼展翅，翎羽如光辉般闪烁，神秘而优雅。\n<color=#A7A7AA>通过提升「宿舍计划」中{namecode:97}的契合度等级获取</color>",
 		scene = {}
 	}
-end)()
-(function ()
 	pg.base.item_data_frame[1011] = {
 		name = "深渊之锁",
 		gain_by = "",

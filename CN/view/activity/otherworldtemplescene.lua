@@ -176,8 +176,8 @@ slot0.selectPage = function(slot0, slot1)
 
 	slot2 = slot0:getResIconPath()
 
-	LoadImageSpriteAsync(slot2, findTF(slot0._tf, "ad/pt/img/icon"), false)
-	LoadImageSpriteAsync(slot2, findTF(slot0._tf, "ad/btnPay/img/icon"), false)
+	LoadImageSpriteAsync(slot2, "", findTF(slot0._tf, "ad/pt/img/icon"), false)
+	LoadImageSpriteAsync(slot2, "", findTF(slot0._tf, "ad/btnPay/img/icon"), false)
 end
 
 slot0.updateUI = function(slot0)

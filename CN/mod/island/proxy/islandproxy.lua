@@ -32,6 +32,8 @@ slot0.register = function(slot0)
 			end
 		end
 	end)
+
+	slot0.isSwitchMaProcess = false
 end
 
 slot0.AddChatMsg = function(slot0, slot1, slot2)

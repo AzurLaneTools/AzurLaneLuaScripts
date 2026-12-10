@@ -79,7 +79,7 @@ slot0.refresh = function(slot0, slot1)
 	slot1 = slot1 or {}
 	slot0.cardTFList = {}
 
-	slot0.resLoader:Clear()
+	slot0.resLoader:ClearRequests()
 	setActive(slot0.progressText, true)
 
 	slot0.curMiddleDataIndex = math.clamp(slot0.curMiddleDataIndex, 1, #slot1)
@@ -175,7 +175,7 @@ slot0.updateCardImg = function(slot0, slot1, slot2)
 	slot4 = slot0:getPreviewPicPath(slot1)
 
 	setActive(slot3, true)
-	slot0.resLoader:LoadSprite(slot4, GetFileName(slot4), slot3, false)
+	slot0.resLoader:GetImageSprite(slot4, GetFileName(slot4), slot3, false)
 end
 
 slot0.updateCardUsedTag = function(slot0, slot1, slot2)

@@ -70,6 +70,10 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3)
 	slot0.isClear = true
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.update = function(slot0, slot1)
 	slot0.isClear = false
 
@@ -141,7 +145,7 @@ slot0.flush = function(slot0)
 		end
 
 		if slot1.energy <= Ship.ENERGY_MID then
-			if not GetSpriteFromAtlas("energy", slot1:getEnergyPrint()) then
+			if not LoadSprite("energy", slot1:getEnergyPrint()) then
 				warning("找不到疲劳")
 			end
 
@@ -164,7 +168,7 @@ slot0.flush = function(slot0)
 		if slot6 then
 			slot0.iconStatusTxt.text = slot6[3]
 
-			GetSpriteFromAtlasAsync(slot6[1], slot6[2], function (slot0)
+			LoadSpriteAsync(slot6[1], slot6[2], function (slot0)
 				setImageSprite(uv0.iconStatus, slot0, true)
 				setActive(uv0.iconStatus, true)
 
@@ -182,23 +186,18 @@ slot0.flush = function(slot0)
 		if not LOCK_PROPOSE then
 			if slot0.proposeModel then
 				slot0.sg.enabled = slot0:CheckHeartState()
-			elseif slot0:CheckHeartState() and not slot0.heartLoading then
-				slot0.heartLoading = true
-				slot7 = pg.PoolMgr.GetInstance()
+			elseif slot0:CheckHeartState() and not slot0:GetLoader():GetInstRequest(slot0.proposeTF) then
+				slot7 = slot0:GetLoader()
+				slot10 = slot0:GetLoader()
 
-				slot7:GetUI("heartShipCard", false, function (slot0)
-					if uv0.isClear or uv0.proposeModel then
-						pg.PoolMgr.GetInstance():ReturnUI("heartShipCard", slot0)
-					else
-						uv0.proposeModel = slot0
-						uv0.sg = GetComponent(uv0.proposeModel, "SkeletonGraphic")
+				slot7:RegisterInst(slot0.proposeTF, slot10:GetPrefab("ui/heartShipCard", "", false, function (slot0)
+					uv0.proposeModel = slot0
+					uv0.sg = GetComponent(uv0.proposeModel, "SkeletonGraphic")
 
-						uv0.proposeModel.transform:SetParent(uv0.proposeTF, false)
+					uv0.proposeModel.transform:SetParent(uv0.proposeTF, false)
 
-						uv0.sg.enabled = uv0:CheckHeartState()
-						uv0.heartLoading = false
-					end
-				end)
+					uv0.sg.enabled = uv0:CheckHeartState()
+				end))
 			end
 		end
 
@@ -255,12 +254,6 @@ slot0.updateNpcTfPosY = function(slot0)
 end
 
 slot0.UpdateUser = function(slot0, slot1)
-	if slot0.userIconFrame.childCount > 0 then
-		slot2 = slot0.userIconFrame:GetChild(0).gameObject
-
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot2.name, slot2.name, slot2)
-	end
-
 	slot2 = tobool(slot1) and slot1.user
 	slot3 = slot2 and slot2.id ~= slot0.palyerId
 
@@ -272,26 +265,22 @@ slot0.UpdateUser = function(slot0, slot1)
 			configId = slot2.icon
 		})
 
-		LoadSpriteAsync("qicon/" .. slot4:getPrefab(), function (slot0)
+		LoadSpriteAsync("qicon/" .. slot4:getPrefab(), "", function (slot0)
 			uv0.userIconTF.sprite = slot0
 		end)
 
-		slot5 = AttireFrame.attireFrameRes(slot2, false, AttireConst.TYPE_ICON_FRAME, slot2.propose)
-		slot6 = PoolMgr.GetInstance()
+		slot6 = slot0:GetLoader()
 
-		slot6:GetPrefab("IconFrame/" .. slot5, slot5, true, function (slot0)
-			if IsNil(uv0.tr) then
-				return
-			end
+		slot6:RemoveInst(slot0.userIconFrame)
 
-			if uv0.userIconFrame then
-				slot0.name = uv1
+		slot6 = slot0:GetLoader()
+		slot9 = slot0:GetLoader()
 
-				setParent(slot0, uv0.userIconFrame, false)
-			else
-				PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. uv1, uv1, slot0)
-			end
-		end)
+		slot6:RegisterInst(slot0.userIconFrame, slot9:GetPrefab("IconFrame/" .. AttireFrame.attireFrameRes(slot2, false, AttireConst.TYPE_ICON_FRAME, slot2.propose), "", true, function (slot0)
+			slot0.name = uv0
+
+			setParent(slot0, uv1.userIconFrame, false)
+		end))
 
 		slot0.userNameTF.text = slot2.name
 		slot0.user = slot2
@@ -488,6 +477,16 @@ slot0.clear = function(slot0)
 	end
 
 	slot0.isClear = true
+
+	if slot0.userIconFrame then
+		slot0:GetLoader():RemoveInst(slot0.userIconFrame)
+	end
+
+	if slot0.proposeTF then
+		slot0:GetLoader():RemoveInst(slot0.proposeTF)
+
+		slot0.proposeModel = nil
+	end
 end
 
 slot0.updateIntimacy = function(slot0, slot1)
@@ -523,7 +522,7 @@ slot0.updateIntimacyEnergy = function(slot0, slot1)
 	setActive(slot0.tr:Find("content/energy"), slot0.shipVO and slot1)
 
 	if slot1 and tobool(slot3) then
-		setImageSprite(slot2:Find("icon/img"), GetSpriteFromAtlas("energy", slot3:getEnergyPrint()), true)
+		setImageSprite(slot2:Find("icon/img"), LoadSprite("energy", slot3:getEnergyPrint()), true)
 		setText(slot2:Find("Text"), slot3:getEnergy())
 		setActive(slot2:Find("Text"), false)
 		setActive(slot2:Find("Text"), true)

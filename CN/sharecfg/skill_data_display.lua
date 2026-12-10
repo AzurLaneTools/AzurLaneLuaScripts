@@ -3742,6 +3742,8 @@ pg.skill_data_display.all = {
 	802432,
 	802435,
 	802437,
+	802443,
+	802444,
 	902201,
 	1010140,
 	1010143,
@@ -4020,6 +4022,10 @@ pg.skill_data_display.all = {
 	201905,
 	201952,
 	201954,
+	201971,
+	201972,
+	201973,
+	201974,
 	1011540,
 	1011541,
 	1090010,
@@ -19358,6 +19364,14 @@ end)()
 		id = 802437,
 		name = "逐光之焰·凯尔圣II"
 	}
+	pg.base.skill_data_display[802443] = {
+		id = 802443,
+		name = "高速咏唱"
+	}
+	pg.base.skill_data_display[802444] = {
+		id = 802444,
+		name = "高速咏唱"
+	}
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
 		name = "幻想之环"
@@ -19598,6 +19612,8 @@ end)()
 		id = 200175,
 		name = "核心支援-点燃Lv3"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200176] = {
 		id = 200176,
 		name = "核心支援-点燃Lv3"
@@ -19606,8 +19622,6 @@ end)()
 		id = 200180,
 		name = "核心支援-易伤Lv1"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200184] = {
 		id = 200184,
 		name = "核心支援-易伤Lv2"
@@ -20000,6 +20014,8 @@ end)()
 		id = 295002,
 		name = "开拓与冒险之加护"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[295003] = {
 		id = 295003,
 		name = "起始与终焉之加护"
@@ -20008,8 +20024,6 @@ end)()
 		id = 295004,
 		name = "黑暗与诡计之加护"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[295005] = {
 		id = 295005,
 		name = "秩序与规则之加护"
@@ -20402,6 +20416,8 @@ end)()
 		id = 201758,
 		name = "黑日凌空"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201759] = {
 		id = 201759,
 		name = "神光之网"
@@ -20410,8 +20426,6 @@ end)()
 		id = 201760,
 		name = "神光之网"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201761] = {
 		id = 201761,
 		name = "神光之网"
@@ -20475,6 +20489,22 @@ end)()
 	pg.base.skill_data_display[201954] = {
 		id = 201954,
 		name = "「Grin and fire！」"
+	}
+	pg.base.skill_data_display[201971] = {
+		id = 201971,
+		name = "火之奥秘"
+	}
+	pg.base.skill_data_display[201972] = {
+		id = 201972,
+		name = "冰之奥秘"
+	}
+	pg.base.skill_data_display[201973] = {
+		id = 201973,
+		name = "雷之奥秘"
+	}
+	pg.base.skill_data_display[201974] = {
+		id = 201974,
+		name = "终幕审判"
 	}
 	pg.base.skill_data_display[1011540] = {
 		id = 1011540,
@@ -20788,6 +20818,8 @@ end)()
 		id = 1012323,
 		name = "Gassing Breath +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1013551] = {
 		id = 1013551,
 		name = "微笑猎手 +"
@@ -20812,8 +20844,6 @@ end)()
 		id = 1011493,
 		name = "甜品制作·马卡龙"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1011496] = {
 		id = 1011496,
 		name = "正面火力 +"
@@ -21190,6 +21220,8 @@ end)()
 		id = 1012914,
 		name = "不死鸟之羽"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1012915] = {
 		id = 1012915,
 		name = "不死的鬼怪"
@@ -21214,8 +21246,6 @@ end)()
 		id = 1014170,
 		name = "Kirov Reporting! +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1014171] = {
 		id = 1014171,
 		name = "Kirov Reporting! +"
@@ -21592,6 +21622,8 @@ end)()
 		id = 1090406,
 		name = "战术记录:火舌飞舞"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090407] = {
 		id = 1090407,
 		name = "战术记录:直感之拳"
@@ -21616,8 +21648,6 @@ end)()
 		id = 1090421,
 		name = "火力全开·威严"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090422] = {
 		id = 1090422,
 		name = "火力全开·威严"

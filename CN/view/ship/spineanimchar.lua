@@ -5,6 +5,10 @@ slot0.state_loading = 2
 slot0.state_complete = 3
 slot0.state_dispose = 4
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	if slot1 then
 		slot0.config = pg.ship_skin_template[slot1]
@@ -38,22 +42,17 @@ end
 slot0.Load = function(slot0, slot1, slot2)
 	if slot0.state == uv0.state_init then
 		slot0.state = uv0.state_loading
-		slot3 = PoolMgr.GetInstance()
 
-		slot3:GetSpineChar(slot0.prefab, slot0.sync, function (slot0)
-			if slot0 then
-				if uv0:isDispose() then
-					PoolMgr.GetInstance():ReturnSpineChar(uv0.prefab, slot0)
-				else
-					uv0:start(slot0)
+		if slot0.requestChar then
+			slot0:GetLoader():CancelRequest(slot0.requestChar)
 
-					if uv1 then
-						uv1(uv0)
-					end
-				end
-			else
-				uv0.state = uv2.state_init
-			end
+			slot0.requestChar = nil
+		end
+
+		slot3 = slot0:GetLoader()
+		slot0.requestChar = slot3:GetSpineChar(slot0.prefab, slot1, function (slot0)
+			uv0:start(slot0)
+			existCall(uv1, uv0)
 		end)
 	end
 end
@@ -208,7 +207,16 @@ end
 slot0.Dispose = function(slot0)
 	if slot0.state == uv0.state_complete then
 		slot0:SetActionCallBack(nil)
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab, slot0._model)
+	end
+
+	if slot0._model then
+		slot0:SetLocalScale(Vector3.one)
+	end
+
+	if slot0.requestChar then
+		slot0:GetLoader():CancelRequest(slot0.requestChar)
+
+		slot0.requestChar = nil
 	end
 
 	slot0._animUI = nil
@@ -223,6 +231,7 @@ slot0.start = function(slot0, slot1)
 	slot0._model = slot1
 	slot0._animUI = slot1:GetComponent(typeof(SpineAnimUI))
 	slot0._skeletonGraphic = slot1:GetComponent("SkeletonGraphic")
+	slot0._skeletonAnimation = slot1:GetComponent("SkeletonAnimation")
 
 	if slot0.loadedParent then
 		slot0:setParent(slot1, slot0.parent)

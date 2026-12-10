@@ -545,7 +545,11 @@ slot0.updatePaintingUI = function(slot0)
 	slot0.wordList, slot0.faceList = slot1:GetMainDialogueInfo()
 
 	setImageSprite(slot0.bgTF, LoadSprite("bg/" .. slot0.bgName), false)
-	setPaintingPrefab(slot0.paintTF, slot0.paintingName, "yangcheng")
+	slot0._loader:GetPaintingPrefab({
+		slot0.paintTF,
+		slot0.paintingName,
+		"yangcheng"
+	}, false, nil)
 end
 
 slot0.ShowDialogue = function(slot0)
@@ -561,7 +565,7 @@ slot0.ShowDialogue = function(slot0)
 
 	setText(slot0.dialogueContent, string.gsub(slot2, "$1", slot0.callName))
 
-	slot3 = GetSpriteFromAtlas("paintingface/" .. slot0.paintingName, slot0.faceList[slot1])
+	slot3 = LoadSprite("paintingface/" .. slot0.paintingName, slot0.faceList[slot1])
 
 	if slot0.paintTF:Find("fitter"):GetChild(0):Find("face") and slot3 then
 		setImageSprite(slot4, slot3)

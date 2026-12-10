@@ -124,7 +124,7 @@ end
 slot0.updateBuffItem = function(slot0, slot1, slot2)
 	slot3 = slot0.buffList[slot1 + 1]
 
-	LoadImageSpriteAsync("educateprops/" .. slot3:getConfig("icon"), slot2:Find("icon"))
+	LoadImageSpriteAsync("educateprops/" .. slot3:getConfig("icon"), "", slot2:Find("icon"))
 	setText(slot2:Find("time/Text"), slot3:GetReaminWeek() .. i18n("word_week"))
 	onButton(slot0, slot2, function ()
 		uv0:showBuffBox(uv1.id)

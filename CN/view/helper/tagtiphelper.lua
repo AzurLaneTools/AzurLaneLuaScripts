@@ -114,7 +114,7 @@ end
 slot0.FreeBuildTicketTip = function(slot0, slot1)
 	if getProxy(ActivityProxy):IsShowFreeBuildMark(false) then
 		setActive(slot0, true)
-		LoadImageSpriteAtlasAsync(Drop.New({
+		LoadImageSpriteAsync(Drop.New({
 			type = DROP_TYPE_VITEM,
 			id = slot3:getConfig("config_client")[1]
 		}):getIcon(), "", slot0:Find("Image"))

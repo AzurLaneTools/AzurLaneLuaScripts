@@ -13,14 +13,13 @@ slot8 = 5
 slot9 = 6
 slot10 = 7
 slot11 = 8
-slot12 = 9
-slot13 = -1
-slot14 = -2
-slot15 = -3
-slot16 = -4
-slot17 = 9999
-slot18 = 9997
-slot19 = 9998
+slot12 = -1
+slot13 = -2
+slot14 = -3
+slot15 = -4
+slot16 = 9999
+slot17 = 9997
+slot18 = 9998
 slot0.EVT_SHOW_OR_HIDE_PURCHASE_VIEW = "NewSkinShopMainView:EVT_SHOW_OR_HIDE_PURCHASE_VIEW"
 slot0.EVT_ON_PURCHASE = "NewSkinShopMainView:EVT_ON_PURCHASE"
 
@@ -28,7 +27,15 @@ slot0.Ctor = function(slot0)
 	uv0.super.Ctor(slot0)
 end
 
-slot20 = function(slot0)
+slot0.OnOpenSkinCouponMultiMsgBox = function(slot0, slot1)
+	slot0.skinCouponMultiMsgBox = slot0.skinCouponMultiMsgBox or SkinCouponMultiMsgBox.New(pg.UIMgr.GetInstance().OverlayMain, slot0)
+	slot1 = slot1 or {}
+	slot1.commodityID = slot0.selectedId
+
+	slot0.skinCouponMultiMsgBox:ExecuteAction("Show", slot1)
+end
+
+slot19 = function(slot0)
 	if not uv0.obtainBtnSpriteNames then
 		uv0.obtainBtnSpriteNames = {
 			[uv1] = "yigoumai_button",
@@ -38,8 +45,7 @@ slot20 = function(slot0)
 			[uv5] = "furniture_shop",
 			[uv6] = "tiyan_btn",
 			[uv7] = "item_buy",
-			[uv8] = "buy_with_gift",
-			[uv9] = "goumai_button"
+			[uv8] = "buy_with_gift"
 		}
 	end
 
@@ -54,131 +60,10 @@ slot0.getGroupName = function(slot0)
 	return "NewShopMainScene"
 end
 
-slot21 = function(slot0, slot1)
-	slot2 = {}
-
-	if slot0 == ShopConst.NEW_SKIN_SHOP_ID then
-		slot2 = getProxy(ShipSkinProxy):GetInTimeSkins()
-	elseif slot0 == ShopConst.PERMANANT_SKIN_SHOP_ID then
-		slot2 = getProxy(ShipSkinProxy):GetPermanentSkins()
-	else
-		slot3 = pg.shop_skin_subsheet[slot0]
-
-		for slot7, slot8 in ipairs(getProxy(ShipSkinProxy):GetAllSkins()) do
-			if slot3 and table.keyof(slot3.param, slot8.id) then
-				table.insert(slot2, slot8)
-			end
-		end
-	end
-
-	if LOCK_SKIN_US then
-		slot4 = pg.gameset.levellimit_skintype.description
-
-		if getProxy(PlayerProxy):getData().level <= pg.gameset.levellimit_skintype.key_value then
-			slot2 = _.filter(slot2, function (slot0)
-				return table.contains(uv0, pg.ship_skin_template[slot0:getSkinId()].shop_type_id)
-			end)
-		end
-	end
-
-	if slot1 == uv0.MODE_OVERVIEW then
-		for slot6 = #slot2, 1, -1 do
-			if slot2[slot6]:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
-				table.remove(slot2, slot6)
-			end
-		end
-	end
-
-	return slot2
-end
-
-slot22 = function(slot0)
-	slot1 = {}
-
-	for slot5, slot6 in ipairs(slot0) do
-		if pg.ship_skin_template[slot6:getSkinId()] then
-			table.insertto(slot1, ResPathSupport.GetPaintingShipYardIconListByPaintingName(slot7.prefab))
-			table.insertto(slot1, ResPathSupport.GetPaintingShipYardIconListByPaintingName(slot7.painting))
-		end
-
-		if slot6.type == Goods.TYPE_SKIN and Item.getConfigData(id2ItemId(slot6:getConfig("resource_type"))) and slot9.icon then
-			table.insert(slot1, slot9.icon)
-		end
-	end
-
-	return slot1
-end
-
-slot23 = function(slot0)
-	slot1 = {
-		slot0
-	}
-
-	if not ShipSkin.IsChangeSkin(slot0) then
-		return slot1
-	end
-
-	slot2 = {
-		[slot0] = true
-	}
-	slot3 = slot0
-
-	for slot7 = 1, 10 do
-		if not ShipSkin.GetChangeSkinData(slot3) or not slot8.next or slot2[slot9] or not pg.ship_skin_template[slot9] then
-			break
-		end
-
-		slot2[slot9] = true
-
-		table.insert(slot1, slot9)
-
-		slot3 = slot9
-	end
-
-	return slot1
-end
-
-slot24 = function(slot0)
-	slot1 = {}
-
-	for slot5, slot6 in ipairs(uv0(slot0)) do
-		if pg.ship_skin_template[slot6] then
-			if slot7.skin_type ~= ShipSkin.SKIN_TYPE_TB then
-				table.insertto(slot1, ResPathSupport.GetSpineCharListByPrefabName(slot7.prefab))
-				table.insertto(slot1, ResPathSupport.GetSpineQIconListByPrefabName(slot7.painting))
-			end
-
-			table.insertto(slot1, ResPathSupport.GetPaintingListByPaintingName(slot7.painting))
-
-			if slot7.painting and #slot7.painting > 0 then
-				for slot11, slot12 in ipairs({
-					"_shop",
-					"_n_shop"
-				}) do
-					table.insert(slot1, string.lower(string.format(ResPathSupport.ConstPath.Painting.Base, slot7.painting, slot12)))
-				end
-			end
-
-			table.insertto(slot1, ResPathSupport.GetShipSkinPaintingFaceList(slot6))
-			table.insertto(slot1, ResPathSupport.GetShipSkinBgList(slot6))
-
-			if slot7.ship_group and slot7.skin_type ~= ShipSkin.SKIN_TYPE_TB and ShipGroup.getDefaultShipConfig(slot7.ship_group) and pg.ship_data_statistics[slot8.id] then
-				table.insertto(slot1, ResPathSupport.GetShipRarityBgList(slot8.id))
-			end
-
-			if PaintingGroupConst.IsPaintingNeedCheck() and slot7.painting and #slot7.painting > 0 then
-				PaintingGroupConst.AddPaintingNameWithFilteMap(slot1, slot7.painting)
-			end
-		end
-	end
-
-	return ResPathSupport.UniqueLuaArr(slot1)
-end
-
 slot0.getResource = function(slot0)
-	slot2 = slot0.contextData
+	slot3 = pg.ship_skin_template
 
-	slot3 = function(slot0)
+	slot4 = function(slot0)
 		slot1 = Goods.Create({
 			shop_id = slot0
 		}, Goods.TYPE_CHARGE)
@@ -188,11 +73,33 @@ slot0.getResource = function(slot0)
 		return slot1
 	end
 
-	return ResPathSupport.UniqueLuaArr(ResPathSupport.MergeLuaArr(uv1.super.getResource(slot0), {
+	return ResPathSupport.UniqueLuaArr(ResPathSupport.MergeLuaArr(uv0.super.getResource(slot0, slot0.contextData), {
 		"ui/LatestSkinShopUI",
 		"ui/SkinShopUI_atlas",
 		"skinicon"
-	}, uv2((function ()
+	}, (function (slot0)
+		slot1 = {}
+
+		for slot5, slot6 in ipairs(slot0) do
+			slot7 = slot6:getSkinId()
+			slot8 = uv0[slot7]
+
+			table.insertto(slot1, ResPathSupport.GetPaintingShipYardIconListByPaintingName(slot8.prefab))
+			table.insertto(slot1, ResPathSupport.GetSpineQIconListByPrefabName(slot8.painting))
+			table.insertto(slot1, ResPathSupport.GetSpineCharListByPrefabName(slot8.prefab))
+			table.insertto(slot1, ResPathSupport.GetShopPaintingListByPaintingName(slot8.painting))
+			PaintingGroupConst.AddPaintingNameBySkinID(slot1, slot7)
+			table.insertto(slot1, ResPathSupport.GetShipSkinLive2DList(slot7))
+			table.insertto(slot1, ResPathSupport.GetShipSkinSpinePaintingList(slot7))
+			table.insertto(slot1, ResPathSupport.GetShipSkinBgList(slot7))
+
+			if slot6.type == Goods.TYPE_SKIN then
+				table.insert(slot1, Item.getConfigData(id2ItemId(slot6:getConfig("resource_type"))).icon)
+			end
+		end
+
+		return slot1
+	end)((function ()
 		if uv0.skinCommodities then
 			return uv0.skinCommodities
 		end
@@ -201,7 +108,34 @@ slot0.getResource = function(slot0)
 			return getProxy(ShipSkinProxy):GetProbabilitySkins((uv0.giftPackCommodity or uv1(uv0.commodityId)):GetSkinProbability())
 		end
 
-		return uv2(uv0.type or ShopConst.PERMANANT_SKIN_SHOP_ID, uv0.mode or uv3.MODE_OVERVIEW)
+		slot1 = uv0.mode or uv2.MODE_OVERVIEW
+		slot2 = {}
+
+		if (uv0.type or uv2.TYPE_PERMANANT_SKIN) == uv2.TYPE_NEW_SKIN then
+			slot2 = getProxy(ShipSkinProxy):GetInTimeSkins()
+		elseif slot0 == uv2.TYPE_PERMANANT_SKIN then
+			slot2 = getProxy(ShipSkinProxy):GetPermanentSkins()
+		end
+
+		if LOCK_SKIN_US then
+			slot4 = pg.gameset.levellimit_skintype.description
+
+			if getProxy(PlayerProxy):getData().level <= pg.gameset.levellimit_skintype.key_value then
+				slot2 = _.filter(slot2, function (slot0)
+					return table.contains(uv1, uv0[slot0:getSkinId()].shop_type_id)
+				end)
+			end
+		end
+
+		if slot1 == uv2.MODE_OVERVIEW then
+			for slot6 = #slot2, 1, -1 do
+				if slot2[slot6]:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
+					table.remove(slot2, slot6)
+				end
+			end
+		end
+
+		return slot2
 	end)())))
 end
 
@@ -328,14 +262,6 @@ slot0.init = function(slot0)
 	setText(slot0.filterUI:Find("panelMask/panel/filterScroll/Viewport/Content/tag/options/6/Text"), i18n("skin_shop_tag_6"))
 	setText(slot0.filterUI:Find("panelMask/panel/bottom/ok/Text"), i18n("shop_new_confirm"))
 
-	slot0.uiLowerPriceTf = slot0.price:Find("normal/consume/lowerGo")
-
-	setText(slot0.uiLowerPriceTf:Find("Text"), i18n("shop_new_lower_price"))
-
-	slot0._paintingManager = PaintingFadeManager.New()
-
-	slot0._paintingManager:SetRawPaintingContainer(slot0.paintingTF)
-
 	slot0.uiOwnOptions = slot0.filterContent:Find("own/options")
 	slot0.uiTypeOptions = slot0.filterContent:Find("type/options")
 	slot0.uiShipHaveOptions = slot0.filterContent:Find("shipHave/options")
@@ -344,7 +270,9 @@ slot0.init = function(slot0)
 	slot0.uiShipTypeOptions = slot0.filterContent:Find("shipType/options")
 	slot0.uiThemeTypeOptions = slot0.filterContent:Find("themeType/options")
 	slot0.uiTagTypeOptions = slot0.filterContent:Find("tag/options")
+	slot0._paintingManager = PaintingFadeManager.New()
 
+	slot0._paintingManager:SetRawPaintingContainer(slot0.paintingTF)
 	slot0:Overlay()
 end
 
@@ -485,7 +413,37 @@ slot0.InitData = function(slot0)
 end
 
 slot0.GetAllCommodities = function(slot0)
-	slot0.commodities = uv0(slot0.type, slot0.mode)
+	if slot0.type == ShopConst.NEW_SKIN_SHOP_ID then
+		slot0.commodities = getProxy(ShipSkinProxy):GetInTimeSkins()
+	elseif slot0.type == ShopConst.PERMANANT_SKIN_SHOP_ID then
+		slot0.commodities = getProxy(ShipSkinProxy):GetPermanentSkins()
+	else
+		slot0.commodities = {}
+
+		for slot5, slot6 in ipairs(getProxy(ShipSkinProxy):GetAllSkins()) do
+			if table.keyof(pg.shop_skin_subsheet[slot0.type].param, slot6.id) then
+				table.insert(slot0.commodities, slot6)
+			end
+		end
+	end
+
+	if LOCK_SKIN_US then
+		slot2 = pg.gameset.levellimit_skintype.description
+
+		if getProxy(PlayerProxy):getData().level <= pg.gameset.levellimit_skintype.key_value then
+			slot0.commodities = _.filter(slot0.commodities, function (slot0)
+				return table.contains(uv0, pg.ship_skin_template[slot0:getSkinId()].shop_type_id)
+			end)
+		end
+	end
+
+	if slot0.mode == uv0.MODE_OVERVIEW then
+		for slot4 = #slot0.commodities, 1, -1 do
+			if slot0.commodities[slot4]:getConfig("genre") == ShopArgs.SkinShopTimeLimit then
+				table.remove(slot0.commodities, slot4)
+			end
+		end
+	end
 end
 
 slot0.GetGiftPackCommodities = function(slot0)
@@ -582,7 +540,7 @@ slot0.IsSearchType = function(slot0, slot1, slot2)
 	}):IsMatchKey(slot1)
 end
 
-slot25 = function(slot0, slot1, slot2)
+slot20 = function(slot0, slot1, slot2)
 	if slot2[slot0.id] == slot2[slot1.id] then
 		return slot0.id < slot1.id
 	else
@@ -893,7 +851,6 @@ slot0.OnInitItem = function(slot0, slot1)
 
 		uv0:UpdateSelected(true)
 		uv1:UpdateMainView(uv0.commodity)
-		uv1:GCHandle()
 	end, SFX_PANEL)
 
 	slot0.cards[slot1] = slot2
@@ -926,19 +883,6 @@ slot0.OnUpdateItem = function(slot0, slot1, slot2)
 end
 
 slot0.UpdateMainView = function(slot0, slot1)
-	slot0.mainViewToken = (slot0.mainViewToken or 0) + 1
-	slot2 = slot0.mainViewToken
-
-	SplitPackConst.DownloadByLuaArr(uv0(slot1:getSkinId()), function ()
-		if uv0.exited or uv1 ~= uv0.mainViewToken then
-			return
-		end
-
-		uv0:RefreshMainView(uv2)
-	end)
-end
-
-slot0.RefreshMainView = function(slot0, slot1)
 	slot0.skinId = slot1:getSkinId()
 	slot2 = ShipSkin.IsChangeSkin(slot0.skinId)
 
@@ -996,16 +940,6 @@ slot0.FlushChangeSkin = function(slot0, slot1)
 		setActive(slot0.changeSkin, false)
 	else
 		setActive(slot0.changeSkin, true)
-	end
-end
-
-slot0.GCHandle = function(slot0)
-	uv0.GCCNT = (uv0.GCCNT or 0) + 1
-
-	if uv0.GCCNT == 3 then
-		gcAll()
-
-		uv0.GCCNT = 0
 	end
 end
 
@@ -1208,8 +1142,8 @@ slot0.FlushPaintingToggle = function(slot0, slot1)
 			slot5 = 9
 		end
 
-		LoadImageSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot5) .. "_off", slot0.dynamicToggle)
-		LoadImageSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot5), slot0.dynamicToggle:Find("select"))
+		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot5) .. "_off", slot0.dynamicToggle)
+		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot5), slot0.dynamicToggle:Find("select"))
 	end
 
 	if slot4 and slot0.isToggleDynamic then
@@ -1303,7 +1237,7 @@ slot0.FlushTag = function(slot0)
 		if slot0 == UIItemList.EventUpdate then
 			slot3 = uv0[slot1 + 1]
 
-			LoadSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(uv0[slot1 + 1]), function (slot0)
+			LoadSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(uv0[slot1 + 1]), function (slot0)
 				if uv0.exited then
 					return
 				end
@@ -1328,59 +1262,40 @@ slot0.FlushPainting = function(slot0, slot1)
 		return
 	end
 
-	slot5 = slot0.paintingState
+	slot0:ClearPainting()
+
+	if slot2 == uv2 then
+		slot0:LoadMeshPainting(slot1, slot0.isToggleShowBg)
+	elseif slot2 == uv0 then
+		slot0:LoadL2dPainting(slot1)
+	elseif slot2 == uv1 then
+		slot0:LoadSpinePainting(slot1)
+	end
+
 	slot0.paintingState = {
 		state = slot2,
 		id = slot1.id,
 		showBg = slot0.isToggleShowBg,
-		purchaseFlag = slot1.buyCount,
-		commodity = slot1
+		purchaseFlag = slot1.buyCount
 	}
 
-	if not slot0._isClearingPainting then
-		slot0._isClearingPainting = true
-
-		slot0:ClearPainting(true, slot5, function ()
-			if uv0._isDispose then
-				return
-			end
-
-			uv0._isClearingPainting = false
-
-			uv0:loadPainting(uv0.paintingState.commodity)
-			uv0:AdjustPainting(false)
-		end)
-	end
+	slot0:AdjustPainting(false)
 end
 
-slot0.loadPainting = function(slot0, slot1)
-	if slot0.paintingState.state == uv0 then
-		slot0:LoadMeshPainting(slot1, slot0.isToggleShowBg)
-	elseif slot2 == uv1 then
-		slot0:LoadL2dPainting(slot1)
-	elseif slot2 == uv2 then
-		slot0:LoadSpinePainting(slot1)
-	end
-end
-
-slot0.ClearPainting = function(slot0, slot1, slot2, slot3)
-	if not slot2 then
-		if slot3 then
-			slot3()
-
-			slot3 = nil
-		end
-
+slot0.ClearPainting = function(slot0, slot1)
+	if not slot0.paintingState then
 		return
 	end
 
 	if slot2.state == uv0 then
-		slot0:ClearMeshPainting(slot1, slot3)
+		slot0:ClearMeshPainting(slot1)
 	elseif slot2.state == uv1 then
-		slot0:ClearL2dPainting(slot1, slot3)
+		slot0:ClearL2dPainting(slot1)
 	elseif slot2.state == uv2 then
-		slot0:ClearSpinePainting(slot1, slot3)
+		slot0:ClearSpinePainting(slot1)
 	end
+
+	slot0.paintingState = nil
 end
 
 slot0.LoadMeshPainting = function(slot0, slot1, slot2)
@@ -1388,7 +1303,9 @@ slot0.LoadMeshPainting = function(slot0, slot1, slot2)
 	slot4.FrameName = "chuanwu"
 	slot4.Tween = 1
 
-	slot0._paintingManager:SetMeshPaintingFillter("chuanwu")
+	if slot0._paintingManager then
+		slot0._paintingManager:SetMeshPaintingFillter("chuanwu")
+	end
 
 	slot6 = pg.ship_skin_template[slot0.skinId].painting
 
@@ -1407,65 +1324,58 @@ slot0.LoadMeshPainting = function(slot0, slot1, slot2)
 	slot7 = pg.UIMgr.GetInstance()
 
 	slot7:LoadingOn()
+	assert(not slot0.requestPaint)
 
-	slot7 = PoolMgr.GetInstance()
-
-	slot7:GetPainting(slot5, true, function (slot0)
+	slot7 = slot0._loader
+	slot0.requestPaint = slot7:GetPainting(slot5, true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 		setParent(slot0, uv0, false)
 		ShipExpressionHelper.SetExpression(uv0:GetChild(0), uv1)
 
 		uv2.paintingName = uv3
-		uv2._meshPaintingGO = slot0
 
 		if uv2.paintingState and uv2.paintingState.id ~= uv4.id then
-			uv2:ClearMeshPainting(false)
+			uv2:ClearMeshPainting()
 		end
 
 		uv2:CheckShowShopHx(slot0.transform:Find("shop_hx"))
 		uv2:CheckShowShopHx(slot0.transform:Find("shop_hx_ch" .. pg.SdkMgr.GetInstance():GetChannelUIDIncludeHarmony()))
-		uv2._paintingManager:SetOpacityPainting(tf(slot0), uv0, PaintingFadeManager.PAINTING_TYPE.MESH)
-		uv2._paintingManager:RevertPaintingContainer()
-		uv2._paintingManager:SetPaintingAlpha(1)
+
+		if uv2._paintingManager then
+			uv2._paintingManager:SetOpacityPainting(slot0, uv0, PaintingFadeManager.PAINTING_TYPE.MESH)
+			uv2._paintingManager:RevertPaintingContainer()
+			uv2._paintingManager:SetPaintingAlpha(1)
+		end
 	end)
 end
 
-slot0.ClearMeshPainting = function(slot0, slot1, slot2)
-	if slot0.paintingName and slot0._meshPaintingGO then
-		slot3 = slot0._meshPaintingGO
-		slot4 = slot0.paintingName
+slot0.ClearMeshPainting = function(slot0, slot1)
+	slot2 = function()
+		slot0 = uv0.paintingTF:Find("fitter")
 
-		slot5 = function()
-			slot0 = uv0.gameObject
-
-			uv1:RevertShopHx(slot0.transform:Find("shop_hx"))
-			PoolMgr.GetInstance():ReturnPainting(uv2, slot0)
-
-			if uv3 then
-				uv3()
-
-				uv3 = nil
-			end
+		if uv0.paintingName and slot0.childCount > 0 then
+			uv0:RevertShopHx(slot0:GetChild(0).gameObject.transform:Find("shop_hx"))
 		end
 
-		if slot1 then
-			slot6 = slot0._paintingManager
+		uv0.paintingName = nil
 
-			slot6:SetPaintingFadeOut(function ()
-				uv0()
-			end)
-		else
-			slot0._paintingManager:SetPaintingAlpha(0)
-			slot5()
+		if uv0.requestPaint then
+			uv0._loader:CancelRequest(uv0.requestPaint)
+
+			uv0.requestPaint = nil
 		end
-	elseif slot2 then
-		slot2()
-
-		slot2 = nil
 	end
 
-	slot0.paintingName = nil
-	slot0._meshPaintingGO = nil
+	if slot1 then
+		slot3 = slot0._paintingManager
+
+		slot3:SetPaintingFadeOut(function ()
+			uv0()
+		end)
+	else
+		slot0._paintingManager:SetPaintingAlpha(0)
+		slot2()
+	end
 end
 
 slot0.LoadL2dPainting = function(slot0, slot1)
@@ -1490,49 +1400,33 @@ slot0.LoadL2dPainting = function(slot0, slot1)
 		uv0:CheckShowShopHxForL2d(slot0, uv1)
 
 		if uv0.paintingState and uv0.paintingState.id ~= uv1.id then
-			uv0:ClearL2dPainting(false)
+			uv0:ClearL2dPainting()
 		end
 
 		slot0:setSortingLayer(LayerWeightConst.L2D_DEFAULT_LAYER)
 		pg.UIMgr.GetInstance():LoadingOff()
-		uv0._paintingManager:SetOpacityPainting(slot0:GetLive2dTransform(), uv0.live2dContainer, PaintingFadeManager.PAINTING_TYPE.LIVE2D)
-		uv0._paintingManager:SetPaintingFadeIn()
+
+		if uv0._paintingManager then
+			uv0._paintingManager:SetOpacityPainting(slot0:GetLive2dTransform(), uv0.live2dContainer, PaintingFadeManager.PAINTING_TYPE.LIVE2D)
+			uv0._paintingManager:SetPaintingFadeIn()
+		end
 	end)
 end
 
-slot0.ClearL2dPainting = function(slot0, slot1, slot2)
-	if slot0.live2dChar then
-		slot3 = slot0.live2dChar
+slot0.ClearL2dPainting = function(slot0, slot1)
+	slot2 = function()
+		if uv0.live2dChar then
+			uv0:RevertShopHxForL2d(uv0.live2dChar)
+			uv0.live2dChar:Dispose()
 
-		slot4 = function()
-			if uv0 then
-				uv0:Dispose()
-
-				uv0 = nil
-			end
-
-			if uv1 then
-				uv1()
-
-				uv1 = nil
-			end
+			uv0.live2dChar = nil
 		end
-
-		if slot1 then
-			slot0._paintingManager:SetPaintingFadeOut(slot4)
-		else
-			slot4()
-		end
-
-		slot0.live2dChar = nil
-
-		return
 	end
 
-	if slot2 then
+	if slot1 and slot0._paintingManager then
+		slot0._paintingManager:SetPaintingFadeOut(slot2)
+	else
 		slot2()
-
-		slot2 = nil
 	end
 end
 
@@ -1556,52 +1450,38 @@ slot0.LoadSpinePainting = function(slot0, slot1)
 		slot0:SetShopHx(true)
 
 		if uv0.paintingState and uv0.paintingState.id ~= uv1.id then
-			uv0:ClearSpinePainting(false)
+			uv0:ClearSpinePainting()
 		end
 
 		uv0:CheckShowShopHx(slot0._tf:Find("shop_hx"))
 		uv0:CheckShowShopHx(slot0._tf:Find("shop_hx_ch" .. pg.SdkMgr.GetInstance():GetChannelUIDIncludeHarmony()))
 		pg.UIMgr.GetInstance():LoadingOff()
-		uv0._paintingManager:SetOpacityPainting(slot0:GetSpineTransform(), uv0.spTF, PaintingFadeManager.PAINTING_TYPE.SPINE)
-		uv0._paintingManager:SetPaintingFadeIn(function ()
-			uv0:UpdateGraphic()
-		end)
+
+		if uv0._paintingManager then
+			uv0._paintingManager:SetOpacityPainting(slot0:GetSpineTransform(), uv0.spTF, PaintingFadeManager.PAINTING_TYPE.SPINE)
+			uv0._paintingManager:SetPaintingFadeIn(function ()
+				uv0:UpdateGraphic()
+			end)
+		end
 	end)
 end
 
-slot0.ClearSpinePainting = function(slot0, slot1, slot2)
-	if slot0.spinePainting and slot0.spinePainting._tf then
-		slot3 = slot0.spinePainting
-		slot0.spinePainting = nil
+slot0.ClearSpinePainting = function(slot0, slot1)
+	slot2 = function()
+		if uv0.spinePainting and uv0.spinePainting._tf then
+			slot0 = uv0.spinePainting._tf:Find("shop_hx")
 
-		slot4 = function()
-			if uv0 then
-				uv1:RevertShopHx(uv0._tf:Find("shop_hx"))
-				uv0:Dispose()
+			uv0:RevertShopHx(uv0.shopHx)
+			uv0.spinePainting:Dispose()
 
-				uv0 = nil
-
-				if uv2 then
-					uv2()
-
-					uv2 = nil
-				end
-			end
+			uv0.spinePainting = nil
 		end
-
-		if slot1 then
-			slot0._paintingManager:SetPaintingFadeOut(slot4)
-		else
-			slot4()
-		end
-
-		return
 	end
 
-	if slot2 then
+	if slot1 and slot0._paintingManager then
+		slot0._paintingManager:SetPaintingFadeOut(slot2)
+	else
 		slot2()
-
-		slot2 = nil
 	end
 end
 
@@ -1678,14 +1558,12 @@ slot0.FlushBG = function(slot0, slot1, slot2)
 		slot6 = slot4.bg_sp
 	end
 
-	slot8 = slot5:rarity2bgPrintForGet()
-
 	if slot6 ~= slot5:rarity2bgPrintForGet() then
-		slot10 = pg.DynamicBgMgr.GetInstance()
+		slot9 = pg.DynamicBgMgr.GetInstance()
+		slot13 = slot0.bgs
 		slot14 = slot0.bgs
-		slot15 = slot0.bgs
 
-		slot10:LoadBg(slot0, slot6, slot14:Find("diffBg"), slot15:Find("diffBg/bg"), function (slot0)
+		slot9:LoadBg(slot0, slot6, slot13:Find("diffBg"), slot14:Find("diffBg/bg"), function (slot0)
 			if uv0 then
 				uv0()
 			end
@@ -1702,8 +1580,8 @@ slot0.FlushBG = function(slot0, slot1, slot2)
 		end
 	end
 
-	setActive(slot0.bgs:Find("diffBg"), slot9)
-	setActive(slot0.bgs:Find("default"), not slot9)
+	setActive(slot0.bgs:Find("diffBg"), slot8)
+	setActive(slot0.bgs:Find("default"), not slot8)
 end
 
 slot0.FlushDynamicPaintingResState = function(slot0, slot1)
@@ -1819,7 +1697,6 @@ slot0.UpdateCommodityPrice = function(slot0, slot1)
 	slot2 = slot1:GetPrice()
 	slot3 = slot1:getConfig("resource_num")
 
-	setActive(slot0.uiLowerPriceTf, slot0:GetObtainBtnState(slot1) == uv0)
 	setText(slot0.price:Find("normal/consume/Text"), slot2)
 	setText(slot0.price:Find("normal/consume/originalprice/Text"), slot3)
 	setActive(slot0.price:Find("normal/consume/originalprice"), slot2 ~= slot3)
@@ -1839,7 +1716,7 @@ slot0.UpdateFurniturePrice = function(slot0, slot1)
 	setActive(slot0.price:Find("normal/consume/originalprice"), slot4 ~= slot5)
 end
 
-slot26 = function(slot0, slot1)
+slot21 = function(slot0, slot1)
 	if slot0 == uv0 or slot0 == uv1 or slot0 == uv2 then
 		return false
 	end
@@ -1938,17 +1815,10 @@ slot0.FlushObtainBtn = function(slot0, slot1)
 		end
 
 		seriesAsync(slot0, function ()
-			if uv0 == uv1 and (uv2:isDisCount() and uv2:IsItemDiscountType() or uv2:CanUseVoucherType() or uv2:ExistExclusiveDiscountItem()) then
-				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					content = i18n("shop_new_cannot_use_coupon"),
-					onYes = function ()
-						uv0.purchaseView:ExecuteAction("Show", uv1)
-					end
-				})
-			elseif uv0 == uv4 or uv0 == uv5 or uv0 == uv6 or uv0 == uv1 then
-				uv3.purchaseView:ExecuteAction("Show", uv2)
+			if uv0 == uv1 or uv0 == uv2 or uv0 == uv3 then
+				uv4.purchaseView:ExecuteAction("Show", uv5)
 			else
-				uv3:OnClickBtn(uv0, uv2)
+				uv4:OnClickBtn(uv0, uv5)
 			end
 		end)
 	end, SFX_PANEL)
@@ -1981,16 +1851,14 @@ slot0.GetObtainBtnState = function(slot0, slot1)
 		return uv3
 	elseif slot1.buyCount > 0 then
 		return uv1
-	elseif slot1:isShopDiscount() then
-		return uv4
 	elseif slot1:isDisCount() and slot1:IsItemDiscountType() then
-		return uv5
+		return uv4
 	elseif slot1:CanUseVoucherType() or slot1:ExistExclusiveDiscountItem() or slot1:ExistMeshImageSkinExchangeItem() then
-		return uv6
+		return uv5
 	elseif #slot1:GetGiftList() > 0 then
-		return uv7
+		return uv6
 	else
-		return uv8
+		return uv7
 	end
 end
 
@@ -2005,15 +1873,15 @@ slot0.FlushGift = function(slot0, slot1)
 end
 
 slot0.OnClickBtn = function(slot0, slot1, slot2)
-	if slot1 == uv0 or slot1 == uv1 or slot1 == uv2 or slot1 == uv3 then
+	if slot1 == uv0 or slot1 == uv1 or slot1 == uv2 then
 		slot0:OnPurchase(slot2)
-	elseif slot1 == uv4 then
+	elseif slot1 == uv3 then
 		slot0:OnItemPurchase(slot2)
-	elseif slot1 == uv5 then
+	elseif slot1 == uv4 then
 		slot0:OnActivity(slot2)
-	elseif slot1 == uv6 then
+	elseif slot1 == uv5 then
 		slot0:OnBackyard(slot2)
-	elseif slot1 == uv7 then
+	elseif slot1 == uv6 then
 		if slot0.mode == NewSkinShopScene.MODE_EXPERIENCE_FOR_ITEM then
 			slot0:OnExperience4Item(slot2)
 		else
@@ -2087,9 +1955,7 @@ slot0.OnPurchase = function(slot0, slot1)
 		return
 	end
 
-	if slot1:isShopDiscount() then
-		slot0:emit(LatestSkinShopMediator.ON_SHOPPING, slot1.id, 1)
-	elseif slot1:isDisCount() and slot1:IsItemDiscountType() then
+	if slot1:isDisCount() and slot1:IsItemDiscountType() then
 		slot0:emit(LatestSkinShopMediator.ON_SHOPPING_BY_ACT, slot1.id, 1)
 	else
 		slot0:emit(LatestSkinShopMediator.ON_SHOPPING, slot1.id, 1)
@@ -2243,14 +2109,6 @@ slot0.OnExperience4Item = function(slot0, slot1)
 			uv2:emit(LatestSkinShopMediator.ON_ITEM_EXPERIENCE, uv0.id, uv3.id, 1)
 		end
 	})
-end
-
-slot0.OnOpenSkinCouponMultiMsgBox = function(slot0, slot1)
-	slot0.skinCouponMultiMsgBox = slot0.skinCouponMultiMsgBox or SkinCouponMultiMsgBox.New(pg.UIMgr.GetInstance().OverlayMain, slot0)
-	slot1 = slot1 or {}
-	slot1.commodityID = slot0.selectedId
-
-	slot0.skinCouponMultiMsgBox:ExecuteAction("Show", slot1)
 end
 
 slot0.SetFilterPanel = function(slot0)
@@ -2736,15 +2594,18 @@ slot0.CheckDownloadSkinList = function(slot0, slot1)
 end
 
 slot0.willExit = function(slot0)
-	slot0._isDispose = true
-
 	slot0:ClearCards()
 
 	slot0.spriteCache = nil
 
 	ClearLScrollrect(slot0.scrollrect)
-	ClearLScrollrect(slot0.scrollrect)
 	pg.DynamicBgMgr.GetInstance():ClearBg(slot0:getUIName())
+
+	if slot0.live2dChar then
+		slot0.live2dChar:Dispose()
+
+		slot0.live2dChar = nil
+	end
 
 	if slot0.voucherMsgBox then
 		slot0.voucherMsgBox:Destroy()
@@ -2752,16 +2613,16 @@ slot0.willExit = function(slot0)
 		slot0.voucherMsgBox = nil
 	end
 
-	if slot0.skinCouponMultiMsgBox then
-		slot0.skinCouponMultiMsgBox:Destroy()
-
-		slot0.skinCouponMultiMsgBox = nil
-	end
-
 	if slot0.voucherMulOpMsgBox then
 		slot0.voucherMulOpMsgBox:Destroy()
 
 		slot0.voucherMulOpMsgBox = nil
+	end
+
+	if slot0.skinCouponMultiMsgBox then
+		slot0.skinCouponMultiMsgBox:Destroy()
+
+		slot0.skinCouponMultiMsgBox = nil
 	end
 
 	if slot0.purchaseView then
@@ -2776,7 +2637,11 @@ slot0.willExit = function(slot0)
 
 	slot0.downloads = {}
 
-	slot0:ClearPainting(false, slot0.paintingState)
+	slot0:ClearPainting()
+
+	if slot0._paintingManager then
+		slot0._paintingManager:Dispose()
+	end
 
 	if slot0.interactionPreview then
 		slot0.interactionPreview:Dispose()
@@ -2787,7 +2652,6 @@ slot0.willExit = function(slot0)
 	slot0:disposeEvent()
 	slot0:ClearTimer()
 	slot0:ReturnChar()
-	slot0._paintingManager:Dispose()
 	slot0:UnOverlay()
 end
 

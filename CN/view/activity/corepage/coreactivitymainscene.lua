@@ -187,11 +187,11 @@ slot0.OnToggleName = function(slot0, slot1, slot2)
 		slot3 = string.lower(slot3)
 
 		if slot7 then
-			setImageSprite(slot1:Find("off/imgName"), GetSpriteFromAtlas(slot4, ""), true)
+			setImageSprite(slot1:Find("off/imgName"), LoadSprite(slot4, ""), true)
 		end
 
 		if slot8 then
-			setImageSprite(slot1:Find("on/imgName"), GetSpriteFromAtlas(slot5, ""), true)
+			setImageSprite(slot1:Find("on/imgName"), LoadSprite(slot5, ""), true)
 		end
 	end
 end

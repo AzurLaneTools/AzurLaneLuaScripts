@@ -87,7 +87,7 @@ slot0.FlushTags = function(slot0, slot1)
 		slot8 = slot8:GetChild(slot7 - 1)
 
 		setActive(slot8, true)
-		LoadSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot1[slot7]) .. "_own", function (slot0)
+		LoadSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot1[slot7]) .. "_own", function (slot0)
 			if uv0.exited then
 				return
 			end

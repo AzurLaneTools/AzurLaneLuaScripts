@@ -2,7 +2,7 @@ slot0 = class("FuShunEnemySpawner")
 slot1 = 1
 slot2 = 2
 
-slot0.Ctor = function(slot0, slot1, slot2, slot3)
+slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.parent = slot1
 	slot0.index = 0
 	slot0.score = 0
@@ -62,11 +62,8 @@ slot0.Spawn = function(slot0)
 	slot3 = slot0:GetConfigByScore(slot0.score)
 
 	assert(slot3)
-
-	slot4 = ResourceMgr.Inst
-
-	slot4:getAssetAsync("ui/fa_" .. slot3.name, "", function (slot0)
-		instantiate(slot0).transform:SetParent(uv0.parent, false)
+	LoadAnyAsync("ui/fa_" .. slot3.name, "", nil, function (slot0)
+		slot0.transform:SetParent(uv0.parent, false)
 
 		if uv0.OnSpawn then
 			uv0.OnSpawn({
@@ -76,7 +73,7 @@ slot0.Spawn = function(slot0)
 				index = uv4
 			})
 		end
-	end, true, true)
+	end)
 end
 
 slot0.GetConfigByScore = function(slot0, slot1)

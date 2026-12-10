@@ -13,6 +13,7 @@ slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.titleStarting = slot0.startingTF:Find("title_starting")
 	slot0.titleFinish = slot0.startingTF:Find("title_finish")
 	slot0.quicklyTool = slot0.startingTF:Find("quickly_tool")
+	slot0._loader = pg.AutoLoaderMgr.GetInstance():GetAutoLoader(nil, AutoLoader)
 end
 
 slot0.Update = function(slot0, slot1)
@@ -103,25 +104,18 @@ slot0.loadBox = function(slot0, slot1, slot2, slot3)
 		slot0:returnChar()
 
 		slot0.prefabName = slot1
-		slot5 = PoolMgr.GetInstance()
-
-		slot5:GetSpineChar(slot1, true, function (slot0)
-			if uv0.exited or uv1 ~= uv0.prefabName then
-				PoolMgr.GetInstance():ReturnSpineChar(uv1, slot0)
-
-				return
-			end
-
+		slot5 = slot0._loader
+		slot0.requestChar = slot5:GetSpineChar(slot1, true, function (slot0)
 			uv0.modelTf = tf(slot0)
 			uv0.modelTf.localScale = Vector3(0.7, 0.7, 1)
 			uv0.modelTf.localPosition = Vector3(0, -123, 0)
 
 			pg.ViewUtils.SetLayer(uv0.modelTf, Layer.UI)
-			setParent(uv0.modelTf, uv2)
+			setParent(uv0.modelTf, uv1)
 			slot0:GetComponent("SpineAnimUI"):SetAction("normal", 0)
 
-			if uv3 then
-				uv3(slot1)
+			if uv2 then
+				uv2(slot1)
 			end
 		end)
 	end
@@ -144,11 +138,10 @@ slot0.removeWaitingTimer = function(slot0)
 end
 
 slot0.returnChar = function(slot0)
-	if slot0.modelTf and slot0.prefabName then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefabName, slot0.modelTf.gameObject)
+	if slot0.requestChar then
+		slot0._loader:CancelRequest(slot0.requestChar)
 
-		slot0.modelTf = nil
-		slot0.prefabName = nil
+		slot0.requestChar = nil
 	end
 end
 
@@ -161,8 +154,15 @@ slot0.Clear = function(slot0)
 end
 
 slot0.Destroy = function(slot0)
-	slot0:Clear()
 	slot0:returnChar()
+
+	if slot0._loader then
+		pg.AutoLoaderMgr.GetInstance():ReleaseAutoLoader(tostring(slot0._loader))
+
+		slot0._loader = nil
+	end
+
+	slot0:Clear()
 
 	slot0.exited = true
 	slot0.boxVO = nil

@@ -37,7 +37,7 @@ slot1 = function(slot0)
 	slot1.update = function(slot0, slot1, slot2)
 		uv0.name.text = slot1:getConfig("name")
 
-		LoadSpriteAsync("shipmodels/" .. Ship.getPaintingName(slot1.configId), function (slot0)
+		LoadSpriteAsync("shipmodels/" .. Ship.getPaintingName(slot1.configId), "", function (slot0)
 			if slot0 then
 				rtf(uv0.icon).pivot = getSpritePivot(slot0)
 				uv1.iconImg.sprite = slot0

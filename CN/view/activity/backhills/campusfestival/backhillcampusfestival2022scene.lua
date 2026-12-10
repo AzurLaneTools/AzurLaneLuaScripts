@@ -125,7 +125,7 @@ slot0.RegisterDataResponse = function(slot0)
 				return
 			end
 
-			slot0.loader:GetSpriteQuiet("ui/" .. uv0:getUIName() .. "_atlas", "entrance_" .. uv1 .. slot1, slot0["map_" .. uv1], true)
+			slot0._loader:GetImageSprite("ui/" .. uv0:getUIName() .. "_atlas", "entrance_" .. uv1 .. slot1, slot0["map_" .. uv1], true)
 
 			if not slot0["upper_" .. uv1] or IsNil(slot2:Find("Lv")) then
 				return

@@ -22,8 +22,6 @@ end
 
 slot0.init = function(slot0)
 	slot0:FindUI()
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.FindUI = function(slot0)
@@ -130,7 +128,7 @@ slot0.UpdateView = function(slot0)
 				uv2 = true
 			end
 		end)
-		slot0.loader:GetSpriteQuiet("ui/SSSSMedalCollectionUI_atlas", 0 == 2 and "point_green" or "point_red", slot0.slots[slot4].point)
+		slot0._loader:GetImageSprite("ui/SSSSMedalCollectionUI_atlas", 0 == 2 and "point_green" or "point_red", slot0.slots[slot4].point)
 		SetCompomentEnabled(slot0.slots[slot4].point, typeof(Animator), false)
 		setActive(slot0.slots[slot4].pointEffect, slot6)
 
@@ -141,9 +139,9 @@ slot0.UpdateView = function(slot0)
 		setActive(slot0.slots[slot4].char, slot5 ~= 0)
 
 		if slot5 == 1 then
-			slot0.loader:GetSpriteQuiet("ui/SSSSMedalCollectionUI_atlas", "baimo_" .. uv1[slot7], slot0.slots[slot4].char)
+			slot0._loader:GetImageSprite("ui/SSSSMedalCollectionUI_atlas", "baimo_" .. uv1[slot7], slot0.slots[slot4].char)
 		elseif slot5 == 2 then
-			slot0.loader:GetSpriteQuiet("ui/SSSSMedalCollectionUI_atlas", "wancheng_" .. uv1[slot7], slot0.slots[slot4].char)
+			slot0._loader:GetImageSprite("ui/SSSSMedalCollectionUI_atlas", "wancheng_" .. uv1[slot7], slot0.slots[slot4].char)
 		end
 
 		setActive(slot0.slots[slot4].selected, slot4 == slot0.contextData.GKIndex)
@@ -171,7 +169,7 @@ slot0.UpdateInfo = function(slot0)
 		if slot1 then
 			setText(slot4:Find("Unlock/TextName"), i18n("ssssmedal_name") .. i18n("ssssmedal_name" .. uv1))
 			setText(slot4:Find("Unlock/TextDetail"), i18n("ssssmedal_belonging") .. i18n("ssssmedal_belonging" .. (uv1 == 6 and 2 or 1)))
-			uv0.loader:GetSpriteQuiet("ui/SSSSMedalCollectionUI_atlas", "icon_" .. uv2[uv1], uv0.infoIcon)
+			uv0._loader:GetImageSprite("ui/SSSSMedalCollectionUI_atlas", "icon_" .. uv2[uv1], uv0.infoIcon)
 		elseif slot3 then
 			setText(slot4:Find("Lock/BG/TextTip"), uv0.activityData:getConfig("config_client").unlock_desc[2 * uv1 - 1])
 		end
@@ -193,7 +191,6 @@ slot0.UpdateInfo = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
 end
 
 return slot0

@@ -101,7 +101,7 @@ slot0.UpdateRyzaItem = function(slot0, slot1, slot2)
 	slot2 = slot2 or {}
 	slot3 = ItemRarity.Rarity2Print(slot1:GetRarity())
 
-	setImageSprite(findTF(slot0, "icon_bg"), GetSpriteFromAtlas("weaponframes", "bg" .. slot3))
+	setImageSprite(findTF(slot0, "icon_bg"), LoadSprite("weaponframes", "bg" .. slot3))
 	setFrame(findTF(slot0, "icon_bg/frame"), slot3)
 	GetImageSpriteFromAtlasAsync(slot1:GetIconPath(), "", findTF(slot0, "icon_bg/icon"))
 	setIconStars(slot0, false)

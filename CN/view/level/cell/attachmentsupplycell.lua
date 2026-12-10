@@ -11,8 +11,9 @@ slot0.Update = function(slot0)
 		slot0:PrepareBase("supply")
 
 		slot2 = slot0:GetLoader()
+		slot5 = slot0:GetLoader()
 
-		slot2:GetPrefab("leveluiview/tpl_supply", "Tpl_Supply", function (slot0)
+		slot2:RegisterInst(slot0.tf, slot5:GetPrefab("leveluiview/tpl_supply", "", true, function (slot0)
 			setParent(slot0, uv0.tf)
 
 			tf(slot0).anchoredPosition3D = Vector3(0, 30, 0)
@@ -20,7 +21,7 @@ slot0.Update = function(slot0)
 			uv0.supply = slot0
 
 			uv0:Update()
-		end)
+		end))
 	end
 
 	if slot0.supply then

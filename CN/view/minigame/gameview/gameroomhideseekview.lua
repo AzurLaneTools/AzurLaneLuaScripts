@@ -738,7 +738,7 @@ slot47 = function(slot0, slot1)
 			if slot0._animTplDic[slot4.name] then
 				slot3(tf(Instantiate(slot0._animTplDic[slot6])), slot2)
 			else
-				LoadAndInstantiateAsync(uv1, slot5, function (slot0)
+				LoadAnyAsync(uv1 .. "/" .. slot5, "", typeof(GameObject), function (slot0)
 					if not slot0 then
 						print("找不到资源" .. uv0)
 
@@ -1170,7 +1170,7 @@ slot57 = function(slot0, slot1)
 			slot0:updateUI()
 
 			if not slot0.loadedFlag then
-				LoadAndInstantiateAsync(uv0, uv1, function (slot0)
+				LoadAnyAsync(uv0 .. "/" .. uv1, "", typeof(GameObject), function (slot0)
 					if not slot0 then
 						print("tv资源加载失败")
 
@@ -1426,7 +1426,7 @@ slot0.initUI = function(slot0)
 		slot7.name = "battleItem_" .. slot6
 
 		setParent(slot7, findTF(slot0.menuUI, "battList/Viewport/Content"))
-		GetSpriteFromAtlasAsync("ui/minigameui/" .. uv0, "battleDesc" .. slot6, function (slot0)
+		LoadSpriteAsync("ui/minigameui/" .. uv0, "battleDesc" .. slot6, function (slot0)
 			setImageSprite(findTF(uv0, "state_open/buttomDesc"), slot0, true)
 			setImageSprite(findTF(uv0, "state_clear/buttomDesc"), slot0, true)
 			setImageSprite(findTF(uv0, "state_current/buttomDesc"), slot0, true)

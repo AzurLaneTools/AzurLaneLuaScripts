@@ -46,25 +46,27 @@ end
 
 slot0.InitLine = function(slot0, slot1)
 	slot2 = slot0.activity
-	slot3 = ResourceMgr.Inst
 
-	slot3:getAssetAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_line", "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		uv0.tracker = Object.Instantiate(slot0, uv0.frame).transform
+	LoadAnyAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_line", "", nil, function (slot0)
+		setParent(slot0, uv0.frame)
+
+		uv0.tracker = slot0.transform
 		uv0.trackerCollider = uv0.tracker:GetComponent("EdgeCollider2D")
 
 		uv1()
-	end), true, true)
+	end)
 end
 
 slot0.InitOneKey = function(slot0, slot1)
 	slot2 = slot0.activity
-	slot3 = ResourceMgr.Inst
 
-	slot3:getAssetAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_onekey", "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		uv0.onekeyTrack = Object.Instantiate(slot0, uv0.frame).transform:GetComponent("EdgeCollider2D")
+	LoadAnyAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_onekey", "", nil, function (slot0)
+		setParent(slot0, uv0.frame)
+
+		uv0.onekeyTrack = slot0.transform:GetComponent("EdgeCollider2D")
 
 		uv1()
-	end), true, true)
+	end)
 end
 
 slot0.InitLineRendering = function(slot0)

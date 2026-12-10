@@ -42,7 +42,7 @@ slot0.showRightBottomPanel = function(slot0)
 	setText(slot6:Find("Text"), slot13)
 
 	if slot13 <= 0 then
-		setImageSprite(slot7:Find("icon"), GetSpriteFromAtlas(Drop.New({
+		setImageSprite(slot7:Find("icon"), LoadSprite(Drop.New({
 			type = DROP_TYPE_RESOURCE,
 			id = slot12
 		}):getIcon(), ""))

@@ -12,11 +12,10 @@ end
 slot0.preload = function(slot0, slot1)
 	slot2 = getProxy(ActivityProxy)
 	slot2 = slot2:getAliveActivityByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING)
-	slot3 = PoolMgr.GetInstance()
-	slot4 = {}
+	slot3 = {}
 
-	table.insert(slot4, function (slot0)
-		slot2 = uv1
+	table.insert(slot3, function (slot0)
+		slot2 = uv1._loader
 
 		slot2:GetPrefab("crusingmap/" .. pg.battlepass_event_pt[uv0.id].crusing_map, "", true, function (slot0)
 			uv0.rtMap = tf(slot0)
@@ -25,8 +24,8 @@ slot0.preload = function(slot0, slot1)
 			uv2()
 		end)
 	end)
-	table.insert(slot4, function (slot0)
-		slot1 = uv0
+	table.insert(slot3, function (slot0)
+		slot1 = uv0._loader
 
 		slot1:GetSpineChar(pg.battlepass_event_pt[uv1.id].spine_name, true, function (slot0)
 			uv0.rtModel = tf(slot0)
@@ -34,7 +33,7 @@ slot0.preload = function(slot0, slot1)
 			uv1()
 		end)
 	end)
-	parallelAsync(slot4, function ()
+	parallelAsync(slot3, function ()
 		setParent(uv0.rtModel, uv0.rtMap:Find("icon/model"))
 
 		uv0.rtModel.localScale = Vector3.one
@@ -176,7 +175,7 @@ slot0.didEnter = function(slot0)
 		setParent(slot6.rtLine, slot0.scrollMap:Find("bg"), true)
 	end
 
-	GetComponent(slot0.textTip, "RichText"):AddSprite("pt", GetSpriteFromAtlas(Drop.New({
+	GetComponent(slot0.textTip, "RichText"):AddSprite("pt", LoadSprite(Drop.New({
 		type = DROP_TYPE_VITEM,
 		id = slot0.ptId
 	}):getIcon(), ""))
@@ -218,7 +217,7 @@ slot0.didEnter = function(slot0)
 	end
 
 	slot0:updateMapStatus()
-	LoadImageSpriteAtlasAsync(Drop.New({
+	LoadImageSpriteAsync(Drop.New({
 		type = DROP_TYPE_VITEM,
 		id = slot0.ptId
 	}):getIcon(), "", slot0.sliderPt:Find("Text/icon"), true)
@@ -232,14 +231,11 @@ slot0.willExit = function(slot0)
 		end
 	end
 
-	slot1 = PoolMgr.GetInstance()
-	slot2 = pg.battlepass_event_pt[slot0.activity.id].crusing_map
-	slot3 = pg.battlepass_event_pt[slot0.activity.id].spine_name
+	slot1 = pg.battlepass_event_pt[slot0.activity.id].crusing_map
+	slot2 = pg.battlepass_event_pt[slot0.activity.id].spine_name
 
-	for slot7, slot8 in ipairs(slot0.maps) do
-		setParent(slot8.rtLine, slot8._tf, true)
-		slot1:ReturnSpineChar(slot3, go(slot8.rtIcon:Find("model"):GetChild(0)))
-		slot1:ReturnPrefab("crusingmap/" .. slot2, "", go(slot8._tf))
+	for slot6, slot7 in ipairs(slot0.maps) do
+		setParent(slot7.rtLine, slot7._tf, true)
 	end
 
 	if slot0.chargeTipWindow then

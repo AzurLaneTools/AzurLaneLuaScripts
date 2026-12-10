@@ -537,7 +537,14 @@ pg.activity_sp_story.all = {
 	582,
 	583,
 	584,
-	585
+	585,
+	591,
+	592,
+	593,
+	594,
+	595,
+	596,
+	597
 }
 pg.base = pg.base or {}
 pg.base.activity_sp_story = {}
@@ -11577,6 +11584,223 @@ end)()
 				4,
 				584
 			}
+		}
+	}
+	pg.base.activity_sp_story[591] = {
+		story_type = 1,
+		pre_event = "",
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_gaotaqiangwei_1",
+		name = "EP-1 晶环之音",
+		story = "XIAZHONGXUMU1",
+		change_bgm = "Theme-brokenworld-sad",
+		id = 591,
+		lock = {
+			{
+				6,
+				28001
+			},
+			{
+				6,
+				28002
+			}
+		},
+		unlock_conditions = {
+			"完成DAY1任务",
+			"完成DAY1任务"
+		}
+	}
+	pg.base.activity_sp_story[592] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_yuhui_2",
+		name = "EP-2 黑白游戏I",
+		story = "XIAZHONGXUMU2",
+		change_bgm = "story-ironblood-strong",
+		id = 592,
+		pre_event = {
+			591
+		},
+		lock = {
+			{
+				4,
+				591
+			},
+			{
+				6,
+				28003
+			},
+			{
+				6,
+				28004
+			}
+		},
+		unlock_conditions = {
+			"完成EP-1",
+			"完成DAY2任务",
+			"完成DAY2任务"
+		}
+	}
+	pg.base.activity_sp_story[593] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_zhuiluo_2",
+		name = "EP-3 黑白游戏II",
+		story = "XIAZHONGXUMU3",
+		change_bgm = "Story-weimu-link",
+		id = 593,
+		pre_event = {
+			592
+		},
+		lock = {
+			{
+				4,
+				592
+			},
+			{
+				6,
+				28005
+			},
+			{
+				6,
+				28006
+			}
+		},
+		unlock_conditions = {
+			"完成EP-2",
+			"完成DAY3任务",
+			"完成DAY3任务"
+		}
+	}
+	pg.base.activity_sp_story[594] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_hrr_3",
+		name = "EP-4 黑白游戏III",
+		story = "XIAZHONGXUMU4",
+		change_bgm = "Story-hrr",
+		id = 594,
+		pre_event = {
+			593
+		},
+		lock = {
+			{
+				4,
+				593
+			},
+			{
+				6,
+				28007
+			},
+			{
+				6,
+				28008
+			}
+		},
+		unlock_conditions = {
+			"完成EP-3",
+			"完成DAY4任务",
+			"完成DAY4任务"
+		}
+	}
+	pg.base.activity_sp_story[595] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_guild_blue",
+		name = "EP-5 一根小刺？",
+		story = "XIAZHONGXUMU5",
+		change_bgm = "Story-royalnavy-serious",
+		id = 595,
+		pre_event = {
+			594
+		},
+		lock = {
+			{
+				4,
+				594
+			},
+			{
+				6,
+				28009
+			},
+			{
+				6,
+				28010
+			}
+		},
+		unlock_conditions = {
+			"完成EP-4",
+			"完成DAY5任务",
+			"完成DAY5任务"
+		}
+	}
+	pg.base.activity_sp_story[596] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_deepecho_9",
+		name = "EP-6 日不落的异常",
+		story = "XIAZHONGXUMU6",
+		change_bgm = "Beverly_short_inst",
+		id = 596,
+		pre_event = {
+			595
+		},
+		lock = {
+			{
+				4,
+				595
+			},
+			{
+				6,
+				28011
+			},
+			{
+				6,
+				28012
+			}
+		},
+		unlock_conditions = {
+			"完成EP-5",
+			"完成DAY6任务",
+			"完成DAY6任务"
+		}
+	}
+	pg.base.activity_sp_story[597] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_deepecho_15",
+		name = "EP-7 突破口",
+		story = "XIAZHONGXUMU7",
+		change_bgm = "Theme-richard",
+		id = 597,
+		pre_event = {
+			596
+		},
+		lock = {
+			{
+				4,
+				596
+			},
+			{
+				6,
+				28013
+			},
+			{
+				6,
+				28014
+			}
+		},
+		unlock_conditions = {
+			"完成EP-6",
+			"完成DAY7任务",
+			"完成DAY7任务"
 		}
 	}
 end)()

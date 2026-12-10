@@ -111,9 +111,9 @@ slot0.selectFaction = function(slot0, slot1, slot2)
 	slot8 = slot5:Find("bg")
 
 	if not slot0.isInitFaction then
-		setImageSprite(slot8, GetSpriteFromAtlas("commonbg/camp_bg", ""))
-		setImageSprite(slot6:Find("bg"), GetSpriteFromAtlas("clutter/blhx_icon", ""))
-		setImageSprite(slot7:Find("bg"), GetSpriteFromAtlas("clutter/cszz_icon", ""))
+		setImageSprite(slot8, LoadSprite("commonbg/camp_bg", ""))
+		setImageSprite(slot6:Find("bg"), LoadSprite("clutter/blhx_icon", ""))
+		setImageSprite(slot7:Find("bg"), LoadSprite("clutter/cszz_icon", ""))
 		setActive(slot6:Find("bg"), false)
 		setActive(slot7:Find("bg"), false)
 

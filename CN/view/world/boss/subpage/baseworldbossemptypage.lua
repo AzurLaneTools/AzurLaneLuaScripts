@@ -66,7 +66,7 @@ slot0.OnInit = function(slot0)
 end
 
 slot0.UpdateUseItemStyle = function(slot0, slot1)
-	slot0._tf:Find("useItem/list/tpl"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot1, "useitem")
+	slot0._tf:Find("useItem/list/tpl"):GetComponent(typeof(Image)).sprite = LoadSprite("MetaWorldboss/" .. slot1, "useitem")
 
 	slot0._tf:Find("useItem/list/tpl"):GetComponent(typeof(Image)):SetNativeSize()
 end

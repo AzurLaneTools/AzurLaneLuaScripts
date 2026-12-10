@@ -80,7 +80,7 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 	setActive(slot2:Find("unlock"), slot5)
 
 	if slot5 then
-		LoadImageSpriteAsync("neweducateicon/" .. slot4.pic, slot2:Find("unlock/mask/Image"), true)
+		LoadImageSpriteAsync("neweducateicon/" .. slot4.pic, "", slot2:Find("unlock/mask/Image"), true)
 		setText(slot2:Find("unlock/name"), slot4.title)
 		onButton(slot0, slot2, function ()
 			uv0:ShowPerformWindow(uv1)
@@ -102,7 +102,7 @@ end
 slot0.UpdatePerform = function(slot0, slot1)
 	slot2 = slot0.config[slot1]
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot2.pic_2, slot0.performTF:Find("bg/mask/Image"), true)
+	LoadImageSpriteAsync("neweducateicon/" .. slot2.pic_2, "", slot0.performTF:Find("bg/mask/Image"), true)
 	setText(slot0.performTF:Find("bg/Text"), slot2.title)
 end
 

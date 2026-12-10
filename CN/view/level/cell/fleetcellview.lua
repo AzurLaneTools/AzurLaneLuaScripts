@@ -11,6 +11,7 @@ slot2.Ctor = function(slot0, slot1)
 	slot0.tfOp = slot0.tf:Find("op")
 	slot0.tfIconRecorded = nil
 	slot0.RecordedFlag = nil
+	slot0.requestDic = {}
 end
 
 slot2.GetOrder = function(slot0)
@@ -20,9 +21,15 @@ end
 slot2.showPoisonDamage = function(slot0, slot1)
 	slot2 = "dexiv4_SLG_poison"
 	slot3 = slot0.tfShip.localPosition
-	slot4 = slot0:GetLoader()
 
-	slot4:GetPrefab("ui/" .. slot2, slot2, function (slot0)
+	if slot0.requestDic.PoisonDamage then
+		slot0:GetLoader():CancelRequest(slot0.requestDic.PoisonDamage)
+
+		slot0.requestDic.PoisonDamage = nil
+	end
+
+	slot5 = slot0:GetLoader()
+	slot0.requestDic.PoisonDamage = slot5:GetPrefab("ui/" .. slot2, slot2, true, function (slot0)
 		setParent(slot0.transform, uv0.tf, false)
 		LeanTween.moveY(uv0.tfShip, uv1.y - 10, 0.1):setEase(LeanTweenType.easeInOutSine):setLoopPingPong()
 
@@ -30,7 +37,12 @@ slot2.showPoisonDamage = function(slot0, slot1)
 			slot1:AddEndEvent(function ()
 				uv0.tfShip.localPosition = uv1
 
-				uv0.loader:ClearRequest("PoisonDamage")
+				if uv0.requestDic.PoisonDamage then
+					uv0:GetLoader():CancelRequest(uv0.requestDic.PoisonDamage)
+
+					uv0.requestDic.PoisonDamage = nil
+				end
+
 				LeanTween.cancel(uv0.tfShip.gameObject)
 
 				if uv2 then
@@ -38,32 +50,27 @@ slot2.showPoisonDamage = function(slot0, slot1)
 				end
 			end)
 		end
-	end, "PoisonDamage")
+	end)
 end
 
 slot2.SetActiveNoPassIcon = function(slot0, slot1)
-	slot2 = "NoPassIcon"
+	if tobool(slot1) ~= tobool(slot0.requestDic.NoPassIcon) then
+		if slot0.requestDic[slot2] then
+			slot0:GetLoader():CancelRequest(slot0.requestDic[slot2])
 
-	if not slot1 then
-		if slot0.loader then
-			slot0.loader:ClearRequest(slot2)
+			slot0.requestDic[slot2] = nil
+		else
+			slot3 = "event_task_small"
+			slot5 = slot0:GetLoader()
+			slot0.requestDic[slot2] = slot5:GetPrefab("boxprefab/" .. slot3, slot3, true, function (slot0)
+				setParent(slot0.transform, uv0.tf, false)
+
+				slot1 = 150
+
+				setLocalPosition(slot0, Vector3(0, slot1, 0))
+				LeanTween.moveY(rtf(slot0), slot1 - 10, 1):setEase(LeanTweenType.easeInOutSine):setLoopPingPong()
+			end)
 		end
-	else
-		if slot0:GetLoader():GetRequestPackage(slot2) then
-			return
-		end
-
-		slot4 = "event_task_small"
-		slot5 = slot0:GetLoader()
-
-		slot5:GetPrefabBYStopLoading("boxprefab/" .. slot4, slot4, function (slot0)
-			setParent(slot0.transform, uv0.tf, false)
-
-			slot1 = 150
-
-			setLocalPosition(slot0, Vector3(0, slot1, 0))
-			LeanTween.moveY(rtf(slot0), slot1 - 10, 1):setEase(LeanTweenType.easeInOutSine):setLoopPingPong()
-		end, slot2)
 	end
 end
 
@@ -74,22 +81,18 @@ slot2.UpdateIconRecordedFlag = function(slot0, slot1)
 end
 
 slot2.UpdateIconRecorded = function(slot0)
-	if not (slot0.RecordedFlag and slot0.visible) then
-		if not IsNil(slot0.tfIconRecorded) then
-			setActive(slot0.tfIconRecorded, false)
-		end
-	else
-		if IsNil(slot0.tfIconRecorded) then
-			slot2 = pg.PoolMgr.GetInstance()
+	slot1 = slot0.RecordedFlag and slot0.visible
 
-			slot2:GetPrefab("effect/fleet_status_recorded", "", false, function (slot0)
-				uv0.tfIconRecorded = tf(slot0)
+	if not IsNil(slot0.tfIconRecorded) then
+		setActive(slot0.tfIconRecorded, slot1)
+	elseif slot1 and not slot0.requestDic.IconRecorded then
+		slot3 = slot0:GetLoader()
+		slot0.requestDic.IconRecorded = slot3:GetPrefab("effect/fleet_status_recorded", "", true, function (slot0)
+			uv0.tfIconRecorded = tf(slot0)
 
-				setParent(slot0, uv0.tf, false)
-			end)
-		end
-
-		setActive(slot0.tfIconRecorded, true)
+			setParent(slot0, uv0.tf, false)
+			setActive(slot0, uv0.RecordedFlag and uv0.visible)
+		end)
 	end
 end
 
@@ -131,6 +134,12 @@ slot2.OnCanvasUpDate = function(slot0)
 end
 
 slot2.Clear = function(slot0)
+	for slot4, slot5 in pairs(slot0.requestDic) do
+		slot0:GetLoader():CancelRequest(slot5)
+	end
+
+	slot0.requestDic = {}
+
 	uv0.ClearSpine(slot0)
 	uv1.super.Clear(slot0)
 end

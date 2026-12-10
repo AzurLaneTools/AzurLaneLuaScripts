@@ -40,7 +40,7 @@ slot0.Register = function(slot0)
 		if slot1.energy <= Ship.ENERGY_MID then
 			slot7, slot8 = slot1:getEnergyPrint()
 
-			if not GetSpriteFromAtlas("energy", slot7) then
+			if not LoadSprite("energy", slot7) then
 				warning("找不到疲劳")
 			end
 
@@ -53,7 +53,7 @@ slot0.Register = function(slot0)
 			cloneTplTo(uv0._starTpl, slot4)
 		end
 
-		if not GetSpriteFromAtlas("shiptype", shipType2print(slot1:getShipType())) then
+		if not LoadSprite("shiptype", shipType2print(slot1:getShipType())) then
 			warning("找不到船形, shipConfigId: " .. slot1.configId)
 		end
 

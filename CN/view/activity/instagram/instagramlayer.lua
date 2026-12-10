@@ -280,7 +280,7 @@ slot0.UpdateCommentList = function(slot0)
 			if slot3:GetType() == Instagram.TYPE_PLAYER_COMMENT then
 				slot6, slot7 = slot3:GetIcon()
 
-				setImageSprite(slot2:Find("main/head/icon"), GetSpriteFromAtlas(slot6, slot7))
+				setImageSprite(slot2:Find("main/head/icon"), LoadSprite(slot6, slot7))
 			else
 				setImageSprite(slot2:Find("main/head/icon"), LoadSprite("qicon/" .. slot3:GetIcon()), false)
 			end

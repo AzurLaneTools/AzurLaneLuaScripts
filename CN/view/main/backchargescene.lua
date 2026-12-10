@@ -200,9 +200,9 @@ slot0.showItemDetail = function(slot0, slot1)
 		end
 	end
 
-	slot0.detailIconTF.sprite = GetSpriteFromAtlas("chargeicon/1", "")
+	slot0.detailIconTF.sprite = LoadSprite("chargeicon/1", "")
 
-	LoadSpriteAsync(slot2, function (slot0)
+	LoadSpriteAsync(slot2, "", function (slot0)
 		if slot0 then
 			uv0.detailIconTF.sprite = slot0
 		end

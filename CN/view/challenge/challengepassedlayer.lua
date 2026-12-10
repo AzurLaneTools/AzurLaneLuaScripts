@@ -62,7 +62,7 @@ slot0.findUI = function(slot0)
 	slot0.squareContainer = slot0.slider:Find("SquareList")
 	slot0.squareTpl = slot0.slider:Find("Squre")
 	slot0.squareList = UIItemList.New(slot0.squareContainer, slot0.squareTpl)
-	slot0.sliderSC = GetComponent(slot0.slider, "Slider")
+	slot0.sliderSC = GetComponent(slot0.slider, typeof(Slider))
 end
 
 slot0.initData = function(slot0)
@@ -124,7 +124,11 @@ slot0.updatePainting = function(slot0, slot1, slot2, slot3, slot4)
 		end))
 	end
 
-	setPaintingPrefab(slot2, slot1, "chuanwu")
+	slot0._loader:GetPaintingPrefab({
+		slot2,
+		slot1,
+		"chuanwu"
+	}, false, nil)
 
 	if slot2:Find("fitter"):GetChild(0) then
 		slot7 = GetComponent(slot6, "MeshImage")
@@ -137,7 +141,11 @@ slot0.updatePainting = function(slot0, slot1, slot2, slot3, slot4)
 		end
 	end
 
-	setPaintingPrefabAsync(slot3, slot1, "chuanwu")
+	slot0._loader:GetPaintingPrefab({
+		slot3,
+		slot1,
+		"chuanwu"
+	}, true, nil)
 
 	if slot3:Find("fitter"):GetChild(0) then
 		slot7:GetComponent("Image").color = Color.New(1, 1, 1, 0.15)

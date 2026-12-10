@@ -4,7 +4,7 @@ slot0 = pg.GuildMsgBoxMgr
 
 slot0.Init = function(slot0, slot1)
 	pg.UIMgr.GetInstance():LoadingOn()
-	PoolMgr.GetInstance():GetUI("GuildMsgBoxUI", true, function (slot0)
+	LoadAnyAsync("ui/GuildMsgBoxUI", "", typeof(GameObject), function (slot0)
 		pg.DelegateInfo.New(uv0)
 
 		uv0._go = slot0

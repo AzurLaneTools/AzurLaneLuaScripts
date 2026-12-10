@@ -180304,6 +180304,60 @@ _G.pg.base.item_virtual_data_statistics[65562] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[65563] = {
+	drop_gold_max = 0,
+	name = "换装折扣券（冬日）",
+	display = "用于「换装商店」内购买所有冬日返场换装时享有300钻石优惠\n有效期至：2026年12月17日24时",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51693,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_300_school",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 65563,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[65564] = {
+	drop_gold_max = 0,
+	name = "换装折扣券（世界巡游 冬日赠礼）",
+	display = "用于「换装商店」内购买所有冬日返场与常驻换装时享有180钻石优惠\n有效期至：2026年12月30日 23:59:59",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51697,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_180_blackfriday",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 65564,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[65570] = {
 	drop_gold_max = 0,
 	name = "深谷病院调查纪念勋章",
@@ -193439,6 +193493,33 @@ _G.pg.base.item_virtual_data_statistics[67009] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[67021] = {
+	drop_gold_max = 0,
+	name = "训练点数",
+	display = "用于头像框活动兑换，活动结束后将会消失",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/xunliandianshu_261210",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67021,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[68081] = {
 	drop_gold_max = 0,
 	name = "友好度-{namecode:544}",
@@ -197039,6 +197120,33 @@ _G.pg.base.item_virtual_data_statistics[69984] = {
 			700
 		}
 	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[69986] = {
+	drop_gold_max = 0,
+	name = "换装折扣券（归航献礼）",
+	display = "用于「换装商店」内购买所有冬日返场与常驻换装时享有180钻石优惠\n有效期至：2026年12月30日 23:59:59",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 50681,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_180_blackfriday",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 69986,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
 }
 
 
@@ -204389,6 +204497,261 @@ _G.pg.base.item_virtual_data_statistics[86231] = {
 			1500
 		}
 	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86232] = {
+	drop_gold_max = 0,
+	name = "随机换装",
+	display = "不会被看到",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86232,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {
+		{
+			818011,
+			1250
+		},
+		{
+			499063,
+			1250
+		},
+		{
+			503021,
+			1250
+		},
+		{
+			9600141,
+			1250
+		},
+		{
+			299052,
+			1250
+		},
+		{
+			105174,
+			1250
+		},
+		{
+			201355,
+			1250
+		},
+		{
+			206023,
+			1250
+		}
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86233] = {
+	drop_gold_max = 0,
+	name = "随机换装",
+	display = "不会被看到",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86233,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {
+		{
+			305103,
+			850
+		},
+		{
+			199033,
+			840
+		},
+		{
+			405071,
+			840
+		},
+		{
+			303117,
+			840
+		},
+		{
+			307161,
+			840
+		},
+		{
+			806011,
+			830
+		},
+		{
+			305161,
+			830
+		},
+		{
+			207055,
+			830
+		},
+		{
+			499092,
+			830
+		},
+		{
+			805032,
+			830
+		},
+		{
+			307085,
+			820
+		},
+		{
+			137061,
+			820
+		}
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86234] = {
+	drop_gold_max = 0,
+	name = "随机换装",
+	display = [[
+从如下换装中随机获得1件未拥有的换装(如果所有换装都已拥有，则会转化为获得1080钻石) 
+各换装概率均等，包含换装如下：
+阿尔萨斯换装 盛夏的圣迹;
+{namecode:182}换装 轰鸣的银轮;
+{namecode:480}换装 金龙腾祥云;
+安克雷奇换装 海豚、海洋、游泳课;
+奇尔沙治换装 Allnight Charge;
+企业换装 Wind Catcher;
+柴郡换装 绚烂夜梦;
+恶毒换装 懒懒的白兔;
+{namecode:97}换装 海滨的白日美梦;
+圣路易斯换装 邮轮上的诱人午后;
+{namecode:18}换装 不思议国度的白兔;
+{namecode:182}换装 幻梦奇术;
+莫加多尔换装 嗅诊的护理天使;
+{namecode:480}换装 私密闲暇时;
+光荣换装 凉夜香雪;
+莫加多尔换装 静谧一隅的燥热;
+前卫换装 摇摆不定的伪装;
+{namecode:199}换装 盛夏的闲暇;
+维托里奥·维内托换装 拉斯佩齐亚之花;
+{namecode:97}换装 绮愿良宵;
+{namecode:197}换装 羞怯的蓝宝石;
+狮换装 沙滩的慵懒主宰;
+光辉换装 二人的学习时间;
+{namecode:516}换装 暗之龙，光之岸;
+{namecode:18}换装 最速兔兔的邀请函(?);
+{namecode:521}换装 微醺胜负;
+柴郡换装 音乐绚烂CaitSith;
+德文郡换装 红月下的恶魔;
+{namecode:448}换装 黑白的夜之主;
+斯特拉斯堡换装 赛场上的电子妖精;
+{namecode:427}换装 Final Lap;
+纳希莫夫海军上将换装 聚光灯下的初体验;
+{namecode:204}换装 丝竹喧阗;
+英仙座换装 慵懒的春光;
+可畏换装 纪念印记;
+{namecode:455}换装 浴室中的小小意外;
+卡律布狄斯换装 治愈的红闺;
+北卡罗来纳换装 秘密的换装练习？;
+{namecode:188}换装 花绽之乐章;
+{namecode:165}换装 心向何方的指导课;
+里诺换装 bunny·reno！;
+{namecode:463}换装 Mädchen Trümmer;
+肇和换装 松戏梅·其下;
+企业换装 雨霁于心晴之时;
+布雷斯特换装 良夜春景;
+那不勒斯换装 Dreamy Night;
+布雷斯特换装 苍海织歌;
+七省换装 相依偎的温度;
+波拉换装 水边的事故？;
+喀琅施塔得换装 突击行动开始！;
+{namecode:455}换装 闭店后的特别时光;
+雅努斯换装 万圣喵喵惊悚夜;
+{namecode:542}换装 Schwarzes Kaninchen;
+应瑞换装 松戏梅·其上;
+{namecode:161}换装 红鸢的闲暇片刻;
+可畏换装 值日时的春心萌动;
+{namecode:461}换装 永夜的赤之贵族;
+{namecode:546}换装 心动审讯练习中;
+{namecode:189}换装 八月恋夏;
+{namecode:531}换装 夏日防晒计划;
+{namecode:435}换装 未完成的圣诞惊喜;
+马塞纳换装 醉甜之泉;
+戈里齐亚换装 办公室的“隔阂”;
+{namecode:91}换装 朝凰来仪;
+拉斐尔换装 爱与美的秘密珍藏;
+{namecode:529}换装 天幕危机;
+君主换装 海滩享受计划;
+{namecode:311}换装 Electric Affection;
+{namecode:463}换装 一骑绝尘;
+巴尔的摩换装 迅疾的蓝星;
+霞飞-战斗天使换装 祝福的起步冲刺;
+{namecode:439}换装 苍翠的安眠曲;
+特拉法尔加换装 海风与夜语;
+{namecode:182}换装 相融一梦;
+{namecode:558}换装 水幕后的珍宝;
+{namecode:161}换装 碧波绮尾;
+冈依沙瓦号换装 真我的显影;
+艾伦·萨姆纳换装 Charming Rabbit;
+{namecode:479}换装 静雅之所的安逸;
+济安换装 异域绮梦;
+布莱默顿换装 功夫少女！;
+库尔斯克换装 雾中雪狼;
+{namecode:50}换装 阳光·沙滩·假日;
+拉·加利索尼埃换装 黑猫与南瓜之夜;
+{namecode:468}换装 清纯的“反派小姐”？;
+{namecode:226}换装 团子的诱惑;
+路易九世换装 微醺的静谧时光;
+{namecode:203}换装 热茶与女仆修行;
+伊丽莎白女王换装 Maid·My·Highness;
+{namecode:484}换装 腾龙戏春？;]],
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86234,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
 }
 
 

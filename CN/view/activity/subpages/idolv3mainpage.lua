@@ -50,7 +50,7 @@ slot0.ShowNextPainting = function(slot0)
 			end))
 		end,
 		function (slot0)
-			GetSpriteFromAtlasAsync("ui/activityuipage/idolv3mainpage_atlas", uv0, function (slot0)
+			LoadSpriteAsync("ui/activityuipage/idolv3mainpage_atlas", uv0, function (slot0)
 				uv0.paintTF:GetComponent(typeof(Image)).sprite = slot0
 
 				uv1()

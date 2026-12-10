@@ -11,8 +11,8 @@ slot0.LoadGrade = function(slot0, slot1)
 		"s"
 	})[slot3 + 1]
 
-	LoadImageSpriteAsync("battlescore/battle_score_" .. slot7 .. "/letter_" .. slot7, slot0.gradeIcon, true)
-	LoadImageSpriteAsync("battlescore/battle_score_" .. slot7 .. "/label_" .. slot7, slot0.gradeTxt, true)
+	LoadImageSpriteAsync("battlescore/battle_score_" .. slot7 .. "/letter_" .. slot7, "", slot0.gradeIcon, true)
+	LoadImageSpriteAsync("battlescore/battle_score_" .. slot7 .. "/label_" .. slot7, "", slot0.gradeTxt, true)
 
 	if slot1 then
 		slot1()

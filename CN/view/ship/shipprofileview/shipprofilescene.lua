@@ -36,7 +36,7 @@ slot0.getResource = function(slot0)
 end
 
 slot0.preload = function(slot0, slot1)
-	LoadSpriteAtlasAsync("bg/star_level_bg_" .. getProxy(CollectionProxy):getShipGroup(slot0.contextData.groupId):rarity2bgPrintForGet(slot0.contextData.showTrans), "", slot1)
+	LoadSpriteAsync("bg/star_level_bg_" .. getProxy(CollectionProxy):getShipGroup(slot0.contextData.groupId):rarity2bgPrintForGet(slot0.contextData.showTrans), "", slot1)
 end
 
 slot0.setShipGroup = function(slot0, slot1)
@@ -292,7 +292,7 @@ slot0.InitCommon = function(slot0)
 	slot5 = slot0.shipGroup
 	slot6 = slot5
 
-	setImageSprite(slot0.shipType, GetSpriteFromAtlas("shiptype", slot5.getShipType(slot6, slot0.showTrans)))
+	setImageSprite(slot0.shipType, LoadSprite("shiptype", slot5.getShipType(slot6, slot0.showTrans)))
 
 	slot0.labelName.text = slot0.shipGroup:getName(slot0.showTrans)
 	slot1 = slot0.shipGroup.shipConfig
@@ -307,27 +307,23 @@ slot0.InitCommon = function(slot0)
 end
 
 slot0.SetPainting = function(slot0, slot1, slot2)
-	slot0:RecyclePainting()
-
 	if slot2 and slot0.shipGroup.trans then
 		slot1 = slot0.shipGroup.groupConfig.trans_skin
 	end
 
 	slot3 = pg.ship_skin_template[slot1].painting
 
-	setPaintingPrefabAsync(slot0.painting, slot3, "chuanwu", function ()
+	slot0._loader:GetPaintingPrefab({
+		slot0.painting,
+		slot3,
+		"chuanwu"
+	}, true, function ()
 		setActive(uv0.commonPainting, true)
 	end)
 
 	slot0.paintingName = slot3
 
 	slot0:UpdateCryptolaliaBtn(slot1)
-end
-
-slot0.RecyclePainting = function(slot0)
-	if slot0.paintingName then
-		retPaintingPrefab(slot0.painting, slot0.paintingName)
-	end
 end
 
 slot0.FlushHearts = function(slot0)
@@ -345,47 +341,9 @@ slot0.LoadSkinBg = function(slot0, slot1)
 
 	if slot0.shipSkinBg ~= slot1 then
 		slot0.shipSkinBg = slot1
+		slot4 = pg.DynamicBgMgr.GetInstance()
 
-		slot3 = function()
-			slot0 = PoolMgr.GetInstance()
-			slot3 = uv0.shipGroup
-
-			slot0:GetUI("raritydesign" .. slot3:getRarity(uv0.showTrans), true, function (slot0)
-				uv0.designBg = slot0
-				uv0.designName = "raritydesign" .. uv0.shipGroup:getRarity(uv0.showTrans)
-
-				slot0.transform:SetParent(uv0.staticBg, false)
-
-				slot0.transform.localPosition = Vector3(1, 1, 1)
-				slot0.transform.localScale = Vector3(1, 1, 1)
-
-				slot0.transform:SetSiblingIndex(1)
-				SetTFLayerOrder(slot0.transform, LayerWeightConst.PAINTING_RARITY_DESIGN_LAYER)
-				setActive(slot0, true)
-			end)
-		end
-
-		slot4 = function()
-			slot0 = PoolMgr.GetInstance()
-			slot3 = uv0.shipGroup
-
-			slot0:GetUI("raritymeta" .. slot3:getRarity(uv0.showTrans), true, function (slot0)
-				uv0.metaBg = slot0
-				uv0.metaName = "raritymeta" .. uv0.shipGroup:getRarity(uv0.showTrans)
-
-				slot0.transform:SetParent(uv0.staticBg, false)
-
-				slot0.transform.localPosition = Vector3(1, 1, 1)
-				slot0.transform.localScale = Vector3(1, 1, 1)
-
-				slot0.transform:SetSiblingIndex(1)
-				setActive(slot0, true)
-			end)
-		end
-
-		slot6 = pg.DynamicBgMgr.GetInstance()
-
-		slot6:LoadBg(slot0, slot1, slot0.bg, slot0.staticBg, function (slot0)
+		slot4:LoadBg(slot0, slot1, slot0.bg, slot0.staticBg, function (slot0)
 			rtf(slot0).localPosition = Vector3(0, 0, 200)
 			rtf(slot0).anchorMin = Vector2.zero
 			rtf(slot0).anchorMax = Vector2.one
@@ -397,15 +355,29 @@ slot0.LoadSkinBg = function(slot0, slot1)
 					setActive(uv0.metaBg, false)
 				end
 
-				if uv0.designBg and uv0.designName ~= "raritydesign" .. uv0.shipGroup:getRarity(uv0.showTrans) then
-					PoolMgr.GetInstance():ReturnUI(uv0.designName, uv0.designBg)
+				if not uv0.requestDesign or uv0.designName ~= "raritydesign" .. uv0.shipGroup:getRarity(uv0.showTrans) then
+					if uv0.requestDesign then
+						uv0._loader:CancelRequest(uv0.requestDesign)
 
-					uv0.designBg = nil
-				end
+						uv0.requestDesign = nil
+					end
 
-				if not uv0.designBg then
-					uv2()
-				else
+					slot3 = uv0.shipGroup
+					uv0.designName = "raritydesign" .. slot3:getRarity(uv0.showTrans)
+					slot2 = uv0._loader
+					uv0.requestDesign = slot2:GetPrefab("ui/" .. uv0.designName, "", true, function (slot0)
+						uv0.designBg = slot0
+
+						slot0.transform:SetParent(uv0.staticBg, false)
+
+						slot0.transform.localPosition = Vector3(1, 1, 1)
+						slot0.transform.localScale = Vector3(1, 1, 1)
+
+						slot0.transform:SetSiblingIndex(1)
+						SetTFLayerOrder(slot0.transform, LayerWeightConst.PAINTING_RARITY_DESIGN_LAYER)
+						setActive(slot0, true)
+					end)
+				elseif uv0.designBg then
 					setActive(uv0.designBg, true)
 				end
 			elseif uv0.metaMainBg and uv1 == uv0.metaMainBg then
@@ -413,15 +385,29 @@ slot0.LoadSkinBg = function(slot0, slot1)
 					setActive(uv0.designBg, false)
 				end
 
-				if uv0.metaBg and uv0.metaName ~= "raritymeta" .. uv0.shipGroup:getRarity(uv0.showTrans) then
-					PoolMgr.GetInstance():ReturnUI(uv0.metaName, uv0.metaBg)
+				if not uv0.requestMeta or uv0.metaName ~= "raritydesign" .. uv0.shipGroup:getRarity(uv0.showTrans) then
+					if uv0.requestMeta then
+						uv0._loader:CancelRequest(uv0.requestMeta)
 
-					uv0.metaBg = nil
-				end
+						uv0.requestMeta = nil
+					end
 
-				if not uv0.metaBg then
-					uv3()
-				else
+					slot3 = uv0.shipGroup
+					uv0.metaName = "raritymeta" .. slot3:getRarity(uv0.showTrans)
+					slot2 = uv0._loader
+					uv0.requestMeta = slot2:GetPrefab("ui/" .. uv0.metaName, "", true, function (slot0)
+						uv0.metaBg = slot0
+						uv0.metaName = "raritymeta" .. uv0.shipGroup:getRarity(uv0.showTrans)
+
+						slot0.transform:SetParent(uv0.staticBg, false)
+
+						slot0.transform.localPosition = Vector3(1, 1, 1)
+						slot0.transform.localScale = Vector3(1, 1, 1)
+
+						slot0.transform:SetSiblingIndex(1)
+						setActive(slot0, true)
+					end)
+				elseif uv0.metaBg then
 					setActive(uv0.metaBg, true)
 				end
 			else
@@ -522,7 +508,7 @@ slot0.ShiftSkin = function(slot0, slot1)
 
 	slot2 = nil
 
-	LoadSpriteAtlasAsync("ui/share/btn_l2d_atlas", slot1 and slot1.spine_use_live2d == 1 and "spine_painting_bg" or "live2d_bg", function (slot0)
+	LoadSpriteAsync("ui/share/btn_l2d_atlas", slot1 and slot1.spine_use_live2d == 1 and "spine_painting_bg" or "live2d_bg", function (slot0)
 		GetComponent(uv0.blurPanel:Find("L2D_btn"), typeof(Image)).sprite = slot0
 		GetComponent(uv0.blurPanel:Find("L2D_btn/img"), typeof(Image)).sprite = slot0
 
@@ -1047,7 +1033,6 @@ slot0.willExit = function(slot0)
 	slot0.live2DBtn:Dispose()
 	slot0.cvLoader:Dispose()
 	slot0:ReturnModel()
-	slot0:RecyclePainting()
 	_.each(slot0.skinBtns or {}, function (slot0)
 		slot0:Dispose()
 	end)

@@ -156,32 +156,22 @@ slot0.RevertCameraSettings = function(slot0)
 end
 
 slot0.SetVolumeProfile = function(slot0, slot1, slot2)
-	if slot0.cameraVolume then
-		slot0:RevertVolumeProfile()
-	end
+	slot0:RevertVolumeProfile()
 
-	slot0.volumeRequest = {}
-	slot4 = slot0:GetLoader()
-
-	slot4:GetPrefab("dorm3d/effect/volume/" .. slot1, "", function (slot0)
-		if uv0.volumeRequest ~= uv1 then
-			uv0:GetLoader():ReturnPrefab(slot0)
-
-			return
-		end
-
+	slot3 = slot0:GetLoader()
+	slot0.volumeRequest = slot3:GetPrefab("dorm3d/effect/volume/" .. slot1, "", true, function (slot0)
 		uv0.cameraVolume = slot0
 	end)
 end
 
 slot0.RevertVolumeProfile = function(slot0)
-	slot0.volumeRequest = nil
+	if slot0.volumeRequest then
+		slot0:GetLoader():CancelRequest(slot0.volumeRequest)
 
-	if slot0.cameraVolume then
-		slot0:GetLoader():ReturnPrefab(slot0.cameraVolume)
-
-		slot0.cameraVolume = nil
+		slot0.volumeRequest = nil
 	end
+
+	slot0.cameraVolume = nil
 end
 
 slot0.OnDispose = function(slot0)

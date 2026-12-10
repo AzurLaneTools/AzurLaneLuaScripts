@@ -1,5 +1,4 @@
 slot0 = class("BossRushKurskScene", import("view.activity.BossRush.BossRushBaseScene"))
-slot1 = require("Mgr/Pool/PoolPlural")
 slot0.DISPLAY = {
 	STORY = 2,
 	BATTLE = 1
@@ -25,15 +24,9 @@ slot0.ResUISettings = function(slot0)
 	return true
 end
 
-slot0.Ctor = function(slot0)
-	uv0.super.Ctor(slot0)
-
-	slot0.loader = AutoLoader.New()
-end
-
 slot0.preload = function(slot0, slot1)
 	existCall(slot1)
-	slot0.loader:LoadBundle(slot0:GetAtalsName())
+	slot0._loader:StoreBundle(slot0:GetAtalsName())
 end
 
 slot0.init = function(slot0)
@@ -74,7 +67,7 @@ slot0.init = function(slot0)
 
 	setActive(slot2, false)
 
-	slot0.plural = uv0.New(slot2, 32)
+	slot0.plural = PoolUtil.New(slot2, 32)
 	slot0.linksContainer = slot0._tf:Find("Links")
 	slot0.links = {}
 	slot0.storyBar = slot0._tf:Find("Story/StoryBar")
@@ -277,7 +270,7 @@ slot0.UpdateBattle = function(slot0)
 	setText(slot0.ptText, slot0.ptActivity.data1)
 end
 
-slot2 = {
+slot1 = {
 	"story_bar_green",
 	"story_bar_yellow",
 	"story_bar_purple"
@@ -293,10 +286,10 @@ slot0.UpdateStory = function(slot0)
 		slot4 = slot1:IsReaded()
 
 		if slot1:GetType() == BossRushStoryNode.NODE_TYPE.NORMAL then
-			uv0.loader:GetSprite(uv0:GetAtalsName(), slot3 and "story_green_active" or "story_green", slot2:GetChild(0), true)
+			uv0._loader:GetImageSprite(uv0:GetAtalsName(), slot3 and "story_green_active" or "story_green", slot2:GetChild(0), true)
 		elseif slot5 == BossRushStoryNode.NODE_TYPE.EVENT then
 			setActive(slot2, slot3)
-			uv0.loader:GetSprite(uv0:GetAtalsName(), slot3 and "story_yellow_active" or "story_yellow", slot2:GetChild(0), true)
+			uv0._loader:GetImageSprite(uv0:GetAtalsName(), slot3 and "story_yellow_active" or "story_yellow", slot2:GetChild(0), true)
 		elseif slot5 == BossRushStoryNode.NODE_TYPE.BATTLE then
 			-- Nothing
 		end
@@ -304,7 +297,7 @@ slot0.UpdateStory = function(slot0)
 		if slot3 then
 			setAnchoredPosition(uv0.storyBar, uv0._tf:Find("Story"):InverseTransformPoint(slot2.position))
 			setText(uv0.storyBar:Find("Text"), slot1:GetName())
-			uv0.loader:GetSprite(uv0:GetAtalsName(), uv1[slot5], uv0.storyBar, true)
+			uv0._loader:GetImageSprite(uv0:GetAtalsName(), uv1[slot5], uv0.storyBar, true)
 			onButton(uv0, uv0.storyBar, function ()
 				uv1:PlayStory(uv0:GetStory(), function ()
 					uv0:UpdateView()
@@ -459,7 +452,13 @@ end
 
 slot0.willExit = function(slot0)
 	slot0:ReturnLinks(true)
-	slot0.loader:Clear()
+
+	if slot0.plural then
+		slot0.plural:Clear()
+
+		slot0.plural = nil
+	end
+
 	uv0.super.willExit(slot0)
 end
 

@@ -362,7 +362,22 @@ pg.world_boss_level.all = {
 	357,
 	358,
 	359,
-	360
+	360,
+	361,
+	362,
+	363,
+	364,
+	365,
+	366,
+	367,
+	368,
+	369,
+	370,
+	371,
+	372,
+	373,
+	374,
+	375
 }
 pg.base = pg.base or {}
 pg.base.world_boss_level = {}
@@ -7570,6 +7585,306 @@ end)()
 			{
 				1,
 				3025,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[361] = {
+		hp = 72000,
+		enemy_id = 295361,
+		expedition_id = 296361,
+		id = 361,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[362] = {
+		hp = 78000,
+		enemy_id = 295362,
+		expedition_id = 296362,
+		id = 362,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[363] = {
+		hp = 84000,
+		enemy_id = 295363,
+		expedition_id = 296363,
+		id = 363,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[364] = {
+		hp = 101000,
+		enemy_id = 295364,
+		expedition_id = 296364,
+		id = 364,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[365] = {
+		hp = 159000,
+		enemy_id = 295365,
+		expedition_id = 296365,
+		id = 365,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[366] = {
+		hp = 217000,
+		enemy_id = 295366,
+		expedition_id = 296366,
+		id = 366,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[367] = {
+		hp = 334000,
+		enemy_id = 295367,
+		expedition_id = 296367,
+		id = 367,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[368] = {
+		hp = 450000,
+		enemy_id = 295368,
+		expedition_id = 296368,
+		id = 368,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[369] = {
+		hp = 566000,
+		enemy_id = 295369,
+		expedition_id = 296369,
+		id = 369,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[370] = {
+		hp = 697000,
+		enemy_id = 295370,
+		expedition_id = 296370,
+		id = 370,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[371] = {
+		hp = 871000,
+		enemy_id = 295371,
+		expedition_id = 296371,
+		id = 371,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[372] = {
+		hp = 1133000,
+		enemy_id = 295372,
+		expedition_id = 296372,
+		id = 372,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[373] = {
+		hp = 1452000,
+		enemy_id = 295373,
+		expedition_id = 296373,
+		id = 373,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[374] = {
+		hp = 1801000,
+		enemy_id = 295374,
+		expedition_id = 296374,
+		id = 374,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
+				100
+			}
+		}
+	}
+	pg.base.world_boss_level[375] = {
+		hp = 2150000,
+		enemy_id = 295375,
+		expedition_id = 296375,
+		id = 375,
+		drop_show_self = {
+			{
+				1,
+				3026,
+				100
+			}
+		},
+		drop_show_other = {
+			{
+				1,
+				3026,
 				100
 			}
 		}

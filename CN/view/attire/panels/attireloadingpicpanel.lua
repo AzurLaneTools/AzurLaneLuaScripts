@@ -24,11 +24,9 @@ slot0.Update = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	slot0.resLoader:Clear()
 end
 
 slot0.initData = function(slot0)
-	slot0.resLoader = AutoLoader.New()
 	slot0.loadingPicProxy = getProxy(LoadingPicProxy)
 	slot0.picInfoList = slot0:initPicInfoList()
 	slot0.curFilterMode = uv0.FilterMode.All
@@ -274,7 +272,6 @@ slot0.updateCountText = function(slot0)
 end
 
 slot0.updateAllPicTplList = function(slot0)
-	slot0.resLoader:Clear()
 	setActive(slot0.emptyViewTF, #slot0.curPicInfoListForShow == 0)
 	setActive(slot0.scrollViewTF, #slot0.curPicInfoListForShow > 0)
 
@@ -355,10 +352,10 @@ slot0.setImage = function(slot0, slot1, slot2)
 
 	if not IsNil(GetComponent(slot1, typeof(Image)).sprite) then
 		if string.lower(slot5.name) ~= string.lower(slot4) then
-			slot0.resLoader:LoadSprite(slot3, slot4, slot1, false)
+			slot0._loader:GetImageSprite(slot3, slot4, slot1, false)
 		end
 	else
-		slot0.resLoader:LoadSprite(slot3, slot4, slot1, false)
+		slot0._loader:GetImageSprite(slot3, slot4, slot1, false)
 	end
 end
 

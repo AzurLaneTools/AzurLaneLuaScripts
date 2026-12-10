@@ -8,9 +8,9 @@ end
 slot0.OnInit = function(slot0)
 	uv0.super.OnInit(slot0)
 
-	slot1 = PoolMgr.GetInstance()
+	slot1 = slot0._loader()
 
-	slot1:GetUI(uv1, false, function (slot0)
+	slot1:GetPrefab("ui/" .. uv1, "", false, function (slot0)
 		uv0.buttons = slot0
 	end)
 
@@ -89,11 +89,6 @@ slot0.UpdateButtons = function(slot0)
 			end))
 		end
 	end
-end
-
-slot0.OnDestroy = function(slot0)
-	PoolMgr.GetInstance():ReturnUI(uv0, slot0.buttons)
-	uv1.super.OnDestroy(slot0)
 end
 
 return slot0

@@ -272,7 +272,7 @@ slot0.initSort = function(slot0)
 		slot6 = slot4 <= slot0.sortContain.childCount and slot0.sortContain:GetChild(slot4 - 1) or cloneTplTo(slot0.sortTpl, slot0.sortContain)
 
 		setActive(slot6, true)
-		setImageSprite(findTF(slot6, "Image"), GetSpriteFromAtlas("ui/equipmentui_atlas", slot5.spr), true)
+		setImageSprite(findTF(slot6, "Image"), LoadSprite("ui/equipmentui_atlas", slot5.spr), true)
 		onToggle(slot0, slot6, function (slot0)
 			if slot0 then
 				uv0.contextData.sortData = uv1
@@ -390,7 +390,7 @@ slot0.updateEquipmentCount = function(slot0)
 end
 
 slot0.filterEquipment = function(slot0)
-	GetSpriteFromAtlasAsync("ui/share/index_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", function (slot0)
+	LoadSpriteAsync("ui/share/index_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", function (slot0)
 		setImageSprite(uv0.indexBtn, slot0, true)
 	end)
 	(function ()
@@ -435,7 +435,7 @@ slot0.filterEquipment = function(slot0)
 		end
 	end)()
 	slot0:UpdateCraftCount()
-	setImageSprite(slot0.sortBtn:Find("Image"), GetSpriteFromAtlas("ui/equipmentui_atlas", slot0.contextData.sortData.spr), true)
+	setImageSprite(slot0.sortBtn:Find("Image"), LoadSprite("ui/equipmentui_atlas", slot0.contextData.sortData.spr), true)
 	setActive(slot0.sortImgAsc, slot0.asc)
 	setActive(slot0.sortImgDec, not slot0.asc)
 end

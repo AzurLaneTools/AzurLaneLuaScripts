@@ -92,9 +92,9 @@ slot0.init = function(slot0)
 	slot0.btnOperation = slot0.rtTopBottom:Find("btn/operation")
 	slot0.btnSupply = slot0.rtTopBottom:Find("btn/supply")
 	slot0.btnDockyard = slot0.rtTopBottom:Find("btn/dockyard")
-	slot0.resPanel = WorldResource.New()
+	slot0.resPanel = WorldResource.New(slot0.rtTop:Find("title/resources"), slot0.event)
 
-	slot0.resPanel._tf:SetParent(slot0.rtTop:Find("title/resources"), false)
+	slot0.resPanel:ExecuteAction("Show")
 
 	slot0.rtTaskWindow = slot0._tf:Find("task_window")
 	slot0.wsTasks = {}
@@ -192,7 +192,7 @@ slot0.willExit = function(slot0)
 
 	slot0.port = nil
 
-	slot0.resPanel:exit()
+	slot0.resPanel:Destroy()
 
 	slot0.resPanel = nil
 
@@ -224,7 +224,11 @@ end
 slot0.UpdatePainting = function(slot0, slot1, slot2)
 	slot0.paintingName = slot1
 
-	setPaintingPrefab(slot0.rtPainting, slot1, "chuanwu")
+	slot0._loader:GetPaintingPrefab({
+		slot0.rtPainting,
+		slot1,
+		"chuanwu"
+	}, false, nil)
 
 	if slot2 then
 		slot0:AddGlitchArtEffectForPating(slot0.rtPainting)
@@ -250,12 +254,9 @@ slot0.RecyclePainting = function(slot0, slot1)
 		end
 
 		setGray(slot1, false, true)
+		slot0._loader:RemoveInst(slot1)
 
-		slot3 = slot1:Find("fitter"):GetChild(0)
-
-		retPaintingPrefab(slot1, slot3.name)
-
-		if slot3:Find("temp_mask") then
+		if slot1:Find("fitter"):GetChild(0):Find("temp_mask") then
 			Destroy(slot4)
 		end
 	end
@@ -393,7 +394,7 @@ end
 slot0.SetPlayer = function(slot0, slot1)
 	slot0.player = slot1
 
-	slot0.resPanel:setPlayer(slot1)
+	slot0.resPanel:ActionInvoke("setPlayer", slot1)
 end
 
 slot0.SetAtlas = function(slot0, slot1)

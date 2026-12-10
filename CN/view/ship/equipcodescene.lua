@@ -402,7 +402,7 @@ slot0.init = function(slot0)
 			onButton(uv0, slot2, function ()
 				slot0 = {}
 
-				if uv0 and PlayerPrefs.GetInt("QUICK_CHANGE_EQUIP", 1) == 1 then
+				if uv0 and SettingsConst.GetConfigSettingsActivate(SettingsConst.ConfirmOnQuickChangeEquip) then
 					table.insert(slot0, function (slot0)
 						uv0:emit(uv1.ON_SPWEAPON, {
 							quickFlag = true,
@@ -439,7 +439,7 @@ slot0.init = function(slot0)
 
 				slot0 = {}
 
-				if uv0 and PlayerPrefs.GetInt("QUICK_CHANGE_EQUIP", 1) == 1 then
+				if uv0 and SettingsConst.GetConfigSettingsActivate(SettingsConst.ConfirmOnQuickChangeEquip) then
 					table.insert(slot0, function (slot0)
 						uv0:emit(uv1.ON_EQUIPMENT, {
 							quickFlag = true,

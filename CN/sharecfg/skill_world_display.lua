@@ -104,7 +104,9 @@ pg.skill_world_display.all = {
 	802361,
 	802362,
 	802431,
-	802432
+	802432,
+	802471,
+	802472
 }
 pg.base = pg.base or {}
 pg.base.skill_world_display = {}
@@ -4496,6 +4498,20 @@ end)()
 		desc_get = "",
 		id = 802432,
 		desc = "【大型作战效果】\n主炮每进行10次攻击，触发一轮特殊弹幕II，与精英舰队或BOSS舰队交战时，自身受到的所有伤害降低6%",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802471] = {
+		desc_get = "",
+		id = 802471,
+		desc = "【大型作战效果】\n主炮每进行12次攻击，触发一轮特殊弹幕I，与精英舰队或BOSS舰队交战时，自身造成的所有伤害提高3%",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802472] = {
+		desc_get = "",
+		id = 802472,
+		desc = "【大型作战效果】\n主炮每进行8次攻击，触发一轮特殊弹幕II，与精英舰队或BOSS舰队交战时，自身造成的所有伤害提高8%",
 		desc_get_add = {},
 		desc_add = {}
 	}

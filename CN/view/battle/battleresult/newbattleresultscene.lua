@@ -161,7 +161,7 @@ slot0.Adjustion = function(slot0)
 end
 
 slot1 = function(slot0)
-	if getProxy(SettingsProxy):IsDisplayResultPainting() then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.DisplayBattleResultPainting) then
 		return
 	end
 

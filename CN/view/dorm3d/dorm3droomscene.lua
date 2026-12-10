@@ -1757,7 +1757,7 @@ slot0.PopFavorTrigger = function(slot0, slot1)
 		if slot6.effect and slot6.effect ~= "" then
 			if not slot11:Find(slot6.effect .. "(Clone)") then
 				table.insert(slot10, function (slot0)
-					LoadAndInstantiateAsync("Dorm3D/Effect/Prefab/ExpressionUI", "uifx_dorm3d_yinfu01", function (slot0)
+					LoadAnyAsync("Dorm3D/Effect/Prefab/ExpressionUI/uifx_dorm3d_yinfu01", "", typeof(GameObject), function (slot0)
 						setParent(slot0, uv0)
 
 						uv1 = tf(slot0)

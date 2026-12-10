@@ -50,7 +50,7 @@ slot0.UpdateDropShow = function(slot0, slot1)
 
 	slot2 = uv0.GetDropConfig(slot1)
 
-	LoadImageSpriteAsync("educateprops/" .. slot2.icon, findTF(slot0, "frame/icon"))
+	LoadImageSpriteAsync("educateprops/" .. slot2.icon, "", findTF(slot0, "frame/icon"))
 	setText(findTF(slot0, "frame/count_bg/count"), "x" .. slot1.number)
 	setText(findTF(slot0, "name_bg/name"), shortenString(slot2.name, 5))
 

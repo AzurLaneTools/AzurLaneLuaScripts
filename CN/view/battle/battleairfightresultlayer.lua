@@ -50,8 +50,8 @@ slot0.setGradeLabel = function(slot0)
 		"s"
 	})[slot7 + 1]
 
-	LoadImageSpriteAsync("battlescore/battle_score_" .. slot6 .. "/letter_" .. slot6, slot0._tf:Find("grade/Xyz/bg13"), false)
-	LoadImageSpriteAsync("battlescore/battle_score_" .. slot6 .. "/label_" .. slot6, slot0._tf:Find("grade/Xyz/bg14"), false)
+	LoadImageSpriteAsync("battlescore/battle_score_" .. slot6 .. "/letter_" .. slot6, "", slot0._tf:Find("grade/Xyz/bg13"), false)
+	LoadImageSpriteAsync("battlescore/battle_score_" .. slot6 .. "/label_" .. slot6, "", slot0._tf:Find("grade/Xyz/bg14"), false)
 end
 
 slot0.didEnter = function(slot0)
@@ -136,7 +136,11 @@ slot0.showPainting = function(slot0)
 
 	slot0.paintingName = "yanzhan"
 
-	setPaintingPrefabAsync(slot0._painting, slot0.paintingName, "jiesuan", function ()
+	slot0._loader:GetPaintingPrefab({
+		slot0._painting,
+		slot0.paintingName,
+		"jiesuan"
+	}, true, function ()
 		if findTF(uv0._painting, "fitter").childCount > 0 then
 			ShipExpressionHelper.SetExpression(findTF(uv0._painting, "fitter"):GetChild(0), uv0.paintingName, "win_mvp")
 		end

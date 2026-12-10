@@ -233,9 +233,9 @@ slot0.setFleet = function(slot0, slot1)
 	slot2 = slot0.itemVO:getWorldItemType()
 
 	for slot6, slot7 in pairs(slot0._shipTFList) do
-		if not IsNil(slot7:Find("buff/bg/levelup(Clone)")) then
-			PoolMgr.GetInstance():ReturnUI("levelup", slot8)
-		end
+		slot8 = slot7:Find("buff/bg/levelup(Clone)")
+
+		slot0._loader:RemoveInst(slot7)
 	end
 
 	removeAllChildren(slot0.shipsContainer)
@@ -333,17 +333,16 @@ slot0.OnUpdateShipBuff = function(slot0)
 			end
 
 			if IsNil(slot7:Find("buff/bg/levelup(Clone)")) then
-				slot13 = PoolMgr.GetInstance()
+				if not slot0._loader:GetInstRequest(slot7) then
+					slot13 = slot0._loader
+					slot16 = slot0._loader
 
-				slot13:GetUI("levelup", true, function (slot0)
-					if IsNil(uv0._tf) then
-						PoolMgr.GetInstance():ReturnUI("levelup", slot0)
-					else
-						setParent(slot0, uv1:Find("buff/bg"))
+					slot13:RegisterInst(slot7, slot16:GetPrefab("ui/levelup", "", true, function (slot0)
+						setParent(slot0, uv0:Find("buff/bg"))
 						setActive(slot0, false)
 						setActive(slot0, true)
-					end
-				end)
+					end))
+				end
 			else
 				setActive(slot12, false)
 				setActive(slot12, true)

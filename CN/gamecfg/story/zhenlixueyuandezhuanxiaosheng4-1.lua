@@ -160,7 +160,7 @@ return {
 			actor = 702130,
 			NextIcon = 1,
 			hidePaintObj = true,
-			say = "当然可以。来，做到我身边吧。",
+			say = "当然可以。来，坐到我身边吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

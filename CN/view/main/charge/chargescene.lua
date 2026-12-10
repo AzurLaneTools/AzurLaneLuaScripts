@@ -120,9 +120,13 @@ slot0.init = function(slot0)
 		slot10 = Ship.New({
 			configId = 312011
 		})
-		slot11 = slot10:getPainting()
+		slot12 = slot0._loader
 
-		LoadPaintingPrefabAsync(slot0.painting, slot11, slot11, "mainNormal", function ()
+		slot12:GetPaintingPrefab({
+			slot0.painting,
+			slot10:getPainting(),
+			"mainNormal"
+		}, true, function ()
 			uv0.loading = false
 		end)
 	else

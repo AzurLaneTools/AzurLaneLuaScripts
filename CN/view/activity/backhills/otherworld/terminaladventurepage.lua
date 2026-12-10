@@ -63,7 +63,7 @@ slot0.InitPtUI = function(slot0)
 	slot2 = slot0.ptData
 	slot2 = slot2:GetRes()
 
-	LoadImageSpriteAsync(slot2:getIcon(), slot0.ptIconTF, false)
+	LoadImageSpriteAsync(slot2:getIcon(), "", slot0.ptIconTF, false)
 
 	slot1 = slot0.awardUIList
 

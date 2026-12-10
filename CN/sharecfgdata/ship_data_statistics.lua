@@ -464611,7 +464611,7 @@ _G.pg.base.ship_data_statistics[9701141] = {
 	summon_offset = 0,
 	scale = 100,
 	raid_distance = 0,
-	english_name = "Soobrazitelny.META",
+	english_name = "Kersaint·META",
 	oxy_cost = 0,
 	skin_id = 9701140,
 	attack_duration = 0,
@@ -464741,7 +464741,7 @@ _G.pg.base.ship_data_statistics[9701142] = {
 	summon_offset = 0,
 	scale = 100,
 	raid_distance = 0,
-	english_name = "Soobrazitelny.META",
+	english_name = "Kersaint·META",
 	oxy_cost = 0,
 	skin_id = 9701140,
 	attack_duration = 0,
@@ -464871,7 +464871,7 @@ _G.pg.base.ship_data_statistics[9701143] = {
 	summon_offset = 0,
 	scale = 100,
 	raid_distance = 0,
-	english_name = "Soobrazitelny.META",
+	english_name = "Kersaint·META",
 	oxy_cost = 0,
 	skin_id = 9701140,
 	attack_duration = 0,
@@ -465001,7 +465001,7 @@ _G.pg.base.ship_data_statistics[9701144] = {
 	summon_offset = 0,
 	scale = 100,
 	raid_distance = 0,
-	english_name = "Soobrazitelny.META",
+	english_name = "Kersaint·META",
 	oxy_cost = 0,
 	skin_id = 9701140,
 	attack_duration = 0,
@@ -465112,6 +465112,526 @@ _G.pg.base.ship_data_statistics[9701144] = {
 	gift_dislike = {
 		180003,
 		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701151] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "可怖·META",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9701151,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Le Terrible.META",
+	oxy_cost = 0,
+	skin_id = 9701150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		380,
+		33,
+		51,
+		26,
+		0,
+		73,
+		0,
+		52,
+		83,
+		54,
+		75,
+		48
+	},
+	attrs_growth = {
+		7704,
+		419,
+		690,
+		355,
+		0,
+		507,
+		0,
+		706,
+		1096,
+		0,
+		0,
+		641
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.4,
+		1.2,
+		1.15
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"LeTerribleMETA"
+	},
+	gift_dislike = {
+		180002,
+		180008
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701152] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "可怖·META",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9701152,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Le Terrible.META",
+	oxy_cost = 0,
+	skin_id = 9701150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		473,
+		41,
+		64,
+		32,
+		0,
+		73,
+		0,
+		52,
+		83,
+		54,
+		75,
+		60
+	},
+	attrs_growth = {
+		7704,
+		419,
+		690,
+		355,
+		0,
+		507,
+		0,
+		706,
+		1096,
+		0,
+		0,
+		641
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.45,
+		1.2,
+		1.15
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"LeTerribleMETA"
+	},
+	gift_dislike = {
+		180002,
+		180008
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701153] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "可怖·META",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9701153,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Le Terrible.META",
+	oxy_cost = 0,
+	skin_id = 9701150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		658,
+		58,
+		89,
+		45,
+		0,
+		73,
+		0,
+		52,
+		83,
+		54,
+		75,
+		84
+	},
+	attrs_growth = {
+		7704,
+		419,
+		690,
+		355,
+		0,
+		507,
+		0,
+		706,
+		1096,
+		0,
+		0,
+		641
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.55,
+		1.2,
+		1.15
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"LeTerribleMETA"
+	},
+	gift_dislike = {
+		180002,
+		180008
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9701154] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 1,
+	name = "可怖·META",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9701154,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Le Terrible.META",
+	oxy_cost = 0,
+	skin_id = 9701150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		936,
+		83,
+		126,
+		64,
+		0,
+		73,
+		0,
+		52,
+		83,
+		54,
+		75,
+		119
+	},
+	attrs_growth = {
+		7704,
+		419,
+		690,
+		355,
+		0,
+		507,
+		0,
+		706,
+		1096,
+		0,
+		0,
+		641
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.6,
+		1.25,
+		1.2
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"LeTerribleMETA"
+	},
+	gift_dislike = {
+		180002,
+		180008
 	}
 }
 

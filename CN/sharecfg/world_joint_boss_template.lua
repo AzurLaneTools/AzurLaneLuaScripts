@@ -26,7 +26,8 @@ pg.world_joint_boss_template.all = {
 	21,
 	22,
 	23,
-	24
+	24,
+	25
 }
 pg.base = pg.base or {}
 pg.base.world_joint_boss_template = {}
@@ -643,7 +644,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[19] = {
 		name = "茳·META",
 		boss_level_id = 271,
-		state = "stop",
+		state = "always",
 		item_id = 100000,
 		painting = "jiangfeng",
 		meta_id = 970108,
@@ -780,6 +781,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[23] = {
 		name = "布里斯托尔·META",
 		boss_level_id = 331,
+		state = "stop",
 		item_id = 100000,
 		painting = "bulisituoer",
 		meta_id = 970112,
@@ -801,32 +803,6 @@ pg.base.world_joint_boss_template = {}
 				"战斗一段时间后，布里斯托尔·META的提灯下会出现一些神秘的生物——但对敌我双方似乎没有太大影响？\n受神秘生物的影响，敌我双方单位<color=#92fc63>命中小幅度下降</color>。"
 			}
 		},
-		state = {
-			{
-				{
-					2026,
-					6,
-					5
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					4
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		p_offset = {
 			-392,
 			457,
@@ -843,6 +819,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[24] = {
 		name = "萨拉托加·META",
 		boss_level_id = 346,
+		state = "stop",
 		item_id = 100000,
 		painting = "salatuojia",
 		meta_id = 970710,
@@ -863,32 +840,6 @@ pg.base.world_joint_boss_template = {}
 				"萨拉托加meta初始装甲类型为中甲，之后每隔25秒会在<color=#92fc63>中甲与重甲之间切换</color>（以右上倒计时为准），每次切换时都会释放一轮舰载机。"
 			}
 		},
-		state = {
-			{
-				{
-					2026,
-					9,
-					4
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					10
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		p_offset = {
 			-392,
 			483,
@@ -898,6 +849,69 @@ pg.base.world_joint_boss_template = {}
 		p_offset_other = {
 			261,
 			523,
+			0.7,
+			0.7
+		}
+	}
+	pg.base.world_joint_boss_template[25] = {
+		name = "可怖·META",
+		boss_level_id = 361,
+		item_id = 100000,
+		painting = "kebu",
+		meta_id = 970115,
+		id = 25,
+		description = {
+			{
+				"书库管理员",
+				1,
+				"可怖·META可在战斗中借助多本魔导书进行攻击。每次咏唱持续5秒，期间受到一定伤害会被打断。咏唱成功时，<color=#92fc63>根据自身当前耐久百分比触发对应魔法攻击</color>，并永久提升自身5%伤害。\n<color=#92fc63>咏唱魔法以70%与40%耐久百分比为临界点</color>，分别对应<color=#ff0000>火</color>、<color=#00ffff>冰</color>、<color=#ff00ff>雷</color>三种属性。\n无论咏唱成功与否都会在上一次咏唱开始的10秒后进行下一次咏唱。"
+			},
+			{
+				"高速咏唱",
+				1,
+				"可怖·META战斗中每损失25%最大耐久或咏唱失败一次，便会为自身添加一枚印记，咏唱开始时自身若拥有印记，则会<color=#92fc63>消耗一枚印记使咏唱立即完成</color>。"
+			},
+			{
+				"终幕审判",
+				2,
+				"可怖·META在倒计时10秒时进行最后一次咏唱，该次咏唱成功会改为发动「终幕审判」技能，使<color=#92fc63>我方先锋舰队全体一瞬间损失10%最大耐久，后续无法移动、开火直至战斗结束</color>。"
+			}
+		},
+		state = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					3,
+					11
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		p_offset = {
+			-384,
+			463,
+			0.75,
+			0.75
+		},
+		p_offset_other = {
+			288,
+			492,
 			0.7,
 			0.7
 		}

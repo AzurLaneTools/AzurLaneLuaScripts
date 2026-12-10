@@ -1,5 +1,9 @@
 slot0 = class("GuildMemberCard")
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	slot0.go = slot1
 	slot0.tf = tf(slot1)
@@ -33,7 +37,7 @@ slot0.Update = function(slot0, slot1, slot2)
 		configId = slot1.icon,
 		skin_id = slot1.skinId,
 		propose = slot1.proposeTime
-	}):getPainting(), function (slot0)
+	}):getPainting(), "", function (slot0)
 		if not IsNil(uv0.iconTF) then
 			uv0.iconTF.sprite = slot0
 		end
@@ -41,18 +45,14 @@ slot0.Update = function(slot0, slot1, slot2)
 
 	slot5 = AttireFrame.attireFrameRes(slot1, slot1.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot1.propose)
 
-	PoolMgr.GetInstance():GetPrefab("IconFrame/" .. slot5, slot5, true, function (slot0)
-		if uv0.circle and not uv0.exited then
-			slot0.name = uv1
-			findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
+	slot0:GetLoader():RegisterInst(slot0.circle, slot0:GetLoader():GetPrefab("IconFrame/" .. slot5, slot5, true, function (slot0)
+		slot0.name = uv0
+		findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
 
-			setParent(slot0, uv0.circle, false)
-		else
-			PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. uv1, uv1, slot0)
-		end
-	end)
+		setParent(slot0, uv1.circle, false)
+	end))
 
-	slot0.dutyTF.sprite = GetSpriteFromAtlas("dutyicon", slot1.duty)
+	slot0.dutyTF.sprite = LoadSprite("dutyicon", slot1.duty)
 
 	for slot11 = slot0.starsTF.childCount, slot3.star - 1 do
 		cloneTplTo(slot0.starTF, slot0.starsTF)
@@ -106,12 +106,7 @@ slot0.AddTimer = function(slot0, slot1)
 end
 
 slot0.Clear = function(slot0)
-	if slot0.circle.childCount > 0 then
-		slot1 = slot0.circle:GetChild(0)
-		slot2 = slot1.gameObject.name
-
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot2, slot2, slot1.gameObject)
-	end
+	slot0:GetLoader():RemoveInst(slot0.circle)
 
 	if slot0.timer then
 		slot0.timer:Stop()

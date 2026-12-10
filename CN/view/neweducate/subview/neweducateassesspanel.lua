@@ -42,8 +42,8 @@ slot0.OnInit = function(slot0)
 			slot2.name = slot3
 			slot4 = pg.child2_attr[slot3].icon
 
-			LoadImageSpriteAtlasAsync("ui/neweducateassesspanel_atlas", slot4, slot2)
-			LoadImageSpriteAtlasAsync("ui/neweducateassesspanel_atlas", slot4 .. "_l", slot2:Find("selected"))
+			LoadImageSpriteAsync("ui/neweducateassesspanel_atlas", slot4, slot2)
+			LoadImageSpriteAsync("ui/neweducateassesspanel_atlas", slot4 .. "_l", slot2:Find("selected"))
 		elseif slot0 == UIItemList.EventUpdate then
 			setActive(slot2:Find("selected"), uv0.curAttrIdx == slot1 + 1)
 			setText(slot2:Find("value"), uv0.contextData.char:GetAttr(uv0.attrIds[slot1 + 1]))
@@ -126,7 +126,7 @@ slot0.InitStaticUI = function(slot0)
 		setActive(slot0.endlessTF:Find("new"), slot1:GetHeighestWave() < slot3)
 	end
 
-	LoadImageSpriteAtlasAsync("ui/neweducateassesspanel_atlas", "bg_" .. slot0.tag, slot0.bgTF)
+	LoadImageSpriteAsync("ui/neweducateassesspanel_atlas", "bg_" .. slot0.tag, slot0.bgTF)
 	removeAllChildren(slot0.bossTF)
 	removeAllChildren(slot0.roleTF)
 	setActive(slot0.resultTF, false)
@@ -134,7 +134,7 @@ slot0.InitStaticUI = function(slot0)
 	setActive(slot0.damageCritTF, false)
 	setActive(slot0.resultTF:Find("title_gold"), slot0.rank == "S")
 	setActive(slot0.resultTF:Find("title_red"), slot0.rank ~= "S")
-	LoadImageSpriteAtlasAsync("ui/neweducateassesspanel_atlas", slot0.rank, slot0.rankTF)
+	LoadImageSpriteAsync("ui/neweducateassesspanel_atlas", slot0.rank, slot0.rankTF)
 	setFillAmount(slot0.damageBlood, 0)
 
 	slot0.bloodText.text = slot0.totolHP - slot0.damageHP .. "/" .. slot0.totolHP
@@ -198,7 +198,7 @@ slot0.LoadChar = function(slot0, slot1)
 	slot2:LoadingOn()
 	seriesAsync({
 		function (slot0)
-			PoolMgr.GetInstance():GetSpineChar(uv0.isEndless and uv0.charConfig.endless_boss or uv0.charConfig.boss, true, function (slot0)
+			uv0.requestBoss = uv0._loader:GetSpineChar(uv0.isEndless and uv0.charConfig.endless_boss or uv0.charConfig.boss, true, function (slot0)
 				uv0.bossName = uv1
 				uv0.bossModel = slot0
 				tf(slot0).localScale = Vector3(1, 1, 1)
@@ -209,9 +209,8 @@ slot0.LoadChar = function(slot0, slot1)
 			end)
 		end,
 		function (slot0)
-			slot1 = PoolMgr.GetInstance()
-
-			slot1:GetSpineChar(uv0.charConfig[uv0.tag], true, function (slot0)
+			slot2 = uv0._loader
+			uv0.requestRole = slot2:GetSpineChar(uv0.charConfig[uv0.tag], true, function (slot0)
 				uv0.roleName = uv0.charConfig[uv0.tag]
 				uv0.roleModel = slot0
 				tf(slot0).localScale = Vector3(1, 1, 1)
@@ -307,7 +306,7 @@ slot0.AdjustSpeed = function(slot0)
 end
 
 slot0.GetAnimationState = function(slot0, slot1)
-	return slot1:GetComponent("Spine.Unity.SkeletonGraphic").AnimationState
+	return slot1:GetComponent("Spine.Unity.SkeletonAnimation").AnimationState
 end
 
 slot0.Hide = function(slot0)
@@ -315,20 +314,26 @@ slot0.Hide = function(slot0)
 
 	if slot0.bossName and slot0.bossModel then
 		slot0:GetAnimationState(slot0.bossModel).TimeScale = 1
-
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.bossName, slot0.bossModel)
-
 		slot0.bossName = nil
 		slot0.bossModel = nil
 	end
 
+	if slot0.requestBoss then
+		slot0._loader:CancelRequest(slot0.requestBoss)
+
+		slot0.requestBoss = nil
+	end
+
 	if slot0.roleName and slot0.roleModel then
 		slot0:GetAnimationState(slot0.roleModel).TimeScale = 1
-
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.roleName, slot0.roleModel)
-
 		slot0.roleName = nil
 		slot0.roleModel = nil
+	end
+
+	if slot0.requestRole then
+		slot0._loader:CancelRequest(slot0.requestRole)
+
+		slot0.requestRole = nil
 	end
 
 	uv0.super.Hide(slot0)

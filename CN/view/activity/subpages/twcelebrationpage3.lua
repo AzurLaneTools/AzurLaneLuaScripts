@@ -41,11 +41,7 @@ slot0.share = function(slot0)
 end
 
 slot0.initShare = function(slot0)
-	slot1 = PoolMgr.GetInstance()
-
-	slot1:GetUI("TWCelebrationShare", false, function (slot0)
-		SetParent(slot0, GameObject.Find("UICamera"):GetComponent(typeof(Camera)).transform:GetChild(0), false)
-	end)
+	SetParent(LoadAny("ui/TWCelebrationShare", "", typeof(GameObject)), GameObject.Find("UICamera"):GetComponent(typeof(Camera)).transform:GetChild(0), false)
 end
 
 return slot0

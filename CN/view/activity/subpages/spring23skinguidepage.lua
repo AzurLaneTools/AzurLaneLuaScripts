@@ -73,7 +73,7 @@ slot0.OnUpdateFlush = function(slot0)
 	slot0.remainCnt = slot0.totalCnt <= slot0.usedCnt and 0 or slot0.unlockCnt - slot0.usedCnt
 
 	setText(slot0.countTF, string.format("%02d", slot0.remainCnt))
-	setImageSprite(slot0.countImg, GetSpriteFromAtlas(uv0, tostring(slot0.remainCnt)), true)
+	setImageSprite(slot0.countImg, LoadSprite(uv0, tostring(slot0.remainCnt)), true)
 
 	slot2 = slot0.activity:getConfig("config_client").story
 

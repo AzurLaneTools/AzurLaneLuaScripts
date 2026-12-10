@@ -12,7 +12,7 @@ slot0.Init = function(slot0)
 
 	slot5 = ReversePacmanTools.GetTechnologyPTDrop()
 
-	setImageSprite(slot0.uiIconImage, GetSpriteFromAtlas(slot5:getIcon(), ""))
+	setImageSprite(slot0.uiIconImage, LoadSprite(slot5:getIcon(), ""))
 	onButton(slot0, slot0.uiCurrencyBtn, function ()
 		slot0 = ReversePacmanTools.GetTechnologyPTDrop()
 

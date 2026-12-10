@@ -38,7 +38,7 @@ slot0.InitLocalText = function(slot0)
 	setText(slot0.playCloseTxt1, i18n("doa3_activityPageUI_3"))
 	setText(slot0.titleTxt2, i18n("doa3_activityPageUI_4"))
 	setText(slot0.playShowTxt, i18n("doa3_activityPageUI_5"))
-	slot0.lockTxt:AddSprite(uv0, GetSpriteFromAtlas("ui/DOADailyStoryPage_atlas", "icon"))
+	slot0.lockTxt:AddSprite(uv0, LoadSprite("ui/DOADailyStoryPage_atlas", "icon"))
 end
 
 slot0.OnShowFlush = function(slot0)

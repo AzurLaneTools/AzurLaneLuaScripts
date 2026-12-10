@@ -34,9 +34,14 @@ slot2.Update = function(slot0)
 	end
 
 	if IsNil(slot0.go) then
-		slot4 = slot0:GetLoader()
+		if slot0.requestMain then
+			slot0:GetLoader():CancelRequest(slot0.requestMain)
 
-		slot4:GetPrefab("leveluiview/Tpl_StaticChampion", "Tpl_StaticChampion", function (slot0)
+			slot0.requestMain = nil
+		end
+
+		slot4 = slot0:GetLoader()
+		slot0.requestMain = slot4:GetPrefab("leveluiview/Tpl_StaticChampion", "Tpl_StaticChampion", true, function (slot0)
 			slot0.name = "enemy_" .. uv0.attachmentId
 			uv1.go = slot0
 			uv1.tf = tf(slot0)
@@ -50,7 +55,7 @@ slot2.Update = function(slot0)
 			SpineCellView.SetAction(uv1, ChapterConst.ShipIdleAction)
 			uv4.LoadSpine(uv1, uv3.icon, uv3.scale, uv3.effect_prefab)
 			uv1:Update()
-		end, "Main")
+		end)
 
 		return
 	end
@@ -87,10 +92,10 @@ end
 slot2.StartEggCellView = function(slot0, slot1, slot2)
 	if ChapterConst.EnemySize[slot1.type] == 99 then
 		setActive(slot0.tfBossIcon, true)
-		slot0:GetLoader():GetSpriteQuiet("ui/share/ship_gizmos_atlas", "enemy_boss", slot0.tfBossIcon)
+		slot0:GetLoader():GetImageSprite("ui/share/ship_gizmos_atlas", "enemy_boss", slot0.tfBossIcon)
 	elseif ChapterConst.EnemySize[slot1.type] == 98 then
 		setActive(slot0.tfBossIcon, true)
-		slot0:GetLoader():GetSpriteQuiet("ui/share/ship_gizmos_atlas", "enemy_elite", slot0.tfBossIcon)
+		slot0:GetLoader():GetImageSprite("ui/share/ship_gizmos_atlas", "enemy_elite", slot0.tfBossIcon)
 	else
 		setActive(slot0.tfBossIcon, false)
 	end
@@ -103,6 +108,12 @@ slot2.StartEggCellView = function(slot0, slot1, slot2)
 end
 
 slot2.Clear = function(slot0)
+	if slot0.requestMain then
+		slot0:GetLoader():CancelRequest(slot0.requestMain)
+
+		slot0.requestMain = nil
+	end
+
 	uv0.Clear(slot0)
 	uv1.Clear(slot0)
 end

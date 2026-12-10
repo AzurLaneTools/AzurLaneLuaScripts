@@ -100,7 +100,8 @@ pg.memory_storyline.all = {
 	95,
 	96,
 	97,
-	98
+	98,
+	99
 }
 pg.base = pg.base or {}
 pg.base.memory_storyline = {}
@@ -2631,18 +2632,44 @@ pg.base.memory_storyline = {}
 		}
 	}
 	pg.base.memory_storyline[98] = {
+		description = "「三、二、一——倒计时结束！不管大家准没准备好，游戏都要开始了哦~」 ",
+		name = "匣中序幕 ",
+		column = 62,
+		world_id = "",
+		bgm = "story-whiterichard-chasing",
+		row = 0,
+		chapter = 5,
+		memory_lock = 0,
+		id = 98,
+		icon = "InterludeOne_5",
+		sort = 1,
+		memory_id = {
+			1,
+			387
+		},
+		shipnation = {
+			97,
+			2,
+			1,
+			4
+		},
+		link_event = {
+			99
+		}
+	}
+	pg.base.memory_storyline[99] = {
 		description = "敬请期待",
 		name = "敬请期待",
 		shipnation = 0,
 		memory_id = "",
 		link_event = "",
-		column = 62,
+		column = 63,
 		world_id = "",
 		bgm = "",
 		row = 0,
 		chapter = 0,
 		memory_lock = 1,
-		id = 98,
+		id = 99,
 		icon = "",
 		sort = 0
 	}

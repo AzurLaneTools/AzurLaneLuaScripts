@@ -7,9 +7,13 @@ slot0.Ctor = function(slot0)
 	slot0.dormCallbackList = {}
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Init = function(slot0, slot1)
 	print("initializing sceneanim manager...")
-	LoadAndInstantiateAsync("ui", "SceneAnimUI", function (slot0)
+	LoadAnyAsync("ui/SceneAnimUI", "", typeof(GameObject), function (slot0)
 		uv0._go = slot0
 
 		uv0._go:SetActive(false)
@@ -30,7 +34,9 @@ slot0.SixthAnniversaryJPCoverGoScene = function(slot0, slot1)
 	slot0.playing = true
 
 	setActive(slot0._tf, true)
-	PoolMgr.GetInstance():GetUI("SixthAnniversaryJPCoverUI", true, function (slot0)
+
+	slot3 = nil
+	slot3 = slot0:GetLoader():GetPrefab("ui/" .. "SixthAnniversaryJPCoverUI", "", true, function (slot0)
 		slot1 = slot0.transform
 
 		setParent(slot1, uv0.container, false)
@@ -40,14 +46,18 @@ slot0.SixthAnniversaryJPCoverGoScene = function(slot0, slot1)
 
 		slot2:SetActionCallBack(function (slot0)
 			if slot0 == "finish" then
-				PoolMgr.GetInstance():ReturnUI(uv0, uv1)
+				if uv0 then
+					uv1:GetLoader():CancelRequest(uv0)
 
-				uv2.playing = nil
+					uv0 = nil
+				end
 
-				setActive(uv3, false)
-				setActive(uv2._tf, false)
+				uv1.playing = nil
+
+				setActive(uv2, false)
+				setActive(uv1._tf, false)
 			elseif slot0 == "action" then
-				pg.m02:sendNotification(GAME.GO_SCENE, uv4)
+				pg.m02:sendNotification(GAME.GO_SCENE, uv3)
 			end
 		end)
 		slot2:SetAction("action", 0)
@@ -58,7 +68,9 @@ slot0.OtherWorldCoverGoScene = function(slot0, slot1, slot2)
 	slot0.playing = true
 
 	setActive(slot0._tf, true)
-	PoolMgr.GetInstance():GetUI("OtherworldCoverUI", true, function (slot0)
+
+	slot4 = nil
+	slot4 = slot0:GetLoader():GetPrefab("ui/" .. "OtherworldCoverUI", "", true, function (slot0)
 		slot1 = slot0.transform
 
 		setParent(slot1, uv0.container, false)
@@ -68,14 +80,18 @@ slot0.OtherWorldCoverGoScene = function(slot0, slot1, slot2)
 
 		slot2:SetActionCallBack(function (slot0)
 			if slot0 == "finish" then
-				PoolMgr.GetInstance():ReturnUI(uv0, uv1)
+				if uv0 then
+					uv1:GetLoader():CancelRequest(uv0)
 
-				uv2.playing = nil
+					uv0 = nil
+				end
 
-				setActive(uv3, false)
-				setActive(uv2._tf, false)
+				uv1.playing = nil
+
+				setActive(uv2, false)
+				setActive(uv1._tf, false)
 			elseif slot0 == "action" then
-				pg.m02:sendNotification(GAME.GO_SCENE, uv4, uv5)
+				pg.m02:sendNotification(GAME.GO_SCENE, uv3, uv4)
 			end
 		end)
 		slot2:SetAction("action", 0)
@@ -100,11 +116,12 @@ slot0.DoSceneChange = function(slot0)
 	pg.UIMgr.GetInstance():LoadingOn(false)
 
 	slot1, slot2 = unpack(table.remove(slot0.loadingList, 1))
-	slot4 = {}
+	slot4 = nil
+	slot5 = {}
 
 	if not slot0.container:Find(slot1) then
-		table.insert(slot4, function (slot0)
-			PoolMgr.GetInstance():GetUI(uv0, true, function (slot0)
+		table.insert(slot5, function (slot0)
+			uv0 = uv1:GetLoader():GetPrefab("ui/" .. uv2, "", true, function (slot0)
 				uv0 = slot0.transform
 
 				setParent(uv0, uv1.container, false)
@@ -113,10 +130,10 @@ slot0.DoSceneChange = function(slot0)
 		end)
 	end
 
-	table.insert(slot4, function (slot0)
+	table.insert(slot5, function (slot0)
 		uv0:StartLoading(uv1, uv2, slot0)
 	end)
-	table.insert(slot4, function (slot0)
+	table.insert(slot5, function (slot0)
 		slot1 = nil
 
 		uv2(function ()
@@ -130,19 +147,24 @@ slot0.DoSceneChange = function(slot0)
 		end)
 		uv0:LoopLoading(uv1, uv3)
 	end)
-	table.insert(slot4, function (slot0)
+	table.insert(slot5, function (slot0)
 		uv0:EndLoading(uv1, uv2, slot0)
 	end)
-	seriesAsync(slot4, function ()
-		PoolMgr.GetInstance():ReturnUI(uv0, uv1.gameObject)
+	seriesAsync(slot5, function ()
+		if uv0 then
+			uv1:GetLoader():CancelRequest(uv0)
+
+			uv0 = nil
+		end
+
 		pg.UIMgr.GetInstance():LoadingOff()
 
-		if #uv2.loadingList > 0 then
-			uv2:DoSceneChange()
+		if #uv1.loadingList > 0 then
+			uv1:DoSceneChange()
 		else
-			uv2.playing = nil
+			uv1.playing = nil
 
-			setActive(uv2._tf, false)
+			setActive(uv1._tf, false)
 		end
 	end)
 end
@@ -161,12 +183,12 @@ slot0.StartLoading = function(slot0, slot1, slot2, slot3)
 		IslandplaneLoading = function ()
 			uv0:GetComponent("DftAniEvent"):SetTriggerEvent(uv1)
 			quickPlayAnimation(uv0, "anim_planeLoading_in")
-			uv0:Find("load"):GetComponent("SkeletonAnimation").state:SetAnimation(0, "cut_in", false)
+			uv0:Find("load"):GetComponent("SkeletonAnimation").AnimationState:SetAnimation(0, "cut_in", false)
 		end,
 		IslandcarLoading = function ()
 			uv0:GetComponent("DftAniEvent"):SetTriggerEvent(uv1)
 			quickPlayAnimation(uv0, "anim_planeLoading_in")
-			uv0:Find("load"):GetComponent("SkeletonAnimation").state:SetAnimation(0, "cut_in", false)
+			uv0:Find("load"):GetComponent("SkeletonAnimation").AnimationState:SetAnimation(0, "cut_in", false)
 		end,
 		jufengyuziyouqundao = function ()
 			uv0 = uv0:Find("scale")
@@ -191,15 +213,16 @@ slot0.StartLoading = function(slot0, slot1, slot2, slot3)
 end
 
 slot0.LoopLoading = function(slot0, slot1, slot2)
+	warning("loop loading style = " .. tostring(slot1))
 	switch(slot1, {
 		Dorm3DLoading = function ()
 			pg.CriMgr.GetInstance():PlaySE_V3("ui-dorm_loading_loop")
 		end,
 		IslandplaneLoading = function ()
-			uv0:Find("load"):GetComponent("SkeletonAnimation").state:SetAnimation(0, "normal", true)
+			uv0:Find("load"):GetComponent("SkeletonAnimation").AnimationState:SetAnimation(0, "normal", true)
 		end,
 		IslandcarLoading = function ()
-			uv0:Find("load"):GetComponent("SkeletonAnimation").state:SetAnimation(0, "normal", true)
+			uv0:Find("load"):GetComponent("SkeletonAnimation").AnimationState:SetAnimation(0, "normal", true)
 		end
 	}, function ()
 	end)
@@ -261,11 +284,12 @@ slot0.DoDorm3DSceneChange = function(slot0, slot1)
 	setActive(slot0._tf, true)
 
 	slot2 = "Dorm3DLoading"
-	slot3 = {}
+	slot3 = nil
+	slot4 = {}
 
 	if not slot1 then
-		table.insert(slot3, function (slot0)
-			PoolMgr.GetInstance():GetUI(uv0, true, function (slot0)
+		table.insert(slot4, function (slot0)
+			uv0 = uv1:GetLoader():GetPrefab("ui/" .. uv2, "", true, function (slot0)
 				uv0 = slot0.transform
 
 				setParent(uv0, uv1.container, false)
@@ -274,7 +298,7 @@ slot0.DoDorm3DSceneChange = function(slot0, slot1)
 		end)
 	end
 
-	seriesAsync(slot3, function ()
+	seriesAsync(slot4, function ()
 		slot1 = uv0:GetComponent("DftAniEvent")
 
 		slot1:SetTriggerEvent(function (slot0)
@@ -298,7 +322,11 @@ slot0.DoDorm3DSceneChange = function(slot0, slot1)
 				quickPlayAnimator(uv1, "anim_dorm3d_loading_in")
 				uv0:DoDorm3DSceneChange(uv1)
 			else
-				PoolMgr.GetInstance():ReturnUI(uv2, uv1.gameObject)
+				if uv2 then
+					uv0:GetLoader():CancelRequest(uv2)
+
+					uv2 = nil
+				end
 
 				uv0.playing = nil
 

@@ -21,6 +21,7 @@ pg.item_data_battleui.all = {
 	116,
 	117,
 	119,
+	120,
 	201,
 	202,
 	203,
@@ -300,6 +301,21 @@ pg.base.item_data_battleui = {}
 		desc = "华丽光彩与复古韵味在界面中交织，轻快而自由的爵士风情跃然其间。帷幕已经拉开，接下来就看你的精彩演出！",
 		id = 119,
 		icon = "119",
+		scene = {},
+		rare_display = {
+			1
+		}
+	}
+	pg.base.item_data_battleui[120] = {
+		name = "心动购物季",
+		key = "SkinNormal_20261210",
+		display_icon = "ui_120",
+		unlock = "特别巡游冬日赠礼获取",
+		is_unlock = 1,
+		rare = 3,
+		desc = "欢庆光彩点亮界面，将购物季的缤纷与热闹一并呈现。心动不必等待，快乐现在就启程！",
+		id = 120,
+		icon = "120",
 		scene = {},
 		rare_display = {
 			1

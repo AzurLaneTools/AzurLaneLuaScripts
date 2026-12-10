@@ -81,7 +81,7 @@ slot0.updateTaskList = function(slot0)
 				slot10 = 205054
 			end
 
-			LoadImageSpriteAsync("SquareIcon/" .. pg.ship_skin_template[pg.ship_data_statistics[slot10].skin_id].painting, slot7)
+			LoadImageSpriteAsync("SquareIcon/" .. pg.ship_skin_template[pg.ship_data_statistics[slot10].skin_id].painting, "", slot7)
 			setActive(slot8, slot3:getTaskStatus() >= 1)
 		end
 	end)

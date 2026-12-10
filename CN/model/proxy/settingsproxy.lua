@@ -1,19 +1,7 @@
 slot0 = class("SettingsProxy", pm.Proxy)
 
 slot0.onRegister = function(slot0)
-	slot0._isBgmEnble = PlayerPrefs.GetInt("ShipSkinBGM", 1) > 0
-	slot0._ShowBg = PlayerPrefs.GetInt("disableBG", 1) > 0
-	slot0._ShowLive2d = PlayerPrefs.GetInt("disableLive2d", 1) > 0
-	slot0._selectedShipId = PlayerPrefs.GetInt("playerShipId")
-	slot0._backyardFoodRemind = PlayerPrefs.GetString("backyardRemind")
-	slot0._userAgreement = PlayerPrefs.GetInt("userAgreement", 0)
-	slot0._showMaxLevelHelp = PlayerPrefs.GetInt("maxLevelHelp", 0) > 0
-	slot0._nextTipAutoBattleTime = PlayerPrefs.GetInt("AutoBattleTip", 0)
-	slot0._setFlagShip = PlayerPrefs.GetInt("setFlagShip", 0) > 0
-	slot0._setFlagShipForSkinAtlas = PlayerPrefs.GetInt("setFlagShipforskinatlas", 0) > 0
-	slot0._setFlagRandom = PlayerPrefs.GetInt("setFlagRandom", 0) > 0
 	slot0._screenRatio = PlayerPrefs.GetFloat("SetScreenRatio", ADAPT_TARGET)
-	slot0.storyAutoPlayCode = PlayerPrefs.GetInt("story_autoplay_flag", 0)
 	NotchAdapt.CheckNotchRatio = slot0._screenRatio
 	slot0._nextTipActBossTime = PlayerPrefs.GetInt("ActBossTipLastTime", 0)
 
@@ -23,9 +11,8 @@ slot0.onRegister = function(slot0)
 
 	slot0:resetEquipSceneIndex()
 
-	slot0._isShowCollectionHelp = PlayerPrefs.GetInt("collection_Help", 0) > 0
-	slot0.showMainSceneWordTip = PlayerPrefs.GetInt("main_scene_word_toggle", 1) > 0
 	slot0.lastRequestVersionTime = nil
+	slot0.newVersionKickFlag = nil
 	slot0.worldBossFlag = {}
 	slot0.worldFlag = {}
 end
@@ -99,28 +86,22 @@ slot0.SetDockYardLevelBtnFlag = function(slot0, slot1)
 end
 
 slot0.IsShowCollectionHelp = function(slot0)
-	return slot0._isShowCollectionHelp
+	return SettingsConst.GetOtherSettingsActivate("collection_Help")
 end
 
 slot0.SetCollectionHelpFlag = function(slot0, slot1)
-	if slot0._isShowCollectionHelp ~= slot1 then
-		slot0._isShowCollectionHelp = slot1
-
-		PlayerPrefs.SetInt("collection_Help", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:IsShowCollectionHelp() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("collection_Help", slot1)
 	end
 end
 
 slot0.IsBGMEnable = function(slot0)
-	return slot0._isBgmEnble
+	return SettingsConst.GetOtherSettingsActivate("ShipSkinBGM")
 end
 
 slot0.SetBgmFlag = function(slot0, slot1)
-	if slot0._isBgmEnble ~= slot1 then
-		slot0._isBgmEnble = slot1
-
-		PlayerPrefs.SetInt("ShipSkinBGM", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:IsBGMEnable() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("ShipSkinBGM", slot1)
 	end
 end
 
@@ -220,42 +201,33 @@ slot0.setCurrentSecretaryIndex = function(slot0, slot1)
 end
 
 slot0.SetFlagShip = function(slot0, slot1)
-	if slot0._setFlagShip ~= slot1 then
-		slot0._setFlagShip = slot1
-
-		PlayerPrefs.SetInt("setFlagShip", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:GetSetFlagShip() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("setFlagShip", slot1)
 	end
 end
 
 slot0.GetSetFlagShip = function(slot0)
-	return slot0._setFlagShip
+	return SettingsConst.GetOtherSettingsActivate("setFlagShip")
 end
 
 slot0.SetFlagShipForSkinAtlas = function(slot0, slot1)
-	if slot0._setFlagShipForSkinAtlas ~= slot1 then
-		slot0._setFlagShipForSkinAtlas = slot1
-
-		PlayerPrefs.SetInt("setFlagShipforskinatlas", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:GetSetFlagShipForSkinAtlas() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("setFlagShipforskinatlas", slot1)
 	end
 end
 
 slot0.GetSetFlagShipForSkinAtlas = function(slot0)
-	return slot0._setFlagShipForSkinAtlas
+	return SettingsConst.GetOtherSettingsActivate("setFlagShipforskinatlas")
 end
 
 slot0.SetFlagRandom = function(slot0, slot1)
-	if slot0._setFlagRandom ~= slot1 then
-		slot0._setFlagRandom = slot1
-
-		PlayerPrefs.SetInt("setFlagRandom", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:GetFlagRandom() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("setFlagRandom", slot1)
 	end
 end
 
 slot0.GetFlagRandom = function(slot0)
-	return slot0._setFlagRandom
+	return SettingsConst.GetOtherSettingsActivate("setFlagRandom")
 end
 
 slot0.CheckNeedUserAgreement = function(slot0)
@@ -266,7 +238,7 @@ slot0.CheckNeedUserAgreement = function(slot0)
 	elseif PLATFORM_CODE == PLATFORM_JP then
 		return false
 	else
-		return slot0._userAgreement < slot0:GetUserAgreementFlag()
+		return PlayerPrefs.GetInt("userAgreement", 0) < slot0:GetUserAgreementFlag()
 	end
 end
 
@@ -282,34 +254,9 @@ end
 
 slot0.SetUserAgreement = function(slot0)
 	if slot0:CheckNeedUserAgreement() then
-		slot1 = slot0:GetUserAgreementFlag()
-
-		PlayerPrefs.SetInt("userAgreement", slot1)
-		PlayerPrefs.Save()
-
-		slot0._userAgreement = slot1
-	end
-end
-
-slot0.IsLive2dEnable = function(slot0)
-	return slot0._ShowLive2d
-end
-
-slot0.IsBGEnable = function(slot0)
-	return slot0._ShowBg
-end
-
-slot0.SetSelectedShipId = function(slot0, slot1)
-	if slot0._selectedShipId ~= slot1 then
-		slot0._selectedShipId = slot1
-
-		PlayerPrefs.SetInt("playerShipId", slot1)
+		PlayerPrefs.SetInt("userAgreement", slot0:GetUserAgreementFlag())
 		PlayerPrefs.Save()
 	end
-end
-
-slot0.GetSelectedShipId = function(slot0)
-	return slot0._selectedShipId
 end
 
 slot0.setEquipSceneIndex = function(slot0, slot1)
@@ -337,32 +284,27 @@ slot0.resetActivityLayerIndex = function(slot0)
 end
 
 slot0.setBackyardRemind = function(slot0)
-	if slot0._backyardFoodRemind ~= tostring(GetZeroTime()) then
+	if PlayerPrefs.GetString("backyardRemind", "") ~= tostring(GetZeroTime()) then
 		PlayerPrefs.SetString("backyardRemind", slot1)
 		PlayerPrefs.Save()
-
-		slot0._backyardFoodRemind = slot1
 	end
 end
 
 slot0.getBackyardRemind = function(slot0)
-	if not slot0._backyardFoodRemind or slot0._backyardFoodRemind == "" then
-		return 0
+	if noEmptyStr(PlayerPrefs.GetString("backyardRemind", "")) then
+		return tonumber(slot1)
 	else
-		return tonumber(slot0._backyardFoodRemind)
+		return 0
 	end
 end
 
 slot0.getMaxLevelHelp = function(slot0)
-	return slot0._showMaxLevelHelp
+	return SettingsConst.GetOtherSettingsActivate("maxLevelHelp")
 end
 
 slot0.setMaxLevelHelp = function(slot0, slot1)
-	if slot0._showMaxLevelHelp ~= slot1 then
-		slot0._showMaxLevelHelp = slot1
-
-		PlayerPrefs.SetInt("maxLevelHelp", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:getMaxLevelHelp() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("maxLevelHelp", slot1)
 	end
 end
 
@@ -410,10 +352,7 @@ slot0.clearAllReadHelp = function(slot0)
 end
 
 slot0.setAutoBattleTip = function(slot0)
-	slot1 = GetZeroTime()
-	slot0._nextTipAutoBattleTime = slot1
-
-	PlayerPrefs.SetInt("AutoBattleTip", slot1)
+	PlayerPrefs.SetInt("AutoBattleTip", GetZeroTime())
 	PlayerPrefs.Save()
 end
 
@@ -427,7 +366,7 @@ slot0.SetShowStickInCombat = function(slot0, slot1)
 end
 
 slot0.isTipAutoBattle = function(slot0)
-	return slot0._nextTipAutoBattleTime < pg.TimeMgr.GetInstance():GetServerTime()
+	return PlayerPrefs.GetInt("AutoBattleTip", 0) < pg.TimeMgr.GetInstance():GetServerTime()
 end
 
 slot0.setActBossExchangeTicketTip = function(slot0, slot1)
@@ -516,15 +455,13 @@ slot0.GetStorySpeed = function(slot0)
 end
 
 slot0.GetStoryAutoPlayFlag = function(slot0)
-	return slot0.storyAutoPlayCode > 0
+	return PlayerPrefs.GetInt("story_autoplay_flag", 0)
 end
 
 slot0.SetStoryAutoPlayFlag = function(slot0, slot1)
-	if slot0.storyAutoPlayCode ~= slot1 then
+	if slot0:GetStoryAutoPlayFlag() ~= slot1 then
 		PlayerPrefs.SetInt("story_autoplay_flag", slot1)
 		PlayerPrefs.Save()
-
-		slot0.storyAutoPlayCode = slot1
 	end
 end
 
@@ -537,15 +474,12 @@ slot0.SetPaintingDownloadPrefs = function(slot0, slot1)
 end
 
 slot0.ShouldShipMainSceneWord = function(slot0)
-	return slot0.showMainSceneWordTip
+	return SettingsConst.GetOtherSettingsActivate("main_scene_word_toggle")
 end
 
 slot0.SaveMainSceneWordFlag = function(slot0, slot1)
-	if slot0.showMainSceneWordTip ~= slot1 then
-		slot0.showMainSceneWordTip = slot1
-
-		PlayerPrefs.SetInt("main_scene_word_toggle", slot1 and 1 or 0)
-		PlayerPrefs.Save()
+	if slot0:ShouldShipMainSceneWord() ~= slot1 then
+		SettingsConst.SetOtherSettingsActivate("main_scene_word_toggle", slot1)
 	end
 end
 
@@ -829,20 +763,6 @@ slot0.IsTipWorkbenchDaily = function(slot0)
 	return PlayerPrefs.GetInt("WorkbenchDailyTip" .. getProxy(PlayerProxy):getRawData().id, 0) < pg.TimeMgr.GetInstance():GetServerTime()
 end
 
-slot0.IsDisplayResultPainting = function(slot0)
-	slot2 = false
-
-	if PlayerPrefs.HasKey(BATTLERESULT_SKIP_DISPAY_PAINTING) then
-		PlayerPrefs.DeleteKey(BATTLERESULT_SKIP_DISPAY_PAINTING)
-		PlayerPrefs.SetInt(BATTLERESULT_DISPAY_PAINTING, PlayerPrefs.GetInt(BATTLERESULT_SKIP_DISPAY_PAINTING) <= 0 and 1 or 0)
-		PlayerPrefs.Save()
-	else
-		slot2 = PlayerPrefs.GetInt(BATTLERESULT_DISPAY_PAINTING, 0) >= 1
-	end
-
-	return slot2
-end
-
 slot0.IsDisplayCommanderCatCustomName = function(slot0)
 	if not slot0.customFlag then
 		slot0.customFlag = PlayerPrefs.GetInt("DisplayCommanderCatCustomName" .. getProxy(PlayerProxy):getRawData().id, 0) == 0
@@ -1083,7 +1003,7 @@ slot0.ClearEducateCharTip = function(slot0, slot1)
 end
 
 slot0.GetMainSceneThemeStyle = function(slot0)
-	if PlayerPrefs.GetInt(USAGE_NEW_MAINUI, 1) == 1 then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.UseNewMainUI) then
 		return NewMainScene.THEME_MELLOW
 	else
 		return NewMainScene.THEME_CLASSIC
@@ -1099,25 +1019,11 @@ slot0.GetMainSceneScreenSleepTime = function(slot0)
 		return SleepTimeout.SystemSetting
 	end
 
-	slot1 = pg.settings_other_template[20]
-
-	if PlayerPrefs.GetInt(_G[slot1.name], slot1.default) == 1 then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.NeverSleepInMainUI) then
 		return SleepTimeout.NeverSleep
 	else
 		return SleepTimeout.SystemSetting
 	end
-end
-
-slot0.ShowL2dResetInMainScene = function(slot0)
-	slot1 = pg.settings_other_template[21]
-
-	return PlayerPrefs.GetInt(_G[slot1.name], slot1.default) == 1
-end
-
-slot0.GetRecommendLowEnerySkipEnable = function(slot0)
-	slot1 = pg.settings_other_template[25]
-
-	return PlayerPrefs.GetInt(_G[slot1.name], slot1.default) == 1
 end
 
 slot1 = "ISLAND_REST_EVENT"

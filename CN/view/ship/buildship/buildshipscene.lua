@@ -142,9 +142,9 @@ slot0.didEnter = function(slot0)
 
 	triggerToggle(slot0.toggles[slot4], true)
 
-	slot5 = PoolMgr.GetInstance()
+	slot5 = slot0._loader
 
-	slot5:GetUI("al_bg01", true, function (slot0)
+	slot5:GetPrefab("ui/al_bg01", "", true, function (slot0)
 		slot0:SetActive(true)
 		setParent(slot0, uv0._tf)
 		slot0.transform:SetAsFirstSibling()

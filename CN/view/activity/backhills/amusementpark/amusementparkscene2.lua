@@ -43,8 +43,6 @@ slot0.init = function(slot0)
 	end
 
 	slot0:RegisterDataResponse()
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.RegisterDataResponse = function(slot0)
@@ -63,7 +61,7 @@ slot0.RegisterDataResponse = function(slot0)
 				return
 			end
 
-			slot0.loader:GetSpriteQuiet("ui/AmusementParkUI2_atlas", "entrance_" .. uv0 .. slot1, slot0["map_" .. uv0])
+			slot0._loader:GetImageSprite("ui/AmusementParkUI2_atlas", "entrance_" .. uv0 .. slot1, slot0["map_" .. uv0])
 
 			if not slot0["upper_" .. uv0] or IsNil(slot2:Find("Level")) then
 				return

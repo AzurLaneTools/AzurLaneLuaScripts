@@ -30005,10 +30005,10 @@ _G.pg.base.ship_skin_template[102362] = {
 		0
 	},
 	shop_offset = {
-		-72.3,
-		-272.62,
+		-18,
+		185,
 		0,
-		0.45
+		0.78
 	},
 	spine_offset_profile = {
 		60,
@@ -36949,9 +36949,9 @@ _G.pg.base.ship_skin_template[103271] = {
 	},
 	spine_offset = {
 		231,
-		-699,
+		-689.5,
 		0,
-		0.4
+		0.33
 	},
 	special_effects = {
 		"lihui_luyisiweier_2",
@@ -193269,7 +193269,7 @@ _G.pg.base.ship_skin_template[402111] = {
 		33.75,
 		-76.33,
 		0,
-		0.49
+		0.8
 	}
 }
 
@@ -320490,6 +320490,125 @@ _G.pg.base.ship_skin_template[900564] = {
 }
 
 
+_G.pg.base.ship_skin_template[900565] = {
+	name = "克莱蒙梭·META",
+	change_skin = "",
+	desc = "无描述",
+	illustrator2 = -1,
+	ship_group = 900565,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npckelaimengsuo_alter",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900565,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npckelaimengsuo_alter",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[1101010] = {
 	name = "埃佛森",
 	change_skin = "",
@@ -330551,6 +330670,132 @@ _G.pg.base.ship_skin_template[9701140] = {
 					{
 						-0.565,
 						2.319,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[9701150] = {
+	name = "可怖·META",
+	change_skin = "",
+	desc = "我知道您，指挥官。我是可怖·META，早已等候您多时了——很惊讶么？呵呵~您眼中满溢的求知渴望真是美丽呢。",
+	illustrator2 = -1,
+	ship_group = 970115,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kebu_alter",
+	lover_hand = "hand_2_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 9701150,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kebu_alter",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 291,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.173,
+				1.04,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.173,
+				0.985,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.711,
+				2.44,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.613,
+						2.426,
 						0
 					}
 				}

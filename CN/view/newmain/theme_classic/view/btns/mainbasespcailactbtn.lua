@@ -18,17 +18,19 @@ slot0.Init = function(slot0, slot1, slot2)
 
 	if not slot0._tf then
 		slot0.isloading = true
-		slot3 = ResourceMgr.Inst
 
-		slot3:getAssetAsync("ui/" .. slot0:GetUIName(), "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync("ui/" .. slot0:GetUIName(), "", nil, function (slot0)
 			uv0.isloading = false
 
 			if uv0.exited then
 				return
 			end
 
-			slot4 = uv0
-			uv0._tf = Object.Instantiate(slot0, slot4:GetContainer()).transform
+			slot3 = uv0
+
+			setParent(slot0, slot3:GetContainer())
+
+			uv0._tf = slot0.transform
 			slot1 = uv0
 
 			slot1:OnRegister()
@@ -43,7 +45,7 @@ slot0.Init = function(slot0, slot1, slot2)
 			if uv0.shouldHide then
 				setActive(uv0._tf, false)
 			end
-		end), true, true)
+		end)
 	else
 		slot0:OnInit()
 	end

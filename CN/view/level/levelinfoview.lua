@@ -47,8 +47,6 @@ slot0.downloadLevelInfoViewResList = function(slot0, slot1, slot2)
 end
 
 slot0.OnInit = function(slot0)
-	slot0.loader = AutoLoader.New()
-
 	slot0:InitUI()
 end
 
@@ -65,8 +63,6 @@ slot0.OnDestroy = function(slot0)
 
 		slot0.LTid = nil
 	end
-
-	slot0.loader:Clear()
 end
 
 slot0.Show = function(slot0)
@@ -195,12 +191,12 @@ slot0.setAfterResDownload = function(slot0, slot1, slot2, slot3)
 	slot6 = string.split(slot3:getConfigTable().name, "|")
 	slot7 = slot3:getPlayType() == ChapterConst.TypeDefence
 
-	GetSpriteFromAtlasAsync("ui/levelstageinfoview_atlas", slot7 and "title_print_defense" or "title_print", function (slot0)
+	LoadSpriteAsync("ui/levelstageinfoview_atlas", slot7 and "title_print_defense" or "title_print", function (slot0)
 		if not IsNil(uv0.titleBGDecoration) then
 			uv0.titleBGDecoration:GetComponent(typeof(Image)).sprite = slot0
 		end
 	end)
-	GetSpriteFromAtlasAsync("ui/levelstageinfoview_atlas", slot7 and "titlebar_bg_defense" or "titlebar_bg", function (slot0)
+	LoadSpriteAsync("ui/levelstageinfoview_atlas", slot7 and "titlebar_bg_defense" or "titlebar_bg", function (slot0)
 		if not IsNil(uv0.titleBG) then
 			uv0.titleBG:GetComponent(typeof(Image)).sprite = slot0
 		end
@@ -238,7 +234,7 @@ slot0.setAfterResDownload = function(slot0, slot1, slot2, slot3)
 		setActive(slot0.passState, slot10)
 
 		if slot10 then
-			setImageSprite(slot0.passState, GetSpriteFromAtlas("passstate", slot3:getRiskLevel()), true)
+			setImageSprite(slot0.passState, LoadSprite("passstate", slot3:getRiskLevel()), true)
 		end
 
 		setWidgetText(slot0.progress, i18n("levelScene_threat_to_rule_out", ": "))

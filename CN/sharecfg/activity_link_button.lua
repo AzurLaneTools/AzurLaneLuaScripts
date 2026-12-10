@@ -40,6 +40,7 @@ pg.activity_link_button.all = {
 	123,
 	125,
 	129,
+	130,
 	135
 }
 pg.activity_link_button.get_id_list_by_name = {
@@ -81,6 +82,9 @@ pg.activity_link_button.get_id_list_by_name = {
 		113,
 		115,
 		125
+	},
+	event_core_3 = {
+		130
 	},
 	event_dreamland = {
 		103
@@ -475,7 +479,7 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[109] = {
-		param = "TwoPointFiveCoreActivityUI",
+		param = "BlackSunCoreActivityUI",
 		name = "event_core",
 		text_pic = "text_event_core",
 		type = 16,
@@ -485,7 +489,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51301
+			51695
 		}
 	}
 	pg.base.activity_link_button[110] = {
@@ -639,7 +643,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51402
+			51404
 		}
 	}
 	pg.base.activity_link_button[129] = {
@@ -654,6 +658,20 @@ pg.base.activity_link_button = {}
 		time = {
 			"default",
 			50662
+		}
+	}
+	pg.base.activity_link_button[130] = {
+		param = "BlackSunBCoreActivityUI",
+		name = "event_core_3",
+		text_pic = "text_event_core2",
+		type = 16,
+		pic = "event_blackfriday2026",
+		id = 130,
+		group_id = 2,
+		order = 1,
+		time = {
+			"default",
+			50680
 		}
 	}
 	pg.base.activity_link_button[135] = {

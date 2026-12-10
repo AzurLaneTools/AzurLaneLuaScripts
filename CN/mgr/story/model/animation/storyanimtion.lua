@@ -1,5 +1,9 @@
 slot0 = class("StoryAnimtion")
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0)
 	slot0.tweens = {}
 	slot0.timers = {}

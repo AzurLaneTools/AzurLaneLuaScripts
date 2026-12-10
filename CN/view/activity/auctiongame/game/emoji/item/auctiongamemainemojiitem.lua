@@ -32,47 +32,35 @@ slot0.didEnter = function(slot0, slot1)
 
 	slot0.id = slot1
 	slot2 = pg.emoji_template[slot1]
+	slot0.requestEmoji = slot0:GetLoader():GetPrefab("emoji/" .. slot2.pic, slot2.pic, true, function (slot0)
+		slot0.name = uv0.pic
 
-	PoolMgr.GetInstance():GetPrefab("emoji/" .. slot2.pic, slot2.pic, true, function (slot0)
-		if not IsNil(uv0._tf) then
-			slot0.name = uv1.pic
-
-			if slot0:GetComponent(typeof(Image)) then
-				slot1.preserveAspect = true
-			end
-
-			tf(slot0).anchoredPosition = Vector2.zero
-			rtf(slot0).sizeDelta = Vector2.New(210, 210)
-
-			if slot0:GetComponent("Animator") then
-				slot2.enabled = false
-			end
-
-			if slot0:GetComponent("CriManaEffectUI") then
-				slot2:Pause(true)
-			end
-
-			setParent(slot0, uv0._tf)
-
-			uv0.emojiTf = slot0
-		else
-			PoolMgr.GetInstance():ReturnPrefab("emoji/" .. uv1.pic, uv1.pic, slot0)
+		if slot0:GetComponent(typeof(Image)) then
+			slot1.preserveAspect = true
 		end
+
+		tf(slot0).anchoredPosition = Vector2.zero
+		rtf(slot0).sizeDelta = Vector2.New(210, 210)
+
+		if slot0:GetComponent("Animator") then
+			slot2.enabled = false
+		end
+
+		if slot0:GetComponent("CriManaEffectUI") then
+			slot2:Pause(true)
+		end
+
+		setParent(slot0, uv1._tf)
+
+		uv1.emojiTf = slot0
 	end)
+
 	slot0:Show(true)
 end
 
 slot0.ReturnEmoji = function(slot0)
-	if not slot0.id then
-		return
-	end
-
-	if not IsNil(slot0.emojiTf) then
-		slot1 = pg.emoji_template[slot0.id]
-
-		PoolMgr.GetInstance():ReturnPrefab("emoji/" .. slot1.pic, slot1.pic, slot0.emojiTf)
-
-		slot0.emojiTf = nil
+	if slot0.requestEmoji then
+		slot0:GetLoader():CancelRequest(slot0.requestEmoji)
 	end
 end
 

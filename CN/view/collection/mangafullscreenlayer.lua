@@ -20,7 +20,6 @@ end
 
 slot0.willExit = function(slot0)
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
-	slot0.resLoader:Clear()
 
 	if slot0.contextData.mangaContext then
 		slot0.contextData.mangaContext:updateToMangaID(slot0.mangaIDLIst[slot0.curMangaIndex])
@@ -49,7 +48,6 @@ slot0.findUI = function(slot0)
 end
 
 slot0.initData = function(slot0)
-	slot0.resLoader = AutoLoader.New()
 	slot0.curMangaIndex = slot0.contextData.mangaIndex
 	slot0.mangaIDLIst = slot0.contextData.mangaIDLIst
 end
@@ -113,7 +111,7 @@ end
 slot0.updatePicImg = function(slot0)
 	slot2 = pg.cartoon[slot0.mangaIDLIst[slot0.curMangaIndex]].resource
 
-	slot0.resLoader:LoadSprite(MangaConst.MANGA_PATH_PREFIX .. slot2, slot2, slot0.picImg, false)
+	slot0._loader:GetImageSprite(MangaConst.MANGA_PATH_PREFIX .. slot2, slot2, slot0.picImg, false)
 
 	slot4 = nil
 
