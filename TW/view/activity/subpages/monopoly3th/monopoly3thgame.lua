@@ -19,6 +19,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3, slot4)
 	slot0._tf = slot2
 	slot0._event = slot3
 	slot0._configId = slot4
+	slot0._loader = pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
 
 	slot0:initData()
 	slot0:initUI()
@@ -70,7 +71,7 @@ slot0.initUI = function(slot0)
 		table.insert(slot0.groundChildsList, slot6)
 	end
 
-	PoolMgr.GetInstance():GetSpineChar(Ship.New({
+	slot0.reqeustChar = slot0._loader:GetSpineChar(Ship.New({
 		configId = uv0,
 		skin_id = uv1
 	}):getPrefab(), true, function (slot0)
@@ -85,6 +86,7 @@ slot0.initUI = function(slot0)
 		uv0:changeCharAction(uv1, 0, nil)
 		uv0:checkCharActive()
 	end)
+
 	slot0.randomMoveTiemr:Start()
 end
 
@@ -437,7 +439,7 @@ end
 slot0.createCell = function(slot0, slot1)
 	slot4 = tf(instantiate(go(slot0.tplCell)))
 	slot4.localPosition = Vector3(slot1, 0, 0)
-	findTF(slot4, "icon"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/activityuipage/monopoly3th_atlas", pg.activity_event_monopoly_map[slot0.mapIds[slot0.pos]].icon)
+	findTF(slot4, "icon"):GetComponent(typeof(Image)).sprite = LoadSprite("ui/activityuipage/monopoly3th_atlas", pg.activity_event_monopoly_map[slot0.mapIds[slot0.pos]].icon)
 
 	findTF(slot4, "icon"):GetComponent(typeof(Image)):SetNativeSize()
 	setActive(slot4, true)
@@ -532,8 +534,10 @@ slot0.getActionName = function(slot0, slot1)
 end
 
 slot0.dispose = function(slot0)
-	if slot0.model then
-		PoolMgr.GetInstance():ReturnSpineChar(uv0, slot0.model)
+	if slot0.reqeustChar then
+		slot0._loader:CancelRequest(slot0.reqeustChar)
+
+		slot0.reqeustChar = nil
 	end
 
 	if slot0.randomMoveTiemr then

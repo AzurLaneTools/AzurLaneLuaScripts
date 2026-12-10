@@ -272,8 +272,8 @@ slot0.initDetailPanel = function(slot0)
 	for slot5 = 1, uv1 do
 		slot7 = tf(instantiate(slot0.detailProgressTipTpl))
 
-		setImageSprite(findTF(slot7, "num"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "buff_" .. slot5), true)
-		setImageSprite(findTF(slot7, "count"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "buff_count_" .. slot5), true)
+		setImageSprite(findTF(slot7, "num"), LoadSprite("ui/senrankaguramedalui_atlas", "buff_" .. slot5), true)
+		setImageSprite(findTF(slot7, "count"), LoadSprite("ui/senrankaguramedalui_atlas", "buff_count_" .. slot5), true)
 
 		slot7.anchoredPosition = Vector3(slot0.buffs[slot5].pt[1] / slot0.ptMaxNum * slot1, 0, 0)
 
@@ -405,7 +405,7 @@ slot0.initTaskPanel = function(slot0)
 		slot10 = slot9
 		slot11 = tf(instantiate(slot5))
 
-		setImageSprite(findTF(slot11, "icon"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "player_icon_" .. slot9), true)
+		setImageSprite(findTF(slot11, "icon"), LoadSprite("ui/senrankaguramedalui_atlas", "player_icon_" .. slot9), true)
 		SetParent(slot11, slot4)
 		setActive(slot11, true)
 		table.insert(slot0.taskTagTfs, slot11)
@@ -440,15 +440,15 @@ slot0.initTaskPanel = function(slot0)
 
 				if slot26.special then
 					if slot26.pos[2] ~= 0 then
-						setImageSprite(findTF(slot27, "get"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "task_get_" .. 4), true)
-						setImageSprite(findTF(slot27, "got"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "task_got_" .. 4), true)
+						setImageSprite(findTF(slot27, "get"), LoadSprite("ui/senrankaguramedalui_atlas", "task_get_" .. 4), true)
+						setImageSprite(findTF(slot27, "got"), LoadSprite("ui/senrankaguramedalui_atlas", "task_got_" .. 4), true)
 					else
-						setImageSprite(findTF(slot27, "get"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "task_get_" .. 2), true)
-						setImageSprite(findTF(slot27, "got"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "task_got_" .. 2), true)
+						setImageSprite(findTF(slot27, "get"), LoadSprite("ui/senrankaguramedalui_atlas", "task_get_" .. 2), true)
+						setImageSprite(findTF(slot27, "got"), LoadSprite("ui/senrankaguramedalui_atlas", "task_got_" .. 2), true)
 					end
 				elseif not slot28 and slot26.pos[2] ~= 0 then
-					setImageSprite(findTF(slot27, "get"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "task_get_" .. 3), true)
-					setImageSprite(findTF(slot27, "got"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "task_got_" .. 3), true)
+					setImageSprite(findTF(slot27, "get"), LoadSprite("ui/senrankaguramedalui_atlas", "task_get_" .. 3), true)
+					setImageSprite(findTF(slot27, "got"), LoadSprite("ui/senrankaguramedalui_atlas", "task_got_" .. 3), true)
 				end
 
 				setActive(slot27, true)
@@ -769,7 +769,7 @@ end
 
 slot0.openSubmitPanel = function(slot0, slot1)
 	setActive(slot0.submitPanel, true)
-	setImageSprite(findTF(slot0.submitPanel, "icon/img"), GetSpriteFromAtlas("ui/senrankaguramedalui_atlas", "player_icon_" .. slot0.currentSelectIndex), true)
+	setImageSprite(findTF(slot0.submitPanel, "icon/img"), LoadSprite("ui/senrankaguramedalui_atlas", "player_icon_" .. slot0.currentSelectIndex), true)
 
 	slot4 = slot0:checkTaskBeforeComplete(slot1.before)
 

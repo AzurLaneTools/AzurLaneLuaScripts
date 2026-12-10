@@ -151,7 +151,7 @@ slot0.updateCommanders = function(slot0, slot1, slot2)
 		setActive(slot8:Find("info"), slot7)
 
 		if slot7 then
-			setImageSprite(slot10:Find("frame"), GetSpriteFromAtlas("weaponframes", "commander_" .. Commander.rarity2Frame(slot7:getRarity())))
+			setImageSprite(slot10:Find("frame"), LoadSprite("weaponframes", "commander_" .. Commander.rarity2Frame(slot7:getRarity())))
 			GetImageSpriteFromAtlasAsync("CommanderHrz/" .. slot7:getPainting(), "", slot10:Find("mask/icon"))
 		end
 

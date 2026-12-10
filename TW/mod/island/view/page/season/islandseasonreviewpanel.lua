@@ -81,8 +81,8 @@ slot0.Flush = function(slot0, slot1)
 		uv0:Flush(slot0)
 	end)
 
-	slot0.titleImg.sprite = GetSpriteFromAtlas("ui/IslandSeasonTheme" .. slot1 .. "_atlas", "title")
-	slot0.seasonNumImg.sprite = GetSpriteFromAtlas("ui/IslandSeasonTheme" .. slot1 .. "_atlas", "num")
+	slot0.titleImg.sprite = LoadSprite("ui/IslandSeasonTheme" .. slot1 .. "_atlas", "title")
+	slot0.seasonNumImg.sprite = LoadSprite("ui/IslandSeasonTheme" .. slot1 .. "_atlas", "num")
 end
 
 slot0.UpdateRankVOs = function(slot0, slot1, slot2, slot3)

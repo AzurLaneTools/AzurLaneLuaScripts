@@ -1,49 +1,49 @@
 slot0 = class("WorldStaminaManager", import("...BaseEntity"))
 slot0.Fields = {
 	staminaExchangeTimes = "number",
-	staminaLastRecoverTime = "number",
+	stamina = "number",
 	staminaExtra = "number",
 	transform = "userdata",
-	updateTimer = "table",
+	staminaLastRecoverTime = "number",
 	preSelectIndex = "number",
-	stamina = "number",
+	updateTimer = "table",
+	requestUI = "table",
 	UIMain = "userdata"
 }
 slot0.EventUpdateStamina = "WorldStaminaManager.EventUpdateStamina"
+
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("worldStamina", AutoLoader)
+end
 
 slot0.Build = function(slot0)
 	pg.DelegateInfo.New(slot0)
 
 	slot0.UIMain = pg.UIMgr.GetInstance().OverlayMain
-	slot1 = PoolMgr.GetInstance()
+	slot1 = slot0:GetLoader()
+	slot0.requestUI = slot1:GetPrefab("ui/WorldStaminaRecoverUI", "", true, function (slot0)
+		uv0.transform = tf(slot0)
 
-	slot1:GetUI("WorldStaminaRecoverUI", true, function (slot0)
-		if not uv0.UIMain then
-			uv1:ReturnUI("WorldStaminaRecoverUI", slot0)
-		else
-			uv0.transform = tf(slot0)
+		setParent(uv0.transform, uv0.UIMain, false)
+		setActive(uv0.transform, false)
 
-			setParent(uv0.transform, uv0.UIMain, false)
-			setActive(uv0.transform, false)
+		slot3 = uv0.transform
 
-			slot3 = uv0.transform
+		onButton(uv0, slot3:Find("bg"), function ()
+			uv0:Hide()
+		end, SFX_CANCEL)
 
-			onButton(uv0, slot3:Find("bg"), function ()
-				uv0:Hide()
-			end, SFX_CANCEL)
+		slot3 = uv0.transform
 
-			slot3 = uv0.transform
+		onButton(uv0, slot3:Find("window/top/btnBack"), function ()
+			uv0:Hide()
+		end, SFX_CANCEL)
 
-			onButton(uv0, slot3:Find("window/top/btnBack"), function ()
-				uv0:Hide()
-			end, SFX_CANCEL)
+		slot3 = uv0.transform
 
-			slot3 = uv0.transform
-
-			onButton(uv0, slot3:Find("window/button_container/custom_button_2"), function ()
-				uv0:Hide()
-			end, SFX_CANCEL)
-		end
+		onButton(uv0, slot3:Find("window/button_container/custom_button_2"), function ()
+			uv0:Hide()
+		end, SFX_CANCEL)
 	end)
 end
 
@@ -70,8 +70,10 @@ slot0.Dispose = function(slot0)
 		slot0.updateTimer:Stop()
 	end
 
-	if slot0.transform then
-		PoolMgr.GetInstance():ReturnUI("WorldStaminaRecoverUI", go(slot0.transform))
+	if slot0.requestUI then
+		slot0:GetLoader():CancelRequest(slot0.requestUI)
+
+		slot0.requestUI = nil
 	end
 
 	slot0:Clear()
@@ -215,7 +217,11 @@ slot0.Hide = function(slot0)
 end
 
 slot0.IsShowing = function(slot0)
-	return slot0.transform and isActive(slot0.transform) or false
+	if IsNil(slot0.transform) then
+		return false
+	end
+
+	return isActive(slot0.transform)
 end
 
 slot0.GetStamina = function(slot0)

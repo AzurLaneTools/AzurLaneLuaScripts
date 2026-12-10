@@ -16,7 +16,6 @@ slot0.OnInit = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	slot0.resLoader:Clear()
 	slot0:stopUpdateEmpty()
 	slot0:stopUpdateDownloadBtnPanel()
 end
@@ -27,7 +26,6 @@ end
 
 slot0.initData = function(slot0)
 	slot0.appreciateProxy = getProxy(AppreciateProxy)
-	slot0.resLoader = AutoLoader.New()
 	slot0.isShowNotRead = false
 	slot0.isShowLike = false
 	slot0.isUpOrder = false
@@ -144,10 +142,10 @@ slot0.updateMangaTpl = function(slot0, slot1, slot2)
 
 	if not IsNil(GetComponent(slot3:Find("Content/Mask/Pic"), "Image").sprite) then
 		if slot19.name ~= slot17 then
-			slot0.resLoader:LoadSprite(slot18, slot17, slot6, false)
+			slot0._loader:GetImageSprite(slot18, slot17, slot6, false)
 		end
 	else
-		slot0.resLoader:LoadSprite(slot18, slot17, slot6, false)
+		slot0._loader:GetImageSprite(slot18, slot17, slot6, false)
 	end
 end
 
@@ -179,7 +177,7 @@ slot0.initEmpty = function(slot0, slot1)
 		end
 	end
 
-	slot0.resLoader:LoadSprite(slot13, slot12, slot2:Find("Content/Mask/Pic"), false)
+	slot0._loader:GetImageSprite(slot13, slot12, slot2:Find("Content/Mask/Pic"), false)
 	setText(slot7:Find("Text"), "")
 	onButton(slot0, slot9, function ()
 		if uv0.group.state == DownloadState.None or slot0 == DownloadState.CheckFailure then
@@ -262,8 +260,6 @@ slot0.stopUpdateEmpty = function(slot0, slot1)
 end
 
 slot0.updateMangaList = function(slot0)
-	slot0.resLoader:Clear()
-
 	slot0.lScrollRectSC.onReturnItem = function(slot0, slot1)
 		if uv0.mangaIDListForShow[slot0 + 1] == false then
 			uv0:stopUpdateEmpty(slot1)

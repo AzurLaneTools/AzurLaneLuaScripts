@@ -19,7 +19,7 @@ slot0.Update = function(slot0, slot1)
 
 	setImageSprite(slot0.iconTF, LoadSprite("qicon/" .. slot1:GetIcon()), false)
 	setText(slot0.nameTxt, slot1:GetName())
-	LoadSpriteAsync("Dorm3dIns/" .. slot1:GetPicture(), function (slot0)
+	LoadSpriteAsync("Dorm3dIns/" .. slot1:GetPicture(), "", function (slot0)
 		setImageSprite(uv0.image, slot0, false)
 	end)
 	setActive(slot0.likeMark, slot1:IsGood())

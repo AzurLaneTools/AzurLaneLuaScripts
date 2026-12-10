@@ -1992,7 +1992,6 @@ end)()
 	pg.base.painting_filte_map.banerwei_2 = {
 		key = "banerwei_2",
 		res_list = {
-			"painting/banerwei_2bg_tex",
 			"painting/banerwei_2_tex",
 			"painting/banerwei_2_rw_tex",
 			"painting/banerwei_2_n_tex",

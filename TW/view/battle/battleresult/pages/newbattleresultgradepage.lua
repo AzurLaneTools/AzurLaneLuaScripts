@@ -71,7 +71,7 @@ slot1 = function(slot0, slot1)
 	setActive(slot0.transform:Find("checkBox"):GetComponent(typeof(Image)).gameObject, slot3)
 
 	if slot3 then
-		slot5.sprite = GetSpriteFromAtlas("ui/battleresult_atlas", slot3)
+		slot5.sprite = LoadSprite("ui/battleresult_atlas", slot3)
 
 		slot5:SetNativeSize()
 	end
@@ -137,13 +137,12 @@ slot0.LoadEffects = function(slot0, slot1)
 			return
 		end
 
-		slot1 = Object.Instantiate(slot0, uv0.bgTr)
+		setParent(slot0, uv0.bgTr)
+		setText(slot0.transform:Find("Tips/dianjijixu/bg20"), i18n("battle_result_continue"))
 
-		setText(slot1.transform:Find("Tips/dianjijixu/bg20"), i18n("battle_result_continue"))
+		slot0.name = "ResultEffect"
 
-		slot1.name = "ResultEffect"
-
-		slot1.transform:SetSiblingIndex(1)
+		slot0.transform:SetSiblingIndex(1)
 
 		if uv1 then
 			uv1()
@@ -198,11 +197,10 @@ slot0.LoadBG = function(slot0, slot1)
 			return
 		end
 
-		slot1 = Object.Instantiate(slot0, uv0._parentTf)
+		setParent(slot0, uv0._parentTf)
+		slot0.transform:SetAsFirstSibling()
 
-		slot1.transform:SetAsFirstSibling()
-
-		slot1.name = "Effect"
+		slot0.name = "Effect"
 
 		if uv1 then
 			uv1()
@@ -213,8 +211,8 @@ end
 slot0.LoadGrade = function(slot0, slot1)
 	slot2, slot3 = NewBattleResultUtil.Score2Grade(slot0.contextData.score, slot0.contextData._scoreMark)
 
-	LoadImageSpriteAsync(slot2, slot0.gradeIcon, true)
-	LoadImageSpriteAsync(slot3, slot0.gradeTxt, true)
+	LoadImageSpriteAsync(slot2, "", slot0.gradeIcon, true)
+	LoadImageSpriteAsync(slot3, "", slot0.gradeTxt, true)
 
 	if slot1 then
 		slot1()

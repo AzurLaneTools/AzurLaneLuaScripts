@@ -12182,17 +12182,17 @@ _G.pg.base.gametip.buildship_new_tip = {
 
 
 _G.pg.base.gametip.buildship_heavy_tip = {
-	tip = "安妮女王復仇號、岡依沙瓦號 等角色 建造追加！ "
+	tip = "怨仇、皇家橡樹 等角色 建造追加！ "
 }
 
 
 _G.pg.base.gametip.buildship_light_tip = {
-	tip = "萊姆號、幻想號 等角色 建造追加！"
+	tip = "斯庫拉 等角色 建造追加！"
 }
 
 
 _G.pg.base.gametip.buildship_special_tip = {
-	tip = "和睦號 建造追加！"
+	tip = "怨仇、百眼巨人 建造追加！"
 }
 
 

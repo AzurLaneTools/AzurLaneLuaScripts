@@ -67,8 +67,6 @@ slot0.didEnter = function(slot0)
 end
 
 slot0.combatPreload = function(slot0, slot1)
-	PoolMgr.GetInstance():DestroyAllSprite()
-
 	slot0._loadObs = {}
 
 	ys.Battle.BattleFXPool.GetInstance():Init()

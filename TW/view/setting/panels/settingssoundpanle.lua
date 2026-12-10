@@ -132,7 +132,7 @@ end
 
 slot0.SetSliderEnable = function(slot0, slot1, slot2)
 	slot2 = tobool(slot2)
-	slot1:GetComponent("Slider").interactable = slot2
+	slot1:GetComponent(typeof(Slider)).interactable = slot2
 
 	setButtonEnabled(slot1:Find("up"), slot2)
 	setButtonEnabled(slot1:Find("down"), slot2)

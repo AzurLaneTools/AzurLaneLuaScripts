@@ -51,7 +51,7 @@ slot0.InitItem = function(slot0, slot1, slot2)
 	slot3 = pg.island_manage_rank[slot0.rankIds[slot1 + 1]]
 	slot2.name = slot3.id
 
-	LoadImageSpriteAsync("island/islandrestaurant/" .. slot3.icon, slot2:Find("icon"))
+	LoadImageSpriteAsync("island/islandrestaurant/" .. slot3.icon, "", slot2:Find("icon"))
 	setText(slot2:Find("info/top/name"), slot3.name)
 
 	slot4 = slot2:Find("info/bottom/content")

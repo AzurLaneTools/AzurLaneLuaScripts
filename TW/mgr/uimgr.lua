@@ -479,15 +479,7 @@ end
 
 slot0.SetMainCamBlurTexture = function(slot0, slot1)
 	slot2 = slot0.mainCamera:GetComponent(typeof(Camera))
-	slot3 = ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.RenderTexture"), "GetTemporary", {
-		typeof("System.Int32"),
-		typeof("System.Int32"),
-		typeof("System.Int32")
-	}, {
-		Screen.width,
-		Screen.height,
-		0
-	})
+	slot3 = UnityEngine.RenderTexture.GetTemporary(Screen.width, Screen.height, 0)
 	slot2.targetTexture = slot3
 
 	slot2:Render()
@@ -495,11 +487,7 @@ slot0.SetMainCamBlurTexture = function(slot0, slot1)
 	slot4 = uv0.ShaderMgr.GetInstance():BlurTexture(slot3)
 	slot2.targetTexture = nil
 
-	ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.RenderTexture"), "ReleaseTemporary", {
-		typeof("UnityEngine.RenderTexture")
-	}, {
-		slot3
-	})
+	UnityEngine.RenderTexture.ReleaseTemporary(slot3)
 
 	slot1.uvRect = slot2.rect
 	slot1.texture = slot4

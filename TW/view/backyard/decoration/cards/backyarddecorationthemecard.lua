@@ -42,7 +42,7 @@ slot0.Update = function(slot0, slot1, slot2)
 				end)
 			else
 				setActive(slot0.iconImg.gameObject, true)
-				LoadSpriteAtlasAsync("furnitureicon/" .. slot1:getIcon(), "", function (slot0)
+				LoadSpriteAsync("furnitureicon/" .. slot1:getIcon(), "", function (slot0)
 					uv0.iconImg.sprite = slot0
 				end)
 			end
@@ -55,7 +55,7 @@ slot0.Update = function(slot0, slot1, slot2)
 
 			slot0.posTxt.text = slot6
 		else
-			LoadSpriteAsync("furnitureicon/" .. slot1:getIcon(), function (slot0)
+			LoadSpriteAsync("furnitureicon/" .. slot1:getIcon(), "", function (slot0)
 				uv0.iconImg.sprite = slot0
 			end)
 		end

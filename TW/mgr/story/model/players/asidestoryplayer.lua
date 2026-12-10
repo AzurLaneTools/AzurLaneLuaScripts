@@ -1,5 +1,9 @@
 slot0 = class("AsideStoryPlayer", import(".StoryPlayer"))
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	uv0.super.Ctor(slot0, slot1)
 
@@ -59,17 +63,16 @@ slot0.LoadPainting = function(slot0, slot1, slot2)
 	end
 
 	slot0.paitingName = slot3
+	slot4 = slot0:GetLoader()
 
-	setPaintingPrefabAsync(slot0.meshImagePaintingContainer, slot3, "duihua", function (slot0)
+	slot4:GetPaintingPrefab({
+		slot0.meshImagePaintingContainer,
+		slot3,
+		"duihua"
+	}, true, function (slot0)
 		uv0.rtPaint = slot0
 
-		if uv0.paitingName == nil then
-			retPaintingPrefab(uv0.rtPaint, uv1)
-
-			return
-		end
-
-		uv2()
+		uv1()
 	end)
 end
 
@@ -238,9 +241,7 @@ slot0.OnWillClear = function(slot0, slot1, slot2, slot3)
 	slot0.padding = nil
 	slot0.spacing = nil
 
-	if slot0.paitingName and slot0.rtPaint then
-		retPaintingPrefab(slot0.meshImagePaintingContainer, slot0.paitingName)
-	end
+	slot0:GetLoader():RemoveInst(slot0.meshImagePaintingContainer)
 
 	slot0.paitingName = nil
 	slot0.rtPaint = nil

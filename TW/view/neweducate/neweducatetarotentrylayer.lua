@@ -100,7 +100,7 @@ slot0.didEnter = function(slot0)
 		slot4 = NewEducateHelper.GetDropConfig(uv0.showPctList[slot1 + 1].drop)
 
 		if slot0 == UIItemList.EventInit then
-			LoadImageSpriteAtlasAsync("ui/neweducatecommonui_atlas", slot4.icon, slot2:Find("Image"), true)
+			LoadImageSpriteAsync("ui/neweducatecommonui_atlas", slot4.icon, slot2:Find("Image"), true)
 		elseif slot0 == UIItemList.EventUpdate then
 			slot6 = uv0.showPctList[slot1 + 1].a
 			slot7 = uv0.showPctList[slot1 + 1].b

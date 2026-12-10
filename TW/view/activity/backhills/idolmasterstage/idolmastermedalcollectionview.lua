@@ -71,12 +71,12 @@ slot0.findUI = function(slot0)
 	for slot6 = 1, uv0.PAGE_NUM do
 		slot7 = tf(instantiate(go(slot0.tplButtom)))
 
-		LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "icon" .. slot6, function (slot0)
+		LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "icon" .. slot6, function (slot0)
 			if uv0 then
 				setImageSprite(findTF(uv0, "icon"), slot0, true)
 			end
 		end)
-		LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "iconSelect" .. slot6, function (slot0)
+		LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "iconSelect" .. slot6, function (slot0)
 			if uv0 then
 				setImageSprite(findTF(uv0, "iconSelect"), slot0, true)
 			end
@@ -150,7 +150,7 @@ slot0.updatePhotoNode = function(slot0, slot1, slot2)
 	slot7 = (slot0.curPage - 1) * uv0.MEDAL_NUM_PER_PAGE + 1
 
 	if slot0:getMedalStatus(slot1) == uv0.MEDAL_STATUS_UNACTIVATED then
-		LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "task" .. slot7, function (slot0)
+		LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "task" .. slot7, function (slot0)
 			setImageSprite(uv0, slot0, true)
 			setActive(uv0, true)
 		end)
@@ -161,7 +161,7 @@ slot0.updatePhotoNode = function(slot0, slot1, slot2)
 	if slot6 == uv0.MEDAL_STATUS_ACTIVATED then
 		if slot2 then
 			setActive(slot0.photo, false)
-			LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "photo" .. slot0.curPage, function (slot0)
+			LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "photo" .. slot0.curPage, function (slot0)
 				setImageSprite(uv0.photo, slot0, true)
 
 				if LeanTween.isTweening(go(uv0.photo)) then
@@ -177,7 +177,7 @@ slot0.updatePhotoNode = function(slot0, slot1, slot2)
 				setActive(uv0.photo, true)
 			end)
 		else
-			LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "photo" .. slot0.curPage, function (slot0)
+			LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "photo" .. slot0.curPage, function (slot0)
 				setImageSprite(uv0.photo, slot0, true)
 				setActive(uv0.photo, true)
 			end)
@@ -205,7 +205,7 @@ slot0.updateInfoNode = function(slot0, slot1)
 	slot6 = (slot0.curPage - 1) * uv0.MEDAL_NUM_PER_PAGE + 2
 
 	if slot0:getMedalStatus(slot1) == uv0.MEDAL_STATUS_UNACTIVATED then
-		LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "task" .. slot6, function (slot0)
+		LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "task" .. slot6, function (slot0)
 			setImageSprite(uv0, slot0, true)
 			setActive(uv0, true)
 		end)
@@ -214,7 +214,7 @@ slot0.updateInfoNode = function(slot0, slot1)
 	end
 
 	if slot5 == uv0.MEDAL_STATUS_ACTIVATED then
-		LoadSpriteAtlasAsync("ui/idolmastermedalcollectionui_atlas", "info" .. slot0.curPage, function (slot0)
+		LoadSpriteAsync("ui/idolmastermedalcollectionui_atlas", "info" .. slot0.curPage, function (slot0)
 			setImageSprite(uv0, slot0, true)
 			setActive(uv0, true)
 		end)

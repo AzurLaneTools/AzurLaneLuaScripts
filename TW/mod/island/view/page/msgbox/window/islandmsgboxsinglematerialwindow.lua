@@ -20,7 +20,7 @@ slot0.OnLoaded = function(slot0)
 	slot0.sellBtn = slot0._tf:Find("calc/sell_btn")
 	slot0.priceTxt = slot0._tf:Find("calc/sell_btn/price/Text"):GetComponent(typeof(Text))
 
-	LoadImageSpriteAsync("island/" .. getIslandSeasonPtInfo().icon, slot0._tf:Find("calc/sell_btn/price/res"))
+	LoadImageSpriteAsync("island/" .. getIslandSeasonPtInfo().icon, "", slot0._tf:Find("calc/sell_btn/price/res"))
 	setText(slot0._tf:Find("calc/sell_btn/Text"), i18n("island_word_convert"))
 end
 

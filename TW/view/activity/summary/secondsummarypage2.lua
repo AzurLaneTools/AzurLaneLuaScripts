@@ -1,9 +1,13 @@
 slot0 = class("SecondSummaryPage2", import(".SummaryAnimationPage"))
 
 slot0.OnInit = function(slot0)
-	setPaintingPrefabAsync(slot0._tf:Find("paint_panel/painting"), Ship.New({
-		configId = slot0.summaryInfoVO.flagShipId
-	}):getPainting(), "chuanwu")
+	slot0:GetLoader():GetPaintingPrefab({
+		slot0._tf:Find("paint_panel/painting"),
+		Ship.New({
+			configId = slot0.summaryInfoVO.flagShipId
+		}):getPainting(),
+		"chuanwu"
+	}, true, nil)
 	setText(slot0._tf:Find("window_1/name"), slot0.summaryInfoVO.name)
 	setText(slot0._tf:Find("window_1/time/Text"), "「" .. slot0.summaryInfoVO.registerTime .. "」")
 	setText(slot0._tf:Find("window_1/server/Text"), "「" .. slot0.summaryInfoVO.serverName .. "」")

@@ -92,7 +92,7 @@ end
 slot0.UpdateShipSlot = function(slot0, slot1, slot2)
 	slot1:Find("ship"):GetComponent(typeof(Image)).sprite = LoadSprite("qicon/" .. getProxy(BayProxy):RawGetShipById(slot2):getPrefab())
 	slot8 = slot1:Find("ship/icon"):GetComponent(typeof(Image))
-	slot8.sprite = GetSpriteFromAtlas("ui/DlHotSpringUI_atlas", slot0.iconList[math.random(1, #slot0.iconList)])
+	slot8.sprite = LoadSprite("ui/DlHotSpringUI_atlas", slot0.iconList[math.random(1, #slot0.iconList)])
 
 	slot8:SetNativeSize()
 end

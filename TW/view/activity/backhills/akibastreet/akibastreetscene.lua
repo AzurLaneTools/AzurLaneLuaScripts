@@ -17,7 +17,6 @@ slot0.Buildings = {
 }
 
 slot0.init = function(slot0)
-	slot0.loader = AutoLoader.New()
 	slot0.top = slot0._tf:Find("top")
 	slot0._map = slot0._tf:Find("map")
 
@@ -77,7 +76,7 @@ slot0.RegisterDataResponse = function(slot0)
 				return
 			end
 
-			slot0.loader:GetSpriteQuiet("ui/AkibaStreetUI_atlas", uv0 .. slot1, slot0["map_" .. uv0])
+			slot0._loader:GetImageSprite("ui/AkibaStreetUI_atlas", uv0 .. slot1, slot0["map_" .. uv0])
 
 			if not slot0["upper_" .. uv0] or IsNil(slot2:Find("level")) then
 				return
@@ -195,7 +194,7 @@ slot0.didEnter = function(slot0)
 	slot0:InitFacilityCross(slot0._map, slot0._upper, "huanzhuangshandian", function ()
 		uv0:emit(ThirdAnniversarySquareMediator.GO_SCENE, SCENE.SKINSHOP)
 	end)
-	slot0.loader:GetPrefab("ui/zhuanzhu_caidai", "zhuanzhu_caidai", function (slot0)
+	slot0._loader:GetPrefab("ui/zhuanzhu_caidai", "zhuanzhu_caidai", true, function (slot0)
 		setParent(slot0, uv0._map)
 		pg.ViewUtils.SetSortingOrder(tf(slot0), GameObject.Find("UICamera/Canvas"):GetComponent(typeof(Canvas)).sortingOrder + 1)
 	end)

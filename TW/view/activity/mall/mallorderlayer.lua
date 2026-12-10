@@ -111,7 +111,11 @@ slot0.UpdateView = function(slot0)
 	if slot0.paintName ~= "" then
 		slot0.paintingName = checkABExist("painting/" .. slot0.paintName .. "_n") and slot0.paintName .. "_n" or slot0.paintName
 
-		setPaintingPrefab(slot0.uiPaintTF, slot0.paintingName, "duihua")
+		slot0._loader:GetPaintingPrefab({
+			slot0.uiPaintTF,
+			slot0.paintingName,
+			"duihua"
+		}, false, nil)
 		setText(slot0.uiOrderDescText, pg.activity_mall_custom_order[slot0.showId].desc)
 		setText(slot0.uiOrderNameText, i18n("mall_order_char_header") .. slot0.showName)
 	end
@@ -187,7 +191,11 @@ end
 slot0.ShowCompleteDialogue = function(slot0, slot1)
 	slot0.completeCb = slot1
 
-	setPaintingPrefab(slot0.uiDialogueTF:Find("paint"), slot0.paintName, "duihua")
+	slot0._loader:GetPaintingPrefab({
+		slot0.uiDialogueTF:Find("paint"),
+		slot0.paintName,
+		"duihua"
+	}, false, nil)
 	setText(slot0.uiDialogueTF:Find("content/Text"), pg.activity_mall_custom_order[slot0.showId].word.finished_word[1])
 	setActive(slot0.uiDialogueTF, true)
 end

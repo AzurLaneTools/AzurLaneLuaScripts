@@ -184,7 +184,7 @@ slot0.InitRightPanel = function(slot0)
 		if slot0 == UIItemList.EventInit then
 			slot4 = pg.child2_attr[uv0.attrIds[slot1 + 1]]
 
-			LoadImageSpriteAsync("neweducateicon/" .. slot4.icon, slot2:Find("icon_bg/icon"))
+			LoadImageSpriteAsync("neweducateicon/" .. slot4.icon, "", slot2:Find("icon_bg/icon"))
 			setScrollText(slot2:Find("name_mask/name"), slot4.name)
 			setToggleEnabled(slot2, uv0.isTarotChar)
 
@@ -289,7 +289,7 @@ slot0.UpdateCell = function(slot0, slot1)
 		setActive(slot2:Find("unlock/reduce"), slot3 and slot1 + 1 == slot0.selectedCellIdx)
 
 		if slot3 then
-			LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("icon_square"), slot2:Find("unlock/icon"))
+			LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("icon_square"), "", slot2:Find("unlock/icon"))
 		end
 	end
 
@@ -313,7 +313,7 @@ slot0.UpdatePlan = function(slot0, slot1, slot2)
 	onButton(slot0, slot2, function ()
 		uv0:OnClickPlan(uv1)
 	end, SFX_PANEL)
-	LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("icon_rectangle"), slot2:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("icon_rectangle"), "", slot2:Find("icon"))
 
 	slot6 = slot3:GetCostWithBenefit(slot0.discountInfos)
 	slot7 = UIItemList.New(slot2:Find("normal/cost"), slot2:Find("normal/cost/tpl"))
@@ -330,7 +330,7 @@ slot0.UpdatePlan = function(slot0, slot1, slot2)
 		end
 	end)
 	slot7:align(#slot3:GetCostShowInfos())
-	LoadImageSpriteAtlasAsync("ui/neweducatescheduleui_atlas", slot3:GetAwardBg(), slot2:Find("normal/award"))
+	LoadImageSpriteAsync("ui/neweducatescheduleui_atlas", slot3:GetAwardBg(), slot2:Find("normal/award"))
 
 	slot9 = UIItemList.New(slot2:Find("normal/award"), slot2:Find("normal/award/tpl"))
 
@@ -411,7 +411,7 @@ slot0.FlushTarot = function(slot0)
 	setActive(slot0.tarotIconTF, slot0.tarotId)
 
 	if slot0.tarotId then
-		LoadImageSpriteAsync("neweducateicon/" .. pg.child2_benefit_list[slot0.tarotId].item_icon_little, slot0.tarotIconTF)
+		LoadImageSpriteAsync("neweducateicon/" .. pg.child2_benefit_list[slot0.tarotId].item_icon_little, "", slot0.tarotIconTF)
 	end
 
 	setText(slot0.tarotNameTF, slot0.tarotId and pg.child2_benefit_list[slot0.tarotId].name or "EMPTY")
@@ -433,7 +433,7 @@ slot0.UpdateTalent = function(slot0, slot1, slot2)
 	setImageAlpha(slot2, slot3 and 1 or 0.4)
 
 	if slot3 then
-		LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon_little"), slot2:Find("unlock/icon"))
+		LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon_little"), "", slot2:Find("unlock/icon"))
 		setText(slot2:Find("unlock/name"), shortenString(slot3:getConfig("name"), 5))
 		setText(slot2:Find("unlock/info/content/name"), slot3:getConfig("name"))
 		setText(slot2:Find("unlock/info/content/desc"), slot3:getConfig("desc"))
@@ -443,7 +443,7 @@ end
 slot0.UpdateStatus = function(slot0, slot1, slot2)
 	slot3 = slot0.status[slot1 + 1]
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon"), slot2:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("item_icon"), "", slot2:Find("icon"))
 	setText(slot2:Find("time/Text"), slot3:getConfig("during_time") == -1 and i18n("child2_status_time2") or i18n("child2_status_time1", slot3:GetEndRound() - slot0.contextData.char:GetRoundData().round))
 	setText(slot2:Find("info/content/name"), slot3:getConfig("name"))
 	setText(slot2:Find("info/content/desc"), slot3:getConfig("desc"))

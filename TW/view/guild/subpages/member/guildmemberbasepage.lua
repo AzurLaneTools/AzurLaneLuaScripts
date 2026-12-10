@@ -36,12 +36,7 @@ slot0.Hide = function(slot0)
 		pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf, slot0._parentTf)
 	end
 
-	if slot0.circle.childCount > 0 then
-		slot1 = slot0.circle:GetChild(0).gameObject
-
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot1.name, slot1.name, slot1)
-	end
-
+	slot0._loader:RemoveInst(slot0.circle)
 	uv0.super.Hide(slot0)
 	slot0.onHideCallBack()
 end

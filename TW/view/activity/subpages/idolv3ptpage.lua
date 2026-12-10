@@ -128,7 +128,7 @@ slot0.OnFirstFlush = function(slot0)
 	end
 
 	pg.UIMgr.GetInstance():LoadingOn()
-	PoolMgr.GetInstance():GetSpineChar(uv1[math.random(#uv1)], true, function (slot0)
+	slot0._loader:GetSpineChar(uv1[math.random(#uv1)], true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 
 		uv0.prefab1 = uv1
@@ -290,8 +290,6 @@ end
 
 slot0.OnDestroy = function(slot0)
 	if slot0.prefab1 and slot0.model1 then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab1, slot0.model1)
-
 		slot0.prefab1 = nil
 		slot0.model1 = nil
 	end

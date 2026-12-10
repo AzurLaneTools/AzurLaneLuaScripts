@@ -271,12 +271,12 @@ slot0.InitPages = function(slot0)
 	for slot4, slot5 in pairs(slot0.tags) do
 		slot6 = cloneTplTo(slot0.tpl, slot0.container)
 		slot7 = slot6:Find("unsel"):GetComponent(typeof(Image))
-		slot7.sprite = GetSpriteFromAtlas("ui/NewBackYardShopUI_atlas", "text_tp_" .. slot4)
+		slot7.sprite = LoadSprite("ui/NewBackYardShopUI_atlas", "text_tp_" .. slot4)
 
 		slot7:SetNativeSize()
 
 		slot8 = slot6:Find("sel/Text"):GetComponent(typeof(Image))
-		slot8.sprite = GetSpriteFromAtlas("ui/NewBackYardShopUI_atlas", "text_tp_" .. slot4)
+		slot8.sprite = LoadSprite("ui/NewBackYardShopUI_atlas", "text_tp_" .. slot4)
 
 		slot8:SetNativeSize()
 		setActive(slot6:Find("line"), slot4 ~= BackYardConst.THEME_TEMPLATE_TYPE_COLLECTION)

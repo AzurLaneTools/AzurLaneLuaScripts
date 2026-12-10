@@ -61,7 +61,7 @@ slot0.Show = function(slot0, slot1)
 	})
 	setActive(slot0.musicalInstrumentsBtn, slot1:IsMusicalInstruments())
 	setActive(slot0.bgVoiceMark, slot0.furniture:GetMusicData())
-	LoadSpriteAsync("FurnitureIcon/" .. slot1:GetIcon(), function (slot0)
+	LoadSpriteAsync("FurnitureIcon/" .. slot1:GetIcon(), "", function (slot0)
 		if not uv0.exited then
 			uv0.iconImg.sprite = slot0
 		end

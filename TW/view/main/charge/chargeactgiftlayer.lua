@@ -16,14 +16,14 @@ slot0.preload = function(slot0, slot1)
 
 		for slot7, slot8 in ipairs(slot2:getConfig(slot7)[1]) do
 			table.insert(slot3, function (slot0)
-				LoadSpriteAtlasAsync("actgiftpackages/skin_card_name_" .. uv0, "", function (slot0)
+				LoadSpriteAsync("actgiftpackages/skin_card_name_" .. uv0, "", function (slot0)
 					uv0.spriteDic.name[uv1] = slot0
 
 					uv2()
 				end)
 			end)
 			table.insert(slot3, function (slot0)
-				LoadSpriteAtlasAsync("actgiftpackages/skin_card_" .. uv0, "", function (slot0)
+				LoadSpriteAsync("actgiftpackages/skin_card_" .. uv0, "", function (slot0)
 					uv0.spriteDic.icon[uv1] = slot0
 
 					uv2()

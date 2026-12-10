@@ -616,20 +616,16 @@ slot0.OverStore = function(slot0, slot1, slot2)
 	})
 end
 
-slot0.UpdateCommonFlag = function(slot0, slot1)
-	slot0.commonFlagList[slot1] = true
+slot0.UpdateCommonFlag = function(slot0, slot1, slot2)
+	if slot2 then
+		slot0.commonFlagList[slot1] = true
+	else
+		slot0.commonFlagList[slot1] = nil
+	end
 end
 
 slot0.GetCommonFlag = function(slot0, slot1)
 	return slot0.commonFlagList[slot1]
-end
-
-slot0.CancelCommonFlag = function(slot0, slot1)
-	slot0.commonFlagList[slot1] = false
-end
-
-slot0.SetCommonFlag = function(slot0, slot1, slot2)
-	slot0.commonFlagList[slot1] = slot2
 end
 
 slot0.updateCommanderBagMax = function(slot0, slot1)

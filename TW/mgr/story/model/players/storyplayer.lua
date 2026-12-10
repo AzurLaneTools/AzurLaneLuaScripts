@@ -11,6 +11,10 @@ slot9 = 0
 slot10 = 1
 slot11 = 2
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	uv0.super.Ctor(slot0)
 	pg.DelegateInfo.New(slot0)
@@ -59,6 +63,7 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.branchCodeList = {}
 	slot0.stop = false
 	slot0.pause = false
+	slot0.spineChars = {}
 end
 
 slot0.Disable = function(slot0)
@@ -668,7 +673,7 @@ slot0.UpdateOptionBGWithTB = function(slot0, slot1, slot2)
 
 	if slot3 and slot4 then
 		if slot2 and slot2 == 1 then
-			LoadImageSpriteAsync("neweducateicon/" .. slot3:GetPersonalityTagOptionBg(slot2), slot4)
+			LoadImageSpriteAsync("neweducateicon/" .. slot3:GetPersonalityTagOptionBg(slot2), "", slot4)
 		end
 
 		setActive(slot4, slot6)
@@ -676,7 +681,7 @@ slot0.UpdateOptionBGWithTB = function(slot0, slot1, slot2)
 
 	if slot3 and slot5 then
 		if slot2 and slot2 == 2 then
-			LoadImageSpriteAsync("neweducateicon/" .. slot3:GetPersonalityTagOptionBg(slot2), slot5)
+			LoadImageSpriteAsync("neweducateicon/" .. slot3:GetPersonalityTagOptionBg(slot2), "", slot5)
 		end
 
 		setActive(slot5, slot6)
@@ -696,7 +701,7 @@ slot0.UpdateOptionBGWithTB = function(slot0, slot1, slot2)
 
 	if slot2 and slot2 == 3 and slot1:Find("icon") then
 		setActive(slot1:Find("icon"), false)
-		setImageSprite(slot1, GetSpriteFromAtlas("ui/story_atlas", "option_bg_left_global"))
+		setImageSprite(slot1, LoadSprite("ui/story_atlas", "option_bg_left_global"))
 	end
 end
 
@@ -779,16 +784,16 @@ slot0.PlayOptionEffect = function(slot0, slot1, slot2, slot3, slot4, slot5, slot
 	slot13 = slot11[1]
 	slot14 = slot11[2]
 	slot16 = slot12 == StoryStep.OPTION_ANIM_ONLY_ICON or slot12 == StoryStep.OPTION_ANIM_BOTH
-	slot17 = PoolMgr.GetInstance()
+	slot17 = pg.PoolMgr.GetInstance()
 
 	slot18 = function(slot0, slot1, slot2)
-		uv0:GetUI(slot0, true, function (slot0)
+		uv0:LoadPoolAssetAsync("ui/" .. slot0, "", typeof(GameObject), function (slot0)
 			slot1 = slot0.transform
 
 			setParent(slot1, uv0, false)
 			slot1:GetComponent(typeof(DftAniEvent)):SetEndEvent(function ()
 				uv0:SetEndEvent(nil)
-				uv1:ReturnUI(uv2, uv3)
+				uv1:ReturnPoolAsset(uv2, "", uv3)
 				uv4()
 			end)
 			setActive(slot1, true)
@@ -944,13 +949,9 @@ slot0.MoveAllNode = function(slot0, slot1, slot2, slot3)
 end
 
 slot12 = function(slot0, slot1, slot2, slot3, slot4)
-	slot0.spineChar = SpineAnimChar.New()
-	slot5 = slot0.spineChar
+	slot5 = SpineAnimChar.New()
 
 	slot5:SetPaint(slot1)
-
-	slot5 = slot0.spineChar
-
 	slot5:Load(true, function (slot0)
 		slot0:SetParent(uv0.movePanel)
 		slot0:SetLocalScale(Vector3(uv1.scale, uv1.scale, 0))
@@ -958,8 +959,10 @@ slot12 = function(slot0, slot1, slot2, slot3, slot4)
 		slot0:SetAction(uv1.action, 0)
 		slot0:SetName(uv3)
 
-		if uv4 then
-			uv4(uv0.spineChar:GetModel())
+		uv0.spineChars[uv4:GetModel()] = uv4
+
+		if uv5 then
+			uv5(uv4:GetModel())
 		end
 	end)
 end
@@ -974,7 +977,7 @@ slot13 = function(slot0, slot1, slot2, slot3)
 	slot5 = GetOrAddComponent(slot4, typeof(RectTransform))
 	slot6 = GetOrAddComponent(slot4, typeof(Image))
 
-	LoadSpriteAsync(slot1, function (slot0)
+	LoadSpriteAsync(slot1, "", function (slot0)
 		uv0.sprite = slot0
 
 		uv0:SetNativeSize()
@@ -1009,14 +1012,20 @@ slot0.ClearMoveNodes = function(slot0, slot1)
 	slot3 = slot0.moveTargets or {}
 
 	for slot5, slot6 in slot2(slot3) do
-		if slot6:GetComponent(typeof(SpineAnimUI)) ~= nil then
-			PoolMgr.GetInstance():ReturnSpineChar(slot6.name, slot6.gameObject)
-		else
+		if slot6:GetComponent(typeof(SpineAnimUI)) == nil then
 			Destroy(slot0.movePanel:GetChild(slot5 - 1))
 		end
 	end
 
 	slot0.moveTargets = {}
+
+	for slot5, slot6 in pairs(slot0.spineChars) do
+		slot6:Dispose()
+
+		slot0.spineChars[slot5] = nil
+	end
+
+	slot0.spineChars = {}
 end
 
 slot0.FadeOutStory = function(slot0, slot1, slot2)
@@ -1313,7 +1322,7 @@ slot0.LoadEffects = function(slot0, slot1, slot2)
 
 			if slot16 and slot16 ~= "" then
 				table.insert(slot4, function (slot0)
-					LoadAndInstantiateAsync(uv0, uv1, function (slot0)
+					LoadAnyAsync(uv0 .. "/" .. uv1, "", typeof(GameObject), function (slot0)
 						setParent(slot0, uv0 and uv1.centerPanel or uv1.effectPanel.transform)
 
 						slot0.transform.localScale = Vector3.one
@@ -1357,7 +1366,7 @@ slot0.UpdateEffectInterLayer = function(slot0, slot1, slot2)
 	slot3 = slot0._go:GetComponent(typeof(Canvas)).sortingOrder
 
 	for slot8, slot9 in ipairs(slot2:GetComponentsInChildren(typeof("UnityEngine.ParticleSystemRenderer")):ToTable()) do
-		if slot3 < ReflectionHelp.RefGetProperty(typeof("UnityEngine.ParticleSystemRenderer"), "sortingOrder", slot9) then
+		if slot3 < slot9.sortingOrder then
 			slot3 = slot10
 		end
 	end

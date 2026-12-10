@@ -21,25 +21,26 @@ slot0.Update = function(slot0)
 
 		if IsNil(slot0.triggerUpper) and slot7 and #slot7 > 0 and checkABExist("ui/" .. slot7 .. "_1shangceng") then
 			slot0.triggerUpper = HaloAttachmentView.New(slot0.parent, slot3, slot4)
-
-			slot0.triggerUpper:SetLoader(slot0.loader)
 		end
 	end
 
 	if slot0.assetName ~= ItemCell.TransformItemAsset(slot0.chapter, pg.map_event_template[slot1.attachmentId].icon and #slot4 > 0 and slot4 .. "_1" or nil) then
-		if slot4 == nil then
-			slot0:GetLoader():ClearRequest("ItemAsset")
+		if slot0.requestItemAsset then
+			slot0:GetLoader():CancelRequest(slot0.requestItemAsset)
 
+			slot0.requestItemAsset = nil
+		end
+
+		if slot4 == nil then
 			slot0.assetName = slot4
 		else
 			slot5 = slot0:GetLoader()
-
-			slot5:GetPrefab("ui/" .. slot4, slot4, function (slot0)
+			slot0.requestItemAsset = slot5:GetPrefab("ui/" .. slot4, slot4, true, function (slot0)
 				setParent(slot0, uv0.tf)
 				uv0:ResetCanvasOrder()
 
 				uv0.assetName = uv1
-			end, "ItemAsset")
+			end)
 		end
 	end
 
@@ -53,6 +54,12 @@ slot0.Update = function(slot0)
 end
 
 slot0.DestroyGO = function(slot0)
+	if slot0.requestItemAsset then
+		slot0:GetLoader():CancelRequest(slot0.requestItemAsset)
+
+		slot0.requestItemAsset = nil
+	end
+
 	if slot0.triggerUpper then
 		slot0.triggerUpper:Clear()
 	end

@@ -3,18 +3,21 @@ slot0 = ys
 slot1 = slot0.Battle.BattleDataFunction
 slot2 = slot0.Battle.BattleConst
 slot3 = slot0.Battle.BattleConfig
-slot4 = require("Mgr/Pool/PoolUtil")
-slot5 = singletonClass("BattleResourceManager")
-slot0.Battle.BattleResourceManager = slot5
-slot5.__name = "BattleResourceManager"
+slot4 = singletonClass("BattleResourceManager")
+slot0.Battle.BattleResourceManager = slot4
+slot4.__name = "BattleResourceManager"
 
-slot5.Ctor = function(slot0)
+slot4.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
+slot4.Ctor = function(slot0)
 	slot0.rotateScriptMap = setmetatable({}, {
 		__mode = "kv"
 	})
 end
 
-slot5.Init = function(slot0)
+slot4.Init = function(slot0)
 	slot0._preloadList = {}
 	slot0._resCacheList = {}
 	slot0._allPool = {}
@@ -30,7 +33,7 @@ slot5.Init = function(slot0)
 	slot0._battleCVList = {}
 end
 
-slot5.Clear = function(slot0)
+slot4.Clear = function(slot0)
 	for slot4, slot5 in pairs(slot0._allPool) do
 		slot5:Dispose()
 	end
@@ -41,7 +44,7 @@ slot5.Clear = function(slot0)
 		elseif string.find(slot4, "painting/") then
 			uv0.ClearPaintingRes(slot4, slot5)
 		else
-			uv1.Destroy(slot5)
+			PoolUtil.Destroy(slot5)
 		end
 	end
 
@@ -66,70 +69,70 @@ slot5.Clear = function(slot0)
 
 	slot0._battleCVList = {}
 
-	uv2.Battle.BattleDataFunction.ClearConvertedBarrage()
+	uv1.Battle.BattleDataFunction.ClearConvertedBarrage()
 end
 
-slot5.GetBulletPath = function(slot0)
+slot4.GetBulletPath = function(slot0)
 	return "Item/" .. slot0
 end
 
-slot5.GetOrbitPath = function(slot0)
+slot4.GetOrbitPath = function(slot0)
 	return "orbit/" .. slot0
 end
 
-slot5.GetCharacterPath = function(slot0)
+slot4.GetCharacterPath = function(slot0)
 	return "Char/" .. slot0
 end
 
-slot5.GetCharacterGoPath = function(slot0)
+slot4.GetCharacterGoPath = function(slot0)
 	return "chargo/" .. slot0
 end
 
-slot5.GetAircraftIconPath = function(slot0)
+slot4.GetAircraftIconPath = function(slot0)
 	return "AircraftIcon/" .. slot0
 end
 
-slot5.GetFXPath = function(slot0)
+slot4.GetFXPath = function(slot0)
 	return "Effect/" .. slot0
 end
 
-slot5.GetPaintingPath = function(slot0)
+slot4.GetPaintingPath = function(slot0)
 	return "painting/" .. slot0
 end
 
-slot5.GetHrzIcon = function(slot0)
+slot4.GetHrzIcon = function(slot0)
 	return "herohrzicon/" .. slot0
 end
 
-slot5.GetSquareIcon = function(slot0)
+slot4.GetSquareIcon = function(slot0)
 	return "squareicon/" .. slot0
 end
 
-slot5.GetQIcon = function(slot0)
+slot4.GetQIcon = function(slot0)
 	return "qicon/" .. slot0
 end
 
-slot5.GetCommanderHrzIconPath = function(slot0)
+slot4.GetCommanderHrzIconPath = function(slot0)
 	return "commanderhrz/" .. slot0
 end
 
-slot5.GetCommanderIconPath = function(slot0)
+slot4.GetCommanderIconPath = function(slot0)
 	return "commandericon/" .. slot0
 end
 
-slot5.GetShipTypeIconPath = function(slot0)
+slot4.GetShipTypeIconPath = function(slot0)
 	return "shiptype/" .. slot0
 end
 
-slot5.GetMapPath = function(slot0)
+slot4.GetMapPath = function(slot0)
 	return "Map/" .. slot0
 end
 
-slot5.GetUIPath = function(slot0)
+slot4.GetUIPath = function(slot0)
 	return "UI/" .. slot0
 end
 
-slot5.GetResName = function(slot0)
+slot4.GetResName = function(slot0)
 	slot2 = string.find(slot0, "%/")
 
 	while slot2 do
@@ -139,21 +142,20 @@ slot5.GetResName = function(slot0)
 	return slot1
 end
 
-slot5.ClearCharRes = function(slot0, slot1)
+slot4.ClearCharRes = function(slot0, slot1)
+	slot2 = uv0.GetResName(slot0)
 	slot3 = slot1:GetComponent("SkeletonRenderer").skeletonDataAsset
 
-	if not PoolMgr.GetInstance():IsSpineSkelCached(uv0.GetResName(slot0)) then
-		UIUtil.ClearSharedMaterial(slot1)
-	end
-
-	uv1.Destroy(slot1)
+	PoolUtil.Destroy(slot1)
 end
 
-slot5.ClearPaintingRes = function(slot0, slot1)
-	PoolMgr.GetInstance():ReturnPainting(uv0.GetPaintingName(uv0.GetResName(slot0)), slot1)
+slot4.ClearPaintingRes = function(slot0, slot1)
+	slot2 = uv0.GetResName(slot0)
+
+	uv0.GetLoader(nil):RemoveInst(slot1)
 end
 
-slot5.DestroyOb = function(slot0, slot1)
+slot4.DestroyOb = function(slot0, slot1)
 	if slot1 == nil or IsNil(slot1) then
 		return
 	end
@@ -163,11 +165,11 @@ slot5.DestroyOb = function(slot0, slot1)
 	if slot0._ob2Pool[slot1] then
 		slot2:Recycle(slot1)
 	else
-		uv0.Destroy(slot1)
+		PoolUtil.Destroy(slot1)
 	end
 end
 
-slot5.popPool = function(slot0, slot1, slot2)
+slot4.popPool = function(slot0, slot1, slot2)
 	slot3 = slot1:GetObject()
 
 	if not slot2 then
@@ -179,7 +181,7 @@ slot5.popPool = function(slot0, slot1, slot2)
 	return slot3
 end
 
-slot5.InstCharacter = function(slot0, slot1, slot2)
+slot4.InstCharacter = function(slot0, slot1, slot2)
 	if slot0._allPool[slot0.GetCharacterPath(slot1)] then
 		slot2(slot0:popPool(slot4))
 	elseif slot0._resCacheList[slot3] ~= nil then
@@ -207,43 +209,35 @@ slot5.InstCharacter = function(slot0, slot1, slot2)
 	end
 end
 
-slot5.LoadSpineAsset = function(slot0, slot1, slot2)
-	slot3 = slot0.GetCharacterPath(slot1)
-
-	if not PoolMgr.GetInstance():IsSpineSkelCached(slot1) then
-		ResourceMgr.Inst:getAssetAsync(slot3, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-			uv0(slot0)
-		end), true, true)
-	else
-		PoolMgr.GetInstance():GetSpineSkel(slot1, true, slot2)
-	end
+slot4.LoadSpineAsset = function(slot0, slot1, slot2)
+	LoadAnyAsync(slot0.GetCharacterPath(slot1), "", nil, slot2)
 end
 
-slot5.InstAirCharacter = function(slot0, slot1, slot2)
+slot4.InstAirCharacter = function(slot0, slot1, slot2)
 	if slot0._allPool[slot0.GetCharacterGoPath(slot1)] then
 		slot2(slot0:popPool(slot4))
 	elseif slot0._resCacheList[slot3] ~= nil then
 		slot0:InitPool(slot3, slot0._resCacheList[slot3])
 		slot2(slot0:popPool(slot0._allPool[slot3]))
 	else
-		ResourceMgr.Inst:getAssetAsync(slot3, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync(slot3, "", nil, function (slot0)
 			if not uv0._poolRoot then
-				uv1.Destroy(slot0)
+				PoolUtil.Destroy(slot0)
 
 				return
 			else
-				assert(slot0, "飞机资源加载失败：" .. uv2)
-				uv0:InitPool(uv3, slot0)
+				assert(slot0, "飞机资源加载失败：" .. uv1)
+				uv0:InitPool(uv2, slot0)
 
-				uv4 = uv0._allPool[uv3]
+				uv3 = uv0._allPool[uv2]
 
-				uv5(uv0:popPool(uv4))
+				uv4(uv0:popPool(uv3))
 			end
-		end), true, true)
+		end)
 	end
 end
 
-slot5.InstBullet = function(slot0, slot1, slot2)
+slot4.InstBullet = function(slot0, slot1, slot2)
 	if slot0._allPool[slot0.GetBulletPath(slot1)] then
 		slot5 = slot0:popPool(slot4, true)
 
@@ -267,26 +261,26 @@ slot5.InstBullet = function(slot0, slot1, slot2)
 
 		return true
 	else
-		ResourceMgr.Inst:getAssetAsync(slot3, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync(slot3, "", nil, function (slot0)
 			if not uv0._poolRoot then
-				uv1.Destroy(slot0)
+				PoolUtil.Destroy(slot0)
 
 				return
 			else
-				assert(slot0, "子弹资源加载失败：" .. uv2)
-				uv0:InitPool(uv3, slot0)
+				assert(slot0, "子弹资源加载失败：" .. uv1)
+				uv0:InitPool(uv2, slot0)
 
-				uv4 = uv0._allPool[uv3]
+				uv3 = uv0._allPool[uv2]
 
-				uv5(uv0:popPool(uv4, true))
+				uv4(uv0:popPool(uv3, true))
 			end
-		end), true, true)
+		end)
 
 		return false
 	end
 end
 
-slot5.InstFX = function(slot0, slot1, slot2)
+slot4.InstFX = function(slot0, slot1, slot2)
 	slot4 = nil
 
 	if slot0._allPool[slot0.GetFXPath(slot1)] then
@@ -296,16 +290,16 @@ slot5.InstFX = function(slot0, slot1, slot2)
 
 		slot4 = slot0:popPool(slot0._allPool[slot3], slot2)
 	else
-		ResourceMgr.Inst:getAssetAsync(slot3, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync(slot3, "", nil, function (slot0)
 			if not uv0._poolRoot then
-				uv1.Destroy(slot0)
+				PoolUtil.Destroy(slot0)
 
 				return
 			else
-				assert(slot0, "特效资源加载失败：" .. uv2)
-				uv0:InitPool(uv3, slot0)
+				assert(slot0, "特效资源加载失败：" .. uv1)
+				uv0:InitPool(uv2, slot0)
 			end
-		end), true, true)
+		end)
 
 		slot4 = GameObject(slot1 .. "临时假obj")
 
@@ -318,7 +312,7 @@ slot5.InstFX = function(slot0, slot1, slot2)
 		slot7 = slot6:GetComponent(typeof(SpineAnim))
 		slot9 = "normal"
 
-		if slot6:GetComponent("SkeletonAnimation") then
+		if slot6:GetComponent("SkeletonRenderer") then
 			slot9 = SpineAnimUtil.GetCharAnimDirect(slot8, math.sign(slot6.localScale.x), "normal")
 		end
 
@@ -328,7 +322,7 @@ slot5.InstFX = function(slot0, slot1, slot2)
 	return slot4
 end
 
-slot5.InstOrbit = function(slot0, slot1)
+slot4.InstOrbit = function(slot0, slot1)
 	slot3 = nil
 
 	if slot0._allPool[slot0.GetOrbitPath(slot1)] then
@@ -338,16 +332,16 @@ slot5.InstOrbit = function(slot0, slot1)
 
 		slot3 = slot0:popPool(slot0._allPool[slot2])
 	else
-		ResourceMgr.Inst:getAssetAsync(slot2, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync(slot2, "", nil, function (slot0)
 			if not uv0._poolRoot then
-				uv1.Destroy(slot0)
+				PoolUtil.Destroy(slot0)
 
 				return
 			else
-				assert(slot0, "特效资源加载失败：" .. uv2)
-				uv0:InitPool(uv3, slot0)
+				assert(slot0, "特效资源加载失败：" .. uv1)
+				uv0:InitPool(uv2, slot0)
 			end
-		end), true, true)
+		end)
 
 		slot3 = GameObject(slot1 .. "临时假obj")
 
@@ -359,7 +353,7 @@ slot5.InstOrbit = function(slot0, slot1)
 	return slot3
 end
 
-slot5.InstSkillPaintingUI = function(slot0)
+slot4.InstSkillPaintingUI = function(slot0)
 	slot1 = slot0._allPool["UI/SkillPainting"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -367,7 +361,7 @@ slot5.InstSkillPaintingUI = function(slot0)
 	return slot2
 end
 
-slot5.InstSkillPaintingDALUI = function(slot0)
+slot4.InstSkillPaintingDALUI = function(slot0)
 	slot1 = slot0._allPool["UI/SkillPaintingDAL"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -375,7 +369,7 @@ slot5.InstSkillPaintingDALUI = function(slot0)
 	return slot2
 end
 
-slot5.InstBossWarningUI = function(slot0)
+slot4.InstBossWarningUI = function(slot0)
 	slot1 = slot0._allPool["UI/MonsterAppearUI"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -383,7 +377,7 @@ slot5.InstBossWarningUI = function(slot0)
 	return slot2
 end
 
-slot5.InstGridmanSkillUI = function(slot0)
+slot4.InstGridmanSkillUI = function(slot0)
 	slot1 = slot0._allPool["UI/combatgridmanskillfloat"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -391,7 +385,7 @@ slot5.InstGridmanSkillUI = function(slot0)
 	return slot2
 end
 
-slot5.InstReisalinAPUI = function(slot0)
+slot4.InstReisalinAPUI = function(slot0)
 	slot1 = slot0._allPool["UI/combatreisalinapui"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -399,7 +393,7 @@ slot5.InstReisalinAPUI = function(slot0)
 	return slot2
 end
 
-slot5.InstYumiaManaUI = function(slot0)
+slot4.InstYumiaManaUI = function(slot0)
 	slot1 = slot0._allPool["UI/combatyumiamanaui"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -407,7 +401,7 @@ slot5.InstYumiaManaUI = function(slot0)
 	return slot2
 end
 
-slot5.InstPainting = function(slot0, slot1)
+slot4.InstPainting = function(slot0, slot1)
 	slot3 = nil
 
 	if slot0._allPool[slot0.GetPaintingPath(slot1)] then
@@ -419,7 +413,7 @@ slot5.InstPainting = function(slot0, slot1)
 	return slot3
 end
 
-slot5.InstMap = function(slot0, slot1)
+slot4.InstMap = function(slot0, slot1)
 	slot3 = nil
 
 	if slot0._allPool[slot0.GetMapPath(slot1)] then
@@ -435,7 +429,7 @@ slot5.InstMap = function(slot0, slot1)
 	return slot3
 end
 
-slot5.InstCardPuzzleCard = function(slot0)
+slot4.InstCardPuzzleCard = function(slot0)
 	slot1 = slot0._allPool["UI/CardTowerCardCombat"]
 	slot2 = slot1:GetObject()
 	slot0._ob2Pool[slot2] = slot1
@@ -443,39 +437,39 @@ slot5.InstCardPuzzleCard = function(slot0)
 	return slot2
 end
 
-slot5.GetCharacterIcon = function(slot0, slot1)
+slot4.GetCharacterIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetHrzIcon(slot1)]
 end
 
-slot5.GetCharacterSquareIcon = function(slot0, slot1)
+slot4.GetCharacterSquareIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetSquareIcon(slot1)]
 end
 
-slot5.GetCharacterQIcon = function(slot0, slot1)
+slot4.GetCharacterQIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetQIcon(slot1)]
 end
 
-slot5.GetAircraftIcon = function(slot0, slot1)
+slot4.GetAircraftIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetAircraftIconPath(slot1)]
 end
 
-slot5.GetShipTypeIcon = function(slot0, slot1)
+slot4.GetShipTypeIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetShipTypeIconPath(slot1)]
 end
 
-slot5.GetCommanderHrzIcon = function(slot0, slot1)
+slot4.GetCommanderHrzIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetCommanderHrzIconPath(slot1)]
 end
 
-slot5.GetCommanderIcon = function(slot0, slot1)
+slot4.GetCommanderIcon = function(slot0, slot1)
 	return slot0._resCacheList[uv0.GetCommanderIconPath(slot1)]
 end
 
-slot5.GetShader = function(slot0, slot1)
+slot4.GetShader = function(slot0, slot1)
 	return pg.ShaderMgr.GetInstance():GetShader(uv0.BATTLE_SHADER[slot1])
 end
 
-slot5.AddPreloadResource = function(slot0, slot1)
+slot4.AddPreloadResource = function(slot0, slot1)
 	if type(slot1) == "string" then
 		slot0._preloadList[slot1] = false
 	elseif type(slot1) == "table" then
@@ -485,13 +479,13 @@ slot5.AddPreloadResource = function(slot0, slot1)
 	end
 end
 
-slot5.AddPreloadCV = function(slot0, slot1)
+slot4.AddPreloadCV = function(slot0, slot1)
 	if ShipWordHelper.RawGetCVKey(slot1) > 0 then
 		slot0._battleCVList[slot2] = pg.CriMgr.GetBattleCVBankName(slot2)
 	end
 end
 
-slot5.StartPreload = function(slot0, slot1, slot2)
+slot4.StartPreload = function(slot0, slot1, slot2)
 	slot3 = 0
 	slot4 = 0
 
@@ -535,12 +529,12 @@ slot5.StartPreload = function(slot0, slot1, slot2)
 		elseif string.find(slot9, "herohrzicon/") or string.find(slot9, "qicon/") or string.find(slot9, "squareicon/") or string.find(slot9, "commanderhrz/") or string.find(slot9, "commandericon/") or string.find(slot9, "AircraftIcon/") then
 			slot12, slot13 = HXSet.autoHxShiftPath(slot9, slot11)
 
-			ResourceMgr.Inst:getAssetAsync(slot12, "", typeof(Sprite), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			LoadAnyAsync(slot9, "", typeof(Sprite), function (slot0)
 				if slot0 == nil then
 					originalPrint("资源预加载失败，检查以下目录：>>" .. uv0 .. "<<")
 				else
 					if not uv1._poolRoot then
-						uv2.Destroy(slot0)
+						PoolUtil.Destroy(slot0)
 
 						return
 					end
@@ -550,15 +544,15 @@ slot5.StartPreload = function(slot0, slot1, slot2)
 					end
 				end
 
-				uv3()
-			end), true, true)
+				uv2()
+			end)
 		elseif string.find(slot9, "shiptype/") then
-			GetSpriteFromAtlasAsync("shiptype", string.split(slot9, "/")[2], function (slot0)
+			LoadSpriteAsync("shiptype", string.split(slot9, "/")[2], function (slot0)
 				if slot0 == nil then
 					originalPrint("资源预加载失败，检查以下目录：>>" .. uv0 .. "<<")
 				else
 					if not uv1._poolRoot then
-						uv2.Destroy(slot0)
+						PoolUtil.Destroy(slot0)
 
 						return
 					end
@@ -568,27 +562,25 @@ slot5.StartPreload = function(slot0, slot1, slot2)
 					end
 				end
 
-				uv3()
+				uv2()
 			end)
 		elseif string.find(slot9, "painting/") then
-			PoolMgr.GetInstance():GetPainting(uv1.GetPaintingName(slot11), true, function (slot0)
-				if slot0 == nil then
-					originalPrint("资源预加载失败，检查以下目录：>>" .. uv0 .. "<<")
-				else
-					if not uv1._poolRoot then
-						uv2.ClearPaintingRes(uv0, slot0)
+			slot12 = nil
+			slot12 = slot0:GetLoader():GetPainting(uv0.GetPaintingName(slot11), true, function (slot0)
+				if not uv0._poolRoot then
+					uv0:GetLoader():CancelRequest(uv1)
 
-						return
-					end
-
-					ShipExpressionHelper.SetExpression(slot0, uv3)
-					slot0:SetActive(false)
-
-					if uv1._resCacheList then
-						uv1._resCacheList[uv0] = slot0
-					end
+					return
 				end
 
+				ShipExpressionHelper.SetExpression(slot0, uv2)
+				slot0:SetActive(false)
+
+				if uv0._resCacheList then
+					uv0._resCacheList[uv3] = slot0
+				end
+
+				uv0:GetLoader():RegisterInst(slot0, uv1)
 				uv4()
 			end)
 		elseif string.find(slot9, "Char/") then
@@ -615,12 +607,12 @@ slot5.StartPreload = function(slot0, slot1, slot2)
 				uv4()
 			end)
 		elseif string.find(slot9, "UI/") then
-			LoadAndInstantiateAsync("UI", slot11, function (slot0)
+			LoadAnyAsync("ui/" .. slot11, "", typeof(GameObject), function (slot0)
 				if slot0 == nil then
 					originalPrint("资源预加载失败，检查以下目录：>>" .. uv0 .. "<<")
 				else
 					if not uv1._poolRoot then
-						uv2.Destroy(slot0)
+						PoolUtil.Destroy(slot0)
 
 						return
 					end
@@ -633,15 +625,15 @@ slot5.StartPreload = function(slot0, slot1, slot2)
 				end
 
 				uv1:InitPool(uv0, slot0)
-				uv3()
+				uv2()
 			end, true, true)
 		else
-			ResourceMgr.Inst:getAssetAsync(slot9, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			LoadAnyAsync(slot9, "", nil, function (slot0)
 				if slot0 == nil then
 					originalPrint("资源预加载失败，检查以下目录：>>" .. uv0 .. "<<")
 				else
 					if not uv1._poolRoot then
-						uv2.Destroy(slot0)
+						PoolUtil.Destroy(slot0)
 
 						return
 					end
@@ -652,113 +644,119 @@ slot5.StartPreload = function(slot0, slot1, slot2)
 				end
 
 				uv1:InitPool(uv0, slot0)
-				uv3()
-			end), true, true)
+				uv2()
+			end)
 		end
 	end
 
 	return slot4
 end
 
-slot5.GetPaintingName = function(slot0)
+slot4.GetPaintingName = function(slot0)
 	slot1 = false
 
-	return slot0 .. ((PlayerPrefs.GetInt(BATTLE_HIDE_BG, 1) <= 0 or checkABExist("painting/" .. slot0 .. "_n")) and PlayerPrefs.GetInt("paint_hide_other_obj_" .. slot0, 0) ~= 0 and checkABExist("painting/" .. slot0 .. "_n") and "_n" or "")
+	return slot0 .. ((not SettingsConst.GetConfigSettingsActivate(SettingsConst.HidePaintingBgInBattle) or checkABExist("painting/" .. slot0 .. "_n")) and PlayerPrefs.GetInt("paint_hide_other_obj_" .. slot0, 0) ~= 0 and checkABExist("painting/" .. slot0 .. "_n") and "_n" or "")
 end
 
-slot6 = Vector3(0, 10000, 0)
+slot5 = Vector3(0, 10000, 0)
 
-slot5.HideBullet = function(slot0)
+slot4.HideBullet = function(slot0)
 	slot0.transform.position = uv0
 end
 
-slot5.InitParticleSystemCB = function(slot0)
+slot4.InitParticleSystemCB = function(slot0)
 	pg.EffectMgr.GetInstance():CommonEffectEvent(slot0)
 end
 
-slot5.InitPool = function(slot0, slot1, slot2)
-	slot3 = slot0._poolRoot.transform
+slot4.InitPool = function(slot0, slot1, slot2)
+	if string.find(slot2.name, "(Clone)") then
+		slot2.name = string.gsub(slot3, "%(Clone%)", "")
+	end
+
+	setActive(slot2, false)
+
+	slot4 = slot0._poolRoot.transform
 
 	if string.find(slot1, "Item/") then
 		if slot2:GetComponentInChildren(typeof(UnityEngine.TrailRenderer)) ~= nil or slot2:GetComponentInChildren(typeof(ParticleSystem)) ~= nil then
 			slot0._allPool[slot1] = pg.Pool.New(slot0._bulletContainer.transform, slot2, 15, 20, true, false):InitSize()
 		else
-			slot4 = pg.Pool.New(slot0._bulletContainer.transform, slot2, 20, 20, true, true)
+			slot5 = pg.Pool.New(slot0._bulletContainer.transform, slot2, 20, 20, true, true)
 
-			slot4:SetRecycleFuncs(uv0.HideBullet)
-			slot4:InitSize()
-
-			slot0._allPool[slot1] = slot4
-		end
-	elseif string.find(slot1, "Effect/") then
-		if slot2:GetComponent(typeof(UnityEngine.ParticleSystem)) then
-			slot4 = 5
-
-			if string.find(slot1, "smoke") and not string.find(slot1, "smokeboom") then
-				slot4 = 30
-			elseif string.find(slot1, "feijiyingzi") then
-				slot4 = 1
-			end
-
-			slot5 = pg.Pool.New(slot3, slot2, slot4, 20, false, false)
-
-			slot5:SetInitFuncs(uv0.InitParticleSystemCB)
+			slot5:SetRecycleFuncs(uv0.HideBullet)
 			slot5:InitSize()
 
 			slot0._allPool[slot1] = slot5
+		end
+	elseif string.find(slot1, "Effect/") then
+		if slot2:GetComponent(typeof(UnityEngine.ParticleSystem)) then
+			slot5 = 5
+
+			if string.find(slot1, "smoke") and not string.find(slot1, "smokeboom") then
+				slot5 = 30
+			elseif string.find(slot1, "feijiyingzi") then
+				slot5 = 1
+			end
+
+			slot6 = pg.Pool.New(slot4, slot2, slot5, 20, false, false)
+
+			slot6:SetInitFuncs(uv0.InitParticleSystemCB)
+			slot6:InitSize()
+
+			slot0._allPool[slot1] = slot6
 		else
-			slot4 = 8
+			slot5 = 8
 
 			if string.find(slot1, "AntiAirArea") or string.find(slot1, "AntiSubArea") then
-				slot4 = 1
+				slot5 = 1
 			end
 
 			GetOrAddComponent(slot2, typeof(ParticleSystemEvent))
 
-			slot5 = pg.Pool.New(slot3, slot2, slot4, 20, false, false)
+			slot6 = pg.Pool.New(slot4, slot2, slot5, 20, false, false)
 
-			slot5:InitSize()
+			slot6:InitSize()
 
-			slot0._allPool[slot1] = slot5
+			slot0._allPool[slot1] = slot6
 		end
 	elseif string.find(slot1, "Char/") then
-		slot4 = 1
+		slot5 = 1
 
 		if string.find(slot1, "danchuan") then
-			slot4 = 3
+			slot5 = 3
 		end
 
-		slot5 = pg.Pool.New(slot3, slot2, slot4, 20, false, false):InitSize()
+		slot6 = pg.Pool.New(slot4, slot2, slot5, 20, false, false):InitSize()
 
-		slot5:SetRecycleFuncs(uv0.ResetSpineAction)
+		slot6:SetRecycleFuncs(uv0.ResetSpineAction)
 
-		slot0._allPool[slot1] = slot5
+		slot0._allPool[slot1] = slot6
 	elseif string.find(slot1, "chargo/") then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 3, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 3, 20, false, false):InitSize()
 	elseif string.find(slot1, "orbit/") then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 2, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 2, 20, false, false):InitSize()
 	elseif slot1 == "UI/SkillPainting" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 1, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/SkillPaintingDAL" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 1, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/MonsterAppearUI" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 1, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/CardTowerCardCombat" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 7, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 7, 20, false, false):InitSize()
 	elseif slot1 == "UI/combatgridmanskillfloat" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 1, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/combatreisalinapui" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 1, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/combatyumiamanaui" then
-		slot0._allPool[slot1] = pg.Pool.New(slot3, slot2, 1, 20, false, false):InitSize()
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/CombatHPBar" .. uv1.Battle.BattleState.GetCombatSkinKey() then
-		uv1.Battle.BattleHPBarManager.GetInstance():Init(slot2, slot3)
+		uv1.Battle.BattleHPBarManager.GetInstance():Init(slot2, slot4)
 	elseif string.find(slot1, "UI/CombatHPPop") then
-		uv1.Battle.BattlePopNumManager.GetInstance():Init(slot2, slot3)
+		uv1.Battle.BattlePopNumManager.GetInstance():Init(slot2, slot4)
 	end
 end
 
-slot5.GetRotateScript = function(slot0, slot1, slot2)
+slot4.GetRotateScript = function(slot0, slot1, slot2)
 	if slot0.rotateScriptMap[slot1] then
 		return slot3[slot1]
 	end
@@ -769,7 +767,7 @@ slot5.GetRotateScript = function(slot0, slot1, slot2)
 	return slot4
 end
 
-slot5.GetCommonResource = function()
+slot4.GetCommonResource = function()
 	return {
 		uv0.GetMapPath("visionLine"),
 		uv0.GetMapPath("exposeLine"),
@@ -796,7 +794,7 @@ slot5.GetCommonResource = function()
 	}
 end
 
-slot5.GetDisplayCommonResource = function()
+slot4.GetDisplayCommonResource = function()
 	return {
 		uv0.GetFXPath(uv1.Battle.BattleCharacterFactory.MOVE_WAVE_FX_NAME),
 		uv0.GetFXPath(uv1.Battle.BattleCharacterFactory.BOMB_FX_NAME),
@@ -804,7 +802,7 @@ slot5.GetDisplayCommonResource = function()
 	}
 end
 
-slot5.GetMapResource = function(slot0)
+slot4.GetMapResource = function(slot0)
 	slot1 = {}
 
 	for slot6, slot7 in ipairs(uv0.Battle.BattleMap.LAYERS) do
@@ -816,7 +814,7 @@ slot5.GetMapResource = function(slot0)
 	return slot1
 end
 
-slot5.GetBuffResource = function()
+slot4.GetBuffResource = function()
 	slot0 = {}
 
 	for slot5, slot6 in ipairs(require("buffFXPreloadList")) do
@@ -826,7 +824,7 @@ slot5.GetBuffResource = function()
 	return slot0
 end
 
-slot5.GetShipResource = function(slot0, slot1, slot2)
+slot4.GetShipResource = function(slot0, slot1, slot2)
 	slot3 = {}
 	slot4 = uv0.GetPlayerShipTmpDataFromID(slot0)
 
@@ -852,7 +850,7 @@ slot5.GetShipResource = function(slot0, slot1, slot2)
 	return slot3
 end
 
-slot5.GetPlayerShipResource = function(slot0, slot1)
+slot4.GetPlayerShipResource = function(slot0, slot1)
 	slot2 = {}
 	slot3 = {}
 	slot4 = nil
@@ -941,7 +939,7 @@ slot5.GetPlayerShipResource = function(slot0, slot1)
 	return slot2, slot3
 end
 
-slot5.GetEnemyResource = function(slot0)
+slot4.GetEnemyResource = function(slot0)
 	slot1 = {}
 	slot3 = slot0.bossData ~= nil
 	slot4 = slot0.buffList or {}
@@ -1009,7 +1007,7 @@ slot5.GetEnemyResource = function(slot0)
 	return slot1
 end
 
-slot5.GetWeaponResource = function(slot0, slot1)
+slot4.GetWeaponResource = function(slot0, slot1)
 	slot2 = {}
 
 	if slot0 == -1 then
@@ -1059,7 +1057,7 @@ slot5.GetWeaponResource = function(slot0, slot1)
 	return slot2
 end
 
-slot5.GetEquipResource = function(slot0, slot1, slot2)
+slot4.GetEquipResource = function(slot0, slot1, slot2)
 	slot3 = {}
 
 	if slot1 ~= 0 then
@@ -1090,7 +1088,7 @@ slot5.GetEquipResource = function(slot0, slot1, slot2)
 	return slot3
 end
 
-slot5.GetBulletResource = function(slot0, slot1)
+slot4.GetBulletResource = function(slot0, slot1)
 	slot2 = {}
 	slot3 = nil
 
@@ -1153,7 +1151,7 @@ slot5.GetBulletResource = function(slot0, slot1)
 	return slot2
 end
 
-slot5.GetAircraftResource = function(slot0, slot1, slot2, slot3)
+slot4.GetAircraftResource = function(slot0, slot1, slot2, slot3)
 	slot4 = {}
 	slot5 = uv0.GetAircraftTmpDataFromID(slot0)
 
@@ -1207,7 +1205,7 @@ slot5.GetAircraftResource = function(slot0, slot1, slot2, slot3)
 	return slot4
 end
 
-slot5.GetCommanderBuffRes = function(slot0)
+slot4.GetCommanderBuffRes = function(slot0)
 	slot1 = {}
 
 	for slot5, slot6 in ipairs(slot0) do
@@ -1219,7 +1217,7 @@ slot5.GetCommanderBuffRes = function(slot0)
 	return slot1
 end
 
-slot5.GetCommanderResource = function(slot0)
+slot4.GetCommanderResource = function(slot0)
 	slot1 = {}
 	slot2 = slot0[1]
 	slot1[#slot1 + 1] = uv0.GetCommanderHrzIconPath(slot2:getPainting())
@@ -1235,7 +1233,7 @@ slot5.GetCommanderResource = function(slot0)
 	return slot1
 end
 
-slot5.GetResFromBuffIDList = function(slot0)
+slot4.GetResFromBuffIDList = function(slot0)
 	slot1 = {}
 
 	for slot5, slot6 in ipairs(slot0) do
@@ -1247,7 +1245,7 @@ slot5.GetResFromBuffIDList = function(slot0)
 	return slot1
 end
 
-slot5.GetResFromBuffList = function(slot0)
+slot4.GetResFromBuffList = function(slot0)
 	slot1 = {}
 
 	for slot5, slot6 in ipairs(slot0) do
@@ -1259,7 +1257,7 @@ slot5.GetResFromBuffList = function(slot0)
 	return slot1
 end
 
-slot5.GetStageResource = function(slot0)
+slot4.GetStageResource = function(slot0)
 	slot2 = {}
 	slot3 = {}
 
@@ -1337,7 +1335,7 @@ slot5.GetStageResource = function(slot0)
 	return slot2, slot3
 end
 
-slot5.GetStageBGM = function(slot0)
+slot4.GetStageBGM = function(slot0)
 	slot2 = {}
 
 	for slot6, slot7 in ipairs(uv0.Battle.BattleDataFunction.GetDungeonTmpDataByID(slot0).stages) do
@@ -1351,7 +1349,7 @@ slot5.GetStageBGM = function(slot0)
 	return slot2
 end
 
-slot5.GetEnvironmentRes = function(slot0, slot1)
+slot4.GetEnvironmentRes = function(slot0, slot1)
 	table.insert(slot0, slot1.prefab and uv0.GetFXPath(slot1.prefab))
 
 	for slot7, slot8 in ipairs(uv1.Battle.BattleDataFunction.GetEnvironmentBehaviour(slot1.behaviours).behaviour_list) do
@@ -1373,7 +1371,7 @@ slot5.GetEnvironmentRes = function(slot0, slot1)
 	end
 end
 
-slot5.GetMonsterRes = function(slot0)
+slot4.GetMonsterRes = function(slot0)
 	slot1 = {}
 
 	for slot6, slot7 in ipairs(uv0.GetEnemyResource(slot0)) do
@@ -1438,7 +1436,7 @@ slot5.GetMonsterRes = function(slot0)
 	return slot1
 end
 
-slot5.GetEquipSkinPreviewRes = function(slot0)
+slot4.GetEquipSkinPreviewRes = function(slot0)
 	slot1 = {}
 
 	for slot6, slot7 in ipairs(uv0.GetEquipSkinDataFromID(slot0).weapon_ids) do
@@ -1478,7 +1476,7 @@ slot5.GetEquipSkinPreviewRes = function(slot0)
 	return slot1
 end
 
-slot5.GetEquipSkinBulletRes = function(slot0)
+slot4.GetEquipSkinBulletRes = function(slot0)
 	slot1 = {}
 
 	slot2 = function(slot0)
@@ -1517,7 +1515,7 @@ slot5.GetEquipSkinBulletRes = function(slot0)
 	return slot1
 end
 
-slot5.GetAidUnitsRes = function(slot0)
+slot4.GetAidUnitsRes = function(slot0)
 	slot1 = {}
 
 	for slot5, slot6 in ipairs(slot0) do
@@ -1547,7 +1545,7 @@ slot5.GetAidUnitsRes = function(slot0)
 	return slot1
 end
 
-slot5.GetSpWeaponResource = function(slot0, slot1)
+slot4.GetSpWeaponResource = function(slot0, slot1)
 	slot2 = {}
 
 	if uv0.Battle.BattleDataFunction.GetSpWeaponDataFromID(slot0).effect_id ~= 0 then

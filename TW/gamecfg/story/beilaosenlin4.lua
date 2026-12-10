@@ -17,7 +17,7 @@ return {
 			},
 			sequence = {
 				{
-					"照护者的休息日\n\n<size=45>四 被照顾的早餐</size>",
+					"照顧者的休息日\n\n<size=45>4 被照顧的早餐</size>",
 					1
 				}
 			}
@@ -28,7 +28,7 @@ return {
 			hidePaintObj = true,
 			bgName = "star_level_bg_570",
 			bgm = "story-richang-quiet",
-			say = "我按照贝劳森林之前写给我的调理建议，准备了一份简单的早餐。",
+			say = "我按照貝勒森林之前寫給我的調理建議，準備了一份簡單的早餐。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -52,7 +52,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "温热的燕麦粥、煎蛋、蔬菜和温牛奶被一一摆上餐桌，贝劳森林故作冷静地投来了期待的眼神。",
+			say = "溫熱的燕麥粥、煎蛋、蔬菜和溫牛奶被一一擺上餐桌，貝勒森林故作冷靜地投來了期待的眼神。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -66,7 +66,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "食材搭配合理，营养均衡的同时，火候控制得也还可以……",
+			say = "食材搭配合理，營養均衡的同時，火候控制得還可以……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,7 +80,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官……居然真的会做早餐？",
+			say = "指揮官……居然真的會做早餐？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,7 +93,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "当然。而且你之前不是给过我一些健康食谱么，这次正好做给你尝尝。",
+			say = "當然。而且妳之前不是有給我一些健康食譜嗎，這次正好做給妳試試。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -107,7 +107,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "贝劳森林坐到餐桌旁，舀了一点燕麦粥放在嘴边吹了吹，随后送进嘴里。",
+			say = "貝勒森林坐到餐桌旁，舀了一點燕麥片放在嘴邊吹了吹，隨後送進嘴裡。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -122,7 +122,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "只见她眼睛一亮，又快速舀了一大勺放进嘴里。",
+			say = "只見她眼睛一亮，又快速舀了一大匙放進嘴裡。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -136,7 +136,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "嗯，味道——呀……烫……",
+			say = "嗯，味道——呀……燙……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -149,7 +149,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "没事吧？",
+			say = "沒事吧？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -163,7 +163,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "没、没事……刚才吃得有些急了，我慢点就好……",
+			say = "沒、沒事……剛才吃得有點急了，我慢一點就好……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,7 +176,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "先喝点牛奶缓缓，粥刚盛出来还很热。",
+			say = "先喝點牛奶緩緩，粥剛盛出來還很熱。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -190,7 +190,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我接过她手里的勺子，舀起一小口燕麦粥吹了吹，再递到她面前。",
+			say = "我接過她手上的勺子，舀起一小口燕麥粥吹了吹，再遞到她面前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,7 +204,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我、我自己会吃的，不会再被烫到了……",
+			say = "我、我自己會吃的，不會再被燙到了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,7 +232,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "贝劳森林看着眼前那一小口燕麦粥，耳尖渐渐泛红。她有些害羞地垂下眼，慢慢吞下了勺中的粥。",
+			say = "貝勒森林看著眼前那一小口燕麥粥，耳尖漸漸泛紅。她有些害羞地垂下眼，慢慢吞下了湯匙中的粥。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -245,7 +245,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "怎么样？",
+			say = "怎麼樣？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,7 +259,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "温度合适，味道也……不错。",
+			say = "溫度剛好，味道也……不錯。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -274,7 +274,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "似乎还不太习惯被照顾的感觉，贝劳森林突然伸手，想把勺子拿回来。",
+			say = "似乎還不太習慣被照顧的感覺，貝勒森林突然伸手，想把湯匙拿回來。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,7 +289,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "只是指尖碰到勺柄时，也轻轻碰到了我的指尖，温热的触感让她的手停在了半空中。",
+			say = "只是指尖碰到湯匙柄時，也輕輕碰到了我的指尖，溫熱的觸感讓她的手停在了半空中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,7 +316,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "贝劳森林？",
+			say = "貝勒森林？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -330,7 +330,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "勺子……我拿回去了。",
+			say = "湯匙……我拿回去了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,7 +345,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她垂下眼，把勺子收回去。只是耳尖的红色比刚才更明显，连握着勺柄的手指都比平时僵硬了一点。",
+			say = "她垂下眼，把湯匙收回去。只是耳尖的紅色比剛才更明顯，連握著湯匙柄的手指都比平常僵硬了一點。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,7 +360,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "犹豫片刻后，贝劳森林的视线落到我面前还没动过的早餐上。",
+			say = "猶豫片刻後，貝勒森林的視線落到我面前還沒動過的早餐上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -373,7 +373,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "指挥官，照顾别人之前，也要好好照顾自己才行。",
+			say = "指揮官，照顧別人之前，也要好好照顧自己才行。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -388,7 +388,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她拿起勺子，舀上一小勺燕麦粥仔细吹了又吹，直到上面的热气都消散后才递到了我嘴边。",
+			say = "她拿起湯匙，舀上一小匙燕麥粥仔細吹了又吹，直到上面的熱氣都消散後才遞到了我嘴邊。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -401,7 +401,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "现在轮到你照顾我了？",
+			say = "現在輪到你照顧我了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -415,7 +415,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "是……所以快张嘴。",
+			say = "是……所以快張嘴。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -430,7 +430,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我低头吃下那一口。贝劳森林看着空掉的勺子，似乎找回了一点平时照顾人的感觉。",
+			say = "我低頭吃下那一口。貝勒森林看著空掉的勺子，似乎找回了一點平常照顧人的感覺。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -444,7 +444,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "嗯，这样才对。照顾是相互的，你不能把自己给忘了。",
+			say = "嗯，這樣才對。照顧是相互的，你不能把自己給忘了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,7 +457,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "那接下来，该我喂你了。",
+			say = "那接下來，該我餵妳了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -471,7 +471,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "如果这能让你好好吃饭的话……",
+			say = "如果這能讓你好好吃飯的話…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -485,7 +485,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "原本只是为了让她按时吃饭的早餐，不知不觉变成了两个人轮流照顾对方的时间。",
+			say = "原本只是為了讓她準時吃飯的早餐，不知不覺變成了兩個人輪流照顧對方的時間。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

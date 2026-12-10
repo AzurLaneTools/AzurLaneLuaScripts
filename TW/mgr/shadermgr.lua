@@ -9,13 +9,13 @@ slot0.ShaderMgr.Init = function(slot0, slot1)
 
 	slot7 = {
 		function (slot0)
-			ResourceMgr.Inst:LoadShaderAndCached("shader", slot0, false, false)
+			AssetBundleHelper.LoadShaderAndCached("shader", slot0)
 		end,
 		function (slot0)
-			ResourceMgr.Inst:LoadShaderAndCached("l2dshader", slot0, false, false)
+			AssetBundleHelper.LoadShaderAndCached("l2dshader", slot0)
 		end,
 		function (slot0)
-			ResourceMgr.Inst:LoadShaderAndCached("spineshader", slot0, false, false)
+			AssetBundleHelper.LoadShaderAndCached("spineshader", slot0)
 		end,
 		function (slot0)
 			slot0()
@@ -23,27 +23,7 @@ slot0.ShaderMgr.Init = function(slot0, slot1)
 	}
 
 	(function (slot0)
-		if not EDITOR_TOOL then
-			seriesAsync({
-				function (slot0)
-					ResourceMgr.Inst:unloadUnusedAssetBundles()
-					onDelayTick(slot0, 0.0001)
-				end,
-				function (slot0)
-					ResourceMgr.Inst:loadAssetBundleAsync("custom_builtin", function (slot0)
-						slot0:Unload(false)
-						onDelayTick(uv0, 0.0001)
-					end)
-				end,
-				function (slot0)
-					uv0.cacheCustomBuiltin = UnityEngine.AssetBundle.LoadFromFile(PathMgr.getAssetBundle("custom_builtin"))
-
-					slot0()
-				end
-			}, slot0)
-		else
-			ResourceMgr.Inst:LoadShaderAndCached("custom_builtin", slot0, false, false)
-		end
+		AssetBundleHelper.LoadShaderAndCached("custom_builtin", slot0)
 	end)(function ()
 		parallelAsync(uv0, function ()
 			uv0()
@@ -52,7 +32,7 @@ slot0.ShaderMgr.Init = function(slot0, slot1)
 end
 
 slot1.GetShader = function(slot0, slot1)
-	return ResourceMgr.Inst:GetShader(slot1)
+	return AssetBundleHelper.GetShader(slot1)
 end
 
 slot1.GetBlurMaterialSync = function(slot0)
@@ -68,70 +48,20 @@ slot1.GetBlurMaterialSync = function(slot0)
 end
 
 slot1.BlurTexture = function(slot0, slot1)
-	slot2 = ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.RenderTexture"), "GetTemporary", {
-		typeof("System.Int32"),
-		typeof("System.Int32"),
-		typeof("System.Int32")
-	}, {
-		Screen.width * 0.25,
-		Screen.height * 0.25,
-		0
-	})
-	slot3 = ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.RenderTexture"), "GetTemporary", {
-		typeof("System.Int32"),
-		typeof("System.Int32"),
-		typeof("System.Int32")
-	}, {
-		Screen.width * 0.25,
-		Screen.height * 0.25,
-		0
-	})
-	slot2.filterMode = ReflectionHelp.RefGetField(typeof("UnityEngine.FilterMode"), "Bilinear")
-	slot8 = {
-		typeof("UnityEngine.RenderTexture"),
-		typeof("UnityEngine.RenderTexture"),
-		typeof("UnityEngine.Material"),
-		typeof("System.Int32")
-	}
+	slot2 = UnityEngine.RenderTexture.GetTemporary(Screen.width * 0.25, Screen.height * 0.25, 0)
+	slot3 = UnityEngine.RenderTexture.GetTemporary(Screen.width * 0.25, Screen.height * 0.25, 0)
+	slot2.filterMode = UnityEngine.FilterMode.Bilinear
+	slot8 = slot0:GetBlurMaterialSync()
 
-	ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.Graphics"), "Blit", slot8, {
-		slot1,
-		slot2,
-		slot0:GetBlurMaterialSync(),
-		0
-	})
+	UnityEngine.Graphics.Blit(slot1, slot2, slot8, 0)
 
 	for slot8 = 0, 1 do
 		slot4:SetVector("_Parameter", Vector4.New(1 + slot8, -1 - slot8, 0, 0))
-		ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.Graphics"), "Blit", {
-			typeof("UnityEngine.RenderTexture"),
-			typeof("UnityEngine.RenderTexture"),
-			typeof("UnityEngine.Material"),
-			typeof("System.Int32")
-		}, {
-			slot2,
-			slot3,
-			slot4,
-			1
-		})
-		ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.Graphics"), "Blit", {
-			typeof("UnityEngine.RenderTexture"),
-			typeof("UnityEngine.RenderTexture"),
-			typeof("UnityEngine.Material"),
-			typeof("System.Int32")
-		}, {
-			slot3,
-			slot2,
-			slot4,
-			2
-		})
+		UnityEngine.Graphics.Blit(slot2, slot3, slot4, 1)
+		UnityEngine.Graphics.Blit(slot3, slot2, slot4, 2)
 	end
 
-	ReflectionHelp.RefCallStaticMethod(typeof("UnityEngine.RenderTexture"), "ReleaseTemporary", {
-		typeof("UnityEngine.RenderTexture")
-	}, {
-		slot3
-	})
+	UnityEngine.RenderTexture.ReleaseTemporary(slot3)
 
 	return slot2
 end

@@ -18,14 +18,14 @@ slot0.Play = function(slot0, slot1, slot2, slot3)
 	end
 
 	setText(slot0.nameTF, slot3 or "")
-	ResourceMgr.Inst:getAssetAsync("neweducateicon/" .. slot1, "", typeof(Sprite), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("neweducateicon/" .. slot1, "", typeof(Sprite), function (slot0)
 		uv0.imageCom.sprite = slot0
 		uv0.timer = Timer.New(function ()
 			existCall(uv0)
 		end, uv2)
 
 		uv0.timer:Start()
-	end), true, true)
+	end)
 end
 
 slot0.Reset = function(slot0)

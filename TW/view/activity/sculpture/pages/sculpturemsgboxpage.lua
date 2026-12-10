@@ -60,9 +60,9 @@ slot0.Show = function(slot0, slot1)
 	end
 
 	if slot1.title then
-		slot0.title.sprite = GetSpriteFromAtlas("ui/SculptureUI_atlas", slot1.title)
+		slot0.title.sprite = LoadSprite("ui/SculptureUI_atlas", slot1.title)
 	else
-		slot0.title.sprite = GetSpriteFromAtlas("ui/SculptureUI_atlas", "item_title")
+		slot0.title.sprite = LoadSprite("ui/SculptureUI_atlas", "item_title")
 	end
 
 	slot0.title:SetNativeSize()
@@ -77,9 +77,8 @@ slot0.LoadChar = function(slot0, slot1)
 
 	slot0:ClearChar()
 
-	slot2 = PoolMgr.GetInstance()
-
-	slot2:GetSpineChar("takegift_" .. slot1, true, function (slot0)
+	slot2 = slot0._loader
+	slot0.requestChar = slot2:GetSpineChar("takegift_" .. slot1, true, function (slot0)
 		slot0.transform:SetParent(uv0.role.gameObject.transform.parent)
 
 		slot0.transform.localScale = Vector3(0.8, 0.8, 0)
@@ -89,17 +88,18 @@ slot0.LoadChar = function(slot0, slot1)
 
 		uv0.charGo = slot0
 	end)
-
 	slot0.charName = slot1
 end
 
 slot0.ClearChar = function(slot0)
-	if slot0.charName and slot0.charGo then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.charName, slot0.charGo)
+	if slot0.requestChar then
+		slot0._loader:CancelRequest(slot0.requestChar)
 
-		slot0.charName = nil
-		slot0.charGo = nil
+		slot0.requestChar = nil
 	end
+
+	slot0.charName = nil
+	slot0.charGo = nil
 end
 
 slot0.OnDestroy = function(slot0)

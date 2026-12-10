@@ -50,6 +50,9 @@ end
 slot0.init = function(slot0)
 	slot0._playerResOb = slot0._tf:Find("blur_panel/adapt/top/res")
 	slot0.resPage = PublicGuildResPage.New(slot0._playerResOb, slot0.event)
+
+	slot0.resPage:RegisterView(slot0)
+
 	slot0.backBtn = slot0._tf:Find("blur_panel/adapt/top/back")
 	slot1 = slot0._tf
 	slot0.helpBtn = slot1:Find("blur_panel/adapt/left_length/frame/help")

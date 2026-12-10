@@ -123,7 +123,7 @@ slot0.UpdateSkill = function(slot0, slot1, slot2)
 		end
 	end
 
-	LoadImageSpriteAsync("skillicon/" .. getSkillConfig(slot2).icon, findTF(slot1, "icon"))
+	LoadImageSpriteAsync("skillicon/" .. getSkillConfig(slot2).icon, "", findTF(slot1, "icon"))
 	setActive(slot1:Find("icon"), true)
 	setActive(slot1:Find("add"), false)
 	onButton(slot0, slot1, function ()

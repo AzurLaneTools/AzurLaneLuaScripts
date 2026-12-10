@@ -33,7 +33,7 @@ slot0.didEnter = function(slot0, slot1)
 	setText(slot0.uiBidText, StringHelper.ForamtNumber(slot1.bidValue or 0))
 
 	if slot1.eventID ~= nil then
-		LoadSpriteAsync(pg.auction_event[slot2].icon, function (slot0)
+		LoadSpriteAsync(pg.auction_event[slot2].icon, "", function (slot0)
 			if not IsNil(uv0.uiEventImage) then
 				uv0.uiEventImage.sprite = slot0
 			end

@@ -40,7 +40,7 @@ slot0.initUI = function(slot0)
 		if slot0 == UIItemList.EventUpdate then
 			slot3 = slot1 + 1
 
-			setImageSprite(slot2:Find("PoolImg"), GetSpriteFromAtlas("ui/prayselectpoolpage_atlas", "pool" .. slot3))
+			setImageSprite(slot2:Find("PoolImg"), LoadSprite("ui/prayselectpoolpage_atlas", "pool" .. slot3))
 			onToggle(uv0, slot2, function (slot0)
 				if slot0 then
 					uv0.nextBtnCom.interactable = true

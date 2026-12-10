@@ -46,6 +46,7 @@ pg.re_map_template.all = {
 	42,
 	43,
 	44,
+	45,
 	51,
 	52,
 	53
@@ -2690,6 +2691,78 @@ pg.base.re_map_template = {}
 					11005
 				},
 				"D2"
+			}
+		},
+		tickets = {}
+	}
+	pg.base.re_map_template[45] = {
+		name = "湮燼塵墟",
+		memory_group = 240,
+		bg = "temp_yuanchou",
+		activity_id = 0,
+		id = 45,
+		activity_type = 1,
+		order = 45,
+		config_data = {
+			2100561,
+			2100562,
+			2100563,
+			2100564,
+			2100565,
+			2100566,
+			2100571,
+			2100572,
+			2100573,
+			2100574,
+			2100575,
+			2100576
+		},
+		chapter_progress = {
+			16,
+			33,
+			50,
+			66,
+			78,
+			100,
+			16,
+			33,
+			50,
+			66,
+			78,
+			100
+		},
+		drop_gain = {
+			{
+				2100576,
+				4,
+				205141,
+				60
+			},
+			{}
+		},
+		drop_display_sp = {
+			{
+				{
+					4,
+					205141
+				},
+				"B3、D3"
+			}
+		},
+		drop_display = {
+			{
+				{
+					2,
+					11015
+				},
+				"D3"
+			},
+			{
+				{
+					2,
+					11017
+				},
+				"C2"
 			}
 		},
 		tickets = {}

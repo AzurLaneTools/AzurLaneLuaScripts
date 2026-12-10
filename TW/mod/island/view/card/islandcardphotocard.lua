@@ -12,7 +12,7 @@ end
 slot0.Update = function(slot0, slot1, slot2)
 	slot0.id = slot1
 
-	LoadImageSpriteAsync(pg.island_card_diy[slot1].resource, slot0.iconTF, true)
+	LoadImageSpriteAsync(pg.island_card_diy[slot1].resource, "", slot0.iconTF, true)
 	slot0:UpdateSelected(slot2)
 end
 

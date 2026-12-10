@@ -20,7 +20,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3, slot4, slot5)
 		slot0 = nil
 
 		if uv0._animator:GetCurrentAnimatorClipInfo(0) and slot1.Length > 0 then
-			slot0 = ReflectionHelp.RefGetProperty(typeof("UnityEngine.AnimatorClipInfo"), "clip", slot1[0])
+			slot0 = slot1[0].clip
 		end
 
 		if slot0 then

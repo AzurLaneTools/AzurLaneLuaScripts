@@ -59,9 +59,9 @@ slot0.InitBanner = function(slot0)
 		slot7 = slot0.scrollSnap:AddChild()
 
 		if slot1[slot5 + 1].id == 3 then
-			LoadImageSpriteAsync("activitybanner/island_temp4", slot7)
+			LoadImageSpriteAsync("activitybanner/island_temp4", "", slot7)
 		else
-			LoadImageSpriteAsync("island/islandbanner/" .. slot6.pic, slot7)
+			LoadImageSpriteAsync("island/islandbanner/" .. slot6.pic, "", slot7)
 		end
 
 		onButton(slot0, slot7, function ()

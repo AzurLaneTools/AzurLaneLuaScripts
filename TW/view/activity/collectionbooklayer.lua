@@ -128,7 +128,7 @@ slot0.updatePage1 = function(slot0, slot1, slot2)
 
 			setParent(slot10, slot4)
 			setActive(slot10, true)
-			LoadImageSpriteAsync(pg.activity_holiday_site[slot9.site_id].jumpto[3][1], findTF(slot10, "place/mask/icon"), true)
+			LoadImageSpriteAsync(pg.activity_holiday_site[slot9.site_id].jumpto[3][1], "", findTF(slot10, "place/mask/icon"), true)
 			setText(findTF(slot10, "bg_title/text"), pg.activity_holiday_site[slot9.site_id].jumpto[1][1])
 			setText(findTF(slot10, "desc/text"), pg.activity_holiday_site[slot9.site_id].jumpto[2][1])
 			setText(findTF(slot10, "desc/lock"), i18n("collection_book_lock_place"))
@@ -173,7 +173,7 @@ slot0.updatePage2 = function(slot0, slot1, slot2)
 					end, true)
 				end
 			end, SFX_CONFIRM)
-			LoadImageSpriteAsync("bg/" .. slot9.icon, findTF(slot10, "mask/icon"), true)
+			LoadImageSpriteAsync("bg/" .. slot9.icon, "", findTF(slot10, "mask/icon"), true)
 
 			slot13 = findTF(slot10, "desc")
 
@@ -257,10 +257,12 @@ slot0.updatePage3 = function(slot0, slot1, slot2)
 
 			if pg.ship_skin_template[tonumber(slot0:getCollectDataBySiteId(slot2[slot8]).icon)] then
 				slot14 = HXSet.hxLan(slot9.name)
-				slot15 = slot13.painting
 
-				LoadPaintingPrefabAsync(slot11, slot15, uv0.StaticGetPaintingName(slot15), "biandui", function ()
-				end)
+				slot0._loader:GetPaintingPrefab({
+					slot11,
+					uv0.StaticGetPaintingName(slot13.painting),
+					"biandui"
+				}, true, nil)
 			else
 				print("skin_id no exist" .. slot12)
 			end

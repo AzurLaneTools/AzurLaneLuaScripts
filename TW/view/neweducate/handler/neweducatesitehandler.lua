@@ -168,7 +168,7 @@ slot0.AddConditions = function(slot0, slot1, slot2)
 				slot4 = slot3[2]
 				slot5 = pg.child2_attr[slot4]
 
-				LoadImageSpriteAsync("neweducateicon/" .. slot5.icon, slot2:Find("icon_bg/icon"))
+				LoadImageSpriteAsync("neweducateicon/" .. slot5.icon, "", slot2:Find("icon_bg/icon"))
 				setText(slot2:Find("name"), slot5.name)
 				setText(slot2:Find("value"), (uv1:GetAttr(slot4) < slot3[4] and setColorStr(slot7, "#a9a9b0") or slot7) .. "/" .. slot6)
 			end
@@ -237,9 +237,9 @@ slot0.UpdateOption = function(slot0, slot1, slot2)
 
 	if slot6 ~= "" then
 		if slot6 == 3 then
-			LoadImageSpriteAtlasAsync("ui/neweducatenodeui_atlas", "option_bg" .. slot6, slot2:Find("bg"))
+			LoadImageSpriteAsync("ui/neweducatenodeui_atlas", "option_bg" .. slot6, slot2:Find("bg"))
 		else
-			LoadImageSpriteAsync("neweducateicon/" .. slot5:GetPersonalityTagOptionBg(slot6), slot2:Find("bg"))
+			LoadImageSpriteAsync("neweducateicon/" .. slot5:GetPersonalityTagOptionBg(slot6), "", slot2:Find("bg"))
 		end
 	end
 
@@ -258,7 +258,7 @@ slot0.UpdateOption = function(slot0, slot1, slot2)
 			if slot0 == UIItemList.EventUpdate then
 				slot3 = uv0[slot1 + 1]
 
-				LoadImageSpriteAsync("neweducateicon/" .. NewEducateHelper.GetDropConfig(slot3).icon, slot2:Find("Image"))
+				LoadImageSpriteAsync("neweducateicon/" .. NewEducateHelper.GetDropConfig(slot3).icon, "", slot2:Find("Image"))
 				setText(slot2:Find("Text"), "-" .. slot3.number)
 			end
 		end)
@@ -583,7 +583,7 @@ slot0.UpdateAgainBtn = function(slot0)
 		slot3 = getProxy(NewEducateProxy):GetCurChar()
 		slot6 = NewEducateHelper.Config2Drop(pg.child2_site_normal[slot3:GetNormalIdByType(slot1 == NewEducateConst.SITE_TYPE.WORK and NewEducateConst.SITE_NORMAL_TYPE.WORK or NewEducateConst.SITE_NORMAL_TYPE.TRAVEL)].cost)
 
-		LoadImageSpriteAsync("neweducateicon/" .. NewEducateHelper.GetDropConfig(slot6).icon, slot0.againBtn:Find("cost/Image"))
+		LoadImageSpriteAsync("neweducateicon/" .. NewEducateHelper.GetDropConfig(slot6).icon, "", slot0.againBtn:Find("cost/Image"))
 		setText(slot0.againBtn:Find("cost/Text"), "-" .. slot6.number)
 
 		slot6.operator = ">="

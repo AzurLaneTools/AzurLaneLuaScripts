@@ -23,7 +23,7 @@ slot0.Update = function(slot0)
 			slot8 = slot7 .. "_1shangceng"
 			slot11 = slot0:GetLoader()
 
-			slot11:GetPrefab("ui/" .. slot8, slot8, function (slot0)
+			slot11:GetPrefab("ui/" .. slot8, slot8, true, function (slot0)
 				tf(slot0):SetParent(uv0.tf, false)
 				uv0:ResetCanvasOrder()
 			end)

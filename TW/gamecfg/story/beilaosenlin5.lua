@@ -17,7 +17,7 @@ return {
 			},
 			sequence = {
 				{
-					"照护者的休息日\n\n<size=45>五 禁止私自加班</size>",
+					"照顧者的休息日\n\n<size=45>5 禁止私自加班</size>",
 					1
 				}
 			}
@@ -31,7 +31,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "早餐结束后，贝劳森林把餐具收进水槽，又顺手检查了一遍我杯子里的温水。",
+			say = "早餐結束後，貝勒森林把餐具收進水槽，又順手檢查了一遍我杯子裡的溫水。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,7 +53,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "指挥官，水还没喝完。刚才一直顾着我，你自己也别忘了补充水分。",
+			say = "指揮官，水還沒喝完。剛才一直顧著我，你自己也別忘了補充水分。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -66,7 +66,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "嗯，我现在喝。",
+			say = "嗯，我現在喝。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,7 +80,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我喝完水，她才像完成确认一样点了点头。",
+			say = "我喝完水，她才像完成確認一樣點了點頭。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -95,7 +95,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "只是走出厨房后，她的视线很快落向了指挥室的方向。",
+			say = "只是走出廚房後，她的視線很快就落向了指揮室的方向。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,7 +108,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "贝劳森林，上午的计划是散步，路线不经过指挥室。",
+			say = "貝勒森林，上午的計劃是散步，路線不經過指揮室。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -122,7 +122,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我没有打算去办公。不过指挥官离花园也很近，我们完全可以对行程略作修改，顺路过去看下……",
+			say = "我沒有打算去辦公。不過指揮官離花園也很近，我們完全可以對行程略作修改，順路過去看下…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,7 +135,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "我们约好了的，上午没有工作。",
+			say = "我們約好了的，上午沒有工作。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -149,7 +149,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "可如果什么都放到下午去做，等之后再加班补上就更不健康了。",
+			say = "但如果什麼都放到下午去做，等之後再加班補上就更不健康了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,7 +164,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她说着，从口袋里摸出终端，我伸手按住屏幕。",
+			say = "她說著，從口袋裡摸出終端，我伸手按住螢幕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -177,7 +177,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "安心，多出来的工作我会处理的，我记得我之前说过，我现在效率很高的。",
+			say = "安心，多出來的工作我會處理的，我記得我之前說過，我現在效率很高的。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -191,7 +191,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "欸，我知道了……指挥官，以前我让你休息的时候，你都没有这么配合吧？",
+			say = "欸，我知道了……指揮官，以前我讓你休息的時候，你都沒有這麼配合吧？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,7 +204,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "所以你才更要起到榜样作用呢。",
+			say = "所以妳才更要起到榜樣作用呢。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,7 +219,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我顺势牵起她的手，带着她往花园走去。",
+			say = "我順勢牽起她的手，帶著她往花園走去。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -233,7 +233,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "……指、指指指挥官，单纯的散步应该不需要牵手才对！",
+			say = "……指、指指指揮官，單純的散步應該不需要牽手才對！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,7 +246,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "我只是怕你中途溜去工作而已。",
+			say = "我只是怕妳中途溜去工作而已。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -260,7 +260,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "嗯？我答应过的事就会做到，没必要一直牵着我的……",
+			say = "嗯？我答應過的事就會做到，沒必要一直牽著我的…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -275,7 +275,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她说完，回握着我的手收紧了一点。",
+			say = "她說完，回握我的手收緊了一點。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -288,7 +288,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "可是我想牵着你走。",
+			say = "可是我想牽著妳走。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -302,7 +302,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "这可算不上什么理由……",
+			say = "這可算不上什麼理由…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,7 +316,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "不过，如果只是走到花园的话……可以。",
+			say = "不過，如果只是走到花園的話…可以。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,7 +327,7 @@ return {
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			bgName = "star_level_bg_322",
-			say = "花园里刚浇过水，空气里有淡淡的草木气息。",
+			say = "花園裡剛澆過水，空氣裡有淡淡的草木氣息。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,7 +357,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "指挥官，这里的风比起走廊里的会更柔和一些，空气也更清新。",
+			say = "指揮官，這裡的風比起走廊裡的會更柔和一些，空氣也更清新。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -370,7 +370,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "这算是认可我的调理计划了？",
+			say = "這算是認可我的調理計劃了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -384,7 +384,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "嗯，只是这样被指挥官照顾的感觉，我还有点不太习惯。",
+			say = "嗯，只是這樣被指揮官照顧的感覺，我還有點不太習慣。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -399,7 +399,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她停在花坛旁，替我把袖口被风吹乱的地方理平。",
+			say = "她停在花壇旁，替我把袖口被風吹亂的地方理平。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -412,7 +412,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "平时大家依赖我，我只要把事情处理好就行。",
+			say = "平常大家都依賴著我，我只要把事情處理好就好。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -426,7 +426,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "现在轮到我被你牵着走，反而会一直想着自己有没有拖慢你的安排。",
+			say = "現在輪到我被你牽著走，反而會一直想著自己有沒有拖慢你的安排。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -439,7 +439,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "今天上午的安排本来就是陪你。走慢一点、停久一点，都没关系。",
+			say = "今天早上的安排本來就是陪著妳。走慢一點、停久一點，都沒關係。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -453,7 +453,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "那就好，如果对方是指挥官，我好像……可以试着不把所有事都处理好。",
+			say = "那就好，如果對方是指揮官，我好像……可以試著不把所有事都處理好。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,7 +468,7 @@ return {
 			actor = 806010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她说完，低头看了看仍被牵着的手。",
+			say = "她說完，低頭看了看仍被牽著的手。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -481,7 +481,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "嗯，偶尔也试着依靠一下我吧，就想我也会去依靠你一样。",
+			say = "嗯，偶爾也試著依靠我一下吧，就想我也會去依靠妳一樣。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

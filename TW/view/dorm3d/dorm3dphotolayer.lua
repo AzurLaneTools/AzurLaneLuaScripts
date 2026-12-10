@@ -95,8 +95,6 @@ slot0.init = function(slot0)
 	slot0.videoTipPanel = slot0._tf:Find("videoTipPanel")
 
 	setActive(slot0.videoTipPanel, false)
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.SetSceneRoot = function(slot0, slot1)
@@ -305,7 +303,7 @@ slot0.didEnter = function(slot0)
 			setActive(uv0.centerPanel, slot0)
 			setActive(uv0._tf:Find("RightTop"), slot0)
 
-			if PlayerPrefs.GetInt(SHOW_TOUCH_EFFECT, 1) > 0 then
+			if SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowTouchEffect) then
 				setActive(pg.UIMgr.GetInstance().OverlayEffect, slot0)
 			end
 		end
@@ -1253,8 +1251,6 @@ slot0.SetMute = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
-
 	if slot0.timerAnim then
 		slot0.timerAnim:Stop()
 

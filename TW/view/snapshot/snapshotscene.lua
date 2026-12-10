@@ -338,12 +338,12 @@ slot0.willExit = function(slot0)
 	slot0:SetDummyForIOS(false)
 	cameraPaintViewAdjust(false)
 	slot0:clearSkin()
-	setActive(pg.UIMgr.GetInstance().OverlayEffect, PlayerPrefs.GetInt(SHOW_TOUCH_EFFECT, 1) > 0)
+	setActive(pg.UIMgr.GetInstance().OverlayEffect, SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowTouchEffect))
 end
 
 slot0.clearSkin = function(slot0)
 	if slot0.paintSkin and slot0.showType == uv0.SHOW_PAINT then
-		retPaintingPrefab(slot0.paint, slot0.paintSkin)
+		slot0._loader:RemoveInst(slot0.paint)
 	end
 
 	if slot0.spineSkin and slot0.showType == uv0.SHOW_SPINE and slot0.spineChar then
@@ -357,16 +357,14 @@ slot0.clearSkin = function(slot0)
 		slot0.live2dCom.EventAction = nil
 	end
 
-	if slot0.live2dCom and slot0.showType == uv0.SHOW_LIVE2D then
-		Destroy(slot0.live2dCom.gameObject)
-
-		slot0.live2dCom = nil
-	end
-
 	if slot0.live2dRequestId then
 		pg.Live2DMgr.GetInstance():StopLoadingLive2d(slot0.live2dRequestId)
 
 		slot0.live2dRequestId = nil
+	end
+
+	if slot0.live2dCom and slot0.showType == uv0.SHOW_LIVE2D then
+		slot0.live2dCom = nil
 	end
 end
 
@@ -462,7 +460,7 @@ slot1 = function(slot0)
 end
 
 slot0.updateSkin = function(slot0)
-	if slot0.showType == uv0.SHOW_LIVE2D and (not ResourceMgr.Inst:AssetExist("live2d/" .. slot0.paintSkin) or not checkABExist("live2d/" .. slot0.paintSkin)) then
+	if slot0.showType == uv0.SHOW_LIVE2D and not checkABExist("live2d/" .. slot0.paintSkin) then
 		slot0.showType = uv0.SHOW_PAINT
 
 		slot0:updateShowType()
@@ -543,7 +541,11 @@ slot0.updateSkin = function(slot0)
 	elseif slot0.showType == uv0.SHOW_PAINT then
 		SetActive(slot0.live2d, false)
 		SetActive(slot0.spine, false)
-		setPaintingPrefabAsync(slot0.paint, slot0.paintSkin, "mainNormal")
+		slot0._loader:GetPaintingPrefab({
+			slot0.paint,
+			slot0.paintSkin,
+			"mainNormal"
+		}, true, nil)
 	elseif slot0.showType == uv0.SHOW_SPINE then
 		SetActive(slot0.live2d, false)
 		SetActive(slot0.spine, true)

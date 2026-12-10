@@ -4245,6 +4245,13 @@ pg.memory_template.all = {
 	5671,
 	5672,
 	5673,
+	5681,
+	5682,
+	5683,
+	5684,
+	5685,
+	5686,
+	5687,
 	10011,
 	10012,
 	10013,
@@ -77733,7 +77740,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = "不一樣的清晨",
-		condition = "解锁「窩瓦的『健康任務』」任務1",
+		condition = "解鎖「窩瓦的『健康任務』」任務1",
 		story = "FUERJIA1",
 		mask = "bg/bg_memory",
 		task = 500291,
@@ -77751,7 +77758,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = "「微妙」的健康餐",
-		condition = "解锁「窩瓦的『健康任務』」任務2",
+		condition = "解鎖「窩瓦的『健康任務』」任務2",
 		story = "FUERJIA2",
 		mask = "bg/bg_memory",
 		task = 500292,
@@ -77769,7 +77776,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = "健康理療",
-		condition = "解锁「窩瓦的『健康任務』」任務3",
+		condition = "解鎖「窩瓦的『健康任務』」任務3",
 		story = "FUERJIA3",
 		mask = "bg/bg_memory",
 		task = 500293,
@@ -77787,7 +77794,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = " 尋找放鬆之處",
-		condition = "解锁「窩瓦的『健康任務』」任務4",
+		condition = "解鎖「窩瓦的『健康任務』」任務4",
 		story = "FUERJIA4",
 		mask = "bg/bg_memory",
 		task = 500294,
@@ -77805,7 +77812,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = "無法抗拒的幸福美味",
-		condition = "解锁「窩瓦的『健康任務』」任務5",
+		condition = "解鎖「窩瓦的『健康任務』」任務5",
 		story = "FUERJIA5",
 		mask = "bg/bg_memory",
 		task = 500295,
@@ -77823,7 +77830,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = "膝枕上的溫暖時光",
-		condition = "解锁「窩瓦的『健康任務』」任務6",
+		condition = "解鎖「窩瓦的『健康任務』」任務6",
 		story = "FUERJIA6",
 		mask = "bg/bg_memory",
 		task = 500296,
@@ -77841,7 +77848,7 @@ end)()
 		type = 1,
 		number = 0,
 		title = "暮色下的歸宿",
-		condition = "解锁「窩瓦的『健康任務』」任務7",
+		condition = "解鎖「窩瓦的『健康任務』」任務7",
 		story = "FUERJIA7",
 		mask = "bg/bg_memory",
 		task = 500297,
@@ -80863,6 +80870,132 @@ end)()
 			"SHISHANGTEKANMEILISHUISHIJIE3"
 		}
 	}
+	pg.base.memory_template[5681] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "入夢的檢查者",
+		condition = "解鎖「照顧者的休息日」任務1",
+		story = "BEILAOSENLIN1",
+		mask = "bg/bg_memory",
+		task = 500311,
+		year = 0,
+		id = 5681,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN1"
+		}
+	}
+	pg.base.memory_template[5682] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "休息的貝勒森林",
+		condition = "解鎖「照顧者的休息日」任務2",
+		story = "BEILAOSENLIN2",
+		mask = "bg/bg_memory",
+		task = 500312,
+		year = 0,
+		id = 5682,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN2"
+		}
+	}
+	pg.base.memory_template[5683] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "早起的健康調理",
+		condition = "解鎖「照顧者的休息日」任務3",
+		story = "BEILAOSENLIN3",
+		mask = "bg/bg_memory",
+		task = 500313,
+		year = 0,
+		id = 5683,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN3"
+		}
+	}
+	pg.base.memory_template[5684] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "被照顧的早餐",
+		condition = "解鎖「照顧者的休息日」任務4",
+		story = "BEILAOSENLIN4",
+		mask = "bg/bg_memory",
+		task = 500314,
+		year = 0,
+		id = 5684,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN4"
+		}
+	}
+	pg.base.memory_template[5685] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "禁止私自加班",
+		condition = "解鎖「照顧者的休息日」任務5",
+		story = "BEILAOSENLIN5",
+		mask = "bg/bg_memory",
+		task = 500315,
+		year = 0,
+		id = 5685,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN5"
+		}
+	}
+	pg.base.memory_template[5686] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "閉眼的理由",
+		condition = "解鎖「照顧者的休息日」任務6",
+		story = "BEILAOSENLIN6",
+		mask = "bg/bg_memory",
+		task = 500316,
+		year = 0,
+		id = 5686,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN6"
+		}
+	}
+	pg.base.memory_template[5687] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "是照顧也是陪伴",
+		condition = "解鎖「照顧者的休息日」任務7",
+		story = "BEILAOSENLIN7",
+		mask = "bg/bg_memory",
+		task = 500317,
+		year = 0,
+		id = 5687,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN7"
+		}
+	}
 	pg.base.memory_template[10011] = {
 		ship_group = 0,
 		subtitle = "",
@@ -81799,6 +81932,8 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA14"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20014] = {
 		ship_group = 0,
 		subtitle = "",
@@ -81925,8 +82060,6 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA21"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20021] = {
 		ship_group = 0,
 		subtitle = "",
@@ -83601,6 +83734,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA33"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20114] = {
 		ship_group = 0,
 		subtitle = "",
@@ -83727,8 +83862,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA40"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20121] = {
 		ship_group = 0,
 		subtitle = "",

@@ -32,7 +32,7 @@ slot0.didEnter = function(slot0)
 
 	setText(slot0.uiNameText, slot2.name)
 	setText(slot0.uiDescText, slot2.describe)
-	LoadSpriteAsync(slot2.icon, function (slot0)
+	LoadSpriteAsync(slot2.icon, "", function (slot0)
 		if not IsNil(uv0.uiIconImage) then
 			uv0.uiIconImage.sprite = slot0
 		end

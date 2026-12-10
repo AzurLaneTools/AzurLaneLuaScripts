@@ -189,13 +189,7 @@ slot0.doMain = function(slot0)
 	slot1 = slot0.shipVO:getConfigTable().nationality
 	slot0.bgName = Nation.Nation2BG(slot1) or Nation.Nation2BG(0)
 
-	PoolMgr.GetInstance():GetUI("Propose" .. Nation.Nation2Side(slot1) .. "UI", true, function (slot0)
-		if uv0.exited then
-			PoolMgr.GetInstance():ReturnUI(uv1, slot0)
-
-			return
-		end
-
+	slot0._loader:GetPrefab("ui/" .. ("Propose" .. Nation.Nation2Side(slot1) .. "UI"), "", true, function (slot0)
 		uv0.window = tf(slot0)
 
 		setParent(tf(slot0), uv0._tf:Find("window"))
@@ -225,7 +219,7 @@ slot0.doMain = function(slot0)
 		setText(uv0.shipNameTF, uv0.shipVO:getName())
 
 		if uv0.CampSprite then
-			if not getImageSprite(uv0.CampSprite:Find(Nation.Nation2Print(uv2))) then
+			if not getImageSprite(uv0.CampSprite:Find(Nation.Nation2Print(uv1))) then
 				warning("找不到印花, shipConfigId: " .. uv0.shipVO.configId)
 				setActive(uv0.campTF, false)
 			else
@@ -440,15 +434,14 @@ slot0.willExit = function(slot0)
 	pg.BgmMgr.GetInstance():ContinuePlay()
 
 	if not IsNil(slot0.actorPainting) then
-		if tf(slot0.actorPainting):Find("temp_mask") then
-			Destroy(slot1:Find("temp_mask"))
-		end
-
-		slot1:GetComponent(typeof(Image)).material = nil
-
-		PoolMgr.GetInstance():ReturnPainting(slot0.paintingName, slot0.actorPainting)
-
+		tf(slot0.actorPainting):GetComponent(typeof(Image)).material = nil
 		slot0.actorPainting = nil
+	end
+
+	if slot0.actorRequest then
+		slot0._loader:CancelRequest(slot0.actorRequest)
+
+		slot0.actorRequest = nil
 	end
 
 	if slot0.delayTId then
@@ -595,8 +588,7 @@ end
 slot0.stampWindow = function(slot0)
 	slot0.proposeEndFlag = true
 
-	slot0:loadChar(nil, , function ()
-	end)
+	slot0:loadChar()
 	setActive(slot0.window, true)
 	setActive(slot0.button, false)
 	setActive(slot0.giftButton, false)
@@ -648,29 +640,24 @@ slot0.showProposePanel = function(slot0)
 	slot1 = {}
 	slot0.proposeSkin = ShipGroup.getProposeSkin(slot0.shipGroupID)
 
-	if slot0.proposeSkin and slot0.actorPainting then
-		if tf(slot0.actorPainting):Find("temp_mask") then
-			Destroy(slot2:Find("temp_mask"))
+	if slot0.proposeSkin then
+		if slot0.actorPainting then
+			tf(slot0.actorPainting):GetComponent(typeof(Image)).material = nil
+			slot0.actorPainting = nil
 		end
 
-		slot2:GetComponent(typeof(Image)).material = nil
+		if slot0.actorRequest then
+			slot0._loader:CancelRequest(slot0.actorRequest)
 
-		PoolMgr.GetInstance():ReturnPainting(slot0.paintingName, slot0.actorPainting)
-
-		slot0.actorPainting = nil
+			slot0.actorRequest = nil
+		end
 	end
 
 	if not slot0.proposePanel then
 		table.insert(slot1, function (slot0)
-			slot2 = PoolMgr.GetInstance()
+			slot2 = uv0._loader
 
-			slot2:GetUI("ProposeRingUI", true, function (slot0)
-				if uv0.exited then
-					PoolMgr.GetInstance():ReturnUI(uv1, slot0)
-
-					return
-				end
-
+			slot2:GetPrefab("ui/" .. "ProposeRingUI", "", true, function (slot0)
 				uv0.proposePanel = tf(slot0)
 
 				setParent(tf(slot0), uv0._tf:Find("contain"))
@@ -702,7 +689,7 @@ slot0.showProposePanel = function(slot0)
 
 				setText(uv0.ringTipTF:Find("Text"), i18n(uv0.proposeType == "imas" and "word_propose_tiara_tip" or "word_propose_ring_tip"))
 				setActive(uv0.ringTipTF:Find("finger"), false)
-				LoadImageSpriteAsync(uv0.bgName, uv0.storybg)
+				LoadImageSpriteAsync(uv0.bgName, "", uv0.storybg)
 
 				uv0.storybg.localScale = Vector3(1.2, 1.2, 1.2)
 				uv0.handId = pg.ship_skin_template[uv0.weddingReview and uv0.reviewSkinID or uv0.shipVO:getSkinId()].hand_id
@@ -722,15 +709,9 @@ slot0.showProposePanel = function(slot0)
 					imas = "Imas_"
 				})[uv0.proposeType] .. "ProposeHand_" .. uv0.handId
 				uv0.handName = slot4
-				slot5 = PoolMgr.GetInstance()
+				slot5 = uv0._loader
 
-				slot5:GetUI(slot4, true, function (slot0)
-					if uv0.exited then
-						PoolMgr.GetInstance():ReturnUI(uv1, slot0)
-
-						return
-					end
-
+				slot5:GetPrefab("ui/" .. slot4, "", true, function (slot0)
 					uv0.transHand = tf(slot0)
 
 					setActive(uv0.transHand, false)
@@ -745,7 +726,7 @@ slot0.showProposePanel = function(slot0)
 					uv0.ringLight = uv0.ringTF:Find("ring_light")
 					uv0.ringLightCG = GetOrAddComponent(uv0.ringLight, typeof(CanvasGroup))
 
-					uv2()
+					uv1()
 				end)
 			end)
 		end)
@@ -999,15 +980,9 @@ slot0.showStoryUI = function(slot0, slot1)
 
 	if not slot0.storyTF then
 		table.insert(slot2, function (slot0)
-			slot2 = PoolMgr.GetInstance()
+			slot2 = uv0._loader
 
-			slot2:GetUI("ProposeStoryUI", true, function (slot0)
-				if uv0.exited then
-					PoolMgr.GetInstance():ReturnUI(uv1, slot0)
-
-					return
-				end
-
+			slot2:GetPrefab("ui/" .. "ProposeStoryUI", "", true, function (slot0)
 				uv0.storyTF = tf(slot0)
 				slot3 = uv0._tf
 
@@ -1060,7 +1035,7 @@ slot0.showStoryUI = function(slot0, slot1)
 						end
 					end)).uniqueId)
 				end)
-				uv2()
+				uv1()
 			end)
 		end)
 	end
@@ -1128,11 +1103,11 @@ slot0.TypeWriter = function(slot0)
 end
 
 slot0.loadChar = function(slot0, slot1, slot2, slot3)
-	slot1 = slot1 or slot0._paintingTF
+	slot0.loadedPaintingTF = slot1 or slot0._paintingTF
 	slot2 = slot2 or "wedding"
 	slot4 = {}
 
-	if not slot0.actorPainting then
+	if not slot0.actorRequest then
 		table.insert(slot4, function (slot0)
 			if uv0.reviewSkinID then
 				uv0.paintingName = pg.ship_skin_template[uv0.reviewSkinID].painting
@@ -1146,9 +1121,8 @@ slot0.loadChar = function(slot0, slot1, slot2, slot3)
 				slot1 = slot1 .. "_n"
 			end
 
-			slot2 = PoolMgr.GetInstance()
-
-			slot2:GetPainting(slot1, true, function (slot0)
+			slot3 = uv0._loader
+			uv0.actorRequest = slot3:GetPainting(slot1, true, function (slot0)
 				if not IsNil(findTF(slot0, "Touch")) then
 					setActive(slot1, false)
 				end
@@ -1163,23 +1137,27 @@ slot0.loadChar = function(slot0, slot1, slot2, slot3)
 				uv0:createLive2D(uv0.paintingName)
 			end
 		end)
+	elseif not slot0.actorPainting then
+		return
 	end
 
 	seriesAsync(slot4, function ()
-		if not IsNil(uv0) then
-			slot0 = findTF(uv0, "fitter")
-
-			assert(slot0, "请添加子物体fitter")
-
-			slot1 = GetOrAddComponent(slot0, "PaintingScaler")
-			slot1.FrameName = uv1
-			slot1.Tween = 1
-
-			setParent(uv2.actorPainting, slot0)
+		if uv0.exited then
+			return
 		end
 
-		if uv3 then
-			uv3()
+		slot0 = findTF(uv0.loadedPaintingTF, "fitter")
+
+		assert(slot0, "请添加子物体fitter")
+
+		slot1 = GetOrAddComponent(slot0, "PaintingScaler")
+		slot1.FrameName = uv1
+		slot1.Tween = 1
+
+		setParent(uv0.actorPainting, slot0)
+
+		if uv2 then
+			uv2()
 		end
 	end)
 end
@@ -1288,7 +1266,7 @@ slot0.initChangeNamePanel = function(slot0)
 	slot0._closeBtn = slot1:Find("frame/close_btn")
 
 	onButton(slot0, slot0._renameConfirmBtn, function ()
-		pg.PushNotificationMgr.GetInstance():setSwitchShipName(uv0._renameToggle.isOn)
+		SettingsConst.SetConfigSettingsActivate(SettingsConst.DisplayCustomShipName, uv0._renameToggle.isOn)
 		uv0:emit(ProposeMediator.RENAME_SHIP, uv0.shipVO.id, getInputText(findTF(uv0._renamePanel, "frame/name_field")))
 	end, SFX_CONFIRM)
 	onButton(slot0, slot0._renameRevert, function ()

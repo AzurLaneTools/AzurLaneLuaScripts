@@ -152,7 +152,7 @@ slot0.load = function(slot0, slot1, slot2)
 	slot0.pics = {}
 
 	for slot6 = 1, slot0.totalCount do
-		slot0.pics[slot6] = GetSpriteFromAtlas("puzzla/" .. slot1, "pic_" .. slot6)
+		slot0.pics[slot6] = LoadSprite("puzzla/" .. slot1, "pic_" .. slot6)
 	end
 
 	if #slot0.pics > 0 then

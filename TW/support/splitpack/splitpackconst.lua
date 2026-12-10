@@ -25,11 +25,7 @@ slot0.DownloadByLuaArr = function(slot0, slot1, slot2)
 			slot6[slot10] = slot3[slot10 + 1]
 		end
 
-		ReflectionHelp.RefCallMethod(typeof(ResourceMgr), "UpdateMarkedShortPathList", ResourceMgr.Inst, {
-			typeof("System.String[]")
-		}, {
-			slot6
-		})
+		ResourceMgr.Inst:UpdateMarkedShortPathList(slot6)
 		existCall(slot1)
 	elseif #slot3 > 0 then
 		DownloadConst.Download({

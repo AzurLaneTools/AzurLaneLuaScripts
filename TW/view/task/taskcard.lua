@@ -73,7 +73,7 @@ slot0.update = function(slot0, slot1)
 	end
 
 	slot0.descTxt.text = slot1:getConfig("desc")
-	slot0.tagTF.sprite = GetSpriteFromAtlas("ui/TaskUI_atlas", uv0.Type2Tag(slot1:GetRealType()))
+	slot0.tagTF.sprite = LoadSprite("ui/TaskUI_atlas", uv0.Type2Tag(slot1:GetRealType()))
 	slot2 = slot1:getConfig("target_num")
 
 	slot0:updateAwards(slot1:getConfig("award_display"))
@@ -95,7 +95,7 @@ slot0.update = function(slot0, slot1)
 	setActive(slot0.storyIconFrame, slot1:getConfig("story_id") and slot4 ~= "" and not slot5)
 
 	if slot4 and slot4 ~= "" then
-		LoadSpriteAsync((not slot1:getConfig("story_icon") or slot6 == "") and "memoryicon/task_icon_default" or "shipmodels/" .. slot6, function (slot0)
+		LoadSpriteAsync((not slot1:getConfig("story_icon") or slot6 == "") and "memoryicon/task_icon_default" or "shipmodels/" .. slot6, "", function (slot0)
 			if slot0 then
 				setImageSprite(uv0.storyIcon, slot0, true)
 				uv0:UpdateStoryIconPosition(uv1)

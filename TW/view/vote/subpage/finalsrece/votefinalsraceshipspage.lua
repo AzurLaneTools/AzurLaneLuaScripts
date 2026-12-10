@@ -92,7 +92,7 @@ slot0.UpdateVoteShip = function(slot0, slot1, slot2)
 end
 
 slot0.LoadPainting = function(slot0, slot1, slot2)
-	LoadSpriteAsync("VoteShips/" .. slot2, function (slot0)
+	LoadSpriteAsync("VoteShips/" .. slot2, "", function (slot0)
 		setImageSprite(uv0:Find("icon"), slot0, false)
 	end)
 end

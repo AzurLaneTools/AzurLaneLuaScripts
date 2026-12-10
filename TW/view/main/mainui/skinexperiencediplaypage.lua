@@ -58,7 +58,7 @@ slot0.Display = function(slot0, slot1)
 
 			slot4 = slot2:Find("icon_bg/icon")
 
-			LoadSpriteAsync("qicon/" .. slot3:getIcon(), function (slot0)
+			LoadSpriteAsync("qicon/" .. slot3:getIcon(), "", function (slot0)
 				if not IsNil(uv0._tf) then
 					uv1:GetComponent(typeof(Image)).sprite = slot0
 				end

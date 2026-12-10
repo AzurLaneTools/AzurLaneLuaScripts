@@ -63,7 +63,7 @@ slot0.Init = function(slot0)
 
 	slot4 = slot1.rarity or ItemRarity.Gray
 
-	setImageSprite(slot0.itemIconBgTF, GetSpriteFromAtlas("weaponframes", "bg" .. ItemRarity.Rarity2Print(slot4)))
+	setImageSprite(slot0.itemIconBgTF, LoadSprite("weaponframes", "bg" .. ItemRarity.Rarity2Print(slot4)))
 	setImageColor(slot0.itemIconFrameTF, Color.NewHex(ItemRarity.Rarity2FrameHexColor(slot4)))
 end
 

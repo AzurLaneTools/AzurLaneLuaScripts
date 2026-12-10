@@ -262,7 +262,7 @@ slot0.initTags = function(slot0)
 		slot6 = slot4 <= slot0.tagContainer.childCount and slot0.tagContainer:GetChild(slot4 - 1) or cloneTplTo(slot0.tagTpl, slot0.tagContainer)
 
 		setActive(slot6, true)
-		setImageSprite(findTF(slot6, "Image"), GetSpriteFromAtlas("ui/equipmentdesignui_atlas", slot5))
+		setImageSprite(findTF(slot6, "Image"), LoadSprite("ui/equipmentdesignui_atlas", slot5))
 		onToggle(slot0, slot6, function (slot0)
 			if slot0 then
 				uv0:filter(uv1)
@@ -304,7 +304,7 @@ slot0.initDesigns = function(slot0)
 end
 
 slot2 = function(slot0, slot1)
-	setImageSprite(findTF(slot0, "name_bg/tag"), GetSpriteFromAtlas("equiptype", EquipType.type2Tag(slot1:getConfig("type"))))
+	setImageSprite(findTF(slot0, "name_bg/tag"), LoadSprite("equiptype", EquipType.type2Tag(slot1:getConfig("type"))))
 	eachChild(findTF(slot0, "attrs"), function (slot0)
 		setActive(slot0, false)
 	end)
@@ -468,7 +468,7 @@ slot0.getDesignVO = function(slot0, slot1)
 end
 
 slot0.filter = function(slot0, slot1, slot2)
-	GetSpriteFromAtlasAsync("ui/share/index_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", function (slot0)
+	LoadSpriteAsync("ui/share/index_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", function (slot0)
 		setImageSprite(uv0.indexBtn, slot0, true)
 	end)
 
@@ -563,7 +563,7 @@ slot0.filter = function(slot0, slot1, slot2)
 	slot0.scollRect:SetTotalCount(#slot8, slot2 and -1 or 0)
 	setActive(slot0.listEmptyTF, #slot8 <= 0)
 	Canvas.ForceUpdateCanvases()
-	setImageSprite(slot0.sortBtn:Find("Image"), GetSpriteFromAtlas("ui/equipmentdesignui_atlas", uv0[slot1]))
+	setImageSprite(slot0.sortBtn:Find("Image"), LoadSprite("ui/equipmentdesignui_atlas", uv0[slot1]))
 	setActive(slot0.sortImgAsc, slot0.asc)
 	setActive(slot0.sortImgDec, not slot0.asc)
 end
@@ -594,7 +594,7 @@ slot0.showDesignDesc = function(slot0, slot1)
 	GetImageSpriteFromAtlasAsync("equips/" .. slot5:getConfig("icon"), "", slot2:Find("bg/frame/icon"))
 	changeToScrollText(slot2:Find("bg/name"), slot5:getConfig("name"))
 	UIItemList.New(slot2:Find("bg/frame/stars"), slot2:Find("bg/frame/stars/sarttpl")):align(slot5:getConfig("rarity"))
-	setImageSprite(findTF(slot2, "bg/frame/type"), GetSpriteFromAtlas("equiptype", EquipType.type2Tag(slot5:getConfig("type"))))
+	setImageSprite(findTF(slot2, "bg/frame/type"), LoadSprite("equiptype", EquipType.type2Tag(slot5:getConfig("type"))))
 	setText(slot2:Find("bg/frame/speciality/Text"), slot5:getConfig("speciality") ~= "无" and slot5:getConfig("speciality") or i18n1("—"))
 
 	slot2:Find("bg/frame"):GetComponent(typeof(Image)).sprite = LoadSprite("bg/equipment_bg_" .. slot5:getConfig("rarity"))

@@ -14,12 +14,12 @@ slot0.Ctor = function(slot0, slot1, slot2)
 	slot3 = slot0._tf
 	slot0.goBtn = slot3:Find("btns/go")
 	slot0.sprites = {
-		GetSpriteFromAtlas("ui/feasttask_atlas", "t_frame_1"),
-		GetSpriteFromAtlas("ui/feasttask_atlas", "t_frame_2")
+		LoadSprite("ui/feasttask_atlas", "t_frame_1"),
+		LoadSprite("ui/feasttask_atlas", "t_frame_2")
 	}
 	slot0.barSprites = {
-		GetSpriteFromAtlas("ui/feasttask_atlas", "t_progress_1"),
-		GetSpriteFromAtlas("ui/feasttask_atlas", "t_progress_2")
+		LoadSprite("ui/feasttask_atlas", "t_progress_1"),
+		LoadSprite("ui/feasttask_atlas", "t_progress_2")
 	}
 	slot0.tags = {
 		i18n("feast_task_tag_daily"),

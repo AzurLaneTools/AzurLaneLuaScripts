@@ -10,7 +10,8 @@ slot0.LoadBG = function(slot0, slot1)
 			return
 		end
 
-		Object.Instantiate(slot0, uv0.bgTr).transform:SetAsFirstSibling()
+		setParent(slot0, uv0.bgTr)
+		slot0.transform:SetAsFirstSibling()
 
 		if uv1 then
 			uv1()
@@ -21,8 +22,8 @@ end
 slot0.LoadGrade = function(slot0, slot1)
 	slot2, slot3 = NewBattleResultUtil.Score2Grade(slot0.contextData.score)
 
-	LoadImageSpriteAsync(slot2, slot0.gradeIcon, true)
-	LoadImageSpriteAsync(slot3, slot0.gradeTxt, true)
+	LoadImageSpriteAsync(slot2, "", slot0.gradeIcon, true)
+	LoadImageSpriteAsync(slot3, "", slot0.gradeTxt, true)
 
 	if slot1 then
 		slot1()

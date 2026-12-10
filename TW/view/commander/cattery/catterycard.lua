@@ -1,5 +1,9 @@
 slot0 = class("CatteryCard")
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	slot0._go = slot1
 	slot0._tf = tf(slot1)
@@ -40,9 +44,9 @@ slot0.UpdateStyle = function(slot0)
 		slot4 = slot1:_GetStyle_()
 
 		if slot2 == Cattery.STATE_EMPTY then
-			slot0.style.sprite = GetSpriteFromAtlas("CatteryStyle/" .. slot4:GetName(false), "")
+			slot0.style.sprite = LoadSprite("CatteryStyle/" .. slot4:GetName(false), "")
 		else
-			slot0.style.sprite = GetSpriteFromAtlas("CatteryStyle/" .. slot4:GetName(slot1:IsDirty()), "")
+			slot0.style.sprite = LoadSprite("CatteryStyle/" .. slot4:GetName(slot1:IsDirty()), "")
 		end
 	end
 end
@@ -71,12 +75,18 @@ end
 slot0.LoadChar = function(slot0, slot1)
 	slot0.painting = slot1:getPainting()
 
-	setCommanderPaintingPrefab(slot0.char, slot0.painting, "info")
+	slot0:GetLoader():GetPaintingPrefab({
+		slot0.char,
+		slot0.painting,
+		"info",
+		nil,
+		"commanderpainting/"
+	}, false, nil)
 end
 
 slot0.ReturnChar = function(slot0)
 	if slot0.painting then
-		retCommanderPaintingPrefab(slot0.char, slot0.painting)
+		slot0:GetLoader():RemoveInst(slot0.char)
 
 		slot0.painting = nil
 	end

@@ -66,14 +66,14 @@ slot0.SetData = function(slot0, slot1, slot2, slot3)
 	setRectShipCardFrame(slot0.uiFrameImage, slot8, slot9)
 	setFrameEffect(slot0.uiEffectTf, slot10)
 	setProposeMarkIcon(slot0.uiProposeTf, slot5)
-	setImageSprite(slot0.uiTypeImage, GetSpriteFromAtlas("shiptype", shipType2print(slot5:getShipType())))
+	setImageSprite(slot0.uiTypeImage, LoadSprite("shiptype", shipType2print(slot5:getShipType())))
 
 	slot0.shipVO = slot5
 
 	setActive(slot0.uiFlagGo, slot2)
 
 	if slot2 then
-		setImageSprite(slot0.uiFlagGo, GetSpriteFromAtlas("ui/formationsuggestionui_atlas", slot3 and "main_ship_leading" or "main_ship_main"))
+		setImageSprite(slot0.uiFlagGo, LoadSprite("ui/formationsuggestionui_atlas", slot3 and "main_ship_leading" or "main_ship_main"))
 	end
 
 	for slot17 = #getProxy(BayProxy):findShipsByGroup(pg.ship_data_template[slot4.char_id].group_type), 1, -1 do

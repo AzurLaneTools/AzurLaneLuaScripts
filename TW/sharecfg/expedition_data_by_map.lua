@@ -550,6 +550,10 @@ pg.expedition_data_by_map.all = {
 	2100542,
 	2100551,
 	2100552,
+	2100561,
+	2100562,
+	2100571,
+	2100572,
 	2200000,
 	2200010,
 	2200020,
@@ -845,6 +849,8 @@ pg.expedition_data_by_map.get_id_list_by_type = {
 		2100522,
 		2100541,
 		2100542,
+		2100561,
+		2100562,
 		2200040,
 		2200070,
 		2200130,
@@ -1034,6 +1040,8 @@ pg.expedition_data_by_map.get_id_list_by_type = {
 		2100532,
 		2100551,
 		2100552,
+		2100571,
+		2100572,
 		5100010,
 		5100011,
 		5100110,
@@ -34436,6 +34444,210 @@ end)()
 					},
 					"map_1700004_zhuanzhi"
 				}
+			}
+		}
+	}
+	pg.base.expedition_data_by_map[2100561] = {
+		map = 2100561,
+		name = "湮燼塵墟·上篇|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 4,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "YANJINCHENXU1",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_1710001",
+		ani_controller = "",
+		default_background = "",
+		on_activity = 0,
+		map_name = "",
+		cloud_suffix = "",
+		story_inactive_color = "",
+		bgm = "theme-vichy-church",
+		ui_type = 1,
+		bg = "Map_1710001",
+		story_id = "",
+		chapterGroups = "",
+		destory_icon_suffix = "blue",
+		default_bgm = "",
+		uifx = "",
+		bind_map = 2100571,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		}
+	}
+	pg.base.expedition_data_by_map[2100562] = {
+		map = 2100562,
+		name = "湮燼塵墟·下篇|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 4,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "YANJINCHENXU15",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_1710002",
+		ani_controller = "",
+		default_background = "",
+		on_activity = 0,
+		map_name = "",
+		cloud_suffix = "",
+		story_inactive_color = "",
+		bgm = "theme-vichy-revelation",
+		ui_type = 1,
+		bg = "Map_1710002",
+		story_id = "",
+		chapterGroups = "",
+		destory_icon_suffix = "blue",
+		default_bgm = "",
+		uifx = "",
+		bind_map = 2100572,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		}
+	}
+	pg.base.expedition_data_by_map[2100571] = {
+		map = 2100571,
+		name = "湮燼塵墟·上篇|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 5,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "YANJINCHENXU1",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_1710003",
+		ani_controller = "",
+		default_background = "",
+		on_activity = 0,
+		map_name = "",
+		cloud_suffix = "",
+		story_inactive_color = "",
+		bgm = "theme-vichy-church",
+		ui_type = 1,
+		bg = "Map_1710003",
+		story_id = "",
+		chapterGroups = "",
+		destory_icon_suffix = "blue",
+		default_bgm = "",
+		uifx = "",
+		bind_map = 2100561,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		}
+	}
+	pg.base.expedition_data_by_map[2100572] = {
+		map = 2100572,
+		name = "湮燼塵墟·下篇|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 5,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "YANJINCHENXU15",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_1710004",
+		ani_controller = "",
+		default_background = "",
+		on_activity = 0,
+		map_name = "",
+		cloud_suffix = "",
+		story_inactive_color = "",
+		bgm = "theme-vichy-revelation",
+		ui_type = 1,
+		bg = "Map_1710004",
+		story_id = "",
+		chapterGroups = "",
+		destory_icon_suffix = "blue",
+		default_bgm = "",
+		uifx = "",
+		bind_map = 2100562,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
 			}
 		}
 	}

@@ -34,7 +34,7 @@ if not IsUnityEditor then
 end
 
 QualitySettings.vSyncCount = 0
-QualitySettings.skinWeights = ReflectionHelp.RefGetField(typeof("UnityEngine.SkinWeights"), "Unlimited", nil)
+QualitySettings.skinWeights = UnityEngine.SkinWeights.Unlimited
 tf(GameObject.Find("EventSystem")):GetComponent(typeof(EventSystem)).sendNavigationEvents = false
 
 if IsUnityEditor then
@@ -217,12 +217,9 @@ PressBack = function()
 	end
 end
 
-slot4 = os.clock()
+slot3 = os.clock()
 
 seriesAsync({
-	function (slot0)
-		pg.ShaderMgr.GetInstance():Init(slot0)
-	end,
 	function (slot0)
 		require("HybridCLRConst")
 		Sandystar.HybridCLRTool.HybridCLRHelper.LoadPatchDLL(Application.streamingAssetsPath .. "/AssetBundles/hybridclr/patch/", HybridCLRConst.PatchDllList)
@@ -238,6 +235,9 @@ seriesAsync({
 	function (slot0)
 		parallelAsync({
 			function (slot0)
+				pg.AutoLoaderMgr.GetInstance():Init(slot0)
+			end,
+			function (slot0)
 				pg.LayerWeightMgr.GetInstance():Init(slot0)
 			end,
 			function (slot0)
@@ -252,6 +252,9 @@ seriesAsync({
 		parallelAsync({
 			function (slot0)
 				pg.FontMgr.GetInstance():Init(slot0)
+			end,
+			function (slot0)
+				pg.ShaderMgr.GetInstance():Init(slot0)
 			end,
 			function (slot0)
 				pg.PoolMgr.GetInstance():Init(slot0)

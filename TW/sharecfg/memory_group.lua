@@ -395,6 +395,7 @@ pg.memory_group.all = {
 	625,
 	626,
 	627,
+	629,
 	1000,
 	1001,
 	1002,
@@ -10004,6 +10005,28 @@ end)()
 			5495,
 			5496,
 			5497
+		},
+		group_id = {
+			10000
+		}
+	}
+	pg.base.memory_group[629] = {
+		ship_group = 80601,
+		icon = "title_chara_beilaosenlin",
+		type = 3,
+		link_event = 0,
+		title = "照顧者的休息日",
+		auto_unlock = "",
+		subtype = 0,
+		id = 629,
+		memories = {
+			5681,
+			5682,
+			5683,
+			5684,
+			5685,
+			5686,
+			5687
 		},
 		group_id = {
 			10000

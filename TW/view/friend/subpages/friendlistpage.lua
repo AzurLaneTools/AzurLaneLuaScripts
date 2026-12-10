@@ -100,7 +100,7 @@ end
 slot0.sortFriends = function(slot0)
 	if slot0.contextData.sortData then
 		slot0.contextData.sortData.data.func(slot0.friendVOs, slot0.dec)
-		setImageSprite(slot0.friendIndexBtn:Find("icon"), GetSpriteFromAtlas("ui/friendsui_atlas", slot0.contextData.sortData.data.spr), true)
+		setImageSprite(slot0.friendIndexBtn:Find("icon"), LoadSprite("ui/friendsui_atlas", slot0.contextData.sortData.data.spr), true)
 		setActive(slot0.sortImgAsc, slot0.dec)
 		setActive(slot0.sortImgDec, not slot0.dec)
 	end
@@ -120,7 +120,7 @@ slot0.initFriendsSortPanel = function(slot0)
 		slot8 = cloneTplTo(slot2, slot1)
 		slot9 = slot8:Find("arr")
 
-		setImageSprite(slot8:Find("Image"), GetSpriteFromAtlas("ui/friendsui_atlas", slot7.spr), true)
+		setImageSprite(slot8:Find("Image"), LoadSprite("ui/friendsui_atlas", slot7.spr), true)
 		onToggle(slot0, slot8, function (slot0)
 			if slot0 then
 				uv0.sortdata = uv1
@@ -146,7 +146,7 @@ end
 
 slot0.openFriendsSortPanel = function(slot0)
 	if slot0.contextData.sortData then
-		setImageSprite(slot0.sortPanel:Find("index_button/icon"), GetSpriteFromAtlas("ui/friendsui_atlas", slot0.contextData.sortData.data.spr), true)
+		setImageSprite(slot0.sortPanel:Find("index_button/icon"), LoadSprite("ui/friendsui_atlas", slot0.contextData.sortData.data.spr), true)
 	end
 
 	setActive(slot0.sortPanel, true)

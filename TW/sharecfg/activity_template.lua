@@ -1313,6 +1313,7 @@ pg.activity_template.all = {
 	51615,
 	51616,
 	51163,
+	51165,
 	51301,
 	51302,
 	51303,
@@ -3350,6 +3351,7 @@ pg.activity_template.get_id_list_by_type = {
 		51606,
 		51611,
 		51163,
+		51165,
 		51301,
 		51306,
 		51307,
@@ -64270,6 +64272,52 @@ end)()
 			}
 		}
 	}
+	pg.base.activity_template[51165] = {
+		mark = 20261210,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51165,
+		page_core = "",
+		config_data = {
+			12025,
+			12026,
+			12027,
+			12028,
+			12029
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
 	pg.base.activity_template[51301] = {
 		mark = 20261119,
 		type = 13,
@@ -68431,6 +68479,8 @@ end)()
 			{}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[2029] = {
 		mark = 20181213,
 		page_info = "",
@@ -68448,8 +68498,6 @@ end)()
 			{}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[2030] = {
 		mark = 20181220,
 		page_info = "",
@@ -71625,6 +71673,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40211] = {
 		mark = 20201231,
 		page_info = "",
@@ -71648,8 +71698,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40212] = {
 		mark = 20201231,
 		time = "stop",
@@ -74409,6 +74457,8 @@ end)()
 			16117
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40312] = {
 		mark = 20210520,
 		page_info = "",
@@ -74423,8 +74473,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40313] = {
 		mark = 20210520,
 		type = 74,
@@ -78144,6 +78192,8 @@ end)()
 			entrance_bg = "activitybanner/temp15"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40414] = {
 		mark = 20210923,
 		page_info = "",
@@ -78197,8 +78247,6 @@ end)()
 			entrance_bg = "activitybanner/temp15"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40415] = {
 		mark = 20210923,
 		type = 74,
@@ -82028,6 +82076,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40519] = {
 		mark = 20220127,
 		page_info = "",
@@ -82061,8 +82111,6 @@ end)()
 			17333
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40520] = {
 		mark = 20220127,
 		time = "stop",
@@ -85394,6 +85442,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40627] = {
 		mark = 20220519,
 		type = 18,
@@ -85505,8 +85555,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40628] = {
 		mark = 20220505,
 		page_info = "",
@@ -88212,6 +88260,8 @@ end)()
 			entrance_bg = "activitybanner/temp10"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40791] = {
 		mark = 20220915,
 		page_info = "",
@@ -88237,8 +88287,6 @@ end)()
 			entrance_bg = "activitybanner/temp10"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40792] = {
 		mark = 20220915,
 		page_info = "",
@@ -90895,6 +90943,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[40982] = {
 		mark = 20221222,
 		page_info = "",
@@ -90914,8 +90964,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[40983] = {
 		mark = 20221222,
 		page_info = "",
@@ -93934,6 +93982,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[41116] = {
 		mark = 20230406,
 		type = 87,
@@ -93977,8 +94027,6 @@ end)()
 			ui_name = "OutPostPtRePage"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[41118] = {
 		mark = 20230406,
 		page_info = "",
@@ -97496,6 +97544,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[41266] = {
 		mark = 20230803,
 		page_info = "",
@@ -97538,8 +97588,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[41267] = {
 		mark = 20230803,
 		time = "stop",
@@ -101817,6 +101865,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[41375] = {
 		mark = 20240403,
 		type = 74,
@@ -101988,8 +102038,6 @@ end)()
 			41376
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[41376] = {
 		mark = 20240403,
 		page_info = "",
@@ -106109,6 +106157,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[45098] = {
 		mark = 20260423,
 		page_info = "",
@@ -106149,8 +106199,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[45099] = {
 		mark = 20260924,
 		type = 56,
@@ -110865,6 +110913,8 @@ end)()
 			ui_name = "DexiV6FrameRePage"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1000049] = {
 		mark = 20261022,
 		time = "stop",
@@ -110925,8 +110975,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1000050] = {
 		mark = 20261022,
 		page_info = "",

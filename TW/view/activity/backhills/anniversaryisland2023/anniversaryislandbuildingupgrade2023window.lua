@@ -15,8 +15,6 @@ slot0.init = function(slot0)
 
 	setText(slot0.window:Find("Upgrade/MaterialsTitle"), i18n("workbench_need_materials"))
 	setText(slot0.window:Find("Display/MaxTip"), i18n("workbench_tips6"))
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.didEnter = function(slot0)
@@ -58,12 +56,12 @@ slot0.UpdateView = function(slot0)
 
 	setActive(slot0.upgradeWindow, not slot0.isMaxLevel)
 	setActive(slot0.displayWindow, slot0.isMaxLevel)
-	slot0.loader:GetSpriteQuiet(slot0:GetAtlasPath(), AnniversaryIsland2023Scene.Buildings[slot1], (slot0.isMaxLevel and slot0.displayWindow or slot0.upgradeWindow):Find("Title/BuildingName"), true)
+	slot0._loader:GetImageSprite(slot0:GetAtlasPath(), AnniversaryIsland2023Scene.Buildings[slot1], (slot0.isMaxLevel and slot0.displayWindow or slot0.upgradeWindow):Find("Title/BuildingName"), true)
 
 	slot8 = 0
 
 	(function ()
-		uv0.loader:GetSpriteQuiet(uv0:GetAtlasPath(), uv1, uv2:Find("Title/LevelBefore"), true)
+		uv0._loader:GetImageSprite(uv0:GetAtlasPath(), uv1, uv2:Find("Title/LevelBefore"), true)
 
 		slot1 = CommonBuff.New({
 			id = uv3.buff[uv1]
@@ -89,7 +87,7 @@ slot0.UpdateView = function(slot0)
 
 		slot0 = uv0 + 1
 
-		uv2.loader:GetSpriteQuiet(uv2:GetAtlasPath(), slot0, uv3:Find("Title/LevelAfter"), true)
+		uv2._loader:GetImageSprite(uv2:GetAtlasPath(), slot0, uv3:Find("Title/LevelAfter"), true)
 
 		slot2 = CommonBuff.New({
 			id = uv4.buff[slot0]
@@ -168,11 +166,10 @@ slot0.UpdateActivityDrop = function(slot0, slot1, slot2, slot3)
 		slot5 = slot5 .. "_small"
 	end
 
-	slot0.loader:GetSpriteQuiet(uv0, slot5, slot1)
+	slot0._loader:GetImageSprite(uv0, slot5, slot1)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
 end
 
 return slot0

@@ -111,7 +111,7 @@ slot0.UpdataRest = function(slot0, slot1, slot2)
 	slot4 = pg.island_manage_restaurant[slot3]
 	slot2.name = slot3
 
-	LoadImageSpriteAsync("island/islandrestaurant/" .. slot4.icon, slot2:Find("bg"))
+	LoadImageSpriteAsync("island/islandrestaurant/" .. slot4.icon, "", slot2:Find("bg"))
 	setText(slot2:Find("bg/name/Text"), slot4.name)
 	setText(slot2:Find("bg/name_en/Text"), slot4.name_en)
 
@@ -130,7 +130,7 @@ slot0.UpdataRest = function(slot0, slot1, slot2)
 
 		setText(slot2:Find("btns/prepare/Text"), string.format("%s(%d/%d)", i18n("island_manage_prepare"), slot8, slot7))
 		setText(slot2:Find("btns/end/Text"), string.format("%s(%d/%d)", i18n("island_manage_daily_cnt_tip"), slot8, slot7))
-		LoadImageSpriteAsync("island/islandrestaurant/" .. slot5:GetRankIcon(), slot2:Find("bg/rank"))
+		LoadImageSpriteAsync("island/islandrestaurant/" .. slot5:GetRankIcon(), "", slot2:Find("bg/rank"))
 		setActive(slot2:Find("bg/event"), slot5:GetEventInfo() ~= 0)
 		slot0:UpdataStatusInfo(slot2, slot5)
 	end

@@ -46,7 +46,7 @@ slot0.RefreshUI = function(slot0)
 
 	setText(slot0.uiNameText, slot2:getConfig("name") .. string.format("(%s/%s)", getProxy(ShopsProxy):getActivityShopById(ReversePacmanTools.GetActivity():getConfig("config_client").shopActivityID).goods[slot0.id]:getBuyCount(), slot1.num_limit))
 	setText(slot0.uiDescText, slot2:getConfig("display"))
-	setImageSprite(slot0.uiIconImage, GetSpriteFromAtlas(slot2:getIcon(), ""))
+	setImageSprite(slot0.uiIconImage, LoadSprite(slot2:getIcon(), ""))
 
 	slot8 = Drop.New({
 		type = slot1.resource_category,
@@ -72,7 +72,7 @@ slot0.RefreshUI = function(slot0)
 		setActive(slot0.uiBuyGo, true)
 	end
 
-	setImageSprite(slot0.uiCurrencyImage, GetSpriteFromAtlas(slot8:getIcon(), ""))
+	setImageSprite(slot0.uiCurrencyImage, LoadSprite(slot8:getIcon(), ""))
 end
 
 slot0.willExit = function(slot0)

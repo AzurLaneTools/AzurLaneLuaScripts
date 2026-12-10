@@ -164,18 +164,15 @@ pg.base.activity_banner = {}
 		id = 2,
 		pic = "temp2",
 		param = {
-			"scene get boat",
-			{
-				projectName = "new",
-				page = 1
-			}
+			"scene skinshop",
+			{}
 		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					3
+					10
 				},
 				{
 					0,
@@ -187,10 +184,10 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					17
+					16
 				},
 				{
-					14,
+					23,
 					59,
 					59
 				}
@@ -347,9 +344,10 @@ pg.base.activity_banner = {}
 		id = 7,
 		pic = "temp7",
 		param = {
-			"scene shop",
+			"scene level",
 			{
-				warp = "shopstreet"
+				open_remaster = true,
+				isSP = false
 			}
 		},
 		time = {
@@ -357,7 +355,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					3
+					10
 				},
 				{
 					0,
@@ -369,10 +367,10 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					16
+					17
 				},
 				{
-					23,
+					14,
 					59,
 					59
 				}
@@ -414,7 +412,6 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[9] = {
-		time = "stop",
 		type = 2,
 		id = 9,
 		pic = "temp9",
@@ -423,6 +420,32 @@ pg.base.activity_banner = {}
 			{
 				designPage = 2,
 				warp = "WARP_TO_DESIGN"
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					14,
+					59,
+					59
+				}
 			}
 		}
 	}

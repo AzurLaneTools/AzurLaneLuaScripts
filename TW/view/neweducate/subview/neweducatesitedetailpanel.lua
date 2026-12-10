@@ -87,7 +87,7 @@ slot0.Flush = function(slot0)
 end
 
 slot0.UpdateCost = function(slot0, slot1, slot2)
-	LoadImageSpriteAsync("neweducateicon/" .. NewEducateHelper.GetDropConfig(slot2).icon, slot1:Find("Image"))
+	LoadImageSpriteAsync("neweducateicon/" .. NewEducateHelper.GetDropConfig(slot2).icon, "", slot1:Find("Image"))
 	setText(slot1:Find("Text"), "-" .. slot2.number)
 end
 
@@ -95,7 +95,7 @@ slot0.ShowNormal = function(slot0, slot1)
 	setActive(slot0.shopTF, false)
 	setActive(slot0.normalTF, true)
 	setText(slot0.titleTF, slot1.title)
-	LoadImageSpriteAsync("neweducateicon/" .. slot1.banner, slot0.picTF, true)
+	LoadImageSpriteAsync("neweducateicon/" .. slot1.banner, "", slot0.picTF, true)
 	setText(slot0.nameTF, slot1.title)
 	setText(slot0.descTF, slot1.desc)
 
@@ -204,7 +204,7 @@ slot0.UpdateGoodsItem = function(slot0, slot1, slot2)
 	slot3 = slot0.goods[slot1 + 1]
 	slot2.name = slot3.id
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("icon"), slot2:Find("frame/icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot3:getConfig("icon"), "", slot2:Find("frame/icon"))
 	setText(slot2:Find("name"), slot3:getConfig("name"))
 	setText(slot2:Find("frame/count_bg/count"), "x" .. slot3:getConfig("goods_num"))
 	setText(slot2:Find("desc"), slot3:getConfig("desc"))

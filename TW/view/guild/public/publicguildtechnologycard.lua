@@ -3,7 +3,7 @@ slot0 = class("PublicGuildTechnologyCard", import("..cards.GuildTechnologyCard")
 slot0.Update = function(slot0, slot1)
 	slot3 = slot1.group
 	slot0.titleImg.text = slot1:getConfig("name")
-	slot0.iconImag.sprite = GetSpriteFromAtlas("GuildTechnology", slot1.group.id)
+	slot0.iconImag.sprite = LoadSprite("GuildTechnology", slot1.group.id)
 	slot5 = slot1:GetMaxLevel()
 	slot6 = slot1:GetLevel()
 

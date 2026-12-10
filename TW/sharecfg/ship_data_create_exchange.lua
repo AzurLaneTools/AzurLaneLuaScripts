@@ -68,7 +68,8 @@ pg.base.ship_data_create_exchange = {}
 			718011,
 			205131,
 			107101,
-			305101
+			305101,
+			207071
 		}
 	}
 	pg.base.ship_data_create_exchange[4620] = {

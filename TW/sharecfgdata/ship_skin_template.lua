@@ -30111,10 +30111,10 @@ _G.pg.base.ship_skin_template[102362] = {
 		0
 	},
 	shop_offset = {
-		-72.3,
-		-272.62,
+		-18,
+		185,
 		0,
-		0.45
+		0.78
 	},
 	spine_offset_profile = {
 		60,
@@ -37109,9 +37109,9 @@ _G.pg.base.ship_skin_template[103271] = {
 	},
 	spine_offset = {
 		231,
-		-699,
+		-689.5,
 		0,
-		0.4
+		0.33
 	},
 	special_effects = {
 		"lihui_luyisiweier_2",
@@ -193508,7 +193508,7 @@ _G.pg.base.ship_skin_template[402111] = {
 		33.75,
 		-76.33,
 		0,
-		0.49
+		0.8
 	}
 }
 

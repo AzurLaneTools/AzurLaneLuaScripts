@@ -20,7 +20,7 @@ end
 slot0.didEnter = function(slot0)
 	uv0.super.didEnter(slot0)
 
-	slot2 = PlayerPrefs.GetInt(AUTO_BATTLE_LABEL, 0) > 0
+	slot2 = SettingsConst.GetConfigSettingsActivate(SettingsConst.VibrateOnAutoBattle)
 
 	if slot0.contextData.isAutoFight and slot2 then
 		pg.CriMgr.GetInstance():PlaySoundEffect_V3(SFX_AUTO_BATTLE)

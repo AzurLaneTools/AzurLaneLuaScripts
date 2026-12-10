@@ -71,14 +71,18 @@ end
 slot0.preload = function(slot0, slot1)
 	slot0:InitStr()
 
-	slot0.loader = AutoLoader.New()
+	slot2 = {}
 
-	table.ParallelIpairsAsync({
+	for slot6, slot7 in ipairs({
 		slot0.bundleName,
 		slot0.commonBundleName
-	}, function (slot0, slot1, slot2)
-		uv0.loader:LoadBundle(slot1, slot2)
-	end, slot1)
+	}) do
+		table.insert(slot2, function (slot0)
+			uv0._loader:StoreBundle(uv1, slot0)
+		end)
+	end
+
+	parallelAsync(slot2, slot1)
 end
 
 slot0.getResource = function(slot0)
@@ -214,7 +218,6 @@ slot0.PlayGuide = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
 	slot0:LoadingOff()
 	slot0:HideChat()
 	slot0:ClearSound()
@@ -276,7 +279,7 @@ slot0.UpdateRyzaDrop = function(slot0, slot1, slot2, slot3)
 		slot5 = slot5 .. "_small"
 	end
 
-	slot0.loader:GetSpriteQuiet(slot0.commonBundleName, slot5, slot1)
+	slot0._loader:GetImageSprite(slot0.commonBundleName, slot5, slot1)
 
 	if slot2.type ~= DROP_TYPE_RYZA_DROP then
 		onButton(slot0, slot1, function ()
@@ -294,15 +297,15 @@ slot0.UpdateRyzaItem = function(slot0, slot1, slot2, slot3)
 		slot4 = slot4 .. "_small"
 	end
 
-	slot0.loader:GetSpriteQuiet(slot0.commonBundleName, slot4, slot1)
-	slot0.loader:GetSpriteQuiet(slot2:GetIconPath(), "", slot1:Find("Icon"))
+	slot0._loader:GetImageSprite(slot0.commonBundleName, slot4, slot1)
+	slot0._loader:GetImageSprite(slot2:GetIconPath(), "", slot1:Find("Icon"))
 
 	if not IsNil(slot1:Find("Lv")) then
 		setText(slot1:Find("Lv/Text"), slot2:GetLevel())
 	end
 
 	for slot10, slot11 in ipairs(CustomIndexLayer.Clone2Full(slot1:Find("List"), #slot2:GetProps())) do
-		slot0.loader:GetSpriteQuiet(slot0.commonBundleName, "element_" .. AtelierFormulaCircle.ELEMENT_NAME[slot5[slot10]], slot11)
+		slot0._loader:GetImageSprite(slot0.commonBundleName, "element_" .. AtelierFormulaCircle.ELEMENT_NAME[slot5[slot10]], slot11)
 	end
 
 	if not IsNil(slot1:Find("Text")) then
@@ -542,9 +545,15 @@ slot0.OnCompositeResult = function(slot0, slot1)
 
 	slot2 = 1.5
 	slot3 = 0.5
-	slot4 = slot0.loader
 
-	slot4:GetPrefab("ui/" .. slot0:GetAtelierCompositEffect(), "", function (slot0)
+	if slot0.CompositeResult then
+		slot0._loader:CancelRequest(slot0.CompositeResult)
+
+		slot0.CompositeResult = nil
+	end
+
+	slot4 = slot0._loader
+	slot0.CompositeResult = slot4:GetPrefab("ui/" .. slot0:GetAtelierCompositEffect(), "", true, function (slot0)
 		slot1 = pg.UIMgr.GetInstance()
 
 		slot1:OverlayPanel(tf(slot0))
@@ -608,10 +617,12 @@ slot0.OnCompositeResult = function(slot0, slot1)
 			slot0:managedTween(LeanTween.delayedCall, function ()
 				uv0:LoadingOff()
 				pg.UIMgr.GetInstance():UnOverlayPanel(tf(uv1), uv0._tf)
-				uv0.loader:ClearRequest("CompositeResult")
+				uv0._loader:CancelRequest(uv0.CompositeResult)
+
+				uv0.CompositeResult = nil
 			end, go(uv0.compositeResultPanel), uv2, nil)
 		end, go(uv0.compositeResultPanel), uv1, nil)
-	end, "CompositeResult")
+	end)
 end
 
 slot0.OnReceiveFormualRequest = function(slot0, slot1)

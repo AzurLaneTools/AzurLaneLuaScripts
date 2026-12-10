@@ -118,7 +118,8 @@ pg.task_data_trigger.all = {
 	125,
 	124,
 	126,
-	127
+	127,
+	129
 }
 pg.task_data_trigger.get_id_list_by_group_id = {
 	[0] = {
@@ -447,6 +448,9 @@ pg.task_data_trigger.get_id_list_by_group_id = {
 	},
 	[80503] = {
 		100
+	},
+	[80601] = {
+		129
 	},
 	[80801] = {
 		17
@@ -1403,5 +1407,13 @@ end)()
 		type = 2,
 		id = 127,
 		group_id = 70701
+	}
+	pg.base.task_data_trigger[129] = {
+		task_id = 500311,
+		activity_id = 0,
+		count = 1,
+		type = 2,
+		id = 129,
+		group_id = 80601
 	}
 end)()

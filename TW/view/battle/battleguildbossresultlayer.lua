@@ -24,7 +24,7 @@ end
 
 slot0.setGradeLabel = function(slot0)
 	setActive(slot0._tf:Find("grade/Xyz/bg13"), false)
-	LoadImageSpriteAsync("battlescore/grade_label_clear", slot0._tf:Find("grade/Xyz/bg14"), false)
+	LoadImageSpriteAsync("battlescore/grade_label_clear", "", slot0._tf:Find("grade/Xyz/bg14"), false)
 end
 
 slot0.rankAnimaFinish = function(slot0)
@@ -155,7 +155,7 @@ slot0.displayShips = function(slot0)
 
 			slot19:Find("result/mask/icon"):GetComponent(typeof(Image)).sprite = LoadSprite("herohrzicon/" .. slot15:getPainting())
 
-			setImageSprite(slot19:Find("result/type"), GetSpriteFromAtlas("shiptype", shipType2print(slot15:getShipType())), true)
+			setImageSprite(slot19:Find("result/type"), LoadSprite("shiptype", shipType2print(slot15:getShipType())), true)
 			slot0:setAtkAnima(slot19, slot20, slot3[slot15.id].output / slot5, slot5, slot4 and slot15.id == slot4.id, slot3[slot15.id].output, slot3[slot15.id].kill_count)
 
 			slot31 = nil

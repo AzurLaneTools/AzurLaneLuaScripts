@@ -94,9 +94,9 @@ slot0.OnInit = function(slot0)
 
 			if uv2(slot1) then
 				uv1:emit(BackYardDecorationMediator.ON_SELECTED_FURNITRUE, slot3.furniture.id)
-				slot3:MarkOrUnMark(uv1.card.furniture.id)
+				slot3:MarkOrUnMark(slot3.furniture.id)
 
-				uv1.selectedId = uv1.card.furniture.id
+				uv1.selectedId = slot3.furniture.id
 
 				uv1:emit(uv3.SELECTED_FURNITRUE)
 			end

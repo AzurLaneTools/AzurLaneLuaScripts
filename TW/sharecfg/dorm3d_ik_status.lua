@@ -413,6 +413,10 @@ pg.dorm3d_ik_status.all = {
 	710421,
 	710430,
 	710440,
+	710510,
+	710520,
+	710530,
+	710540,
 	800110,
 	800120,
 	800130,
@@ -1170,6 +1174,12 @@ pg.dorm3d_ik_status.get_id_list_by_camera_group = {
 	},
 	[71043] = {
 		710421
+	},
+	[71050] = {
+		710510,
+		710520,
+		710530,
+		710540
 	},
 	[80010] = {
 		800110,
@@ -2028,16 +2038,20 @@ pg.dorm3d_ik_status.get_id_list_by_base = {
 		710440
 	},
 	[700510] = {
-		700510
+		700510,
+		710510
 	},
 	[700520] = {
-		700520
+		700520,
+		710520
 	},
 	[700530] = {
-		700530
+		700530,
+		710530
 	},
 	[700540] = {
-		700540
+		700540,
+		710540
 	},
 	[800110] = {
 		800110,
@@ -36459,6 +36473,214 @@ end)()
 			{
 				3005,
 				"vfx_desk02_idle02"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {}
+	}
+	pg.base.dorm3d_ik_status[710510] = {
+		ik_camera = "Cam700510",
+		character_action = "IK_bed02_idle01",
+		base = 700510,
+		camera_group = 71050,
+		skin_id = 799023,
+		character_position = "Pos700510",
+		id = 710510,
+		character_id = 79902,
+		ik_id = {
+			{
+				71051000,
+				0,
+				{
+					4,
+					0.3,
+					210229
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			1,
+			1,
+			0,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {
+			{
+				3006,
+				"IK_bed02_idle01_MW"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {}
+	}
+	pg.base.dorm3d_ik_status[710520] = {
+		ik_camera = "Cam710520",
+		character_action = "IK_bed02_idle01",
+		base = 700520,
+		camera_group = 71050,
+		skin_id = 799023,
+		character_position = "Pos700520",
+		id = 710520,
+		character_id = 79902,
+		ik_id = {},
+		touch_data = {
+			{
+				7001005,
+				0,
+				{
+					4,
+					0.3,
+					210230
+				}
+			}
+		},
+		use_cloth = {
+			1,
+			0,
+			1,
+			1,
+			0,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {
+			{
+				3006,
+				"IK_bed02_idle01_MW"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {}
+	}
+	pg.base.dorm3d_ik_status[710530] = {
+		ik_camera = "Cam700530",
+		character_action = "IK_bed02_idle02",
+		base = 700530,
+		camera_group = 71050,
+		skin_id = 799023,
+		character_position = "Pos700530",
+		id = 710530,
+		character_id = 79902,
+		ik_id = {
+			{
+				71053000,
+				0,
+				{
+					4,
+					0.3,
+					210232
+				}
+			},
+			{
+				71053001,
+				0,
+				{
+					4,
+					0.3,
+					210233
+				}
+			}
+		},
+		touch_data = {
+			{
+				7001004,
+				0,
+				{
+					10,
+					799023001
+				}
+			}
+		},
+		use_cloth = {
+			1,
+			0,
+			1,
+			1,
+			0,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0.1,
+			0.2
+		},
+		enter_scene_anim = {
+			{
+				3006,
+				"IK_bed02_idle02_MW"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {}
+	}
+	pg.base.dorm3d_ik_status[710540] = {
+		ik_camera = "Cam700540",
+		character_action = "IK_bed02_idle02",
+		base = 700540,
+		camera_group = 71050,
+		skin_id = 799023,
+		character_position = "Pos700540",
+		id = 710540,
+		character_id = 79902,
+		ik_id = {
+			{
+				71054000,
+				0,
+				{
+					4,
+					0.3,
+					210234
+				}
+			}
+		},
+		touch_data = {
+			{
+				7001006,
+				0,
+				{
+					4,
+					0.3,
+					210235
+				}
+			}
+		},
+		use_cloth = {
+			1,
+			0,
+			1,
+			1,
+			0,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0.1,
+			0.2
+		},
+		enter_scene_anim = {
+			{
+				3006,
+				"IK_bed02_idle02_MW"
 			}
 		},
 		enter_extra_item = {},

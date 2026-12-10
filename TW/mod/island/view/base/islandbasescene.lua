@@ -49,9 +49,7 @@ slot0.preload = function(slot0, slot1)
 
 	for slot6, slot7 in ipairs(slot0.cacheAbList) do
 		table.insert(slot2, function (slot0)
-			AssetBundleHelper.StoreAssetBundle(uv0, true, false, function (slot0)
-				uv0()
-			end)
+			AssetBundleHelper.StoreAssetBundle(uv0, slot0)
 		end)
 	end
 
@@ -82,24 +80,20 @@ slot0.getResource = function(slot0)
 end
 
 slot0.LoadUIContainer = function(slot0, slot1)
-	slot2 = ResourceMgr.Inst
+	LoadAnyAsync("UI/UIIsland", "", typeof(GameObject), function (slot0)
+		uv0._container = slot0.transform
+		uv0.canvasGroup = GetOrAddComponent(uv0._container, typeof(CanvasGroup))
+		uv0.uiLayer1 = uv0._container:Find("layer1")
+		uv0.uiLayer2 = uv0._container:Find("layer2")
+		uv0.uiContainer = uv0._container:Find("layer1/ui")
+		uv0.opContainer = uv0._container:Find("layer1/op")
+		uv0.pageContainer = uv0._container:Find("layer1/page")
+		uv0.poolContainer = uv0._container:Find("_pool_")
+		uv0._container.name = "UIIsland"
 
-	slot2:getAssetAsync("UI/UIIsland", "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		IslandHelper.InstantiateAsyncGameObject(slot0, function (slot0)
-			uv0._container = slot0.transform
-			uv0.canvasGroup = GetOrAddComponent(uv0._container, typeof(CanvasGroup))
-			uv0.uiLayer1 = uv0._container:Find("layer1")
-			uv0.uiLayer2 = uv0._container:Find("layer2")
-			uv0.uiContainer = uv0._container:Find("layer1/ui")
-			uv0.opContainer = uv0._container:Find("layer1/op")
-			uv0.pageContainer = uv0._container:Find("layer1/page")
-			uv0.poolContainer = uv0._container:Find("_pool_")
-			uv0._container.name = "UIIsland"
-
-			setParent(uv0._container, pg.UIMgr.GetInstance().UICanvas)
-			uv1()
-		end)
-	end), true, true)
+		setParent(uv0._container, pg.UIMgr.GetInstance().UICanvas)
+		uv1()
+	end)
 end
 
 slot0.SetUIParent = function(slot0, slot1)

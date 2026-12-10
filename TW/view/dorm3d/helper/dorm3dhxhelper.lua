@@ -1,7 +1,6 @@
 slot0 = class("Dorm3dHxHelper")
 
-slot0.Ctor = function(slot0, slot1)
-	slot0.loader = slot1
+slot0.Ctor = function(slot0)
 	slot0.materialsBySkin = {}
 	slot0.loadedGroups = {}
 	slot0.loadingGroups = {}
@@ -16,23 +15,6 @@ end
 
 slot2 = function(slot0)
 	return string.lower(string.gsub(slot0, "%s*%(Instance%)$", ""))
-end
-
-slot3 = function(slot0)
-	return string.lower(string.gsub(slot0, "\\", "/"))
-end
-
-slot4 = function(slot0, slot1)
-	slot2 = string.match(uv0(slot1), "[^/]+$")
-	slot3 = {}
-
-	for slot7, slot8 in ipairs(slot0) do
-		if string.match(uv0(slot8), "[^/]+$") == slot2 then
-			table.insert(slot3, slot8)
-		end
-	end
-
-	return #slot3 > 0 and table.concat(slot3, ", ") or "<none>"
 end
 
 slot0.GetMaterialResources = function(slot0)
@@ -56,92 +38,63 @@ slot0.GetMaterialResources = function(slot0)
 	return slot1
 end
 
-slot0.LoadMaterials = function(slot0, slot1, slot2)
-	if not HXSet.isHx() or slot0.loadedGroups[slot1] then
-		existCall(slot2)
+slot0.LoadMaterials = function(slot0, slot1, slot2, slot3)
+	if not HXSet.isHx() or slot0.loadedGroups[slot2] then
+		existCall(slot3)
 
 		return
 	end
 
-	if slot0.loadingGroups[slot1] then
-		table.insert(slot0.loadingGroups[slot1], slot2)
+	if slot0.loadingGroups[slot2] then
+		table.insert(slot0.loadingGroups[slot2], slot3)
 
 		return
 	end
 
-	slot0.loadingGroups[slot1] = {
-		slot2
+	slot0.loadingGroups[slot2] = {
+		slot3
 	}
-	slot3 = {}
 	slot4 = {}
-	slot5 = ipairs
-	slot6 = pg.dorm3d_resource.get_id_list_by_ship_group[slot1] or {}
+	slot5 = {}
+	slot6 = ipairs
+	slot7 = pg.dorm3d_resource.get_id_list_by_ship_group[slot2] or {}
 
-	for slot8, slot9 in slot5(slot6) do
-		slot3[slot9] = {}
+	for slot9, slot10 in slot6(slot7) do
+		slot4[slot10] = {}
 
-		for slot13, slot14 in ipairs(uv0(slot9)) do
-			slot15, slot16 = unpack(slot14)
-			slot4[slot15] = slot4[slot15] or {}
+		for slot14, slot15 in ipairs(uv0(slot10)) do
+			slot16, slot17 = unpack(slot15)
+			slot5[slot16] = slot5[slot16] or {}
 
-			table.insert(slot4[slot15], {
-				slot9,
-				slot16
+			table.insert(slot5[slot16], {
+				slot10,
+				slot17
 			})
 		end
 	end
 
-	slot5 = {}
+	slot6 = {}
 
-	for slot9, slot10 in pairs(slot4) do
-		table.insert(slot5, function (slot0)
-			slot1 = uv0.loader
+	for slot10, slot11 in pairs(slot5) do
+		table.insert(slot6, function (slot0)
+			slot1 = uv0
 
-			slot1:LoadBundle(uv1, function (slot0)
-				if not slot0 or not EDITOR_TOOL and IsNil(slot0.ab) then
-					error("Missing Dorm3D HX material bundle: " .. uv0)
+			slot1:StoreBundle(uv1, function ()
+				for slot3, slot4 in ipairs(uv0) do
+					slot5, slot6 = unpack(slot4)
+					slot7 = AssetBundleHelper.LoadAsset(uv1, slot6, typeof(Material))
+
+					assert(not IsNil(slot7), string.format("Failed to load Dorm3D HX material: skin=%s bundle=%s asset=%s", slot5, uv1, slot6))
+
+					uv2[slot5][uv3(slot7.name)] = slot7
 				end
 
-				slot2 = {}
-
-				for slot6, slot7 in ipairs(slot0:GetAllAssetNames()) do
-					slot2[uv1(slot7)] = slot7
-				end
-
-				slot3 = {}
-
-				for slot7, slot8 in ipairs(uv2) do
-					slot9, slot10 = unpack(slot8)
-
-					if not slot3[slot10] then
-						if not slot2[uv1(slot10)] then
-							error(string.format("Missing Dorm3D HX material asset in bundle: skin=%s bundle=%s asset=%s same-name assets=[%s]", slot9, uv0, slot10, uv3(slot1, slot10)))
-						end
-
-						if IsNil(slot0:LoadAssetSync(slot12, typeof(Material), false, false)) then
-							error(string.format("Failed to load Dorm3D HX material: skin=%s bundle=%s asset=%s resolved=%s", slot9, uv0, slot10, slot12))
-						end
-
-						slot3[slot10] = slot11
-					end
-
-					if uv5[slot9][uv4(slot11.name)] and (slot13.bundle ~= uv0 or slot13.asset ~= slot10) then
-						error(string.format("Duplicate Dorm3D HX material name: skin=%s name=%s assets=%s / %s", slot9, slot12, slot13.asset, slot10))
-					end
-
-					uv5[slot9][slot12] = {
-						material = slot11,
-						bundle = uv0,
-						asset = slot10
-					}
-				end
-
-				uv6()
+				uv4()
 			end)
 		end)
 	end
 
-	parallelAsync(slot5, function ()
+	parallelAsync(slot6, function ()
 		for slot3, slot4 in pairs(uv0) do
 			uv1.materialsBySkin[slot3] = slot4
 		end
@@ -184,7 +137,7 @@ slot0.ReplaceMaterials = function(slot0, slot1, slot2)
 				return
 			end
 
-			if not uv0[uv1(slot1.name)] or slot1 == slot2.material then
+			if not uv0[uv1(slot1.name)] or slot1 == slot2 then
 				return
 			end
 
@@ -192,7 +145,7 @@ slot0.ReplaceMaterials = function(slot0, slot1, slot2)
 				return
 			end
 
-			uv4[slot0] = slot2.material
+			uv4[slot0] = slot2
 			uv5 = true
 
 			warning("DORM3D HX REPLACE MATERIAL", slot1.name)
@@ -327,7 +280,7 @@ slot0.ShowHolyLight = function(slot0, slot1, slot2)
 		slot5.axisThreshold = slot5.defaultAxisThreshold
 		slot5.rotationOffset = Vector3(unpack(slot4.rotation_offset))
 
-		GetSpriteFromAtlasAsync(slot4.texture, "", function (slot0)
+		LoadSpriteAsync(slot4.texture, "", function (slot0)
 			slot1 = uv0:GetComponent(typeof(Image))
 			slot1.sprite = slot0
 			slot1.color = Color.New(unpack(uv1.color))
@@ -340,18 +293,14 @@ slot0.ShowHolyLight = function(slot0, slot1, slot2)
 end
 
 slot0.SetModelHolyLightActive = function(slot0, slot1, slot2)
-	if not HXSet.isHx() then
-		return false
-	end
-
-	if not slot0 or IsNil(slot0) or not slot1 or IsNil(slot1) then
+	if not HXSet.isHx() or IsNil(slot0) then
 		return false
 	end
 
 	slot3 = false
 
 	for slot7 = 0, slot1.childCount - 1 do
-		if slot1:GetChild(slot7):GetComponent(typeof(HolyLightController)) and slot9.targetBone and not IsNil(slot10) and slot10:IsChildOf(slot0) then
+		if not IsNil(slot1:GetChild(slot7):GetComponent(typeof(HolyLightController)).targetBone) and slot9:IsChildOf(slot0) then
 			setActive(slot8, slot2)
 
 			slot3 = true

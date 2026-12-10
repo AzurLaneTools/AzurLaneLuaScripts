@@ -68,9 +68,7 @@ slot0.Work = function(slot0, slot1, slot2)
 end
 
 slot4 = function(slot0, slot1, slot2, slot3)
-	slot4 = ResourceMgr.Inst
-
-	slot4:getAssetAsync("furnitrues/" .. slot2:GetPicture(), "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("furnitrues/" .. slot2:GetPicture(), "", typeof(GameObject), function (slot0)
 		if uv0:IsStop() or IsNil(uv1) or IsNil(slot0) then
 			uv0:OnStop()
 
@@ -87,7 +85,7 @@ slot4 = function(slot0, slot1, slot2, slot3)
 
 		uv0:AdjustModel(uv1, slot1.sizeDelta, slot1.pivot)
 		uv2()
-	end), true, true)
+	end)
 end
 
 slot5 = function(slot0, slot1, slot2, slot3)
@@ -95,9 +93,7 @@ slot5 = function(slot0, slot1, slot2, slot3)
 
 	for slot9, slot10 in pairs(slot2:GetMaskNames()) do
 		table.insert(slot5, function (slot0)
-			slot1 = ResourceMgr.Inst
-
-			slot1:getAssetAsync("furnitrues/" .. uv0, "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			LoadAnyAsync("furnitrues/" .. uv0, "", typeof(GameObject), function (slot0)
 				if uv0:IsStop() or IsNil(uv1) or IsNil(slot0) then
 					uv0:OnStop()
 
@@ -112,7 +108,7 @@ slot5 = function(slot0, slot1, slot2, slot3)
 				slot1.transform:SetSiblingIndex(2)
 				setActive(slot1, false)
 				uv3()
-			end), true, true)
+			end)
 		end)
 	end
 
@@ -128,7 +124,7 @@ slot6 = function(slot0, slot1, slot2, slot3)
 		slot11.sizeDelta = slot10.size
 
 		if slot10.img then
-			slot11:GetComponent(typeof(Image)).sprite = ResourceMgr.Inst:getAssetSync("furnitrues/" .. slot10.img, "", true, true):GetComponent(typeof(Image)).sprite
+			slot11:GetComponent(typeof(Image)).sprite = LoadAny("furnitrues/" .. slot10.img, "", nil):GetComponent(typeof(Image)).sprite
 		end
 	end
 
@@ -143,9 +139,7 @@ slot7 = function(slot0, slot1, slot2, slot3)
 			return
 		end
 
-		slot6 = ResourceMgr.Inst
-
-		slot6:getAssetAsync("furnitrues/" .. slot5, "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync("furnitrues/" .. slot5, "", typeof(GameObject), function (slot0)
 			if uv0:IsStop() or IsNil(uv1) or IsNil(slot0) then
 				uv0:OnStop()
 
@@ -158,7 +152,7 @@ slot7 = function(slot0, slot1, slot2, slot3)
 			slot1.transform.anchorMax = slot1.transform.pivot
 
 			uv2()
-		end), true, true)
+		end)
 	else
 		slot3()
 	end
@@ -166,9 +160,8 @@ end
 
 slot8 = function(slot0, slot1, slot2, slot3)
 	slot4 = slot2:GetFirstSlot()
-	slot5 = ResourceMgr.Inst
 
-	slot5:getAssetAsync("sfurniture/" .. slot4:GetName(), "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("sfurniture/" .. slot4:GetName(), "", typeof(GameObject), function (slot0)
 		if uv0:IsStop() or IsNil(uv1) or IsNil(slot0) then
 			uv0:OnStop()
 
@@ -184,7 +177,7 @@ slot8 = function(slot0, slot1, slot2, slot3)
 
 		slot1.transform:SetSiblingIndex(1)
 		uv2()
-	end), true, true)
+	end)
 end
 
 slot9 = function(slot0, slot1, slot2, slot3)
@@ -192,9 +185,7 @@ slot9 = function(slot0, slot1, slot2, slot3)
 
 	for slot9, slot10 in ipairs(slot2:GetMaskNames()) do
 		table.insert(slot5, function (slot0)
-			slot1 = ResourceMgr.Inst
-
-			slot1:getAssetAsync("sfurniture/" .. uv0, "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			LoadAnyAsync("sfurniture/" .. uv0, "", typeof(GameObject), function (slot0)
 				if uv0:IsStop() or IsNil(uv1) or IsNil(slot0) then
 					uv0:OnStop()
 
@@ -207,7 +198,7 @@ slot9 = function(slot0, slot1, slot2, slot3)
 
 				setActive(slot1, false)
 				uv3()
-			end), true, true)
+			end)
 		end)
 	end
 
@@ -229,9 +220,7 @@ slot10 = function(slot0, slot1, slot2, slot3)
 		slot12 = slot10.value
 
 		table.insert(slot5, function (slot0)
-			slot1 = ResourceMgr.Inst
-
-			slot1:getAssetAsync("sfurniture/" .. uv0, "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			LoadAnyAsync("sfurniture/" .. uv0, "", typeof(GameObject), function (slot0)
 				if uv0:IsStop() or IsNil(uv1) or IsNil(slot0) then
 					uv0:OnStop()
 
@@ -244,7 +233,7 @@ slot10 = function(slot0, slot1, slot2, slot3)
 
 				setActive(slot3, false)
 				uv4()
-			end), true, true)
+			end)
 		end)
 	end
 
@@ -267,6 +256,9 @@ slot0.Load = function(slot0, slot1, slot2, slot3, slot4)
 		end,
 		function (slot0)
 			uv0(uv1, uv2.transform, uv3, slot0)
+		end,
+		function (slot0)
+			onNextTick(slot0)
 		end
 	}, slot3)
 end
@@ -289,6 +281,9 @@ slot0.LoadSpine = function(slot0, slot1, slot2, slot3, slot4)
 		end,
 		function (slot0)
 			uv0(uv1, uv2, uv3, slot0)
+		end,
+		function (slot0)
+			onNextTick(slot0)
 		end
 	}, slot3)
 end

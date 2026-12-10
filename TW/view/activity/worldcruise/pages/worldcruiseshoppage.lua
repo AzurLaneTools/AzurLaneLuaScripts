@@ -101,11 +101,13 @@ slot0.UpdateSkinItem = function(slot0, slot1, slot2)
 	setText(slot2:Find("name"), pg.ship_data_statistics[tonumber(slot4:getConfig("ship_group") .. "1")].name)
 	setText(slot2:Find("buy/Text"), slot3:GetPrice())
 
-	slot8 = slot2:Find("icon_mask/painting")
-	slot9 = slot4:getConfig("painting")
+	slot10 = slot0._loader
 
-	retPaintingPrefab(slot8, slot9, "pifu")
-	setPaintingPrefabAsync(slot8, slot9, "pifu", function ()
+	slot10:GetPaintingPrefab({
+		slot2:Find("icon_mask/painting"),
+		slot4:getConfig("painting"),
+		"pifu"
+	}, true, function ()
 		setLocalPosition(uv0, {
 			x = 0,
 			y = 40
@@ -192,7 +194,6 @@ slot0.OnDestroy = function(slot0)
 			x = 0,
 			y = 0
 		})
-		retPaintingPrefab(slot5, slot4)
 	end
 end
 

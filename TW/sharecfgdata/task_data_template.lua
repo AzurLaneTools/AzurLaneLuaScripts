@@ -52885,6 +52885,296 @@ _G.pg.base.task_data_template[12024] = {
 }
 
 
+_G.pg.base.task_data_template[12025] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94085,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "限時 兵裝訓練任務1",
+	desc = "完成1次「每日挑戰-限時兵裝訓練」",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12025,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			1
+		},
+		{
+			2,
+			15016,
+			10
+		},
+		{
+			2,
+			15021,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12026] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94085,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "限時 兵裝訓練任務2",
+	desc = "完成2次「每日挑戰-限時兵裝訓練」",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12026,
+	target_num = 2,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			1
+		},
+		{
+			2,
+			15016,
+			10
+		},
+		{
+			2,
+			15021,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12027] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94086,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "限時 兵裝訓練任務3",
+	desc = "完成3次「每日挑戰-限時兵裝訓練」",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12027,
+	target_num = 3,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			1
+		},
+		{
+			2,
+			15016,
+			25
+		},
+		{
+			2,
+			15021,
+			1
+		},
+		{
+			2,
+			15020,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12028] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94087,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "限時 兵裝訓練任務4",
+	desc = "完成4次「每日挑戰-限時兵裝訓練」",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12028,
+	target_num = 4,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			2
+		},
+		{
+			2,
+			15016,
+			25
+		},
+		{
+			2,
+			15021,
+			1
+		},
+		{
+			2,
+			15020,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12029] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94088,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "限時 兵裝訓練任務5",
+	desc = "完成5次「每日挑戰-限時兵裝訓練」",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12029,
+	target_num = 5,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			3
+		},
+		{
+			2,
+			15017,
+			5
+		},
+		{
+			2,
+			15021,
+			1
+		},
+		{
+			2,
+			15020,
+			4
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[13577] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -562336,6 +562626,353 @@ _G.pg.base.task_data_template[500287] = {
 	story_icon_shift = {
 		0,
 		75
+	}
+}
+
+
+_G.pg.base.task_data_template[500311] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500311,
+	type = 5,
+	is_head = 1,
+	count_inherit = 0,
+	name = "入夢的檢查者",
+	desc = "提交3個《魚雷天婦羅》",
+	sub_type = 1000,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500312",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN1",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500311,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "50003",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	},
+	scene = {
+		"BACKYARD"
+	}
+}
+
+
+_G.pg.base.task_data_template[500312] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500312,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "休息的貝勒森林",
+	desc = "強化任意角色10次",
+	sub_type = 34,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500313",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN2",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500312,
+	target_num = 10,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500313] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500313,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "早起的健康調理",
+	desc = "貝勒森林上陣出擊(關卡)勝利20次",
+	sub_type = 18,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500314",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN3",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500313,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500314] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500314,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "被照顧的早餐",
+	desc = "累計消耗石油500",
+	sub_type = 121,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500315",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN4",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500314,
+	target_num = 500,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500315] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500315,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "禁止私自加班",
+	desc = "貝勒森林好感度達到100",
+	sub_type = 1012,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500316",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN5",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500315,
+	target_num = 10000,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		},
+		{
+			1,
+			6,
+			5
+		},
+		{
+			2,
+			16012,
+			1
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500316] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500316,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "閉眼的理由",
+	desc = "貝勒森林突破至滿星",
+	sub_type = 33,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500317",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN6",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500316,
+	target_num = 6,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		},
+		{
+			1,
+			6,
+			10
+		},
+		{
+			2,
+			18032,
+			1
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500317] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500317,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "是照顧也是陪伴",
+	desc = "貝勒森林等級達到100",
+	sub_type = 1013,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "0",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN7",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500317,
+	target_num = 100,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		},
+		{
+			1,
+			6,
+			10
+		},
+		{
+			2,
+			18033,
+			1
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
 	}
 }
 

@@ -26,8 +26,8 @@ slot0.OnFirstFlush = function(slot0)
 end
 
 slot0.InitLocal = function(slot0)
-	slot0.imgHeart = GetSpriteFromAtlas("ui/DOACharacterGiftPage_atlas", "heart")
-	slot0.imgHeratGreay = GetSpriteFromAtlas("ui/DOACharacterGiftPage_atlas", "heart_greay")
+	slot0.imgHeart = LoadSprite("ui/DOACharacterGiftPage_atlas", "heart")
+	slot0.imgHeratGreay = LoadSprite("ui/DOACharacterGiftPage_atlas", "heart_greay")
 
 	setText(slot0.friendText, i18n("doa3_activityPageUI_7"))
 	setText(slot0.getAwardTxt, i18n("doa3_activityPageUI_6"))

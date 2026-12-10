@@ -1,5 +1,4 @@
 slot0 = class("AtelierFormulaDetailYumiaView", import("view.activity.Atelier.base.AtelierFormulaDetailView"))
-slot1 = import("Mgr.Pool.PoolPlural")
 
 slot0.InitCustom = function(slot0)
 	slot0.atelierFormulaOverlayView = AtelierFormulaOverlayYumiaView.New(slot0.layerFormulaDescriptionPanel, slot0._parentClass)
@@ -53,8 +52,8 @@ slot0.Show = function(slot0, slot1)
 		slot4 = slot0._tf
 		slot4 = slot0._tf
 		slot0.nodePools = {
-			core = uv0.New(slot4:Find("coreNode").gameObject, 100),
-			material = uv0.New(slot4:Find("materialNode").gameObject, 100)
+			core = PoolUtil.New(slot4:Find("coreNode").gameObject, 100),
+			material = PoolUtil.New(slot4:Find("materialNode").gameObject, 100)
 		}
 
 		table.Foreach(slot0.nodePools, function (slot0, slot1)
@@ -66,7 +65,7 @@ slot0.Show = function(slot0, slot1)
 	slot0.nodeList = slot0.nodeList or {}
 
 	_.each(slot0.nodeList, function (slot0)
-		uv0._parentClass.loader:ClearRequest(tf(slot0.GO))
+		uv0._parentClass._loader:RemoveInst(tf(slot0.GO))
 
 		if not uv0.nodePools[slot0.GoType]:Enqueue(go(slot0.GO)) then
 			setParent(go(slot0.GO), uv0.pluralRoot)
@@ -199,7 +198,7 @@ slot0.FillNodeAndPlayAnim = function(slot0, slot1, slot2, slot3, slot4)
 				"ui/laisha_ui_wupinzhiru",
 				"ui/laisha_ui_baoshi"
 			}, function (slot0, slot1, slot2)
-				uv0[slot0] = uv1._parentClass.loader:GetPrefab(slot1, "", function (slot0)
+				uv0[slot0] = uv1._parentClass._loader:GetPrefab(slot1, "", true, function (slot0)
 					setParent(slot0, tf(uv0.GO))
 					setAnchoredPosition(slot0, Vector2.zero)
 
@@ -233,8 +232,8 @@ slot0.FillNodeAndPlayAnim = function(slot0, slot1, slot2, slot3, slot4)
 			end, 0.5, nil)
 		end,
 		function (slot0)
-			uv0._parentClass.loader:ClearRequest(uv1[1])
-			uv0._parentClass.loader:ClearRequest(uv1[2])
+			uv0._parentClass._loader:CancelRequest(uv1[1])
+			uv0._parentClass._loader:CancelRequest(uv1[2])
 			uv0._parentClass:LoadingOff()
 			uv0:RefreshBtn()
 			existCall(uv2)

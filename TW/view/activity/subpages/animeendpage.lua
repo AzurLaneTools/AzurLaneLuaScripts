@@ -77,8 +77,8 @@ slot0.OnDestroy = function(slot0)
 end
 
 slot0.updateAwardInfo = function(slot0, slot1)
-	setImageSprite(slot0.dayProgressImg, GetSpriteFromAtlas("ui/activityuipage/animeend_atlas", "tianshu_" .. slot1), true)
-	setImageSprite(slot0.awardImg, GetSpriteFromAtlas("ui/activityuipage/animeend_atlas", "icon_" .. slot1), true)
+	setImageSprite(slot0.dayProgressImg, LoadSprite("ui/activityuipage/animeend_atlas", "tianshu_" .. slot1), true)
+	setImageSprite(slot0.awardImg, LoadSprite("ui/activityuipage/animeend_atlas", "icon_" .. slot1), true)
 	setActive(slot0.maskImg, slot1 <= slot0.nday)
 	setActive(slot0.arrowLeft, slot1 ~= 1)
 	setActive(slot0.arrowRight, slot1 ~= slot0.allDaycount)

@@ -35112,7 +35112,7 @@ end)()
 	pg.base.furniture_shop_template[98001] = {
 		not_for_sale = 0,
 		gem_price = 450,
-		time = "stop",
+		time = "always",
 		id = 98001,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35123,7 +35123,7 @@ end)()
 	pg.base.furniture_shop_template[98002] = {
 		not_for_sale = 0,
 		gem_price = 450,
-		time = "stop",
+		time = "always",
 		id = 98002,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35134,7 +35134,7 @@ end)()
 	pg.base.furniture_shop_template[98101] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98101,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35145,7 +35145,7 @@ end)()
 	pg.base.furniture_shop_template[98102] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98102,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35156,7 +35156,7 @@ end)()
 	pg.base.furniture_shop_template[98103] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98103,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35167,7 +35167,7 @@ end)()
 	pg.base.furniture_shop_template[98104] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98104,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35180,7 +35180,7 @@ end)()
 	pg.base.furniture_shop_template[98105] = {
 		not_for_sale = 0,
 		gem_price = 240,
-		time = "stop",
+		time = "always",
 		id = 98105,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35191,7 +35191,7 @@ end)()
 	pg.base.furniture_shop_template[98107] = {
 		not_for_sale = 0,
 		gem_price = 450,
-		time = "stop",
+		time = "always",
 		id = 98107,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35202,7 +35202,7 @@ end)()
 	pg.base.furniture_shop_template[98108] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98108,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35213,7 +35213,7 @@ end)()
 	pg.base.furniture_shop_template[98111] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98111,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35224,7 +35224,7 @@ end)()
 	pg.base.furniture_shop_template[98112] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98112,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35235,7 +35235,7 @@ end)()
 	pg.base.furniture_shop_template[98114] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98114,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35246,7 +35246,7 @@ end)()
 	pg.base.furniture_shop_template[98115] = {
 		not_for_sale = 0,
 		gem_price = 240,
-		time = "stop",
+		time = "always",
 		id = 98115,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35257,7 +35257,7 @@ end)()
 	pg.base.furniture_shop_template[98116] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98116,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35268,7 +35268,7 @@ end)()
 	pg.base.furniture_shop_template[98117] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98117,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35279,7 +35279,7 @@ end)()
 	pg.base.furniture_shop_template[98118] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98118,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35290,7 +35290,7 @@ end)()
 	pg.base.furniture_shop_template[98119] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98119,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35301,7 +35301,7 @@ end)()
 	pg.base.furniture_shop_template[98120] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98120,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35312,7 +35312,7 @@ end)()
 	pg.base.furniture_shop_template[98121] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98121,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35323,7 +35323,7 @@ end)()
 	pg.base.furniture_shop_template[98122] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98122,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35334,7 +35334,7 @@ end)()
 	pg.base.furniture_shop_template[98123] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98123,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35345,7 +35345,7 @@ end)()
 	pg.base.furniture_shop_template[98124] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98124,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35356,7 +35356,7 @@ end)()
 	pg.base.furniture_shop_template[98125] = {
 		not_for_sale = 0,
 		gem_price = 240,
-		time = "stop",
+		time = "always",
 		id = 98125,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35367,7 +35367,7 @@ end)()
 	pg.base.furniture_shop_template[98126] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98126,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35378,7 +35378,7 @@ end)()
 	pg.base.furniture_shop_template[98127] = {
 		not_for_sale = 0,
 		gem_price = 240,
-		time = "stop",
+		time = "always",
 		id = 98127,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35389,7 +35389,7 @@ end)()
 	pg.base.furniture_shop_template[98128] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98128,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35400,7 +35400,7 @@ end)()
 	pg.base.furniture_shop_template[98129] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98129,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35411,7 +35411,7 @@ end)()
 	pg.base.furniture_shop_template[98136] = {
 		not_for_sale = 0,
 		gem_price = 240,
-		time = "stop",
+		time = "always",
 		id = 98136,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35422,7 +35422,7 @@ end)()
 	pg.base.furniture_shop_template[98137] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98137,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35433,7 +35433,7 @@ end)()
 	pg.base.furniture_shop_template[98138] = {
 		not_for_sale = 0,
 		gem_price = 120,
-		time = "stop",
+		time = "always",
 		id = 98138,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35444,7 +35444,7 @@ end)()
 	pg.base.furniture_shop_template[98139] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98139,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35455,7 +35455,7 @@ end)()
 	pg.base.furniture_shop_template[98140] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98140,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35466,7 +35466,7 @@ end)()
 	pg.base.furniture_shop_template[98141] = {
 		not_for_sale = 0,
 		gem_price = 240,
-		time = "stop",
+		time = "always",
 		id = 98141,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35477,7 +35477,7 @@ end)()
 	pg.base.furniture_shop_template[98142] = {
 		not_for_sale = 0,
 		gem_price = 150,
-		time = "stop",
+		time = "always",
 		id = 98142,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35488,7 +35488,7 @@ end)()
 	pg.base.furniture_shop_template[98201] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98201,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35499,7 +35499,7 @@ end)()
 	pg.base.furniture_shop_template[98202] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98202,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35510,7 +35510,7 @@ end)()
 	pg.base.furniture_shop_template[98301] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98301,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35521,7 +35521,7 @@ end)()
 	pg.base.furniture_shop_template[98302] = {
 		not_for_sale = 0,
 		gem_price = 450,
-		time = "stop",
+		time = "always",
 		id = 98302,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35532,7 +35532,7 @@ end)()
 	pg.base.furniture_shop_template[98304] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98304,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35543,7 +35543,7 @@ end)()
 	pg.base.furniture_shop_template[98312] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98312,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35554,7 +35554,7 @@ end)()
 	pg.base.furniture_shop_template[98313] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98313,
 		collaboration_furniture_time = "",
 		discount = 0,
@@ -35565,7 +35565,7 @@ end)()
 	pg.base.furniture_shop_template[98314] = {
 		not_for_sale = 0,
 		gem_price = 60,
-		time = "stop",
+		time = "always",
 		id = 98314,
 		collaboration_furniture_time = "",
 		discount = 0,

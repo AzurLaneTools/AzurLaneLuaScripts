@@ -1,6 +1,9 @@
 slot0 = class("LevelGrid", import("..base.BasePanel"))
-slot1 = require("Mgr/Pool/PoolPlural")
 slot0.MapDefaultPos = Vector3(420, -1000, -1000)
+
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("level", AutoLoader)
+end
 
 slot0.init = function(slot0)
 	uv0.super.init(slot0)
@@ -29,7 +32,6 @@ slot0.init = function(slot0)
 	slot0.cellEdges = {}
 	slot0.walls = {}
 	slot0.material_Add = LoadAny("artresource/effect/common/material/add", "", typeof(Material))
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.ExtendItem = function(slot0, slot1, slot2)
@@ -48,7 +50,7 @@ slot0.getFleetPool = function(slot0, slot1)
 			slot4 = slot0.transportTpl
 		end
 
-		slot0.pools[slot2] = uv0.New(slot4.gameObject, 2)
+		slot0.pools[slot2] = PoolUtil.New(slot4.gameObject, 2)
 	end
 
 	return slot3
@@ -64,7 +66,7 @@ slot0.getChampionPool = function(slot0, slot1)
 			slot4 = slot0.enemyTpl
 		end
 
-		slot0.pools[slot2] = uv0.New(slot4.gameObject, 3)
+		slot0.pools[slot2] = PoolUtil.New(slot4.gameObject, 3)
 	end
 
 	return slot3
@@ -77,7 +79,7 @@ slot0.AddEdgePool = function(slot0, slot1, slot2, slot3, slot4, slot5)
 
 	slot6 = GameObject.New(slot1)
 	slot6:AddComponent(typeof(Image)).enabled = false
-	slot0.edgePools[slot1] = uv0.New(slot6, 32)
+	slot0.edgePools[slot1] = PoolUtil.New(slot6, 32)
 	slot7 = nil
 
 	parallelAsync({
@@ -88,15 +90,20 @@ slot0.AddEdgePool = function(slot0, slot1, slot2, slot3, slot4, slot5)
 				return
 			end
 
-			slot1 = uv1.loader
+			slot1 = uv1
+			slot1 = slot1:GetLoader()
 
-			slot1:LoadReference(uv2, uv0, typeof(Sprite), function (slot0)
+			slot1:GetAsset(uv2, uv0, typeof(Sprite), true, function (slot0)
 				uv0 = slot0
 
 				uv1()
 			end)
 		end
 	}, function ()
+		if not uv0.edgePools then
+			return
+		end
+
 		slot0 = function(slot0)
 			go(slot0):GetComponent(typeof(Image)).enabled = true
 			slot1.color = type(uv0) == "table" and Color.New(unpack(uv0)) or Color.white
@@ -104,7 +111,7 @@ slot0.AddEdgePool = function(slot0, slot1, slot2, slot3, slot4, slot5)
 			slot1.material = uv3 or nil
 		end
 
-		if uv4.edgePools[uv5].prefab then
+		if uv0.edgePools[uv5].prefab then
 			slot0(slot1.prefab)
 		end
 
@@ -114,8 +121,8 @@ slot0.AddEdgePool = function(slot0, slot1, slot2, slot3, slot4, slot5)
 			end
 		end
 
-		if uv4.cellEdges[uv5] and next(uv4.cellEdges[uv5]) then
-			for slot5, slot6 in pairs(uv4.cellEdges[uv5]) do
+		if uv0.cellEdges[uv5] and next(uv0.cellEdges[uv5]) then
+			for slot5, slot6 in pairs(uv0.cellEdges[uv5]) do
 				slot0(slot6)
 			end
 		end
@@ -208,7 +215,6 @@ slot0.clearAll = function(slot0)
 	end
 
 	table.clear(slot0.tweens)
-	slot0.loader:Clear()
 
 	if not IsNil(slot0.cellRoot) then
 		slot0:clearFleets()
@@ -252,13 +258,15 @@ slot0.clearAll = function(slot0)
 		end
 
 		table.clear(slot0.walls)
+		slot0:GetLoader():RemoveInst(slot0.cellRoot)
+		slot0:GetLoader():RemoveInst(slot0.quadRoot)
 		slot0:clearPlane()
 	end
 
 	slot0.material_Add = nil
 
 	for slot4, slot5 in pairs(slot0.edgePools) do
-		slot5:Clear()
+		slot5:ClearItems()
 	end
 
 	slot0.edgePools = nil
@@ -279,7 +287,7 @@ slot0.clearAll = function(slot0)
 	LeanTween.cancel(slot0._tf)
 end
 
-slot2 = 640
+slot1 = 640
 
 slot0.initDrag = function(slot0)
 	slot1, slot2, slot3 = getSizeRate()
@@ -314,11 +322,14 @@ end
 slot0.initPlane = function(slot0)
 	slot2 = slot0.contextData.chapterVO.theme
 	slot0.levelCam.fieldOfView = slot2.fov
+
+	assert(not slot0:GetLoader():GetInstRequest(slot0._tf))
+
 	slot3 = nil
 
-	PoolMgr.GetInstance():GetPrefab("chapter/plane", "", false, function (slot0)
+	slot0:GetLoader():RegisterInst(slot0._tf, slot0:GetLoader():GetPrefab("chapter/plane", "", false, function (slot0)
 		uv0 = slot0.transform
-	end)
+	end))
 
 	slot0.plane = slot3
 	slot3.name = ChapterConst.PlaneName
@@ -348,9 +359,9 @@ slot0.initPlane = function(slot0)
 				return
 			end
 
-			slot11 = slot0.loader
+			slot11 = slot0:GetLoader()
 
-			slot11:GetPrefab("effect/" .. slot9, slot9, function (slot0)
+			slot11:GetPrefab("effect/" .. slot9, slot9, true, function (slot0)
 				setParent(slot0, uv0.UIFXList)
 
 				if uv1.offset then
@@ -530,21 +541,15 @@ slot0.clearPlane = function(slot0)
 	slot0:killPresentTws()
 	slot0:ClearEdges()
 	slot0:hideQuadMark()
-	removeAllChildren(slot0.cellRoot)
-	removeAllChildren(slot0.quadRoot)
-	removeAllChildren(slot0.bottomMarkRoot)
-	removeAllChildren(slot0.topMarkRoot)
-	removeAllChildren(slot0.restrictMap)
 
 	slot0.cellRoot = nil
 	slot0.quadRoot = nil
 	slot0.bottomMarkRoot = nil
 	slot0.topMarkRoot = nil
 	slot0.restrictMap = nil
-	slot1 = slot0._tf:Find(ChapterConst.PlaneName)
 
-	clearImageSprite(slot1:Find("display/seaBase/sea"))
-	pg.PoolMgr.GetInstance():ReturnPrefab("chapter/plane", "", slot1.gameObject)
+	clearImageSprite(slot0._tf:Find(ChapterConst.PlaneName):Find("display/seaBase/sea"))
+	slot0:GetLoader():RemoveInst(slot0._tf)
 end
 
 slot0.initFleets = function(slot0, slot1)
@@ -1109,11 +1114,12 @@ slot0.initCell = function(slot0, slot1, slot2)
 		slot7 = nil
 
 		if slot4:IsWalkable() then
-			slot8 = PoolMgr.GetInstance()
+			slot8 = slot0:GetLoader()
+			slot11 = slot0:GetLoader()
 
-			slot8:GetPrefab("chapter/cell_quad", "", false, function (slot0)
+			slot8:RegisterInst(slot0.quadRoot, slot11:GetPrefab("chapter/cell_quad", "", false, function (slot0)
 				uv0 = slot0.transform
-			end)
+			end))
 
 			slot7.name = slot6
 
@@ -1135,9 +1141,9 @@ slot0.initCell = function(slot0, slot1, slot2)
 
 		slot9 = nil
 
-		PoolMgr.GetInstance():GetPrefab("chapter/cell", "", false, function (slot0)
+		slot0:GetLoader():RegisterInst(slot0.cellRoot, slot0:GetLoader():GetPrefab("chapter/cell", "", false, function (slot0)
 			uv0 = slot0.transform
-		end)
+		end))
 
 		slot9.name = ChapterCell.Line2Name(slot1, slot2)
 
@@ -1155,7 +1161,6 @@ slot0.initCell = function(slot0, slot1, slot2)
 
 		slot11 = ItemCell.New(slot10, slot1, slot2)
 		slot0.itemCells[ChapterCell.Line2Name(slot1, slot2)] = slot11
-		slot11.loader = slot0.loader
 
 		slot11:Init(slot4)
 
@@ -1164,13 +1169,9 @@ slot0.initCell = function(slot0, slot1, slot2)
 end
 
 slot0.clearCell = function(slot0, slot1, slot2)
-	slot6 = slot0.quadRoot:Find(ChapterCell.Line2QuadName(slot1, slot2))
+	slot5 = slot0.cellRoot:Find(ChapterCell.Line2Name(slot1, slot2))
 
-	if not IsNil(slot0.cellRoot:Find(ChapterCell.Line2Name(slot1, slot2))) then
-		PoolMgr.GetInstance():ReturnPrefab("chapter/cell", "", slot5.gameObject)
-	end
-
-	if not IsNil(slot6) then
+	if not IsNil(slot0.quadRoot:Find(ChapterCell.Line2QuadName(slot1, slot2))) then
 		if slot0.quadTws[slot4] then
 			LeanTween.cancel(slot0.quadTws[slot4].uniqueId)
 
@@ -1178,10 +1179,8 @@ slot0.clearCell = function(slot0, slot1, slot2)
 		end
 
 		slot7 = slot6:Find("grid"):GetComponent(typeof(Image))
-		slot7.sprite = GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_grid")
+		slot7.sprite = LoadSprite("chapter/pic/cellgrid", "cell_grid")
 		slot7.material = nil
-
-		PoolMgr.GetInstance():ReturnPrefab("chapter/cell_quad", "", slot6.gameObject)
 	end
 end
 
@@ -1495,7 +1494,7 @@ slot0.InitWalls = function(slot0)
 	end
 end
 
-slot3 = {
+slot2 = {
 	[ChapterConst.ForbiddenUp] = {
 		-1,
 		0
@@ -1651,8 +1650,8 @@ slot0.updateQuadBase = function(slot0)
 
 		if uv1:getChampion(slot1, slot2) and slot6.flag == ChapterConst.CellFlagActive and slot6.trait ~= ChapterConst.TraitLurk and uv1:getChampionVisibility(slot6) and not uv1:existFleet(FleetType.Transport, slot1, slot2) then
 			uv0:startQuadTween(slot3, slot4)
-			setImageSprite(slot4, GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_enemy"))
-			setImageSprite(slot4:Find("grid"), GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_enemy_grid"))
+			setImageSprite(slot4, LoadSprite("chapter/pic/cellgrid", "cell_enemy"))
+			setImageSprite(slot4:Find("grid"), LoadSprite("chapter/pic/cellgrid", "cell_enemy_grid"))
 
 			slot5.material = uv0.material_Add
 
@@ -1661,7 +1660,7 @@ slot0.updateQuadBase = function(slot0)
 
 		if uv1:GetRawChapterAttachemnt(slot1, slot2) and uv1:getQuadCellPic(slot7) then
 			uv0:startQuadTween(slot3, slot4)
-			setImageSprite(slot4, GetSpriteFromAtlas("chapter/pic/cellgrid", slot8))
+			setImageSprite(slot4, LoadSprite("chapter/pic/cellgrid", slot8))
 
 			return
 		end
@@ -1670,24 +1669,24 @@ slot0.updateQuadBase = function(slot0)
 			uv0:startQuadTween(slot3, slot4)
 
 			if slot9 == "cell_enemy" then
-				setImageSprite(slot4:Find("grid"), GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_enemy_grid"))
+				setImageSprite(slot4:Find("grid"), LoadSprite("chapter/pic/cellgrid", "cell_enemy_grid"))
 
 				slot5.material = uv0.material_Add
 			else
-				setImageSprite(slot4:Find("grid"), GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_grid"))
+				setImageSprite(slot4:Find("grid"), LoadSprite("chapter/pic/cellgrid", "cell_grid"))
 
 				slot5.material = nil
 			end
 
-			setImageSprite(slot4, GetSpriteFromAtlas("chapter/pic/cellgrid", slot9))
+			setImageSprite(slot4, LoadSprite("chapter/pic/cellgrid", slot9))
 
 			return
 		end
 
 		uv0:cancelQuadTween(slot3, slot4)
 		setImageAlpha(slot4, ChapterConst.CellEaseOutAlpha)
-		setImageSprite(slot4, GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_normal"))
-		setImageSprite(slot4:Find("grid"), GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_grid"))
+		setImageSprite(slot4, LoadSprite("chapter/pic/cellgrid", "cell_normal"))
+		setImageSprite(slot4:Find("grid"), LoadSprite("chapter/pic/cellgrid", "cell_grid"))
 
 		slot5.material = nil
 	end
@@ -1723,10 +1722,10 @@ slot0.UpdateQuadStateNormal = function(slot0)
 		slot2 = uv0.quadRoot:Find(slot1)
 
 		uv0:cancelQuadTween(slot1, slot2)
-		setImageSprite(slot2, GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_normal"))
+		setImageSprite(slot2, LoadSprite("chapter/pic/cellgrid", "cell_normal"))
 
 		slot3 = slot2:Find("grid"):GetComponent(typeof(Image))
-		slot3.sprite = GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_grid")
+		slot3.sprite = LoadSprite("chapter/pic/cellgrid", "cell_grid")
 		slot3.material = nil
 
 		setImageAlpha(slot2, uv1:getRound() == ChapterConst.RoundPlayer and 1 or ChapterConst.CellEaseOutAlpha)
@@ -1755,10 +1754,10 @@ slot0.UpdateQuadStateBarrierSetting = function(slot0)
 		slot2 = uv0.quadRoot:Find(slot1)
 
 		uv0:cancelQuadTween(slot1, slot2)
-		setImageSprite(slot2, GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_barrier_select"))
+		setImageSprite(slot2, LoadSprite("chapter/pic/cellgrid", "cell_barrier_select"))
 
 		slot3 = slot2:Find("grid"):GetComponent(typeof(Image))
-		slot3.sprite = GetSpriteFromAtlas("chapter/pic/cellgrid", "cell_grid")
+		slot3.sprite = LoadSprite("chapter/pic/cellgrid", "cell_grid")
 		slot3.material = nil
 
 		setImageAlpha(slot2, 1)
@@ -1955,37 +1954,53 @@ slot0.ShowPathInArrows = function(slot0, slot1)
 end
 
 slot0.ShowMissileAimingMarks = function(slot0, slot1)
-	_.each(slot1, function (slot0)
-		slot1 = uv0.loader
+	slot0.groupRequest = slot0.groupRequest or {}
 
-		slot1:GetPrefabBYGroup("ui/miaozhun02", "miaozhun02", function (slot0)
+	_.each(slot1, function (slot0)
+		table.insert(uv0.groupRequest, uv0:GetLoader():GetPrefab("ui/miaozhun02", "miaozhun02", true, function (slot0)
 			setParent(slot0, uv0.restrictMap)
 
 			slot3 = uv0.contextData.chapterVO.theme:GetLinePosition(uv1.row, uv1.column)
 			slot4 = uv0.restrictMap.anchoredPosition
 			tf(slot0).anchoredPosition = Vector2(slot3.x - slot4.x, slot3.y - slot4.y)
-		end, "MissileAimingMarks")
+		end))
 	end)
 end
 
 slot0.HideMissileAimingMarks = function(slot0)
-	slot0.loader:ReturnGroup("MissileAimingMarks")
+	slot1 = ipairs
+	slot2 = slot0.groupRequest or {}
+
+	for slot4, slot5 in slot1(slot2) do
+		slot0:GetLoader():CancelRequest(slot5)
+	end
+
+	slot0.groupRequest = {}
 end
 
 slot0.ShowMissileAimingMark = function(slot0, slot1)
-	slot2 = slot0.loader
+	if slot0.MissileAimingMark then
+		slot0:GetLoader():CancelRequest(slot0.MissileAimingMark)
 
-	slot2:GetPrefab("ui/miaozhun02", "miaozhun02", function (slot0)
+		slot0.MissileAimingMark = nil
+	end
+
+	slot2 = slot0:GetLoader()
+	slot0.MissileAimingMark = slot2:GetPrefab("ui/miaozhun02", "miaozhun02", true, function (slot0)
 		setParent(slot0, uv0.restrictMap)
 
 		slot2 = uv0.contextData.chapterVO.theme:GetLinePosition(uv1.row, uv1.column)
 		slot3 = uv0.restrictMap.anchoredPosition
 		tf(slot0).anchoredPosition = Vector2(slot2.x - slot3.x, slot2.y - slot3.y)
-	end, "MissileAimingMark")
+	end)
 end
 
 slot0.HideMissileAimingMark = function(slot0)
-	slot0.loader:ClearRequest("MissileAimingMark")
+	if slot0.MissileAimingMark then
+		slot0:GetLoader():CancelRequest(slot0.MissileAimingMark)
+
+		slot0.MissileAimingMark = nil
+	end
 end
 
 slot0.OnMissileAiming = function(slot0, slot1)
@@ -1996,19 +2011,28 @@ slot0.OnMissileAiming = function(slot0, slot1)
 end
 
 slot0.ShowAirSupportAimingMark = function(slot0, slot1)
-	slot2 = slot0.loader
+	if slot0.AirSupportAimingMark then
+		slot0:GetLoader():CancelRequest(slot0.AirSupportAimingMark)
 
-	slot2:GetPrefab("ui/miaozhun03", "miaozhun03", function (slot0)
+		slot0.AirSupportAimingMark = nil
+	end
+
+	slot2 = slot0:GetLoader()
+	slot0.AirSupportAimingMark = slot2:GetPrefab("ui/miaozhun03", "miaozhun03", true, function (slot0)
 		setParent(slot0, uv0.restrictMap)
 
 		slot2 = uv0.contextData.chapterVO.theme:GetLinePosition(uv1.row - 0.5, uv1.column)
 		slot3 = uv0.restrictMap.anchoredPosition
 		tf(slot0).anchoredPosition = Vector2(slot2.x - slot3.x, slot2.y - slot3.y)
-	end, "AirSupportAimingMark")
+	end)
 end
 
 slot0.HideAirSupportAimingMark = function(slot0)
-	slot0.loader:ClearRequest("AirSupportAimingMark")
+	if slot0.AirSupportAimingMark then
+		slot0:GetLoader():CancelRequest(slot0.AirSupportAimingMark)
+
+		slot0.AirSupportAimingMark = nil
+	end
 end
 
 slot0.OnAirSupportAiming = function(slot0, slot1)
@@ -2024,8 +2048,7 @@ slot0.ShowAirExpelAimingMark = function(slot0)
 	end
 
 	slot2 = slot1.source
-	slot4 = slot0.cellRoot
-	slot4 = slot4:Find(ChapterCell.Line2Name(slot2.row, slot2.column))
+	slot4 = slot0.cellRoot:Find(ChapterCell.Line2Name(slot2.row, slot2.column))
 
 	slot5 = function(slot0, slot1)
 		setParent(slot0, uv0)
@@ -2039,15 +2062,12 @@ slot0.ShowAirExpelAimingMark = function(slot0)
 		tf(slot0).localEulerAngles = Vector3(-uv1.contextData.chapterVO.theme.angle, 0, 0)
 	end
 
-	slot6 = slot0.loader
+	slot0.AirExpelAimingMark = slot0.AirExpelAimingMark or {}
 
-	slot6:GetPrefabBYGroup("leveluiview/tpl_airsupportmark", "tpl_airsupportmark", function (slot0)
+	table.insert(slot0.AirExpelAimingMark, slot0:GetLoader():GetPrefab("leveluiview/tpl_airsupportmark", "tpl_airsupportmark", true, function (slot0)
 		uv0(slot0, true)
-	end, "AirExpelAimingMark")
-
-	slot6 = slot0.loader
-
-	slot6:GetPrefabBYGroup("leveluiview/tpl_airsupportdirection", "tpl_airsupportdirection", function (slot0)
+	end))
+	table.insert(slot0.AirExpelAimingMark, slot0:GetLoader():GetPrefab("leveluiview/tpl_airsupportdirection", "tpl_airsupportdirection", true, function (slot0)
 		uv0(slot0)
 
 		slot1 = uv1.contextData.chapterVO
@@ -2073,11 +2093,18 @@ slot0.ShowAirExpelAimingMark = function(slot0)
 		for slot6 = 1, 4 do
 			setActive(tf(slot0):Find(slot6), uv2 and slot1:considerAsStayPoint(ChapterConst.SubjectChampion, uv3.row + slot2[slot6][1], uv3.column + slot2[slot6][2]))
 		end
-	end, "AirExpelAimingMark")
+	end))
 end
 
 slot0.HideAirExpelAimingMark = function(slot0)
-	slot0.loader:ReturnGroup("AirExpelAimingMark")
+	slot1 = ipairs
+	slot2 = slot0.AirExpelAimingMark or {}
+
+	for slot4, slot5 in slot1(slot2) do
+		slot0:GetLoader():CancelRequest(slot5)
+	end
+
+	slot0.AirExpelAimingMark = {}
 end
 
 slot0.OnAirExpelSelect = function(slot0, slot1)
@@ -2474,7 +2501,7 @@ slot0.CellToScreen = function(slot0, slot1, slot2)
 	return Vector3(slot8.rect.width * (slot11.x - 0.5), slot8.rect.height * (slot11.y - 0.5))
 end
 
-slot4 = {
+slot3 = {
 	{
 		1,
 		0
@@ -2492,7 +2519,7 @@ slot4 = {
 		1
 	}
 }
-slot5 = {
+slot4 = {
 	{
 		1,
 		1
@@ -2695,12 +2722,13 @@ slot0.ShowAnyQuadMark = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6
 			slot0.markQuads[slot2] = slot0.markQuads[slot2] or {}
 
 			if not slot0.markQuads[slot2][ChapterCell.Line2MarkName(slot13.row, slot13.column, slot2)] then
-				slot17 = PoolMgr.GetInstance()
+				slot17 = slot0:GetLoader()
+				slot20 = slot0:GetLoader()
 
-				slot17:GetPrefab("chapter/cell_quad_mark", "", false, function (slot0)
+				slot17:RegisterInst(slot0.markQuads[slot2], slot20:GetPrefab("chapter/cell_quad_mark", "", false, function (slot0)
 					uv0 = slot0.transform
 					uv1.markQuads[uv2][uv3] = uv0
-				end)
+				end))
 			else
 				slot0:cancelMarkTween(slot15, slot16, 1)
 			end
@@ -2716,7 +2744,7 @@ slot0.ShowAnyQuadMark = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6
 			slot16:SetAsLastSibling()
 
 			slot17 = slot16:GetComponent(typeof(Image))
-			slot17.sprite = GetSpriteFromAtlas("chapter/pic/cellgrid", slot3)
+			slot17.sprite = LoadSprite("chapter/pic/cellgrid", slot3)
 			slot17.material = slot5
 			slot16.sizeDelta = slot4
 
@@ -2741,11 +2769,11 @@ slot0.hideQuadMark = function(slot0, slot1)
 
 				slot6[slot10]:GetComponent(typeof(Image)).material = nil
 				slot6[slot10] = nil
-
-				PoolMgr.GetInstance():ReturnPrefab("chapter/cell_quad_mark", "", slot11.gameObject)
 			end
 
-			table.clear(slot0.markQuads[slot5])
+			slot0:GetLoader():RemoveInst(slot6)
+
+			slot0.markQuads[slot5] = nil
 		end
 	end
 end

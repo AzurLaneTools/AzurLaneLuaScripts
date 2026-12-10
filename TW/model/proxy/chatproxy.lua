@@ -18,7 +18,7 @@ slot0.InjectPublic = function(slot0, slot1, slot2)
 		elseif slot8.type == PublicArg.TypeShipId then
 			slot10 = pg.ship_data_statistics[slot8.int]
 
-			slot0:AddSprite("shiptype" .. slot7, GetSpriteFromAtlas("shiptype", shipType2print(slot10.type)))
+			slot0:AddSprite("shiptype" .. slot7, LoadSprite("shiptype", shipType2print(slot10.type)))
 
 			slot3 = string.gsub(slot3, "shipcolor" .. slot7, ItemRarity.Rarity2HexColor(slot10.rarity - 1))
 			slot9 = slot10.name

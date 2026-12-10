@@ -104,7 +104,7 @@ end
 
 slot0.SetTransport = function(slot0, slot1, slot2)
 	setText(slot1:Find("name"), slot2.name)
-	LoadImageSpriteAsync(slot2.icon, slot1:Find("picture"))
+	LoadImageSpriteAsync(slot2.icon, "", slot1:Find("picture"))
 	setText(slot1:Find("resConsume"), slot0.taskProxy:getTaskById(slot2.cost_task_id):getConfig("target_id_2")[1][2])
 
 	for slot9, slot10 in ipairs(Clone(slot2.award)) do

@@ -324,7 +324,7 @@ slot0.RefreshMessage = function(slot0)
 	end
 
 	slot2 = slot1[#slot1]
-	slot0.uiChannelImage.sprite = GetSpriteFromAtlas("channel", ChatConst.GetChannelSprite(slot2.type) .. "_mel")
+	slot0.uiChannelImage.sprite = LoadSprite("channel", ChatConst.GetChannelSprite(slot2.type) .. "_mel")
 	slot3 = slot0.uiChatText:GetComponent("RichText")
 
 	if slot2.type == ChatConst.ChannelPublic then

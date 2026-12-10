@@ -64,9 +64,14 @@ slot0.didEnter = function(slot0)
 end
 
 slot0.setPainting = function(slot0, slot1, slot2, slot3, slot4)
-	setPaintingPrefabAsync(slot1, slot2, "biandui", slot4, slot3 and {
-		skinID = slot3:getSkinId()
-	})
+	slot0._loader:GetPaintingPrefab({
+		slot1,
+		slot2,
+		"biandui",
+		[6] = slot3 and {
+			skinID = slot3:getSkinId()
+		}
+	}, true, slot4)
 end
 
 return slot0

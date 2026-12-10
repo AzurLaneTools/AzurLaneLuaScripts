@@ -224,7 +224,7 @@ slot0.UpdatePanel = function(slot0)
 
 	slot0:setColorfulImage(slot0.rtBasePoint, slot5)
 	slot0:setColorfulImage(slot0.rtInfoPanel, slot5, false)
-	setImageSprite(slot0.rtInfoPanel:Find("icon"), GetSpriteFromAtlas("world/mapicon/" .. slot2.config.entrance_mapicon, ""))
+	setImageSprite(slot0.rtInfoPanel:Find("icon"), LoadSprite("world/mapicon/" .. slot2.config.entrance_mapicon, ""))
 	slot0:setColorfulImage(slot0.btnBack, slot5)
 	slot0:setColorfulImage(slot0.btnEnter, slot5)
 	slot0:setColorfulImage(slot0.rtMarking, slot5)

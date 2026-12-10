@@ -43,7 +43,11 @@ slot0.didEnter = function(slot0)
 end
 
 slot0.InitPainting = function(slot0, slot1, slot2)
-	setPaintingPrefabAsync(slot0.painting, slot1:getPainting(), "jiesuan")
+	slot0._loader:GetPaintingPrefab({
+		slot0.painting,
+		slot1:getPainting(),
+		"jiesuan"
+	}, true, nil)
 	setActive(slot0.timeTF, slot0.dormVO.food ~= 0)
 	setActive(slot0.expTF, slot0.dormVO.food ~= 0)
 	setActive(slot0.emptyTF, slot0.dormVO.food == 0)

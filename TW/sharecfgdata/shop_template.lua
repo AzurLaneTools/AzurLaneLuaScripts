@@ -10986,6 +10986,42 @@ _G.pg.base.shop_template[43058] = {
 }
 
 
+_G.pg.base.shop_template[43059] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 4,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "8000功勋兑换英雄",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 8000,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 4,
+	akashi_pick = 0,
+	time = "always",
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 3,
+	id = 43059,
+	genre = "arena_shop",
+	discount_time = {},
+	limit_args = {},
+	effect_args = {
+		201361
+	},
+	time_new = {}
+}
+
+
 _G.pg.base.shop_template[43061] = {
 	group_type = 0,
 	package_sort_id = 0,
@@ -76690,8 +76726,9 @@ _G.pg.base.shop_template[70822] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -76705,32 +76742,6 @@ _G.pg.base.shop_template[70822] = {
 	limit_args = {},
 	effect_args = {
 		207071
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -76751,8 +76762,9 @@ _G.pg.base.shop_template[70823] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -76766,32 +76778,6 @@ _G.pg.base.shop_template[70823] = {
 	limit_args = {},
 	effect_args = {
 		202331
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -76812,8 +76798,9 @@ _G.pg.base.shop_template[70824] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -76827,32 +76814,6 @@ _G.pg.base.shop_template[70824] = {
 	limit_args = {},
 	effect_args = {
 		205141
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -76873,8 +76834,9 @@ _G.pg.base.shop_template[70825] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -76888,32 +76850,6 @@ _G.pg.base.shop_template[70825] = {
 	limit_args = {},
 	effect_args = {
 		206021
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -76934,8 +76870,9 @@ _G.pg.base.shop_template[70826] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -76949,32 +76886,6 @@ _G.pg.base.shop_template[70826] = {
 	limit_args = {},
 	effect_args = {
 		201361
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -76995,8 +76906,9 @@ _G.pg.base.shop_template[70827] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -77010,32 +76922,6 @@ _G.pg.base.shop_template[70827] = {
 	limit_args = {},
 	effect_args = {
 		301472
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -77056,8 +76942,9 @@ _G.pg.base.shop_template[70828] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -77071,32 +76958,6 @@ _G.pg.base.shop_template[70828] = {
 	limit_args = {},
 	effect_args = {
 		201352
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -77117,8 +76978,9 @@ _G.pg.base.shop_template[70829] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -77132,32 +76994,6 @@ _G.pg.base.shop_template[70829] = {
 	limit_args = {},
 	effect_args = {
 		102274
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -77178,8 +77014,9 @@ _G.pg.base.shop_template[70830] = {
 	tag = 1,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 10,
+	order = 100,
 	akashi_pick = 0,
+	time = "always",
 	group = 0,
 	num = 1,
 	first_text = "",
@@ -77193,32 +77030,6 @@ _G.pg.base.shop_template[70830] = {
 	limit_args = {},
 	effect_args = {
 		403093
-	},
-	time = {
-		{
-			{
-				2026,
-				9,
-				24
-			},
-			{
-				0,
-				0,
-				0
-			}
-		},
-		{
-			{
-				2026,
-				10,
-				14
-			},
-			{
-				23,
-				59,
-				59
-			}
-		}
 	},
 	time_new = {}
 }
@@ -80631,10 +80442,10 @@ _G.pg.base.shop_template[70920] = {
 	package_tag = "",
 	resource_num = 880,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -80667,10 +80478,10 @@ _G.pg.base.shop_template[70921] = {
 	package_tag = "",
 	resource_num = 1180,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -80703,10 +80514,10 @@ _G.pg.base.shop_template[70922] = {
 	package_tag = "",
 	resource_num = 880,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -80739,10 +80550,10 @@ _G.pg.base.shop_template[70923] = {
 	package_tag = "",
 	resource_num = 880,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -80775,10 +80586,10 @@ _G.pg.base.shop_template[70924] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -80811,10 +80622,10 @@ _G.pg.base.shop_template[70925] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -80847,10 +80658,10 @@ _G.pg.base.shop_template[70926] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86761,10 +86572,10 @@ _G.pg.base.shop_template[71062] = {
 	package_tag = "",
 	resource_num = 980,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86797,10 +86608,10 @@ _G.pg.base.shop_template[71063] = {
 	package_tag = "",
 	resource_num = 880,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86833,10 +86644,10 @@ _G.pg.base.shop_template[71064] = {
 	package_tag = "",
 	resource_num = 980,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86869,10 +86680,10 @@ _G.pg.base.shop_template[71065] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86905,10 +86716,10 @@ _G.pg.base.shop_template[71066] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86941,10 +86752,10 @@ _G.pg.base.shop_template[71067] = {
 	package_tag = "",
 	resource_num = 1180,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -86977,10 +86788,10 @@ _G.pg.base.shop_template[71068] = {
 	package_tag = "",
 	resource_num = 880,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -87013,10 +86824,10 @@ _G.pg.base.shop_template[71069] = {
 	package_tag = "",
 	resource_num = 980,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94230,10 +94041,10 @@ _G.pg.base.shop_template[71226] = {
 	package_tag = "",
 	resource_num = 1180,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94266,10 +94077,10 @@ _G.pg.base.shop_template[71227] = {
 	package_tag = "",
 	resource_num = 1260,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94302,10 +94113,10 @@ _G.pg.base.shop_template[71228] = {
 	package_tag = "",
 	resource_num = 980,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94338,10 +94149,10 @@ _G.pg.base.shop_template[71229] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94374,10 +94185,10 @@ _G.pg.base.shop_template[71230] = {
 	package_tag = "",
 	resource_num = 880,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94410,10 +94221,10 @@ _G.pg.base.shop_template[71231] = {
 	package_tag = "",
 	resource_num = 980,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94446,10 +94257,10 @@ _G.pg.base.shop_template[71232] = {
 	package_tag = "",
 	resource_num = 900,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -94482,10 +94293,10 @@ _G.pg.base.shop_template[71233] = {
 	package_tag = "",
 	resource_num = 780,
 	group_buy_count = 0,
-	tag = 1,
+	tag = 0,
 	limit_args2 = "",
 	collaboration_skin_time = "",
-	order = 100,
+	order = 9999,
 	akashi_pick = 0,
 	time = "always",
 	group = 0,
@@ -123389,6 +123200,48 @@ _G.pg.base.shop_template[100106] = {
 	effect_args = {
 		2056,
 		10060
+	},
+	time_new = {}
+}
+
+
+_G.pg.base.shop_template[100109] = {
+	group_type = 0,
+	package_sort_id = 0,
+	type = 20,
+	second_text = "",
+	type_order = 0,
+	first_icon = "",
+	desc = "档案坐标记录仪10",
+	group_limit = 0,
+	package_tag = "",
+	resource_num = 800,
+	group_buy_count = 0,
+	tag = 0,
+	limit_args2 = "",
+	collaboration_skin_time = "",
+	order = 1,
+	akashi_pick = 0,
+	time = "always",
+	group = 0,
+	num = 1,
+	first_text = "",
+	package_tag_open = 0,
+	time_second = 0,
+	discount = 0,
+	resource_type = 3002,
+	id = 100109,
+	genre = "world_collection_task",
+	discount_time = {},
+	limit_args = {
+		{
+			"time",
+			1
+		}
+	},
+	effect_args = {
+		2059,
+		10090
 	},
 	time_new = {}
 }
