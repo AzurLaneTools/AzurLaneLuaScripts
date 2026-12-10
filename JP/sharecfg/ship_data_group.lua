@@ -909,7 +909,8 @@ pg.ship_data_group.all = {
 	30064,
 	30065,
 	30066,
-	30067
+	30067,
+	30068
 }
 pg.ship_data_group.get_id_list_by_group_type = {
 	[10000] = {
@@ -3192,6 +3193,9 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	[970114] = {
 		30067
 	},
+	[970115] = {
+		30068
+	},
 	[970201] = {
 		30003
 	},
@@ -4544,7 +4548,8 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		30064,
 		30065,
 		30066,
-		30067
+		30067,
+		30068
 	}
 }
 pg.base = pg.base or {}
@@ -42317,6 +42322,41 @@ end)()
 					"METACHARACTER",
 					{
 						autoOpenShipConfigID = 9701141
+					}
+				},
+				0
+			}
+		}
+	}
+	pg.base.ship_data_group[30068] = {
+		nationality = 97,
+		type = 1,
+		trans_type = 0,
+		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970115,
+		index_id = 30068,
+		code = 30068,
+		share_group_id = {},
+		property_hexagon = {
+			"A",
+			"C",
+			"E",
+			"A",
+			"D",
+			"D"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"イベント：メタラボ-情報解析",
+				{
+					"METACHARACTER",
+					{
+						autoOpenShipConfigID = 9701151
 					}
 				},
 				0

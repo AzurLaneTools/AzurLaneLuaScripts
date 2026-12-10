@@ -68,6 +68,7 @@ pg.item_data_frame.all = {
 	342,
 	343,
 	344,
+	345,
 	401,
 	402,
 	403,
@@ -691,7 +692,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 343,
 		time_limit_type = 0,
-		desc = "「かすかな光があるだけでも、私たちは希望に向けて成長できる」",
+		desc = "「かすかな光があるだけでも、私たちは希望に向けて成長できる」\n<color=#A7A7AA>「妖異奇譚」イベント参加</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[344] = {
@@ -700,7 +701,16 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 344,
 		time_limit_type = 0,
-		desc = "「収容はゴールじゃない。いつかきっと私たちは互いを理解し合える」",
+		desc = "「収容はゴールじゃない。いつかきっと私たちは互いを理解し合える」\n<color=#A7A7AA>「今日も異常な日常」イベント参加</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[345] = {
+		name = "征服者の証",
+		gain_by = "私の主人公くんへ",
+		time_second = 0,
+		id = 345,
+		time_limit_type = 0,
+		desc = "今後開催するイベントにて入手可能",
 		scene = {}
 	}
 	pg.base.item_data_frame[401] = {
@@ -1018,6 +1028,8 @@ pg.base.item_data_frame = {}
 		desc = "風とともに舞う桜の花びら。春の生命力と美しさを語りかけている。<color=#A7A7AA>「交流宿舎」大鳳の親愛度Lv報酬</color>",
 		scene = {}
 	}
+end)()
+(function ()
 	pg.base.item_data_frame[1010] = {
 		name = "鳳翎の輝き",
 		gain_by = "",
@@ -1027,8 +1039,6 @@ pg.base.item_data_frame = {}
 		desc = "金色の翼を広げ、羽根が輝ききらめく。優雅にしてどこか神秘的\n<color=#A7A7AA>「交流宿舎」大鳳の親愛度Lv報酬</color>",
 		scene = {}
 	}
-end)()
-(function ()
 	pg.base.item_data_frame[1011] = {
 		name = "深淵の鎖",
 		gain_by = "",

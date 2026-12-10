@@ -658,6 +658,7 @@ pg.player_resource.all = {
 	3023,
 	3024,
 	3025,
+	3026,
 	3106,
 	3137,
 	4001,
@@ -2483,6 +2484,9 @@ pg.player_resource.get_id_list_by_name = {
 	},
 	synchronize_jiluofu = {
 		3014
+	},
+	synchronize_kebu = {
+		3026
 	},
 	synchronize_leigensibao = {
 		3023
@@ -6193,6 +6197,11 @@ end)()
 		name = "synchronize_salatuojia",
 		itemid = 21924
 	}
+	pg.base.player_resource[3026] = {
+		id = 3026,
+		name = "synchronize_kebu",
+		itemid = 21925
+	}
 	pg.base.player_resource[3106] = {
 		id = 3106,
 		name = "twhongran_pt",
@@ -6413,13 +6422,13 @@ end)()
 		name = "skin_rerun_pt_2024_cn",
 		itemid = 59099
 	}
+end)()
+(function ()
 	pg.base.player_resource[100004] = {
 		id = 100004,
 		name = "skin_rerun_pt",
 		itemid = 59099
 	}
-end)()
-(function ()
 	pg.base.player_resource[40275] = {
 		id = 40275,
 		name = "Twouxiang_pt",

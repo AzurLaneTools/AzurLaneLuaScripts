@@ -6006,8 +6006,8 @@ _G.pg.base.gametip.world_boss_help_meta = {
 	tip = {
 		{
 			info = [[
-<color=#92fc63>2026.9.4-2026.12.10</color>
-META戦・サラトガ(META)が開催中です。META戦で解析Ptを集め、META艦船を手に入れましょう。
+<color=#92fc63>2026.12.10-2027.3.11</color>
+META戦・ル・テリブル(META)が開催中です。META戦で解析Ptを集め、META艦船を手に入れましょう。
 （※<color=#ff5c5c>解析Pt並びに解析Pt累計獲得数報酬は開催期間終了後にリセットされます</color>）
 
 ■META戦について
@@ -22091,7 +22091,7 @@ _G.pg.base.gametip.meta_help = {
 ・解析Ptを一定数貯めると、「META艦船」を入手できます。
 ・「META」艦船が入手済みの状態では、艦船の操作画面で「情報解析」で解析Pt関連の情報を確認することができます。
 
-※<color=#92fc63>2026.9.4-2026.12.10</color>サラトガ(META) META戦開放期間は「サラトガ(META)」の解析Ptを入手できます。
+※<color=#92fc63>2026.12.10-2027.3.11</color>ル・テリブル(META) META戦開放期間は「ル・テリブル(META)」の解析Ptを入手できます。
  解析Ptおよび解析Pt累計入手数報酬は開催期間終了後にリセットされます。
 
 ■「META」艦船の艤装強化について
@@ -53348,4 +53348,14 @@ _G.pg.base.gametip.monthsign_timer = {
 
 _G.pg.base.gametip.world_shop_purchase_count = {
 	tip = "交換数"
+}
+
+
+_G.pg.base.gametip["261210_story_title"] = {
+	tip = "匣の中の序幕"
+}
+
+
+_G.pg.base.gametip["261210_story_title_en"] = {
+	tip = "Prelude of the Entombed"
 }

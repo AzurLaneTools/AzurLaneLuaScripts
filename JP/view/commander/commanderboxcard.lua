@@ -161,8 +161,15 @@ slot0.Clear = function(slot0)
 end
 
 slot0.Destroy = function(slot0)
-	slot0:Clear()
 	slot0:returnChar()
+
+	if slot0._loader then
+		pg.AutoLoaderMgr.GetInstance():ReleaseAutoLoader(tostring(slot0._loader))
+
+		slot0._loader = nil
+	end
+
+	slot0:Clear()
 
 	slot0.exited = true
 	slot0.boxVO = nil

@@ -537,7 +537,14 @@ pg.activity_sp_story.all = {
 	582,
 	583,
 	584,
-	585
+	585,
+	591,
+	592,
+	593,
+	594,
+	595,
+	596,
+	597
 }
 pg.base = pg.base or {}
 pg.base.activity_sp_story = {}
@@ -11577,6 +11584,223 @@ end)()
 				4,
 				584
 			}
+		}
+	}
+	pg.base.activity_sp_story[591] = {
+		story_type = 1,
+		pre_event = "",
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_gaotaqiangwei_1",
+		name = "EP-1 ペドレリーアの声",
+		story = "XIAZHONGXUMU1",
+		change_bgm = "Theme-brokenworld-sad",
+		id = 591,
+		lock = {
+			{
+				6,
+				28001
+			},
+			{
+				6,
+				28002
+			}
+		},
+		unlock_conditions = {
+			"限定任務DAY1をクリア",
+			"限定任務DAY1をクリア"
+		}
+	}
+	pg.base.activity_sp_story[592] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_yuhui_2",
+		name = "EP-2 モノクローム・ゲームⅠ",
+		story = "XIAZHONGXUMU2",
+		change_bgm = "story-ironblood-strong",
+		id = 592,
+		pre_event = {
+			591
+		},
+		lock = {
+			{
+				4,
+				591
+			},
+			{
+				6,
+				28003
+			},
+			{
+				6,
+				28004
+			}
+		},
+		unlock_conditions = {
+			"EP-1をクリア",
+			"限定任務DAY2をクリア",
+			"限定任務DAY2をクリア"
+		}
+	}
+	pg.base.activity_sp_story[593] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_zhuiluo_2",
+		name = "EP-3 モノクローム・ゲームⅡ",
+		story = "XIAZHONGXUMU3",
+		change_bgm = "Story-weimu-link",
+		id = 593,
+		pre_event = {
+			592
+		},
+		lock = {
+			{
+				4,
+				592
+			},
+			{
+				6,
+				28005
+			},
+			{
+				6,
+				28006
+			}
+		},
+		unlock_conditions = {
+			"EP-2をクリア",
+			"限定任務DAY3をクリア",
+			"限定任務DAY3をクリア"
+		}
+	}
+	pg.base.activity_sp_story[594] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_hrr_3",
+		name = "EP-4 モノクローム・ゲームⅢ",
+		story = "XIAZHONGXUMU4",
+		change_bgm = "Story-hrr",
+		id = 594,
+		pre_event = {
+			593
+		},
+		lock = {
+			{
+				4,
+				593
+			},
+			{
+				6,
+				28007
+			},
+			{
+				6,
+				28008
+			}
+		},
+		unlock_conditions = {
+			"EP-3をクリア",
+			"限定任務DAY4をクリア",
+			"限定任務DAY4をクリア"
+		}
+	}
+	pg.base.activity_sp_story[595] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_guild_blue",
+		name = "EP-5 小さな棘",
+		story = "XIAZHONGXUMU5",
+		change_bgm = "Story-royalnavy-serious",
+		id = 595,
+		pre_event = {
+			594
+		},
+		lock = {
+			{
+				4,
+				594
+			},
+			{
+				6,
+				28009
+			},
+			{
+				6,
+				28010
+			}
+		},
+		unlock_conditions = {
+			"EP-4をクリア",
+			"限定任務DAY5をクリア",
+			"限定任務DAY5をクリア"
+		}
+	}
+	pg.base.activity_sp_story[596] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_deepecho_9",
+		name = "EP-6 永陽の異変",
+		story = "XIAZHONGXUMU6",
+		change_bgm = "Beverly_short_inst",
+		id = 596,
+		pre_event = {
+			595
+		},
+		lock = {
+			{
+				4,
+				595
+			},
+			{
+				6,
+				28011
+			},
+			{
+				6,
+				28012
+			}
+		},
+		unlock_conditions = {
+			"EP-5をクリア",
+			"限定任務DAY6をクリア",
+			"限定任務DAY6をクリア"
+		}
+	}
+	pg.base.activity_sp_story[597] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_deepecho_15",
+		name = "EP-7 突破口",
+		story = "XIAZHONGXUMU7",
+		change_bgm = "Theme-richard",
+		id = 597,
+		pre_event = {
+			596
+		},
+		lock = {
+			{
+				4,
+				596
+			},
+			{
+				6,
+				28013
+			},
+			{
+				6,
+				28014
+			}
+		},
+		unlock_conditions = {
+			"EP-6をクリア",
+			"限定任務DAY7をクリア",
+			"限定任務DAY7をクリア"
 		}
 	}
 end)()

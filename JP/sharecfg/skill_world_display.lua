@@ -104,7 +104,9 @@ pg.skill_world_display.all = {
 	802361,
 	802362,
 	802431,
-	802432
+	802432,
+	802471,
+	802472
 }
 pg.base = pg.base or {}
 pg.base.skill_world_display = {}
@@ -4518,6 +4520,20 @@ end)()
 		desc_get = "",
 		id = 802432,
 		desc = "【セイレーン作戦】\n主砲攻撃を10回行う度に、特殊弾幕Ⅱを展開する。人型セイレーン艦隊や敵中枢艦隊と交戦する場合、自身が受けるダメージを6%軽減する",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802471] = {
+		desc_get = "",
+		id = 802471,
+		desc = "【セイレーン作戦】\n自身が主砲攻撃を12回行う度に、特殊弾幕Ⅰを展開する。さらに人型セイレーン艦隊や敵中枢艦隊と交戦する場合、自身が与えるダメージが3%アップ",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802472] = {
+		desc_get = "",
+		id = 802472,
+		desc = "【セイレーン作戦】\n自身が主砲攻撃を8回行う度に、特殊弾幕Ⅱを展開する。さらに人型セイレーン艦隊や敵中枢艦隊と交戦する場合、自身が与えるダメージが8%アップ",
 		desc_get_add = {},
 		desc_add = {}
 	}

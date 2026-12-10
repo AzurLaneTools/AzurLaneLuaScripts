@@ -3735,6 +3735,8 @@ pg.skill_data_display.all = {
 	802432,
 	802435,
 	802437,
+	802443,
+	802444,
 	902201,
 	1010140,
 	1010143,
@@ -4013,6 +4015,10 @@ pg.skill_data_display.all = {
 	201905,
 	201952,
 	201954,
+	201971,
+	201972,
+	201973,
+	201974,
 	1011540,
 	1011541,
 	1090010,
@@ -19323,6 +19329,14 @@ end)()
 		id = 802437,
 		name = "焔追の灰-ケルサンⅡ"
 	}
+	pg.base.skill_data_display[802443] = {
+		id = 802443,
+		name = "高速詠唱"
+	}
+	pg.base.skill_data_display[802444] = {
+		id = 802444,
+		name = "高速詠唱"
+	}
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
 		name = "ファンタスティック・アーク"
@@ -19591,6 +19605,8 @@ end)()
 		id = 200194,
 		name = "コア強化-緊急回復Lv3"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200201] = {
 		id = 200201,
 		name = "真珠の涙"
@@ -19599,8 +19615,6 @@ end)()
 		id = 200202,
 		name = "こ、これは……"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200244] = {
 		id = 200244,
 		name = "リセットシステム・起動"
@@ -19993,6 +20007,8 @@ end)()
 		id = 295009,
 		name = "知恵の加護"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200897] = {
 		id = 200897,
 		name = "アイアンクローチャージ"
@@ -20001,8 +20017,6 @@ end)()
 		id = 200933,
 		name = "「輝ける犠牲」のマルティリウム"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200958] = {
 		id = 200958,
 		name = "理事会制式MKXIII型オービタルキャノン"
@@ -20395,6 +20409,8 @@ end)()
 		id = 201798,
 		name = "ランプ下暗し"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201821] = {
 		id = 201821,
 		name = "雨中の花海"
@@ -20403,8 +20419,6 @@ end)()
 		id = 201826,
 		name = "侵食性錯体"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201877] = {
 		id = 201877,
 		name = "▅全▊▇▇▅▆飲み込む▇▆▅"
@@ -20440,6 +20454,22 @@ end)()
 	pg.base.skill_data_display[201954] = {
 		id = 201954,
 		name = "「グリンしてファイア！」"
+	}
+	pg.base.skill_data_display[201971] = {
+		id = 201971,
+		name = "火の秘蹟"
+	}
+	pg.base.skill_data_display[201972] = {
+		id = 201972,
+		name = "氷の秘蹟"
+	}
+	pg.base.skill_data_display[201973] = {
+		id = 201973,
+		name = "雷の秘蹟"
+	}
+	pg.base.skill_data_display[201974] = {
+		id = 201974,
+		name = "終幕の審判"
 	}
 	pg.base.skill_data_display[1011540] = {
 		id = 1011540,
@@ -20781,6 +20811,8 @@ end)()
 		id = 1011496,
 		name = "正面火力投射 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1011003] = {
 		id = 1011003,
 		name = "勇敢なる砲撃 +"
@@ -20805,8 +20837,6 @@ end)()
 		id = 10150640,
 		name = "スピリチュアル溶薬 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[10150642] = {
 		id = 10150642,
 		name = "スピリチュアル溶薬 +"
@@ -21183,6 +21213,8 @@ end)()
 		id = 1014171,
 		name = "キーロフ、レポーティング！ +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1012471] = {
 		id = 1012471,
 		name = "ダブルガトー +"
@@ -21207,8 +21239,6 @@ end)()
 		id = 1014202,
 		name = "メモリアル・アイアンブラッド +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1014203] = {
 		id = 1014203,
 		name = "メモリアル・アイアンブラッド +"
@@ -21585,6 +21615,8 @@ end)()
 		id = 1090422,
 		name = "火力全開·グロズヌイ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090432] = {
 		id = 1090432,
 		name = "我が身を盾に・妙高"
@@ -21609,8 +21641,6 @@ end)()
 		id = 1090453,
 		name = "目標指示・魚雷-マッチレス"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090462] = {
 		id = 1090462,
 		name = "砲術指揮・グレンヴィル"

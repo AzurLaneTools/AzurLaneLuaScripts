@@ -404,6 +404,11 @@ pg.task_meta_data_template.all = {
 	100623,
 	100624,
 	100625,
+	100631,
+	100632,
+	100633,
+	100634,
+	100635,
 	200001,
 	200002,
 	200003,
@@ -615,7 +620,11 @@ pg.task_meta_data_template.all = {
 	200531,
 	200532,
 	200533,
-	200534
+	200534,
+	200541,
+	200542,
+	200543,
+	200544
 }
 pg.base = pg.base or {}
 pg.base.task_meta_data_template = {}
@@ -3829,6 +3838,46 @@ end)()
 	}
 end)()
 (function ()
+	pg.base.task_meta_data_template[100631] = {
+		target_id = "",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100631,
+		target_num = 1,
+		desc = "ル・テリブル(META)を編成した艦隊で1回戦闘に勝利する"
+	}
+	pg.base.task_meta_data_template[100632] = {
+		target_id = "30",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100632,
+		target_num = 1,
+		desc = "ル・テリブル(META)を編成した艦隊でLV30+の敵艦隊を撃破する"
+	}
+	pg.base.task_meta_data_template[100633] = {
+		target_id = "55",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100633,
+		target_num = 1,
+		desc = "ル・テリブル(META)を編成した艦隊でLV55+の敵艦隊を撃破する"
+	}
+	pg.base.task_meta_data_template[100634] = {
+		target_id = "80",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100634,
+		target_num = 1,
+		desc = "ル・テリブル(META)を編成した艦隊でLV80+の敵艦隊を撃破する"
+	}
+	pg.base.task_meta_data_template[100635] = {
+		target_id = "100",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100635,
+		target_num = 1,
+		desc = "ル・テリブル(META)を編成した艦隊でLV100+の敵艦隊を撃破する"
+	}
 	pg.base.task_meta_data_template[200001] = {
 		target_id = "0",
 		sub_type = 302,
@@ -4589,6 +4638,8 @@ end)()
 		target_num = 1,
 		desc = "セイレーン作戦で比叡(META)を含めた艦隊でLv90+の敵を撃破"
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200244] = {
 		target_id = "100",
 		sub_type = 302,
@@ -4629,8 +4680,6 @@ end)()
 		target_num = 1,
 		desc = "セイレーン作戦で鳳翔(META)を含めた艦隊でLv100+の敵を撃破"
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200261] = {
 		target_id = "0",
 		sub_type = 302,
@@ -5391,6 +5440,8 @@ end)()
 		target_num = 1,
 		desc = "セイレーン作戦でニュルンベルク(META)を含めた艦隊でLv90+の敵を撃破"
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200494] = {
 		target_id = "100",
 		sub_type = 302,
@@ -5431,8 +5482,6 @@ end)()
 		target_num = 1,
 		desc = "セイレーン作戦でヴィクトリアス(META)を含めた艦隊でLv100+の敵を撃破"
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200501] = {
 		target_id = "0",
 		sub_type = 302,
@@ -5528,5 +5577,37 @@ end)()
 		id = 200534,
 		target_num = 1,
 		desc = "セイレーン作戦でケルサン(META)を含む艦隊でLV100+の敵を撃破する"
+	}
+	pg.base.task_meta_data_template[200541] = {
+		target_id = "",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200541,
+		target_num = 1,
+		desc = "セイレーン作戦でル・テリブル(META)を含む艦隊で1回戦闘に勝利する"
+	}
+	pg.base.task_meta_data_template[200542] = {
+		target_id = "70",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200542,
+		target_num = 1,
+		desc = "セイレーン作戦でル・テリブル(META)を含む艦隊でLV70+の敵を撃破する"
+	}
+	pg.base.task_meta_data_template[200543] = {
+		target_id = "90",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200543,
+		target_num = 1,
+		desc = "セイレーン作戦でル・テリブル(META)を含む艦隊でLV90+の敵を撃破する"
+	}
+	pg.base.task_meta_data_template[200544] = {
+		target_id = "100",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200544,
+		target_num = 1,
+		desc = "セイレーン作戦でル・テリブル(META)を含む艦隊でLV100+の敵を撃破する"
 	}
 end)()

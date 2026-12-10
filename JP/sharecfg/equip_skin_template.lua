@@ -1736,7 +1736,9 @@ pg.equip_skin_template.all = {
 	3088,
 	3089,
 	3090,
-	3091
+	3091,
+	3101,
+	3103
 }
 pg.base = pg.base or {}
 pg.base.equip_skin_template = {}
@@ -75795,6 +75797,128 @@ end)()
 			{
 				-56,
 				-246
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3101] = {
+		orbit_slg = "",
+		name = "黒陽の法球",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99221",
+		orbit_rotate = false,
+		orbit_combat = "shebei_heirifaqiu",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3101,
+		hit_sfx = "",
+		desc = "「審判」の力が込められているかもしれない。あるいは…ただの装飾品？",
+		derivate_boom = "",
+		orbit_ui = "shebei_heirifaqiuui",
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				0.7,
+				-1.63,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				74.7,
+				38
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3103] = {
+		orbit_slg = "",
+		name = "ロマン輝く星の道",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99223",
+		orbit_rotate = false,
+		orbit_combat = "shebei_menghuanweimu",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		bullet_name = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3103,
+		hit_sfx = "",
+		desc = "ロマン輝く星の道を一緒に進もうね！主人公くん！",
+		derivate_boom = "",
+		orbit_ui = "shebei_menghuanweimuui",
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 1,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				-0.11,
+				-1.83,
+				-0.91
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				-19.91,
+				52.3
 			}
 		},
 		orbit_hidden_action = {

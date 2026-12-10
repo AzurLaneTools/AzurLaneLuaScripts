@@ -26,7 +26,8 @@ pg.world_joint_boss_template.all = {
 	21,
 	22,
 	23,
-	24
+	24,
+	25
 }
 pg.base = pg.base or {}
 pg.base.world_joint_boss_template = {}
@@ -643,7 +644,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[19] = {
 		name = "江風(META)",
 		boss_level_id = 271,
-		state = "stop",
+		state = "always",
 		item_id = 100000,
 		painting = "jiangfeng",
 		meta_id = 970108,
@@ -780,6 +781,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[23] = {
 		name = "ブリストル(META)",
 		boss_level_id = 331,
+		state = "stop",
 		item_id = 100000,
 		painting = "bulisituoer",
 		meta_id = 970112,
@@ -801,32 +803,6 @@ pg.base.world_joint_boss_template = {}
 				"戦闘開始からしばらく経過すると、ランプの周りに謎の生物が出現する——戦場にいる敵と味方にちょっとした影響を与える？\n謎の生物が場にいる限り、<color=#92fc63>場にいる全員の命中が少し低下する</color>。"
 			}
 		},
-		state = {
-			{
-				{
-					2026,
-					6,
-					5
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					4
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		p_offset = {
 			-392,
 			457,
@@ -843,6 +819,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[24] = {
 		name = "サラトガ(META)",
 		boss_level_id = 346,
+		state = "stop",
 		item_id = 100000,
 		painting = "salatuojia",
 		meta_id = 970710,
@@ -863,32 +840,6 @@ pg.base.world_joint_boss_template = {}
 				"サラトガ(META)の装甲タイプは25秒毎に<color=#92fc63>中装甲/重装甲に切り替わる</color>（右上に装甲タイプ変更のカウントダウンが出現する・戦闘開始時は中装甲）。装甲タイプが切り替わる度に、艦載機による航空攻撃を繰り出す。"
 			}
 		},
-		state = {
-			{
-				{
-					2026,
-					9,
-					4
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					10
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		},
 		p_offset = {
 			-392,
 			483,
@@ -898,6 +849,69 @@ pg.base.world_joint_boss_template = {}
 		p_offset_other = {
 			261,
 			523,
+			0.7,
+			0.7
+		}
+	}
+	pg.base.world_joint_boss_template[25] = {
+		name = "ル・テリブル(META)",
+		boss_level_id = 361,
+		item_id = 100000,
+		painting = "kebu",
+		meta_id = 970115,
+		id = 25,
+		description = {
+			{
+				"書物庫の管理者",
+				1,
+				"「ル・テリブル(META)」は戦闘中魔導書を使って詠唱を行い、攻撃を繰り出す。詠唱は1回につき5秒かかり、詠唱中に一定のダメージを受けると中断される。詠唱が成功すると、<color=#92fc63>現在の残り耐久の割合に応じて対応の魔法攻撃を繰り出し</color>、さらに戦闘終了時まで自身が与えるダメージが5％アップ。\n<color=#92fc63>繰り出す魔法攻撃は自身の残り耐久が70％超、70%～40％、40％未満で変化し</color>、それぞれ<color=#ff0000>炎</color>、<color=#00ffff>氷</color>、<color=#ff00ff>雷</color>になる。\n詠唱の成功・中断に関係なく、詠唱が開始してから10秒後、「ル・テリブル(META)」は再度詠唱を行う"
+			},
+			{
+				"高速詠唱",
+				1,
+				"「ル・テリブル(META)」が1度の戦闘で耐久が25％削られる度、または詠唱に失敗する度に、自身にシールを1枚追加する。自身の詠唱開始時にシールが存在する場合、<color=#92fc63>そのシールを取り除き、詠唱を即座に成功させる</color>。"
+			},
+			{
+				"終幕の審判",
+				2,
+				"戦闘が残り10秒での「ル・テリブル(META)」の詠唱は、通常の魔法攻撃の代わりにスキル「終幕の審判」を発動する。「終幕の審判」が発動すると、<color=#92fc63>味方前衛艦隊の耐久はそれぞれ上限の10％を失い、さらに戦闘終了時まで移動・攻撃できなくなる</color>。"
+			}
+		},
+		state = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					3,
+					11
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		p_offset = {
+			-384,
+			463,
+			0.75,
+			0.75
+		},
+		p_offset_other = {
+			288,
+			492,
 			0.7,
 			0.7
 		}

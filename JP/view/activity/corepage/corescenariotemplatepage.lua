@@ -184,85 +184,7 @@ slot3 = 2
 slot4 = 3
 
 slot0.UpdateStoryNodeStatus = function(slot0)
-	slot1 = 0
-	slot2 = 0
-	slot3 = pg.NewStoryMgr.GetInstance()
-	slot4 = getProxy(TaskProxy)
-	slot5 = {}
-
-	table.Foreach(slot0.spStoryIDs, function (slot0, slot1)
-		uv0[slot1] = {}
-	end)
-
-	for slot10 = 1, #slot0.spStoryNodes do
-		slot11 = slot6[slot10]
-		slot12 = slot11:GetConfigID()
-		slot13 = slot11:GetPreEvent()
-		slot14 = true
-		slot15 = uv0
-		slot17 = false
-
-		if slot11:GetStoryName() and slot16 ~= "" then
-			slot1 = slot1 + (slot3:IsPlayed(slot16) and 1 or 0)
-			slot2 = slot2 + 1
-		end
-
-		if not slot17 then
-			_.each(slot11:GetUnlockConditions(), function (slot0)
-				slot1 = true
-
-				if slot0[1] == ActivitySpStoryNode.CONDITION.TIME then
-					slot1 = pg.TimeMgr.GetInstance():parseTimeFromConfig(slot0[2]) <= pg.TimeMgr.GetInstance():GetServerTime()
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.PASSCHAPTER then
-					slot1 = _.all(slot0[2], function (slot0)
-						return getProxy(ChapterProxy):getChapterById(slot0, true):isClear()
-					end)
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.PT then
-					slot3 = slot0[2][2]
-					slot4 = slot0[2][3]
-					slot5 = 0
-
-					if slot0[2][1] == DROP_TYPE_RESOURCE then
-						slot5 = getProxy(PlayerProxy):getRawData():getResource(slot0[2][2])
-					elseif slot2 == DROP_TYPE_ITEM then
-						slot5 = getProxy(BagProxy):getItemCountById(slot3)
-					end
-
-					slot1 = slot4 <= slot5
-					uv0[uv1].reuqire = slot4
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.PRE_PASSED then
-					slot1 = uv0[uv2:GetPreEvent()].status == uv3
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.TASK_FINISHED then
-					slot2 = uv4:getFinishTaskById(slot0[2]) ~= nil
-					slot1 = slot2
-					uv0[uv1].hasTaskCondition = true
-					uv0[uv1].taskConditionFinished = slot2
-
-					if not slot2 and slot0[3] and slot0[3] ~= "" then
-						uv0[uv1].taskConditionTextKey = slot0[3]
-					end
-				end
-
-				table.insert(uv5, slot1)
-
-				uv6 = uv6 and slot1
-			end)
-
-			slot5[slot12].conditionFinishedList = {}
-		end
-
-		if slot17 then
-			slot15 = uv1
-		elseif slot14 then
-			slot15 = uv2
-		end
-
-		slot5[slot12].status = slot15
-	end
-
-	slot0.storyNodeStatus = slot5
-	slot0.storyReadMax = slot2
-	slot0.storyReadCount = slot1
+	slot0.storyNodeStatus, slot0.storyReadCount, slot0.storyReadMax = ActivitySpStoryNode.CalcNodesStatus(slot0.spStoryNodes)
 end
 
 slot0.checkRequireBlock = function(slot0, slot1)
@@ -993,6 +915,16 @@ slot0.Hide = function(slot0)
 	slot0:UnOverlayPanel(slot0.topPage, slot0._tf)
 	slot0:UnOverlayPanel(slot0._tf, slot0._parentTf)
 	uv0.super.Hide(slot0)
+
+	slot2 = slot0.coreStoryPage
+
+	if slot0.viewComponent and not slot1.exited and slot2 then
+		slot2:emit(ActivityMainScene.FLUSH_TABS)
+
+		if slot2.refreshStoryPoint then
+			slot2:refreshStoryPoint()
+		end
+	end
 end
 
 slot0.OnDestroy = function(slot0)

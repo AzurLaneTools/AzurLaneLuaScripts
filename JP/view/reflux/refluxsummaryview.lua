@@ -189,7 +189,7 @@ slot0.FlushProgress = function(slot0)
 		return slot0 + (slot1.isFinished and 1 or 0)
 	end) .. "/" .. #slot0.leftDisplays)
 	setText(slot0.uiRightProgressText, underscore.reduce(slot0.rightDisplays, 0, function (slot0, slot1)
-		return slot0 + (slot1.isFinished and 1 or 0)
+		return slot0 + (slot1.isFinishedPlus and 1 or 0)
 	end) .. "/" .. #slot0.rightDisplays)
 end
 
@@ -199,7 +199,11 @@ slot0.SortDisplay = function(slot0, slot1)
 			return slot0.type == uv0.TYPE.LIMIT_TIME and 0 or 1
 		end,
 		function (slot0)
-			return slot0.isFinished and 1 or 0
+			if slot0.type == uv0.TYPE.PERMANENT then
+				return slot0.isFinishedPlus and 1 or 0
+			else
+				return slot0.isFinished and 1 or 0
+			end
 		end,
 		function (slot0)
 			return slot0.id
@@ -264,12 +268,14 @@ end
 
 slot0.GetInfos = function(slot0, slot1, slot2)
 	slot3 = nil
-	slot4 = ""
+	slot4 = false
 	slot5 = ""
+	slot6 = ""
 
-	slot11 = function()
+	slot12 = function()
 		uv0 = pg.activity_task_permanent[uv1]
 		uv2 = Clone(uv0.drop_display)
+		uv3 = getProxy(ActivityPermanentProxy):isActivityFinish(uv1)
 	end
 
 	switch(slot1, {
@@ -314,19 +320,19 @@ slot0.GetInfos = function(slot0, slot1, slot2)
 				end), uv2)
 			end
 		end,
-		[uv0.TYPE.PERMANENT] = slot11
+		[uv0.TYPE.PERMANENT] = slot12
 	})
 
-	slot7 = {}
+	slot8 = {}
 
-	for slot11, slot12 in ipairs({}) do
+	for slot12, slot13 in ipairs({}) do
 		if uv0.IsEquipmentSkinBox(Drop.New({
-			type = slot12[1],
-			id = slot12[2]
+			type = slot13[1],
+			id = slot13[2]
 		})) then
-			slot7 = table.mergeArray(uv0.GetEquipmentSkinDrops(slot13), slot7)
+			slot8 = table.mergeArray(uv0.GetEquipmentSkinDrops(slot14), slot8)
 		else
-			table.insert(slot7, slot13)
+			table.insert(slot8, slot14)
 		end
 	end
 
@@ -334,10 +340,11 @@ slot0.GetInfos = function(slot0, slot1, slot2)
 		id = slot2,
 		type = slot1,
 		config = slot3,
-		drops = slot7,
-		isFinished = underscore.all(slot7, function (slot0)
+		drops = slot8,
+		isFinished = underscore.all(slot8, function (slot0)
 			return uv0.ExistDrop(slot0)
-		end)
+		end),
+		isFinishedPlus = slot4
 	}
 end
 

@@ -361,6 +361,7 @@ pg.fleet_tech_ship_class.all = {
 	970112,
 	970113,
 	970114,
+	970115,
 	970201,
 	970202,
 	970203,
@@ -4721,6 +4722,17 @@ end)()
 			970114
 		}
 	}
+	pg.base.fleet_tech_ship_class[970115] = {
+		shiptype = 1,
+		name = "ル・テリブル(META)",
+		t_level = 3,
+		id = 970115,
+		t_level_1 = 28,
+		nation = 97,
+		ships = {
+			970115
+		}
+	}
 	pg.base.fleet_tech_ship_class[970201] = {
 		shiptype = 2,
 		name = "ヘレナ(META)",
@@ -5172,6 +5184,8 @@ end)()
 			970701
 		}
 	}
+end)()
+(function ()
 	pg.base.fleet_tech_ship_class[970702] = {
 		shiptype = 7,
 		name = "アーク·ロイヤル(META)",
@@ -5183,8 +5197,6 @@ end)()
 			970702
 		}
 	}
-end)()
-(function ()
 	pg.base.fleet_tech_ship_class[970703] = {
 		shiptype = 7,
 		name = "蒼龍(META)",

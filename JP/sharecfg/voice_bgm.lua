@@ -2721,11 +2721,6 @@ end)()
 		special_bgm = "",
 		bgm = "story-musicanniversary-gorgeous"
 	}
-	pg.base.voice_bgm.WinterFestival2025PassPage = {
-		default_bgm = "story-musicanniversary-gorgeous",
-		special_bgm = "",
-		bgm = "story-musicanniversary-gorgeous"
-	}
 	pg.base.voice_bgm.HelenaMainPage = {
 		default_bgm = "story-weimu-link",
 		special_bgm = "",
@@ -3211,13 +3206,13 @@ end)()
 		special_bgm = "",
 		bgm = "story-hospitalnight-outshow"
 	}
-end)()
-(function ()
 	pg.base.voice_bgm.EscapeManorPtPage = {
 		default_bgm = "story-hospitalnight-outshow",
 		special_bgm = "",
 		bgm = "story-hospitalnight-outshow"
 	}
+end)()
+(function ()
 	pg.base.voice_bgm.EscapeManorCollectPage = {
 		default_bgm = "story-hospitalnight-outshow",
 		special_bgm = "",
@@ -3697,5 +3692,37 @@ end)()
 		default_bgm = "theme-25ds-az",
 		special_bgm = "",
 		bgm = "theme-25ds-az"
+	}
+	pg.base.voice_bgm.BlackSunBReturnPage = {
+		default_bgm = "level02",
+		special_bgm = "",
+		bgm = "level02"
+	}
+	pg.base.voice_bgm.BlackFriday2026DiscountCNPage = {
+		default_bgm = "theme-warmwinter-daily",
+		special_bgm = "",
+		bgm = "theme-warmwinter-daily"
+	}
+	pg.base.voice_bgm.BlackSunOmenPage = {
+		default_bgm = "theme-maxiImmelmann-ironbloodmeta",
+		special_bgm = "",
+		bgm = "theme-maxiImmelmann-ironbloodmeta"
+	}
+	pg.base.voice_bgm.BlackSunFramePage = {
+		default_bgm = "theme-vichy-church",
+		special_bgm = "",
+		bgm = "theme-vichy-church"
+	}
+end)()
+(function ()
+	pg.base.voice_bgm.NasimovCatchupPage = {
+		default_bgm = "theme-designshipVI",
+		special_bgm = "",
+		bgm = "theme-designshipVI"
+	}
+	pg.base.voice_bgm.WinterFestival2025PassPage = {
+		default_bgm = "story-niceship-soft",
+		special_bgm = "",
+		bgm = "story-niceship-soft"
 	}
 end)()

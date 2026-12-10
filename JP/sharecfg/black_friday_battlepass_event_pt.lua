@@ -7,7 +7,8 @@ pg.black_friday_battlepass_event_pt.all = {
 	7302,
 	7303,
 	7304,
-	7306
+	7306,
+	7307
 }
 pg.base = pg.base or {}
 pg.base.black_friday_battlepass_event_pt = {}
@@ -328,6 +329,70 @@ pg.base.black_friday_battlepass_event_pt = {}
 			192,
 			9,
 			11
+		},
+		key_point_display = {
+			10
+		}
+	}
+	pg.base.black_friday_battlepass_event_pt[7307] = {
+		map_name = "1210",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
+		spine_name = "chess_hude",
+		id = 7307,
+		pt = 65112,
+		target = {
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900,
+			1000,
+			1100,
+			1200,
+			1300,
+			1400,
+			1500
+		},
+		award = {
+			103,
+			30,
+			131,
+			41,
+			36,
+			132,
+			42,
+			26,
+			135,
+			43,
+			29,
+			136,
+			44,
+			32,
+			121
+		},
+		award_pay = {
+			102,
+			27,
+			28,
+			48,
+			105,
+			27,
+			28,
+			112,
+			28,
+			191,
+			27,
+			31,
+			192,
+			33,
+			35
 		},
 		key_point_display = {
 			10

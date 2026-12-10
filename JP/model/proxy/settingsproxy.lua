@@ -26,6 +26,7 @@ slot0.onRegister = function(slot0)
 	slot0._isShowCollectionHelp = PlayerPrefs.GetInt("collection_Help", 0) > 0
 	slot0.showMainSceneWordTip = PlayerPrefs.GetInt("main_scene_word_toggle", 1) > 0
 	slot0.lastRequestVersionTime = nil
+	slot0.newVersionKickFlag = nil
 	slot0.worldBossFlag = {}
 	slot0.worldFlag = {}
 end
