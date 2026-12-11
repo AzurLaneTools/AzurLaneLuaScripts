@@ -999,7 +999,7 @@ During battle, orbital support weapons will appear:
 			{
 				"Denouement of Judgment",
 				2,
-				"When there are 10s remaining in battle, Le Terrible META will invoke Denouement of Judgment instead of her normal magical spells. If Denouement of Judgment successfully activates, <color=#92fc63>all Vanguard ships lose 10.0% of their Max HP and are unable to move or attack for the rest of the battle.</color>."
+				"When there are 10s remaining in battle, Le Terrible META will invoke Denouement of Judgment instead of her normal magical spells. If Denouement of Judgment successfully activates, <color=#92fc63>all Vanguard ships lose 10.0% of their Max HP and are unable to move or attack for the rest of the battle.</color>"
 			}
 		},
 		state = {

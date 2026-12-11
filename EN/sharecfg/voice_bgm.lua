@@ -82,14 +82,14 @@ pg.base.voice_bgm = {}
 		bgm = "main"
 	}
 	pg.base.voice_bgm.LoginScene = {
-		default_bgm = "theme-25ds-az",
+		default_bgm = "login",
 		special_bgm = "",
-		bgm = "theme-25ds-az"
+		bgm = "login"
 	}
 	pg.base.voice_bgm.NewMainScene = {
-		default_bgm = "theme-25ds-az",
+		default_bgm = "main",
 		special_bgm = "",
-		bgm = "theme-25ds-az"
+		bgm = "main"
 	}
 	pg.base.voice_bgm.HoloLiveLinkGameView = {
 		default_bgm = "holo-fff-inst",
