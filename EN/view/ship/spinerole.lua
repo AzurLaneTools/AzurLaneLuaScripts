@@ -6,6 +6,7 @@ slot0.STATE_DISPOSE = 3
 
 slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.state = uv0.STATE_EMPTY
+	slot0._loader = pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
 
 	if slot1 then
 		slot0.ship = slot1
@@ -26,36 +27,35 @@ slot0.Load = function(slot0, slot1, slot2, slot3)
 		slot2 = true
 	end
 
-	slot4 = PoolMgr.GetInstance()
-
-	slot4:GetSpineChar(slot0.prefabName, slot2, function (slot0)
+	slot4 = slot0._loader
+	slot0.requestModel = slot4:GetSpineChar(slot0.prefabName, slot2, function (slot0)
 		assert(slot0, "没有这个角色的模型  " .. uv0.prefabName)
 
 		if uv0.state == uv1.STATE_DISPOSE then
-			PoolMgr.GetInstance():ReturnSpineChar(uv0.prefabName, slot0)
-		else
-			uv0._modelRoot = GameObject.New(uv0.prefabName .. "_root")
-
-			uv0._modelRoot:AddComponent(typeof(RectTransform))
-
-			uv0._model = slot0
-
-			uv0:Init()
-			uv0:SetLocalScale(Vector3.one)
-			uv0:SetModelScale(Vector3.one)
-			uv0._model.transform:SetParent(uv0._modelRoot.transform, false)
-
-			uv0._model.transform.localPosition = Vector3.zero
-
-			setActive(uv0._model.transform, true)
-
-			if uv2 then
-				uv2()
-			end
-
-			uv0:AttachOrbit(uv3)
-			uv0:sortAttachmentGO()
+			return
 		end
+
+		uv0._modelRoot = GameObject.New(uv0.prefabName .. "_root")
+
+		uv0._modelRoot:AddComponent(typeof(RectTransform))
+
+		uv0._model = slot0
+
+		uv0:Init()
+		uv0:SetLocalScale(Vector3.one)
+		uv0:SetModelScale(Vector3.one)
+		uv0._model.transform:SetParent(uv0._modelRoot.transform, false)
+
+		uv0._model.transform.localPosition = Vector3.zero
+
+		setActive(uv0._model.transform, true)
+
+		if uv2 then
+			uv2()
+		end
+
+		uv0:AttachOrbit(uv3)
+		uv0:sortAttachmentGO()
 	end)
 end
 
@@ -64,26 +64,25 @@ slot0.LoadLite = function(slot0, slot1, slot2)
 		slot2 = true
 	end
 
-	slot3 = PoolMgr.GetInstance()
-
-	slot3:GetSpineChar(slot0.prefabName, slot2, function (slot0)
+	slot3 = slot0._loader
+	slot0.requestLite = slot3:GetSpineChar(slot0.prefabName, slot2, function (slot0)
 		assert(slot0, "没有这个角色的模型  " .. uv0.prefabName)
 
 		if uv0.state == uv1.STATE_DISPOSE then
-			PoolMgr.GetInstance():ReturnSpineChar(uv0.prefabName, slot0)
-		else
-			uv0._modelRoot = slot0
-			uv0._model = slot0
+			return
+		end
 
-			uv0:Init()
-			uv0:SetLocalScale(Vector3.one)
-			uv0:SetModelScale(Vector3.one)
+		uv0._modelRoot = slot0
+		uv0._model = slot0
 
-			uv0._model.transform.localPosition = Vector3.zero
+		uv0:Init()
+		uv0:SetLocalScale(Vector3.one)
+		uv0:SetModelScale(Vector3.one)
 
-			if uv2 then
-				uv2()
-			end
+		uv0._model.transform.localPosition = Vector3.zero
+
+		if uv2 then
+			uv2()
 		end
 	end)
 end
@@ -112,13 +111,13 @@ slot0.AttachOrbit = function(slot0, slot1)
 
 		if slot11 ~= "" then
 			slot12 = slot9.orbit_ui_bound[1]
-			slot14 = slot0._modleGraphic.Skeleton:FindBoneIndex("char1_" .. slot12)
-			slot15 = slot0._modleGraphic.Skeleton:FindBoneIndex("char2_" .. slot12)
+			slot14 = slot0._modleGraphic.Skeleton:FindBone("char1_" .. slot12)
+			slot15 = slot0._modleGraphic.Skeleton:FindBone("char2_" .. slot12)
 			slot16 = slot9.double_char_bone
 			slot17 = ys.Battle.BattleResourceManager.GetOrbitPath(slot11)
 
-			if (slot0.ship and slot0.ship:IsDoubleSkin() and true or false) and (slot14 >= 0 or slot15 > 0) or slot14 >= 0 and slot15 > 0 then
-				if slot15 >= 0 and slot16 and #slot16 > 0 and slot16[1] == 1 then
+			if (slot0.ship and slot0.ship:IsDoubleSkin() and true or false) and (slot14 or slot15) then
+				if slot15 and slot16 and #slot16 > 0 and slot16[1] == 1 then
 					slot0:loadOrbitUI(slot17, slot2, slot11, "char2" .. "_" .. slot12, slot10, slot9)
 				end
 
@@ -126,7 +125,7 @@ slot0.AttachOrbit = function(slot0, slot1)
 					slot0:loadOrbitUI(slot17, slot2, slot11, slot12, slot10, slot9)
 				end
 
-				if slot14 >= 0 and slot16 and #slot16 > 0 and slot16[3] == 1 then
+				if slot14 and slot16 and #slot16 > 0 and slot16[3] == 1 then
 					slot0:loadOrbitUI(slot17, slot2, slot11, "char1" .. "_" .. slot12, slot10, slot9)
 				end
 			else
@@ -137,9 +136,7 @@ slot0.AttachOrbit = function(slot0, slot1)
 end
 
 slot0.loadOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6)
-	slot7 = ResourceMgr.Inst
-
-	slot7:getAssetAsync(slot1, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync(slot1, "", nil, function (slot0)
 		if tf(slot0).childCount > 1 then
 			for slot5 = 1, slot1 do
 				uv0:CreateOrbitUI(slot5, slot0, uv1, uv2, uv3, uv4, uv5)
@@ -147,7 +144,9 @@ slot0.loadOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6)
 		else
 			uv0:CreateOrbitUI(0, slot0, uv1, uv2, uv3, uv4, uv5)
 		end
-	end), true, true)
+
+		GameObject.Destroy(slot0)
+	end)
 end
 
 slot0.CreateOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, slot7)
@@ -158,7 +157,7 @@ slot0.CreateOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, 
 	slot8 = slot3 .. "_bound"
 	slot9 = slot7[slot8][1]
 	slot10 = slot7[slot8][2]
-	slot11 = Object.Instantiate(slot2)
+	slot11 = instantiate(slot2)
 	slot12 = 0
 
 	if slot1 ~= 0 then
@@ -586,7 +585,6 @@ slot0.Dispose = function(slot0)
 		slot0._modleAnim:SetActionCallBack(nil)
 		slot0:StopTweenShining()
 		slot0:RevertMaterial()
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefabName, slot0._model)
 		slot0:SetVisible(true)
 		slot0._modleGraphic.material:SetColor("_Color", Color.New(0, 0, 0, 0))
 
@@ -609,6 +607,18 @@ slot0.Dispose = function(slot0)
 	end
 
 	slot0.state = uv0.STATE_DISPOSE
+
+	if slot0.requestModel then
+		slot0._loader:CancelRequest(slot0.requestModel)
+
+		slot0.requestModel = nil
+	end
+
+	if slot0.requestLite then
+		slot0._loader:CancelRequest(slot0.requestLite)
+
+		slot0.requestLite = nil
+	end
 end
 
 return slot0

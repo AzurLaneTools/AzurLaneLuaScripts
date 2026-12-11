@@ -82,9 +82,9 @@ slot0.UpdateMedal = function(slot0)
 	setText(slot0._descText, slot2.activity_medal_desc)
 
 	if slot0._medal.timeStamp then
-		LoadImageSpriteAsync("activitymedal/" .. slot1, slot0._medalIcon, true)
+		LoadImageSpriteAsync("activitymedal/" .. slot1, "", slot0._medalIcon, true)
 	else
-		LoadImageSpriteAsync("activitymedal/" .. slot1 .. "_l", slot0._medalIcon, true)
+		LoadImageSpriteAsync("activitymedal/" .. slot1 .. "_l", "", slot0._medalIcon, true)
 	end
 
 	slot0._medalIcon.transform.localScale = slot0._iconScale

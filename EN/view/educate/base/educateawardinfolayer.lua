@@ -172,7 +172,7 @@ slot0.showPolaroidAnim = function(slot0)
 
 	slot2 = pg.child_polaroid[slot0.showPolaroidDrops[slot0.polaroidIndex].id]
 
-	LoadImageSpriteAsync("educatepolaroid/" .. slot2.pic, slot0.polaroidIconTF)
+	LoadImageSpriteAsync("educatepolaroid/" .. slot2.pic, "", slot0.polaroidIconTF)
 	setText(slot0.polaroidDescTF, slot2.title)
 	table.insert({}, function (slot0)
 		uv0:managedTween(LeanTween.delayedCall, function ()

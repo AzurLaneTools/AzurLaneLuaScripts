@@ -60,7 +60,9 @@ slot1.ANCHORS_TYPE = {
 }
 
 slot1.Init = function(slot0)
-	PoolMgr.GetInstance():GetUI("ShareUI", false, function (slot0)
+	slot0._loader = uv0.AutoLoaderMgr.GetInstance():GetAutoLoader(nil, )
+
+	slot0._loader:GetPrefab("ui/ShareUI", "", false, function (slot0)
 		uv0.go = slot0
 
 		uv0.go:SetActive(false)
@@ -343,7 +345,10 @@ slot1.Dispose = function(slot0)
 		uv0.UIMgr.GetInstance():UnOverlayPanel(slot0.panel, slot0.tr)
 	end
 
-	PoolMgr.GetInstance():ReturnUI("ShareUI", slot0.go)
+	uv0.AutoLoaderMgr.GetInstance():ReleaseAutoLoader(tostring(slot0._loader))
+
+	slot0._loader = nil
+
 	uv0.DelegateInfo.Dispose(slot0)
 
 	slot0.go = nil

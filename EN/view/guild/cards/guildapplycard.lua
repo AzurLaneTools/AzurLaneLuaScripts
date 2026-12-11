@@ -34,11 +34,11 @@ slot0.Update = function(slot0, slot1)
 		slot2 = "red"
 	end
 
-	slot0.bg.sprite = GetSpriteFromAtlas("ui/JoinGuildUI_atlas", "bar_" .. slot2)
-	slot0.applyBg.sprite = GetSpriteFromAtlas("ui/JoinGuildUI_atlas", "apply_" .. slot2)
-	slot0.iconTF.sprite = GetSpriteFromAtlas("ui/JoinGuildUI_atlas", "icon_" .. slot2)
-	slot0.nameBG.sprite = GetSpriteFromAtlas("ui/JoinGuildUI_atlas", "name_" .. slot2)
-	slot0.print.sprite = GetSpriteFromAtlas("ui/JoinGuildUI_atlas", "bar_bg_" .. slot2)
+	slot0.bg.sprite = LoadSprite("ui/JoinGuildUI_atlas", "bar_" .. slot2)
+	slot0.applyBg.sprite = LoadSprite("ui/JoinGuildUI_atlas", "apply_" .. slot2)
+	slot0.iconTF.sprite = LoadSprite("ui/JoinGuildUI_atlas", "icon_" .. slot2)
+	slot0.nameBG.sprite = LoadSprite("ui/JoinGuildUI_atlas", "name_" .. slot2)
+	slot0.print.sprite = LoadSprite("ui/JoinGuildUI_atlas", "bar_bg_" .. slot2)
 	slot4 = slot2 == "red" and slot0.colorRed or slot0.colorBlue
 	slot0.lvTF.color = slot4
 	slot0.lvLabelTF.color = slot4

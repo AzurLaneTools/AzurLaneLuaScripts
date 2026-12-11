@@ -38,7 +38,6 @@ slot0.init = function(slot0)
 	setImageAlpha(slot0.currentFighterImage, 0)
 
 	slot0.BattleTimes = slot0._tf:Find("BattleTimes")
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.SetActivityData = function(slot0, slot1)
@@ -123,7 +122,6 @@ slot0.willExit = function(slot0)
 	LeanTween.cancel(go(slot0.currentFighterImage))
 	LeanTween.cancel(go(slot0.currentFighterDesc:Find("Desc/Text")))
 	LeanTween.cancel(go(slot0.currentFighterDesc:Find("Progress")))
-	slot0.loader:Clear()
 end
 
 slot0.UpdateView = function(slot0)
@@ -192,18 +190,20 @@ slot0.SwitchIndex = function(slot0, slot1)
 				LeanTween.alpha(uv1, 0, slot1 * 0.2):setOnComplete(System.Action(slot0))
 			end,
 			function (slot0)
-				uv0.loader:GetSpriteDirect("ui/AirForceOfDragonEmperyUI_atlas", uv1[uv2], function (slot0)
+				uv0._loader:RemoveInst(uv0.currentFighterImage)
+				uv0._loader:RegisterInst(uv0.currentFighterImage, uv0._loader:GetAsset("ui/AirForceOfDragonEmperyUI_atlas", uv1[uv2], typeof(Sprite), true, function (slot0)
 					uv0 = slot0
 
 					uv1()
-				end, uv0.currentFighterImage)
+				end))
 			end,
 			function (slot0)
-				uv0.loader:GetSpriteDirect("ui/AirForceOfDragonEmperyUI_atlas", uv1[uv2] .. "_BG", function (slot0)
+				uv0._loader:RemoveInst(uv0.currentNameImage)
+				uv0._loader:RegisterInst(uv0.currentNameImage, uv0._loader:GetAsset("ui/AirForceOfDragonEmperyUI_atlas", uv1[uv2] .. "_BG", typeof(Sprite), true, function (slot0)
 					uv0 = slot0
 
 					uv1()
-				end, uv0.currentNameImage)
+				end))
 			end
 		}, function ()
 			uv0.enabled = true
@@ -244,7 +244,7 @@ slot0.SwitchIndex = function(slot0, slot1)
 			uv0:GetChild(slot4):GetChild(0).localScale = Vector3(math.clamp(uv1 * slot0 - slot4, 0, 1), 1, 1)
 		end
 	end))
-	slot0.loader:GetSprite("ui/AirForceOfDragonEmperyUI_atlas", uv0[slot1] .. "_Text", slot0.currentFighterDesc:Find("Name"), true)
+	slot0._loader:GetImageSprite("ui/AirForceOfDragonEmperyUI_atlas", uv0[slot1] .. "_Text", slot0.currentFighterDesc:Find("Name"), true)
 end
 
 slot0.UpdateFighter = function(slot0, slot1)

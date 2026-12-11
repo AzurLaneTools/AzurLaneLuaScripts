@@ -26,6 +26,10 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.tr = slot1
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Init = function(slot0, slot1)
 	slot0.list = {
 		slot0.tr:Find("Image1"),
@@ -33,6 +37,7 @@ slot0.Init = function(slot0, slot1)
 		slot0.tr:Find("Image3")
 	}
 	slot0.names = {}
+	slot0.requestDic = {}
 	slot2 = {}
 
 	for slot6 = 1, 2 do
@@ -131,34 +136,37 @@ slot0.GetBg = function(slot0, slot1)
 end
 
 slot0.LoadImage = function(slot0, slot1, slot2)
-	LoadSpriteAtlasAsync("clutter/bg" .. slot1, nil, function (slot0)
+	LoadSpriteAsync("clutter/bg" .. slot1, nil, function (slot0)
 		uv0(slot0)
 	end)
 end
 
 slot0.LoadEffect = function(slot0, slot1, slot2)
 	if uv0.effects[tonumber(slot1)] then
-		slot4 = PoolMgr.GetInstance()
+		if slot0.requestDic[slot3] then
+			slot0:GetLoader():CancelRequest(slot0.requestDic[slot3])
 
-		slot4:GetUI(slot3, true, function (slot0)
-			if not uv0.list then
-				PoolMgr.GetInstance():ReturnUI(uv1, slot0)
-			else
-				slot0.name = uv1
+			slot0.requestDic[slot3] = nil
+		end
 
-				SetParent(slot0, uv2)
-				setActive(slot0, true)
-			end
-		end)
+		slot4 = slot0:GetLoader()
+
+		slot4:RemoveInst(slot2)
+
+		slot4 = slot0:GetLoader()
+		slot7 = slot0:GetLoader()
+
+		slot4:RegisterInst(slot2, slot7:GetPrefab("ui/" .. slot3, "", true, function (slot0)
+			slot0.name = uv0
+
+			SetParent(slot0, uv1)
+			setActive(slot0, true)
+		end))
 	end
 end
 
 slot0.ReturnEffect = function(slot0, slot1)
-	if slot1.childCount > 0 then
-		slot3 = slot1:GetChild(0)
-
-		PoolMgr.GetInstance():ReturnUI(slot3.name, slot3.gameObject)
-	end
+	slot0:GetLoader():RemoveInst(slot1)
 end
 
 slot0.Clear = function(slot0)

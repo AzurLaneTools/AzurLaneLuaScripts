@@ -255,15 +255,13 @@ slot0.willExit = function(slot0)
 end
 
 slot0.GetEffect = function(slot0, slot1, slot2)
-	slot3 = ResourceMgr.Inst
-
-	slot3:getAssetAsync("ui/" .. slot1, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("ui/" .. slot1, "", nil, function (slot0)
 		if uv0.exited then
 			return
 		end
 
-		uv1(Instantiate(slot0))
-	end), true, true)
+		uv1(slot0)
+	end)
 end
 
 return slot0

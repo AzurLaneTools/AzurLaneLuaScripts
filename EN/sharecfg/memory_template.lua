@@ -4420,6 +4420,13 @@ pg.memory_template.all = {
 	5685,
 	5686,
 	5687,
+	5691,
+	5692,
+	5693,
+	5694,
+	5695,
+	5696,
+	5697,
 	10011,
 	10012,
 	10013,
@@ -84278,6 +84285,132 @@ end)()
 			"BEILAOSENLIN7"
 		}
 	}
+	pg.base.memory_template[5691] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Voices of Pedrería",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 1.",
+		story = "XIAZHONGXUMU1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5691,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU1"
+		}
+	}
+	pg.base.memory_template[5692] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Game of Black and White I",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 2.",
+		story = "XIAZHONGXUMU2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5692,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU2"
+		}
+	}
+	pg.base.memory_template[5693] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Game of Black and White II",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 3.",
+		story = "XIAZHONGXUMU3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5693,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU3"
+		}
+	}
+	pg.base.memory_template[5694] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Game of Black and White III",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 4.",
+		story = "XIAZHONGXUMU4",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5694,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU4"
+		}
+	}
+	pg.base.memory_template[5695] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Tiny Thorns",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 5.",
+		story = "XIAZHONGXUMU5",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5695,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU5"
+		}
+	}
+	pg.base.memory_template[5696] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Anomaly of the Neversetting Sun",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 6.",
+		story = "XIAZHONGXUMU6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5696,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU6"
+		}
+	}
+	pg.base.memory_template[5697] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Breakthrough",
+		condition = "Begin \"Prelude of the Entombed\" Chapter 7.",
+		story = "XIAZHONGXUMU7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5697,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU7"
+		}
+	}
 	pg.base.memory_template[10011] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85664,6 +85797,8 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA20"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20020] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85790,8 +85925,6 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA27"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20027] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87466,6 +87599,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA39"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20120] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87592,8 +87727,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA46"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20127] = {
 		ship_group = 0,
 		subtitle = "",

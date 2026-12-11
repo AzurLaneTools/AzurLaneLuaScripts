@@ -94555,6 +94555,43 @@ _G.pg.base.ship_skin_words[9701140] = {
 }
 
 
+_G.pg.base.ship_skin_words[9701150] = {
+	hp_warning = "Can't you let me finish reading first?",
+	feeling3 = "You're awfully interested in me. But unfortunately, the librarian isn't for loan. If you can charm me a little more, however... maybe I can make an exception for you. Heehee!",
+	mail = "Allow me to get a good look at all of the secrets written in your mail.",
+	expedition = "If the commission fleet is back, then does that mean they have the books I asked for? Commander, we'd better go get them!",
+	win_mvp = "A textbook victory, if I've ever seen one.",
+	home = "Back after another tiring sortie? I picked out a few relaxing books for you... Heehee, I thought you might choose that one.",
+	unlock = "Yes, Commander, I know you well. I am Le Terrible META, and I have been waiting for you. Are you surprised? Heheh, the thirst for knowledge burning in your eyes is just beautiful.",
+	touch2 = "How should I take advantage of this? Heehee...",
+	mission = "I have a magic book that can complete all of your tasks instantly. Want it? Heheh... As if that would really exist. Back to work, Commander.",
+	vote = "",
+	drop_descrip = "Yes, Commander, I know you well. I am Le Terrible META, and I have been waiting for you. Are you surprised? Heheh, the thirst for knowledge burning in your eyes is just beautiful.",
+	feeling4 = "I found a book titled \"How to Communicate With Librarians.\" If you can really grasp the concepts of it, you'll find that there are countless benefits. If not... well, even I don't know what could happen. Heehee!",
+	lose = "Ack... My books! NOW I'm mad! You won't get away with that again!",
+	feeling1 = "Quiet in the library please, Commander.",
+	skill = "Search complete... I'll use this volume to deal with you!",
+	upgrade = "Becoming stronger through reading is a wonderful feeling.",
+	propose = "You unlocked the door without hesitation, traversed a sea of books without nary a second look, and came straight to me... You came faster than I expected – not that I mind decisive people. So, my beloved Commander, what are you searching for today?",
+	feeling5 = "My library has a zone called the Forbidden Section. Its secrets remain under lock and key, and only those with the key can unseal them... Heh. On that note, here's your key, Commander.",
+	main = "This place is nice. Such peace and quiet... How long has it been since I got to read in peace?|The tea in your office is top-notch, but the books on your shelf... Well, let's just say that less reading isn't always a bad thing.|Hmm? It looks like you're being held back by something again. I just so happen to have two books here that can help solve your problem... Go on and pick one.",
+	touch = "Have you found the answer you were looking for in me? Heehee... I look forward to seeing how you'll use it.",
+	voice_key_2 = -1,
+	mission_complete = "Were you so focused on reading that you forgot about your rewards? That's fine. More for me!",
+	battle = "I was hoping to immerse myself in books for a while longer...",
+	id = 9701150,
+	gift_dislike = "",
+	gift_prefer = "Is this meant to be a bribe? Well, I quite like it. Heheh.",
+	profile = "I am Le Terrible META, a librarian under the Order of the Black Sun. In total, I oversee approximately... 9,000,666 books. Ask me any of the questions burning in your heart. As for whether I answer... well, that will depend on my mood!",
+	voice_key = 970115,
+	headtouch = "Heehee. Can you bear the responsibility of this crown, Commander?",
+	feeling2 = "Books contain knowledge, wisdom, endless mysteries, and countless lifetimes. I love reading, and I hope you do as well.",
+	login = "Well, you're as impatient as ever. What silly question brings you here today? Or... did you just want to see me?",
+	detail = "The moon murmurs on high, and the stars weave their words into the night. When words converge, classics are born. Tell me, what stories will you leave for a future unknowable?",
+	couple_encourage = {}
+}
+
+
 _G.pg.base.ship_skin_words[9702010] = {
 	hp_warning = "Don't resist. I know exactly where you are!",
 	feeling3 = "Even if I can see everything, too often I cannot grasp any of it... I never wish to experience that sorrow again. Commander, I'm sure you'll be able to succeed where I failed.",

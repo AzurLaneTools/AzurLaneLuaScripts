@@ -59,13 +59,16 @@ slot0.Load = function(slot0)
 	end
 
 	slot0._state = uv0.STATES.LOADING
+
+	slot0:setAutoLoaderRegister(true)
+
 	slot1 = pg.UIMgr.GetInstance()
 
 	slot1:LoadingOn()
 
-	slot1 = PoolMgr.GetInstance()
+	slot1 = slot0._loader
 
-	slot1:GetUI(slot0:getUIName(), true, function (slot0)
+	slot1:GetPrefab("ui/" .. slot0:getUIName(), "", true, function (slot0)
 		uv0:Loaded(slot0)
 		uv0:Init()
 	end)

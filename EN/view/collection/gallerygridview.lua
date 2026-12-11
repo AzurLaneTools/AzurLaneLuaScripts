@@ -76,7 +76,7 @@ slot0.refresh = function(slot0, slot1)
 
 	slot0.cardTFList = {}
 
-	slot0.resLoader:Clear()
+	slot0.resLoader:ClearRequests()
 	slot0.scrollRect:SetTotalCount(#(slot1 or {}), -1)
 end
 
@@ -132,10 +132,10 @@ slot0.updateCardImg = function(slot0, slot1, slot2)
 
 	if not IsNil(GetComponent(slot2, typeof(Image)).sprite) then
 		if string.lower(slot5.name) ~= string.lower(slot4) then
-			slot0.resLoader:LoadSprite(slot3, slot4, slot2, false)
+			slot0.resLoader:GetImageSprite(slot3, slot4, slot2, false)
 		end
 	else
-		slot0.resLoader:LoadSprite(slot3, slot4, slot2, false)
+		slot0.resLoader:GetImageSprite(slot3, slot4, slot2, false)
 	end
 end
 

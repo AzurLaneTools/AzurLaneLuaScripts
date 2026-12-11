@@ -3,6 +3,10 @@ slot1 = 0
 slot2 = 1
 slot3 = 2
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	slot0.go = slot1
 	slot0.tr = slot1.transform
@@ -71,10 +75,15 @@ slot0.flush = function(slot0)
 		slot0.UIlist:align(slot2:getMaxStar())
 		setScrollText(slot0.nameTxt, slot2:GetColorName())
 		slot0:updateProps({})
-		setPaintingPrefabAsync(slot0.paintingTr, slot2:getPainting(), "biandui", nil, {
-			skinID = slot2:getSkinId(),
-			rotateZ = slot0.paintingDefaultAngle.z
-		})
+		slot0:GetLoader():GetPaintingPrefab({
+			slot0.paintingTr,
+			slot2:getPainting(),
+			"biandui",
+			[6] = {
+				skinID = slot2:getSkinId(),
+				rotateZ = slot0.paintingDefaultAngle.z
+			}
+		}, true, nil)
 
 		slot5 = slot0.shipVO:rarity2bgPrint()
 
@@ -85,7 +94,7 @@ slot0.flush = function(slot0)
 		setRectShipCardFrame(slot0.frame, slot5, slot6)
 		setFrameEffect(slot0.otherBg, slot7)
 		setProposeMarkIcon(slot0.proposeMark, slot2)
-		setImageSprite(slot0.shipType, GetSpriteFromAtlas("shiptype", shipType2print(slot0.shipVO:getShipType())))
+		setImageSprite(slot0.shipType, LoadSprite("shiptype", shipType2print(slot0.shipVO:getShipType())))
 	elseif slot1 == uv2 then
 		-- Nothing
 	end
@@ -112,7 +121,7 @@ end
 
 slot0.clear = function(slot0)
 	if slot0.shipVO then
-		retPaintingPrefab(slot0.paintingTr, slot1:getPainting())
+		slot0:GetLoader():RemoveInst(slot0.paintingTr)
 	end
 end
 

@@ -11,12 +11,12 @@ slot0.SetShip = function(slot0, slot1)
 	slot0._paintingName = slot1:getPainting()
 	slot0._shipId = slot1.id
 	slot0._skinId = slot1:getSkinId()
-	slot0._uiName = nil
+	slot0._uiName = "ui/"
 
 	if SpinePaintingConst.painting_lit_data[slot0._paintingName] and SpinePaintingConst.painting_lit_data[slot0._paintingName].lit_ui and slot2 ~= "" then
-		slot0._uiName = slot2
+		slot0._uiName = slot0._uiName .. slot2
 	else
-		slot0._uiName = "mainpaintinglitui"
+		slot0._uiName = slot0._uiName .. "mainpaintinglitui"
 	end
 
 	slot0._partNum = SpinePaintingConst.painting_lit_data[slot0._paintingName] and SpinePaintingConst.painting_lit_data[slot0._paintingName].part_num
@@ -38,11 +38,10 @@ slot0.loadLitUI = function(slot0)
 	end
 
 	slot0._loading = true
-	slot1 = PoolMgr.GetInstance()
 
-	slot1:GetUI(slot0._uiName, true, function (slot0)
+	LoadAnyAsync(slot0._uiName, "", typeof(GameObject), function (slot0)
 		if uv0._isDispose then
-			PoolMgr.GetInstance():ReturnUI(uv0._uiName, slot0)
+			Destroy(slot0)
 
 			return
 		end
@@ -219,7 +218,7 @@ slot0.Dispose = function(slot0)
 	end
 
 	if slot0._litUI then
-		PoolMgr.GetInstance():ReturnUI(slot0._uiName, slot0._tf)
+		Destroy(go(slot0._litUI))
 
 		slot0._litUI = nil
 		slot0._uiName = nil

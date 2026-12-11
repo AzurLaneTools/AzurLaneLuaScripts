@@ -931,20 +931,21 @@ slot0.preload = function(slot0, slot1)
 	end
 
 	uv0 = {}
+	slot3 = 0
 
-	AssetBundleHelper.LoadManyAssets("ui/blackwhitegrid_atlas", slot2, nil, true, function (slot0)
-		for slot4 = 0, 4 do
-			uv0[slot4] = {}
+	for slot7 = 0, 4 do
+		uv0[slot7] = {}
 
-			for slot8 = 0, 2 do
-				uv0[slot4][slot8] = slot0[slot4 .. "_" .. slot8]
-			end
+		for slot11 = 0, 2 do
+			LoadAnyAsync("ui/blackwhitegrid_atlas", slot2[slot3 + 1], nil, function (slot0)
+				uv0[uv1][uv2] = slot0
+			end)
 		end
-	end, true)
+	end
 
 	slot0.bgSprite = nil
 
-	LoadSpriteAsync("clutter/blackwhite_bg", function (slot0)
+	LoadSpriteAsync("clutter/blackwhite_bg", "", function (slot0)
 		uv0.bgSprite = slot0
 
 		uv1()

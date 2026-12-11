@@ -97,7 +97,7 @@ slot0.ShowBuyWindow = function(slot0)
 	}, Goods.TYPE_CHARGE)
 	slot3 = Drop.Create(slot2:getConfig("display")[1])
 
-	LoadImageSpriteAtlasAsync(slot3:getIcon(), "", slot0.buyWindow:Find("left/got/award/icon"))
+	LoadImageSpriteAsync(slot3:getIcon(), "", slot0.buyWindow:Find("left/got/award/icon"))
 	setText(slot0.buyWindow:Find("left/got/award/count"), "x" .. slot3.count)
 	setText(slot0.buyWindow:Find("right/tip"), slot2:getConfig("descrip_extra"))
 

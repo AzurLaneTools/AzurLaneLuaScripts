@@ -3702,6 +3702,8 @@ pg.skill_data_display.all = {
 	802432,
 	802435,
 	802437,
+	802443,
+	802444,
 	902201,
 	1010140,
 	1010143,
@@ -3980,6 +3982,10 @@ pg.skill_data_display.all = {
 	201905,
 	201952,
 	201954,
+	201971,
+	201972,
+	201973,
+	201974,
 	1011540,
 	1011541,
 	1090010,
@@ -19156,6 +19162,16 @@ end)()
 		id = 802437,
 		name = "Cinders of Hope - Kersaint II"
 	}
+	pg.base.skill_data_display[802443] = {
+		id = 802443,
+		name = "Rapid Invocation"
+	}
+	pg.base.skill_data_display[802444] = {
+		id = 802444,
+		name = "Rapid Invocation"
+	}
+end)()
+(function ()
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
 		name = "Fantastic Loop"
@@ -19164,8 +19180,6 @@ end)()
 		id = 1010140,
 		name = "Eagle's Tears+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1010143] = {
 		id = 1010143,
 		name = "Eagle's Tears+"
@@ -19558,6 +19572,8 @@ end)()
 		id = 200541,
 		name = "Tribunal's Support"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200547] = {
 		id = 200547,
 		name = "False God's Domain I"
@@ -19566,8 +19582,6 @@ end)()
 		id = 200548,
 		name = "False God's Domain II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200549] = {
 		id = 200549,
 		name = "False God's Domain III"
@@ -19960,6 +19974,8 @@ end)()
 		id = 201193,
 		name = "IB-50 Pterosaur"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201196] = {
 		id = 201196,
 		name = "Eternal Star"
@@ -19968,8 +19984,6 @@ end)()
 		id = 201197,
 		name = "Eternal Star"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201198] = {
 		id = 201198,
 		name = "Eternal Star"
@@ -20274,6 +20288,22 @@ end)()
 		id = 201954,
 		name = "Grin and Fire!"
 	}
+	pg.base.skill_data_display[201971] = {
+		id = 201971,
+		name = "Sacraments of Fire"
+	}
+	pg.base.skill_data_display[201972] = {
+		id = 201972,
+		name = "Sacraments of Ice"
+	}
+	pg.base.skill_data_display[201973] = {
+		id = 201973,
+		name = "Sacraments of Thunder"
+	}
+	pg.base.skill_data_display[201974] = {
+		id = 201974,
+		name = "Denouement of Judgment"
+	}
 	pg.base.skill_data_display[1011540] = {
 		id = 1011540,
 		name = "Final Shot+"
@@ -20346,6 +20376,8 @@ end)()
 		id = 1090032,
 		name = "Anti-Air Mode - Montpelier"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090033] = {
 		id = 1090033,
 		name = "Anti-Air Mode - Montpelier"
@@ -20370,8 +20402,6 @@ end)()
 		id = 1011501,
 		name = "Radiant Iris+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1011521] = {
 		id = 1011521,
 		name = "Heart of Iris+"
@@ -20748,6 +20778,8 @@ end)()
 		id = 1010961,
 		name = "Special Lead Ship+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1010962] = {
 		id = 1010962,
 		name = "Special Lead Ship+"
@@ -20772,8 +20804,6 @@ end)()
 		id = 1012481,
 		name = "APsolute Ammunition"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1012482] = {
 		id = 1012482,
 		name = "BALTIMORE!!!!!"
@@ -21150,6 +21180,8 @@ end)()
 		id = 1090090,
 		name = "Fading Memories of Glory - Cavour"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090091] = {
 		id = 1090091,
 		name = "Fading Memories of Glory - Cavour"
@@ -21174,8 +21206,6 @@ end)()
 		id = 1090121,
 		name = "Piercing Shells – Z46"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090141] = {
 		id = 1090141,
 		name = "Artillery Cover - Saratoga"

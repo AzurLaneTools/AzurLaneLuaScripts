@@ -16,7 +16,7 @@ slot0.Ctor = function(slot0, slot1, slot2)
 	end)
 	slot0.comDirector:Stop()
 
-	slot0.comDirector.extrapolationMode = slot2 or ReflectionHelp.RefGetField(typeof("UnityEngine.Playables.DirectorWrapMode"), "Hold", nil)
+	slot0.comDirector.extrapolationMode = slot2 or UnityEngine.Playables.DirectorWrapMode.Hold
 
 	TimelineSupport.InitTimeline(slot0.comDirector)
 end

@@ -37,8 +37,6 @@ slot0.init = function(slot0)
 
 	setParent(slot4, slot1:Find("part"))
 	slot4:SetAsFirstSibling()
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.SetEnv = function(slot0, slot1)
@@ -280,7 +278,7 @@ slot0.UpdateSourceInfo = function(slot0)
 	setActive(slot0.sourceEquipItem:Find("EquipShip"), slot7)
 
 	if slot7 then
-		slot0.loader:GetSprite("qicon/" .. getProxy(BayProxy):getShipById(slot7):getPainting(), "", slot0.sourceEquipItem:Find("EquipShip/Image"))
+		slot0._loader:GetImageSprite("qicon/" .. getProxy(BayProxy):getShipById(slot7):getPainting(), "", slot0.sourceEquipItem:Find("EquipShip/Image"))
 	end
 end
 
@@ -342,7 +340,6 @@ slot0.didEnter = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
 end
 

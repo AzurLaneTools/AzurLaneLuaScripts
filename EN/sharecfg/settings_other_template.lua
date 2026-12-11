@@ -35,16 +35,16 @@ pg.base.settings_other_template = {}
 (function ()
 	pg.base.settings_other_template[1] = {
 		default = 0,
-		name = "",
+		name = "setting_ship_name",
 		alignment = 0,
-		type = 2,
+		type = 0,
 		id = 1,
 		title = "Custom Ship Names",
 		desc = "When toggled ON, displays the custom names that other commanders have given their ships."
 	}
 	pg.base.settings_other_template[2] = {
 		default = 0,
-		name = "AUTO_BATTLE_LABEL",
+		name = "autoBattle",
 		alignment = 0,
 		type = 0,
 		id = 2,
@@ -53,7 +53,7 @@ pg.base.settings_other_template = {}
 	}
 	pg.base.settings_other_template[3] = {
 		default = 1,
-		name = "RARE_SHIP_VIBRATE",
+		name = "rare_ship_vibrate",
 		alignment = 0,
 		type = 0,
 		id = 3,
@@ -62,7 +62,7 @@ pg.base.settings_other_template = {}
 	}
 	pg.base.settings_other_template[4] = {
 		default = 1,
-		name = "DISPLAY_SHIP_GET_EFFECT",
+		name = "display_ship_get_effect",
 		alignment = 0,
 		type = 0,
 		id = 4,
@@ -71,7 +71,7 @@ pg.base.settings_other_template = {}
 	}
 	pg.base.settings_other_template[5] = {
 		default = 1,
-		name = "SHOW_TOUCH_EFFECT",
+		name = "show_touch_effect",
 		alignment = 0,
 		type = 0,
 		id = 5,
@@ -80,7 +80,7 @@ pg.base.settings_other_template = {}
 	}
 	pg.base.settings_other_template[6] = {
 		default = 0,
-		name = "BG_FIT_MODE",
+		name = "bgFitMode",
 		alignment = 0,
 		type = 0,
 		id = 6,
@@ -89,7 +89,7 @@ pg.base.settings_other_template = {}
 	}
 	pg.base.settings_other_template[7] = {
 		default = 1,
-		name = "BATTLE_HIDE_BG",
+		name = "battleHideBg",
 		alignment = 0,
 		type = 0,
 		id = 7,
@@ -98,7 +98,7 @@ pg.base.settings_other_template = {}
 	}
 	pg.base.settings_other_template[8] = {
 		default = 0,
-		name = "BATTLE_EXPOSE_LINE",
+		name = "battleExposeLine",
 		alignment = 1,
 		type = 0,
 		id = 8,
@@ -150,7 +150,7 @@ The Detection Gauge will not decrease in Exercise Battles. Additionally, once th
 	}
 	pg.base.settings_other_template[11] = {
 		default = 1,
-		name = "ALLOW_FIREND_VISIT_BACKYARD_FLAG",
+		name = "1000003",
 		alignment = 0,
 		type = 1,
 		id = 11,
@@ -159,7 +159,7 @@ The Detection Gauge will not decrease in Exercise Battles. Additionally, once th
 	}
 	pg.base.settings_other_template[12] = {
 		default = 0,
-		name = "SHOW_FIREND_BACKYARD_SHIP_FLAG",
+		name = "1000004",
 		alignment = 0,
 		type = 1,
 		id = 12,
@@ -168,7 +168,7 @@ The Detection Gauge will not decrease in Exercise Battles. Additionally, once th
 	}
 	pg.base.settings_other_template[13] = {
 		default = 0,
-		name = "SHOW_MY_BACKYARD_SHIP_FLAG",
+		name = "1000005",
 		alignment = 0,
 		type = 1,
 		id = 13,
@@ -222,7 +222,7 @@ The Detection Gauge will not decrease in Exercise Battles. Additionally, once th
 	}
 	pg.base.settings_other_template[19] = {
 		default = 1,
-		name = "USAGE_NEW_MAINUI",
+		name = "USAGE_NEW_MAINUI_V2",
 		alignment = 0,
 		type = 0,
 		id = 19,
@@ -249,7 +249,7 @@ The Detection Gauge will not decrease in Exercise Battles. Additionally, once th
 	}
 	pg.base.settings_other_template[22] = {
 		default = 0,
-		name = "LOCK_NEW_SHIP",
+		name = "1000011",
 		alignment = 0,
 		type = 1,
 		id = 22,
@@ -267,7 +267,7 @@ The Detection Gauge will not decrease in Exercise Battles. Additionally, once th
 	}
 	pg.base.settings_other_template[24] = {
 		default = 0,
-		name = "GRAPHI_API_SWITCH_OPTION",
+		name = "",
 		alignment = 0,
 		type = 3,
 		id = 24,

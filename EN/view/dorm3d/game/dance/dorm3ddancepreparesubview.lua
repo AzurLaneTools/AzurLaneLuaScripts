@@ -17,7 +17,7 @@ end
 
 slot0.Flush = function(slot0)
 	for slot4 = 1, #slot0.contextData.cucoloris do
-		LoadImageSpriteAtlasAsync(slot0.contextData.cucoloris[slot4]:GetIcon(), "", slot0.prepareCucoloris:GetChild(slot4 - 1):Find("Image"), true)
+		LoadImageSpriteAsync(slot0.contextData.cucoloris[slot4]:GetIcon(), "", slot0.prepareCucoloris:GetChild(slot4 - 1):Find("Image"), true)
 	end
 end
 

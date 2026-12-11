@@ -398,7 +398,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9022
+			9026
 		}
 	}
 	pg.base.shop_banner_template[25] = {
@@ -443,7 +443,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			2093
+			9027
 		}
 	}
 	pg.base.shop_banner_template[30] = {

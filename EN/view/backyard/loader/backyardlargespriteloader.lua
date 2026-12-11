@@ -14,7 +14,7 @@ slot0.LoadSpriteAsync = function(slot0, slot1, slot2)
 		return
 	end
 
-	LoadSpriteAsync(slot1, function (slot0)
+	LoadSpriteAsync(slot1, "", function (slot0)
 		uv0.cache[uv1] = slot0
 
 		table.insert(uv0.paths, uv1)

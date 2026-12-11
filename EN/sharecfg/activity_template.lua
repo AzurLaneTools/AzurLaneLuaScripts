@@ -1349,6 +1349,11 @@ pg.activity_template.all = {
 	51688,
 	51689,
 	51690,
+	51695,
+	51696,
+	51698,
+	51699,
+	51702,
 	7000,
 	7001,
 	7011,
@@ -3006,6 +3011,7 @@ pg.activity_template.get_id_list_by_type = {
 		51409,
 		51689,
 		51690,
+		51696,
 		1103,
 		1104,
 		1105,
@@ -3498,6 +3504,7 @@ pg.activity_template.get_id_list_by_type = {
 		51127,
 		51129,
 		51305,
+		51695,
 		7506,
 		7507,
 		6000,
@@ -4148,6 +4155,7 @@ pg.activity_template.get_id_list_by_type = {
 		51042,
 		51087,
 		51128,
+		51699,
 		30201,
 		30289,
 		30336,
@@ -4258,6 +4266,7 @@ pg.activity_template.get_id_list_by_type = {
 		51085,
 		51119,
 		51688,
+		51702,
 		30457,
 		30705,
 		30810
@@ -4561,6 +4570,7 @@ pg.activity_template.get_id_list_by_type = {
 		51040,
 		51086,
 		51126,
+		51698,
 		1000008,
 		1000028,
 		1000048,
@@ -56988,6 +56998,283 @@ end)()
 			}
 		}
 	}
+	pg.base.activity_template[51695] = {
+		mark = 20261210,
+		type = 18,
+		login_pop = 0,
+		config_id = 3,
+		is_show = 3,
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_3",
+		id = 51695,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {
+			{
+				28001,
+				28002,
+				28003,
+				28004,
+				28005,
+				28006,
+				28007,
+				28008,
+				28009,
+				28010,
+				28011,
+				28012,
+				28013,
+				28014
+			}
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunOmenPage",
+			ui_name = "BlackSunOmenPage",
+			sub_ui = {
+				"BlackSunOmenTaskWindow"
+			}
+		},
+		config_client = {
+			task_id = 28015,
+			subType = 1,
+			default_bgm = "blueocean-image",
+			default_background = "star_level_bg_322",
+			storys = {
+				591,
+				592,
+				593,
+				594,
+				595,
+				596,
+				597
+			},
+			unlock_task = {
+				{
+					28001,
+					28002
+				},
+				{
+					28003,
+					28004
+				},
+				{
+					28005,
+					28006
+				},
+				{
+					28007,
+					28008
+				},
+				{
+					28009,
+					28010
+				},
+				{
+					28011,
+					28012
+				},
+				{
+					28013,
+					28014
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51696] = {
+		mark = 20261210,
+		page_info = "",
+		type = 13,
+		login_pop = 0,
+		config_id = 0,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51696,
+		page_core = "",
+		config_data = {
+			28015
+		},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51698] = {
+		mark = 20261210,
+		type = 87,
+		login_pop = 0,
+		config_id = 42,
+		is_show = 4,
+		config_client = "",
+		title_res_tag = "BlackSunCoreActivityUI_subtitle_4",
+		id = 51698,
+		page_core = "BlackSunCoreActivityUI",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "BlackSunFramePage",
+			ui_name = "BlackSunFramePage"
+		}
+	}
+	pg.base.activity_template[51699] = {
+		mark = 20261210,
+		page_info = "",
+		type = 58,
+		login_pop = 0,
+		config_id = 44,
+		is_show = 0,
+		config_client = "",
+		title_res_tag = "",
+		id = 51699,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_template[51702] = {
+		mark = 20261210,
+		type = 69,
+		login_pop = 0,
+		config_id = 39,
+		is_show = 48,
+		title_res_tag = "Georgia_catchup",
+		id = 51702,
+		page_core = "",
+		config_data = {},
+		time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		page_info = {
+			class_name = "NasimovCatchupPage",
+			ui_name = "NasimovCatchupPage"
+		},
+		config_client = {
+			itemid = 42064
+		}
+	}
 	pg.base.activity_template[7000] = {
 		mark = 20261119,
 		type = 0,
@@ -59906,6 +60193,8 @@ end)()
 			ui_name = "NewServerLoginPage"
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[8062] = {
 		mark = 20240425,
 		type = 3,
@@ -60153,8 +60442,6 @@ end)()
 			ui_name = "NewServerLoginPage"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[8101] = {
 		mark = 20250424,
 		page_info = "",
@@ -64724,6 +65011,8 @@ end)()
 		id = 30023,
 		page_core = ""
 	}
+end)()
+(function ()
 	pg.base.activity_template[30024] = {
 		mark = 20181025,
 		page_info = "",
@@ -64898,8 +65187,6 @@ end)()
 		id = 30030,
 		page_core = ""
 	}
-end)()
-(function ()
 	pg.base.activity_template[30031] = {
 		mark = 20181115,
 		page_info = "",
@@ -67862,6 +68149,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30127] = {
 		mark = 20190426,
 		page_info = "",
@@ -67982,8 +68271,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30133] = {
 		mark = 20190520,
 		page_info = "",
@@ -70647,6 +70934,8 @@ end)()
 			1070103
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30231] = {
 		mark = 20191010,
 		page_info = "",
@@ -70739,8 +71028,6 @@ end)()
 			7
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30236] = {
 		mark = 20191010,
 		page_info = "",
@@ -73432,6 +73719,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30335] = {
 		mark = 20200213,
 		page_info = "",
@@ -73583,8 +73872,6 @@ end)()
 			15367
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30340] = {
 		mark = 20200227,
 		time = "stop",
@@ -75976,6 +76263,8 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30435] = {
 		mark = 20200611,
 		page_info = "",
@@ -76075,8 +76364,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30440] = {
 		mark = 20200624,
 		page_info = "",
@@ -78617,6 +78904,8 @@ end)()
 			{}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30535] = {
 		mark = 20191121,
 		page_info = "",
@@ -78702,8 +78991,6 @@ end)()
 			{}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30540] = {
 		mark = 20200312,
 		page_info = "",
@@ -83000,6 +83287,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[30863] = {
 		mark = 20230406,
 		page_info = "",
@@ -83504,8 +83793,6 @@ end)()
 			ui_name = "NewServerLoginPage"
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[30868] = {
 		mark = 20230406,
 		page_info = "",
@@ -88954,6 +89241,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1000027] = {
 		mark = 20261008,
 		page_info = "",
@@ -89124,8 +89413,6 @@ end)()
 			bg = 2
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1000032] = {
 		mark = 20261008,
 		page_info = "",
@@ -92086,6 +92373,8 @@ end)()
 			220008
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_template[1000153] = {
 		mark = 20261203,
 		page_info = "",
@@ -92230,8 +92519,6 @@ end)()
 		page_core = "",
 		config_data = {}
 	}
-end)()
-(function ()
 	pg.base.activity_template[1000158] = {
 		mark = 20261203,
 		page_info = "",

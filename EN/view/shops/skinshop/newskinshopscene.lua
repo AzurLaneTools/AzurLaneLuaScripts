@@ -385,7 +385,7 @@ slot0.SetUp = function(slot0)
 end
 
 slot0.UpdateTitle = function(slot0, slot1)
-	slot0.title.sprite = GetSpriteFromAtlas("ui/SkinShopUI_atlas", ({
+	slot0.title.sprite = LoadSprite("ui/SkinShopUI_atlas", ({
 		"huanzhuangshagndian",
 		"title_01",
 		"title_01"
@@ -393,7 +393,7 @@ slot0.UpdateTitle = function(slot0, slot1)
 
 	slot0.title:SetNativeSize()
 
-	slot0.titleEn.sprite = GetSpriteFromAtlas("ui/SkinShopUI_atlas", ({
+	slot0.titleEn.sprite = LoadSprite("ui/SkinShopUI_atlas", ({
 		"huanzhuangshagndian_en",
 		"title_en_01",
 		"title_en_01"
@@ -417,7 +417,7 @@ slot8 = function(slot0, slot1)
 		slot4 = "text_" .. slot2[slot3].res
 	end
 
-	LoadSpriteAtlasAsync("SkinClassified", slot4 .. "01", function (slot0)
+	LoadSpriteAsync("SkinClassified", slot4 .. "01", function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -427,7 +427,7 @@ slot8 = function(slot0, slot1)
 
 		slot1:SetNativeSize()
 	end)
-	LoadSpriteAtlasAsync("SkinClassified", slot4, function (slot0)
+	LoadSpriteAsync("SkinClassified", slot4, function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -658,7 +658,6 @@ slot0.OnInitItem = function(slot0, slot1)
 
 		uv0:UpdateSelected(true)
 		uv1:UpdateMainView(uv0.commodity)
-		uv1:GCHandle()
 	end, SFX_PANEL)
 
 	slot0.cards[slot1] = slot2
@@ -681,16 +680,6 @@ slot0.OnUpdateItem = function(slot0, slot1, slot2)
 		slot0.triggerFirstCard = nil
 
 		triggerButton(slot3._go)
-	end
-end
-
-slot0.GCHandle = function(slot0)
-	uv0.GCCNT = (uv0.GCCNT or 0) + 1
-
-	if uv0.GCCNT == 3 then
-		gcAll()
-
-		uv0.GCCNT = 0
 	end
 end
 

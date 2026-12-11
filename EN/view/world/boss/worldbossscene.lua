@@ -227,9 +227,9 @@ slot0.LoadEffect = function(slot0, slot1)
 
 		slot3:LoadingOn()
 
-		slot3 = PoolMgr.GetInstance()
+		slot3 = slot0._loader
 
-		slot3:GetUI("gondouBoss_huoxing", true, function (slot0)
+		slot3:GetPrefab("ui/gondouBoss_huoxing", "", true, function (slot0)
 			pg.UIMgr.GetInstance():LoadingOff()
 
 			uv0.fireEffect = slot0
@@ -243,10 +243,6 @@ slot0.LoadEffect = function(slot0, slot1)
 end
 
 slot0.willExit = function(slot0)
-	if slot0.fireEffect then
-		PoolMgr.GetInstance():ReturnUI("gondouBoss_huoxing", slot0.fireEffect)
-	end
-
 	if slot0.bossProxy then
 		slot0:RemoveListeners()
 	end

@@ -16,22 +16,20 @@ end
 slot0.Init = function(slot0)
 	slot0.uiBtn = findTF(slot0._tf, "btn")
 	slot3 = pg.activity_secret_template[EasterEggTools.GetTemplateCfgID(EasterEggTools.GetActivity(), slot0.scene)]
+	slot4 = slot0:GetLoader()
+	slot7 = slot0:GetLoader()
 
-	LoadAndInstantiateAsync("ui", slot3.resource, function (slot0)
-		if not IsNil(uv0._go) then
-			slot1 = slot0.transform
+	slot4:RegisterInst(slot0._tf, slot7:GetPrefab("ui/" .. slot3.resource, "", true, function (slot0)
+		slot1 = slot0.transform
 
-			slot1:SetParent(uv0._tf, false)
+		slot1:SetParent(uv0._tf, false)
 
-			slot2 = uv1.resource_transform
-			slot1.localPosition = Vector3(slot2[1][1], slot2[1][2], slot2[1][3])
-			slot1.localEulerAngles = Vector3(slot2[2][1], slot2[2][2], slot2[2][3])
-			slot1.localScale = Vector3(slot2[3][1], slot2[3][2], slot2[3][3])
-			uv0.btnEffectGo = slot0
-		else
-			Object.Destroy(slot0)
-		end
-	end)
+		slot2 = uv1.resource_transform
+		slot1.localPosition = Vector3(slot2[1][1], slot2[1][2], slot2[1][3])
+		slot1.localEulerAngles = Vector3(slot2[2][1], slot2[2][2], slot2[2][3])
+		slot1.localScale = Vector3(slot2[3][1], slot2[3][2], slot2[3][3])
+		uv0.btnEffectGo = slot0
+	end))
 
 	slot4 = tf(slot0.uiBtn)
 	slot5 = slot3.resource_transform
@@ -62,29 +60,31 @@ slot0.Init = function(slot0)
 				slot1 = pg.UIMgr.GetInstance()
 
 				slot1:LoadingOn(false)
-				LoadAndInstantiateAsync("ui", uv0.effect, function (slot0)
-					if not IsNil(uv0._go) then
-						slot1 = slot0.transform
 
-						slot1:SetParent(uv0._tf, false)
+				slot1 = uv0
+				slot1 = slot1:GetLoader()
+				slot4 = uv0
+				slot4 = slot4:GetLoader()
 
-						slot2 = uv1.effect_transform
-						slot1.localPosition = Vector3(slot2[1][1], slot2[1][2], slot2[1][3])
-						slot1.localEulerAngles = Vector3(slot2[2][1], slot2[2][2], slot2[2][3])
-						slot1.localScale = Vector3(slot2[3][1], slot2[3][2], slot2[3][3])
-						uv0.btnEffectGo2 = slot0
-						slot3 = uv0
+				slot1:RegisterInst(uv0._tf, slot4:GetPrefab("ui/" .. uv1.effect, "", true, function (slot0)
+					slot1 = slot0.transform
 
-						slot3:AddHideEasterEggTimer(EasterEggTools.GetHideBtnTime(), function ()
-							setActive(uv0.btnEffectGo2, false)
-							uv0:StopEasterEggTimer()
-							pg.UIMgr.GetInstance():LoadingOff()
-							uv1()
-						end)
-					else
-						Object.Destroy(slot0)
-					end
-				end)
+					slot1:SetParent(uv0._tf, false)
+
+					slot2 = uv1.effect_transform
+					slot1.localPosition = Vector3(slot2[1][1], slot2[1][2], slot2[1][3])
+					slot1.localEulerAngles = Vector3(slot2[2][1], slot2[2][2], slot2[2][3])
+					slot1.localScale = Vector3(slot2[3][1], slot2[3][2], slot2[3][3])
+					uv0.btnEffectGo2 = slot0
+					slot3 = uv0
+
+					slot3:AddHideEasterEggTimer(EasterEggTools.GetHideBtnTime(), function ()
+						setActive(uv0.btnEffectGo2, false)
+						uv0:StopEasterEggTimer()
+						pg.UIMgr.GetInstance():LoadingOff()
+						uv1()
+					end)
+				end))
 			end)
 		end
 
@@ -164,16 +164,14 @@ slot0.willExit = function(slot0)
 	slot0:StopEasterEggTimer()
 
 	if slot0.btnEffectGo then
-		Object.Destroy(slot0.btnEffectGo)
-
 		slot0.btnEffectGo = nil
 	end
 
 	if slot0.btnEffectGo2 then
-		Object.Destroy(slot0.btnEffectGo2)
-
 		slot0.btnEffectGo2 = nil
 	end
+
+	slot0:GetLoader():RemoveInst(slot0._tf)
 end
 
 return slot0

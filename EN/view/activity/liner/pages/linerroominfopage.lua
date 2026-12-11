@@ -137,7 +137,7 @@ slot0.ShowInfo = function(slot0, slot1, slot2, slot3)
 		})
 	end
 
-	setImageSprite(slot0.iconTF, GetSpriteFromAtlas("ui/linermainui_atlas", slot4), true)
+	setImageSprite(slot0.iconTF, LoadSprite("ui/linermainui_atlas", slot4), true)
 	switch(slot0.curTime:GetType(), {
 		[LinerTime.TYPE.EXPLORE] = function ()
 			uv0:ShowRoomInfos()

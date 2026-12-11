@@ -1,5 +1,4 @@
 slot0 = class("MapBuilderSP", import(".MapBuilder"))
-slot1 = import("Mgr/Pool/PoolPlural")
 slot0.DISPLAY = {
 	STORY = 2,
 	BATTLE = 1
@@ -59,16 +58,16 @@ slot0.OnInit = function(slot0)
 	setActive(slot0.unreleasedNodeTpl, false)
 
 	slot0.pools = {
-		[slot0.storyNodeTpl] = uv0.New(go(slot0.storyNodeTpl), 0),
-		[slot0.oneLineTpl] = uv0.New(go(slot0.oneLineTpl), 0),
-		[slot0.branchHeadTpl] = uv0.New(go(slot0.branchHeadTpl), 0),
-		[slot0.branchCenterTpl] = uv0.New(go(slot0.branchCenterTpl), 0),
-		[slot0.branchUpTpl] = uv0.New(go(slot0.branchUpTpl), 0),
-		[slot0.branchDownTpl] = uv0.New(go(slot0.branchDownTpl), 0),
-		[slot0.unionTailTpl] = uv0.New(go(slot0.unionTailTpl), 0),
-		[slot0.unionCenterTpl] = uv0.New(go(slot0.unionCenterTpl), 0),
-		[slot0.unionUpTpl] = uv0.New(go(slot0.unionUpTpl), 0),
-		[slot0.unionDownTpl] = uv0.New(go(slot0.unionDownTpl), 0)
+		[slot0.storyNodeTpl] = PoolUtil.New(go(slot0.storyNodeTpl), 0),
+		[slot0.oneLineTpl] = PoolUtil.New(go(slot0.oneLineTpl), 0),
+		[slot0.branchHeadTpl] = PoolUtil.New(go(slot0.branchHeadTpl), 0),
+		[slot0.branchCenterTpl] = PoolUtil.New(go(slot0.branchCenterTpl), 0),
+		[slot0.branchUpTpl] = PoolUtil.New(go(slot0.branchUpTpl), 0),
+		[slot0.branchDownTpl] = PoolUtil.New(go(slot0.branchDownTpl), 0),
+		[slot0.unionTailTpl] = PoolUtil.New(go(slot0.unionTailTpl), 0),
+		[slot0.unionCenterTpl] = PoolUtil.New(go(slot0.unionCenterTpl), 0),
+		[slot0.unionUpTpl] = PoolUtil.New(go(slot0.unionUpTpl), 0),
+		[slot0.unionDownTpl] = PoolUtil.New(go(slot0.unionDownTpl), 0)
 	}
 	slot0.nodeTplWidth = slot0.storyNodeTpl.rect.width
 	slot0.oneLineWidth = slot0.oneLineTpl.rect.width
@@ -271,7 +270,7 @@ slot0.UpdateView = function(slot0)
 		setText(slot0.sceneParent.chapterName, slot2[1])
 	end
 
-	slot0.sceneParent.loader:GetSpriteQuiet("chapterno", "chapter" .. slot1:getMapTitleNumber(), slot0.sceneParent.chapterNoTitle, true)
+	slot0._loader:GetImageSprite("chapterno", "chapter" .. slot1:getMapTitleNumber(), slot0.sceneParent.chapterNoTitle, true)
 
 	slot0.contextData.displayMode = slot0.contextData.displayMode or uv0.DISPLAY.BATTLE
 
@@ -500,7 +499,7 @@ slot0.UpdateMapItem = function(slot0, slot1, slot2)
 	if slot29 then
 		slot34 = slot30:GetComponent(typeof(CanvasGroup))
 
-		slot0.sceneParent.loader:GetSprite("ui/levelmainscene_atlas", slot2:GetDailyBonusIconName(), slot31)
+		slot0._loader:GetImageSprite("ui/levelmainscene_atlas", slot2:GetDailyBonusIconName(), slot31)
 
 		if slot32 and slot0.bonusPtIconPath then
 			if slot33 then
@@ -585,9 +584,9 @@ slot0.RecyclePools = function(slot0)
 	slot0.storyNodeTFsById = {}
 end
 
-slot2 = 1
-slot3 = 2
-slot4 = 3
+slot1 = 1
+slot2 = 2
+slot3 = 3
 
 slot0.UpdateStoryNodeStatus = function(slot0)
 	slot1 = 0
@@ -1010,15 +1009,14 @@ slot0.UpdateStory = function(slot0)
 
 		setText(slot17:Find("text"), slot20:GetDisplayName())
 
-		slot18 = ResourceMgr.Inst
-		slot21 = slot0.spStoryUnreleasedNode
+		slot20 = slot0.spStoryUnreleasedNode
 
-		slot18:getAssetAsync("ui/" .. slot21:GetCleanAnimator(), "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-			slot1 = Instantiate(slot0)
+		LoadAnyAsync("ui/" .. slot20:GetCleanAnimator(), nil, typeof(GameObject), function (slot0)
+			slot1 = slot0
 			tf(slot1).localPosition = Vector3.New(-525, 0, 380)
 
 			setParent(slot1, uv0)
-		end), true, true)
+		end)
 	end
 
 	for slot21 = 1, #slot0.spStoryNodes do

@@ -26,8 +26,8 @@ end
 
 slot0.UpdateStyle = function(slot0, slot1)
 	slot3 = slot1:GetBanner()
-	slot0.ico.sprite = GetSpriteFromAtlas("ActivityRemaster/" .. slot3, "banner")
-	slot0.title.sprite = GetSpriteFromAtlas("ActivityRemaster/" .. slot3, "title")
+	slot0.ico.sprite = LoadSprite("ActivityRemaster/" .. slot3, "banner")
+	slot0.title.sprite = LoadSprite("ActivityRemaster/" .. slot3, "title")
 
 	triggerToggle(slot0.finishToggle, slot1:IsFinish())
 end

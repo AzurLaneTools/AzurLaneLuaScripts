@@ -537,7 +537,14 @@ pg.activity_sp_story.all = {
 	582,
 	583,
 	584,
-	585
+	585,
+	591,
+	592,
+	593,
+	594,
+	595,
+	596,
+	597
 }
 pg.base = pg.base or {}
 pg.base.activity_sp_story = {}
@@ -11577,6 +11584,223 @@ end)()
 				4,
 				584
 			}
+		}
+	}
+	pg.base.activity_sp_story[591] = {
+		story_type = 1,
+		pre_event = "",
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_gaotaqiangwei_1",
+		name = "EP-1 Voices of Pedrería",
+		story = "XIAZHONGXUMU1",
+		change_bgm = "Theme-brokenworld-sad",
+		id = 591,
+		lock = {
+			{
+				6,
+				28001
+			},
+			{
+				6,
+				28002
+			}
+		},
+		unlock_conditions = {
+			"Complete day 1 event missions",
+			"Complete day 1 event missions"
+		}
+	}
+	pg.base.activity_sp_story[592] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_yuhui_2",
+		name = "EP-2 Game of Black and White I",
+		story = "XIAZHONGXUMU2",
+		change_bgm = "story-ironblood-strong",
+		id = 592,
+		pre_event = {
+			591
+		},
+		lock = {
+			{
+				4,
+				591
+			},
+			{
+				6,
+				28003
+			},
+			{
+				6,
+				28004
+			}
+		},
+		unlock_conditions = {
+			"Clear EP-1",
+			"Complete day 2 event missions",
+			"Complete day 2 event missions"
+		}
+	}
+	pg.base.activity_sp_story[593] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_zhuiluo_2",
+		name = "EP-3 Game of Black and White II",
+		story = "XIAZHONGXUMU3",
+		change_bgm = "Story-weimu-link",
+		id = 593,
+		pre_event = {
+			592
+		},
+		lock = {
+			{
+				4,
+				592
+			},
+			{
+				6,
+				28005
+			},
+			{
+				6,
+				28006
+			}
+		},
+		unlock_conditions = {
+			"Clear EP-2",
+			"Complete day 3 event missions",
+			"Complete day 3 event missions"
+		}
+	}
+	pg.base.activity_sp_story[594] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_hrr_3",
+		name = "EP-4 Game of Black and White III",
+		story = "XIAZHONGXUMU4",
+		change_bgm = "Story-hrr",
+		id = 594,
+		pre_event = {
+			593
+		},
+		lock = {
+			{
+				4,
+				593
+			},
+			{
+				6,
+				28007
+			},
+			{
+				6,
+				28008
+			}
+		},
+		unlock_conditions = {
+			"Clear EP-3",
+			"Complete day 4 event missions",
+			"Complete day 4 event missions"
+		}
+	}
+	pg.base.activity_sp_story[595] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_guild_blue",
+		name = "EP-5 Tiny Thorns",
+		story = "XIAZHONGXUMU5",
+		change_bgm = "Story-royalnavy-serious",
+		id = 595,
+		pre_event = {
+			594
+		},
+		lock = {
+			{
+				4,
+				594
+			},
+			{
+				6,
+				28009
+			},
+			{
+				6,
+				28010
+			}
+		},
+		unlock_conditions = {
+			"Clear EP-4",
+			"Complete day 5 event missions",
+			"Complete day 5 event missions"
+		}
+	}
+	pg.base.activity_sp_story[596] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_deepecho_9",
+		name = "EP-6 Anomaly of the Neversetting Sun",
+		story = "XIAZHONGXUMU6",
+		change_bgm = "Beverly_short_inst",
+		id = 596,
+		pre_event = {
+			595
+		},
+		lock = {
+			{
+				4,
+				595
+			},
+			{
+				6,
+				28011
+			},
+			{
+				6,
+				28012
+			}
+		},
+		unlock_conditions = {
+			"Clear EP-5",
+			"Complete day 6 event missions",
+			"Complete day 6 event missions"
+		}
+	}
+	pg.base.activity_sp_story[597] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		change_background = "bg_deepecho_15",
+		name = "EP-7 Breakthrough",
+		story = "XIAZHONGXUMU7",
+		change_bgm = "Theme-richard",
+		id = 597,
+		pre_event = {
+			596
+		},
+		lock = {
+			{
+				4,
+				596
+			},
+			{
+				6,
+				28013
+			},
+			{
+				6,
+				28014
+			}
+		},
+		unlock_conditions = {
+			"Clear EP-6",
+			"Complete day 7 event missions",
+			"Complete day 7 event missions"
 		}
 	}
 end)()

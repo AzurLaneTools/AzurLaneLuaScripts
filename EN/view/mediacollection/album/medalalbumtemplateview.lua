@@ -89,8 +89,8 @@ slot0.SetMedalGroupData = function(slot0, slot1)
 	for slot6 = 1, slot0.MEDAL_COUNT do
 		slot7 = slot2[slot6]
 
-		LoadImageSpriteAsync("activitymedal/" .. slot7 .. "_l", slot0.slots[slot6].slot, true)
-		LoadImageSpriteAsync("activitymedal/" .. slot7, slot0.slots[slot6].active, true)
+		LoadImageSpriteAsync("activitymedal/" .. slot7 .. "_l", "", slot0.slots[slot6].slot, true)
+		LoadImageSpriteAsync("activitymedal/" .. slot7, "", slot0.slots[slot6].active, true)
 	end
 end
 
@@ -104,8 +104,6 @@ end
 
 slot0.init = function(slot0)
 	slot0:FindUI()
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.FindUI = function(slot0)
@@ -172,25 +170,22 @@ slot0.AddListener = function(slot0)
 			helps = slot0
 		})
 	end)
-	onButton(slot0, slot0.medalLock, function ()
-		slot0 = uv0.currentMedalGroup:getConfig("item_show")[2]
 
-		uv0:emit(BaseUI.ON_DROP, {
-			type = slot0[1],
-			id = slot0[2],
-			count = slot0[3]
-		})
+	slot1 = function(slot0)
+		if not uv0.currentMedalGroup:getConfig("item_show") or not slot1[slot0] or not slot2[1] then
+			return
+		end
+
+		uv0:emit(BaseUI.ON_DROP, Drop.Create(slot2))
+	end
+
+	onButton(slot0, slot0.medalLock, function ()
+		uv0(2)
 	end, SFX_PANEL)
 
 	if slot0.trophyLock then
 		onButton(slot0, slot0.trophyLock, function ()
-			slot0 = uv0.currentMedalGroup:getConfig("item_show")[1]
-
-			uv0:emit(BaseUI.ON_DROP, {
-				type = slot0[1],
-				id = slot0[2],
-				count = slot0[3]
-			})
+			uv0(1)
 		end, SFX_PANEL)
 	end
 end
@@ -270,7 +265,6 @@ slot0.willExit = function(slot0)
 	slot0.medalDetailView:Dispose()
 	slot0.medalTaskView:Dispose()
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
-	slot0.loader:Clear()
 end
 
 return slot0

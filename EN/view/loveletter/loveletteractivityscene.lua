@@ -147,20 +147,18 @@ slot0.UpdatePainting = function(slot0)
 		return
 	end
 
-	if slot0.paint then
-		retPaintingPrefab(slot0.rtPainting, slot0.paint)
-
-		slot0.paint = nil
-	end
-
 	slot0.paint = slot3
 
-	setPaintingPrefabAsync(slot0.rtPainting, slot0.paint, "mainNormal")
+	slot0._loader:GetPaintingPrefab({
+		slot0.rtPainting,
+		slot0.paint,
+		"mainNormal"
+	}, true, nil)
 end
 
 slot0.UpdateLoveLetterMedal = function(slot0, slot1)
 	setActive(slot0.btnGift:Find("tip"), getProxy(LoveLetterProxy):IsTipRealizeGift())
-	setLoveLetterMedal(slot1 or slot0.rtNow:Find("medal"), slot0.ll, {
+	slot0._loader:GetLoveLetterMedal(slot1 or slot0.rtNow:Find("medal"), slot0.ll, {
 		showPickUp = slot0.ll:CanLevelUp() and slot0.ll.level < slot0.ll:GetMaxLevel()
 	})
 	onButton(slot0, slot0.rtNow, function ()
@@ -212,19 +210,6 @@ slot0.onBackPressed = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	if slot0.paint then
-		retPaintingPrefab(slot0.rtPainting, slot0.paint)
-
-		slot0.paint = nil
-	end
-
-	if slot0.rtNow:Find("medal").childCount > 0 then
-		slot2 = slot0.rtNow
-
-		eachChild(slot2:Find("medal"), function (slot0, slot1)
-			returnLoveLetterMedal(slot0)
-		end)
-	end
 end
 
 return slot0

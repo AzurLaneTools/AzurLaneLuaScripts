@@ -6012,7 +6012,7 @@ _G.pg.base.gametip.world_boss_help_meta = {
 			info = [[
 - META Showdown Overview -
 
-From <color=#92fc63>9/4/2026 to 12/10/2026</color>, challenge Saratoga META to earn Sync Points. Sync Points can be used to obtain the limited character, <color=#92fc63>Saratoga META</color> as well as other great rewards.
+From <color=#92fc63>12/10/2026 to 3/11/2027</color>, challenge Le Terrible META to earn Sync Points. Sync Points can be used to obtain the limited character, <color=#92fc63>Le Terrible META</color> as well as other great rewards.
 <color=#ff5c5c>Note: Sync Points will expire after the event period ends.</color>
 
 - Acquiring and Analyzing META Coordinates -
@@ -6035,13 +6035,13 @@ Each META Showdown can have up to 30 participants.
 - Combat Instructions -
 · You cannot bring Meowfficers or submarines.
 · At the end of battle, no EXP is gained, and Morale will not be affected.
-· You cannot quit during an META Showdown. If connection is lost due to unstable network conditions, the following will occur:
+· You cannot quit during a META Showdown. If connection is lost due to unstable network conditions, the following will occur:
 a. If challenging a boss you discovered, you will spend 40 Oil (the first battle is still free), and any damage done will not count.
 b. If challenging someone else's boss, a challenge attempt will be used, but no rewards will be granted.
-<color=#92fc63>Please make sure your network conditions are stable before attempting an META Showdown!</color>
+<color=#92fc63>Please make sure your network conditions are stable before attempting a META Showdown!</color>
 
 - Artillery Support -
-From the 31st day of this META Showdown season onwards, whenever you begin an META Showdown, your fleet will gain an additional wave of artillery support. This artillery support will deal damage to the enemy and apply a special debuff that inflicts damage over time (this damage cannot be amplified by any bonus effects).
+From the 31st day of this META Showdown season onwards, whenever you begin a META Showdown, your fleet will gain an additional wave of artillery support. This artillery support will deal damage to the enemy and apply a special debuff that inflicts damage over time (this damage cannot be amplified by any bonus effects).
 The later in the META Showdown season it is, the greater the damage inflicted by this artillery support.
 *Artillery Support will only appear during META Showdown battles you discover, and will trigger with each challenge attempt.]]
 		}
@@ -22009,7 +22009,7 @@ _G.pg.base.gametip.meta_help = {
 			info = "Obtainable rewards from accumulating Sync Points can be viewed and claimed on each corresponding META ship's tab in the META Lab. Furthermore, upon obtaining enough Sync Points, you'll be able to recruit a META ship.\n\n"
 		},
 		{
-			info = "From <color=#92fc63>9/4/2026 to 12/10/2026</color>, challenge Saratoga META to earn Sync Points. Sync Points can be used to obtain the limited character, <color=#92fc63>Saratoga META</color> as well as other great rewards.\n\n"
+			info = "From <color=#92fc63>12/10/2026 to 3/11/2027</color>, challenge Le Terrible META to earn Sync Points. Sync Points can be used to obtain the limited character, <color=#92fc63>Le Terrible META</color> as well as other great rewards.\n\n"
 		},
 		{
 			info = "2. About Rigging Fortification:"
@@ -22027,7 +22027,7 @@ _G.pg.base.gametip.meta_help = {
 			info = "3. About Somatic Activation:"
 		},
 		{
-			info = "Much like ordinary ships, META ships can be upgraded and have their star rating increase. However, instead of Bulins, META ships require their own item called META Crystals."
+			info = "Much like ordinary ships, META ships can be upgraded and have their star rating increased. However, instead of Bulins, META ships require their own item called META Crystals."
 		},
 		{
 			info = "For more information, consult the tips on ordinary Limit Breaking.\n\n"
@@ -38181,7 +38181,7 @@ _G.pg.base.gametip.help_starLightAlbum = {
 		{
 			info = [[
 1.  The Commemorative Album tab has been added to the Memories screen.
-2.  During the event, you can complete event missions to receive <color=#92fc63>commemorative stickers</color>. Finishing your collection will award you with a limited furniture piece and a medal.
+2.  During the event, you can complete event missions to receive <color=#92fc63>commemorative stickers</color>. Finishing your collection will award you with a limited medal.
  Note:   While the event is available, tapping the <color=#92fc63>Commemoration button on the event banner or the Commemorative Album tab under Memories</color> will bring you to the commemorative stickers menu.
  Note:   Following the end of the event, <color=#92fc63>you can only access the stickers menu from the Commemorative Album tab under Memories</color>.
  Note:   Commemorative stickers are earned by completing event missions.
@@ -53087,4 +53087,14 @@ _G.pg.base.gametip.monthsign_timer = {
 
 _G.pg.base.gametip.world_shop_purchase_count = {
 	tip = "Stock"
+}
+
+
+_G.pg.base.gametip["261210_story_title"] = {
+	tip = "Prelude of the Entombed"
+}
+
+
+_G.pg.base.gametip["261210_story_title_en"] = {
+	tip = ""
 }

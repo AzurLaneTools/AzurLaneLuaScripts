@@ -30,7 +30,7 @@ slot0.initSelectUI = function(slot0)
 			setActive(findTF(uv0.selectGridList[slot0], "ad/use"), true)
 		end
 
-		GetSpriteFromAtlasAsync(CutFruitGameConst.ui_atlas, "char_" .. slot0, function (slot0)
+		LoadSpriteAsync(CutFruitGameConst.ui_atlas, "char_" .. slot0, function (slot0)
 			setImageSprite(uv0.selectCharTF, slot0, true)
 		end)
 
@@ -52,7 +52,7 @@ slot0.initSelectUI = function(slot0)
 		onButton(slot0._event, slot9, function ()
 			uv0(uv1)
 		end, SFX_CONFIRM)
-		GetSpriteFromAtlasAsync(CutFruitGameConst.ui_atlas, "char_grid_" .. slot7, function (slot0)
+		LoadSpriteAsync(CutFruitGameConst.ui_atlas, "char_grid_" .. slot7, function (slot0)
 			setImageSprite(findTF(uv0, "ad/char"), slot0, true)
 		end)
 		table.insert(slot0.selectGridList, slot9)
@@ -86,7 +86,7 @@ slot0.updateSelectUI = function(slot0)
 
 		if slot0.selectChar and slot0.selectChar == slot6 then
 			setActive(findTF(slot5, "ad/use"), true)
-			GetSpriteFromAtlasAsync(CutFruitGameConst.ui_atlas, "char_" .. slot6, function (slot0)
+			LoadSpriteAsync(CutFruitGameConst.ui_atlas, "char_" .. slot6, function (slot0)
 				setImageSprite(uv0.selectCharTF, slot0, true)
 			end)
 		else

@@ -29,7 +29,7 @@ slot0.init = function(slot0)
 	slot0.orderBtnIcon = slot0.orderBtn:Find("icon")
 	slot0.filterBtn = slot0._tf:Find("adpter/bottom/animroot/root/fliter_container/filter")
 	slot0.filterBtnTxt = slot0.filterBtn:Find("Text"):GetComponent(typeof(Image))
-	slot0.filterBtnTxt.sprite = GetSpriteFromAtlas("ui/NewBackYardDecorateUI_atlas", "text_default")
+	slot0.filterBtnTxt.sprite = LoadSprite("ui/NewBackYardDecorateUI_atlas", "text_default")
 
 	slot0.filterBtnTxt:SetNativeSize()
 
@@ -98,7 +98,7 @@ slot0.didEnter = function(slot0)
 			uv0.orderBtnIcon.localEulerAngles = Vector3(0, 0, 180)
 		end
 
-		uv0.orderBtnTxt.sprite = GetSpriteFromAtlas("ui/NewBackYardDecorateUI_atlas", slot1)
+		uv0.orderBtnTxt.sprite = LoadSprite("ui/NewBackYardDecorateUI_atlas", slot1)
 
 		uv0.orderBtnTxt:SetNativeSize()
 	end)(slot0.orderMode)
@@ -127,7 +127,7 @@ slot0.didEnter = function(slot0)
 
 		slot0:ShowFilterPanel(function (slot0)
 			slot1 = nil
-			uv0.filterBtnTxt.sprite = GetSpriteFromAtlas("ui/NewBackYardDecorateUI_atlas", i18n("backyard_sort_tag_price") == slot0 and "text_price" or i18n("backyard_sort_tag_comfortable") == slot0 and "text_comfortable" or i18n("backyard_sort_tag_size") == slot0 and "text_area" or "text_default")
+			uv0.filterBtnTxt.sprite = LoadSprite("ui/NewBackYardDecorateUI_atlas", i18n("backyard_sort_tag_price") == slot0 and "text_price" or i18n("backyard_sort_tag_comfortable") == slot0 and "text_comfortable" or i18n("backyard_sort_tag_size") == slot0 and "text_area" or "text_default")
 
 			uv0.filterBtnTxt:SetNativeSize()
 		end)

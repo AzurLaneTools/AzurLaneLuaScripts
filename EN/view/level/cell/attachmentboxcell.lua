@@ -17,18 +17,22 @@ slot0.Update = function(slot0)
 			function (slot0)
 				slot1 = uv0
 				slot1 = slot1:GetLoader()
+				slot4 = uv0
+				slot4 = slot4:GetLoader()
 
-				slot1:GetPrefab("boxprefab/" .. uv1.icon, uv1.icon, function (slot0)
+				slot1:RegisterInst(uv0.tf, slot4:GetPrefab("boxprefab/" .. uv1.icon, uv1.icon, true, function (slot0)
 					uv0 = slot0
 
 					uv1()
-				end)
+				end))
 			end,
 			function (slot0)
 				slot1 = uv0
 				slot1 = slot1:GetLoader()
+				slot4 = uv0
+				slot4 = slot4:GetLoader()
 
-				slot1:GetPrefab("leveluiview/tpl_box", "tpl_box", function (slot0)
+				slot1:RegisterInst(uv0.tf, slot4:GetPrefab("leveluiview/tpl_box", "", true, function (slot0)
 					uv0 = slot0
 
 					setParent(tf(uv0), uv1.tf)
@@ -42,12 +46,16 @@ slot0.Update = function(slot0)
 					uv1.box = uv0
 
 					uv3()
-				end)
+				end))
 			end
 		}, function ()
-			setParent(uv0, tf(uv1):Find("icon"))
-			uv2:ResetCanvasOrder()
-			uv2:Update()
+			if IsNil(uv0.tf) then
+				return
+			end
+
+			setParent(uv1, tf(uv2):Find("icon"))
+			uv0:ResetCanvasOrder()
+			uv0:Update()
 		end)
 	end
 

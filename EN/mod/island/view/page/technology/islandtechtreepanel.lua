@@ -75,7 +75,7 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 
 	setTextColor(slot2:Find("name/Text"), Color.NewHex(slot6 and "1b3650" or "ffffff"))
 	setTextColor(slot2:Find("name/ScrollText"), Color.NewHex(slot6 and "1b3650" or "ffffff"))
-	LoadImageSpriteAsync("island/IslandTechnology/" .. slot4:getConfig("tech_icon"), slot2:Find("icon"), true)
+	LoadImageSpriteAsync("island/IslandTechnology/" .. slot4:getConfig("tech_icon"), "", slot2:Find("icon"), true)
 	setImageColor(slot2:Find("icon"), Color.NewHex(slot6 and "455a81" or "ffffff"))
 	setActive(slot2:Find("icon"), slot5 ~= IslandTechnology.STATUS.STUDYING and slot5 ~= IslandTechnology.STATUS.RECEIVE)
 	eachChild(slot2:Find("back"), function (slot0)

@@ -56,7 +56,7 @@ slot0.OnUpdateFlush = function(slot0)
 			function (slot0)
 				uv0.printCount = uv0.printCount % #uv1 + 1
 
-				LoadSpriteAtlasAsync("clutter/springfestivalmainpage_" .. uv1[uv0.printCount], nil, function (slot0)
+				LoadSpriteAsync("clutter/springfestivalmainpage_" .. uv1[uv0.printCount], nil, function (slot0)
 					if IsNil(uv0.rtPrint) then
 						return
 					else
@@ -72,7 +72,7 @@ slot0.OnUpdateFlush = function(slot0)
 				function (slot0)
 					uv0.printCount = uv0.printCount % #uv1 + 1
 
-					LoadSpriteAtlasAsync("clutter/springfestivalmainpage_" .. uv1[uv0.printCount], nil, function (slot0)
+					LoadSpriteAsync("clutter/springfestivalmainpage_" .. uv1[uv0.printCount], nil, function (slot0)
 						if IsNil(uv0.rtPrint) then
 							return
 						else

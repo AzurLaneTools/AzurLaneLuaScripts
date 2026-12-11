@@ -25,11 +25,12 @@ slot0.Fields = {
 	rtCells = "userdata",
 	displayRangeLines = "table",
 	wsTimer = "table",
-	displayRangeTimer = "table",
+	panelRequest = "table",
 	transportDisplay = "number",
 	wsMapItems = "table",
 	rangeVisible = "boolean",
 	wsMapTransports = "table",
+	displayRangeTimer = "table",
 	rtEffectC = "userdata"
 }
 slot0.Listeners = {
@@ -98,16 +99,21 @@ slot0.Unload = function(slot0)
 	slot0.wsMapResource:Unload()
 
 	if slot0.transform then
-		PoolMgr.GetInstance():ReturnPrefab("world/object/world_plane", "world_plane", slot0.transform.gameObject, true)
-
 		slot0.transform = nil
+	end
+
+	if slot0.panelRequest then
+		slot0:GetLoader():CancelRequest(slot0.panelRequest)
+
+		slot0.panelRequest = nil
 	end
 end
 
 slot0.InitPlane = function(slot0, slot1)
-	slot2 = PoolMgr.GetInstance()
+	assert(not slot0.panelRequest)
 
-	slot2:GetPrefab("world/object/world_plane", "world_plane", true, function (slot0)
+	slot2 = slot0:GetLoader()
+	slot0.panelRequest = slot2:GetPrefab("world/object/world_plane", "world_plane", true, function (slot0)
 		uv0.transform = slot0.transform
 
 		setActive(uv0.transform, false)
@@ -128,7 +134,7 @@ slot0.InitPlane = function(slot0, slot1)
 		slot3.anchoredPosition3D = Vector3(slot2.offsetx, slot2.offsety, slot2.offsetz) + WorldConst.DefaultMapOffset
 
 		setImageAlpha(slot3:Find("display"):Find("mask/sea"), 0)
-		GetSpriteFromAtlasAsync("chapter/pic/" .. slot2.assetSea, slot2.assetSea, function (slot0)
+		LoadSpriteAsync("chapter/pic/" .. slot2.assetSea, slot2.assetSea, function (slot0)
 			if uv0 then
 				setImageSprite(uv0, slot0, false)
 				setImageAlpha(uv0, 1)

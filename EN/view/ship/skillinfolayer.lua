@@ -94,7 +94,7 @@ slot0.showBase = function(slot0)
 	slot2 = slot0.contextData.skillOnShip
 
 	setText(slot0.skillInfoName, getSkillName(slot1))
-	LoadImageSpriteAsync("skillicon/" .. getSkillConfig(slot1).icon, slot0.skillInfoIcon)
+	LoadImageSpriteAsync("skillicon/" .. getSkillConfig(slot1).icon, "", slot0.skillInfoIcon)
 	setActive(slot0.upgradeBtn, not slot0.contextData.fromNewShip and slot2 and slot2.level < #slot3 and slot2.id ~= 22262 and slot2.id ~= 22261)
 
 	slot6, slot7 = nil

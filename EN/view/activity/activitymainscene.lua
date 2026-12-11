@@ -119,8 +119,8 @@ slot0.init = function(slot0)
 			slot2.name = slot3.id
 
 			if slot3:getConfig("title_res_tag") then
-				setImageSprite(slot2:Find("off/text"), GetSpriteFromAtlas("activityuitable/" .. slot4 .. "_text", "") or GetSpriteFromAtlas("activityuitable/activity_text", ""), true)
-				setImageSprite(slot2:Find("on/text"), GetSpriteFromAtlas("activityuitable/" .. slot4 .. "_text_selected", "") or GetSpriteFromAtlas("activityuitable/activity_text_selected", ""), true)
+				setImageSprite(slot2:Find("off/text"), LoadSprite("activityuitable/" .. slot4 .. "_text", "") or LoadSprite("activityuitable/activity_text", ""), true)
+				setImageSprite(slot2:Find("on/text"), LoadSprite("activityuitable/" .. slot4 .. "_text_selected", "") or LoadSprite("activityuitable/activity_text_selected", ""), true)
 				setActive(slot2:Find("red"), slot3:readyToAchieve())
 				onToggle(uv0, slot2, function (slot0)
 					if slot0 then
@@ -381,7 +381,7 @@ slot0.updateEntrances = function(slot0)
 			end
 
 			setActive(slot2:Find("tip"), slot5)
-			LoadImageSpriteAsync("activitybanner/" .. slot4, slot2)
+			LoadImageSpriteAsync("activitybanner/" .. slot4, "", slot2)
 		end
 	end)
 	slot0.entranceList:align(math.max(#uv0.GetOnShowEntranceData(), 5))
@@ -482,9 +482,9 @@ end
 
 slot0.getBonusWindow = function(slot0, slot1, slot2)
 	if not slot0._tf:Find(slot1) then
-		slot4 = PoolMgr.GetInstance()
+		slot4 = slot0._loader
 
-		slot4:GetUI("ActivitybonusWindow", true, function (slot0)
+		slot4:GetPrefab("ui/ActivitybonusWindow", "", true, function (slot0)
 			SetParent(slot0, uv0._tf, false)
 
 			slot0.name = uv1

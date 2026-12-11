@@ -302,7 +302,7 @@ slot0.updateEquipmentPanel = function(slot0, slot1, slot2, slot3)
 
 	slot7 = findTF(slot4, "equip")
 
-	setImageSprite(findTF(slot7, "bg"), GetSpriteFromAtlas("ui/equipmentinfoui_atlas", "equip_bg_" .. ItemRarity.Rarity2Print(slot2:GetRarity())))
+	setImageSprite(findTF(slot7, "bg"), LoadSprite("ui/equipmentinfoui_atlas", "equip_bg_" .. ItemRarity.Rarity2Print(slot2:GetRarity())))
 	updateSpWeapon(slot7, slot2, {
 		noIconColorful = true
 	})

@@ -145,7 +145,11 @@ slot0.updatePaint = function(slot0, slot1)
 		slot8 = pg.ship_data_statistics[slot6].english_name
 		slot11 = slot0.shipTF[slot5]
 
-		setPaintingPrefabAsync(slot11:Find("Mask/Paint"), Ship.getPaintingName(slot6), "build", function ()
+		slot0._loader:GetPaintingPrefab({
+			slot11:Find("Mask/Paint"),
+			Ship.getPaintingName(slot6),
+			"build"
+		}, true, function ()
 			slot4 = (uv1 == 2 and uv2.material2 or uv2.material1):GetComponent(typeof(Image)).material
 
 			slot4:SetFloat("_Range", uv1 == 2 and 0.9 or -0.57)

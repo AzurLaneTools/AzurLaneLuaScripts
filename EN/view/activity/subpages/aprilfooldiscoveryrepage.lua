@@ -182,7 +182,7 @@ slot0.OnUpdateFlush = function(slot0)
 				})
 			end
 		end)
-		slot0.loader:GetSprite("UI/ActivityUIPage/AprilFoolDiscoveryRePage_atlas", uv0[slot12], slot10:Find("state"))
+		slot0._loader:GetImageSprite("UI/ActivityUIPage/AprilFoolDiscoveryRePage_atlas", uv0[slot12], slot10:Find("state"))
 		setActive(slot10:Find("character"), slot12 == 3)
 	end
 

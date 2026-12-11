@@ -10,7 +10,7 @@ end
 
 slot0.Update = function(slot0, slot1, slot2, slot3)
 	slot0.titleImg.text = slot1:getConfig("name")
-	slot0.iconImag.sprite = GetSpriteFromAtlas("GuildTechnology", slot1.id)
+	slot0.iconImag.sprite = LoadSprite("GuildTechnology", slot1.id)
 	slot0.descTxt.text = slot1:GetDesc()
 	slot7 = slot1:GetState()
 

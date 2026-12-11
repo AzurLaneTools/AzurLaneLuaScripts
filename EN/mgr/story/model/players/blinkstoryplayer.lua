@@ -56,7 +56,7 @@ slot0.ClearTarget = function(slot0)
 end
 
 slot0.LoadOpenEyeEffect = function(slot0, slot1)
-	LoadAndInstantiateAsync("effect", "openEye", function (slot0)
+	LoadAnyAsync("effect/openEye", "", typeof(GameObject), function (slot0)
 		setParent(slot0, uv0.topEffectTr)
 
 		slot0.transform.localScale = Vector3.one

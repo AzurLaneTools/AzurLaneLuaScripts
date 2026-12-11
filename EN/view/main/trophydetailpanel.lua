@@ -62,9 +62,9 @@ slot0.UpdateTrophy = function(slot0, slot1)
 	end
 
 	removeAllChildren(slot0._conditionList)
-	LoadImageSpriteAsync("medal/" .. slot1:getConfig("icon"), slot0._medalIcon, true)
+	LoadImageSpriteAsync("medal/" .. slot1:getConfig("icon"), "", slot0._medalIcon, true)
 	SetActive(slot0._lock, not slot1:isClaimed())
-	LoadImageSpriteAsync("medal/" .. slot1:getConfig("label"), slot0._nameLabel, true)
+	LoadImageSpriteAsync("medal/" .. slot1:getConfig("label"), "", slot0._nameLabel, true)
 
 	slot2 = function(slot0, slot1)
 		setText(findTF(slot0, "desc"), slot1:getConfig("condition"))

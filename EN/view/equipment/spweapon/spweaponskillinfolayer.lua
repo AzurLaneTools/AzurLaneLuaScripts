@@ -71,7 +71,7 @@ slot0.showBase = function(slot0)
 	slot4 = getSkillConfig(slot1)
 
 	assert(slot4)
-	LoadImageSpriteAsync("skillicon/" .. slot4.icon, slot0.skillInfoIcon)
+	LoadImageSpriteAsync("skillicon/" .. slot4.icon, "", slot0.skillInfoIcon)
 	setActive(slot0.upgradeBtn, false)
 	setActive(slot0.metaBtn, false)
 end

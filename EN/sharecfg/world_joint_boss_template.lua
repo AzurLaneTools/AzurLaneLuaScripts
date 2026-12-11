@@ -26,7 +26,8 @@ pg.world_joint_boss_template.all = {
 	21,
 	22,
 	23,
-	24
+	24,
+	25
 }
 pg.base = pg.base or {}
 pg.base.world_joint_boss_template = {}
@@ -643,6 +644,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[19] = {
 		name = "Kawakaze META",
 		boss_level_id = 271,
+		state = "always",
 		item_id = 100000,
 		painting = "jiangfeng",
 		meta_id = 970108,
@@ -657,32 +659,6 @@ pg.base.world_joint_boss_template = {}
 				"Shadows of the Past",
 				3,
 				"\nEvery 10 times that the cross slash of Nitouryuu - Sunset Glow hits and deals DMG, and every time Kawakaze META loses 20.0% of her max HP: summons a Bloody Shadow, <color=#92fc63>increases Kawakaze META's FP and TRP, and increases the activation frequency of Nitouryuu - Sunset Glow</color>."
-			}
-		},
-		state = {
-			{
-				{
-					2025,
-					6,
-					5
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2025,
-					9,
-					3
-				},
-				{
-					23,
-					59,
-					59
-				}
 			}
 		},
 		p_offset = {
@@ -998,6 +974,69 @@ During battle, orbital support weapons will appear:
 		p_offset_other = {
 			261,
 			523,
+			0.7,
+			0.7
+		}
+	}
+	pg.base.world_joint_boss_template[25] = {
+		name = "Le Terrible META",
+		boss_level_id = 361,
+		item_id = 100000,
+		painting = "kebu",
+		meta_id = 970115,
+		id = 25,
+		description = {
+			{
+				"Administrator of the Bibliothèque",
+				1,
+				"During combat, Le Terrible META uses tomes to invoke spells and unleash attacks. Each invocation takes 5 seconds and can be interrupted if she takes enough DMG during the invocation. If the invocation is successful, <color=#92fc63>she will unleash a magical spell depending on her percentage of remaining HP</color>, and her DMG increases by 5.0% until the end of battle.\n<color=#92fc63>The magic spell she uses changes depending on her percentage of remaining HP, with the following ranges: over 70.0% HP, between 40.0%-70.0% HP, and below 40.0% HP</color>, corresponding to <color=#ff0000>Fire</color>, <color=#00ffff>Ice</color>, and <color=#ff00ff>Thunder</color>, respectively.\nRegardless of whether an invocation is successful or interrupted, Le Terrible META will attempt to invoke another spell 10s after the start of the previous invocation."
+			},
+			{
+				"Rapid Invocation",
+				1,
+				"Each time Le Terrible META loses 25.0% of her Max HP or has her invocation interrupted during battle, she gains one Manaseal. If she begins an invocation while possessing a Manaseal, <color=#92fc63>she will consume 1 Manaseal to immediately complete the invocation</color>."
+			},
+			{
+				"Denouement of Judgment",
+				2,
+				"When there are 10s remaining in battle, Le Terrible META will invoke Denouement of Judgment instead of her normal magical spells. If Denouement of Judgment successfully activates, <color=#92fc63>all Vanguard ships lose 10.0% of their Max HP and are unable to move or attack for the rest of the battle.</color>."
+			}
+		},
+		state = {
+			{
+				{
+					2026,
+					12,
+					10
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					3,
+					10
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		p_offset = {
+			-384,
+			463,
+			0.75,
+			0.75
+		},
+		p_offset_other = {
+			288,
+			492,
 			0.7,
 			0.7
 		}

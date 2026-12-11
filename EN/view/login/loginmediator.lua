@@ -72,10 +72,8 @@ slot0.loginProcessHandler = function(slot0)
 
 		slot0 = nil
 
-		if uv2 == LoginType.PLATFORM then
+		if uv2 == LoginType.PLATFORM or uv2 == LoginType.PLATFORM_TENCENT then
 			uv0.viewComponent:switchToServer()
-		elseif uv2 == LoginType.PLATFORM_TENCENT then
-			uv0.viewComponent:switchToTencentLogin()
 		elseif uv2 == LoginType.PLATFORM_INNER then
 			uv0.viewComponent:switchToLogin()
 			uv0.viewComponent:setLastLogin(getProxy(UserProxy):getLastLoginUser())
@@ -122,10 +120,8 @@ slot0.loginProcessHandler = function(slot0)
 			uv0.viewComponent:setAutoLogin()
 		end
 
-		if uv2 == LoginType.PLATFORM then
+		if uv2 == LoginType.PLATFORM or uv2 == LoginType.PLATFORM_TENCENT then
 			pg.SdkMgr.GetInstance():LoginSdk()
-		elseif uv2 == LoginType.PLATFORM_TENCENT then
-			pg.SdkMgr.GetInstance():TryLoginSdk()
 		elseif uv2 == LoginType.PLATFORM_INNER then
 			-- Nothing
 		end

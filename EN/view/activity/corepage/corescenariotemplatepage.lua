@@ -1,5 +1,4 @@
 slot0 = class("CoreScenarioTemplatePage", import("view.base.BaseSubView"))
-slot1 = import("Mgr/Pool/PoolPlural")
 slot0.LINE_COLOR = {
 	"43536c",
 	"dbe7ea",
@@ -51,17 +50,17 @@ slot0.OnInit = function(slot0)
 	setActive(slot0.unreleasedNodeTpl, false)
 
 	slot0.pools = {
-		[slot0.storyNodeTpl] = uv0.New(go(slot0.storyNodeTpl), 0),
-		[slot0.oneLineTpl] = uv0.New(go(slot0.oneLineTpl), 0),
-		[slot0.branchHeadTpl] = uv0.New(go(slot0.branchHeadTpl), 0),
-		[slot0.branchCenterTpl] = uv0.New(go(slot0.branchCenterTpl), 0),
-		[slot0.branchUpTpl] = uv0.New(go(slot0.branchUpTpl), 0),
-		[slot0.branchDownTpl] = uv0.New(go(slot0.branchDownTpl), 0),
-		[slot0.unionTailTpl] = uv0.New(go(slot0.unionTailTpl), 0),
-		[slot0.unionCenterTpl] = uv0.New(go(slot0.unionCenterTpl), 0),
-		[slot0.unionUpTpl] = uv0.New(go(slot0.unionUpTpl), 0),
-		[slot0.unionDownTpl] = uv0.New(go(slot0.unionDownTpl), 0),
-		[slot0.unreleasedNodeTpl] = uv0.New(go(slot0.unreleasedNodeTpl), 0)
+		[slot0.storyNodeTpl] = PoolUtil.New(go(slot0.storyNodeTpl), 0),
+		[slot0.oneLineTpl] = PoolUtil.New(go(slot0.oneLineTpl), 0),
+		[slot0.branchHeadTpl] = PoolUtil.New(go(slot0.branchHeadTpl), 0),
+		[slot0.branchCenterTpl] = PoolUtil.New(go(slot0.branchCenterTpl), 0),
+		[slot0.branchUpTpl] = PoolUtil.New(go(slot0.branchUpTpl), 0),
+		[slot0.branchDownTpl] = PoolUtil.New(go(slot0.branchDownTpl), 0),
+		[slot0.unionTailTpl] = PoolUtil.New(go(slot0.unionTailTpl), 0),
+		[slot0.unionCenterTpl] = PoolUtil.New(go(slot0.unionCenterTpl), 0),
+		[slot0.unionUpTpl] = PoolUtil.New(go(slot0.unionUpTpl), 0),
+		[slot0.unionDownTpl] = PoolUtil.New(go(slot0.unionDownTpl), 0),
+		[slot0.unreleasedNodeTpl] = PoolUtil.New(go(slot0.unreleasedNodeTpl), 0)
 	}
 	slot0.nodeTplWidth = slot0.storyNodeTpl.rect.width
 	slot0.oneLineWidth = slot0.oneLineTpl.rect.width
@@ -86,9 +85,7 @@ slot0.OnInit = function(slot0)
 	end, SFX_PANEL)
 	setText(slot0._tf:Find("TopPage/Desc/Desc"), i18n("series_enemy_storyreward"))
 
-	slot0.mapGroup = {}
 	slot0.currentBG = nil
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.SetCoreStoryPage = function(slot0, slot1)
@@ -179,90 +176,12 @@ slot0.RecyclePools = function(slot0)
 	slot0.storyNodeTFsById = {}
 end
 
-slot2 = 1
-slot3 = 2
-slot4 = 3
+slot1 = 1
+slot2 = 2
+slot3 = 3
 
 slot0.UpdateStoryNodeStatus = function(slot0)
-	slot1 = 0
-	slot2 = 0
-	slot3 = pg.NewStoryMgr.GetInstance()
-	slot4 = getProxy(TaskProxy)
-	slot5 = {}
-
-	table.Foreach(slot0.spStoryIDs, function (slot0, slot1)
-		uv0[slot1] = {}
-	end)
-
-	for slot10 = 1, #slot0.spStoryNodes do
-		slot11 = slot6[slot10]
-		slot12 = slot11:GetConfigID()
-		slot13 = slot11:GetPreEvent()
-		slot14 = true
-		slot15 = uv0
-		slot17 = false
-
-		if slot11:GetStoryName() and slot16 ~= "" then
-			slot1 = slot1 + (slot3:IsPlayed(slot16) and 1 or 0)
-			slot2 = slot2 + 1
-		end
-
-		if not slot17 then
-			_.each(slot11:GetUnlockConditions(), function (slot0)
-				slot1 = true
-
-				if slot0[1] == ActivitySpStoryNode.CONDITION.TIME then
-					slot1 = pg.TimeMgr.GetInstance():parseTimeFromConfig(slot0[2]) <= pg.TimeMgr.GetInstance():GetServerTime()
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.PASSCHAPTER then
-					slot1 = _.all(slot0[2], function (slot0)
-						return getProxy(ChapterProxy):getChapterById(slot0, true):isClear()
-					end)
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.PT then
-					slot3 = slot0[2][2]
-					slot4 = slot0[2][3]
-					slot5 = 0
-
-					if slot0[2][1] == DROP_TYPE_RESOURCE then
-						slot5 = getProxy(PlayerProxy):getRawData():getResource(slot0[2][2])
-					elseif slot2 == DROP_TYPE_ITEM then
-						slot5 = getProxy(BagProxy):getItemCountById(slot3)
-					end
-
-					slot1 = slot4 <= slot5
-					uv0[uv1].reuqire = slot4
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.PRE_PASSED then
-					slot1 = uv0[uv2:GetPreEvent()].status == uv3
-				elseif slot0[1] == ActivitySpStoryNode.CONDITION.TASK_FINISHED then
-					slot2 = uv4:getFinishTaskById(slot0[2]) ~= nil
-					slot1 = slot2
-					uv0[uv1].hasTaskCondition = true
-					uv0[uv1].taskConditionFinished = slot2
-
-					if not slot2 and slot0[3] and slot0[3] ~= "" then
-						uv0[uv1].taskConditionTextKey = slot0[3]
-					end
-				end
-
-				table.insert(uv5, slot1)
-
-				uv6 = uv6 and slot1
-			end)
-
-			slot5[slot12].conditionFinishedList = {}
-		end
-
-		if slot17 then
-			slot15 = uv1
-		elseif slot14 then
-			slot15 = uv2
-		end
-
-		slot5[slot12].status = slot15
-	end
-
-	slot0.storyNodeStatus = slot5
-	slot0.storyReadMax = slot2
-	slot0.storyReadCount = slot1
+	slot0.storyNodeStatus, slot0.storyReadCount, slot0.storyReadMax = ActivitySpStoryNode.CalcNodesStatus(slot0.spStoryNodes)
 end
 
 slot0.checkRequireBlock = function(slot0, slot1)
@@ -668,15 +587,13 @@ slot0.UpdateStory = function(slot0, slot1)
 			slot18 = slot0.spStoryUnlockNode:GetCleanAnimator()
 		end
 
-		slot19 = ResourceMgr.Inst
-
-		slot19:getAssetAsync("ui/" .. slot18, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-			slot1 = Instantiate(slot0)
+		LoadAnyAsync("ui/" .. slot18, "", nil, function (slot0)
+			slot1 = slot0
 			tf(slot1).localPosition = Vector3.New(-525, 0, 0)
 
 			setParent(slot1, uv0)
 			WorldConst.ArrayEffectOrder(uv0, 200)
-		end), true, true)
+		end)
 	end
 
 	slot0.spStoryUnreleasedNode = nil
@@ -894,18 +811,8 @@ slot0.SwitchBG = function(slot0, slot1, slot2, slot3)
 
 	slot0.currentBG = slot1
 
-	for slot7, slot8 in ipairs(slot0.mapGroup) do
-		slot0.loader:ClearRequest(slot8)
-	end
-
-	table.clear(slot0.mapGroup)
-
-	slot4 = slot0.loader
-
-	table.insert(slot0.mapGroup, slot4:GetSpriteDirect("bg/" .. slot1[1].BG, "", function (slot0)
-		setImageSprite(uv0.bg, slot0)
-		SetActive(uv0.bg, true)
-	end))
+	SetActive(slot0.bg, true)
+	slot0._loader:GetImageSprite("bg/" .. slot1[1].BG, "", slot0.bg, false)
 end
 
 slot0.TrySubmitTask = function(slot0)
@@ -993,6 +900,16 @@ slot0.Hide = function(slot0)
 	slot0:UnOverlayPanel(slot0.topPage, slot0._tf)
 	slot0:UnOverlayPanel(slot0._tf, slot0._parentTf)
 	uv0.super.Hide(slot0)
+
+	slot2 = slot0.coreStoryPage
+
+	if slot0.viewComponent and not slot1.exited and slot2 then
+		slot2:emit(ActivityMainScene.FLUSH_TABS)
+
+		if slot2.refreshStoryPoint then
+			slot2:refreshStoryPoint()
+		end
+	end
 end
 
 slot0.OnDestroy = function(slot0)

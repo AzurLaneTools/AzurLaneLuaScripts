@@ -104,7 +104,9 @@ pg.skill_world_display.all = {
 	802361,
 	802362,
 	802431,
-	802432
+	802432,
+	802471,
+	802472
 }
 pg.base = pg.base or {}
 pg.base.skill_world_display = {}
@@ -4528,6 +4530,20 @@ end)()
 		desc_get = "",
 		id = 802432,
 		desc = "[Operation Siren]\n Every 10 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 6.0%.",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802471] = {
+		desc_get = "",
+		id = 802471,
+		desc = "[Operation Siren]\nEvery 12 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_world_display[802472] = {
+		desc_get = "",
+		id = 802472,
+		desc = "[Operation Siren]\nEvery 8 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 8.0%.",
 		desc_get_add = {},
 		desc_add = {}
 	}

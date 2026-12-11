@@ -64,8 +64,8 @@ slot0.updateDetail = function(slot0)
 		if slot0 == UIItemList.EventUpdate then
 			slot6 = uv0.typeOrder[slot1 + 1]
 
-			setImageSprite(slot2:Find("TypeTitle/TypeTextImg"), GetSpriteFromAtlas("ShipType", "ch_title_" .. slot6))
-			setImageSprite(slot2:Find("TypeTitle/TypeImg"), GetSpriteFromAtlas("ShipType", "buffitem_tec_" .. slot6), true)
+			setImageSprite(slot2:Find("TypeTitle/TypeTextImg"), LoadSprite("ShipType", "ch_title_" .. slot6))
+			setImageSprite(slot2:Find("TypeTitle/TypeImg"), LoadSprite("ShipType", "buffitem_tec_" .. slot6), true)
 			Canvas.ForceUpdateCanvases()
 			uv0:updateBuffList(slot2:Find("Container"), slot6)
 		end

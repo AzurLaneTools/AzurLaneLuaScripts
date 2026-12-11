@@ -121,7 +121,7 @@ slot0.updateMedalView = function(slot0, slot1, slot2)
 	setActive(slot7:Find("DisActive"), not slot4 and not slot5)
 
 	if slot8 then
-		setImageSprite(slot8, GetSpriteFromAtlas("ui/musicfestivalmedalcollectionui_atlas", tostring(slot2)))
+		setImageSprite(slot8, LoadSprite("ui/musicfestivalmedalcollectionui_atlas", tostring(slot2)))
 	end
 
 	if slot5 then

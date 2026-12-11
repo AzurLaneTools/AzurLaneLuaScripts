@@ -714,6 +714,7 @@ slot0 = {
 	[SCENE.SPWEAPON_STOREHOUSE] = function (slot0, slot1)
 		slot0.mediator = SpWeaponStoreHouseMediator
 		slot0.viewComponent = SpWeaponStoreHouseScene
+		slot0.cleanChild = true
 	end,
 	[SCENE.WORLD_COLLECTION] = function (slot0, slot1)
 		slot0.mediator = WorldMediaCollectionMediator

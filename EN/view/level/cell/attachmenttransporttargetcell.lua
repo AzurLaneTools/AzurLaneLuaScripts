@@ -11,8 +11,9 @@ slot0.Update = function(slot0)
 		slot0:PrepareBase("transport_target")
 
 		slot2 = slot0:GetLoader()
+		slot5 = slot0:GetLoader()
 
-		slot2:GetPrefab("leveluiview/Tpl_TransportTarget", "Tpl_TransportTarget", function (slot0)
+		slot2:RegisterInst(slot0.tf, slot5:GetPrefab("leveluiview/Tpl_TransportTarget", "Tpl_TransportTarget", true, function (slot0)
 			setParent(slot0, uv0.tf)
 
 			tf(slot0).anchoredPosition3D = Vector3.zero
@@ -20,7 +21,7 @@ slot0.Update = function(slot0)
 
 			uv0:ResetCanvasOrder()
 			uv0:Update()
-		end)
+		end))
 	end
 end
 

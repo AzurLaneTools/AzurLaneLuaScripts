@@ -367,8 +367,8 @@ slot0.initPlayerInfo = function(slot0)
 
 	slot7 = SeasonInfo.getEmblem(slot1, slot0.seasonInfo.rank)
 
-	LoadImageSpriteAsync("emblem/" .. slot7, findTF(slot2, "medal_bg/medal"), true)
-	LoadImageSpriteAsync("emblem/n_" .. slot7, findTF(slot2, "medal_bg/Text"), true)
+	LoadImageSpriteAsync("emblem/" .. slot7, "", findTF(slot2, "medal_bg/medal"), true)
+	LoadImageSpriteAsync("emblem/n_" .. slot7, "", findTF(slot2, "medal_bg/Text"), true)
 
 	slot9, slot10, slot11 = SeasonInfo.getNextMilitaryRank(slot1, slot0.seasonInfo.rank)
 
@@ -376,7 +376,7 @@ slot0.initPlayerInfo = function(slot0)
 	setText(findTF(slot2, "upgrade_score_tip/level"), slot10)
 	setText(findTF(slot2, "upgrade_rank_tip/level"), slot11 > 0 and slot11 or "-")
 
-	findTF(slot2, "exp_slider"):GetComponent("Slider").value = math.min(slot10, slot1) / slot10
+	findTF(slot2, "exp_slider"):GetComponent(typeof(Slider)).value = math.min(slot10, slot1) / slot10
 end
 
 slot0.updateRivals = function(slot0)
@@ -404,8 +404,8 @@ slot0.updateRival = function(slot0, slot1)
 	slot5 = findTF(slot2, "shiptpl")
 	slot6 = SeasonInfo.getEmblem(slot3.score, slot3.rank)
 
-	LoadImageSpriteAsync("emblem/" .. slot6, findTF(slot2, "medal"), true)
-	LoadImageSpriteAsync("emblem/n_" .. slot6, findTF(slot2, "Text"), true)
+	LoadImageSpriteAsync("emblem/" .. slot6, "", findTF(slot2, "medal"), true)
+	LoadImageSpriteAsync("emblem/n_" .. slot6, "", findTF(slot2, "Text"), true)
 	updateDrop(slot5, {
 		type = DROP_TYPE_SHIP,
 		id = slot3.icon,

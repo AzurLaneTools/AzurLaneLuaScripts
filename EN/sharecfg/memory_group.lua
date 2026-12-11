@@ -286,6 +286,7 @@ pg.memory_group.all = {
 	384,
 	385,
 	386,
+	387,
 	501,
 	502,
 	503,
@@ -7669,6 +7670,26 @@ end)()
 			5673
 		}
 	}
+	pg.base.memory_group[387] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51695,
+		title = "Prelude of the Entombed",
+		auto_unlock = "",
+		subtype = 1,
+		id = 387,
+		group_id = "",
+		memories = {
+			5691,
+			5692,
+			5693,
+			5694,
+			5695,
+			5696,
+			5697
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		icon = "title_chara_mingshi",
@@ -8054,6 +8075,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[519] = {
 		ship_group = 20604,
 		icon = "title_chara_banrenma",
@@ -8076,8 +8099,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[520] = {
 		ship_group = 30402,
 		icon = "title_chara_birui",
@@ -10256,6 +10277,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[620] = {
 		ship_group = 20607,
 		icon = "title_chara_aerbien",
@@ -10278,8 +10301,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[621] = {
 		ship_group = 20313,
 		icon = "title_chara_dewenjun",

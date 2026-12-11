@@ -63,7 +63,7 @@ slot0.UpdateVoucherBtn = function(slot0)
 end
 
 slot0.UpdateTitle = function(slot0, slot1)
-	slot0.title.sprite = GetSpriteFromAtlas("ui/SkinShopUI_atlas", "probabilityshop")
+	slot0.title.sprite = LoadSprite("ui/SkinShopUI_atlas", "probabilityshop")
 
 	slot0.title:SetNativeSize()
 	setAnchoredPosition(slot0.title.gameObject, {
@@ -119,7 +119,7 @@ slot0.OnUpdateItem = function(slot0, slot1, slot2)
 	setActive(slot3.timelimitTag, false)
 
 	if not slot4 then
-		slot3.tagImg.sprite = GetSpriteFromAtlas("ui/SkinShopUI_atlas", "tag_yigoumai")
+		slot3.tagImg.sprite = LoadSprite("ui/SkinShopUI_atlas", "tag_yigoumai")
 	end
 
 	slot3.txt.text = " " .. string.format("%0.1f", (slot0.skinProbabilityList[slot3.commodity:getSkinId()] or 0) / 100) .. "%"

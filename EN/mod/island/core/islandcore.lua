@@ -35,6 +35,10 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3)
 	slot0.enterTime = pg.TimeMgr.GetInstance():GetServerTime()
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("island", AutoLoader)
+end
+
 slot0.GetSceneLoader = function(slot0)
 	return IslandSceneLoader.New()
 end

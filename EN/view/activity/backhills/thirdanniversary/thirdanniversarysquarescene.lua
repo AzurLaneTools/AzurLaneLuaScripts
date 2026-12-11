@@ -15,7 +15,6 @@ slot0.Buildings = {
 }
 
 slot0.init = function(slot0)
-	slot0.loader = AutoLoader.New()
 	slot0.top = slot0._tf:Find("top")
 	slot0._map = slot0._tf:Find("map")
 
@@ -69,7 +68,7 @@ slot0.RegisterDataResponse = function(slot0)
 				return
 			end
 
-			slot0.loader:GetSpriteQuiet("ui/thirdanniversarysquareui_atlas", uv0 .. slot1, slot0["map_" .. uv0])
+			slot0._loader:GetImageSprite("ui/thirdanniversarysquareui_atlas", uv0 .. slot1, slot0["map_" .. uv0])
 
 			if not slot0["upper_" .. uv0] or IsNil(slot2:Find("level")) then
 				return

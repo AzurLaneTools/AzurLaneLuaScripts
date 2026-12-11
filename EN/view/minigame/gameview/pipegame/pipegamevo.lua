@@ -125,7 +125,7 @@ slot0.RetTplItem = function(slot0, slot1)
 end
 
 slot0.GetSprite = function(slot0)
-	return GetSpriteFromAtlas(uv0.ui_atlas, slot0)
+	return LoadSprite(uv0.ui_atlas, slot0)
 end
 
 slot0.GetResultLevel = function()

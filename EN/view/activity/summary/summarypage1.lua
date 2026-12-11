@@ -26,9 +26,13 @@ slot0.OnInit = function(slot0)
 		table.insert(slot6, slot11)
 	end
 
-	setPaintingPrefabAsync(slot4, Ship.New({
-		configId = slot0.summaryInfoVO.flagShipId
-	}):getPainting(), "chuanwu")
+	slot0:GetLoader():GetPaintingPrefab({
+		slot4,
+		Ship.New({
+			configId = slot0.summaryInfoVO.flagShipId
+		}):getPainting(),
+		"chuanwu"
+	}, true, nil)
 	setActive(slot0._go, false)
 end
 

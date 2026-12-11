@@ -114,11 +114,11 @@ slot0.UpdateExpression = function(slot0, slot1, slot2)
 end
 
 slot0._UpdateExpression = function(slot0, slot1, slot2)
-	setImageSprite(slot0, GetSpriteFromAtlas("paintingface/" .. slot1, slot2))
+	setImageSprite(slot0, LoadSprite("paintingface/" .. slot1, slot2))
 	setActive(slot0, true)
 
 	if findTF(slot0, "face_sub") then
-		slot5 = GetSpriteFromAtlas("paintingface/" .. slot1, slot2 .. "_sub")
+		slot5 = LoadSprite("paintingface/" .. slot1, slot2 .. "_sub")
 
 		setActive(slot4, slot5)
 

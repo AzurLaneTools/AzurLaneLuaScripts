@@ -97,7 +97,7 @@ slot0.UpdateReportBtn = function(slot0)
 end
 
 slot0.InitEvents = function(slot0)
-	slot0.bg.sprite = GetSpriteFromAtlas("commonbg/guild_event_bg", "")
+	slot0.bg.sprite = LoadSprite("commonbg/guild_event_bg", "")
 	slot0.displays = {}
 	slot1 = {}
 
@@ -132,12 +132,12 @@ slot1 = {
 
 slot0.UpdateEvent = function(slot0, slot1, slot2)
 	slot3 = slot0.activeEvent
-	slot1:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("guildevent/" .. (slot2 and slot2.id or 0), "")
+	slot1:GetComponent(typeof(Image)).sprite = LoadSprite("guildevent/" .. (slot2 and slot2.id or 0), "")
 	slot5 = slot1:Find("tag")
 
 	if slot2 then
 		slot8 = slot5:GetComponent(typeof(Image))
-		slot8.sprite = GetSpriteFromAtlas("ui/GuildEventUI_atlas", "tag_" .. uv0[slot2:getConfig("difficulty")])
+		slot8.sprite = LoadSprite("ui/GuildEventUI_atlas", "tag_" .. uv0[slot2:getConfig("difficulty")])
 
 		slot8:SetNativeSize()
 	end
@@ -166,7 +166,7 @@ slot0.UpdateEvent = function(slot0, slot1, slot2)
 	setText(slot1:Find("consume/Text"), slot2:GetConsume())
 
 	if not slot2:IsUnlock(slot0.guildVO.level) then
-		slot1:Find("mask"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("guildevent/" .. "0_0", "")
+		slot1:Find("mask"):GetComponent(typeof(Image)).sprite = LoadSprite("guildevent/" .. "0_0", "")
 	end
 
 	setActive(slot1:Find("mask"), not slot7)
@@ -224,7 +224,7 @@ slot0.CheckBossNode = function(slot0)
 end
 
 slot0.InitView = function(slot0)
-	slot0.bg.sprite = GetSpriteFromAtlas("GuildMission/" .. slot0.gevent:GetTheme(), "")
+	slot0.bg.sprite = LoadSprite("GuildMission/" .. slot0.gevent:GetTheme(), "")
 	slot0.nameTxt.text = slot0.gevent:GetName()
 end
 
@@ -434,13 +434,13 @@ slot0.ShowDesc = function(slot0, slot1)
 	slot0.descPanel.localPosition = Vector3(slot2.x, slot2.y + 50, 0)
 
 	if not slot1.data:IsBoss() then
-		slot0.descPanel:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("GuildMission/" .. slot1.data:GetIcon(), "")
+		slot0.descPanel:GetComponent(typeof(Image)).sprite = LoadSprite("GuildMission/" .. slot1.data:GetIcon(), "")
 	else
-		slot0.descPanel:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("GuildMission/boss_" .. slot1.data:GetIcon(), "")
+		slot0.descPanel:GetComponent(typeof(Image)).sprite = LoadSprite("GuildMission/boss_" .. slot1.data:GetIcon(), "")
 	end
 
 	slot5 = slot1.data
-	slot0.descPanelTag.sprite = GetSpriteFromAtlas("ui/GuildMissionUI_atlas", "tag" .. slot5:GetTag())
+	slot0.descPanelTag.sprite = LoadSprite("ui/GuildMissionUI_atlas", "tag" .. slot5:GetTag())
 
 	slot6 = function(slot0)
 		if not slot0:IsUnLock() then

@@ -17,7 +17,6 @@ end
 
 slot0.willExit = function(slot0)
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
-	slot0.resLoader:Clear()
 end
 
 slot0.findUI = function(slot0)
@@ -26,7 +25,6 @@ slot0.findUI = function(slot0)
 end
 
 slot0.initData = function(slot0)
-	slot0.resLoader = AutoLoader.New()
 	slot0.curPicInfo = slot0.contextData.curPicInfo
 	slot0.picInfoList = slot0.contextData.picInfoList
 	slot0.isShowLikeBtn = slot0.contextData.isShowLikeBtn
@@ -150,10 +148,10 @@ slot0.setImage = function(slot0, slot1, slot2)
 
 	if not IsNil(GetComponent(slot1, typeof(Image)).sprite) then
 		if string.lower(slot5.name) ~= string.lower(slot4) then
-			slot0.resLoader:LoadSprite(slot3, slot4, slot1, false)
+			slot0._loader:GetImageSprite(slot3, slot4, slot1, false)
 		end
 	else
-		slot0.resLoader:LoadSprite(slot3, slot4, slot1, false)
+		slot0._loader:GetImageSprite(slot3, slot4, slot1, false)
 	end
 
 	setImageAlpha(slot1, 1)

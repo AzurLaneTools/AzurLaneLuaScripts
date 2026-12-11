@@ -23,7 +23,7 @@ slot0.Init = function(slot0)
 		id = ReversePacmanTools.GetGiftItemID()
 	})
 
-	setImageSprite(slot0.uiIconImage, GetSpriteFromAtlas(slot2:getIcon(), ""))
+	setImageSprite(slot0.uiIconImage, LoadSprite(slot2:getIcon(), ""))
 	onButton(slot0, slot0.uiCurrencyBtn, function ()
 		slot0 = Drop.New({
 			type = DROP_TYPE_VITEM,

@@ -451,6 +451,8 @@ pg.name_code.all = {
 	565,
 	566,
 	567,
+	570,
+	571,
 	10000,
 	10001,
 	10002,
@@ -3606,6 +3608,20 @@ end)()
 		type = 1,
 		id = 567,
 		code = "Nürnberg META",
+		nation = 0
+	}
+	pg.base.name_code[570] = {
+		name = "Max",
+		type = 1,
+		id = 570,
+		code = "Max",
+		nation = 0
+	}
+	pg.base.name_code[571] = {
+		name = "Immelmann",
+		type = 1,
+		id = 571,
+		code = "Immelmann",
 		nation = 0
 	}
 	pg.base.name_code[10000] = {

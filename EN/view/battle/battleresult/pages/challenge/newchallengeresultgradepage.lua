@@ -48,7 +48,7 @@ slot0.LoadChallengeRes = function(slot0, slot1)
 
 	setActive(slot3:Find("ResultEffect/Tips"), false)
 	LoadAnyAsync("BattleResultItems/Challenge", "", nil, function (slot0)
-		if uv0.exited or IsNil(slot0) then
+		if uv0.exited or IsNil(obj) then
 			if uv1 then
 				uv1()
 			end
@@ -56,7 +56,8 @@ slot0.LoadChallengeRes = function(slot0, slot1)
 			return
 		end
 
-		uv0:UpdateChallengeInfo(Object.Instantiate(slot0, uv0._tf).transform)
+		setParent(slot0, uv0._tf)
+		uv0:UpdateChallengeInfo(slot0.transform)
 
 		if uv1 then
 			uv1()

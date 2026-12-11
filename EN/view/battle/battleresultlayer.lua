@@ -238,8 +238,8 @@ slot0.setGradeLabel = function(slot0)
 		slot5 = "battlescore/battle_score_" .. slot6 .. "/label_" .. (slot8 or slot6)
 	end
 
-	LoadImageSpriteAsync(slot4, slot2, false)
-	LoadImageSpriteAsync(slot5, slot3, false)
+	LoadImageSpriteAsync(slot4, "", slot2, false)
+	LoadImageSpriteAsync(slot5, "", slot3, false)
 
 	if (slot0.contextData.system == SYSTEM_SCENARIO or slot10 == SYSTEM_ROUTINE or slot10 == SYSTEM_SUB_ROUTINE or slot10 == SYSTEM_DUEL) and (slot6 == slot1[1] or slot6 == slot1[2]) then
 		slot0.failTag = true
@@ -506,7 +506,7 @@ slot0.showRewardInfo = function(slot0)
 			end) + 1), #slot10 do
 				slot15 = slot10[slot14]
 
-				if PlayerPrefs.GetInt(DISPLAY_SHIP_GET_EFFECT) == 1 or slot15.virgin or ShipRarity.Purple <= slot15:getRarity() then
+				if SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowOnRepeatShip) or slot15.virgin or ShipRarity.Purple <= slot15:getRarity() then
 					uv0:emit(BattleResultMediator.GET_NEW_SHIP, slot15, uv1, slot7 and not slot15.virgin and 3 or nil)
 					coroutine.yield()
 				end
@@ -681,7 +681,7 @@ slot0.displayShips = function(slot0)
 
 			slot19:Find("result/mask/icon"):GetComponent(typeof(Image)).sprite = LoadSprite("herohrzicon/" .. slot15:getPainting())
 
-			setImageSprite(slot19:Find("result/type"), GetSpriteFromAtlas("shiptype", shipType2print(slot15:getShipType())), true)
+			setImageSprite(slot19:Find("result/type"), LoadSprite("shiptype", shipType2print(slot15:getShipType())), true)
 			slot0:setAtkAnima(slot19, slot20, slot3[slot15.id].output / slot5, slot5, slot4 and slot15.id == slot4.id, slot3[slot15.id].output, slot3[slot15.id].kill_count)
 
 			slot31 = nil
@@ -874,7 +874,11 @@ slot0.showPainting = function(slot0)
 		slot4 = slot0.mvpShipVO or slot0.flagShipVO
 		slot0.paintingName = slot4:getPainting()
 
-		setPaintingPrefabAsync(slot0._painting, slot0.paintingName, "jiesuan", function ()
+		slot0._loader:GetPaintingPrefab({
+			slot0._painting,
+			slot0.paintingName,
+			"jiesuan"
+		}, true, function ()
 			if findTF(uv0._painting, "fitter").childCount > 0 then
 				ShipExpressionHelper.SetExpression(findTF(uv0._painting, "fitter"):GetChild(0), uv0.paintingName, "win_mvp", uv1)
 			end
@@ -1154,10 +1158,6 @@ slot0.willExit = function(slot0)
 	slot0._atkFuncs = nil
 
 	LeanTween.cancel(go(slot0._tf))
-
-	if slot0.paintingName then
-		retPaintingPrefab(slot0._painting, slot0.paintingName)
-	end
 
 	if slot0._rightTimer then
 		slot0._rightTimer:Stop()

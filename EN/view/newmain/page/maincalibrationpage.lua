@@ -257,7 +257,7 @@ slot0.UpdateBg = function(slot0, slot1)
 		return
 	end
 
-	LoadSpriteAsync("clutter/" .. slot1, function (slot0)
+	LoadSpriteAsync("clutter/" .. slot1, "", function (slot0)
 		if uv0.exited then
 			return
 		end

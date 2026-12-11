@@ -3019,6 +3019,12 @@ pg.skill_data_template.all = {
 	802332,
 	802335,
 	802337,
+	802340,
+	802350,
+	802361,
+	802362,
+	802365,
+	802367,
 	802370,
 	802380,
 	802390,
@@ -3032,12 +3038,13 @@ pg.skill_data_template.all = {
 	802432,
 	802435,
 	802437,
-	802340,
-	802350,
-	802361,
-	802362,
-	802365,
-	802367,
+	802440,
+	802450,
+	802460,
+	802471,
+	802472,
+	802475,
+	802477,
 	901010,
 	901020,
 	902010,
@@ -64856,7 +64863,7 @@ Increases this ship's Crit DMG dealt by $1. While this ship is afloat, for the f
 		name = "Strong-Willed Support",
 		type = 3,
 		max_level = 10,
-		desc = "",
+		desc = "Strong-Willed Support",
 		id = 15350,
 		system_transform = {},
 		world_death_mark = {
@@ -169906,7 +169913,7 @@ end)()
 		name = "Reisalin Stout",
 		type = 1,
 		max_level = 1,
-		desc = "",
+		desc = "Reisalin Stout",
 		id = 109250,
 		system_transform = {},
 		world_death_mark = {
@@ -205456,6 +205463,363 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[802340] = {
+		desc_get = "",
+		name = "Super Combat Amplifier",
+		type = 1,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's FP and TRP by $1. Every 20s: 70.0% chance to fire a $2 special barrage, restoring $3 of this ship's Max HP (DMG is based on the skill's level; healing effect can only activate up to twice per battle); increases this ship's DMG dealt to enemies hit by this special barrage by $1.",
+		id = 802340,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"1.0%",
+				"5.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+0.4%"
+				},
+				{
+					"1.4%",
+					"+0.4%"
+				},
+				{
+					"1.8%",
+					"+0.4%"
+				},
+				{
+					"2.2%",
+					"+0.4%"
+				},
+				{
+					"2.6%",
+					"+0.4%"
+				},
+				{
+					"3.0%",
+					"+0.5%"
+				},
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802350] = {
+		desc_get = "",
+		name = "Once a Genius Mechanic, Always a Genius Mechanic",
+		type = 2,
+		max_level = 10,
+		desc = "Every 15s: $1 chance to deploy a smokescreen for 5s, increasing the Evasion Rate of ships inside by $2 (does not stack with other smokescreen effects; the greatest effect takes precedence). When this ship is NOT inside a smokescreen: increases this ship's EVA by $3.",
+		id = 802350,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"15.0%",
+				"30.0%"
+			},
+			{
+				"20.0%",
+				"40.0%"
+			},
+			{
+				"5.0%",
+				"15.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"15.0%",
+					"+1.6%"
+				},
+				{
+					"16.6%",
+					"+1.6%"
+				},
+				{
+					"18.2%",
+					"+1.6%"
+				},
+				{
+					"19.8%",
+					"+1.6%"
+				},
+				{
+					"21.4%",
+					"+1.6%"
+				},
+				{
+					"23.0%",
+					"+1.6%"
+				},
+				{
+					"24.6%",
+					"+1.8%"
+				},
+				{
+					"26.4%",
+					"+1.8%"
+				},
+				{
+					"28.2%",
+					"+1.8%"
+				},
+				{
+					"30.0%"
+				}
+			},
+			{
+				{
+					"20.0%",
+					"+2.2%"
+				},
+				{
+					"22.2%",
+					"+2.2%"
+				},
+				{
+					"24.4%",
+					"+2.2%"
+				},
+				{
+					"26.6%",
+					"+2.2%"
+				},
+				{
+					"28.8%",
+					"+2.2%"
+				},
+				{
+					"31.0%",
+					"+2.2%"
+				},
+				{
+					"33.2%",
+					"+2.2%"
+				},
+				{
+					"35.4%",
+					"+2.2%"
+				},
+				{
+					"37.6%",
+					"+2.4%"
+				},
+				{
+					"40.0%"
+				}
+			},
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802361] = {
+		desc_get = "",
+		name = "Flickering Light - Soobrazitelny I",
+		type = 3,
+		max_level = 1,
+		desc = "Every 15 times this ship fires her Main Guns: fires a special barrage.",
+		id = 802361,
+		system_transform = {
+			[51.0] = 802365
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[802362] = {
+		desc_get = "",
+		name = "Flickering Light - Soobrazitelny II",
+		type = 3,
+		max_level = 1,
+		desc = "Every 10 times this ship fires her Main Guns: fires a special barrage.",
+		id = 802362,
+		system_transform = {
+			[51.0] = 802367
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[802365] = {
+		desc_get = "",
+		name = "Flickering Light - Soobrazitelny I",
+		type = 3,
+		max_level = 1,
+		desc = "[Operation Siren]\nEvery 15 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 2.0%.",
+		id = 802365,
+		system_transform = {
+			[51.0] = 802365
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[802367] = {
+		desc_get = "",
+		name = "Flickering Light - Soobrazitelny II",
+		type = 3,
+		max_level = 1,
+		desc = "[Operation Siren]\nEvery 10 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 6.0%.",
+		id = 802367,
+		system_transform = {
+			[51.0] = 802367
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[802370] = {
 		desc_get = "",
 		name = "Shining Idol's★Brilliant Debut",
@@ -206186,13 +206550,65 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-	pg.base.skill_data_template[802340] = {
+	pg.base.skill_data_template[802440] = {
 		desc_get = "",
-		name = "Super Combat Amplifier",
+		name = "Rapid Invocation",
 		type = 1,
 		max_level = 10,
-		desc = "At the start of battle, increases this ship's FP and TRP by $1. Every 20s: 70.0% chance to fire a $2 special barrage, restoring $3 of this ship's Max HP (DMG is based on the skill's level; healing effect can only activate up to twice per battle); increases this ship's DMG dealt to enemies hit by this special barrage by $1.",
-		id = 802340,
+		desc = "Every 10s: fires a $1 special barrage (DMG is based on the skill's level). When this ship hits the same enemy with her Main Guns 15 times, she gains [Rapid Invocation] (The next time this ship launches her torpedoes, she launches another wave of torpedoes and fires a $1 special barrage); when the effects of [Rapid Invocation] are activated, the hit count towards the next activation is reset.",
+		id = 802440,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802450] = {
+		desc_get = "",
+		name = "Administrator of the Bibliothèque",
+		type = 3,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's FP by $1. Every 10s: further increases this ship's FP by $2 (stacks up to 3 times); at maximum stacks, increases this ship's Crit Rate by $3 and reduces her DMG taken by $3 until the end of battle.",
+		id = 802450,
 		system_transform = {},
 		world_death_mark = {
 			1
@@ -206203,12 +206619,12 @@ end)()
 				"15.0%"
 			},
 			{
-				"Lv.1",
-				"Lv.10"
+				"1.5%",
+				"5.0%"
 			},
 			{
-				"1.0%",
-				"5.0%"
+				"10.0%",
+				"20.0%"
 			}
 		},
 		desc_add = {
@@ -206255,34 +206671,230 @@ end)()
 			},
 			{
 				{
-					"Lv.1"
+					"1.5%",
+					"+0.3%"
 				},
 				{
-					"Lv.2"
+					"1.8%",
+					"+0.3%"
 				},
 				{
-					"Lv.3"
+					"2.1%",
+					"+0.4%"
 				},
 				{
-					"Lv.4"
+					"2.5%",
+					"+0.3%"
 				},
 				{
-					"Lv.5"
+					"2.8%",
+					"+0.3%"
 				},
 				{
-					"Lv.6"
+					"3.1%",
+					"+0.4%"
 				},
 				{
-					"Lv.7"
+					"3.5%",
+					"+0.4%"
 				},
 				{
-					"Lv.8"
+					"3.9%",
+					"+0.4%"
 				},
 				{
-					"Lv.9"
+					"4.3%",
+					"+0.7%"
 				},
 				{
-					"Lv.10"
+					"5.0%"
+				}
+			},
+			{
+				{
+					"10.0%",
+					"+1.1%"
+				},
+				{
+					"11.1%",
+					"+1.1%"
+				},
+				{
+					"12.2%",
+					"+1.1%"
+				},
+				{
+					"13.3%",
+					"+1.1%"
+				},
+				{
+					"14.4%",
+					"+1.1%"
+				},
+				{
+					"15.5%",
+					"+1.1%"
+				},
+				{
+					"16.6%",
+					"+1.1%"
+				},
+				{
+					"17.7%",
+					"+1.1%"
+				},
+				{
+					"18.8%",
+					"+1.2%"
+				},
+				{
+					"20.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802460] = {
+		desc_get = "",
+		name = "Tomorrow's Secret Tome",
+		type = 3,
+		max_level = 10,
+		desc = "Increases this ship's SPD by $1. At the start of battle: increases this ship's ACC and RLD by $2 for every ship in the Main Fleet, and EVA and AA by $3 for every ship in the Vanguard; if there are 3 ships in the Vanguard: restores $4 of this ship's Max HP.",
+		id = 802460,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"1",
+				"7"
+			},
+			{
+				"1.2%",
+				"3.0%"
+			},
+			{
+				"1.2%",
+				"3.0%"
+			},
+			{
+				"1.0%",
+				"5.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"1"
+				},
+				{
+					"1"
+				},
+				{
+					"2"
+				},
+				{
+					"2"
+				},
+				{
+					"3"
+				},
+				{
+					"3"
+				},
+				{
+					"4"
+				},
+				{
+					"5"
+				},
+				{
+					"6"
+				},
+				{
+					"7"
+				}
+			},
+			{
+				{
+					"1.2%",
+					"+0.2%"
+				},
+				{
+					"1.4%",
+					"+0.2%"
+				},
+				{
+					"1.6%",
+					"+0.2%"
+				},
+				{
+					"1.8%",
+					"+0.2%"
+				},
+				{
+					"2.0%",
+					"+0.2%"
+				},
+				{
+					"2.2%",
+					"+0.2%"
+				},
+				{
+					"2.4%",
+					"+0.2%"
+				},
+				{
+					"2.6%",
+					"+0.2%"
+				},
+				{
+					"2.8%",
+					"+0.2%"
+				},
+				{
+					"3.0%"
+				}
+			},
+			{
+				{
+					"1.2%",
+					"+0.2%"
+				},
+				{
+					"1.4%",
+					"+0.2%"
+				},
+				{
+					"1.6%",
+					"+0.2%"
+				},
+				{
+					"1.8%",
+					"+0.2%"
+				},
+				{
+					"2.0%",
+					"+0.2%"
+				},
+				{
+					"2.2%",
+					"+0.2%"
+				},
+				{
+					"2.4%",
+					"+0.2%"
+				},
+				{
+					"2.6%",
+					"+0.2%"
+				},
+				{
+					"2.8%",
+					"+0.2%"
+				},
+				{
+					"3.0%"
 				}
 			},
 			{
@@ -206328,166 +206940,15 @@ end)()
 			}
 		}
 	}
-	pg.base.skill_data_template[802350] = {
+	pg.base.skill_data_template[802471] = {
 		desc_get = "",
-		name = "Once a Genius Mechanic, Always a Genius Mechanic",
-		type = 2,
-		max_level = 10,
-		desc = "Every 15s: $1 chance to deploy a smokescreen for 5s, increasing the Evasion Rate of ships inside by $2 (does not stack with other smokescreen effects; the greatest effect takes precedence). When this ship is NOT inside a smokescreen: increases this ship's EVA by $3.",
-		id = 802350,
-		system_transform = {},
-		world_death_mark = {
-			1
-		},
-		desc_get_add = {
-			{
-				"15.0%",
-				"30.0%"
-			},
-			{
-				"20.0%",
-				"40.0%"
-			},
-			{
-				"5.0%",
-				"15.0%"
-			}
-		},
-		desc_add = {
-			{
-				{
-					"15.0%",
-					"+1.6%"
-				},
-				{
-					"16.6%",
-					"+1.6%"
-				},
-				{
-					"18.2%",
-					"+1.6%"
-				},
-				{
-					"19.8%",
-					"+1.6%"
-				},
-				{
-					"21.4%",
-					"+1.6%"
-				},
-				{
-					"23.0%",
-					"+1.6%"
-				},
-				{
-					"24.6%",
-					"+1.8%"
-				},
-				{
-					"26.4%",
-					"+1.8%"
-				},
-				{
-					"28.2%",
-					"+1.8%"
-				},
-				{
-					"30.0%"
-				}
-			},
-			{
-				{
-					"20.0%",
-					"+2.2%"
-				},
-				{
-					"22.2%",
-					"+2.2%"
-				},
-				{
-					"24.4%",
-					"+2.2%"
-				},
-				{
-					"26.6%",
-					"+2.2%"
-				},
-				{
-					"28.8%",
-					"+2.2%"
-				},
-				{
-					"31.0%",
-					"+2.2%"
-				},
-				{
-					"33.2%",
-					"+2.2%"
-				},
-				{
-					"35.4%",
-					"+2.2%"
-				},
-				{
-					"37.6%",
-					"+2.4%"
-				},
-				{
-					"40.0%"
-				}
-			},
-			{
-				{
-					"5.0%",
-					"+1.1%"
-				},
-				{
-					"6.1%",
-					"+1.1%"
-				},
-				{
-					"7.2%",
-					"+1.1%"
-				},
-				{
-					"8.3%",
-					"+1.1%"
-				},
-				{
-					"9.4%",
-					"+1.1%"
-				},
-				{
-					"10.5%",
-					"+1.1%"
-				},
-				{
-					"11.6%",
-					"+1.1%"
-				},
-				{
-					"12.7%",
-					"+1.1%"
-				},
-				{
-					"13.8%",
-					"+1.2%"
-				},
-				{
-					"15.0%"
-				}
-			}
-		}
-	}
-	pg.base.skill_data_template[802361] = {
-		desc_get = "",
-		name = "Flickering Light - Soobrazitelny I",
-		type = 3,
+		name = "Cinders of Hope - Le Terrible I",
+		type = 4,
 		max_level = 1,
-		desc = "Every 15 times this ship fires her Main Guns: fires a special barrage.",
-		id = 802361,
+		desc = "Every 12 times this ship fires her Main Guns: fires a special barrage.",
+		id = 802471,
 		system_transform = {
-			[51.0] = 802365
+			[51.0] = 802475
 		},
 		world_death_mark = {
 			1
@@ -206495,15 +206956,15 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-	pg.base.skill_data_template[802362] = {
+	pg.base.skill_data_template[802472] = {
 		desc_get = "",
-		name = "Flickering Light - Soobrazitelny II",
-		type = 3,
+		name = "Cinders of Hope - Le Terrible II",
+		type = 4,
 		max_level = 1,
-		desc = "Every 10 times this ship fires her Main Guns: fires a special barrage.",
-		id = 802362,
+		desc = "Every 8 times this ship fires her Main Guns: fires a special barrage.",
+		id = 802472,
 		system_transform = {
-			[51.0] = 802367
+			[51.0] = 802477
 		},
 		world_death_mark = {
 			1
@@ -206511,15 +206972,15 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-	pg.base.skill_data_template[802365] = {
+	pg.base.skill_data_template[802475] = {
 		desc_get = "",
-		name = "Flickering Light - Soobrazitelny I",
-		type = 3,
+		name = "Cinders of Hope - Le Terrible I",
+		type = 4,
 		max_level = 1,
-		desc = "[Operation Siren]\nEvery 15 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 2.0%.",
-		id = 802365,
+		desc = "[Operation Siren]\nEvery 12 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+		id = 802475,
 		system_transform = {
-			[51.0] = 802365
+			[51.0] = 802475
 		},
 		world_death_mark = {
 			1
@@ -206527,15 +206988,15 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-	pg.base.skill_data_template[802367] = {
+	pg.base.skill_data_template[802477] = {
 		desc_get = "",
-		name = "Flickering Light - Soobrazitelny II",
-		type = 3,
+		name = "Cinders of Hope - Le Terrible II",
+		type = 4,
 		max_level = 1,
-		desc = "[Operation Siren]\nEvery 10 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Siren fleets or Boss fleets: reduces this ship's DMG taken by 6.0%.",
-		id = 802367,
+		desc = "[Operation Siren]\nEvery 8 times this ship fires her Main Guns: fires a special barrage. When fighting humanoid Sirens or Boss fleets: increases this ship's DMG dealt by 8.0%.",
+		id = 802477,
 		system_transform = {
-			[51.0] = 802367
+			[51.0] = 802477
 		},
 		world_death_mark = {
 			1
@@ -209366,6 +209827,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1011670] = {
 		desc_get = "5s after this boat enters the battle, when she resurfaces, and when she leaves the battle: fires a $1 special torpedo barrage (DMG is based on the skill's level) that Burns enemies hit (Burn DMG is based on this boat's TRP stat).",
 		name = "Surpriiiiiiiise!+",
@@ -210087,8 +210550,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1010670] = {
 		desc_get = "",
 		name = "Lonely Queen of the North+",
@@ -223091,6 +223552,8 @@ Increases this ship's AVI and ACC by $2. When this ship has Royal Navy gear equi
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1012470] = {
 		desc_get = "",
 		name = "Double The Gato+",
@@ -224125,8 +224588,6 @@ Increases this ship's AVI and ACC by $2. When this ship has Royal Navy gear equi
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1014030] = {
 		desc_get = "",
 		name = "Ontological Rudder+",

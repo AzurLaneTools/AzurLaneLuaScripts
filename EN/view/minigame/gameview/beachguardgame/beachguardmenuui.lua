@@ -155,7 +155,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3)
 		slot11.name = "battleItem_" .. slot10
 
 		setParent(slot11, findTF(slot0.menuUI, "ad/battList/Viewport/Content"))
-		GetSpriteFromAtlasAsync(slot0._gameData.path, "battleDesc" .. slot10, function (slot0)
+		LoadSpriteAsync(slot0._gameData.path, "battleDesc" .. slot10, function (slot0)
 			if slot0 then
 				setImageSprite(findTF(uv0, "state_open/desc"), slot0, true)
 				setImageSprite(findTF(uv0, "state_clear/desc"), slot0, true)
@@ -253,7 +253,7 @@ slot0.selectBookTag = function(slot0, slot1)
 				slot9 = nil
 
 				setText(findTF(slot6, "name"), (not slot7.id or pg.ship_data_statistics[slot7.id].name) and i18n(slot7.name))
-				setImageSprite(findTF(slot6, "icon"), GetSpriteFromAtlas(slot0._gameData.path, slot7.icon), true)
+				setImageSprite(findTF(slot6, "icon"), LoadSprite(slot0._gameData.path, slot7.icon), true)
 				setActive(slot6, true)
 			else
 				setActive(slot6, false)
@@ -282,14 +282,14 @@ slot0.selectGrid = function(slot0, slot1)
 		end
 
 		if slot2.img then
-			setImageSprite(slot0.iconImage, GetSpriteFromAtlas(slot0._gameData.path, slot2.img), true)
+			setImageSprite(slot0.iconImage, LoadSprite(slot0._gameData.path, slot2.img), true)
 			setActive(slot0.iconImage, true)
 		else
 			setActive(slot0.iconImage, false)
 		end
 
 		if slot2.img_desc then
-			setImageSprite(slot0.iconDesc, GetSpriteFromAtlas(slot0._gameData.path, slot2.img_desc), true)
+			setImageSprite(slot0.iconDesc, LoadSprite(slot0._gameData.path, slot2.img_desc), true)
 			setActive(slot0.iconDesc, true)
 		else
 			setActive(slot0.iconDesc, false)

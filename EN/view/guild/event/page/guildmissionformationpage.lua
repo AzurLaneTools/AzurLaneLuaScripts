@@ -258,7 +258,7 @@ slot0.Flush = function(slot0, slot1)
 end
 
 slot0.UpdateLayout = function(slot0)
-	slot0.bg.sprite = GetSpriteFromAtlas("ui/GuildFormationUI_atlas", "bg3")
+	slot0.bg.sprite = LoadSprite("ui/GuildFormationUI_atlas", "bg3")
 	slot1 = slot0._tf:Find("frame/single")
 	slot0.shipContainer = slot1
 	slot0.bg.gameObject.transform.sizeDelta = Vector2(slot0.bg.gameObject.transform.sizeDelta.x, 212)

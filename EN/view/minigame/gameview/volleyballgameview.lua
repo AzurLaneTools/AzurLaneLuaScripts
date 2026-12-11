@@ -114,6 +114,7 @@ slot0.init = function(slot0)
 		enemy2 = slot0.gameUI:Find("char/enemy2")
 	}
 	slot0.charModels = {}
+	slot0.requestModels = {}
 	slot0.charactor = {}
 	slot0.cutinMask = slot0.gameUI:Find("cutin_mask")
 	slot0.endUI = slot0._tf:Find("end_ui")
@@ -1168,9 +1169,8 @@ slot0.loadOneSpineChar = function(slot0, slot1, slot2)
 
 	slot3:LoadingOn()
 
-	slot3 = PoolMgr.GetInstance()
-
-	slot3:GetSpineChar(slot0.charNames[slot1], true, function (slot0)
+	slot4 = slot0._loader
+	slot0.requestModels[slot1] = slot4:GetSpineChar(slot0.charNames[slot1], true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 
 		slot1 = ""
@@ -1214,12 +1214,11 @@ slot0.loadOneSpineChar = function(slot0, slot1, slot2)
 end
 
 slot0.clearSpineChars = function(slot0)
-	for slot4, slot5 in pairs(slot0.charModels) do
-		if slot0.charModels[slot4] and slot0.charNames[slot4] then
-			PoolMgr.GetInstance():ReturnSpineChar(slot0.charNames[slot4], slot0.charModels[slot4])
-		end
+	for slot4, slot5 in pairs(slot0.requestModels) do
+		slot0._loader:CancelRequest(slot5)
 	end
 
+	slot0.requestModels = {}
 	slot0.charModels = {}
 end
 

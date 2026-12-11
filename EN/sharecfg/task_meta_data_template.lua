@@ -404,6 +404,11 @@ pg.task_meta_data_template.all = {
 	100623,
 	100624,
 	100625,
+	100631,
+	100632,
+	100633,
+	100634,
+	100635,
 	200001,
 	200002,
 	200003,
@@ -615,7 +620,11 @@ pg.task_meta_data_template.all = {
 	200531,
 	200532,
 	200533,
-	200534
+	200534,
+	200541,
+	200542,
+	200543,
+	200544
 }
 pg.base = pg.base or {}
 pg.base.task_meta_data_template = {}
@@ -3829,6 +3838,46 @@ end)()
 	}
 end)()
 (function ()
+	pg.base.task_meta_data_template[100631] = {
+		target_id = "",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100631,
+		target_num = 1,
+		desc = "Win 1 battle with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[100632] = {
+		target_id = "30",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100632,
+		target_num = 1,
+		desc = "Defeat a level 30+ enemy fleet with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[100633] = {
+		target_id = "55",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100633,
+		target_num = 1,
+		desc = "Defeat a level 55+ enemy fleet with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[100634] = {
+		target_id = "80",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100634,
+		target_num = 1,
+		desc = "Defeat a level 80+ enemy fleet with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[100635] = {
+		target_id = "100",
+		sub_type = 180,
+		target_id_2 = "970115",
+		id = 100635,
+		target_num = 1,
+		desc = "Defeat a level 100+ enemy fleet with Le Terrible META in your fleet."
+	}
 	pg.base.task_meta_data_template[200001] = {
 		target_id = "0",
 		sub_type = 302,
@@ -4589,6 +4638,8 @@ end)()
 		target_num = 1,
 		desc = "Defeat a Lv. 90+ fleet in Operation Siren with Hiei META in your fleet."
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200244] = {
 		target_id = "100",
 		sub_type = 302,
@@ -4629,8 +4680,6 @@ end)()
 		target_num = 1,
 		desc = "Defeat a Lv. 100+ fleet in Operation Siren with Houshou META in your fleet."
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200261] = {
 		target_id = "0",
 		sub_type = 302,
@@ -5391,6 +5440,8 @@ end)()
 		target_num = 1,
 		desc = "Sortie in Operation Siren and defeat a Lv. 90+ enemy fleet with Nürnberg META in the fleet."
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200494] = {
 		target_id = "100",
 		sub_type = 302,
@@ -5431,8 +5482,6 @@ end)()
 		target_num = 1,
 		desc = "Defeat a Lv. 100+ fleet in Operation Siren with Victorious META in your fleet."
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200501] = {
 		target_id = "0",
 		sub_type = 302,
@@ -5528,5 +5577,37 @@ end)()
 		id = 200534,
 		target_num = 1,
 		desc = "In Operation Siren, defeat a level 100+ enemy fleet with a fleet that includes Kersaint META."
+	}
+	pg.base.task_meta_data_template[200541] = {
+		target_id = "",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200541,
+		target_num = 1,
+		desc = "In Operation Siren, win 1 battle with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[200542] = {
+		target_id = "70",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200542,
+		target_num = 1,
+		desc = "In Operation Siren, defeat a level 70+ enemy fleet with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[200543] = {
+		target_id = "90",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200543,
+		target_num = 1,
+		desc = "In Operation Siren, defeat a level 90+ enemy fleet with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[200544] = {
+		target_id = "100",
+		sub_type = 302,
+		target_id_2 = "970115",
+		id = 200544,
+		target_num = 1,
+		desc = "In Operation Siren, defeat a level 100+ enemy fleet with Le Terrible META in your fleet."
 	}
 end)()

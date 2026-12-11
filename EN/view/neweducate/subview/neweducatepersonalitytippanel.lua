@@ -20,17 +20,17 @@ slot0.OnInit = function(slot0)
 
 	slot1 = slot0.contextData.char
 	slot1 = slot1:getConfig("personality_tag_icon")
-	slot5 = slot0.personalityTF
-
-	LoadImageSpriteAsync("neweducateicon/" .. underscore.detect(slot1, function (slot0)
-		return slot0[1] == "tag1"
-	end)[2], slot5:Find("tag1"), true)
-
 	slot6 = slot0.personalityTF
 
 	LoadImageSpriteAsync("neweducateicon/" .. underscore.detect(slot1, function (slot0)
+		return slot0[1] == "tag1"
+	end)[2], "", slot6:Find("tag1"), true)
+
+	slot7 = slot0.personalityTF
+
+	LoadImageSpriteAsync("neweducateicon/" .. underscore.detect(slot1, function (slot0)
 		return slot0[1] == "tag2"
-	end)[2], slot6:Find("tag2"), true)
+	end)[2], "", slot7:Find("tag2"), true)
 end
 
 slot0.FlushPersonality = function(slot0, slot1, slot2)

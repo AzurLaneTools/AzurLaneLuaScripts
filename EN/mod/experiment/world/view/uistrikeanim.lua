@@ -9,7 +9,9 @@ slot0.Fields = {
 	onTrigger = "function",
 	onStart = "function",
 	onEnd = "function",
+	requestPainting = "table",
 	skelegraph = "userdata",
+	requestLoad = "table",
 	shipVO = "table"
 }
 slot0.EventLoaded = "UIStrikeAnim.EventLoaded"
@@ -27,15 +29,7 @@ slot0.LoadBack = function(slot0)
 end
 
 slot0.Load = function(slot0)
-	PoolMgr.GetInstance():GetUI(slot0.prefab, true, function (slot0)
-		if uv0 == uv1.prefab then
-			uv1.transform = slot0.transform
-
-			uv1:LoadBack()
-		else
-			uv2:ReturnUI(uv0, slot0)
-		end
-	end)
+	uv0.super.Load(slot0)
 	slot0:ReloadShip(slot0.shipVO)
 end
 
@@ -44,23 +38,24 @@ slot0.ReloadShip = function(slot0, slot1)
 	slot0.aniEvent = nil
 	slot0.painting = nil
 	slot0.char = nil
-	slot3 = PoolMgr.GetInstance().GetInstance()
 
-	slot3:GetPainting(slot1:getPainting(), true, function (slot0)
+	assert(not slot0.requestPainting)
+
+	slot2 = slot0:GetLoader()
+	slot0.requestPainting = slot2:GetPainting(slot1:getPainting(), true, function (slot0)
 		uv0.painting = slot0
 
 		ShipExpressionHelper.SetExpression(uv0.painting, uv1:getPainting())
 		uv0:LoadBack()
 	end)
-
 	slot0.char = SpineAnimChar.New()
-	slot3 = slot0.char
+	slot2 = slot0.char
 
-	slot3:SetPaint(slot1:getPrefab())
+	slot2:SetPaint(slot1:getPrefab())
 
-	slot3 = slot0.char
+	slot2 = slot0.char
 
-	slot3:Load(true, function (slot0)
+	slot2:Load(true, function (slot0)
 		uv0.char = slot0
 
 		uv0.char:SetLocalScale(Vector3.one)
@@ -69,7 +64,14 @@ slot0.ReloadShip = function(slot0, slot1)
 end
 
 slot0.UnloadShipVO = function(slot0)
-	retPaintingPrefab(slot0.transform:Find("mask/painting"), slot0.shipVO:getPainting())
+	slot1 = slot0.shipVO
+
+	if slot0.requestPainting then
+		slot0:GetLoader():CancelRequest(slot0.requestPainting)
+
+		slot0.requestPainting = nil
+	end
+
 	slot0.char:Dispose()
 
 	slot0.shipVO = nil

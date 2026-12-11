@@ -6,7 +6,7 @@ slot2 = FileDownloadConst
 
 slot1.Init = function(slot0, slot1)
 	print("initializing filedownloadmgr manager...")
-	LoadAndInstantiateAsync("ui", "FileDownloadUI", function (slot0)
+	LoadAnyAsync("ui/FileDownloadUI", "", typeof(GameObject), function (slot0)
 		uv0._go = slot0
 
 		uv0._go:SetActive(false)

@@ -69,6 +69,7 @@ pg.item_data_frame.all = {
 	342,
 	343,
 	344,
+	345,
 	406,
 	411,
 	412,
@@ -699,7 +700,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 343,
 		time_limit_type = 0,
-		desc = "\"A faint glimmer of hope is all that is needed for us to grow towards the light.\"",
+		desc = "\"A faint glimmer of hope is all that is needed for us to grow towards the light. \"\n<color=#A7A7AA>Obtained from the Tales of the Paranormal event.</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[344] = {
@@ -708,7 +709,16 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 344,
 		time_limit_type = 0,
-		desc = "\"Containment is not the final goal. I trust that one day, we will truly be able to understand one another.\"",
+		desc = "\"Containment is not the final goal. I trust that one day, we will truly be able to understand one another. \"\n<color=#A7A7AA>Obtained from the A Slightly Paranormal State of Affairs event.</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[345] = {
+		name = "Conqueránte's Seal",
+		gain_by = "To You, My Hero",
+		time_second = 0,
+		id = 345,
+		time_limit_type = 0,
+		desc = "Obtained in a future event.",
 		scene = {}
 	}
 	pg.base.item_data_frame[406] = {
@@ -1017,6 +1027,8 @@ pg.base.item_data_frame = {}
 		desc = "<color=#A7A7AA>Petals dance in the wind, singing of the vitality and beauty of spring.</color>\nObtained by raising Intimacy Level with Taihou in Private Quarters.",
 		scene = {}
 	}
+end)()
+(function ()
 	pg.base.item_data_frame[1011] = {
 		name = "Chains of the Depths",
 		gain_by = "",
@@ -1026,8 +1038,6 @@ pg.base.item_data_frame = {}
 		desc = "<color=#A7A7AA>From the abyss the ruthless dragon emerges, its black chains rippling with raging lightning.</color>\nCan be obtained by raising Ägir's Intimacy in the Private Quarters.",
 		scene = {}
 	}
-end)()
-(function ()
 	pg.base.item_data_frame[1012] = {
 		name = "Crown of the Blue Seas",
 		gain_by = "",

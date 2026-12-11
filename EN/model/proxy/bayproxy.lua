@@ -806,7 +806,7 @@ slot0.GetRecommendShip = function(slot0, slot1, slot2, slot3)
 		return uv0[slot0] < uv0[slot1]
 	end)
 
-	if getProxy(SettingsProxy):GetRecommendLowEnerySkipEnable() then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.FilterLowEnegyShipInFleet) then
 		slot4 = underscore.filter(slot4, function (slot0)
 			return not slot0:isLowEnergy()
 		end)

@@ -29,7 +29,8 @@ slot0.LoadRes = function(slot0, slot1, slot2)
 			return
 		end
 
-		table.insert(uv0.caches, Object.Instantiate(slot0, uv0.root).transform)
+		setParent(slot0, uv0.root)
+		table.insert(uv0.caches, slot0.transform)
 
 		if uv1 then
 			uv1(slot1)

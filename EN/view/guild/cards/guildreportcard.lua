@@ -36,8 +36,8 @@ end
 slot0.Update = function(slot0, slot1)
 	slot0.report = slot1
 	slot2 = slot1:GetType()
-	slot0.bg.sprite = GetSpriteFromAtlas("ui/GuildEventReportUI_atlas", "bg_" .. slot2)
-	slot0.label.sprite = GetSpriteFromAtlas("ui/GuildEventReportUI_atlas", "text_" .. slot2)
+	slot0.bg.sprite = LoadSprite("ui/GuildEventReportUI_atlas", "bg_" .. slot2)
+	slot0.label.sprite = LoadSprite("ui/GuildEventReportUI_atlas", "text_" .. slot2)
 	slot3 = slot1:IsSubmited()
 
 	setActive(slot0.getBtn, not slot3)

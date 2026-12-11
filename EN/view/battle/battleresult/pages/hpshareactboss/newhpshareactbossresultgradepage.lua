@@ -1,7 +1,7 @@
 slot0 = class("NewHpShareActBossResultGradePage", import("..activityBoss.NewActivityBossResultGradePage"))
 
 slot0.LoadGrade = function(slot0, slot1)
-	LoadImageSpriteAsync("battlescore/grade_label_clear", slot0.gradeTxt, true)
+	LoadImageSpriteAsync("battlescore/grade_label_clear", "", slot0.gradeTxt, true)
 
 	if slot1 then
 		slot1()

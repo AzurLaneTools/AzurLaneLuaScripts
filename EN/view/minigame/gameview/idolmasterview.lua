@@ -123,8 +123,7 @@ slot39 = function(slot0, slot1, slot2)
 			slot0._event = uv1
 			slot0._workerTf = uv2
 			slot5 = true
-
-			PoolMgr.GetInstance():GetSpineChar("jiu-work", slot5, function (slot0)
+			slot0.requestGift = slot0._loader:GetSpineChar("jiu-work", slot5, function (slot0)
 				slot0.transform.localScale = Vector3.one
 				slot0.transform.localPosition = Vector3.zero
 
@@ -138,7 +137,6 @@ slot39 = function(slot0, slot1, slot2)
 
 				uv0:changeWorkerAction(uv2, 0, nil)
 			end)
-
 			slot0.selectedGifts = {}
 			slot0.gifts = {}
 			slot0.delegateGifts = {}
@@ -279,7 +277,11 @@ slot39 = function(slot0, slot1, slot2)
 				slot0.delegateGifts = {}
 			end
 
-			PoolMgr.GetInstance():ReturnSpineChar(slot0.wokerSpine.name, slot0.wokerSpine.model)
+			if slot0.requestGift then
+				slot0._loader:CancelRequest(slot0.requestGift)
+
+				slot0.requestGift = nil
+			end
 		end
 	}
 
@@ -303,11 +305,13 @@ slot40 = function(slot0, slot1, slot2)
 			slot0.wantedData = {}
 		end,
 		createIdol = function (slot0, slot1, slot2)
-			if slot0.modelData.model then
-				PoolMgr.GetInstance():ReturnSpineChar(slot0.modelData.id, slot0.modelData.model)
+			if slot0.requestIdol then
+				slot0._loader:CancelRequest(slot0.requestIdol)
+
+				slot0.requestIdol = nil
 			end
 
-			PoolMgr.GetInstance():GetSpineChar(Ship.New({
+			slot0.requestIdol = slot0._loader:GetSpineChar(Ship.New({
 				configId = slot1,
 				skin_id = slot2
 			}):getPrefab(), true, function (slot0)
@@ -373,9 +377,7 @@ slot40 = function(slot0, slot1, slot2)
 				speed = math.random() * 50 + 200
 			})
 
-			slot2 = slot0.fans[#slot0.fans]
-
-			PoolMgr.GetInstance():GetSpineChar("jiu-fan" .. math.random(1, 4), true, function (slot0)
+			slot0.fans[#slot0.fans].request = slot0._loader:GetSpineChar("jiu-fan" .. math.random(1, 4), true, function (slot0)
 				slot0.transform.localScale = Vector3.one
 				slot0.transform.localPosition = Vector3.zero
 
@@ -422,9 +424,14 @@ slot40 = function(slot0, slot1, slot2)
 			return nil
 		end,
 		clearFans = function (slot0)
-			for slot4 = 1, #slot0.fans do
-				PoolMgr.GetInstance():ReturnSpineChar(slot0.fans[slot4].modelData.modelName, slot0.fans[slot4].modelData.model)
-				Destroy(slot0.fans[slot4].tf)
+			for slot4, slot5 in ipairs(slot0.fans) do
+				if slot5.request then
+					slot0._loader:CancelRequest(slot5.request)
+
+					slot5.request = nil
+				end
+
+				Destroy(slot5.tf)
 			end
 
 			slot0.fans = {}
@@ -568,7 +575,12 @@ slot40 = function(slot0, slot1, slot2)
 			end
 
 			slot0:changeFansAction(slot1, slot4, 1, function ()
-				PoolMgr.GetInstance():ReturnSpineChar(uv0.modelData.modelName, uv0.modelData.model)
+				if uv0.request then
+					uv1._loader:CancelRequest(uv0.request)
+
+					uv0.request = nil
+				end
+
 				uv1._event:emit(uv2, uv3)
 				Destroy(uv0.tf)
 				uv4()
@@ -580,8 +592,10 @@ slot40 = function(slot0, slot1, slot2)
 			slot0.wantedData = {}
 		end,
 		destroy = function (slot0)
-			if slot0.modelData then
-				PoolMgr.GetInstance():ReturnSpineChar(slot0.modelData.id, slot0.modelData.model)
+			if slot0.requestIdol then
+				slot0._loader:CancelRequest(slot0.requestIdol)
+
+				slot0.requestIdol = nil
 			end
 		end
 	}
@@ -856,12 +870,12 @@ slot0.initUI = function(slot0)
 
 		slot8 = slot6
 
-		GetSpriteFromAtlasAsync("ui/minigameui/idolmasterui_atlas", "tx_" .. slot8, function (slot0)
+		LoadSpriteAsync("ui/minigameui/idolmasterui_atlas", "tx_" .. slot8, function (slot0)
 			setImageSprite(findTF(uv0, "state_open/icon"), slot0, true)
 			setImageSprite(findTF(uv0, "state_clear/icon"), slot0, true)
 			setImageSprite(findTF(uv0, "state_current/icon"), slot0, true)
 		end)
-		GetSpriteFromAtlasAsync("ui/minigameui/idolmasterui_atlas", "battleDesc" .. slot8, function (slot0)
+		LoadSpriteAsync("ui/minigameui/idolmasterui_atlas", "battleDesc" .. slot8, function (slot0)
 			setImageSprite(findTF(uv0, "state_open/buttomDesc"), slot0, true)
 			setImageSprite(findTF(uv0, "state_clear/buttomDesc"), slot0, true)
 			setImageSprite(findTF(uv0, "state_current/buttomDesc"), slot0, true)

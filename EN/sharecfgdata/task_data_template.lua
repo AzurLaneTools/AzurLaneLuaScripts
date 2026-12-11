@@ -46438,7 +46438,7 @@ _G.pg.base.task_data_template[10185] = {
 	type = 6,
 	is_head = 1,
 	count_inherit = 0,
-	name = "",
+	name = "[Event] Emergency Module Development I",
 	desc = "Clear the Emergency Module Development Daily Challenge 1 time.",
 	sub_type = 26,
 	task_fold = 0,
@@ -46493,7 +46493,7 @@ _G.pg.base.task_data_template[10186] = {
 	type = 6,
 	is_head = 1,
 	count_inherit = 0,
-	name = "",
+	name = "[Event] Emergency Module Development II",
 	desc = "Clear the Emergency Module Development Daily Challenge 2 times.",
 	sub_type = 26,
 	task_fold = 0,
@@ -46548,7 +46548,7 @@ _G.pg.base.task_data_template[10187] = {
 	type = 6,
 	is_head = 1,
 	count_inherit = 0,
-	name = "",
+	name = "[Event] Emergency Module Development III",
 	desc = "Clear the Emergency Module Development Daily Challenge 3 times.",
 	sub_type = 26,
 	task_fold = 0,
@@ -322311,6 +322311,132 @@ _G.pg.base.task_data_template[25696] = {
 }
 
 
+_G.pg.base.task_data_template[25697] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 907761,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261210』国服冬日系列返场 登陆奖励1",
+	desc = "不应该被看到",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25697,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54016,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25698] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 907762,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261210』国服冬日系列返场 登陆奖励2",
+	desc = "不应该被看到",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25698,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54051,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25699] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 907763,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261210』国服冬日系列返场 登陆奖励3",
+	desc = "不应该被看到",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25699,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54006,
+			3
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[27411] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -345054,6 +345180,647 @@ _G.pg.base.task_data_template[27609] = {
 			1,
 			756,
 			3
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28001] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911801,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务1",
+	desc = "Sortie and obtain 10 victories with S-rating.",
+	sub_type = 24,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28001,
+	target_num = 10,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[28002] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911802,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务2",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28002,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			54049,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28003] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911803,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务3",
+	desc = "Conduct 2 exercises.",
+	sub_type = 27,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28003,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			54049,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28004] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911804,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务4",
+	desc = "Complete 2 commissions.",
+	sub_type = 80,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28004,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28005] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911805,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务5",
+	desc = "Retire 2 ships.",
+	sub_type = 31,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28005,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			54015,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28006] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911806,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务6",
+	desc = "Complete 3 Daily Challenges.",
+	sub_type = 186,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28006,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28007] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911807,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务7",
+	desc = "Enhance ships 5 times.",
+	sub_type = 34,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28007,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			54033,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28008] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911808,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务8",
+	desc = "Conduct tactical training 2 times.",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28008,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28009] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911809,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务9",
+	desc = "Defeat 20 enemies.",
+	sub_type = 11,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28009,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28010] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911810,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务10",
+	desc = "Resupply the Dorm 5 times.",
+	sub_type = 61,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28010,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			17003,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28011] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911811,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务11",
+	desc = "Build 2 times.",
+	sub_type = 30,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28011,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			54006,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28012] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911812,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务12",
+	desc = "Open 1 Tech Box.",
+	sub_type = 50,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28012,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28013] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911813,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务13",
+	desc = "Conduct tactical training 2 times.",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28013,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28014] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911814,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261210』前哨战七日任务14",
+	desc = "Sortie and defeat 3 Boss fleets.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28014,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20013,
+			1
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[28015] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911815,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261210』剧情模式通关",
+	desc = "Read the whole story.",
+	sub_type = 1005,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28015,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		8237
+	},
+	open_need = {},
+	award_display = {
+		{
+			9,
+			3101,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY",
+		{
+			id = 51695
 		}
 	}
 }

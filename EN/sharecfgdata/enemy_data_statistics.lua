@@ -192791,6 +192791,157 @@ _G.pg.base.enemy_data_statistics[91332] = {
 }
 
 
+_G.pg.base.enemy_data_statistics[91333] = {
+	cannon = 0,
+	name = "Le Terrible META",
+	antiaircraft_growth = 0,
+	speed_growth = 0,
+	luck = 0,
+	air = 0,
+	nationality = 97,
+	icon_type = 1,
+	type = 1,
+	rarity = 0,
+	antiaircraft = 0,
+	dodge_growth = 0,
+	icon = "kebu_alter",
+	star = 0,
+	antisub_growth = 0,
+	air_growth = 0,
+	battle_unit_type = 49,
+	antisub = 0,
+	durability = 99999,
+	armor_growth = 0,
+	torpedo_growth = 0,
+	speed = 15,
+	armor = 0,
+	friendly_cld = 0,
+	id = 91333,
+	scale = 150,
+	prefab = "kebu_alter",
+	cannon_growth = 0,
+	pilot_ai_template_id = 10001,
+	reload = 150,
+	dodge = 0,
+	reload_growth = 0,
+	wave_fx = "movewave",
+	bubble_fx = "",
+	hit = 0,
+	fog_fx = "",
+	torpedo = 0,
+	durability_growth = 0,
+	luck_growth = 0,
+	hit_growth = 0,
+	armor_type = 1,
+	world_enhancement = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	prefab_offset = {
+		0,
+		0,
+		0
+	},
+	cld_box = {
+		5.5,
+		7.5,
+		8
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	bound_bone = {
+		cannon = {
+			{
+				0.7,
+				0.792,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.164,
+				0.073,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.682,
+				0.764,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.46,
+						2.48,
+						0
+					}
+				}
+			}
+		}
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	specific_fx_scale = {},
+	appear_fx = {
+		"appearQ"
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	hp_bar = {
+		150,
+		4
+	},
+	equipment_list = {},
+	random_equipment_list = {},
+	random_nub = {},
+	buff_list = {}
+}
+
+
 _G.pg.base.enemy_data_statistics[611] = {
 	cannon = 22,
 	hit_growth = 210,
@@ -761932,6 +762083,606 @@ _G.pg.base.enemy_data_statistics[295360] = {
 }
 
 
+_G.pg.base.enemy_data_statistics[295361] = {
+	cannon = 75,
+	name = "Le Terrible META (Tier.1)",
+	torpedo = 125,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 25,
+	id = 295361,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 35,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 72000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 106,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 1
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295362] = {
+	cannon = 85,
+	name = "Le Terrible META (Tier.2)",
+	torpedo = 142,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 28,
+	id = 295362,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 40,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 78000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 121,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 2
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295363] = {
+	cannon = 96,
+	name = "Le Terrible META (Tier.3)",
+	torpedo = 160,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 32,
+	id = 295363,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 45,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 84000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 137,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 3
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295364] = {
+	cannon = 107,
+	name = "Le Terrible META (Tier.4)",
+	torpedo = 178,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 35,
+	id = 295364,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 50,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 101000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 152,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 4
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295365] = {
+	cannon = 117,
+	name = "Le Terrible META (Tier.5)",
+	torpedo = 196,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 39,
+	id = 295365,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 55,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 159000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 167,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 5
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295366] = {
+	cannon = 128,
+	name = "Le Terrible META (Tier.6)",
+	torpedo = 214,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 42,
+	id = 295366,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 60,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 217000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 182,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 6
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295367] = {
+	cannon = 139,
+	name = "Le Terrible META (Tier.7)",
+	torpedo = 232,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 46,
+	id = 295367,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 65,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 334000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 198,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 7
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295368] = {
+	cannon = 150,
+	name = "Le Terrible META (Tier.8)",
+	torpedo = 250,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 50,
+	id = 295368,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 70,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 450000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 213,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 8
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295369] = {
+	cannon = 160,
+	name = "Le Terrible META (Tier.9)",
+	torpedo = 267,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 53,
+	id = 295369,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 75,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 566000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 228,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 9
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295370] = {
+	cannon = 171,
+	name = "Le Terrible META (Tier.10)",
+	torpedo = 285,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 57,
+	id = 295370,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 80,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 697000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 243,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 10
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295371] = {
+	cannon = 182,
+	name = "Le Terrible META (Tier.11)",
+	torpedo = 303,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 60,
+	id = 295371,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 85,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 871000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 259,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 11
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295372] = {
+	cannon = 192,
+	name = "Le Terrible META (Tier.12)",
+	torpedo = 321,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 64,
+	id = 295372,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 90,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 1133000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 274,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 12
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295373] = {
+	cannon = 203,
+	name = "Le Terrible META (Tier.13)",
+	torpedo = 339,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 67,
+	id = 295373,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 95,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 1452000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 289,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 13
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295374] = {
+	cannon = 214,
+	name = "Le Terrible META (Tier.14)",
+	torpedo = 357,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 71,
+	id = 295374,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 100,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 1801000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 304,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 14
+		}
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295375] = {
+	cannon = 225,
+	name = "Le Terrible META (Tier.15)",
+	torpedo = 375,
+	cannon_growth = 0,
+	air = 0,
+	reload = 150,
+	armor = 0,
+	dodge = 75,
+	id = 295375,
+	antiaircraft_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	luck_growth = 0,
+	hit = 110,
+	antisub_growth = 0,
+	air_growth = 0,
+	hit_growth = 0,
+	base = 91333,
+	durability = 2150000,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 320,
+	speed = 30,
+	luck = 50,
+	battle_unit_type = 90,
+	torpedo_growth = 0,
+	antisub = 0,
+	fog_fx = "",
+	equipment_list = {},
+	buff_list = {
+		{
+			ID = 201961,
+			LV = 15
+		}
+	}
+}
+
+
 _G.pg.base.enemy_data_statistics[295901] = {
 	cannon = 115,
 	antisub = 0,
@@ -763674,7 +764425,7 @@ _G.pg.base.enemy_data_statistics[295945] = {
 
 _G.pg.base.enemy_data_statistics[295946] = {
 	cannon = 12,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -763741,7 +764492,7 @@ _G.pg.base.enemy_data_statistics[295946] = {
 
 _G.pg.base.enemy_data_statistics[295947] = {
 	cannon = 14,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -763808,7 +764559,7 @@ _G.pg.base.enemy_data_statistics[295947] = {
 
 _G.pg.base.enemy_data_statistics[295948] = {
 	cannon = 16,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -763875,7 +764626,7 @@ _G.pg.base.enemy_data_statistics[295948] = {
 
 _G.pg.base.enemy_data_statistics[295949] = {
 	cannon = 18,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -763942,7 +764693,7 @@ _G.pg.base.enemy_data_statistics[295949] = {
 
 _G.pg.base.enemy_data_statistics[295950] = {
 	cannon = 20,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764009,7 +764760,7 @@ _G.pg.base.enemy_data_statistics[295950] = {
 
 _G.pg.base.enemy_data_statistics[295951] = {
 	cannon = 22,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764076,7 +764827,7 @@ _G.pg.base.enemy_data_statistics[295951] = {
 
 _G.pg.base.enemy_data_statistics[295952] = {
 	cannon = 24,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764143,7 +764894,7 @@ _G.pg.base.enemy_data_statistics[295952] = {
 
 _G.pg.base.enemy_data_statistics[295953] = {
 	cannon = 26,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764210,7 +764961,7 @@ _G.pg.base.enemy_data_statistics[295953] = {
 
 _G.pg.base.enemy_data_statistics[295954] = {
 	cannon = 28,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764277,7 +765028,7 @@ _G.pg.base.enemy_data_statistics[295954] = {
 
 _G.pg.base.enemy_data_statistics[295955] = {
 	cannon = 30,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764344,7 +765095,7 @@ _G.pg.base.enemy_data_statistics[295955] = {
 
 _G.pg.base.enemy_data_statistics[295956] = {
 	cannon = 34,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764411,7 +765162,7 @@ _G.pg.base.enemy_data_statistics[295956] = {
 
 _G.pg.base.enemy_data_statistics[295957] = {
 	cannon = 38,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764478,7 +765229,7 @@ _G.pg.base.enemy_data_statistics[295957] = {
 
 _G.pg.base.enemy_data_statistics[295958] = {
 	cannon = 42,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764545,7 +765296,7 @@ _G.pg.base.enemy_data_statistics[295958] = {
 
 _G.pg.base.enemy_data_statistics[295959] = {
 	cannon = 46,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -764612,7 +765363,7 @@ _G.pg.base.enemy_data_statistics[295959] = {
 
 _G.pg.base.enemy_data_statistics[295960] = {
 	cannon = 50,
-	name = "火球",
+	name = "Lava Flame",
 	rarity = 1,
 	speed_growth = 0,
 	antiaircraft_growth = 0,
@@ -766537,6 +767288,42 @@ _G.pg.base.enemy_data_statistics[295995] = {
 	appear_fx = {
 		"appearsmall",
 		"enemy_gouzao_fuyoupao"
+	}
+}
+
+
+_G.pg.base.enemy_data_statistics[295996] = {
+	cannon = 115,
+	antisub = 0,
+	air = 188,
+	cannon_growth = 0,
+	armor = 0,
+	reload = 150,
+	base = 91178,
+	dodge = 0,
+	torpedo_growth = 0,
+	antiaircraft_growth = 0,
+	air_growth = 0,
+	reload_growth = 0,
+	dodge_growth = 0,
+	speed_growth = 0,
+	star = 2,
+	hit = 30,
+	antisub_growth = 0,
+	rarity = 2,
+	luck_growth = 0,
+	torpedo = 0,
+	durability = 99999,
+	armor_growth = 0,
+	durability_growth = 0,
+	antiaircraft = 0,
+	speed = 30,
+	luck = 0,
+	hit_growth = 0,
+	id = 295996,
+	fog_fx = "",
+	appear_fx = {
+		"kebu_alter_fazhen"
 	}
 }
 

@@ -43,15 +43,13 @@ slot0.UpdatePainting = function(slot0)
 		return
 	end
 
-	if slot0.paint then
-		retPaintingPrefab(slot0.rtPainting, slot0.paint)
-
-		slot0.paint = nil
-	end
-
 	slot0.paint = slot1
 
-	setPaintingPrefabAsync(slot0.rtPainting, slot0.paint, "biandui")
+	slot0._loader:GetPaintingPrefab({
+		slot0.rtPainting,
+		slot0.paint,
+		"biandui"
+	}, true, nil)
 end
 
 slot0.UpdateLoveLetterMedal = function(slot0)
@@ -61,7 +59,7 @@ slot0.UpdateLoveLetterMedal = function(slot0)
 
 	slot0.medalPath = slot1
 
-	setLoveLetterMedal(slot0.rtNow:Find("medal"), slot0.ll)
+	slot0._loader:GetLoveLetterMedal(slot0.rtNow:Find("medal"), slot0.ll)
 end
 
 slot0.UpdateMedalSlider = function(slot0)
@@ -87,18 +85,6 @@ end
 
 slot0.willExit = function(slot0)
 	slot0:UnOverlayPanel(slot0._tf)
-
-	if slot0.paint then
-		retPaintingPrefab(slot0.rtPainting, slot0.paint)
-
-		slot0.paint = nil
-	end
-
-	if slot0.medalPath then
-		returnLoveLetterMedal(slot0.rtNow:Find("medal"):GetChild(0))
-
-		slot0.medalPath = nil
-	end
 end
 
 return slot0

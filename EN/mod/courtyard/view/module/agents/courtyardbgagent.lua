@@ -25,31 +25,28 @@ slot0.Switch = function(slot0, slot1, slot2)
 end
 
 slot0.LoadBG = function(slot0, slot1)
-	slot2 = PoolMgr.GetInstance()
+	assert(not slot0.request)
 
-	slot2:GetPrefab("BackyardBG/" .. slot1, slot1, true, function (slot0)
-		if uv0.exited then
-			PoolMgr.GetInstance():ReturnPrefab("BackyardBG/" .. uv1, uv1, slot0)
-		end
+	slot2 = slot0:GetLoader()
+	slot0.request = slot2:GetPrefab("BackyardBG/" .. slot1, slot1, true, function (slot0)
+		slot0.name = uv0
 
-		slot0.name = uv1
-
-		setParent(slot0, uv0._tf)
+		setParent(slot0, uv1._tf)
 		slot0.transform:SetAsFirstSibling()
 		setActive(slot0, true)
 
-		uv0.prefab = slot0
+		uv1.prefab = slot0
 	end)
 end
 
 slot0.Clear = function(slot0)
-	if slot0.prefab then
-		slot1 = slot0.prefab.name
+	if slot0.request then
+		slot0:GetLoader():CancelRequest(slot0.request)
 
-		PoolMgr.GetInstance():ReturnPrefab("BackyardBG/" .. slot1, slot1, slot0.prefab)
-
-		slot0.prefab = nil
+		slot0.request = nil
 	end
+
+	slot0.prefab = nil
 end
 
 slot0.ClearByName = function(slot0, slot1)

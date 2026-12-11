@@ -301,9 +301,9 @@ slot0.loadMv = function(slot0)
 	end
 
 	slot0.isLoading = true
-	slot2 = PoolMgr.GetInstance()
+	slot2 = slot0._loader
 
-	slot2:GetUI("paocha" .. slot0.mvIndex, true, function (slot0)
+	slot2:GetPrefab("ui/" .. ("paocha" .. slot0.mvIndex), "", true, function (slot0)
 		uv0.mvGo = slot0
 		uv0.mvName = uv1
 		uv0.mvManaCpkUI = GetComponent(findTF(uv0.mvGo, "video/cpk"), typeof(CriManaCpkUI))

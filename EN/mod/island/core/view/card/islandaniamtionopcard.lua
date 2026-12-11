@@ -56,7 +56,7 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 
 	setText(slot1:Find("Text"), slot3.name)
 	setActive(slot1:Find("double"), slot3.type == IslandConst.ANIMATION_OP_DOUBLE)
-	LoadImageSpriteAsync("island/IslandActionIcon/" .. slot3.resource, slot1:Find("icon"), true)
+	LoadImageSpriteAsync("island/IslandActionIcon/" .. slot3.resource, "", slot1:Find("icon"), true)
 end
 
 slot0.UpdateSelected = function(slot0, slot1)

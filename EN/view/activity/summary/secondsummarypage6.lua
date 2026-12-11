@@ -9,7 +9,11 @@ slot0.OnInit = function(slot0)
 	if slot1 then
 		slot3 = slot0._tf:Find("skin_panel")
 
-		setPaintingPrefabAsync(slot3:Find("paint_panel/painting"), pg.ship_skin_template[slot0.summaryInfoVO.skinId].painting, "chuanwu")
+		slot0:GetLoader():GetPaintingPrefab({
+			slot3:Find("paint_panel/painting"),
+			pg.ship_skin_template[slot0.summaryInfoVO.skinId].painting,
+			"chuanwu"
+		}, true, nil)
 		setText(slot3:Find("window_7/count/Text"), slot0.summaryInfoVO.skinNum)
 		setText(slot3:Find("window_7/ship/Text"), slot0.summaryInfoVO.skinShipNum)
 	end

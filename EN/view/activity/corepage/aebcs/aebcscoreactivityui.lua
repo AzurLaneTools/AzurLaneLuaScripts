@@ -116,12 +116,6 @@ slot0.willExit = function(slot0)
 
 		slot0.camEventId = nil
 	end
-
-	for slot4, slot5 in pairs(slot0.pageDic) do
-		if slot5.loader then
-			slot5.loader:Clear()
-		end
-	end
 end
 
 return slot0
