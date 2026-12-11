@@ -65,7 +65,7 @@ slot0.GetConfigSettingsActivate = function(slot0)
 	slot1 = pg.settings_other_template[slot0]
 	slot2 = uv0.GetConfigSettingsNameKey(slot0)
 
-	return defaultValue(defaultValue(defaultValue(nil, switch(slot0, {
+	if type(defaultValue(defaultValue(defaultValue(nil, switch(slot0, {
 		[uv0.SwitchGraphicApi] = function ()
 			return GraphApiHelper.IsUsingVulkan()
 		end,
@@ -113,7 +113,11 @@ slot0.GetConfigSettingsActivate = function(slot0)
 		[uv0.TypeGraphicApi] = function ()
 			return nil
 		end
-	})), slot1.default)
+	})), slot1.default)) == "number" then
+		return slot3 > 0
+	end
+
+	return slot3 == true
 end
 
 slot0.SetConfigSettingsActivate = function(slot0, slot1)

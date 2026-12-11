@@ -317,6 +317,10 @@ slot0.didEnter = function(slot0)
 
 	slot0:SetGiftPackLayer()
 	onDelayTick(function ()
+		if uv0.exited then
+			return
+		end
+
 		slot0 = {}
 
 		table.insert(slot0, function (slot0)
@@ -1330,7 +1334,7 @@ slot0.LoadMeshPainting = function(slot0, slot1, slot2)
 	slot0.requestPaint = slot7:GetPainting(slot5, true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 		setParent(slot0, uv0, false)
-		ShipExpressionHelper.SetExpression(uv0:GetChild(0), uv1)
+		ShipExpressionHelper.SetExpression(slot0, uv1)
 
 		uv2.paintingName = uv3
 

@@ -73,27 +73,28 @@ slot0.createFriendItem = function(slot0, slot1)
 	slot2 = {
 		tf = tf(slot1)
 	}
-	slot3 = slot2.tf
-	slot3 = slot3:Find("name")
-	slot2.nameTF = slot3:GetComponent(typeof(Text))
-	slot3 = slot2.tf
-	slot3 = slot3:Find("shipicon/icon")
-	slot2.iconTF = slot3:GetComponent(typeof(Image))
-	slot3 = slot2.tf
-	slot2.circle = slot3:Find("shipicon/frame")
-	slot3 = slot2.tf
-	slot2.toggle = slot3:GetComponent(typeof(Toggle))
-	slot3 = slot2.tf
-	slot2.tipTF = slot3:Find("tip")
-	slot3 = slot2.tf
-	slot3 = slot3:Find("lv_bg/date")
-	slot2.dateTF = slot3:GetComponent(typeof(Text))
-	slot3 = slot2.tf
-	slot2.onlineTF = slot3:Find("lv_bg/online")
-	slot3 = slot2.tf
-	slot3 = slot3:Find("lv_bg/Text")
-	slot2.levelTF = slot3:GetComponent(typeof(Text))
-	slot3 = slot0.friendVO
+	slot3 = slot0._loader
+	slot4 = slot2.tf
+	slot4 = slot4:Find("name")
+	slot2.nameTF = slot4:GetComponent(typeof(Text))
+	slot4 = slot2.tf
+	slot4 = slot4:Find("shipicon/icon")
+	slot2.iconTF = slot4:GetComponent(typeof(Image))
+	slot4 = slot2.tf
+	slot2.circle = slot4:Find("shipicon/frame")
+	slot4 = slot2.tf
+	slot2.toggle = slot4:GetComponent(typeof(Toggle))
+	slot4 = slot2.tf
+	slot2.tipTF = slot4:Find("tip")
+	slot4 = slot2.tf
+	slot4 = slot4:Find("lv_bg/date")
+	slot2.dateTF = slot4:GetComponent(typeof(Text))
+	slot4 = slot2.tf
+	slot2.onlineTF = slot4:Find("lv_bg/online")
+	slot4 = slot2.tf
+	slot4 = slot4:Find("lv_bg/Text")
+	slot2.levelTF = slot4:GetComponent(typeof(Text))
+	slot4 = slot0.friendVO
 
 	slot2.update = function(slot0, slot1, slot2)
 		slot0:clear()
@@ -117,14 +118,14 @@ slot0.createFriendItem = function(slot0, slot1)
 
 		slot6 = slot1
 
-		slot0:GetLoader():RegisterInst(slot0.circle, slot0:GetLoader():GetPrefab("IconFrame/" .. AttireFrame.attireFrameRes(slot6, slot1.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot1.propose), "", true, function (slot0)
+		uv1:RegisterInst(slot0.circle, uv1:GetPrefab("IconFrame/" .. AttireFrame.attireFrameRes(slot6, slot1.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot1.propose), "", true, function (slot0)
 			slot0.name = uv0
 			findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
 
 			setParent(slot0, uv1.circle, false)
 		end))
 
-		if uv1.id == slot1.id and uv0.toggle.isOn == false then
+		if uv2.id == slot1.id and uv0.toggle.isOn == false then
 			triggerToggle(uv0.tf, true)
 		end
 
@@ -135,7 +136,7 @@ slot0.createFriendItem = function(slot0, slot1)
 	end
 
 	slot2.clear = function(slot0)
-		slot0:GetLoader():RemoveInst(slot0.circle)
+		uv0:RemoveInst(slot0.circle)
 	end
 
 	slot2.dispose = function(slot0)
