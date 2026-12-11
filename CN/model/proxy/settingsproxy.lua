@@ -455,7 +455,7 @@ slot0.GetStorySpeed = function(slot0)
 end
 
 slot0.GetStoryAutoPlayFlag = function(slot0)
-	return PlayerPrefs.GetInt("story_autoplay_flag", 0)
+	return PlayerPrefs.GetInt("story_autoplay_flag", 0) > 0
 end
 
 slot0.SetStoryAutoPlayFlag = function(slot0, slot1)

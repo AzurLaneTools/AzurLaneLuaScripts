@@ -724,7 +724,9 @@ slot0.LoadCommanderTpls = function(slot0, slot1, slot2)
 					return
 				end
 
-				uv1(slot0)
+				onNextTick(function ()
+					uv0(uv1)
+				end)
 			end)
 		end)
 		table.insert(slot3, function (slot0, slot1)
@@ -735,7 +737,7 @@ slot0.LoadCommanderTpls = function(slot0, slot1, slot2)
 			end
 
 			for slot5 = #uv0.commaderTpls + 1, uv1 do
-				setParent(slot1, uv0.commmanderContainer, true)
+				setParent(slot1, uv0.commmanderContainer, false)
 				table.insert(uv0.commaderTpls, slot1.transform)
 			end
 

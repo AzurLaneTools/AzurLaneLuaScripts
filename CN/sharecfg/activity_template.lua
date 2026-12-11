@@ -42301,10 +42301,10 @@ end)()
 		type = 86,
 		login_pop = 0,
 		config_id = 3,
-		is_show = 1,
-		title_res_tag = "PopularityVoteAwardMainPage_title",
+		is_show = 5,
+		title_res_tag = "BlacksunBCoreActivityUI_subtitle_5",
 		id = 51166,
-		page_core = "PopularityVoteAwardCorePage",
+		page_core = "BlackSunBCoreActivityUI",
 		config_data = {
 			27621,
 			27622,

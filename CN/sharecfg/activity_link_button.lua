@@ -619,10 +619,10 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[123] = {
-		param = "PopularityVoteAwardCorePage",
+		param = "51166",
 		name = "event_core",
 		text_pic = "text_event_core3",
-		type = 16,
+		type = 3,
 		pic = "event_core3",
 		id = 123,
 		group_id = 1,

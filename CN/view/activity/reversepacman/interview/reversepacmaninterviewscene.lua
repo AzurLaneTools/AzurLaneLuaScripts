@@ -114,11 +114,6 @@ end
 
 slot0.RefreshPainting = function(slot0)
 	slot0.paintingDefaultAngle = slot0.uiPaintingTf.localEulerAngles
-
-	if slot0.shipVO then
-		retPaintingPrefab(slot0.uiPaintingTf, slot0.shipVO:getPainting())
-	end
-
 	slot2 = pg.activity_chasing_character[slot0.selectedID]
 	slot3 = ShipGroup.getDefaultShipConfig(pg.ship_skin_template[slot2.skin_id].ship_group).id
 	slot4 = Ship.New({
@@ -126,13 +121,19 @@ slot0.RefreshPainting = function(slot0)
 		configId = slot3,
 		skin_id = slot2.skin_id
 	})
+	slot5 = slot0._loader
 
-	setPaintingPrefabAsync(slot0.uiPaintingTf, slot4:getPainting(), "chuanwu", function ()
+	slot5:GetPaintingPrefab({
+		slot0.uiPaintingTf,
+		slot4:getPainting(),
+		"chuanwu",
+		[6] = {
+			skinID = slot4:getSkinId(),
+			rotateZ = slot0.paintingDefaultAngle.z
+		}
+	}, true, function ()
 		uv0:RefreshPaintingColor()
-	end, {
-		skinID = slot4:getSkinId(),
-		rotateZ = slot0.paintingDefaultAngle.z
-	})
+	end)
 end
 
 slot0.RefreshPaintingColor = function(slot0)
@@ -257,9 +258,7 @@ slot0.HideHireProcess = function(slot0, slot1)
 end
 
 slot0.willExit = function(slot0)
-	if slot0.shipVO then
-		retPaintingPrefab(slot0.uiPaintingTf, slot0.shipVO:getPainting())
-	end
+	slot0._loader:RemoveInst(slot0.uiPaintingTf)
 
 	for slot4, slot5 in ipairs(slot0.eventIDList) do
 		slot0:disconnect(slot5)
