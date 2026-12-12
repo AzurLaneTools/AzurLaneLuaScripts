@@ -209,6 +209,10 @@ slot0.Dispose = function(slot0)
 		slot0:SetActionCallBack(nil)
 	end
 
+	if slot0._model then
+		slot0:SetLocalScale(Vector3.one)
+	end
+
 	if slot0.requestChar then
 		slot0:GetLoader():CancelRequest(slot0.requestChar)
 
