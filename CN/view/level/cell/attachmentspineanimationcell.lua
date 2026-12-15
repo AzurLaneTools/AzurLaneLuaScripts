@@ -35,7 +35,9 @@ slot0.Set = function(slot0, slot1)
 
 	slot2 = nil
 	slot3 = slot0:GetLoader()
-	slot2 = slot3:GetSpine(slot1, function (slot0)
+	slot3 = slot0:GetLoader()
+
+	slot3:RegisterInst(slot0.tf, slot3:GetSpine(slot1, function (slot0)
 		if uv0.requestDic.SD then
 			uv0:GetLoader():CancelRequest(uv0.requestDic.SD)
 
@@ -50,7 +52,7 @@ slot0.Set = function(slot0, slot1)
 		slot0:SetAnchoredPosition(uv0.SDPosition)
 		slot0:SetLocalScale(uv0.SDScale)
 		uv0:PlayAction(uv0.AnimIndex)
-	end)
+	end))
 end
 
 slot0.SetRoutine = function(slot0, slot1)
@@ -116,6 +118,14 @@ end
 slot0.Clear = function(slot0)
 	slot0:ClearTimer()
 
+	if slot0.requestDic.SD then
+		slot0:GetLoader():CancelRequest(slot0.requestDic.SD)
+
+		slot0.requestDic.SD = nil
+	end
+
+	slot0.spineChar = nil
+	slot0.model = nil
 	slot0.name = nil
 
 	uv0.super.Clear(slot0)

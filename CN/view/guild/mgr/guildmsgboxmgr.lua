@@ -1,37 +1,54 @@
 pg = pg or {}
 pg.GuildMsgBoxMgr = singletonClass("GuildMsgBoxMgr")
 slot0 = pg.GuildMsgBoxMgr
+slot0.UI_PATH = "ui/GuildMsgBoxUI"
 
 slot0.Init = function(slot0, slot1)
 	pg.UIMgr.GetInstance():LoadingOn()
-	LoadAnyAsync("ui/GuildMsgBoxUI", "", typeof(GameObject), function (slot0)
-		pg.DelegateInfo.New(uv0)
+	seriesAsync({
+		function (slot0)
+			SplitPackConst.DownloadByLuaArr({
+				uv0.UI_PATH
+			}, slot0)
+		end,
+		function ()
+			LoadAnyAsync("ui/GuildMsgBoxUI", "", typeof(GameObject), function (slot0)
+				if IsNil(slot0) then
+					warning("GuildMsgBoxMgr: load " .. uv0.UI_PATH .. " failed")
+					pg.UIMgr.GetInstance():LoadingOff()
 
-		uv0._go = slot0
+					return
+				end
 
-		uv0._go:SetActive(false)
+				pg.DelegateInfo.New(uv1)
 
-		uv0._tf = uv0._go.transform
-		uv0.UIOverlay = GameObject.Find("Overlay/UIOverlay")
+				uv1._go = slot0
 
-		uv0._go.transform:SetParent(uv0.UIOverlay.transform, false)
+				uv1._go:SetActive(false)
 
-		uv0.confirmBtn = findTF(uv0._go, "frame/confirm_btn")
-		uv0.cancelBtn = findTF(uv0._go, "frame/cancel_btn")
+				uv1._tf = uv1._go.transform
+				uv1.UIOverlay = GameObject.Find("Overlay/UIOverlay")
 
-		setText(uv0.cancelBtn:Find("Text"), i18n("text_iknow"))
-		setText(uv0.confirmBtn:Find("Text"), i18n("text_forward"))
+				uv1._go.transform:SetParent(uv1.UIOverlay.transform, false)
 
-		uv0.contextTxt = findTF(uv0._go, "frame/content/Text"):GetComponent(typeof(Text))
+				uv1.confirmBtn = findTF(uv1._go, "frame/confirm_btn")
+				uv1.cancelBtn = findTF(uv1._go, "frame/cancel_btn")
 
-		pg.UIMgr.GetInstance():LoadingOff()
+				setText(uv1.cancelBtn:Find("Text"), i18n("text_iknow"))
+				setText(uv1.confirmBtn:Find("Text"), i18n("text_forward"))
 
-		uv0.isInited = true
+				uv1.contextTxt = findTF(uv1._go, "frame/content/Text"):GetComponent(typeof(Text))
 
-		if uv1 then
-			uv1()
+				pg.UIMgr.GetInstance():LoadingOff()
+
+				uv1.isInited = true
+
+				if uv2 then
+					uv2()
+				end
+			end)
 		end
-	end)
+	})
 end
 
 slot0.Notification = function(slot0, slot1)

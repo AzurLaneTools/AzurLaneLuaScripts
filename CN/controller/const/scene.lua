@@ -1910,10 +1910,12 @@ SCENE.CheckPreloadData = function(slot0, slot1)
 			__index = uv0.context.viewComponent
 		})
 		slot3 = slot3:getResource()
-		slot4, slot5 = pcall(function ()
+		slot4, slot5 = xpcall(function ()
 			SplitPackConst.DownloadByLuaArr(uv0, uv1, {
 				showMask = true
 			})
+		end, function (...)
+			return debug.traceback(...)
 		end)
 
 		if not slot4 then
