@@ -409,6 +409,11 @@ pg.task_meta_data_template.all = {
 	100633,
 	100634,
 	100635,
+	100641,
+	100642,
+	100643,
+	100644,
+	100645,
 	200001,
 	200002,
 	200003,
@@ -624,7 +629,11 @@ pg.task_meta_data_template.all = {
 	200541,
 	200542,
 	200543,
-	200544
+	200544,
+	200551,
+	200552,
+	200553,
+	200554
 }
 pg.base = pg.base or {}
 pg.base.task_meta_data_template = {}
@@ -3878,6 +3887,46 @@ end)()
 		target_num = 1,
 		desc = "Defeat a level 100+ enemy fleet with Le Terrible META in your fleet."
 	}
+	pg.base.task_meta_data_template[100641] = {
+		target_id = "0",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100641,
+		target_num = 1,
+		desc = "Win 1 battle with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[100642] = {
+		target_id = "30",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100642,
+		target_num = 1,
+		desc = "Defeat a level 30+ enemy fleet with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[100643] = {
+		target_id = "55",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100643,
+		target_num = 1,
+		desc = "Defeat a level 55+ enemy fleet with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[100644] = {
+		target_id = "80",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100644,
+		target_num = 1,
+		desc = "Defeat a level 80+ enemy fleet with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[100645] = {
+		target_id = "100",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100645,
+		target_num = 1,
+		desc = "Defeat a level 100+ enemy fleet with a fleet that includes Clemenceau META."
+	}
 	pg.base.task_meta_data_template[200001] = {
 		target_id = "0",
 		sub_type = 302,
@@ -4598,6 +4647,8 @@ end)()
 		target_num = 1,
 		desc = "Defeat a Lv. 70+ fleet in Operation Siren with Nagato META in your fleet."
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200233] = {
 		target_id = "90",
 		sub_type = 302,
@@ -4638,8 +4689,6 @@ end)()
 		target_num = 1,
 		desc = "Defeat a Lv. 90+ fleet in Operation Siren with Hiei META in your fleet."
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200244] = {
 		target_id = "100",
 		sub_type = 302,
@@ -5400,6 +5449,8 @@ end)()
 		target_num = 1,
 		desc = "Sortie in Operation Siren and defeat a Lv. 70+ enemy fleet with Bristol META in the fleet."
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200483] = {
 		target_id = "90",
 		sub_type = 302,
@@ -5440,8 +5491,6 @@ end)()
 		target_num = 1,
 		desc = "Sortie in Operation Siren and defeat a Lv. 90+ enemy fleet with Nürnberg META in the fleet."
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200494] = {
 		target_id = "100",
 		sub_type = 302,
@@ -5609,5 +5658,37 @@ end)()
 		id = 200544,
 		target_num = 1,
 		desc = "In Operation Siren, defeat a level 100+ enemy fleet with Le Terrible META in your fleet."
+	}
+	pg.base.task_meta_data_template[200551] = {
+		target_id = "0",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200551,
+		target_num = 1,
+		desc = "In Operation Siren, win 1 battle with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[200552] = {
+		target_id = "70",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200552,
+		target_num = 1,
+		desc = "In Operation Siren, defeat a level 70+ enemy fleet with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[200553] = {
+		target_id = "90",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200553,
+		target_num = 1,
+		desc = "In Operation Siren, defeat a level 90+ enemy fleet with a fleet that includes Clemenceau META."
+	}
+	pg.base.task_meta_data_template[200554] = {
+		target_id = "100",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200554,
+		target_num = 1,
+		desc = "In Operation Siren, defeat a level 100+ enemy fleet with a fleet that includes Clemenceau META."
 	}
 end)()

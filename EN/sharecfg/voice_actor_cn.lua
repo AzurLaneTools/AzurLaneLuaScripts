@@ -2076,4 +2076,16 @@ end)()
 		actor_name = "Ayaka Atsuchi",
 		code = 533
 	}
+	pg.base.voice_actor_CN[534] = {
+		actor_name = "Yuuka Aisaka",
+		code = 534
+	}
+	pg.base.voice_actor_CN[535] = {
+		actor_name = "Saki Miyashita",
+		code = 535
+	}
+	pg.base.voice_actor_CN[536] = {
+		actor_name = "Tomoka Noda",
+		code = 536
+	}
 end)()

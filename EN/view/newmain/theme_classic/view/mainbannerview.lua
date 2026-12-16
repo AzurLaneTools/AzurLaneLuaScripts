@@ -14,11 +14,17 @@ slot0.Init = function(slot0)
 
 	slot0:UpdateItems(slot1)
 
-	slot0.banners = slot1
+	slot0.banners = slot1 or {}
 end
 
 slot0.Refresh = function(slot0)
-	if #slot0.banners ~= #getProxy(ActivityProxy):getBannerDisplays() then
+	if not slot0.banners then
+		return
+	end
+
+	if #slot0.banners ~= #getProxy(ActivityProxy):getBannerDisplays() or _.any(slot1, function (slot0)
+		return not table.contains(uv0.banners, slot0)
+	end) then
 		slot0:Clear()
 		slot0:Init()
 	else

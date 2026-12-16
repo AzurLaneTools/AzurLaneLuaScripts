@@ -8408,6 +8408,64 @@ _G.pg.base.expedition_data_template[9809] = {
 }
 
 
+_G.pg.base.expedition_data_template[9810] = {
+	name = "Tryout Stage",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 9810,
+	level = 100,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 9810,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-1",
+	difficulty = 1,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50183,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
 _G.pg.base.expedition_data_template[9901] = {
 	name = "Battle Simulation - Neptune",
 	icon = "bossicon",
@@ -18455,7 +18513,7 @@ _G.pg.base.expedition_data_template[104042] = {
 
 
 _G.pg.base.expedition_data_template[104070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -18534,7 +18592,7 @@ _G.pg.base.expedition_data_template[104070] = {
 
 
 _G.pg.base.expedition_data_template[104071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -18613,7 +18671,7 @@ _G.pg.base.expedition_data_template[104071] = {
 
 
 _G.pg.base.expedition_data_template[104072] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -18692,7 +18750,7 @@ _G.pg.base.expedition_data_template[104072] = {
 
 
 _G.pg.base.expedition_data_template[104073] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -20990,7 +21048,7 @@ _G.pg.base.expedition_data_template[201062] = {
 
 
 _G.pg.base.expedition_data_template[201070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -21069,7 +21127,7 @@ _G.pg.base.expedition_data_template[201070] = {
 
 
 _G.pg.base.expedition_data_template[201071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -21148,7 +21206,7 @@ _G.pg.base.expedition_data_template[201071] = {
 
 
 _G.pg.base.expedition_data_template[201072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -21227,7 +21285,7 @@ _G.pg.base.expedition_data_template[201072] = {
 
 
 _G.pg.base.expedition_data_template[201080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -21306,7 +21364,7 @@ _G.pg.base.expedition_data_template[201080] = {
 
 
 _G.pg.base.expedition_data_template[201081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -21385,7 +21443,7 @@ _G.pg.base.expedition_data_template[201081] = {
 
 
 _G.pg.base.expedition_data_template[201082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -21464,7 +21522,7 @@ _G.pg.base.expedition_data_template[201082] = {
 
 
 _G.pg.base.expedition_data_template[201090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -21543,7 +21601,7 @@ _G.pg.base.expedition_data_template[201090] = {
 
 
 _G.pg.base.expedition_data_template[201091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -21622,7 +21680,7 @@ _G.pg.base.expedition_data_template[201091] = {
 
 
 _G.pg.base.expedition_data_template[201092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -23999,7 +24057,7 @@ _G.pg.base.expedition_data_template[202062] = {
 
 
 _G.pg.base.expedition_data_template[202070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -24078,7 +24136,7 @@ _G.pg.base.expedition_data_template[202070] = {
 
 
 _G.pg.base.expedition_data_template[202071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -24157,7 +24215,7 @@ _G.pg.base.expedition_data_template[202071] = {
 
 
 _G.pg.base.expedition_data_template[202072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -24236,7 +24294,7 @@ _G.pg.base.expedition_data_template[202072] = {
 
 
 _G.pg.base.expedition_data_template[202080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -24315,7 +24373,7 @@ _G.pg.base.expedition_data_template[202080] = {
 
 
 _G.pg.base.expedition_data_template[202081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -24394,7 +24452,7 @@ _G.pg.base.expedition_data_template[202081] = {
 
 
 _G.pg.base.expedition_data_template[202082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -24473,7 +24531,7 @@ _G.pg.base.expedition_data_template[202082] = {
 
 
 _G.pg.base.expedition_data_template[202090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -24552,7 +24610,7 @@ _G.pg.base.expedition_data_template[202090] = {
 
 
 _G.pg.base.expedition_data_template[202091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -24631,7 +24689,7 @@ _G.pg.base.expedition_data_template[202091] = {
 
 
 _G.pg.base.expedition_data_template[202092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -27008,7 +27066,7 @@ _G.pg.base.expedition_data_template[203062] = {
 
 
 _G.pg.base.expedition_data_template[203070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -27087,7 +27145,7 @@ _G.pg.base.expedition_data_template[203070] = {
 
 
 _G.pg.base.expedition_data_template[203071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -27166,7 +27224,7 @@ _G.pg.base.expedition_data_template[203071] = {
 
 
 _G.pg.base.expedition_data_template[203072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -27245,7 +27303,7 @@ _G.pg.base.expedition_data_template[203072] = {
 
 
 _G.pg.base.expedition_data_template[203080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -27324,7 +27382,7 @@ _G.pg.base.expedition_data_template[203080] = {
 
 
 _G.pg.base.expedition_data_template[203081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -27403,7 +27461,7 @@ _G.pg.base.expedition_data_template[203081] = {
 
 
 _G.pg.base.expedition_data_template[203082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -27482,7 +27540,7 @@ _G.pg.base.expedition_data_template[203082] = {
 
 
 _G.pg.base.expedition_data_template[203090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -27561,7 +27619,7 @@ _G.pg.base.expedition_data_template[203090] = {
 
 
 _G.pg.base.expedition_data_template[203091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -27640,7 +27698,7 @@ _G.pg.base.expedition_data_template[203091] = {
 
 
 _G.pg.base.expedition_data_template[203092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -30017,7 +30075,7 @@ _G.pg.base.expedition_data_template[204062] = {
 
 
 _G.pg.base.expedition_data_template[204070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -30096,7 +30154,7 @@ _G.pg.base.expedition_data_template[204070] = {
 
 
 _G.pg.base.expedition_data_template[204071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -30175,7 +30233,7 @@ _G.pg.base.expedition_data_template[204071] = {
 
 
 _G.pg.base.expedition_data_template[204072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -30254,7 +30312,7 @@ _G.pg.base.expedition_data_template[204072] = {
 
 
 _G.pg.base.expedition_data_template[204080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -30333,7 +30391,7 @@ _G.pg.base.expedition_data_template[204080] = {
 
 
 _G.pg.base.expedition_data_template[204081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -30412,7 +30470,7 @@ _G.pg.base.expedition_data_template[204081] = {
 
 
 _G.pg.base.expedition_data_template[204082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -30491,7 +30549,7 @@ _G.pg.base.expedition_data_template[204082] = {
 
 
 _G.pg.base.expedition_data_template[204090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -30570,7 +30628,7 @@ _G.pg.base.expedition_data_template[204090] = {
 
 
 _G.pg.base.expedition_data_template[204091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -30649,7 +30707,7 @@ _G.pg.base.expedition_data_template[204091] = {
 
 
 _G.pg.base.expedition_data_template[204092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -33026,7 +33084,7 @@ _G.pg.base.expedition_data_template[301062] = {
 
 
 _G.pg.base.expedition_data_template[301070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -33105,7 +33163,7 @@ _G.pg.base.expedition_data_template[301070] = {
 
 
 _G.pg.base.expedition_data_template[301071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -33184,7 +33242,7 @@ _G.pg.base.expedition_data_template[301071] = {
 
 
 _G.pg.base.expedition_data_template[301072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -33263,7 +33321,7 @@ _G.pg.base.expedition_data_template[301072] = {
 
 
 _G.pg.base.expedition_data_template[301080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -33342,7 +33400,7 @@ _G.pg.base.expedition_data_template[301080] = {
 
 
 _G.pg.base.expedition_data_template[301081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -33421,7 +33479,7 @@ _G.pg.base.expedition_data_template[301081] = {
 
 
 _G.pg.base.expedition_data_template[301082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -33500,7 +33558,7 @@ _G.pg.base.expedition_data_template[301082] = {
 
 
 _G.pg.base.expedition_data_template[301090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -33579,7 +33637,7 @@ _G.pg.base.expedition_data_template[301090] = {
 
 
 _G.pg.base.expedition_data_template[301091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -33658,7 +33716,7 @@ _G.pg.base.expedition_data_template[301091] = {
 
 
 _G.pg.base.expedition_data_template[301092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -36114,7 +36172,7 @@ _G.pg.base.expedition_data_template[302062] = {
 
 
 _G.pg.base.expedition_data_template[302070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -36193,7 +36251,7 @@ _G.pg.base.expedition_data_template[302070] = {
 
 
 _G.pg.base.expedition_data_template[302071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -36272,7 +36330,7 @@ _G.pg.base.expedition_data_template[302071] = {
 
 
 _G.pg.base.expedition_data_template[302072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -36351,7 +36409,7 @@ _G.pg.base.expedition_data_template[302072] = {
 
 
 _G.pg.base.expedition_data_template[302080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -36430,7 +36488,7 @@ _G.pg.base.expedition_data_template[302080] = {
 
 
 _G.pg.base.expedition_data_template[302081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -36509,7 +36567,7 @@ _G.pg.base.expedition_data_template[302081] = {
 
 
 _G.pg.base.expedition_data_template[302082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -36588,7 +36646,7 @@ _G.pg.base.expedition_data_template[302082] = {
 
 
 _G.pg.base.expedition_data_template[302090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -36667,7 +36725,7 @@ _G.pg.base.expedition_data_template[302090] = {
 
 
 _G.pg.base.expedition_data_template[302091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -36746,7 +36804,7 @@ _G.pg.base.expedition_data_template[302091] = {
 
 
 _G.pg.base.expedition_data_template[302092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -39202,7 +39260,7 @@ _G.pg.base.expedition_data_template[303062] = {
 
 
 _G.pg.base.expedition_data_template[303070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -39281,7 +39339,7 @@ _G.pg.base.expedition_data_template[303070] = {
 
 
 _G.pg.base.expedition_data_template[303071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -39360,7 +39418,7 @@ _G.pg.base.expedition_data_template[303071] = {
 
 
 _G.pg.base.expedition_data_template[303072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -39439,7 +39497,7 @@ _G.pg.base.expedition_data_template[303072] = {
 
 
 _G.pg.base.expedition_data_template[303080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -39518,7 +39576,7 @@ _G.pg.base.expedition_data_template[303080] = {
 
 
 _G.pg.base.expedition_data_template[303081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -39597,7 +39655,7 @@ _G.pg.base.expedition_data_template[303081] = {
 
 
 _G.pg.base.expedition_data_template[303082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -39676,7 +39734,7 @@ _G.pg.base.expedition_data_template[303082] = {
 
 
 _G.pg.base.expedition_data_template[303090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -39755,7 +39813,7 @@ _G.pg.base.expedition_data_template[303090] = {
 
 
 _G.pg.base.expedition_data_template[303091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -39834,7 +39892,7 @@ _G.pg.base.expedition_data_template[303091] = {
 
 
 _G.pg.base.expedition_data_template[303092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -42290,7 +42348,7 @@ _G.pg.base.expedition_data_template[304062] = {
 
 
 _G.pg.base.expedition_data_template[304070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -42369,7 +42427,7 @@ _G.pg.base.expedition_data_template[304070] = {
 
 
 _G.pg.base.expedition_data_template[304071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -42448,7 +42506,7 @@ _G.pg.base.expedition_data_template[304071] = {
 
 
 _G.pg.base.expedition_data_template[304072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -42527,7 +42585,7 @@ _G.pg.base.expedition_data_template[304072] = {
 
 
 _G.pg.base.expedition_data_template[304080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -42606,7 +42664,7 @@ _G.pg.base.expedition_data_template[304080] = {
 
 
 _G.pg.base.expedition_data_template[304081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -42685,7 +42743,7 @@ _G.pg.base.expedition_data_template[304081] = {
 
 
 _G.pg.base.expedition_data_template[304082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -42764,7 +42822,7 @@ _G.pg.base.expedition_data_template[304082] = {
 
 
 _G.pg.base.expedition_data_template[304090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -42843,7 +42901,7 @@ _G.pg.base.expedition_data_template[304090] = {
 
 
 _G.pg.base.expedition_data_template[304091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -42922,7 +42980,7 @@ _G.pg.base.expedition_data_template[304091] = {
 
 
 _G.pg.base.expedition_data_template[304092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -44430,7 +44488,7 @@ _G.pg.base.expedition_data_template[401060] = {
 
 
 _G.pg.base.expedition_data_template[401070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -44509,7 +44567,7 @@ _G.pg.base.expedition_data_template[401070] = {
 
 
 _G.pg.base.expedition_data_template[401080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -44588,7 +44646,7 @@ _G.pg.base.expedition_data_template[401080] = {
 
 
 _G.pg.base.expedition_data_template[401090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -45670,7 +45728,7 @@ _G.pg.base.expedition_data_template[402060] = {
 
 
 _G.pg.base.expedition_data_template[402070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -45749,7 +45807,7 @@ _G.pg.base.expedition_data_template[402070] = {
 
 
 _G.pg.base.expedition_data_template[402080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -45828,7 +45886,7 @@ _G.pg.base.expedition_data_template[402080] = {
 
 
 _G.pg.base.expedition_data_template[402090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -46910,7 +46968,7 @@ _G.pg.base.expedition_data_template[403060] = {
 
 
 _G.pg.base.expedition_data_template[403070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -46989,7 +47047,7 @@ _G.pg.base.expedition_data_template[403070] = {
 
 
 _G.pg.base.expedition_data_template[403080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -47068,7 +47126,7 @@ _G.pg.base.expedition_data_template[403080] = {
 
 
 _G.pg.base.expedition_data_template[403090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -48150,7 +48208,7 @@ _G.pg.base.expedition_data_template[404060] = {
 
 
 _G.pg.base.expedition_data_template[404070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -48229,7 +48287,7 @@ _G.pg.base.expedition_data_template[404070] = {
 
 
 _G.pg.base.expedition_data_template[404080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -48308,7 +48366,7 @@ _G.pg.base.expedition_data_template[404080] = {
 
 
 _G.pg.base.expedition_data_template[404090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -49390,7 +49448,7 @@ _G.pg.base.expedition_data_template[501060] = {
 
 
 _G.pg.base.expedition_data_template[501070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -49469,7 +49527,7 @@ _G.pg.base.expedition_data_template[501070] = {
 
 
 _G.pg.base.expedition_data_template[501080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -49548,7 +49606,7 @@ _G.pg.base.expedition_data_template[501080] = {
 
 
 _G.pg.base.expedition_data_template[501090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -50630,7 +50688,7 @@ _G.pg.base.expedition_data_template[502060] = {
 
 
 _G.pg.base.expedition_data_template[502070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -50709,7 +50767,7 @@ _G.pg.base.expedition_data_template[502070] = {
 
 
 _G.pg.base.expedition_data_template[502080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -50788,7 +50846,7 @@ _G.pg.base.expedition_data_template[502080] = {
 
 
 _G.pg.base.expedition_data_template[502090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -51870,7 +51928,7 @@ _G.pg.base.expedition_data_template[503060] = {
 
 
 _G.pg.base.expedition_data_template[503070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -51949,7 +52007,7 @@ _G.pg.base.expedition_data_template[503070] = {
 
 
 _G.pg.base.expedition_data_template[503080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -52028,7 +52086,7 @@ _G.pg.base.expedition_data_template[503080] = {
 
 
 _G.pg.base.expedition_data_template[503090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -53110,7 +53168,7 @@ _G.pg.base.expedition_data_template[504060] = {
 
 
 _G.pg.base.expedition_data_template[504070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -53189,7 +53247,7 @@ _G.pg.base.expedition_data_template[504070] = {
 
 
 _G.pg.base.expedition_data_template[504080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -53268,7 +53326,7 @@ _G.pg.base.expedition_data_template[504080] = {
 
 
 _G.pg.base.expedition_data_template[504090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -54350,7 +54408,7 @@ _G.pg.base.expedition_data_template[601060] = {
 
 
 _G.pg.base.expedition_data_template[601070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -54429,7 +54487,7 @@ _G.pg.base.expedition_data_template[601070] = {
 
 
 _G.pg.base.expedition_data_template[601080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -54508,7 +54566,7 @@ _G.pg.base.expedition_data_template[601080] = {
 
 
 _G.pg.base.expedition_data_template[601090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -55590,7 +55648,7 @@ _G.pg.base.expedition_data_template[602060] = {
 
 
 _G.pg.base.expedition_data_template[602070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -55669,7 +55727,7 @@ _G.pg.base.expedition_data_template[602070] = {
 
 
 _G.pg.base.expedition_data_template[602080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -55748,7 +55806,7 @@ _G.pg.base.expedition_data_template[602080] = {
 
 
 _G.pg.base.expedition_data_template[602090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -56830,7 +56888,7 @@ _G.pg.base.expedition_data_template[603060] = {
 
 
 _G.pg.base.expedition_data_template[603070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -56909,7 +56967,7 @@ _G.pg.base.expedition_data_template[603070] = {
 
 
 _G.pg.base.expedition_data_template[603080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -56988,7 +57046,7 @@ _G.pg.base.expedition_data_template[603080] = {
 
 
 _G.pg.base.expedition_data_template[603090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -58070,7 +58128,7 @@ _G.pg.base.expedition_data_template[604060] = {
 
 
 _G.pg.base.expedition_data_template[604070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -58149,7 +58207,7 @@ _G.pg.base.expedition_data_template[604070] = {
 
 
 _G.pg.base.expedition_data_template[604080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -58228,7 +58286,7 @@ _G.pg.base.expedition_data_template[604080] = {
 
 
 _G.pg.base.expedition_data_template[604090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -59310,7 +59368,7 @@ _G.pg.base.expedition_data_template[701060] = {
 
 
 _G.pg.base.expedition_data_template[701070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -59389,7 +59447,7 @@ _G.pg.base.expedition_data_template[701070] = {
 
 
 _G.pg.base.expedition_data_template[701080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -59468,7 +59526,7 @@ _G.pg.base.expedition_data_template[701080] = {
 
 
 _G.pg.base.expedition_data_template[701090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -60550,7 +60608,7 @@ _G.pg.base.expedition_data_template[702060] = {
 
 
 _G.pg.base.expedition_data_template[702070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -60629,7 +60687,7 @@ _G.pg.base.expedition_data_template[702070] = {
 
 
 _G.pg.base.expedition_data_template[702080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -60708,7 +60766,7 @@ _G.pg.base.expedition_data_template[702080] = {
 
 
 _G.pg.base.expedition_data_template[702090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -61790,7 +61848,7 @@ _G.pg.base.expedition_data_template[703060] = {
 
 
 _G.pg.base.expedition_data_template[703070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -61869,7 +61927,7 @@ _G.pg.base.expedition_data_template[703070] = {
 
 
 _G.pg.base.expedition_data_template[703080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -61948,7 +62006,7 @@ _G.pg.base.expedition_data_template[703080] = {
 
 
 _G.pg.base.expedition_data_template[703090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -63030,7 +63088,7 @@ _G.pg.base.expedition_data_template[704060] = {
 
 
 _G.pg.base.expedition_data_template[704070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -63109,7 +63167,7 @@ _G.pg.base.expedition_data_template[704070] = {
 
 
 _G.pg.base.expedition_data_template[704080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -63188,7 +63246,7 @@ _G.pg.base.expedition_data_template[704080] = {
 
 
 _G.pg.base.expedition_data_template[704090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -64270,7 +64328,7 @@ _G.pg.base.expedition_data_template[801060] = {
 
 
 _G.pg.base.expedition_data_template[801070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -64349,7 +64407,7 @@ _G.pg.base.expedition_data_template[801070] = {
 
 
 _G.pg.base.expedition_data_template[801080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -64428,7 +64486,7 @@ _G.pg.base.expedition_data_template[801080] = {
 
 
 _G.pg.base.expedition_data_template[801090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -65510,7 +65568,7 @@ _G.pg.base.expedition_data_template[802060] = {
 
 
 _G.pg.base.expedition_data_template[802070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -65589,7 +65647,7 @@ _G.pg.base.expedition_data_template[802070] = {
 
 
 _G.pg.base.expedition_data_template[802080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -65668,7 +65726,7 @@ _G.pg.base.expedition_data_template[802080] = {
 
 
 _G.pg.base.expedition_data_template[802090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -66750,7 +66808,7 @@ _G.pg.base.expedition_data_template[803060] = {
 
 
 _G.pg.base.expedition_data_template[803070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -66829,7 +66887,7 @@ _G.pg.base.expedition_data_template[803070] = {
 
 
 _G.pg.base.expedition_data_template[803080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -66908,7 +66966,7 @@ _G.pg.base.expedition_data_template[803080] = {
 
 
 _G.pg.base.expedition_data_template[803090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -67990,7 +68048,7 @@ _G.pg.base.expedition_data_template[804060] = {
 
 
 _G.pg.base.expedition_data_template[804070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -68069,7 +68127,7 @@ _G.pg.base.expedition_data_template[804070] = {
 
 
 _G.pg.base.expedition_data_template[804080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -68148,7 +68206,7 @@ _G.pg.base.expedition_data_template[804080] = {
 
 
 _G.pg.base.expedition_data_template[804090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -69230,7 +69288,7 @@ _G.pg.base.expedition_data_template[901060] = {
 
 
 _G.pg.base.expedition_data_template[901070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -69309,7 +69367,7 @@ _G.pg.base.expedition_data_template[901070] = {
 
 
 _G.pg.base.expedition_data_template[901080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -69388,7 +69446,7 @@ _G.pg.base.expedition_data_template[901080] = {
 
 
 _G.pg.base.expedition_data_template[901090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -70470,7 +70528,7 @@ _G.pg.base.expedition_data_template[902060] = {
 
 
 _G.pg.base.expedition_data_template[902070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -70549,7 +70607,7 @@ _G.pg.base.expedition_data_template[902070] = {
 
 
 _G.pg.base.expedition_data_template[902080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -70628,7 +70686,7 @@ _G.pg.base.expedition_data_template[902080] = {
 
 
 _G.pg.base.expedition_data_template[902090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -71710,7 +71768,7 @@ _G.pg.base.expedition_data_template[903060] = {
 
 
 _G.pg.base.expedition_data_template[903070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -71789,7 +71847,7 @@ _G.pg.base.expedition_data_template[903070] = {
 
 
 _G.pg.base.expedition_data_template[903080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -71868,7 +71926,7 @@ _G.pg.base.expedition_data_template[903080] = {
 
 
 _G.pg.base.expedition_data_template[903090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -72950,7 +73008,7 @@ _G.pg.base.expedition_data_template[904060] = {
 
 
 _G.pg.base.expedition_data_template[904070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -73029,7 +73087,7 @@ _G.pg.base.expedition_data_template[904070] = {
 
 
 _G.pg.base.expedition_data_template[904080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -73108,7 +73166,7 @@ _G.pg.base.expedition_data_template[904080] = {
 
 
 _G.pg.base.expedition_data_template[904090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -74190,7 +74248,7 @@ _G.pg.base.expedition_data_template[1001060] = {
 
 
 _G.pg.base.expedition_data_template[1001070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -74269,7 +74327,7 @@ _G.pg.base.expedition_data_template[1001070] = {
 
 
 _G.pg.base.expedition_data_template[1001080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -74348,7 +74406,7 @@ _G.pg.base.expedition_data_template[1001080] = {
 
 
 _G.pg.base.expedition_data_template[1001090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -75430,7 +75488,7 @@ _G.pg.base.expedition_data_template[1002060] = {
 
 
 _G.pg.base.expedition_data_template[1002070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -75509,7 +75567,7 @@ _G.pg.base.expedition_data_template[1002070] = {
 
 
 _G.pg.base.expedition_data_template[1002080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -75588,7 +75646,7 @@ _G.pg.base.expedition_data_template[1002080] = {
 
 
 _G.pg.base.expedition_data_template[1002090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -76670,7 +76728,7 @@ _G.pg.base.expedition_data_template[1003060] = {
 
 
 _G.pg.base.expedition_data_template[1003070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -76749,7 +76807,7 @@ _G.pg.base.expedition_data_template[1003070] = {
 
 
 _G.pg.base.expedition_data_template[1003080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -76828,7 +76886,7 @@ _G.pg.base.expedition_data_template[1003080] = {
 
 
 _G.pg.base.expedition_data_template[1003090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -77910,7 +77968,7 @@ _G.pg.base.expedition_data_template[1004060] = {
 
 
 _G.pg.base.expedition_data_template[1004070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -77989,7 +78047,7 @@ _G.pg.base.expedition_data_template[1004070] = {
 
 
 _G.pg.base.expedition_data_template[1004080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -78068,7 +78126,7 @@ _G.pg.base.expedition_data_template[1004080] = {
 
 
 _G.pg.base.expedition_data_template[1004090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -79150,7 +79208,7 @@ _G.pg.base.expedition_data_template[1101060] = {
 
 
 _G.pg.base.expedition_data_template[1101070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -79229,7 +79287,7 @@ _G.pg.base.expedition_data_template[1101070] = {
 
 
 _G.pg.base.expedition_data_template[1101080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -79308,7 +79366,7 @@ _G.pg.base.expedition_data_template[1101080] = {
 
 
 _G.pg.base.expedition_data_template[1101090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -80390,7 +80448,7 @@ _G.pg.base.expedition_data_template[1102060] = {
 
 
 _G.pg.base.expedition_data_template[1102070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -80469,7 +80527,7 @@ _G.pg.base.expedition_data_template[1102070] = {
 
 
 _G.pg.base.expedition_data_template[1102080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -80548,7 +80606,7 @@ _G.pg.base.expedition_data_template[1102080] = {
 
 
 _G.pg.base.expedition_data_template[1102090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -81630,7 +81688,7 @@ _G.pg.base.expedition_data_template[1103060] = {
 
 
 _G.pg.base.expedition_data_template[1103070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -81709,7 +81767,7 @@ _G.pg.base.expedition_data_template[1103070] = {
 
 
 _G.pg.base.expedition_data_template[1103080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -81788,7 +81846,7 @@ _G.pg.base.expedition_data_template[1103080] = {
 
 
 _G.pg.base.expedition_data_template[1103090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -82870,7 +82928,7 @@ _G.pg.base.expedition_data_template[1104060] = {
 
 
 _G.pg.base.expedition_data_template[1104070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -82949,7 +83007,7 @@ _G.pg.base.expedition_data_template[1104070] = {
 
 
 _G.pg.base.expedition_data_template[1104080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -83028,7 +83086,7 @@ _G.pg.base.expedition_data_template[1104080] = {
 
 
 _G.pg.base.expedition_data_template[1104090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -84110,7 +84168,7 @@ _G.pg.base.expedition_data_template[1201060] = {
 
 
 _G.pg.base.expedition_data_template[1201070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -84189,7 +84247,7 @@ _G.pg.base.expedition_data_template[1201070] = {
 
 
 _G.pg.base.expedition_data_template[1201080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -84268,7 +84326,7 @@ _G.pg.base.expedition_data_template[1201080] = {
 
 
 _G.pg.base.expedition_data_template[1201090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -85350,7 +85408,7 @@ _G.pg.base.expedition_data_template[1202060] = {
 
 
 _G.pg.base.expedition_data_template[1202070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -85429,7 +85487,7 @@ _G.pg.base.expedition_data_template[1202070] = {
 
 
 _G.pg.base.expedition_data_template[1202080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -85508,7 +85566,7 @@ _G.pg.base.expedition_data_template[1202080] = {
 
 
 _G.pg.base.expedition_data_template[1202090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -86590,7 +86648,7 @@ _G.pg.base.expedition_data_template[1203060] = {
 
 
 _G.pg.base.expedition_data_template[1203070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -86669,7 +86727,7 @@ _G.pg.base.expedition_data_template[1203070] = {
 
 
 _G.pg.base.expedition_data_template[1203080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -86748,7 +86806,7 @@ _G.pg.base.expedition_data_template[1203080] = {
 
 
 _G.pg.base.expedition_data_template[1203090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -87830,7 +87888,7 @@ _G.pg.base.expedition_data_template[1204060] = {
 
 
 _G.pg.base.expedition_data_template[1204070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -87909,7 +87967,7 @@ _G.pg.base.expedition_data_template[1204070] = {
 
 
 _G.pg.base.expedition_data_template[1204080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -87988,7 +88046,7 @@ _G.pg.base.expedition_data_template[1204080] = {
 
 
 _G.pg.base.expedition_data_template[1204090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -89070,7 +89128,7 @@ _G.pg.base.expedition_data_template[1301060] = {
 
 
 _G.pg.base.expedition_data_template[1301070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -89149,7 +89207,7 @@ _G.pg.base.expedition_data_template[1301070] = {
 
 
 _G.pg.base.expedition_data_template[1301080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -89228,7 +89286,7 @@ _G.pg.base.expedition_data_template[1301080] = {
 
 
 _G.pg.base.expedition_data_template[1301090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -90310,7 +90368,7 @@ _G.pg.base.expedition_data_template[1302060] = {
 
 
 _G.pg.base.expedition_data_template[1302070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -90389,7 +90447,7 @@ _G.pg.base.expedition_data_template[1302070] = {
 
 
 _G.pg.base.expedition_data_template[1302080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -90468,7 +90526,7 @@ _G.pg.base.expedition_data_template[1302080] = {
 
 
 _G.pg.base.expedition_data_template[1302090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -91550,7 +91608,7 @@ _G.pg.base.expedition_data_template[1303060] = {
 
 
 _G.pg.base.expedition_data_template[1303070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -91629,7 +91687,7 @@ _G.pg.base.expedition_data_template[1303070] = {
 
 
 _G.pg.base.expedition_data_template[1303080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -91708,7 +91766,7 @@ _G.pg.base.expedition_data_template[1303080] = {
 
 
 _G.pg.base.expedition_data_template[1303090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -92790,7 +92848,7 @@ _G.pg.base.expedition_data_template[1304060] = {
 
 
 _G.pg.base.expedition_data_template[1304070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -92869,7 +92927,7 @@ _G.pg.base.expedition_data_template[1304070] = {
 
 
 _G.pg.base.expedition_data_template[1304080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -92948,7 +93006,7 @@ _G.pg.base.expedition_data_template[1304080] = {
 
 
 _G.pg.base.expedition_data_template[1304090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -94030,7 +94088,7 @@ _G.pg.base.expedition_data_template[1401060] = {
 
 
 _G.pg.base.expedition_data_template[1401070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -94093,7 +94151,7 @@ _G.pg.base.expedition_data_template[1401070] = {
 
 
 _G.pg.base.expedition_data_template[1401080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -94156,7 +94214,7 @@ _G.pg.base.expedition_data_template[1401080] = {
 
 
 _G.pg.base.expedition_data_template[1401090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -95210,7 +95268,7 @@ _G.pg.base.expedition_data_template[1402060] = {
 
 
 _G.pg.base.expedition_data_template[1402070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -95273,7 +95331,7 @@ _G.pg.base.expedition_data_template[1402070] = {
 
 
 _G.pg.base.expedition_data_template[1402080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -95336,7 +95394,7 @@ _G.pg.base.expedition_data_template[1402080] = {
 
 
 _G.pg.base.expedition_data_template[1402090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -96390,7 +96448,7 @@ _G.pg.base.expedition_data_template[1403060] = {
 
 
 _G.pg.base.expedition_data_template[1403070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -96453,7 +96511,7 @@ _G.pg.base.expedition_data_template[1403070] = {
 
 
 _G.pg.base.expedition_data_template[1403080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -96516,7 +96574,7 @@ _G.pg.base.expedition_data_template[1403080] = {
 
 
 _G.pg.base.expedition_data_template[1403090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -97570,7 +97628,7 @@ _G.pg.base.expedition_data_template[1404060] = {
 
 
 _G.pg.base.expedition_data_template[1404070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -97633,7 +97691,7 @@ _G.pg.base.expedition_data_template[1404070] = {
 
 
 _G.pg.base.expedition_data_template[1404080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -97696,7 +97754,7 @@ _G.pg.base.expedition_data_template[1404080] = {
 
 
 _G.pg.base.expedition_data_template[1404090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -98750,7 +98808,7 @@ _G.pg.base.expedition_data_template[151060] = {
 
 
 _G.pg.base.expedition_data_template[151070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -98829,7 +98887,7 @@ _G.pg.base.expedition_data_template[151070] = {
 
 
 _G.pg.base.expedition_data_template[151080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -98908,7 +98966,7 @@ _G.pg.base.expedition_data_template[151080] = {
 
 
 _G.pg.base.expedition_data_template[151090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -99437,7 +99495,7 @@ _G.pg.base.expedition_data_template[151212] = {
 
 
 _G.pg.base.expedition_data_template[151310] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jingrui_hm1",
 	type = 9,
 	time_limit = 120,
@@ -100069,7 +100127,7 @@ _G.pg.base.expedition_data_template[152060] = {
 
 
 _G.pg.base.expedition_data_template[152070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -100148,7 +100206,7 @@ _G.pg.base.expedition_data_template[152070] = {
 
 
 _G.pg.base.expedition_data_template[152080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -100227,7 +100285,7 @@ _G.pg.base.expedition_data_template[152080] = {
 
 
 _G.pg.base.expedition_data_template[152090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -100756,7 +100814,7 @@ _G.pg.base.expedition_data_template[152212] = {
 
 
 _G.pg.base.expedition_data_template[152310] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jingrui_hm1",
 	type = 9,
 	time_limit = 120,
@@ -101388,7 +101446,7 @@ _G.pg.base.expedition_data_template[153060] = {
 
 
 _G.pg.base.expedition_data_template[153070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -101467,7 +101525,7 @@ _G.pg.base.expedition_data_template[153070] = {
 
 
 _G.pg.base.expedition_data_template[153080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -101546,7 +101604,7 @@ _G.pg.base.expedition_data_template[153080] = {
 
 
 _G.pg.base.expedition_data_template[153090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -102075,7 +102133,7 @@ _G.pg.base.expedition_data_template[153212] = {
 
 
 _G.pg.base.expedition_data_template[153310] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jingrui_hm1",
 	type = 9,
 	time_limit = 120,
@@ -102786,7 +102844,7 @@ _G.pg.base.expedition_data_template[154060] = {
 
 
 _G.pg.base.expedition_data_template[154070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -102865,7 +102923,7 @@ _G.pg.base.expedition_data_template[154070] = {
 
 
 _G.pg.base.expedition_data_template[154080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -102944,7 +103002,7 @@ _G.pg.base.expedition_data_template[154080] = {
 
 
 _G.pg.base.expedition_data_template[154090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -103473,7 +103531,7 @@ _G.pg.base.expedition_data_template[154212] = {
 
 
 _G.pg.base.expedition_data_template[154310] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jingrui_hm1",
 	type = 9,
 	time_limit = 120,
@@ -104263,7 +104321,7 @@ _G.pg.base.expedition_data_template[160006] = {
 
 
 _G.pg.base.expedition_data_template[160007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -104342,7 +104400,7 @@ _G.pg.base.expedition_data_template[160007] = {
 
 
 _G.pg.base.expedition_data_template[160008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -104421,7 +104479,7 @@ _G.pg.base.expedition_data_template[160008] = {
 
 
 _G.pg.base.expedition_data_template[160009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -105562,7 +105620,7 @@ _G.pg.base.expedition_data_template[161006] = {
 
 
 _G.pg.base.expedition_data_template[161007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -105641,7 +105699,7 @@ _G.pg.base.expedition_data_template[161007] = {
 
 
 _G.pg.base.expedition_data_template[161008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -105720,7 +105778,7 @@ _G.pg.base.expedition_data_template[161008] = {
 
 
 _G.pg.base.expedition_data_template[161009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -106861,7 +106919,7 @@ _G.pg.base.expedition_data_template[162006] = {
 
 
 _G.pg.base.expedition_data_template[162007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -106940,7 +106998,7 @@ _G.pg.base.expedition_data_template[162007] = {
 
 
 _G.pg.base.expedition_data_template[162008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -107019,7 +107077,7 @@ _G.pg.base.expedition_data_template[162008] = {
 
 
 _G.pg.base.expedition_data_template[162009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -108101,7 +108159,7 @@ _G.pg.base.expedition_data_template[163006] = {
 
 
 _G.pg.base.expedition_data_template[163007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -108180,7 +108238,7 @@ _G.pg.base.expedition_data_template[163007] = {
 
 
 _G.pg.base.expedition_data_template[163008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -108259,7 +108317,7 @@ _G.pg.base.expedition_data_template[163008] = {
 
 
 _G.pg.base.expedition_data_template[163009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -113353,7 +113411,7 @@ _G.pg.base.expedition_data_template[10104042] = {
 
 
 _G.pg.base.expedition_data_template[10104070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -113432,7 +113490,7 @@ _G.pg.base.expedition_data_template[10104070] = {
 
 
 _G.pg.base.expedition_data_template[10104071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -113511,7 +113569,7 @@ _G.pg.base.expedition_data_template[10104071] = {
 
 
 _G.pg.base.expedition_data_template[10104072] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -113590,7 +113648,7 @@ _G.pg.base.expedition_data_template[10104072] = {
 
 
 _G.pg.base.expedition_data_template[10104073] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -115892,7 +115950,7 @@ _G.pg.base.expedition_data_template[10201062] = {
 
 
 _G.pg.base.expedition_data_template[10201070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -115971,7 +116029,7 @@ _G.pg.base.expedition_data_template[10201070] = {
 
 
 _G.pg.base.expedition_data_template[10201071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -116050,7 +116108,7 @@ _G.pg.base.expedition_data_template[10201071] = {
 
 
 _G.pg.base.expedition_data_template[10201072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -116129,7 +116187,7 @@ _G.pg.base.expedition_data_template[10201072] = {
 
 
 _G.pg.base.expedition_data_template[10201080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -116208,7 +116266,7 @@ _G.pg.base.expedition_data_template[10201080] = {
 
 
 _G.pg.base.expedition_data_template[10201081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -116287,7 +116345,7 @@ _G.pg.base.expedition_data_template[10201081] = {
 
 
 _G.pg.base.expedition_data_template[10201082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -116366,7 +116424,7 @@ _G.pg.base.expedition_data_template[10201082] = {
 
 
 _G.pg.base.expedition_data_template[10201090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -116445,7 +116503,7 @@ _G.pg.base.expedition_data_template[10201090] = {
 
 
 _G.pg.base.expedition_data_template[10201091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -116524,7 +116582,7 @@ _G.pg.base.expedition_data_template[10201091] = {
 
 
 _G.pg.base.expedition_data_template[10201092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -118905,7 +118963,7 @@ _G.pg.base.expedition_data_template[10202062] = {
 
 
 _G.pg.base.expedition_data_template[10202070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -118984,7 +119042,7 @@ _G.pg.base.expedition_data_template[10202070] = {
 
 
 _G.pg.base.expedition_data_template[10202071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -119063,7 +119121,7 @@ _G.pg.base.expedition_data_template[10202071] = {
 
 
 _G.pg.base.expedition_data_template[10202072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -119142,7 +119200,7 @@ _G.pg.base.expedition_data_template[10202072] = {
 
 
 _G.pg.base.expedition_data_template[10202080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -119221,7 +119279,7 @@ _G.pg.base.expedition_data_template[10202080] = {
 
 
 _G.pg.base.expedition_data_template[10202081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -119300,7 +119358,7 @@ _G.pg.base.expedition_data_template[10202081] = {
 
 
 _G.pg.base.expedition_data_template[10202082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -119379,7 +119437,7 @@ _G.pg.base.expedition_data_template[10202082] = {
 
 
 _G.pg.base.expedition_data_template[10202090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -119458,7 +119516,7 @@ _G.pg.base.expedition_data_template[10202090] = {
 
 
 _G.pg.base.expedition_data_template[10202091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -119537,7 +119595,7 @@ _G.pg.base.expedition_data_template[10202091] = {
 
 
 _G.pg.base.expedition_data_template[10202092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -121918,7 +121976,7 @@ _G.pg.base.expedition_data_template[10203062] = {
 
 
 _G.pg.base.expedition_data_template[10203070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -121997,7 +122055,7 @@ _G.pg.base.expedition_data_template[10203070] = {
 
 
 _G.pg.base.expedition_data_template[10203071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -122076,7 +122134,7 @@ _G.pg.base.expedition_data_template[10203071] = {
 
 
 _G.pg.base.expedition_data_template[10203072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -122155,7 +122213,7 @@ _G.pg.base.expedition_data_template[10203072] = {
 
 
 _G.pg.base.expedition_data_template[10203080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -122234,7 +122292,7 @@ _G.pg.base.expedition_data_template[10203080] = {
 
 
 _G.pg.base.expedition_data_template[10203081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -122313,7 +122371,7 @@ _G.pg.base.expedition_data_template[10203081] = {
 
 
 _G.pg.base.expedition_data_template[10203082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -122392,7 +122450,7 @@ _G.pg.base.expedition_data_template[10203082] = {
 
 
 _G.pg.base.expedition_data_template[10203090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -122471,7 +122529,7 @@ _G.pg.base.expedition_data_template[10203090] = {
 
 
 _G.pg.base.expedition_data_template[10203091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -122550,7 +122608,7 @@ _G.pg.base.expedition_data_template[10203091] = {
 
 
 _G.pg.base.expedition_data_template[10203092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -124931,7 +124989,7 @@ _G.pg.base.expedition_data_template[10204062] = {
 
 
 _G.pg.base.expedition_data_template[10204070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -125010,7 +125068,7 @@ _G.pg.base.expedition_data_template[10204070] = {
 
 
 _G.pg.base.expedition_data_template[10204071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -125089,7 +125147,7 @@ _G.pg.base.expedition_data_template[10204071] = {
 
 
 _G.pg.base.expedition_data_template[10204072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -125168,7 +125226,7 @@ _G.pg.base.expedition_data_template[10204072] = {
 
 
 _G.pg.base.expedition_data_template[10204080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -125247,7 +125305,7 @@ _G.pg.base.expedition_data_template[10204080] = {
 
 
 _G.pg.base.expedition_data_template[10204081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -125326,7 +125384,7 @@ _G.pg.base.expedition_data_template[10204081] = {
 
 
 _G.pg.base.expedition_data_template[10204082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -125405,7 +125463,7 @@ _G.pg.base.expedition_data_template[10204082] = {
 
 
 _G.pg.base.expedition_data_template[10204090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -125484,7 +125542,7 @@ _G.pg.base.expedition_data_template[10204090] = {
 
 
 _G.pg.base.expedition_data_template[10204091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -125563,7 +125621,7 @@ _G.pg.base.expedition_data_template[10204091] = {
 
 
 _G.pg.base.expedition_data_template[10204092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -127944,7 +128002,7 @@ _G.pg.base.expedition_data_template[10301062] = {
 
 
 _G.pg.base.expedition_data_template[10301070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -128023,7 +128081,7 @@ _G.pg.base.expedition_data_template[10301070] = {
 
 
 _G.pg.base.expedition_data_template[10301071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -128102,7 +128160,7 @@ _G.pg.base.expedition_data_template[10301071] = {
 
 
 _G.pg.base.expedition_data_template[10301072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -128181,7 +128239,7 @@ _G.pg.base.expedition_data_template[10301072] = {
 
 
 _G.pg.base.expedition_data_template[10301080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -128260,7 +128318,7 @@ _G.pg.base.expedition_data_template[10301080] = {
 
 
 _G.pg.base.expedition_data_template[10301081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -128339,7 +128397,7 @@ _G.pg.base.expedition_data_template[10301081] = {
 
 
 _G.pg.base.expedition_data_template[10301082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -128418,7 +128476,7 @@ _G.pg.base.expedition_data_template[10301082] = {
 
 
 _G.pg.base.expedition_data_template[10301090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -128497,7 +128555,7 @@ _G.pg.base.expedition_data_template[10301090] = {
 
 
 _G.pg.base.expedition_data_template[10301091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -128576,7 +128634,7 @@ _G.pg.base.expedition_data_template[10301091] = {
 
 
 _G.pg.base.expedition_data_template[10301092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -131036,7 +131094,7 @@ _G.pg.base.expedition_data_template[10302062] = {
 
 
 _G.pg.base.expedition_data_template[10302070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -131115,7 +131173,7 @@ _G.pg.base.expedition_data_template[10302070] = {
 
 
 _G.pg.base.expedition_data_template[10302071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -131194,7 +131252,7 @@ _G.pg.base.expedition_data_template[10302071] = {
 
 
 _G.pg.base.expedition_data_template[10302072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -131273,7 +131331,7 @@ _G.pg.base.expedition_data_template[10302072] = {
 
 
 _G.pg.base.expedition_data_template[10302080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -131352,7 +131410,7 @@ _G.pg.base.expedition_data_template[10302080] = {
 
 
 _G.pg.base.expedition_data_template[10302081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -131431,7 +131489,7 @@ _G.pg.base.expedition_data_template[10302081] = {
 
 
 _G.pg.base.expedition_data_template[10302082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -131510,7 +131568,7 @@ _G.pg.base.expedition_data_template[10302082] = {
 
 
 _G.pg.base.expedition_data_template[10302090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -131589,7 +131647,7 @@ _G.pg.base.expedition_data_template[10302090] = {
 
 
 _G.pg.base.expedition_data_template[10302091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -131668,7 +131726,7 @@ _G.pg.base.expedition_data_template[10302091] = {
 
 
 _G.pg.base.expedition_data_template[10302092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -134128,7 +134186,7 @@ _G.pg.base.expedition_data_template[10303062] = {
 
 
 _G.pg.base.expedition_data_template[10303070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -134207,7 +134265,7 @@ _G.pg.base.expedition_data_template[10303070] = {
 
 
 _G.pg.base.expedition_data_template[10303071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -134286,7 +134344,7 @@ _G.pg.base.expedition_data_template[10303071] = {
 
 
 _G.pg.base.expedition_data_template[10303072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -134365,7 +134423,7 @@ _G.pg.base.expedition_data_template[10303072] = {
 
 
 _G.pg.base.expedition_data_template[10303080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -134444,7 +134502,7 @@ _G.pg.base.expedition_data_template[10303080] = {
 
 
 _G.pg.base.expedition_data_template[10303081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -134523,7 +134581,7 @@ _G.pg.base.expedition_data_template[10303081] = {
 
 
 _G.pg.base.expedition_data_template[10303082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -134602,7 +134660,7 @@ _G.pg.base.expedition_data_template[10303082] = {
 
 
 _G.pg.base.expedition_data_template[10303090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -134681,7 +134739,7 @@ _G.pg.base.expedition_data_template[10303090] = {
 
 
 _G.pg.base.expedition_data_template[10303091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -134760,7 +134818,7 @@ _G.pg.base.expedition_data_template[10303091] = {
 
 
 _G.pg.base.expedition_data_template[10303092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -137220,7 +137278,7 @@ _G.pg.base.expedition_data_template[10304062] = {
 
 
 _G.pg.base.expedition_data_template[10304070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -137299,7 +137357,7 @@ _G.pg.base.expedition_data_template[10304070] = {
 
 
 _G.pg.base.expedition_data_template[10304071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -137378,7 +137436,7 @@ _G.pg.base.expedition_data_template[10304071] = {
 
 
 _G.pg.base.expedition_data_template[10304072] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -137457,7 +137515,7 @@ _G.pg.base.expedition_data_template[10304072] = {
 
 
 _G.pg.base.expedition_data_template[10304080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -137536,7 +137594,7 @@ _G.pg.base.expedition_data_template[10304080] = {
 
 
 _G.pg.base.expedition_data_template[10304081] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -137615,7 +137673,7 @@ _G.pg.base.expedition_data_template[10304081] = {
 
 
 _G.pg.base.expedition_data_template[10304082] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -137694,7 +137752,7 @@ _G.pg.base.expedition_data_template[10304082] = {
 
 
 _G.pg.base.expedition_data_template[10304090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -137773,7 +137831,7 @@ _G.pg.base.expedition_data_template[10304090] = {
 
 
 _G.pg.base.expedition_data_template[10304091] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -137852,7 +137910,7 @@ _G.pg.base.expedition_data_template[10304091] = {
 
 
 _G.pg.base.expedition_data_template[10304092] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -139364,7 +139422,7 @@ _G.pg.base.expedition_data_template[10401060] = {
 
 
 _G.pg.base.expedition_data_template[10401070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -139443,7 +139501,7 @@ _G.pg.base.expedition_data_template[10401070] = {
 
 
 _G.pg.base.expedition_data_template[10401080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -139522,7 +139580,7 @@ _G.pg.base.expedition_data_template[10401080] = {
 
 
 _G.pg.base.expedition_data_template[10401090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -140608,7 +140666,7 @@ _G.pg.base.expedition_data_template[10402060] = {
 
 
 _G.pg.base.expedition_data_template[10402070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -140687,7 +140745,7 @@ _G.pg.base.expedition_data_template[10402070] = {
 
 
 _G.pg.base.expedition_data_template[10402080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -140766,7 +140824,7 @@ _G.pg.base.expedition_data_template[10402080] = {
 
 
 _G.pg.base.expedition_data_template[10402090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -141852,7 +141910,7 @@ _G.pg.base.expedition_data_template[10403060] = {
 
 
 _G.pg.base.expedition_data_template[10403070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -141931,7 +141989,7 @@ _G.pg.base.expedition_data_template[10403070] = {
 
 
 _G.pg.base.expedition_data_template[10403080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -142010,7 +142068,7 @@ _G.pg.base.expedition_data_template[10403080] = {
 
 
 _G.pg.base.expedition_data_template[10403090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -143096,7 +143154,7 @@ _G.pg.base.expedition_data_template[10404060] = {
 
 
 _G.pg.base.expedition_data_template[10404070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -143175,7 +143233,7 @@ _G.pg.base.expedition_data_template[10404070] = {
 
 
 _G.pg.base.expedition_data_template[10404080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -143254,7 +143312,7 @@ _G.pg.base.expedition_data_template[10404080] = {
 
 
 _G.pg.base.expedition_data_template[10404090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -144340,7 +144398,7 @@ _G.pg.base.expedition_data_template[10501060] = {
 
 
 _G.pg.base.expedition_data_template[10501070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -144419,7 +144477,7 @@ _G.pg.base.expedition_data_template[10501070] = {
 
 
 _G.pg.base.expedition_data_template[10501080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -144498,7 +144556,7 @@ _G.pg.base.expedition_data_template[10501080] = {
 
 
 _G.pg.base.expedition_data_template[10501090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -145584,7 +145642,7 @@ _G.pg.base.expedition_data_template[10502060] = {
 
 
 _G.pg.base.expedition_data_template[10502070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -145663,7 +145721,7 @@ _G.pg.base.expedition_data_template[10502070] = {
 
 
 _G.pg.base.expedition_data_template[10502080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -145742,7 +145800,7 @@ _G.pg.base.expedition_data_template[10502080] = {
 
 
 _G.pg.base.expedition_data_template[10502090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -146828,7 +146886,7 @@ _G.pg.base.expedition_data_template[10503060] = {
 
 
 _G.pg.base.expedition_data_template[10503070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -146907,7 +146965,7 @@ _G.pg.base.expedition_data_template[10503070] = {
 
 
 _G.pg.base.expedition_data_template[10503080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -146986,7 +147044,7 @@ _G.pg.base.expedition_data_template[10503080] = {
 
 
 _G.pg.base.expedition_data_template[10503090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -148072,7 +148130,7 @@ _G.pg.base.expedition_data_template[10504060] = {
 
 
 _G.pg.base.expedition_data_template[10504070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -148151,7 +148209,7 @@ _G.pg.base.expedition_data_template[10504070] = {
 
 
 _G.pg.base.expedition_data_template[10504080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -148230,7 +148288,7 @@ _G.pg.base.expedition_data_template[10504080] = {
 
 
 _G.pg.base.expedition_data_template[10504090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -149316,7 +149374,7 @@ _G.pg.base.expedition_data_template[10601060] = {
 
 
 _G.pg.base.expedition_data_template[10601070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -149395,7 +149453,7 @@ _G.pg.base.expedition_data_template[10601070] = {
 
 
 _G.pg.base.expedition_data_template[10601080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -149474,7 +149532,7 @@ _G.pg.base.expedition_data_template[10601080] = {
 
 
 _G.pg.base.expedition_data_template[10601090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -150560,7 +150618,7 @@ _G.pg.base.expedition_data_template[10602060] = {
 
 
 _G.pg.base.expedition_data_template[10602070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -150639,7 +150697,7 @@ _G.pg.base.expedition_data_template[10602070] = {
 
 
 _G.pg.base.expedition_data_template[10602080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -150718,7 +150776,7 @@ _G.pg.base.expedition_data_template[10602080] = {
 
 
 _G.pg.base.expedition_data_template[10602090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -151804,7 +151862,7 @@ _G.pg.base.expedition_data_template[10603060] = {
 
 
 _G.pg.base.expedition_data_template[10603070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -151883,7 +151941,7 @@ _G.pg.base.expedition_data_template[10603070] = {
 
 
 _G.pg.base.expedition_data_template[10603080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -151962,7 +152020,7 @@ _G.pg.base.expedition_data_template[10603080] = {
 
 
 _G.pg.base.expedition_data_template[10603090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -153048,7 +153106,7 @@ _G.pg.base.expedition_data_template[10604060] = {
 
 
 _G.pg.base.expedition_data_template[10604070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -153127,7 +153185,7 @@ _G.pg.base.expedition_data_template[10604070] = {
 
 
 _G.pg.base.expedition_data_template[10604080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -153206,7 +153264,7 @@ _G.pg.base.expedition_data_template[10604080] = {
 
 
 _G.pg.base.expedition_data_template[10604090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -154292,7 +154350,7 @@ _G.pg.base.expedition_data_template[10701060] = {
 
 
 _G.pg.base.expedition_data_template[10701070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -154371,7 +154429,7 @@ _G.pg.base.expedition_data_template[10701070] = {
 
 
 _G.pg.base.expedition_data_template[10701080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -154450,7 +154508,7 @@ _G.pg.base.expedition_data_template[10701080] = {
 
 
 _G.pg.base.expedition_data_template[10701090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -155536,7 +155594,7 @@ _G.pg.base.expedition_data_template[10702060] = {
 
 
 _G.pg.base.expedition_data_template[10702070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -155615,7 +155673,7 @@ _G.pg.base.expedition_data_template[10702070] = {
 
 
 _G.pg.base.expedition_data_template[10702080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -155694,7 +155752,7 @@ _G.pg.base.expedition_data_template[10702080] = {
 
 
 _G.pg.base.expedition_data_template[10702090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -156780,7 +156838,7 @@ _G.pg.base.expedition_data_template[10703060] = {
 
 
 _G.pg.base.expedition_data_template[10703070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -156859,7 +156917,7 @@ _G.pg.base.expedition_data_template[10703070] = {
 
 
 _G.pg.base.expedition_data_template[10703080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -156938,7 +156996,7 @@ _G.pg.base.expedition_data_template[10703080] = {
 
 
 _G.pg.base.expedition_data_template[10703090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -158024,7 +158082,7 @@ _G.pg.base.expedition_data_template[10704060] = {
 
 
 _G.pg.base.expedition_data_template[10704070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -158103,7 +158161,7 @@ _G.pg.base.expedition_data_template[10704070] = {
 
 
 _G.pg.base.expedition_data_template[10704080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -158182,7 +158240,7 @@ _G.pg.base.expedition_data_template[10704080] = {
 
 
 _G.pg.base.expedition_data_template[10704090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -159268,7 +159326,7 @@ _G.pg.base.expedition_data_template[10801060] = {
 
 
 _G.pg.base.expedition_data_template[10801070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -159347,7 +159405,7 @@ _G.pg.base.expedition_data_template[10801070] = {
 
 
 _G.pg.base.expedition_data_template[10801080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -159426,7 +159484,7 @@ _G.pg.base.expedition_data_template[10801080] = {
 
 
 _G.pg.base.expedition_data_template[10801090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -160512,7 +160570,7 @@ _G.pg.base.expedition_data_template[10802060] = {
 
 
 _G.pg.base.expedition_data_template[10802070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -160591,7 +160649,7 @@ _G.pg.base.expedition_data_template[10802070] = {
 
 
 _G.pg.base.expedition_data_template[10802080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -160670,7 +160728,7 @@ _G.pg.base.expedition_data_template[10802080] = {
 
 
 _G.pg.base.expedition_data_template[10802090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -161756,7 +161814,7 @@ _G.pg.base.expedition_data_template[10803060] = {
 
 
 _G.pg.base.expedition_data_template[10803070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -161835,7 +161893,7 @@ _G.pg.base.expedition_data_template[10803070] = {
 
 
 _G.pg.base.expedition_data_template[10803080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -161914,7 +161972,7 @@ _G.pg.base.expedition_data_template[10803080] = {
 
 
 _G.pg.base.expedition_data_template[10803090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -163000,7 +163058,7 @@ _G.pg.base.expedition_data_template[10804060] = {
 
 
 _G.pg.base.expedition_data_template[10804070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -163079,7 +163137,7 @@ _G.pg.base.expedition_data_template[10804070] = {
 
 
 _G.pg.base.expedition_data_template[10804080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -163158,7 +163216,7 @@ _G.pg.base.expedition_data_template[10804080] = {
 
 
 _G.pg.base.expedition_data_template[10804090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -164244,7 +164302,7 @@ _G.pg.base.expedition_data_template[10901060] = {
 
 
 _G.pg.base.expedition_data_template[10901070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -164323,7 +164381,7 @@ _G.pg.base.expedition_data_template[10901070] = {
 
 
 _G.pg.base.expedition_data_template[10901080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -164402,7 +164460,7 @@ _G.pg.base.expedition_data_template[10901080] = {
 
 
 _G.pg.base.expedition_data_template[10901090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -165488,7 +165546,7 @@ _G.pg.base.expedition_data_template[10902060] = {
 
 
 _G.pg.base.expedition_data_template[10902070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -165567,7 +165625,7 @@ _G.pg.base.expedition_data_template[10902070] = {
 
 
 _G.pg.base.expedition_data_template[10902080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -165646,7 +165704,7 @@ _G.pg.base.expedition_data_template[10902080] = {
 
 
 _G.pg.base.expedition_data_template[10902090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -166732,7 +166790,7 @@ _G.pg.base.expedition_data_template[10903060] = {
 
 
 _G.pg.base.expedition_data_template[10903070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -166811,7 +166869,7 @@ _G.pg.base.expedition_data_template[10903070] = {
 
 
 _G.pg.base.expedition_data_template[10903080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -166890,7 +166948,7 @@ _G.pg.base.expedition_data_template[10903080] = {
 
 
 _G.pg.base.expedition_data_template[10903090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -167976,7 +168034,7 @@ _G.pg.base.expedition_data_template[10904060] = {
 
 
 _G.pg.base.expedition_data_template[10904070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -168055,7 +168113,7 @@ _G.pg.base.expedition_data_template[10904070] = {
 
 
 _G.pg.base.expedition_data_template[10904080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -168134,7 +168192,7 @@ _G.pg.base.expedition_data_template[10904080] = {
 
 
 _G.pg.base.expedition_data_template[10904090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -169220,7 +169278,7 @@ _G.pg.base.expedition_data_template[11001060] = {
 
 
 _G.pg.base.expedition_data_template[11001070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -169299,7 +169357,7 @@ _G.pg.base.expedition_data_template[11001070] = {
 
 
 _G.pg.base.expedition_data_template[11001080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -169378,7 +169436,7 @@ _G.pg.base.expedition_data_template[11001080] = {
 
 
 _G.pg.base.expedition_data_template[11001090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -170464,7 +170522,7 @@ _G.pg.base.expedition_data_template[11002060] = {
 
 
 _G.pg.base.expedition_data_template[11002070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -170543,7 +170601,7 @@ _G.pg.base.expedition_data_template[11002070] = {
 
 
 _G.pg.base.expedition_data_template[11002080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -170622,7 +170680,7 @@ _G.pg.base.expedition_data_template[11002080] = {
 
 
 _G.pg.base.expedition_data_template[11002090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -171708,7 +171766,7 @@ _G.pg.base.expedition_data_template[11003060] = {
 
 
 _G.pg.base.expedition_data_template[11003070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -171787,7 +171845,7 @@ _G.pg.base.expedition_data_template[11003070] = {
 
 
 _G.pg.base.expedition_data_template[11003080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -171866,7 +171924,7 @@ _G.pg.base.expedition_data_template[11003080] = {
 
 
 _G.pg.base.expedition_data_template[11003090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -172952,7 +173010,7 @@ _G.pg.base.expedition_data_template[11004060] = {
 
 
 _G.pg.base.expedition_data_template[11004070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -173031,7 +173089,7 @@ _G.pg.base.expedition_data_template[11004070] = {
 
 
 _G.pg.base.expedition_data_template[11004080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -173110,7 +173168,7 @@ _G.pg.base.expedition_data_template[11004080] = {
 
 
 _G.pg.base.expedition_data_template[11004090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -174196,7 +174254,7 @@ _G.pg.base.expedition_data_template[11101060] = {
 
 
 _G.pg.base.expedition_data_template[11101070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -174275,7 +174333,7 @@ _G.pg.base.expedition_data_template[11101070] = {
 
 
 _G.pg.base.expedition_data_template[11101080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -174354,7 +174412,7 @@ _G.pg.base.expedition_data_template[11101080] = {
 
 
 _G.pg.base.expedition_data_template[11101090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -175440,7 +175498,7 @@ _G.pg.base.expedition_data_template[11102060] = {
 
 
 _G.pg.base.expedition_data_template[11102070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -175519,7 +175577,7 @@ _G.pg.base.expedition_data_template[11102070] = {
 
 
 _G.pg.base.expedition_data_template[11102080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -175598,7 +175656,7 @@ _G.pg.base.expedition_data_template[11102080] = {
 
 
 _G.pg.base.expedition_data_template[11102090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -176684,7 +176742,7 @@ _G.pg.base.expedition_data_template[11103060] = {
 
 
 _G.pg.base.expedition_data_template[11103070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -176763,7 +176821,7 @@ _G.pg.base.expedition_data_template[11103070] = {
 
 
 _G.pg.base.expedition_data_template[11103080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -176842,7 +176900,7 @@ _G.pg.base.expedition_data_template[11103080] = {
 
 
 _G.pg.base.expedition_data_template[11103090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -177928,7 +177986,7 @@ _G.pg.base.expedition_data_template[11104060] = {
 
 
 _G.pg.base.expedition_data_template[11104070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -178007,7 +178065,7 @@ _G.pg.base.expedition_data_template[11104070] = {
 
 
 _G.pg.base.expedition_data_template[11104080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -178086,7 +178144,7 @@ _G.pg.base.expedition_data_template[11104080] = {
 
 
 _G.pg.base.expedition_data_template[11104090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -179172,7 +179230,7 @@ _G.pg.base.expedition_data_template[11201060] = {
 
 
 _G.pg.base.expedition_data_template[11201070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -179251,7 +179309,7 @@ _G.pg.base.expedition_data_template[11201070] = {
 
 
 _G.pg.base.expedition_data_template[11201080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -179330,7 +179388,7 @@ _G.pg.base.expedition_data_template[11201080] = {
 
 
 _G.pg.base.expedition_data_template[11201090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -180416,7 +180474,7 @@ _G.pg.base.expedition_data_template[11202060] = {
 
 
 _G.pg.base.expedition_data_template[11202070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -180495,7 +180553,7 @@ _G.pg.base.expedition_data_template[11202070] = {
 
 
 _G.pg.base.expedition_data_template[11202080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -180574,7 +180632,7 @@ _G.pg.base.expedition_data_template[11202080] = {
 
 
 _G.pg.base.expedition_data_template[11202090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -181660,7 +181718,7 @@ _G.pg.base.expedition_data_template[11203060] = {
 
 
 _G.pg.base.expedition_data_template[11203070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -181739,7 +181797,7 @@ _G.pg.base.expedition_data_template[11203070] = {
 
 
 _G.pg.base.expedition_data_template[11203080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -181818,7 +181876,7 @@ _G.pg.base.expedition_data_template[11203080] = {
 
 
 _G.pg.base.expedition_data_template[11203090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -182904,7 +182962,7 @@ _G.pg.base.expedition_data_template[11204060] = {
 
 
 _G.pg.base.expedition_data_template[11204070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -182983,7 +183041,7 @@ _G.pg.base.expedition_data_template[11204070] = {
 
 
 _G.pg.base.expedition_data_template[11204080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -183062,7 +183120,7 @@ _G.pg.base.expedition_data_template[11204080] = {
 
 
 _G.pg.base.expedition_data_template[11204090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -184148,7 +184206,7 @@ _G.pg.base.expedition_data_template[11301060] = {
 
 
 _G.pg.base.expedition_data_template[11301070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -184227,7 +184285,7 @@ _G.pg.base.expedition_data_template[11301070] = {
 
 
 _G.pg.base.expedition_data_template[11301080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -184306,7 +184364,7 @@ _G.pg.base.expedition_data_template[11301080] = {
 
 
 _G.pg.base.expedition_data_template[11301090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -185392,7 +185450,7 @@ _G.pg.base.expedition_data_template[11302060] = {
 
 
 _G.pg.base.expedition_data_template[11302070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -185471,7 +185529,7 @@ _G.pg.base.expedition_data_template[11302070] = {
 
 
 _G.pg.base.expedition_data_template[11302080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -185550,7 +185608,7 @@ _G.pg.base.expedition_data_template[11302080] = {
 
 
 _G.pg.base.expedition_data_template[11302090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -186636,7 +186694,7 @@ _G.pg.base.expedition_data_template[11303060] = {
 
 
 _G.pg.base.expedition_data_template[11303070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -186715,7 +186773,7 @@ _G.pg.base.expedition_data_template[11303070] = {
 
 
 _G.pg.base.expedition_data_template[11303080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -186794,7 +186852,7 @@ _G.pg.base.expedition_data_template[11303080] = {
 
 
 _G.pg.base.expedition_data_template[11303090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -187880,7 +187938,7 @@ _G.pg.base.expedition_data_template[11304060] = {
 
 
 _G.pg.base.expedition_data_template[11304070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -187959,7 +188017,7 @@ _G.pg.base.expedition_data_template[11304070] = {
 
 
 _G.pg.base.expedition_data_template[11304080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -188038,7 +188096,7 @@ _G.pg.base.expedition_data_template[11304080] = {
 
 
 _G.pg.base.expedition_data_template[11304090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -189124,7 +189182,7 @@ _G.pg.base.expedition_data_template[11401060] = {
 
 
 _G.pg.base.expedition_data_template[11401070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -189187,7 +189245,7 @@ _G.pg.base.expedition_data_template[11401070] = {
 
 
 _G.pg.base.expedition_data_template[11401080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -189250,7 +189308,7 @@ _G.pg.base.expedition_data_template[11401080] = {
 
 
 _G.pg.base.expedition_data_template[11401090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -190308,7 +190366,7 @@ _G.pg.base.expedition_data_template[11402060] = {
 
 
 _G.pg.base.expedition_data_template[11402070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -190371,7 +190429,7 @@ _G.pg.base.expedition_data_template[11402070] = {
 
 
 _G.pg.base.expedition_data_template[11402080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -190434,7 +190492,7 @@ _G.pg.base.expedition_data_template[11402080] = {
 
 
 _G.pg.base.expedition_data_template[11402090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -191492,7 +191550,7 @@ _G.pg.base.expedition_data_template[11403060] = {
 
 
 _G.pg.base.expedition_data_template[11403070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -191555,7 +191613,7 @@ _G.pg.base.expedition_data_template[11403070] = {
 
 
 _G.pg.base.expedition_data_template[11403080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -191618,7 +191676,7 @@ _G.pg.base.expedition_data_template[11403080] = {
 
 
 _G.pg.base.expedition_data_template[11403090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -192676,7 +192734,7 @@ _G.pg.base.expedition_data_template[11404060] = {
 
 
 _G.pg.base.expedition_data_template[11404070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -192739,7 +192797,7 @@ _G.pg.base.expedition_data_template[11404070] = {
 
 
 _G.pg.base.expedition_data_template[11404080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -192802,7 +192860,7 @@ _G.pg.base.expedition_data_template[11404080] = {
 
 
 _G.pg.base.expedition_data_template[11404090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -193860,7 +193918,7 @@ _G.pg.base.expedition_data_template[1000006] = {
 
 
 _G.pg.base.expedition_data_template[1000007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -193939,7 +193997,7 @@ _G.pg.base.expedition_data_template[1000007] = {
 
 
 _G.pg.base.expedition_data_template[1000008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -194018,7 +194076,7 @@ _G.pg.base.expedition_data_template[1000008] = {
 
 
 _G.pg.base.expedition_data_template[1000009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -195096,7 +195154,7 @@ _G.pg.base.expedition_data_template[1000022] = {
 
 
 _G.pg.base.expedition_data_template[1000023] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -195175,7 +195233,7 @@ _G.pg.base.expedition_data_template[1000023] = {
 
 
 _G.pg.base.expedition_data_template[1000024] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -195254,7 +195312,7 @@ _G.pg.base.expedition_data_template[1000024] = {
 
 
 _G.pg.base.expedition_data_template[1000025] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -196332,7 +196390,7 @@ _G.pg.base.expedition_data_template[1000038] = {
 
 
 _G.pg.base.expedition_data_template[1000039] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -196411,7 +196469,7 @@ _G.pg.base.expedition_data_template[1000039] = {
 
 
 _G.pg.base.expedition_data_template[1000040] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -196490,7 +196548,7 @@ _G.pg.base.expedition_data_template[1000040] = {
 
 
 _G.pg.base.expedition_data_template[1000041] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -197568,7 +197626,7 @@ _G.pg.base.expedition_data_template[1000054] = {
 
 
 _G.pg.base.expedition_data_template[1000055] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -197647,7 +197705,7 @@ _G.pg.base.expedition_data_template[1000055] = {
 
 
 _G.pg.base.expedition_data_template[1000056] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -197726,7 +197784,7 @@ _G.pg.base.expedition_data_template[1000056] = {
 
 
 _G.pg.base.expedition_data_template[1000057] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -198804,7 +198862,7 @@ _G.pg.base.expedition_data_template[1000070] = {
 
 
 _G.pg.base.expedition_data_template[1000071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -198883,7 +198941,7 @@ _G.pg.base.expedition_data_template[1000071] = {
 
 
 _G.pg.base.expedition_data_template[1000072] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -198962,7 +199020,7 @@ _G.pg.base.expedition_data_template[1000072] = {
 
 
 _G.pg.base.expedition_data_template[1000073] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -200040,7 +200098,7 @@ _G.pg.base.expedition_data_template[1000086] = {
 
 
 _G.pg.base.expedition_data_template[1000087] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -200119,7 +200177,7 @@ _G.pg.base.expedition_data_template[1000087] = {
 
 
 _G.pg.base.expedition_data_template[1000088] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -200198,7 +200256,7 @@ _G.pg.base.expedition_data_template[1000088] = {
 
 
 _G.pg.base.expedition_data_template[1000089] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -201276,7 +201334,7 @@ _G.pg.base.expedition_data_template[1000102] = {
 
 
 _G.pg.base.expedition_data_template[1000103] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -201355,7 +201413,7 @@ _G.pg.base.expedition_data_template[1000103] = {
 
 
 _G.pg.base.expedition_data_template[1000104] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -201434,7 +201492,7 @@ _G.pg.base.expedition_data_template[1000104] = {
 
 
 _G.pg.base.expedition_data_template[1000105] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -202512,7 +202570,7 @@ _G.pg.base.expedition_data_template[1000118] = {
 
 
 _G.pg.base.expedition_data_template[1000119] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -202591,7 +202649,7 @@ _G.pg.base.expedition_data_template[1000119] = {
 
 
 _G.pg.base.expedition_data_template[1000120] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -202670,7 +202728,7 @@ _G.pg.base.expedition_data_template[1000120] = {
 
 
 _G.pg.base.expedition_data_template[1000121] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -203748,7 +203806,7 @@ _G.pg.base.expedition_data_template[1000205] = {
 
 
 _G.pg.base.expedition_data_template[1000206] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -203827,7 +203885,7 @@ _G.pg.base.expedition_data_template[1000206] = {
 
 
 _G.pg.base.expedition_data_template[1000207] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -203906,7 +203964,7 @@ _G.pg.base.expedition_data_template[1000207] = {
 
 
 _G.pg.base.expedition_data_template[1000208] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -204984,7 +205042,7 @@ _G.pg.base.expedition_data_template[1000221] = {
 
 
 _G.pg.base.expedition_data_template[1000222] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -205063,7 +205121,7 @@ _G.pg.base.expedition_data_template[1000222] = {
 
 
 _G.pg.base.expedition_data_template[1000223] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -205142,7 +205200,7 @@ _G.pg.base.expedition_data_template[1000223] = {
 
 
 _G.pg.base.expedition_data_template[1000224] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -206220,7 +206278,7 @@ _G.pg.base.expedition_data_template[1000237] = {
 
 
 _G.pg.base.expedition_data_template[1000238] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -206299,7 +206357,7 @@ _G.pg.base.expedition_data_template[1000238] = {
 
 
 _G.pg.base.expedition_data_template[1000239] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -206378,7 +206436,7 @@ _G.pg.base.expedition_data_template[1000239] = {
 
 
 _G.pg.base.expedition_data_template[1000240] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -207456,7 +207514,7 @@ _G.pg.base.expedition_data_template[1000253] = {
 
 
 _G.pg.base.expedition_data_template[1000254] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -207535,7 +207593,7 @@ _G.pg.base.expedition_data_template[1000254] = {
 
 
 _G.pg.base.expedition_data_template[1000255] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -207614,7 +207672,7 @@ _G.pg.base.expedition_data_template[1000255] = {
 
 
 _G.pg.base.expedition_data_template[1000256] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -208692,7 +208750,7 @@ _G.pg.base.expedition_data_template[1000269] = {
 
 
 _G.pg.base.expedition_data_template[1000270] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -208771,7 +208829,7 @@ _G.pg.base.expedition_data_template[1000270] = {
 
 
 _G.pg.base.expedition_data_template[1000271] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -208850,7 +208908,7 @@ _G.pg.base.expedition_data_template[1000271] = {
 
 
 _G.pg.base.expedition_data_template[1000272] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -209928,7 +209986,7 @@ _G.pg.base.expedition_data_template[1000285] = {
 
 
 _G.pg.base.expedition_data_template[1000286] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -210007,7 +210065,7 @@ _G.pg.base.expedition_data_template[1000286] = {
 
 
 _G.pg.base.expedition_data_template[1000287] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -210086,7 +210144,7 @@ _G.pg.base.expedition_data_template[1000287] = {
 
 
 _G.pg.base.expedition_data_template[1000288] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -211164,7 +211222,7 @@ _G.pg.base.expedition_data_template[1000301] = {
 
 
 _G.pg.base.expedition_data_template[1000302] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -211243,7 +211301,7 @@ _G.pg.base.expedition_data_template[1000302] = {
 
 
 _G.pg.base.expedition_data_template[1000303] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -211322,7 +211380,7 @@ _G.pg.base.expedition_data_template[1000303] = {
 
 
 _G.pg.base.expedition_data_template[1000304] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -212400,7 +212458,7 @@ _G.pg.base.expedition_data_template[1000317] = {
 
 
 _G.pg.base.expedition_data_template[1000318] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -212479,7 +212537,7 @@ _G.pg.base.expedition_data_template[1000318] = {
 
 
 _G.pg.base.expedition_data_template[1000319] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -212558,7 +212616,7 @@ _G.pg.base.expedition_data_template[1000319] = {
 
 
 _G.pg.base.expedition_data_template[1000320] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -213694,7 +213752,7 @@ _G.pg.base.expedition_data_template[1030006] = {
 
 
 _G.pg.base.expedition_data_template[1030007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -213773,7 +213831,7 @@ _G.pg.base.expedition_data_template[1030007] = {
 
 
 _G.pg.base.expedition_data_template[1030008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -213852,7 +213910,7 @@ _G.pg.base.expedition_data_template[1030008] = {
 
 
 _G.pg.base.expedition_data_template[1030009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -214934,7 +214992,7 @@ _G.pg.base.expedition_data_template[1030022] = {
 
 
 _G.pg.base.expedition_data_template[1030023] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -215013,7 +215071,7 @@ _G.pg.base.expedition_data_template[1030023] = {
 
 
 _G.pg.base.expedition_data_template[1030024] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -215092,7 +215150,7 @@ _G.pg.base.expedition_data_template[1030024] = {
 
 
 _G.pg.base.expedition_data_template[1030025] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -216174,7 +216232,7 @@ _G.pg.base.expedition_data_template[1030038] = {
 
 
 _G.pg.base.expedition_data_template[1030039] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -216253,7 +216311,7 @@ _G.pg.base.expedition_data_template[1030039] = {
 
 
 _G.pg.base.expedition_data_template[1030040] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -216332,7 +216390,7 @@ _G.pg.base.expedition_data_template[1030040] = {
 
 
 _G.pg.base.expedition_data_template[1030041] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -217414,7 +217472,7 @@ _G.pg.base.expedition_data_template[1030054] = {
 
 
 _G.pg.base.expedition_data_template[1030055] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -217493,7 +217551,7 @@ _G.pg.base.expedition_data_template[1030055] = {
 
 
 _G.pg.base.expedition_data_template[1030056] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -217572,7 +217630,7 @@ _G.pg.base.expedition_data_template[1030056] = {
 
 
 _G.pg.base.expedition_data_template[1030057] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -218654,7 +218712,7 @@ _G.pg.base.expedition_data_template[1030070] = {
 
 
 _G.pg.base.expedition_data_template[1030071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -218733,7 +218791,7 @@ _G.pg.base.expedition_data_template[1030071] = {
 
 
 _G.pg.base.expedition_data_template[1030072] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -218812,7 +218870,7 @@ _G.pg.base.expedition_data_template[1030072] = {
 
 
 _G.pg.base.expedition_data_template[1030073] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -219894,7 +219952,7 @@ _G.pg.base.expedition_data_template[1030086] = {
 
 
 _G.pg.base.expedition_data_template[1030087] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -219973,7 +220031,7 @@ _G.pg.base.expedition_data_template[1030087] = {
 
 
 _G.pg.base.expedition_data_template[1030088] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -220052,7 +220110,7 @@ _G.pg.base.expedition_data_template[1030088] = {
 
 
 _G.pg.base.expedition_data_template[1030089] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -221134,7 +221192,7 @@ _G.pg.base.expedition_data_template[1030205] = {
 
 
 _G.pg.base.expedition_data_template[1030206] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -221213,7 +221271,7 @@ _G.pg.base.expedition_data_template[1030206] = {
 
 
 _G.pg.base.expedition_data_template[1030207] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -221292,7 +221350,7 @@ _G.pg.base.expedition_data_template[1030207] = {
 
 
 _G.pg.base.expedition_data_template[1030208] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -222374,7 +222432,7 @@ _G.pg.base.expedition_data_template[1030221] = {
 
 
 _G.pg.base.expedition_data_template[1030222] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -222453,7 +222511,7 @@ _G.pg.base.expedition_data_template[1030222] = {
 
 
 _G.pg.base.expedition_data_template[1030223] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -222532,7 +222590,7 @@ _G.pg.base.expedition_data_template[1030223] = {
 
 
 _G.pg.base.expedition_data_template[1030224] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -223614,7 +223672,7 @@ _G.pg.base.expedition_data_template[1030237] = {
 
 
 _G.pg.base.expedition_data_template[1030238] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -223693,7 +223751,7 @@ _G.pg.base.expedition_data_template[1030238] = {
 
 
 _G.pg.base.expedition_data_template[1030239] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -223772,7 +223830,7 @@ _G.pg.base.expedition_data_template[1030239] = {
 
 
 _G.pg.base.expedition_data_template[1030240] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -224854,7 +224912,7 @@ _G.pg.base.expedition_data_template[1030253] = {
 
 
 _G.pg.base.expedition_data_template[1030254] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -224933,7 +224991,7 @@ _G.pg.base.expedition_data_template[1030254] = {
 
 
 _G.pg.base.expedition_data_template[1030255] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -225012,7 +225070,7 @@ _G.pg.base.expedition_data_template[1030255] = {
 
 
 _G.pg.base.expedition_data_template[1030256] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -226094,7 +226152,7 @@ _G.pg.base.expedition_data_template[1030269] = {
 
 
 _G.pg.base.expedition_data_template[1030270] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -226173,7 +226231,7 @@ _G.pg.base.expedition_data_template[1030270] = {
 
 
 _G.pg.base.expedition_data_template[1030271] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -226252,7 +226310,7 @@ _G.pg.base.expedition_data_template[1030271] = {
 
 
 _G.pg.base.expedition_data_template[1030272] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -227334,7 +227392,7 @@ _G.pg.base.expedition_data_template[1030285] = {
 
 
 _G.pg.base.expedition_data_template[1030286] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -227413,7 +227471,7 @@ _G.pg.base.expedition_data_template[1030286] = {
 
 
 _G.pg.base.expedition_data_template[1030287] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -227492,7 +227550,7 @@ _G.pg.base.expedition_data_template[1030287] = {
 
 
 _G.pg.base.expedition_data_template[1030288] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -228448,7 +228506,7 @@ _G.pg.base.expedition_data_template[1030301] = {
 
 
 _G.pg.base.expedition_data_template[1030302] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -228506,7 +228564,7 @@ _G.pg.base.expedition_data_template[1030302] = {
 
 
 _G.pg.base.expedition_data_template[1030303] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -228564,7 +228622,7 @@ _G.pg.base.expedition_data_template[1030303] = {
 
 
 _G.pg.base.expedition_data_template[1030304] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -229502,7 +229560,7 @@ _G.pg.base.expedition_data_template[1050060] = {
 
 
 _G.pg.base.expedition_data_template[1050070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -229581,7 +229639,7 @@ _G.pg.base.expedition_data_template[1050070] = {
 
 
 _G.pg.base.expedition_data_template[1050080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -229660,7 +229718,7 @@ _G.pg.base.expedition_data_template[1050080] = {
 
 
 _G.pg.base.expedition_data_template[1050090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -230742,7 +230800,7 @@ _G.pg.base.expedition_data_template[1051060] = {
 
 
 _G.pg.base.expedition_data_template[1051070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -230821,7 +230879,7 @@ _G.pg.base.expedition_data_template[1051070] = {
 
 
 _G.pg.base.expedition_data_template[1051080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -230900,7 +230958,7 @@ _G.pg.base.expedition_data_template[1051080] = {
 
 
 _G.pg.base.expedition_data_template[1051090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -231982,7 +232040,7 @@ _G.pg.base.expedition_data_template[1052060] = {
 
 
 _G.pg.base.expedition_data_template[1052070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -232061,7 +232119,7 @@ _G.pg.base.expedition_data_template[1052070] = {
 
 
 _G.pg.base.expedition_data_template[1052080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -232140,7 +232198,7 @@ _G.pg.base.expedition_data_template[1052080] = {
 
 
 _G.pg.base.expedition_data_template[1052090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -233280,7 +233338,7 @@ _G.pg.base.expedition_data_template[1060006] = {
 
 
 _G.pg.base.expedition_data_template[1060007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -233359,7 +233417,7 @@ _G.pg.base.expedition_data_template[1060007] = {
 
 
 _G.pg.base.expedition_data_template[1060008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -233438,7 +233496,7 @@ _G.pg.base.expedition_data_template[1060008] = {
 
 
 _G.pg.base.expedition_data_template[1060009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -234516,7 +234574,7 @@ _G.pg.base.expedition_data_template[1060022] = {
 
 
 _G.pg.base.expedition_data_template[1060023] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -234595,7 +234653,7 @@ _G.pg.base.expedition_data_template[1060023] = {
 
 
 _G.pg.base.expedition_data_template[1060024] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -234674,7 +234732,7 @@ _G.pg.base.expedition_data_template[1060024] = {
 
 
 _G.pg.base.expedition_data_template[1060025] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -235752,7 +235810,7 @@ _G.pg.base.expedition_data_template[1060038] = {
 
 
 _G.pg.base.expedition_data_template[1060039] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -235831,7 +235889,7 @@ _G.pg.base.expedition_data_template[1060039] = {
 
 
 _G.pg.base.expedition_data_template[1060040] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -235910,7 +235968,7 @@ _G.pg.base.expedition_data_template[1060040] = {
 
 
 _G.pg.base.expedition_data_template[1060041] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -236988,7 +237046,7 @@ _G.pg.base.expedition_data_template[1060054] = {
 
 
 _G.pg.base.expedition_data_template[1060055] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -237067,7 +237125,7 @@ _G.pg.base.expedition_data_template[1060055] = {
 
 
 _G.pg.base.expedition_data_template[1060056] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -237146,7 +237204,7 @@ _G.pg.base.expedition_data_template[1060056] = {
 
 
 _G.pg.base.expedition_data_template[1060057] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -238224,7 +238282,7 @@ _G.pg.base.expedition_data_template[1060070] = {
 
 
 _G.pg.base.expedition_data_template[1060071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -238303,7 +238361,7 @@ _G.pg.base.expedition_data_template[1060071] = {
 
 
 _G.pg.base.expedition_data_template[1060072] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -238382,7 +238440,7 @@ _G.pg.base.expedition_data_template[1060072] = {
 
 
 _G.pg.base.expedition_data_template[1060073] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -239460,7 +239518,7 @@ _G.pg.base.expedition_data_template[1060086] = {
 
 
 _G.pg.base.expedition_data_template[1060087] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -239539,7 +239597,7 @@ _G.pg.base.expedition_data_template[1060087] = {
 
 
 _G.pg.base.expedition_data_template[1060088] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -239618,7 +239676,7 @@ _G.pg.base.expedition_data_template[1060088] = {
 
 
 _G.pg.base.expedition_data_template[1060089] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -240696,7 +240754,7 @@ _G.pg.base.expedition_data_template[1060205] = {
 
 
 _G.pg.base.expedition_data_template[1060206] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -240775,7 +240833,7 @@ _G.pg.base.expedition_data_template[1060206] = {
 
 
 _G.pg.base.expedition_data_template[1060207] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -240854,7 +240912,7 @@ _G.pg.base.expedition_data_template[1060207] = {
 
 
 _G.pg.base.expedition_data_template[1060208] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -241932,7 +241990,7 @@ _G.pg.base.expedition_data_template[1060221] = {
 
 
 _G.pg.base.expedition_data_template[1060222] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -242011,7 +242069,7 @@ _G.pg.base.expedition_data_template[1060222] = {
 
 
 _G.pg.base.expedition_data_template[1060223] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -242090,7 +242148,7 @@ _G.pg.base.expedition_data_template[1060223] = {
 
 
 _G.pg.base.expedition_data_template[1060224] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -243168,7 +243226,7 @@ _G.pg.base.expedition_data_template[1060237] = {
 
 
 _G.pg.base.expedition_data_template[1060238] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -243247,7 +243305,7 @@ _G.pg.base.expedition_data_template[1060238] = {
 
 
 _G.pg.base.expedition_data_template[1060239] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -243326,7 +243384,7 @@ _G.pg.base.expedition_data_template[1060239] = {
 
 
 _G.pg.base.expedition_data_template[1060240] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -244404,7 +244462,7 @@ _G.pg.base.expedition_data_template[1060253] = {
 
 
 _G.pg.base.expedition_data_template[1060254] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -244483,7 +244541,7 @@ _G.pg.base.expedition_data_template[1060254] = {
 
 
 _G.pg.base.expedition_data_template[1060255] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -244562,7 +244620,7 @@ _G.pg.base.expedition_data_template[1060255] = {
 
 
 _G.pg.base.expedition_data_template[1060256] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -245640,7 +245698,7 @@ _G.pg.base.expedition_data_template[1060269] = {
 
 
 _G.pg.base.expedition_data_template[1060270] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -245719,7 +245777,7 @@ _G.pg.base.expedition_data_template[1060270] = {
 
 
 _G.pg.base.expedition_data_template[1060271] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -245798,7 +245856,7 @@ _G.pg.base.expedition_data_template[1060271] = {
 
 
 _G.pg.base.expedition_data_template[1060272] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -246876,7 +246934,7 @@ _G.pg.base.expedition_data_template[1060285] = {
 
 
 _G.pg.base.expedition_data_template[1060286] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -246955,7 +247013,7 @@ _G.pg.base.expedition_data_template[1060286] = {
 
 
 _G.pg.base.expedition_data_template[1060287] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -247034,7 +247092,7 @@ _G.pg.base.expedition_data_template[1060287] = {
 
 
 _G.pg.base.expedition_data_template[1060288] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -251409,7 +251467,7 @@ _G.pg.base.expedition_data_template[1071060] = {
 
 
 _G.pg.base.expedition_data_template[1071070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -251488,7 +251546,7 @@ _G.pg.base.expedition_data_template[1071070] = {
 
 
 _G.pg.base.expedition_data_template[1071080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -251567,7 +251625,7 @@ _G.pg.base.expedition_data_template[1071080] = {
 
 
 _G.pg.base.expedition_data_template[1071090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -252649,7 +252707,7 @@ _G.pg.base.expedition_data_template[1072060] = {
 
 
 _G.pg.base.expedition_data_template[1072070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -252728,7 +252786,7 @@ _G.pg.base.expedition_data_template[1072070] = {
 
 
 _G.pg.base.expedition_data_template[1072080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -252807,7 +252865,7 @@ _G.pg.base.expedition_data_template[1072080] = {
 
 
 _G.pg.base.expedition_data_template[1072090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -253889,7 +253947,7 @@ _G.pg.base.expedition_data_template[1073060] = {
 
 
 _G.pg.base.expedition_data_template[1073070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -253968,7 +254026,7 @@ _G.pg.base.expedition_data_template[1073070] = {
 
 
 _G.pg.base.expedition_data_template[1073080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -254047,7 +254105,7 @@ _G.pg.base.expedition_data_template[1073080] = {
 
 
 _G.pg.base.expedition_data_template[1073090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -255128,7 +255186,7 @@ _G.pg.base.expedition_data_template[1081060] = {
 
 
 _G.pg.base.expedition_data_template[1081070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -255207,7 +255265,7 @@ _G.pg.base.expedition_data_template[1081070] = {
 
 
 _G.pg.base.expedition_data_template[1081080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -255286,7 +255344,7 @@ _G.pg.base.expedition_data_template[1081080] = {
 
 
 _G.pg.base.expedition_data_template[1081090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -256368,7 +256426,7 @@ _G.pg.base.expedition_data_template[1082060] = {
 
 
 _G.pg.base.expedition_data_template[1082070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -256447,7 +256505,7 @@ _G.pg.base.expedition_data_template[1082070] = {
 
 
 _G.pg.base.expedition_data_template[1082080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -256526,7 +256584,7 @@ _G.pg.base.expedition_data_template[1082080] = {
 
 
 _G.pg.base.expedition_data_template[1082090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -257608,7 +257666,7 @@ _G.pg.base.expedition_data_template[1083060] = {
 
 
 _G.pg.base.expedition_data_template[1083070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -257687,7 +257745,7 @@ _G.pg.base.expedition_data_template[1083070] = {
 
 
 _G.pg.base.expedition_data_template[1083080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -257766,7 +257824,7 @@ _G.pg.base.expedition_data_template[1083080] = {
 
 
 _G.pg.base.expedition_data_template[1083090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -258848,7 +258906,7 @@ _G.pg.base.expedition_data_template[1084060] = {
 
 
 _G.pg.base.expedition_data_template[1084070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -258927,7 +258985,7 @@ _G.pg.base.expedition_data_template[1084070] = {
 
 
 _G.pg.base.expedition_data_template[1084080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -259006,7 +259064,7 @@ _G.pg.base.expedition_data_template[1084080] = {
 
 
 _G.pg.base.expedition_data_template[1084090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -259962,7 +260020,7 @@ _G.pg.base.expedition_data_template[1085060] = {
 
 
 _G.pg.base.expedition_data_template[1085070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -260020,7 +260078,7 @@ _G.pg.base.expedition_data_template[1085070] = {
 
 
 _G.pg.base.expedition_data_template[1085080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -260078,7 +260136,7 @@ _G.pg.base.expedition_data_template[1085080] = {
 
 
 _G.pg.base.expedition_data_template[1085090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -261016,7 +261074,7 @@ _G.pg.base.expedition_data_template[1090006] = {
 
 
 _G.pg.base.expedition_data_template[1090007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -261095,7 +261153,7 @@ _G.pg.base.expedition_data_template[1090007] = {
 
 
 _G.pg.base.expedition_data_template[1090008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -261174,7 +261232,7 @@ _G.pg.base.expedition_data_template[1090008] = {
 
 
 _G.pg.base.expedition_data_template[1090009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -262256,7 +262314,7 @@ _G.pg.base.expedition_data_template[1090022] = {
 
 
 _G.pg.base.expedition_data_template[1090023] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -262335,7 +262393,7 @@ _G.pg.base.expedition_data_template[1090023] = {
 
 
 _G.pg.base.expedition_data_template[1090024] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -262414,7 +262472,7 @@ _G.pg.base.expedition_data_template[1090024] = {
 
 
 _G.pg.base.expedition_data_template[1090025] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -263496,7 +263554,7 @@ _G.pg.base.expedition_data_template[1090038] = {
 
 
 _G.pg.base.expedition_data_template[1090039] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -263575,7 +263633,7 @@ _G.pg.base.expedition_data_template[1090039] = {
 
 
 _G.pg.base.expedition_data_template[1090040] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -263654,7 +263712,7 @@ _G.pg.base.expedition_data_template[1090040] = {
 
 
 _G.pg.base.expedition_data_template[1090041] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -264736,7 +264794,7 @@ _G.pg.base.expedition_data_template[1090054] = {
 
 
 _G.pg.base.expedition_data_template[1090055] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -264815,7 +264873,7 @@ _G.pg.base.expedition_data_template[1090055] = {
 
 
 _G.pg.base.expedition_data_template[1090056] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -264894,7 +264952,7 @@ _G.pg.base.expedition_data_template[1090056] = {
 
 
 _G.pg.base.expedition_data_template[1090057] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -265976,7 +266034,7 @@ _G.pg.base.expedition_data_template[1090070] = {
 
 
 _G.pg.base.expedition_data_template[1090071] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -266055,7 +266113,7 @@ _G.pg.base.expedition_data_template[1090071] = {
 
 
 _G.pg.base.expedition_data_template[1090072] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -266134,7 +266192,7 @@ _G.pg.base.expedition_data_template[1090072] = {
 
 
 _G.pg.base.expedition_data_template[1090073] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -267216,7 +267274,7 @@ _G.pg.base.expedition_data_template[1090086] = {
 
 
 _G.pg.base.expedition_data_template[1090087] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -267295,7 +267353,7 @@ _G.pg.base.expedition_data_template[1090087] = {
 
 
 _G.pg.base.expedition_data_template[1090088] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -267374,7 +267432,7 @@ _G.pg.base.expedition_data_template[1090088] = {
 
 
 _G.pg.base.expedition_data_template[1090089] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -268456,7 +268514,7 @@ _G.pg.base.expedition_data_template[1090205] = {
 
 
 _G.pg.base.expedition_data_template[1090206] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -268535,7 +268593,7 @@ _G.pg.base.expedition_data_template[1090206] = {
 
 
 _G.pg.base.expedition_data_template[1090207] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -268614,7 +268672,7 @@ _G.pg.base.expedition_data_template[1090207] = {
 
 
 _G.pg.base.expedition_data_template[1090208] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -269696,7 +269754,7 @@ _G.pg.base.expedition_data_template[1090221] = {
 
 
 _G.pg.base.expedition_data_template[1090222] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -269775,7 +269833,7 @@ _G.pg.base.expedition_data_template[1090222] = {
 
 
 _G.pg.base.expedition_data_template[1090223] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -269854,7 +269912,7 @@ _G.pg.base.expedition_data_template[1090223] = {
 
 
 _G.pg.base.expedition_data_template[1090224] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -270936,7 +270994,7 @@ _G.pg.base.expedition_data_template[1090237] = {
 
 
 _G.pg.base.expedition_data_template[1090238] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -271015,7 +271073,7 @@ _G.pg.base.expedition_data_template[1090238] = {
 
 
 _G.pg.base.expedition_data_template[1090239] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -271094,7 +271152,7 @@ _G.pg.base.expedition_data_template[1090239] = {
 
 
 _G.pg.base.expedition_data_template[1090240] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -272176,7 +272234,7 @@ _G.pg.base.expedition_data_template[1090253] = {
 
 
 _G.pg.base.expedition_data_template[1090254] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -272255,7 +272313,7 @@ _G.pg.base.expedition_data_template[1090254] = {
 
 
 _G.pg.base.expedition_data_template[1090255] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -272334,7 +272392,7 @@ _G.pg.base.expedition_data_template[1090255] = {
 
 
 _G.pg.base.expedition_data_template[1090256] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -273416,7 +273474,7 @@ _G.pg.base.expedition_data_template[1090269] = {
 
 
 _G.pg.base.expedition_data_template[1090270] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -273495,7 +273553,7 @@ _G.pg.base.expedition_data_template[1090270] = {
 
 
 _G.pg.base.expedition_data_template[1090271] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -273574,7 +273632,7 @@ _G.pg.base.expedition_data_template[1090271] = {
 
 
 _G.pg.base.expedition_data_template[1090272] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -274656,7 +274714,7 @@ _G.pg.base.expedition_data_template[1090285] = {
 
 
 _G.pg.base.expedition_data_template[1090286] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -274735,7 +274793,7 @@ _G.pg.base.expedition_data_template[1090286] = {
 
 
 _G.pg.base.expedition_data_template[1090287] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -274814,7 +274872,7 @@ _G.pg.base.expedition_data_template[1090287] = {
 
 
 _G.pg.base.expedition_data_template[1090288] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -275770,7 +275828,7 @@ _G.pg.base.expedition_data_template[1090301] = {
 
 
 _G.pg.base.expedition_data_template[1090302] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -275828,7 +275886,7 @@ _G.pg.base.expedition_data_template[1090302] = {
 
 
 _G.pg.base.expedition_data_template[1090303] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -275886,7 +275944,7 @@ _G.pg.base.expedition_data_template[1090303] = {
 
 
 _G.pg.base.expedition_data_template[1090304] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -281248,7 +281306,7 @@ _G.pg.base.expedition_data_template[1130060] = {
 
 
 _G.pg.base.expedition_data_template[1130070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -281327,7 +281385,7 @@ _G.pg.base.expedition_data_template[1130070] = {
 
 
 _G.pg.base.expedition_data_template[1130080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -281406,7 +281464,7 @@ _G.pg.base.expedition_data_template[1130080] = {
 
 
 _G.pg.base.expedition_data_template[1130090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -282251,7 +282309,7 @@ _G.pg.base.expedition_data_template[1131060] = {
 
 
 _G.pg.base.expedition_data_template[1131070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -282330,7 +282388,7 @@ _G.pg.base.expedition_data_template[1131070] = {
 
 
 _G.pg.base.expedition_data_template[1131080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -282409,7 +282467,7 @@ _G.pg.base.expedition_data_template[1131080] = {
 
 
 _G.pg.base.expedition_data_template[1131090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -283254,7 +283312,7 @@ _G.pg.base.expedition_data_template[1132060] = {
 
 
 _G.pg.base.expedition_data_template[1132070] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -283333,7 +283391,7 @@ _G.pg.base.expedition_data_template[1132070] = {
 
 
 _G.pg.base.expedition_data_template[1132080] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -283412,7 +283470,7 @@ _G.pg.base.expedition_data_template[1132080] = {
 
 
 _G.pg.base.expedition_data_template[1132090] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -284827,7 +284885,7 @@ _G.pg.base.expedition_data_template[1170006] = {
 
 
 _G.pg.base.expedition_data_template[1170007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -284906,7 +284964,7 @@ _G.pg.base.expedition_data_template[1170007] = {
 
 
 _G.pg.base.expedition_data_template[1170008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -284985,7 +285043,7 @@ _G.pg.base.expedition_data_template[1170008] = {
 
 
 _G.pg.base.expedition_data_template[1170009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -285826,7 +285884,7 @@ _G.pg.base.expedition_data_template[1170026] = {
 
 
 _G.pg.base.expedition_data_template[1170027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -285905,7 +285963,7 @@ _G.pg.base.expedition_data_template[1170027] = {
 
 
 _G.pg.base.expedition_data_template[1170028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -285984,7 +286042,7 @@ _G.pg.base.expedition_data_template[1170028] = {
 
 
 _G.pg.base.expedition_data_template[1170029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -286829,7 +286887,7 @@ _G.pg.base.expedition_data_template[1170046] = {
 
 
 _G.pg.base.expedition_data_template[1170047] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -286908,7 +286966,7 @@ _G.pg.base.expedition_data_template[1170047] = {
 
 
 _G.pg.base.expedition_data_template[1170048] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -286987,7 +287045,7 @@ _G.pg.base.expedition_data_template[1170048] = {
 
 
 _G.pg.base.expedition_data_template[1170049] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -287832,7 +287890,7 @@ _G.pg.base.expedition_data_template[1180006] = {
 
 
 _G.pg.base.expedition_data_template[1180007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -287911,7 +287969,7 @@ _G.pg.base.expedition_data_template[1180007] = {
 
 
 _G.pg.base.expedition_data_template[1180008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -287990,7 +288048,7 @@ _G.pg.base.expedition_data_template[1180008] = {
 
 
 _G.pg.base.expedition_data_template[1180009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -288835,7 +288893,7 @@ _G.pg.base.expedition_data_template[1180106] = {
 
 
 _G.pg.base.expedition_data_template[1180107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -288914,7 +288972,7 @@ _G.pg.base.expedition_data_template[1180107] = {
 
 
 _G.pg.base.expedition_data_template[1180108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -288993,7 +289051,7 @@ _G.pg.base.expedition_data_template[1180108] = {
 
 
 _G.pg.base.expedition_data_template[1180109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -289838,7 +289896,7 @@ _G.pg.base.expedition_data_template[1180206] = {
 
 
 _G.pg.base.expedition_data_template[1180207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -289917,7 +289975,7 @@ _G.pg.base.expedition_data_template[1180207] = {
 
 
 _G.pg.base.expedition_data_template[1180208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -289996,7 +290054,7 @@ _G.pg.base.expedition_data_template[1180208] = {
 
 
 _G.pg.base.expedition_data_template[1180209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -291315,7 +291373,7 @@ _G.pg.base.expedition_data_template[1180306] = {
 
 
 _G.pg.base.expedition_data_template[1180307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -291394,7 +291452,7 @@ _G.pg.base.expedition_data_template[1180307] = {
 
 
 _G.pg.base.expedition_data_template[1180308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -291473,7 +291531,7 @@ _G.pg.base.expedition_data_template[1180308] = {
 
 
 _G.pg.base.expedition_data_template[1180309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -292318,7 +292376,7 @@ _G.pg.base.expedition_data_template[1180406] = {
 
 
 _G.pg.base.expedition_data_template[1180407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -292397,7 +292455,7 @@ _G.pg.base.expedition_data_template[1180407] = {
 
 
 _G.pg.base.expedition_data_template[1180408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -292476,7 +292534,7 @@ _G.pg.base.expedition_data_template[1180408] = {
 
 
 _G.pg.base.expedition_data_template[1180409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -293321,7 +293379,7 @@ _G.pg.base.expedition_data_template[1180506] = {
 
 
 _G.pg.base.expedition_data_template[1180507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -293400,7 +293458,7 @@ _G.pg.base.expedition_data_template[1180507] = {
 
 
 _G.pg.base.expedition_data_template[1180508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -293479,7 +293537,7 @@ _G.pg.base.expedition_data_template[1180508] = {
 
 
 _G.pg.base.expedition_data_template[1180509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -294798,7 +294856,7 @@ _G.pg.base.expedition_data_template[1180606] = {
 
 
 _G.pg.base.expedition_data_template[1180607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -294877,7 +294935,7 @@ _G.pg.base.expedition_data_template[1180607] = {
 
 
 _G.pg.base.expedition_data_template[1180608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -294956,7 +295014,7 @@ _G.pg.base.expedition_data_template[1180608] = {
 
 
 _G.pg.base.expedition_data_template[1180609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -295801,7 +295859,7 @@ _G.pg.base.expedition_data_template[1180706] = {
 
 
 _G.pg.base.expedition_data_template[1180707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -295880,7 +295938,7 @@ _G.pg.base.expedition_data_template[1180707] = {
 
 
 _G.pg.base.expedition_data_template[1180708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -295959,7 +296017,7 @@ _G.pg.base.expedition_data_template[1180708] = {
 
 
 _G.pg.base.expedition_data_template[1180709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -296804,7 +296862,7 @@ _G.pg.base.expedition_data_template[1180806] = {
 
 
 _G.pg.base.expedition_data_template[1180807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -296883,7 +296941,7 @@ _G.pg.base.expedition_data_template[1180807] = {
 
 
 _G.pg.base.expedition_data_template[1180808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -296962,7 +297020,7 @@ _G.pg.base.expedition_data_template[1180808] = {
 
 
 _G.pg.base.expedition_data_template[1180809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -298518,7 +298576,7 @@ _G.pg.base.expedition_data_template[1180906] = {
 
 
 _G.pg.base.expedition_data_template[1180907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -298597,7 +298655,7 @@ _G.pg.base.expedition_data_template[1180907] = {
 
 
 _G.pg.base.expedition_data_template[1180908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -298676,7 +298734,7 @@ _G.pg.base.expedition_data_template[1180908] = {
 
 
 _G.pg.base.expedition_data_template[1180909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -299521,7 +299579,7 @@ _G.pg.base.expedition_data_template[1181006] = {
 
 
 _G.pg.base.expedition_data_template[1181007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -299600,7 +299658,7 @@ _G.pg.base.expedition_data_template[1181007] = {
 
 
 _G.pg.base.expedition_data_template[1181008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -299679,7 +299737,7 @@ _G.pg.base.expedition_data_template[1181008] = {
 
 
 _G.pg.base.expedition_data_template[1181009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -300524,7 +300582,7 @@ _G.pg.base.expedition_data_template[1181106] = {
 
 
 _G.pg.base.expedition_data_template[1181107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -300603,7 +300661,7 @@ _G.pg.base.expedition_data_template[1181107] = {
 
 
 _G.pg.base.expedition_data_template[1181108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -300682,7 +300740,7 @@ _G.pg.base.expedition_data_template[1181108] = {
 
 
 _G.pg.base.expedition_data_template[1181109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -304131,7 +304189,7 @@ _G.pg.base.expedition_data_template[1220006] = {
 
 
 _G.pg.base.expedition_data_template[1220007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmbanai",
 	type = 7,
 	time_limit = 120,
@@ -304210,7 +304268,7 @@ _G.pg.base.expedition_data_template[1220007] = {
 
 
 _G.pg.base.expedition_data_template[1220008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmbanai",
 	type = 8,
 	time_limit = 120,
@@ -304289,7 +304347,7 @@ _G.pg.base.expedition_data_template[1220008] = {
 
 
 _G.pg.base.expedition_data_template[1220009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmbanai",
 	type = 9,
 	time_limit = 120,
@@ -305292,7 +305350,7 @@ _G.pg.base.expedition_data_template[1220026] = {
 
 
 _G.pg.base.expedition_data_template[1220027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmbanai",
 	type = 7,
 	time_limit = 120,
@@ -305371,7 +305429,7 @@ _G.pg.base.expedition_data_template[1220027] = {
 
 
 _G.pg.base.expedition_data_template[1220028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmbanai",
 	type = 8,
 	time_limit = 120,
@@ -305450,7 +305508,7 @@ _G.pg.base.expedition_data_template[1220028] = {
 
 
 _G.pg.base.expedition_data_template[1220029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmbanai",
 	type = 9,
 	time_limit = 120,
@@ -306532,7 +306590,7 @@ _G.pg.base.expedition_data_template[1220046] = {
 
 
 _G.pg.base.expedition_data_template[1220047] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmbanai",
 	type = 7,
 	time_limit = 120,
@@ -306611,7 +306669,7 @@ _G.pg.base.expedition_data_template[1220047] = {
 
 
 _G.pg.base.expedition_data_template[1220048] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmbanai",
 	type = 8,
 	time_limit = 120,
@@ -306690,7 +306748,7 @@ _G.pg.base.expedition_data_template[1220048] = {
 
 
 _G.pg.base.expedition_data_template[1220049] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmbanai",
 	type = 9,
 	time_limit = 120,
@@ -307857,7 +307915,7 @@ _G.pg.base.expedition_data_template[1220066] = {
 
 
 _G.pg.base.expedition_data_template[1220067] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmbanai",
 	type = 7,
 	time_limit = 120,
@@ -307936,7 +307994,7 @@ _G.pg.base.expedition_data_template[1220067] = {
 
 
 _G.pg.base.expedition_data_template[1220068] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmbanai",
 	type = 8,
 	time_limit = 120,
@@ -308015,7 +308073,7 @@ _G.pg.base.expedition_data_template[1220068] = {
 
 
 _G.pg.base.expedition_data_template[1220069] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmbanai",
 	type = 9,
 	time_limit = 120,
@@ -309492,7 +309550,7 @@ _G.pg.base.expedition_data_template[1220086] = {
 
 
 _G.pg.base.expedition_data_template[1220087] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmbanai",
 	type = 7,
 	time_limit = 120,
@@ -309571,7 +309629,7 @@ _G.pg.base.expedition_data_template[1220087] = {
 
 
 _G.pg.base.expedition_data_template[1220088] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmbanai",
 	type = 8,
 	time_limit = 120,
@@ -309650,7 +309708,7 @@ _G.pg.base.expedition_data_template[1220088] = {
 
 
 _G.pg.base.expedition_data_template[1220089] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmbanai",
 	type = 9,
 	time_limit = 120,
@@ -310869,7 +310927,7 @@ _G.pg.base.expedition_data_template[1230006] = {
 
 
 _G.pg.base.expedition_data_template[1230007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -310948,7 +311006,7 @@ _G.pg.base.expedition_data_template[1230007] = {
 
 
 _G.pg.base.expedition_data_template[1230008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -311027,7 +311085,7 @@ _G.pg.base.expedition_data_template[1230008] = {
 
 
 _G.pg.base.expedition_data_template[1230009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -311868,7 +311926,7 @@ _G.pg.base.expedition_data_template[1230106] = {
 
 
 _G.pg.base.expedition_data_template[1230107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -311947,7 +312005,7 @@ _G.pg.base.expedition_data_template[1230107] = {
 
 
 _G.pg.base.expedition_data_template[1230108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -312026,7 +312084,7 @@ _G.pg.base.expedition_data_template[1230108] = {
 
 
 _G.pg.base.expedition_data_template[1230109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -312867,7 +312925,7 @@ _G.pg.base.expedition_data_template[1230206] = {
 
 
 _G.pg.base.expedition_data_template[1230207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -312946,7 +313004,7 @@ _G.pg.base.expedition_data_template[1230207] = {
 
 
 _G.pg.base.expedition_data_template[1230208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -313025,7 +313083,7 @@ _G.pg.base.expedition_data_template[1230208] = {
 
 
 _G.pg.base.expedition_data_template[1230209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -314814,7 +314872,7 @@ _G.pg.base.expedition_data_template[1230306] = {
 
 
 _G.pg.base.expedition_data_template[1230307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -314893,7 +314951,7 @@ _G.pg.base.expedition_data_template[1230307] = {
 
 
 _G.pg.base.expedition_data_template[1230308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -314972,7 +315030,7 @@ _G.pg.base.expedition_data_template[1230308] = {
 
 
 _G.pg.base.expedition_data_template[1230309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -315813,7 +315871,7 @@ _G.pg.base.expedition_data_template[1230406] = {
 
 
 _G.pg.base.expedition_data_template[1230407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -315892,7 +315950,7 @@ _G.pg.base.expedition_data_template[1230407] = {
 
 
 _G.pg.base.expedition_data_template[1230408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -315971,7 +316029,7 @@ _G.pg.base.expedition_data_template[1230408] = {
 
 
 _G.pg.base.expedition_data_template[1230409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -316812,7 +316870,7 @@ _G.pg.base.expedition_data_template[1230506] = {
 
 
 _G.pg.base.expedition_data_template[1230507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -316891,7 +316949,7 @@ _G.pg.base.expedition_data_template[1230507] = {
 
 
 _G.pg.base.expedition_data_template[1230508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -316970,7 +317028,7 @@ _G.pg.base.expedition_data_template[1230508] = {
 
 
 _G.pg.base.expedition_data_template[1230509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -318759,7 +318817,7 @@ _G.pg.base.expedition_data_template[1230606] = {
 
 
 _G.pg.base.expedition_data_template[1230607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -318838,7 +318896,7 @@ _G.pg.base.expedition_data_template[1230607] = {
 
 
 _G.pg.base.expedition_data_template[1230608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -318917,7 +318975,7 @@ _G.pg.base.expedition_data_template[1230608] = {
 
 
 _G.pg.base.expedition_data_template[1230609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -319758,7 +319816,7 @@ _G.pg.base.expedition_data_template[1230706] = {
 
 
 _G.pg.base.expedition_data_template[1230707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -319837,7 +319895,7 @@ _G.pg.base.expedition_data_template[1230707] = {
 
 
 _G.pg.base.expedition_data_template[1230708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -319916,7 +319974,7 @@ _G.pg.base.expedition_data_template[1230708] = {
 
 
 _G.pg.base.expedition_data_template[1230709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -320757,7 +320815,7 @@ _G.pg.base.expedition_data_template[1230806] = {
 
 
 _G.pg.base.expedition_data_template[1230807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -320836,7 +320894,7 @@ _G.pg.base.expedition_data_template[1230807] = {
 
 
 _G.pg.base.expedition_data_template[1230808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -320915,7 +320973,7 @@ _G.pg.base.expedition_data_template[1230808] = {
 
 
 _G.pg.base.expedition_data_template[1230809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -323178,7 +323236,7 @@ _G.pg.base.expedition_data_template[1230906] = {
 
 
 _G.pg.base.expedition_data_template[1230907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -323257,7 +323315,7 @@ _G.pg.base.expedition_data_template[1230907] = {
 
 
 _G.pg.base.expedition_data_template[1230908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -323336,7 +323394,7 @@ _G.pg.base.expedition_data_template[1230908] = {
 
 
 _G.pg.base.expedition_data_template[1230909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -324177,7 +324235,7 @@ _G.pg.base.expedition_data_template[1231006] = {
 
 
 _G.pg.base.expedition_data_template[1231007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -324256,7 +324314,7 @@ _G.pg.base.expedition_data_template[1231007] = {
 
 
 _G.pg.base.expedition_data_template[1231008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -324335,7 +324393,7 @@ _G.pg.base.expedition_data_template[1231008] = {
 
 
 _G.pg.base.expedition_data_template[1231009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -325176,7 +325234,7 @@ _G.pg.base.expedition_data_template[1231106] = {
 
 
 _G.pg.base.expedition_data_template[1231107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -325255,7 +325313,7 @@ _G.pg.base.expedition_data_template[1231107] = {
 
 
 _G.pg.base.expedition_data_template[1231108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -325334,7 +325392,7 @@ _G.pg.base.expedition_data_template[1231108] = {
 
 
 _G.pg.base.expedition_data_template[1231109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -326175,7 +326233,7 @@ _G.pg.base.expedition_data_template[1231206] = {
 
 
 _G.pg.base.expedition_data_template[1231207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -326254,7 +326312,7 @@ _G.pg.base.expedition_data_template[1231207] = {
 
 
 _G.pg.base.expedition_data_template[1231208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -326333,7 +326391,7 @@ _G.pg.base.expedition_data_template[1231208] = {
 
 
 _G.pg.base.expedition_data_template[1231209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -328970,7 +329028,7 @@ _G.pg.base.expedition_data_template[1240006] = {
 
 
 _G.pg.base.expedition_data_template[1240007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -329049,7 +329107,7 @@ _G.pg.base.expedition_data_template[1240007] = {
 
 
 _G.pg.base.expedition_data_template[1240008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -329128,7 +329186,7 @@ _G.pg.base.expedition_data_template[1240008] = {
 
 
 _G.pg.base.expedition_data_template[1240009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -330036,7 +330094,7 @@ _G.pg.base.expedition_data_template[1240026] = {
 
 
 _G.pg.base.expedition_data_template[1240027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -330115,7 +330173,7 @@ _G.pg.base.expedition_data_template[1240027] = {
 
 
 _G.pg.base.expedition_data_template[1240028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -330194,7 +330252,7 @@ _G.pg.base.expedition_data_template[1240028] = {
 
 
 _G.pg.base.expedition_data_template[1240029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -330909,7 +330967,7 @@ _G.pg.base.expedition_data_template[1240046] = {
 
 
 _G.pg.base.expedition_data_template[1240047] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -330967,7 +331025,7 @@ _G.pg.base.expedition_data_template[1240047] = {
 
 
 _G.pg.base.expedition_data_template[1240048] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -331025,7 +331083,7 @@ _G.pg.base.expedition_data_template[1240048] = {
 
 
 _G.pg.base.expedition_data_template[1240049] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -331731,7 +331789,7 @@ _G.pg.base.expedition_data_template[1240106] = {
 
 
 _G.pg.base.expedition_data_template[1240107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -331810,7 +331868,7 @@ _G.pg.base.expedition_data_template[1240107] = {
 
 
 _G.pg.base.expedition_data_template[1240108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -331889,7 +331947,7 @@ _G.pg.base.expedition_data_template[1240108] = {
 
 
 _G.pg.base.expedition_data_template[1240109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -332797,7 +332855,7 @@ _G.pg.base.expedition_data_template[1240126] = {
 
 
 _G.pg.base.expedition_data_template[1240127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -332876,7 +332934,7 @@ _G.pg.base.expedition_data_template[1240127] = {
 
 
 _G.pg.base.expedition_data_template[1240128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -332955,7 +333013,7 @@ _G.pg.base.expedition_data_template[1240128] = {
 
 
 _G.pg.base.expedition_data_template[1240129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -333670,7 +333728,7 @@ _G.pg.base.expedition_data_template[1240146] = {
 
 
 _G.pg.base.expedition_data_template[1240147] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -333728,7 +333786,7 @@ _G.pg.base.expedition_data_template[1240147] = {
 
 
 _G.pg.base.expedition_data_template[1240148] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -333786,7 +333844,7 @@ _G.pg.base.expedition_data_template[1240148] = {
 
 
 _G.pg.base.expedition_data_template[1240149] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -334492,7 +334550,7 @@ _G.pg.base.expedition_data_template[1240206] = {
 
 
 _G.pg.base.expedition_data_template[1240207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -334571,7 +334629,7 @@ _G.pg.base.expedition_data_template[1240207] = {
 
 
 _G.pg.base.expedition_data_template[1240208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -334650,7 +334708,7 @@ _G.pg.base.expedition_data_template[1240208] = {
 
 
 _G.pg.base.expedition_data_template[1240209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -335491,7 +335549,7 @@ _G.pg.base.expedition_data_template[1240256] = {
 
 
 _G.pg.base.expedition_data_template[1240257] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -335570,7 +335628,7 @@ _G.pg.base.expedition_data_template[1240257] = {
 
 
 _G.pg.base.expedition_data_template[1240258] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -335649,7 +335707,7 @@ _G.pg.base.expedition_data_template[1240258] = {
 
 
 _G.pg.base.expedition_data_template[1240259] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -337612,7 +337670,7 @@ _G.pg.base.expedition_data_template[1240306] = {
 
 
 _G.pg.base.expedition_data_template[1240307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -337691,7 +337749,7 @@ _G.pg.base.expedition_data_template[1240307] = {
 
 
 _G.pg.base.expedition_data_template[1240308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -337770,7 +337828,7 @@ _G.pg.base.expedition_data_template[1240308] = {
 
 
 _G.pg.base.expedition_data_template[1240309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -338485,7 +338543,7 @@ _G.pg.base.expedition_data_template[1240326] = {
 
 
 _G.pg.base.expedition_data_template[1240327] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -338543,7 +338601,7 @@ _G.pg.base.expedition_data_template[1240327] = {
 
 
 _G.pg.base.expedition_data_template[1240328] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -338601,7 +338659,7 @@ _G.pg.base.expedition_data_template[1240328] = {
 
 
 _G.pg.base.expedition_data_template[1240329] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -339374,7 +339432,7 @@ _G.pg.base.expedition_data_template[1240406] = {
 
 
 _G.pg.base.expedition_data_template[1240407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -339453,7 +339511,7 @@ _G.pg.base.expedition_data_template[1240407] = {
 
 
 _G.pg.base.expedition_data_template[1240408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -339532,7 +339590,7 @@ _G.pg.base.expedition_data_template[1240408] = {
 
 
 _G.pg.base.expedition_data_template[1240409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -340247,7 +340305,7 @@ _G.pg.base.expedition_data_template[1240426] = {
 
 
 _G.pg.base.expedition_data_template[1240427] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -340305,7 +340363,7 @@ _G.pg.base.expedition_data_template[1240427] = {
 
 
 _G.pg.base.expedition_data_template[1240428] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -340363,7 +340421,7 @@ _G.pg.base.expedition_data_template[1240428] = {
 
 
 _G.pg.base.expedition_data_template[1240429] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -341136,7 +341194,7 @@ _G.pg.base.expedition_data_template[1240506] = {
 
 
 _G.pg.base.expedition_data_template[1240507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -341215,7 +341273,7 @@ _G.pg.base.expedition_data_template[1240507] = {
 
 
 _G.pg.base.expedition_data_template[1240508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -341294,7 +341352,7 @@ _G.pg.base.expedition_data_template[1240508] = {
 
 
 _G.pg.base.expedition_data_template[1240509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -343847,7 +343905,7 @@ _G.pg.base.expedition_data_template[1240606] = {
 
 
 _G.pg.base.expedition_data_template[1240607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -343926,7 +343984,7 @@ _G.pg.base.expedition_data_template[1240607] = {
 
 
 _G.pg.base.expedition_data_template[1240608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -344005,7 +344063,7 @@ _G.pg.base.expedition_data_template[1240608] = {
 
 
 _G.pg.base.expedition_data_template[1240609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -344913,7 +344971,7 @@ _G.pg.base.expedition_data_template[1240626] = {
 
 
 _G.pg.base.expedition_data_template[1240627] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -344992,7 +345050,7 @@ _G.pg.base.expedition_data_template[1240627] = {
 
 
 _G.pg.base.expedition_data_template[1240628] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -345071,7 +345129,7 @@ _G.pg.base.expedition_data_template[1240628] = {
 
 
 _G.pg.base.expedition_data_template[1240629] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -345786,7 +345844,7 @@ _G.pg.base.expedition_data_template[1240646] = {
 
 
 _G.pg.base.expedition_data_template[1240647] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -345844,7 +345902,7 @@ _G.pg.base.expedition_data_template[1240647] = {
 
 
 _G.pg.base.expedition_data_template[1240648] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -345902,7 +345960,7 @@ _G.pg.base.expedition_data_template[1240648] = {
 
 
 _G.pg.base.expedition_data_template[1240649] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -346608,7 +346666,7 @@ _G.pg.base.expedition_data_template[1240706] = {
 
 
 _G.pg.base.expedition_data_template[1240707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -346687,7 +346745,7 @@ _G.pg.base.expedition_data_template[1240707] = {
 
 
 _G.pg.base.expedition_data_template[1240708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -346766,7 +346824,7 @@ _G.pg.base.expedition_data_template[1240708] = {
 
 
 _G.pg.base.expedition_data_template[1240709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -347674,7 +347732,7 @@ _G.pg.base.expedition_data_template[1240726] = {
 
 
 _G.pg.base.expedition_data_template[1240727] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -347753,7 +347811,7 @@ _G.pg.base.expedition_data_template[1240727] = {
 
 
 _G.pg.base.expedition_data_template[1240728] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -347832,7 +347890,7 @@ _G.pg.base.expedition_data_template[1240728] = {
 
 
 _G.pg.base.expedition_data_template[1240729] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -348547,7 +348605,7 @@ _G.pg.base.expedition_data_template[1240746] = {
 
 
 _G.pg.base.expedition_data_template[1240747] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -348605,7 +348663,7 @@ _G.pg.base.expedition_data_template[1240747] = {
 
 
 _G.pg.base.expedition_data_template[1240748] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -348663,7 +348721,7 @@ _G.pg.base.expedition_data_template[1240748] = {
 
 
 _G.pg.base.expedition_data_template[1240749] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -349369,7 +349427,7 @@ _G.pg.base.expedition_data_template[1240806] = {
 
 
 _G.pg.base.expedition_data_template[1240807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -349448,7 +349506,7 @@ _G.pg.base.expedition_data_template[1240807] = {
 
 
 _G.pg.base.expedition_data_template[1240808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -349527,7 +349585,7 @@ _G.pg.base.expedition_data_template[1240808] = {
 
 
 _G.pg.base.expedition_data_template[1240809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -350368,7 +350426,7 @@ _G.pg.base.expedition_data_template[1240856] = {
 
 
 _G.pg.base.expedition_data_template[1240857] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -350447,7 +350505,7 @@ _G.pg.base.expedition_data_template[1240857] = {
 
 
 _G.pg.base.expedition_data_template[1240858] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -350526,7 +350584,7 @@ _G.pg.base.expedition_data_template[1240858] = {
 
 
 _G.pg.base.expedition_data_template[1240859] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -353237,7 +353295,7 @@ _G.pg.base.expedition_data_template[1240906] = {
 
 
 _G.pg.base.expedition_data_template[1240907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -353316,7 +353374,7 @@ _G.pg.base.expedition_data_template[1240907] = {
 
 
 _G.pg.base.expedition_data_template[1240908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -353395,7 +353453,7 @@ _G.pg.base.expedition_data_template[1240908] = {
 
 
 _G.pg.base.expedition_data_template[1240909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -354110,7 +354168,7 @@ _G.pg.base.expedition_data_template[1240926] = {
 
 
 _G.pg.base.expedition_data_template[1240927] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -354168,7 +354226,7 @@ _G.pg.base.expedition_data_template[1240927] = {
 
 
 _G.pg.base.expedition_data_template[1240928] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -354226,7 +354284,7 @@ _G.pg.base.expedition_data_template[1240928] = {
 
 
 _G.pg.base.expedition_data_template[1240929] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -354999,7 +355057,7 @@ _G.pg.base.expedition_data_template[1241006] = {
 
 
 _G.pg.base.expedition_data_template[1241007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -355078,7 +355136,7 @@ _G.pg.base.expedition_data_template[1241007] = {
 
 
 _G.pg.base.expedition_data_template[1241008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -355157,7 +355215,7 @@ _G.pg.base.expedition_data_template[1241008] = {
 
 
 _G.pg.base.expedition_data_template[1241009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -355872,7 +355930,7 @@ _G.pg.base.expedition_data_template[1241026] = {
 
 
 _G.pg.base.expedition_data_template[1241027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -355930,7 +355988,7 @@ _G.pg.base.expedition_data_template[1241027] = {
 
 
 _G.pg.base.expedition_data_template[1241028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -355988,7 +356046,7 @@ _G.pg.base.expedition_data_template[1241028] = {
 
 
 _G.pg.base.expedition_data_template[1241029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -356761,7 +356819,7 @@ _G.pg.base.expedition_data_template[1241106] = {
 
 
 _G.pg.base.expedition_data_template[1241107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -356840,7 +356898,7 @@ _G.pg.base.expedition_data_template[1241107] = {
 
 
 _G.pg.base.expedition_data_template[1241108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -356919,7 +356977,7 @@ _G.pg.base.expedition_data_template[1241108] = {
 
 
 _G.pg.base.expedition_data_template[1241109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -357760,7 +357818,7 @@ _G.pg.base.expedition_data_template[1241206] = {
 
 
 _G.pg.base.expedition_data_template[1241207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -357839,7 +357897,7 @@ _G.pg.base.expedition_data_template[1241207] = {
 
 
 _G.pg.base.expedition_data_template[1241208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -357918,7 +357976,7 @@ _G.pg.base.expedition_data_template[1241208] = {
 
 
 _G.pg.base.expedition_data_template[1241209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -361546,7 +361604,7 @@ _G.pg.base.expedition_data_template[1242006] = {
 
 
 _G.pg.base.expedition_data_template[1242007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -361604,7 +361662,7 @@ _G.pg.base.expedition_data_template[1242007] = {
 
 
 _G.pg.base.expedition_data_template[1242008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -361662,7 +361720,7 @@ _G.pg.base.expedition_data_template[1242008] = {
 
 
 _G.pg.base.expedition_data_template[1242009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -362532,7 +362590,7 @@ _G.pg.base.expedition_data_template[1242026] = {
 
 
 _G.pg.base.expedition_data_template[1242027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -362590,7 +362648,7 @@ _G.pg.base.expedition_data_template[1242027] = {
 
 
 _G.pg.base.expedition_data_template[1242028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -362648,7 +362706,7 @@ _G.pg.base.expedition_data_template[1242028] = {
 
 
 _G.pg.base.expedition_data_template[1242029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -363692,7 +363750,7 @@ _G.pg.base.expedition_data_template[1242046] = {
 
 
 _G.pg.base.expedition_data_template[1242047] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -363750,7 +363808,7 @@ _G.pg.base.expedition_data_template[1242047] = {
 
 
 _G.pg.base.expedition_data_template[1242048] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -363808,7 +363866,7 @@ _G.pg.base.expedition_data_template[1242048] = {
 
 
 _G.pg.base.expedition_data_template[1242049] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -364514,7 +364572,7 @@ _G.pg.base.expedition_data_template[1250006] = {
 
 
 _G.pg.base.expedition_data_template[1250007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -364593,7 +364651,7 @@ _G.pg.base.expedition_data_template[1250007] = {
 
 
 _G.pg.base.expedition_data_template[1250008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -364672,7 +364730,7 @@ _G.pg.base.expedition_data_template[1250008] = {
 
 
 _G.pg.base.expedition_data_template[1250009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -365387,7 +365445,7 @@ _G.pg.base.expedition_data_template[1250026] = {
 
 
 _G.pg.base.expedition_data_template[1250027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -365445,7 +365503,7 @@ _G.pg.base.expedition_data_template[1250027] = {
 
 
 _G.pg.base.expedition_data_template[1250028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -365503,7 +365561,7 @@ _G.pg.base.expedition_data_template[1250028] = {
 
 
 _G.pg.base.expedition_data_template[1250029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -365561,7 +365619,7 @@ _G.pg.base.expedition_data_template[1250029] = {
 
 
 _G.pg.base.expedition_data_template[1250030] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -365619,7 +365677,7 @@ _G.pg.base.expedition_data_template[1250030] = {
 
 
 _G.pg.base.expedition_data_template[1250031] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -365677,7 +365735,7 @@ _G.pg.base.expedition_data_template[1250031] = {
 
 
 _G.pg.base.expedition_data_template[1250032] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -366276,7 +366334,7 @@ _G.pg.base.expedition_data_template[1250106] = {
 
 
 _G.pg.base.expedition_data_template[1250107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -366355,7 +366413,7 @@ _G.pg.base.expedition_data_template[1250107] = {
 
 
 _G.pg.base.expedition_data_template[1250108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -366434,7 +366492,7 @@ _G.pg.base.expedition_data_template[1250108] = {
 
 
 _G.pg.base.expedition_data_template[1250109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -366513,7 +366571,7 @@ _G.pg.base.expedition_data_template[1250109] = {
 
 
 _G.pg.base.expedition_data_template[1250110] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -366584,7 +366642,7 @@ _G.pg.base.expedition_data_template[1250110] = {
 
 
 _G.pg.base.expedition_data_template[1250111] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -366655,7 +366713,7 @@ _G.pg.base.expedition_data_template[1250111] = {
 
 
 _G.pg.base.expedition_data_template[1250112] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -367149,7 +367207,7 @@ _G.pg.base.expedition_data_template[1250126] = {
 
 
 _G.pg.base.expedition_data_template[1250127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -367207,7 +367265,7 @@ _G.pg.base.expedition_data_template[1250127] = {
 
 
 _G.pg.base.expedition_data_template[1250128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -367265,7 +367323,7 @@ _G.pg.base.expedition_data_template[1250128] = {
 
 
 _G.pg.base.expedition_data_template[1250129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -367323,7 +367381,7 @@ _G.pg.base.expedition_data_template[1250129] = {
 
 
 _G.pg.base.expedition_data_template[1250130] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -367381,7 +367439,7 @@ _G.pg.base.expedition_data_template[1250130] = {
 
 
 _G.pg.base.expedition_data_template[1250131] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -367439,7 +367497,7 @@ _G.pg.base.expedition_data_template[1250131] = {
 
 
 _G.pg.base.expedition_data_template[1250132] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -368038,7 +368096,7 @@ _G.pg.base.expedition_data_template[1250206] = {
 
 
 _G.pg.base.expedition_data_template[1250207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -368117,7 +368175,7 @@ _G.pg.base.expedition_data_template[1250207] = {
 
 
 _G.pg.base.expedition_data_template[1250208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -368196,7 +368254,7 @@ _G.pg.base.expedition_data_template[1250208] = {
 
 
 _G.pg.base.expedition_data_template[1250209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -368275,7 +368333,7 @@ _G.pg.base.expedition_data_template[1250209] = {
 
 
 _G.pg.base.expedition_data_template[1250210] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -368346,7 +368404,7 @@ _G.pg.base.expedition_data_template[1250210] = {
 
 
 _G.pg.base.expedition_data_template[1250211] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -368417,7 +368475,7 @@ _G.pg.base.expedition_data_template[1250211] = {
 
 
 _G.pg.base.expedition_data_template[1250212] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -369747,7 +369805,7 @@ _G.pg.base.expedition_data_template[1250306] = {
 
 
 _G.pg.base.expedition_data_template[1250310] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -369818,7 +369876,7 @@ _G.pg.base.expedition_data_template[1250310] = {
 
 
 _G.pg.base.expedition_data_template[1250311] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -369889,7 +369947,7 @@ _G.pg.base.expedition_data_template[1250311] = {
 
 
 _G.pg.base.expedition_data_template[1250312] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -370383,7 +370441,7 @@ _G.pg.base.expedition_data_template[1250326] = {
 
 
 _G.pg.base.expedition_data_template[1250327] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -370441,7 +370499,7 @@ _G.pg.base.expedition_data_template[1250327] = {
 
 
 _G.pg.base.expedition_data_template[1250328] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -370499,7 +370557,7 @@ _G.pg.base.expedition_data_template[1250328] = {
 
 
 _G.pg.base.expedition_data_template[1250329] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -370557,7 +370615,7 @@ _G.pg.base.expedition_data_template[1250329] = {
 
 
 _G.pg.base.expedition_data_template[1250330] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -370615,7 +370673,7 @@ _G.pg.base.expedition_data_template[1250330] = {
 
 
 _G.pg.base.expedition_data_template[1250331] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -370673,7 +370731,7 @@ _G.pg.base.expedition_data_template[1250331] = {
 
 
 _G.pg.base.expedition_data_template[1250332] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -371272,7 +371330,7 @@ _G.pg.base.expedition_data_template[1250406] = {
 
 
 _G.pg.base.expedition_data_template[1250410] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -371343,7 +371401,7 @@ _G.pg.base.expedition_data_template[1250410] = {
 
 
 _G.pg.base.expedition_data_template[1250411] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -371414,7 +371472,7 @@ _G.pg.base.expedition_data_template[1250411] = {
 
 
 _G.pg.base.expedition_data_template[1250412] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -371908,7 +371966,7 @@ _G.pg.base.expedition_data_template[1250426] = {
 
 
 _G.pg.base.expedition_data_template[1250427] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -371966,7 +372024,7 @@ _G.pg.base.expedition_data_template[1250427] = {
 
 
 _G.pg.base.expedition_data_template[1250428] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -372024,7 +372082,7 @@ _G.pg.base.expedition_data_template[1250428] = {
 
 
 _G.pg.base.expedition_data_template[1250429] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -372082,7 +372140,7 @@ _G.pg.base.expedition_data_template[1250429] = {
 
 
 _G.pg.base.expedition_data_template[1250430] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -372140,7 +372198,7 @@ _G.pg.base.expedition_data_template[1250430] = {
 
 
 _G.pg.base.expedition_data_template[1250431] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -372198,7 +372256,7 @@ _G.pg.base.expedition_data_template[1250431] = {
 
 
 _G.pg.base.expedition_data_template[1250432] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -372797,7 +372855,7 @@ _G.pg.base.expedition_data_template[1250506] = {
 
 
 _G.pg.base.expedition_data_template[1250510] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -372868,7 +372926,7 @@ _G.pg.base.expedition_data_template[1250510] = {
 
 
 _G.pg.base.expedition_data_template[1250511] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -372939,7 +372997,7 @@ _G.pg.base.expedition_data_template[1250511] = {
 
 
 _G.pg.base.expedition_data_template[1250512] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -374839,7 +374897,7 @@ _G.pg.base.expedition_data_template[1250606] = {
 
 
 _G.pg.base.expedition_data_template[1250607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -374918,7 +374976,7 @@ _G.pg.base.expedition_data_template[1250607] = {
 
 
 _G.pg.base.expedition_data_template[1250608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -374997,7 +375055,7 @@ _G.pg.base.expedition_data_template[1250608] = {
 
 
 _G.pg.base.expedition_data_template[1250609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -375076,7 +375134,7 @@ _G.pg.base.expedition_data_template[1250609] = {
 
 
 _G.pg.base.expedition_data_template[1250610] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -375147,7 +375205,7 @@ _G.pg.base.expedition_data_template[1250610] = {
 
 
 _G.pg.base.expedition_data_template[1250611] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -375218,7 +375276,7 @@ _G.pg.base.expedition_data_template[1250611] = {
 
 
 _G.pg.base.expedition_data_template[1250612] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -375712,7 +375770,7 @@ _G.pg.base.expedition_data_template[1250626] = {
 
 
 _G.pg.base.expedition_data_template[1250627] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -375770,7 +375828,7 @@ _G.pg.base.expedition_data_template[1250627] = {
 
 
 _G.pg.base.expedition_data_template[1250628] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -375828,7 +375886,7 @@ _G.pg.base.expedition_data_template[1250628] = {
 
 
 _G.pg.base.expedition_data_template[1250629] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -375886,7 +375944,7 @@ _G.pg.base.expedition_data_template[1250629] = {
 
 
 _G.pg.base.expedition_data_template[1250630] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -375944,7 +376002,7 @@ _G.pg.base.expedition_data_template[1250630] = {
 
 
 _G.pg.base.expedition_data_template[1250631] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -376002,7 +376060,7 @@ _G.pg.base.expedition_data_template[1250631] = {
 
 
 _G.pg.base.expedition_data_template[1250632] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -376601,7 +376659,7 @@ _G.pg.base.expedition_data_template[1250706] = {
 
 
 _G.pg.base.expedition_data_template[1250707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -376680,7 +376738,7 @@ _G.pg.base.expedition_data_template[1250707] = {
 
 
 _G.pg.base.expedition_data_template[1250708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -376759,7 +376817,7 @@ _G.pg.base.expedition_data_template[1250708] = {
 
 
 _G.pg.base.expedition_data_template[1250709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -376838,7 +376896,7 @@ _G.pg.base.expedition_data_template[1250709] = {
 
 
 _G.pg.base.expedition_data_template[1250710] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -376909,7 +376967,7 @@ _G.pg.base.expedition_data_template[1250710] = {
 
 
 _G.pg.base.expedition_data_template[1250711] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -376980,7 +377038,7 @@ _G.pg.base.expedition_data_template[1250711] = {
 
 
 _G.pg.base.expedition_data_template[1250712] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -377474,7 +377532,7 @@ _G.pg.base.expedition_data_template[1250726] = {
 
 
 _G.pg.base.expedition_data_template[1250727] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -377532,7 +377590,7 @@ _G.pg.base.expedition_data_template[1250727] = {
 
 
 _G.pg.base.expedition_data_template[1250728] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -377590,7 +377648,7 @@ _G.pg.base.expedition_data_template[1250728] = {
 
 
 _G.pg.base.expedition_data_template[1250729] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -377648,7 +377706,7 @@ _G.pg.base.expedition_data_template[1250729] = {
 
 
 _G.pg.base.expedition_data_template[1250730] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -377706,7 +377764,7 @@ _G.pg.base.expedition_data_template[1250730] = {
 
 
 _G.pg.base.expedition_data_template[1250731] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -377764,7 +377822,7 @@ _G.pg.base.expedition_data_template[1250731] = {
 
 
 _G.pg.base.expedition_data_template[1250732] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -378363,7 +378421,7 @@ _G.pg.base.expedition_data_template[1250806] = {
 
 
 _G.pg.base.expedition_data_template[1250807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -378442,7 +378500,7 @@ _G.pg.base.expedition_data_template[1250807] = {
 
 
 _G.pg.base.expedition_data_template[1250808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -378521,7 +378579,7 @@ _G.pg.base.expedition_data_template[1250808] = {
 
 
 _G.pg.base.expedition_data_template[1250809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -378600,7 +378658,7 @@ _G.pg.base.expedition_data_template[1250809] = {
 
 
 _G.pg.base.expedition_data_template[1250810] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -378671,7 +378729,7 @@ _G.pg.base.expedition_data_template[1250810] = {
 
 
 _G.pg.base.expedition_data_template[1250811] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -378742,7 +378800,7 @@ _G.pg.base.expedition_data_template[1250811] = {
 
 
 _G.pg.base.expedition_data_template[1250812] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -380404,7 +380462,7 @@ _G.pg.base.expedition_data_template[1250906] = {
 
 
 _G.pg.base.expedition_data_template[1250910] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -380475,7 +380533,7 @@ _G.pg.base.expedition_data_template[1250910] = {
 
 
 _G.pg.base.expedition_data_template[1250911] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -380546,7 +380604,7 @@ _G.pg.base.expedition_data_template[1250911] = {
 
 
 _G.pg.base.expedition_data_template[1250912] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -381040,7 +381098,7 @@ _G.pg.base.expedition_data_template[1250926] = {
 
 
 _G.pg.base.expedition_data_template[1250927] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -381098,7 +381156,7 @@ _G.pg.base.expedition_data_template[1250927] = {
 
 
 _G.pg.base.expedition_data_template[1250928] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -381156,7 +381214,7 @@ _G.pg.base.expedition_data_template[1250928] = {
 
 
 _G.pg.base.expedition_data_template[1250929] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -381214,7 +381272,7 @@ _G.pg.base.expedition_data_template[1250929] = {
 
 
 _G.pg.base.expedition_data_template[1250930] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -381272,7 +381330,7 @@ _G.pg.base.expedition_data_template[1250930] = {
 
 
 _G.pg.base.expedition_data_template[1250931] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -381330,7 +381388,7 @@ _G.pg.base.expedition_data_template[1250931] = {
 
 
 _G.pg.base.expedition_data_template[1250932] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -381929,7 +381987,7 @@ _G.pg.base.expedition_data_template[1251006] = {
 
 
 _G.pg.base.expedition_data_template[1251010] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -382000,7 +382058,7 @@ _G.pg.base.expedition_data_template[1251010] = {
 
 
 _G.pg.base.expedition_data_template[1251011] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -382071,7 +382129,7 @@ _G.pg.base.expedition_data_template[1251011] = {
 
 
 _G.pg.base.expedition_data_template[1251012] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -382565,7 +382623,7 @@ _G.pg.base.expedition_data_template[1251026] = {
 
 
 _G.pg.base.expedition_data_template[1251027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -382623,7 +382681,7 @@ _G.pg.base.expedition_data_template[1251027] = {
 
 
 _G.pg.base.expedition_data_template[1251028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -382681,7 +382739,7 @@ _G.pg.base.expedition_data_template[1251028] = {
 
 
 _G.pg.base.expedition_data_template[1251029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -382739,7 +382797,7 @@ _G.pg.base.expedition_data_template[1251029] = {
 
 
 _G.pg.base.expedition_data_template[1251030] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -382797,7 +382855,7 @@ _G.pg.base.expedition_data_template[1251030] = {
 
 
 _G.pg.base.expedition_data_template[1251031] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -382855,7 +382913,7 @@ _G.pg.base.expedition_data_template[1251031] = {
 
 
 _G.pg.base.expedition_data_template[1251032] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -383454,7 +383512,7 @@ _G.pg.base.expedition_data_template[1251106] = {
 
 
 _G.pg.base.expedition_data_template[1251110] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -383525,7 +383583,7 @@ _G.pg.base.expedition_data_template[1251110] = {
 
 
 _G.pg.base.expedition_data_template[1251111] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -383596,7 +383654,7 @@ _G.pg.base.expedition_data_template[1251111] = {
 
 
 _G.pg.base.expedition_data_template[1251112] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -384216,7 +384274,7 @@ _G.pg.base.expedition_data_template[1251206] = {
 
 
 _G.pg.base.expedition_data_template[1251210] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ys1",
 	type = 10,
 	time_limit = 120,
@@ -384287,7 +384345,7 @@ _G.pg.base.expedition_data_template[1251210] = {
 
 
 _G.pg.base.expedition_data_template[1251211] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ys1",
 	type = 11,
 	time_limit = 120,
@@ -384358,7 +384416,7 @@ _G.pg.base.expedition_data_template[1251211] = {
 
 
 _G.pg.base.expedition_data_template[1251212] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ys1",
 	type = 12,
 	time_limit = 120,
@@ -387122,7 +387180,7 @@ _G.pg.base.expedition_data_template[1270006] = {
 
 
 _G.pg.base.expedition_data_template[1270007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -387201,7 +387259,7 @@ _G.pg.base.expedition_data_template[1270007] = {
 
 
 _G.pg.base.expedition_data_template[1270008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -387280,7 +387338,7 @@ _G.pg.base.expedition_data_template[1270008] = {
 
 
 _G.pg.base.expedition_data_template[1270009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -388121,7 +388179,7 @@ _G.pg.base.expedition_data_template[1270026] = {
 
 
 _G.pg.base.expedition_data_template[1270027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -388200,7 +388258,7 @@ _G.pg.base.expedition_data_template[1270027] = {
 
 
 _G.pg.base.expedition_data_template[1270028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -388279,7 +388337,7 @@ _G.pg.base.expedition_data_template[1270028] = {
 
 
 _G.pg.base.expedition_data_template[1270029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -389120,7 +389178,7 @@ _G.pg.base.expedition_data_template[1270046] = {
 
 
 _G.pg.base.expedition_data_template[1270047] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -389199,7 +389257,7 @@ _G.pg.base.expedition_data_template[1270047] = {
 
 
 _G.pg.base.expedition_data_template[1270048] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -389278,7 +389336,7 @@ _G.pg.base.expedition_data_template[1270048] = {
 
 
 _G.pg.base.expedition_data_template[1270049] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -390751,7 +390809,7 @@ _G.pg.base.expedition_data_template[1280006] = {
 
 
 _G.pg.base.expedition_data_template[1280007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -390830,7 +390888,7 @@ _G.pg.base.expedition_data_template[1280007] = {
 
 
 _G.pg.base.expedition_data_template[1280008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -390909,7 +390967,7 @@ _G.pg.base.expedition_data_template[1280008] = {
 
 
 _G.pg.base.expedition_data_template[1280009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -391912,7 +391970,7 @@ _G.pg.base.expedition_data_template[1280036] = {
 
 
 _G.pg.base.expedition_data_template[1280037] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -391991,7 +392049,7 @@ _G.pg.base.expedition_data_template[1280037] = {
 
 
 _G.pg.base.expedition_data_template[1280038] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -392070,7 +392128,7 @@ _G.pg.base.expedition_data_template[1280038] = {
 
 
 _G.pg.base.expedition_data_template[1280039] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -393231,7 +393289,7 @@ _G.pg.base.expedition_data_template[1280066] = {
 
 
 _G.pg.base.expedition_data_template[1280067] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -393310,7 +393368,7 @@ _G.pg.base.expedition_data_template[1280067] = {
 
 
 _G.pg.base.expedition_data_template[1280068] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -393389,7 +393447,7 @@ _G.pg.base.expedition_data_template[1280068] = {
 
 
 _G.pg.base.expedition_data_template[1280069] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -394708,7 +394766,7 @@ _G.pg.base.expedition_data_template[1280096] = {
 
 
 _G.pg.base.expedition_data_template[1280097] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -394787,7 +394845,7 @@ _G.pg.base.expedition_data_template[1280097] = {
 
 
 _G.pg.base.expedition_data_template[1280098] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -394866,7 +394924,7 @@ _G.pg.base.expedition_data_template[1280098] = {
 
 
 _G.pg.base.expedition_data_template[1280099] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -396185,7 +396243,7 @@ _G.pg.base.expedition_data_template[1280126] = {
 
 
 _G.pg.base.expedition_data_template[1280127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -396264,7 +396322,7 @@ _G.pg.base.expedition_data_template[1280127] = {
 
 
 _G.pg.base.expedition_data_template[1280128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -396343,7 +396401,7 @@ _G.pg.base.expedition_data_template[1280128] = {
 
 
 _G.pg.base.expedition_data_template[1280129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -397820,7 +397878,7 @@ _G.pg.base.expedition_data_template[1280156] = {
 
 
 _G.pg.base.expedition_data_template[1280157] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -397899,7 +397957,7 @@ _G.pg.base.expedition_data_template[1280157] = {
 
 
 _G.pg.base.expedition_data_template[1280158] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -397978,7 +398036,7 @@ _G.pg.base.expedition_data_template[1280158] = {
 
 
 _G.pg.base.expedition_data_template[1280159] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -399071,7 +399129,7 @@ _G.pg.base.expedition_data_template[1290006] = {
 
 
 _G.pg.base.expedition_data_template[1290007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -399129,7 +399187,7 @@ _G.pg.base.expedition_data_template[1290007] = {
 
 
 _G.pg.base.expedition_data_template[1290008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -399187,7 +399245,7 @@ _G.pg.base.expedition_data_template[1290008] = {
 
 
 _G.pg.base.expedition_data_template[1290009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -399960,7 +400018,7 @@ _G.pg.base.expedition_data_template[1290026] = {
 
 
 _G.pg.base.expedition_data_template[1290027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -400039,7 +400097,7 @@ _G.pg.base.expedition_data_template[1290027] = {
 
 
 _G.pg.base.expedition_data_template[1290028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -400118,7 +400176,7 @@ _G.pg.base.expedition_data_template[1290028] = {
 
 
 _G.pg.base.expedition_data_template[1290029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -401053,7 +401111,7 @@ _G.pg.base.expedition_data_template[1290056] = {
 
 
 _G.pg.base.expedition_data_template[1290057] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -401111,7 +401169,7 @@ _G.pg.base.expedition_data_template[1290057] = {
 
 
 _G.pg.base.expedition_data_template[1290058] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -401169,7 +401227,7 @@ _G.pg.base.expedition_data_template[1290058] = {
 
 
 _G.pg.base.expedition_data_template[1290059] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -401942,7 +402000,7 @@ _G.pg.base.expedition_data_template[1290076] = {
 
 
 _G.pg.base.expedition_data_template[1290077] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -402021,7 +402079,7 @@ _G.pg.base.expedition_data_template[1290077] = {
 
 
 _G.pg.base.expedition_data_template[1290078] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -402100,7 +402158,7 @@ _G.pg.base.expedition_data_template[1290078] = {
 
 
 _G.pg.base.expedition_data_template[1290079] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -403251,7 +403309,7 @@ _G.pg.base.expedition_data_template[1290106] = {
 
 
 _G.pg.base.expedition_data_template[1290107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -403309,7 +403367,7 @@ _G.pg.base.expedition_data_template[1290107] = {
 
 
 _G.pg.base.expedition_data_template[1290108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -403367,7 +403425,7 @@ _G.pg.base.expedition_data_template[1290108] = {
 
 
 _G.pg.base.expedition_data_template[1290109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -404140,7 +404198,7 @@ _G.pg.base.expedition_data_template[1290126] = {
 
 
 _G.pg.base.expedition_data_template[1290127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -404219,7 +404277,7 @@ _G.pg.base.expedition_data_template[1290127] = {
 
 
 _G.pg.base.expedition_data_template[1290128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -404298,7 +404356,7 @@ _G.pg.base.expedition_data_template[1290128] = {
 
 
 _G.pg.base.expedition_data_template[1290129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -405791,7 +405849,7 @@ _G.pg.base.expedition_data_template[1290156] = {
 
 
 _G.pg.base.expedition_data_template[1290157] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -405870,7 +405928,7 @@ _G.pg.base.expedition_data_template[1290157] = {
 
 
 _G.pg.base.expedition_data_template[1290158] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -405949,7 +406007,7 @@ _G.pg.base.expedition_data_template[1290158] = {
 
 
 _G.pg.base.expedition_data_template[1290159] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -406668,7 +406726,7 @@ _G.pg.base.expedition_data_template[1290176] = {
 
 
 _G.pg.base.expedition_data_template[1290177] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -406726,7 +406784,7 @@ _G.pg.base.expedition_data_template[1290177] = {
 
 
 _G.pg.base.expedition_data_template[1290178] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -406784,7 +406842,7 @@ _G.pg.base.expedition_data_template[1290178] = {
 
 
 _G.pg.base.expedition_data_template[1290179] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -408205,7 +408263,7 @@ _G.pg.base.expedition_data_template[1290206] = {
 
 
 _G.pg.base.expedition_data_template[1290207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -408284,7 +408342,7 @@ _G.pg.base.expedition_data_template[1290207] = {
 
 
 _G.pg.base.expedition_data_template[1290208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -408363,7 +408421,7 @@ _G.pg.base.expedition_data_template[1290208] = {
 
 
 _G.pg.base.expedition_data_template[1290209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -409082,7 +409140,7 @@ _G.pg.base.expedition_data_template[1290226] = {
 
 
 _G.pg.base.expedition_data_template[1290227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -409140,7 +409198,7 @@ _G.pg.base.expedition_data_template[1290227] = {
 
 
 _G.pg.base.expedition_data_template[1290228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -409198,7 +409256,7 @@ _G.pg.base.expedition_data_template[1290228] = {
 
 
 _G.pg.base.expedition_data_template[1290229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -410682,7 +410740,7 @@ _G.pg.base.expedition_data_template[1290256] = {
 
 
 _G.pg.base.expedition_data_template[1290257] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -410761,7 +410819,7 @@ _G.pg.base.expedition_data_template[1290257] = {
 
 
 _G.pg.base.expedition_data_template[1290258] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -410840,7 +410898,7 @@ _G.pg.base.expedition_data_template[1290258] = {
 
 
 _G.pg.base.expedition_data_template[1290259] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -412321,7 +412379,7 @@ _G.pg.base.expedition_data_template[1290306] = {
 
 
 _G.pg.base.expedition_data_template[1290307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hmhololive",
 	type = 7,
 	time_limit = 120,
@@ -412400,7 +412458,7 @@ _G.pg.base.expedition_data_template[1290307] = {
 
 
 _G.pg.base.expedition_data_template[1290308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hmhololive",
 	type = 8,
 	time_limit = 120,
@@ -412479,7 +412537,7 @@ _G.pg.base.expedition_data_template[1290308] = {
 
 
 _G.pg.base.expedition_data_template[1290309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hmhololive",
 	type = 9,
 	time_limit = 120,
@@ -413698,7 +413756,7 @@ _G.pg.base.expedition_data_template[1310006] = {
 
 
 _G.pg.base.expedition_data_template[1310007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -413777,7 +413835,7 @@ _G.pg.base.expedition_data_template[1310007] = {
 
 
 _G.pg.base.expedition_data_template[1310008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -413856,7 +413914,7 @@ _G.pg.base.expedition_data_template[1310008] = {
 
 
 _G.pg.base.expedition_data_template[1310009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -414697,7 +414755,7 @@ _G.pg.base.expedition_data_template[1310106] = {
 
 
 _G.pg.base.expedition_data_template[1310107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -414776,7 +414834,7 @@ _G.pg.base.expedition_data_template[1310107] = {
 
 
 _G.pg.base.expedition_data_template[1310108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -414855,7 +414913,7 @@ _G.pg.base.expedition_data_template[1310108] = {
 
 
 _G.pg.base.expedition_data_template[1310109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -415696,7 +415754,7 @@ _G.pg.base.expedition_data_template[1310206] = {
 
 
 _G.pg.base.expedition_data_template[1310207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -415775,7 +415833,7 @@ _G.pg.base.expedition_data_template[1310207] = {
 
 
 _G.pg.base.expedition_data_template[1310208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -415854,7 +415912,7 @@ _G.pg.base.expedition_data_template[1310208] = {
 
 
 _G.pg.base.expedition_data_template[1310209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -417169,7 +417227,7 @@ _G.pg.base.expedition_data_template[1310306] = {
 
 
 _G.pg.base.expedition_data_template[1310307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -417248,7 +417306,7 @@ _G.pg.base.expedition_data_template[1310307] = {
 
 
 _G.pg.base.expedition_data_template[1310308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -417327,7 +417385,7 @@ _G.pg.base.expedition_data_template[1310308] = {
 
 
 _G.pg.base.expedition_data_template[1310309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -418168,7 +418226,7 @@ _G.pg.base.expedition_data_template[1310406] = {
 
 
 _G.pg.base.expedition_data_template[1310407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -418247,7 +418305,7 @@ _G.pg.base.expedition_data_template[1310407] = {
 
 
 _G.pg.base.expedition_data_template[1310408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -418326,7 +418384,7 @@ _G.pg.base.expedition_data_template[1310408] = {
 
 
 _G.pg.base.expedition_data_template[1310409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -419167,7 +419225,7 @@ _G.pg.base.expedition_data_template[1310506] = {
 
 
 _G.pg.base.expedition_data_template[1310507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -419246,7 +419304,7 @@ _G.pg.base.expedition_data_template[1310507] = {
 
 
 _G.pg.base.expedition_data_template[1310508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -419325,7 +419383,7 @@ _G.pg.base.expedition_data_template[1310508] = {
 
 
 _G.pg.base.expedition_data_template[1310509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -421272,7 +421330,7 @@ _G.pg.base.expedition_data_template[1310606] = {
 
 
 _G.pg.base.expedition_data_template[1310607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -421351,7 +421409,7 @@ _G.pg.base.expedition_data_template[1310607] = {
 
 
 _G.pg.base.expedition_data_template[1310608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -421430,7 +421488,7 @@ _G.pg.base.expedition_data_template[1310608] = {
 
 
 _G.pg.base.expedition_data_template[1310609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -422271,7 +422329,7 @@ _G.pg.base.expedition_data_template[1310706] = {
 
 
 _G.pg.base.expedition_data_template[1310707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -422350,7 +422408,7 @@ _G.pg.base.expedition_data_template[1310707] = {
 
 
 _G.pg.base.expedition_data_template[1310708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -422429,7 +422487,7 @@ _G.pg.base.expedition_data_template[1310708] = {
 
 
 _G.pg.base.expedition_data_template[1310709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -423270,7 +423328,7 @@ _G.pg.base.expedition_data_template[1310806] = {
 
 
 _G.pg.base.expedition_data_template[1310807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -423349,7 +423407,7 @@ _G.pg.base.expedition_data_template[1310807] = {
 
 
 _G.pg.base.expedition_data_template[1310808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -423428,7 +423486,7 @@ _G.pg.base.expedition_data_template[1310808] = {
 
 
 _G.pg.base.expedition_data_template[1310809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -425533,7 +425591,7 @@ _G.pg.base.expedition_data_template[1310906] = {
 
 
 _G.pg.base.expedition_data_template[1310907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -425612,7 +425670,7 @@ _G.pg.base.expedition_data_template[1310907] = {
 
 
 _G.pg.base.expedition_data_template[1310908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -425691,7 +425749,7 @@ _G.pg.base.expedition_data_template[1310908] = {
 
 
 _G.pg.base.expedition_data_template[1310909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -426532,7 +426590,7 @@ _G.pg.base.expedition_data_template[1311006] = {
 
 
 _G.pg.base.expedition_data_template[1311007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -426611,7 +426669,7 @@ _G.pg.base.expedition_data_template[1311007] = {
 
 
 _G.pg.base.expedition_data_template[1311008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -426690,7 +426748,7 @@ _G.pg.base.expedition_data_template[1311008] = {
 
 
 _G.pg.base.expedition_data_template[1311009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -427531,7 +427589,7 @@ _G.pg.base.expedition_data_template[1311106] = {
 
 
 _G.pg.base.expedition_data_template[1311107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -427610,7 +427668,7 @@ _G.pg.base.expedition_data_template[1311107] = {
 
 
 _G.pg.base.expedition_data_template[1311108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -427689,7 +427747,7 @@ _G.pg.base.expedition_data_template[1311108] = {
 
 
 _G.pg.base.expedition_data_template[1311109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -430110,7 +430168,7 @@ _G.pg.base.expedition_data_template[1311206] = {
 
 
 _G.pg.base.expedition_data_template[1311207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -430189,7 +430247,7 @@ _G.pg.base.expedition_data_template[1311207] = {
 
 
 _G.pg.base.expedition_data_template[1311208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -430268,7 +430326,7 @@ _G.pg.base.expedition_data_template[1311208] = {
 
 
 _G.pg.base.expedition_data_template[1311209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -431778,7 +431836,7 @@ _G.pg.base.expedition_data_template[1330006] = {
 
 
 _G.pg.base.expedition_data_template[1330007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -431857,7 +431915,7 @@ _G.pg.base.expedition_data_template[1330007] = {
 
 
 _G.pg.base.expedition_data_template[1330008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -431936,7 +431994,7 @@ _G.pg.base.expedition_data_template[1330008] = {
 
 
 _G.pg.base.expedition_data_template[1330009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -432777,7 +432835,7 @@ _G.pg.base.expedition_data_template[1330106] = {
 
 
 _G.pg.base.expedition_data_template[1330107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -432856,7 +432914,7 @@ _G.pg.base.expedition_data_template[1330107] = {
 
 
 _G.pg.base.expedition_data_template[1330108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -432935,7 +432993,7 @@ _G.pg.base.expedition_data_template[1330108] = {
 
 
 _G.pg.base.expedition_data_template[1330109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -433776,7 +433834,7 @@ _G.pg.base.expedition_data_template[1330206] = {
 
 
 _G.pg.base.expedition_data_template[1330207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -433855,7 +433913,7 @@ _G.pg.base.expedition_data_template[1330207] = {
 
 
 _G.pg.base.expedition_data_template[1330208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -433934,7 +433992,7 @@ _G.pg.base.expedition_data_template[1330208] = {
 
 
 _G.pg.base.expedition_data_template[1330209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -435407,7 +435465,7 @@ _G.pg.base.expedition_data_template[1331006] = {
 
 
 _G.pg.base.expedition_data_template[1331007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -435486,7 +435544,7 @@ _G.pg.base.expedition_data_template[1331007] = {
 
 
 _G.pg.base.expedition_data_template[1331008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -435565,7 +435623,7 @@ _G.pg.base.expedition_data_template[1331008] = {
 
 
 _G.pg.base.expedition_data_template[1331009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -436406,7 +436464,7 @@ _G.pg.base.expedition_data_template[1331106] = {
 
 
 _G.pg.base.expedition_data_template[1331107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -436485,7 +436543,7 @@ _G.pg.base.expedition_data_template[1331107] = {
 
 
 _G.pg.base.expedition_data_template[1331108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -436564,7 +436622,7 @@ _G.pg.base.expedition_data_template[1331108] = {
 
 
 _G.pg.base.expedition_data_template[1331109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -437405,7 +437463,7 @@ _G.pg.base.expedition_data_template[1331206] = {
 
 
 _G.pg.base.expedition_data_template[1331207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -437484,7 +437542,7 @@ _G.pg.base.expedition_data_template[1331207] = {
 
 
 _G.pg.base.expedition_data_template[1331208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -437563,7 +437621,7 @@ _G.pg.base.expedition_data_template[1331208] = {
 
 
 _G.pg.base.expedition_data_template[1331209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -439352,7 +439410,7 @@ _G.pg.base.expedition_data_template[1332006] = {
 
 
 _G.pg.base.expedition_data_template[1332007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -439431,7 +439489,7 @@ _G.pg.base.expedition_data_template[1332007] = {
 
 
 _G.pg.base.expedition_data_template[1332008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -439510,7 +439568,7 @@ _G.pg.base.expedition_data_template[1332008] = {
 
 
 _G.pg.base.expedition_data_template[1332009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -440351,7 +440409,7 @@ _G.pg.base.expedition_data_template[1332106] = {
 
 
 _G.pg.base.expedition_data_template[1332107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -440430,7 +440488,7 @@ _G.pg.base.expedition_data_template[1332107] = {
 
 
 _G.pg.base.expedition_data_template[1332108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -440509,7 +440567,7 @@ _G.pg.base.expedition_data_template[1332108] = {
 
 
 _G.pg.base.expedition_data_template[1332109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -441350,7 +441408,7 @@ _G.pg.base.expedition_data_template[1332206] = {
 
 
 _G.pg.base.expedition_data_template[1332207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -441429,7 +441487,7 @@ _G.pg.base.expedition_data_template[1332207] = {
 
 
 _G.pg.base.expedition_data_template[1332208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -441508,7 +441566,7 @@ _G.pg.base.expedition_data_template[1332208] = {
 
 
 _G.pg.base.expedition_data_template[1332209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -443771,7 +443829,7 @@ _G.pg.base.expedition_data_template[1333006] = {
 
 
 _G.pg.base.expedition_data_template[1333007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -443850,7 +443908,7 @@ _G.pg.base.expedition_data_template[1333007] = {
 
 
 _G.pg.base.expedition_data_template[1333008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -443929,7 +443987,7 @@ _G.pg.base.expedition_data_template[1333008] = {
 
 
 _G.pg.base.expedition_data_template[1333009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -444770,7 +444828,7 @@ _G.pg.base.expedition_data_template[1333106] = {
 
 
 _G.pg.base.expedition_data_template[1333107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -444849,7 +444907,7 @@ _G.pg.base.expedition_data_template[1333107] = {
 
 
 _G.pg.base.expedition_data_template[1333108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -444928,7 +444986,7 @@ _G.pg.base.expedition_data_template[1333108] = {
 
 
 _G.pg.base.expedition_data_template[1333109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -445769,7 +445827,7 @@ _G.pg.base.expedition_data_template[1333206] = {
 
 
 _G.pg.base.expedition_data_template[1333207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -445848,7 +445906,7 @@ _G.pg.base.expedition_data_template[1333207] = {
 
 
 _G.pg.base.expedition_data_template[1333208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -445927,7 +445985,7 @@ _G.pg.base.expedition_data_template[1333208] = {
 
 
 _G.pg.base.expedition_data_template[1333209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -448190,7 +448248,7 @@ _G.pg.base.expedition_data_template[1334006] = {
 
 
 _G.pg.base.expedition_data_template[1334007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -448269,7 +448327,7 @@ _G.pg.base.expedition_data_template[1334007] = {
 
 
 _G.pg.base.expedition_data_template[1334008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -448348,7 +448406,7 @@ _G.pg.base.expedition_data_template[1334008] = {
 
 
 _G.pg.base.expedition_data_template[1334009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -449484,7 +449542,7 @@ _G.pg.base.expedition_data_template[1340006] = {
 
 
 _G.pg.base.expedition_data_template[1340007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -449563,7 +449621,7 @@ _G.pg.base.expedition_data_template[1340007] = {
 
 
 _G.pg.base.expedition_data_template[1340008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -449642,7 +449700,7 @@ _G.pg.base.expedition_data_template[1340008] = {
 
 
 _G.pg.base.expedition_data_template[1340009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -450483,7 +450541,7 @@ _G.pg.base.expedition_data_template[1340106] = {
 
 
 _G.pg.base.expedition_data_template[1340107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -450562,7 +450620,7 @@ _G.pg.base.expedition_data_template[1340107] = {
 
 
 _G.pg.base.expedition_data_template[1340108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -450641,7 +450699,7 @@ _G.pg.base.expedition_data_template[1340108] = {
 
 
 _G.pg.base.expedition_data_template[1340109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -451482,7 +451540,7 @@ _G.pg.base.expedition_data_template[1340206] = {
 
 
 _G.pg.base.expedition_data_template[1340207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -451561,7 +451619,7 @@ _G.pg.base.expedition_data_template[1340207] = {
 
 
 _G.pg.base.expedition_data_template[1340208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -451640,7 +451698,7 @@ _G.pg.base.expedition_data_template[1340208] = {
 
 
 _G.pg.base.expedition_data_template[1340209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -452481,7 +452539,7 @@ _G.pg.base.expedition_data_template[1350006] = {
 
 
 _G.pg.base.expedition_data_template[1350007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -452560,7 +452618,7 @@ _G.pg.base.expedition_data_template[1350007] = {
 
 
 _G.pg.base.expedition_data_template[1350008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -452639,7 +452697,7 @@ _G.pg.base.expedition_data_template[1350008] = {
 
 
 _G.pg.base.expedition_data_template[1350009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -453480,7 +453538,7 @@ _G.pg.base.expedition_data_template[1350106] = {
 
 
 _G.pg.base.expedition_data_template[1350107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -453559,7 +453617,7 @@ _G.pg.base.expedition_data_template[1350107] = {
 
 
 _G.pg.base.expedition_data_template[1350108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -453638,7 +453696,7 @@ _G.pg.base.expedition_data_template[1350108] = {
 
 
 _G.pg.base.expedition_data_template[1350109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -454479,7 +454537,7 @@ _G.pg.base.expedition_data_template[1350206] = {
 
 
 _G.pg.base.expedition_data_template[1350207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -454558,7 +454616,7 @@ _G.pg.base.expedition_data_template[1350207] = {
 
 
 _G.pg.base.expedition_data_template[1350208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -454637,7 +454695,7 @@ _G.pg.base.expedition_data_template[1350208] = {
 
 
 _G.pg.base.expedition_data_template[1350209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -455952,7 +456010,7 @@ _G.pg.base.expedition_data_template[1351006] = {
 
 
 _G.pg.base.expedition_data_template[1351007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -456031,7 +456089,7 @@ _G.pg.base.expedition_data_template[1351007] = {
 
 
 _G.pg.base.expedition_data_template[1351008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -456110,7 +456168,7 @@ _G.pg.base.expedition_data_template[1351008] = {
 
 
 _G.pg.base.expedition_data_template[1351009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -456951,7 +457009,7 @@ _G.pg.base.expedition_data_template[1351106] = {
 
 
 _G.pg.base.expedition_data_template[1351107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -457030,7 +457088,7 @@ _G.pg.base.expedition_data_template[1351107] = {
 
 
 _G.pg.base.expedition_data_template[1351108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -457109,7 +457167,7 @@ _G.pg.base.expedition_data_template[1351108] = {
 
 
 _G.pg.base.expedition_data_template[1351109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -457950,7 +458008,7 @@ _G.pg.base.expedition_data_template[1351206] = {
 
 
 _G.pg.base.expedition_data_template[1351207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -458029,7 +458087,7 @@ _G.pg.base.expedition_data_template[1351207] = {
 
 
 _G.pg.base.expedition_data_template[1351208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -458108,7 +458166,7 @@ _G.pg.base.expedition_data_template[1351208] = {
 
 
 _G.pg.base.expedition_data_template[1351209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -459897,7 +459955,7 @@ _G.pg.base.expedition_data_template[1352006] = {
 
 
 _G.pg.base.expedition_data_template[1352007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -459976,7 +460034,7 @@ _G.pg.base.expedition_data_template[1352007] = {
 
 
 _G.pg.base.expedition_data_template[1352008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -460055,7 +460113,7 @@ _G.pg.base.expedition_data_template[1352008] = {
 
 
 _G.pg.base.expedition_data_template[1352009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -460896,7 +460954,7 @@ _G.pg.base.expedition_data_template[1352106] = {
 
 
 _G.pg.base.expedition_data_template[1352107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -460975,7 +461033,7 @@ _G.pg.base.expedition_data_template[1352107] = {
 
 
 _G.pg.base.expedition_data_template[1352108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -461054,7 +461112,7 @@ _G.pg.base.expedition_data_template[1352108] = {
 
 
 _G.pg.base.expedition_data_template[1352109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -461895,7 +461953,7 @@ _G.pg.base.expedition_data_template[1352206] = {
 
 
 _G.pg.base.expedition_data_template[1352207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -461974,7 +462032,7 @@ _G.pg.base.expedition_data_template[1352207] = {
 
 
 _G.pg.base.expedition_data_template[1352208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -462053,7 +462111,7 @@ _G.pg.base.expedition_data_template[1352208] = {
 
 
 _G.pg.base.expedition_data_template[1352209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -464000,7 +464058,7 @@ _G.pg.base.expedition_data_template[1353006] = {
 
 
 _G.pg.base.expedition_data_template[1353007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -464079,7 +464137,7 @@ _G.pg.base.expedition_data_template[1353007] = {
 
 
 _G.pg.base.expedition_data_template[1353008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -464158,7 +464216,7 @@ _G.pg.base.expedition_data_template[1353008] = {
 
 
 _G.pg.base.expedition_data_template[1353009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -464999,7 +465057,7 @@ _G.pg.base.expedition_data_template[1353106] = {
 
 
 _G.pg.base.expedition_data_template[1353107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -465078,7 +465136,7 @@ _G.pg.base.expedition_data_template[1353107] = {
 
 
 _G.pg.base.expedition_data_template[1353108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -465157,7 +465215,7 @@ _G.pg.base.expedition_data_template[1353108] = {
 
 
 _G.pg.base.expedition_data_template[1353109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -465998,7 +466056,7 @@ _G.pg.base.expedition_data_template[1353206] = {
 
 
 _G.pg.base.expedition_data_template[1353207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -466077,7 +466135,7 @@ _G.pg.base.expedition_data_template[1353207] = {
 
 
 _G.pg.base.expedition_data_template[1353208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -466156,7 +466214,7 @@ _G.pg.base.expedition_data_template[1353208] = {
 
 
 _G.pg.base.expedition_data_template[1353209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -468419,7 +468477,7 @@ _G.pg.base.expedition_data_template[1354006] = {
 
 
 _G.pg.base.expedition_data_template[1354007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -468498,7 +468556,7 @@ _G.pg.base.expedition_data_template[1354007] = {
 
 
 _G.pg.base.expedition_data_template[1354008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -468577,7 +468635,7 @@ _G.pg.base.expedition_data_template[1354008] = {
 
 
 _G.pg.base.expedition_data_template[1354009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -470084,7 +470142,7 @@ _G.pg.base.expedition_data_template[1370006] = {
 
 
 _G.pg.base.expedition_data_template[1370007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -470163,7 +470221,7 @@ _G.pg.base.expedition_data_template[1370007] = {
 
 
 _G.pg.base.expedition_data_template[1370008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -470242,7 +470300,7 @@ _G.pg.base.expedition_data_template[1370008] = {
 
 
 _G.pg.base.expedition_data_template[1370009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -471083,7 +471141,7 @@ _G.pg.base.expedition_data_template[1370106] = {
 
 
 _G.pg.base.expedition_data_template[1370107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -471162,7 +471220,7 @@ _G.pg.base.expedition_data_template[1370107] = {
 
 
 _G.pg.base.expedition_data_template[1370108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -471241,7 +471299,7 @@ _G.pg.base.expedition_data_template[1370108] = {
 
 
 _G.pg.base.expedition_data_template[1370109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -472082,7 +472140,7 @@ _G.pg.base.expedition_data_template[1370206] = {
 
 
 _G.pg.base.expedition_data_template[1370207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -472161,7 +472219,7 @@ _G.pg.base.expedition_data_template[1370207] = {
 
 
 _G.pg.base.expedition_data_template[1370208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -472240,7 +472298,7 @@ _G.pg.base.expedition_data_template[1370208] = {
 
 
 _G.pg.base.expedition_data_template[1370209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -474029,7 +474087,7 @@ _G.pg.base.expedition_data_template[1370306] = {
 
 
 _G.pg.base.expedition_data_template[1370307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -474108,7 +474166,7 @@ _G.pg.base.expedition_data_template[1370307] = {
 
 
 _G.pg.base.expedition_data_template[1370308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -474187,7 +474245,7 @@ _G.pg.base.expedition_data_template[1370308] = {
 
 
 _G.pg.base.expedition_data_template[1370309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -475028,7 +475086,7 @@ _G.pg.base.expedition_data_template[1370406] = {
 
 
 _G.pg.base.expedition_data_template[1370407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -475107,7 +475165,7 @@ _G.pg.base.expedition_data_template[1370407] = {
 
 
 _G.pg.base.expedition_data_template[1370408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -475186,7 +475244,7 @@ _G.pg.base.expedition_data_template[1370408] = {
 
 
 _G.pg.base.expedition_data_template[1370409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -476027,7 +476085,7 @@ _G.pg.base.expedition_data_template[1370506] = {
 
 
 _G.pg.base.expedition_data_template[1370507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -476106,7 +476164,7 @@ _G.pg.base.expedition_data_template[1370507] = {
 
 
 _G.pg.base.expedition_data_template[1370508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -476185,7 +476243,7 @@ _G.pg.base.expedition_data_template[1370508] = {
 
 
 _G.pg.base.expedition_data_template[1370509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -477974,7 +478032,7 @@ _G.pg.base.expedition_data_template[1370606] = {
 
 
 _G.pg.base.expedition_data_template[1370607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -478053,7 +478111,7 @@ _G.pg.base.expedition_data_template[1370607] = {
 
 
 _G.pg.base.expedition_data_template[1370608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -478132,7 +478190,7 @@ _G.pg.base.expedition_data_template[1370608] = {
 
 
 _G.pg.base.expedition_data_template[1370609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -478973,7 +479031,7 @@ _G.pg.base.expedition_data_template[1370706] = {
 
 
 _G.pg.base.expedition_data_template[1370707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -479052,7 +479110,7 @@ _G.pg.base.expedition_data_template[1370707] = {
 
 
 _G.pg.base.expedition_data_template[1370708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -479131,7 +479189,7 @@ _G.pg.base.expedition_data_template[1370708] = {
 
 
 _G.pg.base.expedition_data_template[1370709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -479972,7 +480030,7 @@ _G.pg.base.expedition_data_template[1370806] = {
 
 
 _G.pg.base.expedition_data_template[1370807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -480051,7 +480109,7 @@ _G.pg.base.expedition_data_template[1370807] = {
 
 
 _G.pg.base.expedition_data_template[1370808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -480130,7 +480188,7 @@ _G.pg.base.expedition_data_template[1370808] = {
 
 
 _G.pg.base.expedition_data_template[1370809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -482393,7 +482451,7 @@ _G.pg.base.expedition_data_template[1370906] = {
 
 
 _G.pg.base.expedition_data_template[1370907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -482472,7 +482530,7 @@ _G.pg.base.expedition_data_template[1370907] = {
 
 
 _G.pg.base.expedition_data_template[1370908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -482551,7 +482609,7 @@ _G.pg.base.expedition_data_template[1370908] = {
 
 
 _G.pg.base.expedition_data_template[1370909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -483392,7 +483450,7 @@ _G.pg.base.expedition_data_template[1371006] = {
 
 
 _G.pg.base.expedition_data_template[1371007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -483471,7 +483529,7 @@ _G.pg.base.expedition_data_template[1371007] = {
 
 
 _G.pg.base.expedition_data_template[1371008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -483550,7 +483608,7 @@ _G.pg.base.expedition_data_template[1371008] = {
 
 
 _G.pg.base.expedition_data_template[1371009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -484391,7 +484449,7 @@ _G.pg.base.expedition_data_template[1371106] = {
 
 
 _G.pg.base.expedition_data_template[1371107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -484470,7 +484528,7 @@ _G.pg.base.expedition_data_template[1371107] = {
 
 
 _G.pg.base.expedition_data_template[1371108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -484549,7 +484607,7 @@ _G.pg.base.expedition_data_template[1371108] = {
 
 
 _G.pg.base.expedition_data_template[1371109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -488517,7 +488575,7 @@ _G.pg.base.expedition_data_template[1390006] = {
 
 
 _G.pg.base.expedition_data_template[1390007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -488596,7 +488654,7 @@ _G.pg.base.expedition_data_template[1390007] = {
 
 
 _G.pg.base.expedition_data_template[1390008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -488675,7 +488733,7 @@ _G.pg.base.expedition_data_template[1390008] = {
 
 
 _G.pg.base.expedition_data_template[1390009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -489303,7 +489361,7 @@ _G.pg.base.expedition_data_template[1390106] = {
 
 
 _G.pg.base.expedition_data_template[1390107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -489382,7 +489440,7 @@ _G.pg.base.expedition_data_template[1390107] = {
 
 
 _G.pg.base.expedition_data_template[1390108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -489461,7 +489519,7 @@ _G.pg.base.expedition_data_template[1390108] = {
 
 
 _G.pg.base.expedition_data_template[1390109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -490089,7 +490147,7 @@ _G.pg.base.expedition_data_template[1390206] = {
 
 
 _G.pg.base.expedition_data_template[1390207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -490168,7 +490226,7 @@ _G.pg.base.expedition_data_template[1390207] = {
 
 
 _G.pg.base.expedition_data_template[1390208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -490247,7 +490305,7 @@ _G.pg.base.expedition_data_template[1390208] = {
 
 
 _G.pg.base.expedition_data_template[1390209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -491349,7 +491407,7 @@ _G.pg.base.expedition_data_template[1391006] = {
 
 
 _G.pg.base.expedition_data_template[1391007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -491428,7 +491486,7 @@ _G.pg.base.expedition_data_template[1391007] = {
 
 
 _G.pg.base.expedition_data_template[1391008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -491507,7 +491565,7 @@ _G.pg.base.expedition_data_template[1391008] = {
 
 
 _G.pg.base.expedition_data_template[1391009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -492135,7 +492193,7 @@ _G.pg.base.expedition_data_template[1391106] = {
 
 
 _G.pg.base.expedition_data_template[1391107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -492214,7 +492272,7 @@ _G.pg.base.expedition_data_template[1391107] = {
 
 
 _G.pg.base.expedition_data_template[1391108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -492293,7 +492351,7 @@ _G.pg.base.expedition_data_template[1391108] = {
 
 
 _G.pg.base.expedition_data_template[1391109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -492921,7 +492979,7 @@ _G.pg.base.expedition_data_template[1391206] = {
 
 
 _G.pg.base.expedition_data_template[1391207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -493000,7 +493058,7 @@ _G.pg.base.expedition_data_template[1391207] = {
 
 
 _G.pg.base.expedition_data_template[1391208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -493079,7 +493137,7 @@ _G.pg.base.expedition_data_template[1391208] = {
 
 
 _G.pg.base.expedition_data_template[1391209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -494655,7 +494713,7 @@ _G.pg.base.expedition_data_template[1392006] = {
 
 
 _G.pg.base.expedition_data_template[1392007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -494734,7 +494792,7 @@ _G.pg.base.expedition_data_template[1392007] = {
 
 
 _G.pg.base.expedition_data_template[1392008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -494813,7 +494871,7 @@ _G.pg.base.expedition_data_template[1392008] = {
 
 
 _G.pg.base.expedition_data_template[1392009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -495441,7 +495499,7 @@ _G.pg.base.expedition_data_template[1392106] = {
 
 
 _G.pg.base.expedition_data_template[1392107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -495520,7 +495578,7 @@ _G.pg.base.expedition_data_template[1392107] = {
 
 
 _G.pg.base.expedition_data_template[1392108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -495599,7 +495657,7 @@ _G.pg.base.expedition_data_template[1392108] = {
 
 
 _G.pg.base.expedition_data_template[1392109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -496227,7 +496285,7 @@ _G.pg.base.expedition_data_template[1392206] = {
 
 
 _G.pg.base.expedition_data_template[1392207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -496306,7 +496364,7 @@ _G.pg.base.expedition_data_template[1392207] = {
 
 
 _G.pg.base.expedition_data_template[1392208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -496385,7 +496443,7 @@ _G.pg.base.expedition_data_template[1392208] = {
 
 
 _G.pg.base.expedition_data_template[1392209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -498119,7 +498177,7 @@ _G.pg.base.expedition_data_template[1393006] = {
 
 
 _G.pg.base.expedition_data_template[1393007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -498198,7 +498256,7 @@ _G.pg.base.expedition_data_template[1393007] = {
 
 
 _G.pg.base.expedition_data_template[1393008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -498277,7 +498335,7 @@ _G.pg.base.expedition_data_template[1393008] = {
 
 
 _G.pg.base.expedition_data_template[1393009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -498905,7 +498963,7 @@ _G.pg.base.expedition_data_template[1393106] = {
 
 
 _G.pg.base.expedition_data_template[1393107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -498984,7 +499042,7 @@ _G.pg.base.expedition_data_template[1393107] = {
 
 
 _G.pg.base.expedition_data_template[1393108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -499063,7 +499121,7 @@ _G.pg.base.expedition_data_template[1393108] = {
 
 
 _G.pg.base.expedition_data_template[1393109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -499691,7 +499749,7 @@ _G.pg.base.expedition_data_template[1393206] = {
 
 
 _G.pg.base.expedition_data_template[1393207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -499770,7 +499828,7 @@ _G.pg.base.expedition_data_template[1393207] = {
 
 
 _G.pg.base.expedition_data_template[1393208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -499849,7 +499907,7 @@ _G.pg.base.expedition_data_template[1393208] = {
 
 
 _G.pg.base.expedition_data_template[1393209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -501541,7 +501599,7 @@ _G.pg.base.expedition_data_template[1394006] = {
 
 
 _G.pg.base.expedition_data_template[1394007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -501620,7 +501678,7 @@ _G.pg.base.expedition_data_template[1394007] = {
 
 
 _G.pg.base.expedition_data_template[1394008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -501699,7 +501757,7 @@ _G.pg.base.expedition_data_template[1394008] = {
 
 
 _G.pg.base.expedition_data_template[1394009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -504339,7 +504397,7 @@ _G.pg.base.expedition_data_template[1420006] = {
 
 
 _G.pg.base.expedition_data_template[1420007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -504418,7 +504476,7 @@ _G.pg.base.expedition_data_template[1420007] = {
 
 
 _G.pg.base.expedition_data_template[1420008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -504497,7 +504555,7 @@ _G.pg.base.expedition_data_template[1420008] = {
 
 
 _G.pg.base.expedition_data_template[1420009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -505283,7 +505341,7 @@ _G.pg.base.expedition_data_template[1420106] = {
 
 
 _G.pg.base.expedition_data_template[1420107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -505362,7 +505420,7 @@ _G.pg.base.expedition_data_template[1420107] = {
 
 
 _G.pg.base.expedition_data_template[1420108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -505441,7 +505499,7 @@ _G.pg.base.expedition_data_template[1420108] = {
 
 
 _G.pg.base.expedition_data_template[1420109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -506227,7 +506285,7 @@ _G.pg.base.expedition_data_template[1420206] = {
 
 
 _G.pg.base.expedition_data_template[1420207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -506306,7 +506364,7 @@ _G.pg.base.expedition_data_template[1420207] = {
 
 
 _G.pg.base.expedition_data_template[1420208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -506385,7 +506443,7 @@ _G.pg.base.expedition_data_template[1420208] = {
 
 
 _G.pg.base.expedition_data_template[1420209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -508751,7 +508809,7 @@ _G.pg.base.expedition_data_template[1421006] = {
 
 
 _G.pg.base.expedition_data_template[1421007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -508830,7 +508888,7 @@ _G.pg.base.expedition_data_template[1421007] = {
 
 
 _G.pg.base.expedition_data_template[1421008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -508909,7 +508967,7 @@ _G.pg.base.expedition_data_template[1421008] = {
 
 
 _G.pg.base.expedition_data_template[1421009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -509695,7 +509753,7 @@ _G.pg.base.expedition_data_template[1421106] = {
 
 
 _G.pg.base.expedition_data_template[1421107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -509774,7 +509832,7 @@ _G.pg.base.expedition_data_template[1421107] = {
 
 
 _G.pg.base.expedition_data_template[1421108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -509853,7 +509911,7 @@ _G.pg.base.expedition_data_template[1421108] = {
 
 
 _G.pg.base.expedition_data_template[1421109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -510639,7 +510697,7 @@ _G.pg.base.expedition_data_template[1421206] = {
 
 
 _G.pg.base.expedition_data_template[1421207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownsrhm",
 	type = 7,
 	time_limit = 120,
@@ -510718,7 +510776,7 @@ _G.pg.base.expedition_data_template[1421207] = {
 
 
 _G.pg.base.expedition_data_template[1421208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownsrhm",
 	type = 8,
 	time_limit = 120,
@@ -510797,7 +510855,7 @@ _G.pg.base.expedition_data_template[1421208] = {
 
 
 _G.pg.base.expedition_data_template[1421209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownsrhm",
 	type = 9,
 	time_limit = 120,
@@ -513163,7 +513221,7 @@ _G.pg.base.expedition_data_template[1422006] = {
 
 
 _G.pg.base.expedition_data_template[1422007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -513242,7 +513300,7 @@ _G.pg.base.expedition_data_template[1422007] = {
 
 
 _G.pg.base.expedition_data_template[1422008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -513321,7 +513379,7 @@ _G.pg.base.expedition_data_template[1422008] = {
 
 
 _G.pg.base.expedition_data_template[1422009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -514107,7 +514165,7 @@ _G.pg.base.expedition_data_template[1422106] = {
 
 
 _G.pg.base.expedition_data_template[1422107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -514186,7 +514244,7 @@ _G.pg.base.expedition_data_template[1422107] = {
 
 
 _G.pg.base.expedition_data_template[1422108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -514265,7 +514323,7 @@ _G.pg.base.expedition_data_template[1422108] = {
 
 
 _G.pg.base.expedition_data_template[1422109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -515051,7 +515109,7 @@ _G.pg.base.expedition_data_template[1422206] = {
 
 
 _G.pg.base.expedition_data_template[1422207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -515130,7 +515188,7 @@ _G.pg.base.expedition_data_template[1422207] = {
 
 
 _G.pg.base.expedition_data_template[1422208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -515209,7 +515267,7 @@ _G.pg.base.expedition_data_template[1422208] = {
 
 
 _G.pg.base.expedition_data_template[1422209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -517575,7 +517633,7 @@ _G.pg.base.expedition_data_template[1423006] = {
 
 
 _G.pg.base.expedition_data_template[1423007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -517654,7 +517712,7 @@ _G.pg.base.expedition_data_template[1423007] = {
 
 
 _G.pg.base.expedition_data_template[1423008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -517733,7 +517791,7 @@ _G.pg.base.expedition_data_template[1423008] = {
 
 
 _G.pg.base.expedition_data_template[1423009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -518519,7 +518577,7 @@ _G.pg.base.expedition_data_template[1423106] = {
 
 
 _G.pg.base.expedition_data_template[1423107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -518598,7 +518656,7 @@ _G.pg.base.expedition_data_template[1423107] = {
 
 
 _G.pg.base.expedition_data_template[1423108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -518677,7 +518735,7 @@ _G.pg.base.expedition_data_template[1423108] = {
 
 
 _G.pg.base.expedition_data_template[1423109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -519463,7 +519521,7 @@ _G.pg.base.expedition_data_template[1423206] = {
 
 
 _G.pg.base.expedition_data_template[1423207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownsrhm",
 	type = 7,
 	time_limit = 120,
@@ -519542,7 +519600,7 @@ _G.pg.base.expedition_data_template[1423207] = {
 
 
 _G.pg.base.expedition_data_template[1423208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownsrhm",
 	type = 8,
 	time_limit = 120,
@@ -519621,7 +519679,7 @@ _G.pg.base.expedition_data_template[1423208] = {
 
 
 _G.pg.base.expedition_data_template[1423209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownsrhm",
 	type = 9,
 	time_limit = 120,
@@ -521987,7 +522045,7 @@ _G.pg.base.expedition_data_template[1424006] = {
 
 
 _G.pg.base.expedition_data_template[1424007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm",
 	type = 7,
 	time_limit = 120,
@@ -522066,7 +522124,7 @@ _G.pg.base.expedition_data_template[1424007] = {
 
 
 _G.pg.base.expedition_data_template[1424008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm",
 	type = 8,
 	time_limit = 120,
@@ -522145,7 +522203,7 @@ _G.pg.base.expedition_data_template[1424008] = {
 
 
 _G.pg.base.expedition_data_template[1424009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm",
 	type = 9,
 	time_limit = 120,
@@ -523384,7 +523442,7 @@ _G.pg.base.expedition_data_template[1426006] = {
 
 
 _G.pg.base.expedition_data_template[1426007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -523463,7 +523521,7 @@ _G.pg.base.expedition_data_template[1426007] = {
 
 
 _G.pg.base.expedition_data_template[1426008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -523542,7 +523600,7 @@ _G.pg.base.expedition_data_template[1426008] = {
 
 
 _G.pg.base.expedition_data_template[1426009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -524095,7 +524153,7 @@ _G.pg.base.expedition_data_template[1426106] = {
 
 
 _G.pg.base.expedition_data_template[1426107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -524174,7 +524232,7 @@ _G.pg.base.expedition_data_template[1426107] = {
 
 
 _G.pg.base.expedition_data_template[1426108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -524253,7 +524311,7 @@ _G.pg.base.expedition_data_template[1426108] = {
 
 
 _G.pg.base.expedition_data_template[1426109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -524806,7 +524864,7 @@ _G.pg.base.expedition_data_template[1426206] = {
 
 
 _G.pg.base.expedition_data_template[1426207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -524885,7 +524943,7 @@ _G.pg.base.expedition_data_template[1426207] = {
 
 
 _G.pg.base.expedition_data_template[1426208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -524964,7 +525022,7 @@ _G.pg.base.expedition_data_template[1426208] = {
 
 
 _G.pg.base.expedition_data_template[1426209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -525517,7 +525575,7 @@ _G.pg.base.expedition_data_template[1427006] = {
 
 
 _G.pg.base.expedition_data_template[1427007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -525596,7 +525654,7 @@ _G.pg.base.expedition_data_template[1427007] = {
 
 
 _G.pg.base.expedition_data_template[1427008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -525675,7 +525733,7 @@ _G.pg.base.expedition_data_template[1427008] = {
 
 
 _G.pg.base.expedition_data_template[1427009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -526228,7 +526286,7 @@ _G.pg.base.expedition_data_template[1427106] = {
 
 
 _G.pg.base.expedition_data_template[1427107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -526307,7 +526365,7 @@ _G.pg.base.expedition_data_template[1427107] = {
 
 
 _G.pg.base.expedition_data_template[1427108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -526386,7 +526444,7 @@ _G.pg.base.expedition_data_template[1427108] = {
 
 
 _G.pg.base.expedition_data_template[1427109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -526939,7 +526997,7 @@ _G.pg.base.expedition_data_template[1427206] = {
 
 
 _G.pg.base.expedition_data_template[1427207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -527018,7 +527076,7 @@ _G.pg.base.expedition_data_template[1427207] = {
 
 
 _G.pg.base.expedition_data_template[1427208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -527097,7 +527155,7 @@ _G.pg.base.expedition_data_template[1427208] = {
 
 
 _G.pg.base.expedition_data_template[1427209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -527650,7 +527708,7 @@ _G.pg.base.expedition_data_template[1428006] = {
 
 
 _G.pg.base.expedition_data_template[1428007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -527729,7 +527787,7 @@ _G.pg.base.expedition_data_template[1428007] = {
 
 
 _G.pg.base.expedition_data_template[1428008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -527808,7 +527866,7 @@ _G.pg.base.expedition_data_template[1428008] = {
 
 
 _G.pg.base.expedition_data_template[1428009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -528361,7 +528419,7 @@ _G.pg.base.expedition_data_template[1428106] = {
 
 
 _G.pg.base.expedition_data_template[1428107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -528440,7 +528498,7 @@ _G.pg.base.expedition_data_template[1428107] = {
 
 
 _G.pg.base.expedition_data_template[1428108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -528519,7 +528577,7 @@ _G.pg.base.expedition_data_template[1428108] = {
 
 
 _G.pg.base.expedition_data_template[1428109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -529072,7 +529130,7 @@ _G.pg.base.expedition_data_template[1428206] = {
 
 
 _G.pg.base.expedition_data_template[1428207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -529151,7 +529209,7 @@ _G.pg.base.expedition_data_template[1428207] = {
 
 
 _G.pg.base.expedition_data_template[1428208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -529230,7 +529288,7 @@ _G.pg.base.expedition_data_template[1428208] = {
 
 
 _G.pg.base.expedition_data_template[1428209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -529783,7 +529841,7 @@ _G.pg.base.expedition_data_template[1429006] = {
 
 
 _G.pg.base.expedition_data_template[1429007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -529862,7 +529920,7 @@ _G.pg.base.expedition_data_template[1429007] = {
 
 
 _G.pg.base.expedition_data_template[1429008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -529941,7 +529999,7 @@ _G.pg.base.expedition_data_template[1429008] = {
 
 
 _G.pg.base.expedition_data_template[1429009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -530494,7 +530552,7 @@ _G.pg.base.expedition_data_template[1429106] = {
 
 
 _G.pg.base.expedition_data_template[1429107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -530573,7 +530631,7 @@ _G.pg.base.expedition_data_template[1429107] = {
 
 
 _G.pg.base.expedition_data_template[1429108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -530652,7 +530710,7 @@ _G.pg.base.expedition_data_template[1429108] = {
 
 
 _G.pg.base.expedition_data_template[1429109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -531205,7 +531263,7 @@ _G.pg.base.expedition_data_template[1429206] = {
 
 
 _G.pg.base.expedition_data_template[1429207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -531284,7 +531342,7 @@ _G.pg.base.expedition_data_template[1429207] = {
 
 
 _G.pg.base.expedition_data_template[1429208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -531363,7 +531421,7 @@ _G.pg.base.expedition_data_template[1429208] = {
 
 
 _G.pg.base.expedition_data_template[1429209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -531916,7 +531974,7 @@ _G.pg.base.expedition_data_template[1429306] = {
 
 
 _G.pg.base.expedition_data_template[1429307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -531995,7 +532053,7 @@ _G.pg.base.expedition_data_template[1429307] = {
 
 
 _G.pg.base.expedition_data_template[1429308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -532074,7 +532132,7 @@ _G.pg.base.expedition_data_template[1429308] = {
 
 
 _G.pg.base.expedition_data_template[1429309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -532627,7 +532685,7 @@ _G.pg.base.expedition_data_template[1430006] = {
 
 
 _G.pg.base.expedition_data_template[1430007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -532706,7 +532764,7 @@ _G.pg.base.expedition_data_template[1430007] = {
 
 
 _G.pg.base.expedition_data_template[1430008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -532785,7 +532843,7 @@ _G.pg.base.expedition_data_template[1430008] = {
 
 
 _G.pg.base.expedition_data_template[1430009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -533626,7 +533684,7 @@ _G.pg.base.expedition_data_template[1430026] = {
 
 
 _G.pg.base.expedition_data_template[1430027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -533705,7 +533763,7 @@ _G.pg.base.expedition_data_template[1430027] = {
 
 
 _G.pg.base.expedition_data_template[1430028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -533784,7 +533842,7 @@ _G.pg.base.expedition_data_template[1430028] = {
 
 
 _G.pg.base.expedition_data_template[1430029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -534625,7 +534683,7 @@ _G.pg.base.expedition_data_template[1430046] = {
 
 
 _G.pg.base.expedition_data_template[1430047] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -534704,7 +534762,7 @@ _G.pg.base.expedition_data_template[1430047] = {
 
 
 _G.pg.base.expedition_data_template[1430048] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -534783,7 +534841,7 @@ _G.pg.base.expedition_data_template[1430048] = {
 
 
 _G.pg.base.expedition_data_template[1430049] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -536256,7 +536314,7 @@ _G.pg.base.expedition_data_template[1440006] = {
 
 
 _G.pg.base.expedition_data_template[1440007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -536335,7 +536393,7 @@ _G.pg.base.expedition_data_template[1440007] = {
 
 
 _G.pg.base.expedition_data_template[1440008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -536414,7 +536472,7 @@ _G.pg.base.expedition_data_template[1440008] = {
 
 
 _G.pg.base.expedition_data_template[1440009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -537042,7 +537100,7 @@ _G.pg.base.expedition_data_template[1440106] = {
 
 
 _G.pg.base.expedition_data_template[1440107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -537121,7 +537179,7 @@ _G.pg.base.expedition_data_template[1440107] = {
 
 
 _G.pg.base.expedition_data_template[1440108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -537200,7 +537258,7 @@ _G.pg.base.expedition_data_template[1440108] = {
 
 
 _G.pg.base.expedition_data_template[1440109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -537828,7 +537886,7 @@ _G.pg.base.expedition_data_template[1440206] = {
 
 
 _G.pg.base.expedition_data_template[1440207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -537907,7 +537965,7 @@ _G.pg.base.expedition_data_template[1440207] = {
 
 
 _G.pg.base.expedition_data_template[1440208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -537986,7 +538044,7 @@ _G.pg.base.expedition_data_template[1440208] = {
 
 
 _G.pg.base.expedition_data_template[1440209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -539246,7 +539304,7 @@ _G.pg.base.expedition_data_template[1441006] = {
 
 
 _G.pg.base.expedition_data_template[1441007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -539325,7 +539383,7 @@ _G.pg.base.expedition_data_template[1441007] = {
 
 
 _G.pg.base.expedition_data_template[1441008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -539404,7 +539462,7 @@ _G.pg.base.expedition_data_template[1441008] = {
 
 
 _G.pg.base.expedition_data_template[1441009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -540032,7 +540090,7 @@ _G.pg.base.expedition_data_template[1441106] = {
 
 
 _G.pg.base.expedition_data_template[1441107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -540111,7 +540169,7 @@ _G.pg.base.expedition_data_template[1441107] = {
 
 
 _G.pg.base.expedition_data_template[1441108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -540190,7 +540248,7 @@ _G.pg.base.expedition_data_template[1441108] = {
 
 
 _G.pg.base.expedition_data_template[1441109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -540818,7 +540876,7 @@ _G.pg.base.expedition_data_template[1441206] = {
 
 
 _G.pg.base.expedition_data_template[1441207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -540897,7 +540955,7 @@ _G.pg.base.expedition_data_template[1441207] = {
 
 
 _G.pg.base.expedition_data_template[1441208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -540976,7 +541034,7 @@ _G.pg.base.expedition_data_template[1441208] = {
 
 
 _G.pg.base.expedition_data_template[1441209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -542552,7 +542610,7 @@ _G.pg.base.expedition_data_template[1442006] = {
 
 
 _G.pg.base.expedition_data_template[1442007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -542631,7 +542689,7 @@ _G.pg.base.expedition_data_template[1442007] = {
 
 
 _G.pg.base.expedition_data_template[1442008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -542710,7 +542768,7 @@ _G.pg.base.expedition_data_template[1442008] = {
 
 
 _G.pg.base.expedition_data_template[1442009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -543338,7 +543396,7 @@ _G.pg.base.expedition_data_template[1442106] = {
 
 
 _G.pg.base.expedition_data_template[1442107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -543417,7 +543475,7 @@ _G.pg.base.expedition_data_template[1442107] = {
 
 
 _G.pg.base.expedition_data_template[1442108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -543496,7 +543554,7 @@ _G.pg.base.expedition_data_template[1442108] = {
 
 
 _G.pg.base.expedition_data_template[1442109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -544124,7 +544182,7 @@ _G.pg.base.expedition_data_template[1442206] = {
 
 
 _G.pg.base.expedition_data_template[1442207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -544203,7 +544261,7 @@ _G.pg.base.expedition_data_template[1442207] = {
 
 
 _G.pg.base.expedition_data_template[1442208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -544282,7 +544340,7 @@ _G.pg.base.expedition_data_template[1442208] = {
 
 
 _G.pg.base.expedition_data_template[1442209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -545858,7 +545916,7 @@ _G.pg.base.expedition_data_template[1443006] = {
 
 
 _G.pg.base.expedition_data_template[1443007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -545937,7 +545995,7 @@ _G.pg.base.expedition_data_template[1443007] = {
 
 
 _G.pg.base.expedition_data_template[1443008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -546016,7 +546074,7 @@ _G.pg.base.expedition_data_template[1443008] = {
 
 
 _G.pg.base.expedition_data_template[1443009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -546644,7 +546702,7 @@ _G.pg.base.expedition_data_template[1443106] = {
 
 
 _G.pg.base.expedition_data_template[1443107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -546723,7 +546781,7 @@ _G.pg.base.expedition_data_template[1443107] = {
 
 
 _G.pg.base.expedition_data_template[1443108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -546802,7 +546860,7 @@ _G.pg.base.expedition_data_template[1443108] = {
 
 
 _G.pg.base.expedition_data_template[1443109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -547430,7 +547488,7 @@ _G.pg.base.expedition_data_template[1443206] = {
 
 
 _G.pg.base.expedition_data_template[1443207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -547509,7 +547567,7 @@ _G.pg.base.expedition_data_template[1443207] = {
 
 
 _G.pg.base.expedition_data_template[1443208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -547588,7 +547646,7 @@ _G.pg.base.expedition_data_template[1443208] = {
 
 
 _G.pg.base.expedition_data_template[1443209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -549322,7 +549380,7 @@ _G.pg.base.expedition_data_template[1444006] = {
 
 
 _G.pg.base.expedition_data_template[1444007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -549401,7 +549459,7 @@ _G.pg.base.expedition_data_template[1444007] = {
 
 
 _G.pg.base.expedition_data_template[1444008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -549480,7 +549538,7 @@ _G.pg.base.expedition_data_template[1444008] = {
 
 
 _G.pg.base.expedition_data_template[1444009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -552367,7 +552425,7 @@ _G.pg.base.expedition_data_template[1460003] = {
 
 
 _G.pg.base.expedition_data_template[1460004] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -552446,7 +552504,7 @@ _G.pg.base.expedition_data_template[1460004] = {
 
 
 _G.pg.base.expedition_data_template[1460005] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -552525,7 +552583,7 @@ _G.pg.base.expedition_data_template[1460005] = {
 
 
 _G.pg.base.expedition_data_template[1460006] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -553078,7 +553136,7 @@ _G.pg.base.expedition_data_template[1461003] = {
 
 
 _G.pg.base.expedition_data_template[1461004] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -553157,7 +553215,7 @@ _G.pg.base.expedition_data_template[1461004] = {
 
 
 _G.pg.base.expedition_data_template[1461005] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -553236,7 +553294,7 @@ _G.pg.base.expedition_data_template[1461005] = {
 
 
 _G.pg.base.expedition_data_template[1461006] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -553789,7 +553847,7 @@ _G.pg.base.expedition_data_template[1462003] = {
 
 
 _G.pg.base.expedition_data_template[1462004] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -553868,7 +553926,7 @@ _G.pg.base.expedition_data_template[1462004] = {
 
 
 _G.pg.base.expedition_data_template[1462005] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -553947,7 +554005,7 @@ _G.pg.base.expedition_data_template[1462005] = {
 
 
 _G.pg.base.expedition_data_template[1462006] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -554737,7 +554795,7 @@ _G.pg.base.expedition_data_template[1470006] = {
 
 
 _G.pg.base.expedition_data_template[1470007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -554816,7 +554874,7 @@ _G.pg.base.expedition_data_template[1470007] = {
 
 
 _G.pg.base.expedition_data_template[1470008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -554895,7 +554953,7 @@ _G.pg.base.expedition_data_template[1470008] = {
 
 
 _G.pg.base.expedition_data_template[1470009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -555685,7 +555743,7 @@ _G.pg.base.expedition_data_template[1471006] = {
 
 
 _G.pg.base.expedition_data_template[1471007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -555764,7 +555822,7 @@ _G.pg.base.expedition_data_template[1471007] = {
 
 
 _G.pg.base.expedition_data_template[1471008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -555843,7 +555901,7 @@ _G.pg.base.expedition_data_template[1471008] = {
 
 
 _G.pg.base.expedition_data_template[1471009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -556712,7 +556770,7 @@ _G.pg.base.expedition_data_template[1472006] = {
 
 
 _G.pg.base.expedition_data_template[1472007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -556791,7 +556849,7 @@ _G.pg.base.expedition_data_template[1472007] = {
 
 
 _G.pg.base.expedition_data_template[1472008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -556870,7 +556928,7 @@ _G.pg.base.expedition_data_template[1472008] = {
 
 
 _G.pg.base.expedition_data_template[1472009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -557739,7 +557797,7 @@ _G.pg.base.expedition_data_template[1473006] = {
 
 
 _G.pg.base.expedition_data_template[1473007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -557818,7 +557876,7 @@ _G.pg.base.expedition_data_template[1473007] = {
 
 
 _G.pg.base.expedition_data_template[1473008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -557897,7 +557955,7 @@ _G.pg.base.expedition_data_template[1473008] = {
 
 
 _G.pg.base.expedition_data_template[1473009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -558766,7 +558824,7 @@ _G.pg.base.expedition_data_template[1474006] = {
 
 
 _G.pg.base.expedition_data_template[1474007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -558845,7 +558903,7 @@ _G.pg.base.expedition_data_template[1474007] = {
 
 
 _G.pg.base.expedition_data_template[1474008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -558924,7 +558982,7 @@ _G.pg.base.expedition_data_template[1474008] = {
 
 
 _G.pg.base.expedition_data_template[1474009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -559793,7 +559851,7 @@ _G.pg.base.expedition_data_template[1475006] = {
 
 
 _G.pg.base.expedition_data_template[1475007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -559872,7 +559930,7 @@ _G.pg.base.expedition_data_template[1475007] = {
 
 
 _G.pg.base.expedition_data_template[1475008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -559951,7 +560009,7 @@ _G.pg.base.expedition_data_template[1475008] = {
 
 
 _G.pg.base.expedition_data_template[1475009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -560878,7 +560936,7 @@ _G.pg.base.expedition_data_template[1480006] = {
 
 
 _G.pg.base.expedition_data_template[1480007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "doa_hm",
 	type = 7,
 	time_limit = 120,
@@ -560957,7 +561015,7 @@ _G.pg.base.expedition_data_template[1480007] = {
 
 
 _G.pg.base.expedition_data_template[1480008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "doa_hm",
 	type = 8,
 	time_limit = 120,
@@ -561036,7 +561094,7 @@ _G.pg.base.expedition_data_template[1480008] = {
 
 
 _G.pg.base.expedition_data_template[1480009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "doa_hm",
 	type = 9,
 	time_limit = 120,
@@ -561747,7 +561805,7 @@ _G.pg.base.expedition_data_template[1481006] = {
 
 
 _G.pg.base.expedition_data_template[1481007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "doa_hm",
 	type = 7,
 	time_limit = 120,
@@ -561826,7 +561884,7 @@ _G.pg.base.expedition_data_template[1481007] = {
 
 
 _G.pg.base.expedition_data_template[1481008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "doa_hm",
 	type = 8,
 	time_limit = 120,
@@ -561905,7 +561963,7 @@ _G.pg.base.expedition_data_template[1481008] = {
 
 
 _G.pg.base.expedition_data_template[1481009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "doa_hm",
 	type = 9,
 	time_limit = 120,
@@ -562616,7 +562674,7 @@ _G.pg.base.expedition_data_template[1482006] = {
 
 
 _G.pg.base.expedition_data_template[1482007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "doa_hm",
 	type = 7,
 	time_limit = 120,
@@ -562695,7 +562753,7 @@ _G.pg.base.expedition_data_template[1482007] = {
 
 
 _G.pg.base.expedition_data_template[1482008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "doa_hm",
 	type = 8,
 	time_limit = 120,
@@ -562774,7 +562832,7 @@ _G.pg.base.expedition_data_template[1482008] = {
 
 
 _G.pg.base.expedition_data_template[1482009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "doa_hm",
 	type = 9,
 	time_limit = 120,
@@ -563564,7 +563622,7 @@ _G.pg.base.expedition_data_template[1483006] = {
 
 
 _G.pg.base.expedition_data_template[1483007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "doa_hm",
 	type = 7,
 	time_limit = 120,
@@ -563643,7 +563701,7 @@ _G.pg.base.expedition_data_template[1483007] = {
 
 
 _G.pg.base.expedition_data_template[1483008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "doa_hm",
 	type = 8,
 	time_limit = 120,
@@ -563722,7 +563780,7 @@ _G.pg.base.expedition_data_template[1483008] = {
 
 
 _G.pg.base.expedition_data_template[1483009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "doa_hm",
 	type = 9,
 	time_limit = 120,
@@ -564591,7 +564649,7 @@ _G.pg.base.expedition_data_template[1484006] = {
 
 
 _G.pg.base.expedition_data_template[1484007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "doa_hm",
 	type = 7,
 	time_limit = 120,
@@ -564670,7 +564728,7 @@ _G.pg.base.expedition_data_template[1484007] = {
 
 
 _G.pg.base.expedition_data_template[1484008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "doa_hm",
 	type = 8,
 	time_limit = 120,
@@ -564749,7 +564807,7 @@ _G.pg.base.expedition_data_template[1484008] = {
 
 
 _G.pg.base.expedition_data_template[1484009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "doa_hm",
 	type = 9,
 	time_limit = 120,
@@ -565734,7 +565792,7 @@ _G.pg.base.expedition_data_template[1490006] = {
 
 
 _G.pg.base.expedition_data_template[1490007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -565813,7 +565871,7 @@ _G.pg.base.expedition_data_template[1490007] = {
 
 
 _G.pg.base.expedition_data_template[1490008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -565892,7 +565950,7 @@ _G.pg.base.expedition_data_template[1490008] = {
 
 
 _G.pg.base.expedition_data_template[1490009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -566520,7 +566578,7 @@ _G.pg.base.expedition_data_template[1490106] = {
 
 
 _G.pg.base.expedition_data_template[1490107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -566599,7 +566657,7 @@ _G.pg.base.expedition_data_template[1490107] = {
 
 
 _G.pg.base.expedition_data_template[1490108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -566678,7 +566736,7 @@ _G.pg.base.expedition_data_template[1490108] = {
 
 
 _G.pg.base.expedition_data_template[1490109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -567306,7 +567364,7 @@ _G.pg.base.expedition_data_template[1490206] = {
 
 
 _G.pg.base.expedition_data_template[1490207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -567385,7 +567443,7 @@ _G.pg.base.expedition_data_template[1490207] = {
 
 
 _G.pg.base.expedition_data_template[1490208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -567464,7 +567522,7 @@ _G.pg.base.expedition_data_template[1490208] = {
 
 
 _G.pg.base.expedition_data_template[1490209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -568645,7 +568703,7 @@ _G.pg.base.expedition_data_template[1491006] = {
 
 
 _G.pg.base.expedition_data_template[1491007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -568724,7 +568782,7 @@ _G.pg.base.expedition_data_template[1491007] = {
 
 
 _G.pg.base.expedition_data_template[1491008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -568803,7 +568861,7 @@ _G.pg.base.expedition_data_template[1491008] = {
 
 
 _G.pg.base.expedition_data_template[1491009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -569431,7 +569489,7 @@ _G.pg.base.expedition_data_template[1491106] = {
 
 
 _G.pg.base.expedition_data_template[1491107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -569510,7 +569568,7 @@ _G.pg.base.expedition_data_template[1491107] = {
 
 
 _G.pg.base.expedition_data_template[1491108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -569589,7 +569647,7 @@ _G.pg.base.expedition_data_template[1491108] = {
 
 
 _G.pg.base.expedition_data_template[1491109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -570217,7 +570275,7 @@ _G.pg.base.expedition_data_template[1491206] = {
 
 
 _G.pg.base.expedition_data_template[1491207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -570296,7 +570354,7 @@ _G.pg.base.expedition_data_template[1491207] = {
 
 
 _G.pg.base.expedition_data_template[1491208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -570375,7 +570433,7 @@ _G.pg.base.expedition_data_template[1491208] = {
 
 
 _G.pg.base.expedition_data_template[1491209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -571793,7 +571851,7 @@ _G.pg.base.expedition_data_template[1492006] = {
 
 
 _G.pg.base.expedition_data_template[1492007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -571872,7 +571930,7 @@ _G.pg.base.expedition_data_template[1492007] = {
 
 
 _G.pg.base.expedition_data_template[1492008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -571951,7 +572009,7 @@ _G.pg.base.expedition_data_template[1492008] = {
 
 
 _G.pg.base.expedition_data_template[1492009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -572579,7 +572637,7 @@ _G.pg.base.expedition_data_template[1492106] = {
 
 
 _G.pg.base.expedition_data_template[1492107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -572658,7 +572716,7 @@ _G.pg.base.expedition_data_template[1492107] = {
 
 
 _G.pg.base.expedition_data_template[1492108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -572737,7 +572795,7 @@ _G.pg.base.expedition_data_template[1492108] = {
 
 
 _G.pg.base.expedition_data_template[1492109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -573365,7 +573423,7 @@ _G.pg.base.expedition_data_template[1492206] = {
 
 
 _G.pg.base.expedition_data_template[1492207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -573444,7 +573502,7 @@ _G.pg.base.expedition_data_template[1492207] = {
 
 
 _G.pg.base.expedition_data_template[1492208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -573523,7 +573581,7 @@ _G.pg.base.expedition_data_template[1492208] = {
 
 
 _G.pg.base.expedition_data_template[1492209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -574862,7 +574920,7 @@ _G.pg.base.expedition_data_template[1493006] = {
 
 
 _G.pg.base.expedition_data_template[1493007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -574941,7 +574999,7 @@ _G.pg.base.expedition_data_template[1493007] = {
 
 
 _G.pg.base.expedition_data_template[1493008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -575020,7 +575078,7 @@ _G.pg.base.expedition_data_template[1493008] = {
 
 
 _G.pg.base.expedition_data_template[1493009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -575648,7 +575706,7 @@ _G.pg.base.expedition_data_template[1493106] = {
 
 
 _G.pg.base.expedition_data_template[1493107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -575727,7 +575785,7 @@ _G.pg.base.expedition_data_template[1493107] = {
 
 
 _G.pg.base.expedition_data_template[1493108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -575806,7 +575864,7 @@ _G.pg.base.expedition_data_template[1493108] = {
 
 
 _G.pg.base.expedition_data_template[1493109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -576434,7 +576492,7 @@ _G.pg.base.expedition_data_template[1493206] = {
 
 
 _G.pg.base.expedition_data_template[1493207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -576513,7 +576571,7 @@ _G.pg.base.expedition_data_template[1493207] = {
 
 
 _G.pg.base.expedition_data_template[1493208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -576592,7 +576650,7 @@ _G.pg.base.expedition_data_template[1493208] = {
 
 
 _G.pg.base.expedition_data_template[1493209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -578010,7 +578068,7 @@ _G.pg.base.expedition_data_template[1494006] = {
 
 
 _G.pg.base.expedition_data_template[1494007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -578089,7 +578147,7 @@ _G.pg.base.expedition_data_template[1494007] = {
 
 
 _G.pg.base.expedition_data_template[1494008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -578168,7 +578226,7 @@ _G.pg.base.expedition_data_template[1494008] = {
 
 
 _G.pg.base.expedition_data_template[1494009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -579091,7 +579149,7 @@ _G.pg.base.expedition_data_template[1500006] = {
 
 
 _G.pg.base.expedition_data_template[1500007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -579170,7 +579228,7 @@ _G.pg.base.expedition_data_template[1500007] = {
 
 
 _G.pg.base.expedition_data_template[1500008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -579249,7 +579307,7 @@ _G.pg.base.expedition_data_template[1500008] = {
 
 
 _G.pg.base.expedition_data_template[1500009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -579877,7 +579935,7 @@ _G.pg.base.expedition_data_template[1500106] = {
 
 
 _G.pg.base.expedition_data_template[1500107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -579956,7 +580014,7 @@ _G.pg.base.expedition_data_template[1500107] = {
 
 
 _G.pg.base.expedition_data_template[1500108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -580035,7 +580093,7 @@ _G.pg.base.expedition_data_template[1500108] = {
 
 
 _G.pg.base.expedition_data_template[1500109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -580663,7 +580721,7 @@ _G.pg.base.expedition_data_template[1500206] = {
 
 
 _G.pg.base.expedition_data_template[1500207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -580742,7 +580800,7 @@ _G.pg.base.expedition_data_template[1500207] = {
 
 
 _G.pg.base.expedition_data_template[1500208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -580821,7 +580879,7 @@ _G.pg.base.expedition_data_template[1500208] = {
 
 
 _G.pg.base.expedition_data_template[1500209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -581686,7 +581744,7 @@ _G.pg.base.expedition_data_template[1501006] = {
 
 
 _G.pg.base.expedition_data_template[1501007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -581765,7 +581823,7 @@ _G.pg.base.expedition_data_template[1501007] = {
 
 
 _G.pg.base.expedition_data_template[1501008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -581844,7 +581902,7 @@ _G.pg.base.expedition_data_template[1501008] = {
 
 
 _G.pg.base.expedition_data_template[1501009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -582472,7 +582530,7 @@ _G.pg.base.expedition_data_template[1501106] = {
 
 
 _G.pg.base.expedition_data_template[1501107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -582551,7 +582609,7 @@ _G.pg.base.expedition_data_template[1501107] = {
 
 
 _G.pg.base.expedition_data_template[1501108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -582630,7 +582688,7 @@ _G.pg.base.expedition_data_template[1501108] = {
 
 
 _G.pg.base.expedition_data_template[1501109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -583258,7 +583316,7 @@ _G.pg.base.expedition_data_template[1501206] = {
 
 
 _G.pg.base.expedition_data_template[1501207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -583337,7 +583395,7 @@ _G.pg.base.expedition_data_template[1501207] = {
 
 
 _G.pg.base.expedition_data_template[1501208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -583416,7 +583474,7 @@ _G.pg.base.expedition_data_template[1501208] = {
 
 
 _G.pg.base.expedition_data_template[1501209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -584597,7 +584655,7 @@ _G.pg.base.expedition_data_template[1502006] = {
 
 
 _G.pg.base.expedition_data_template[1502007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -584676,7 +584734,7 @@ _G.pg.base.expedition_data_template[1502007] = {
 
 
 _G.pg.base.expedition_data_template[1502008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -584755,7 +584813,7 @@ _G.pg.base.expedition_data_template[1502008] = {
 
 
 _G.pg.base.expedition_data_template[1502009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -585383,7 +585441,7 @@ _G.pg.base.expedition_data_template[1502106] = {
 
 
 _G.pg.base.expedition_data_template[1502107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -585462,7 +585520,7 @@ _G.pg.base.expedition_data_template[1502107] = {
 
 
 _G.pg.base.expedition_data_template[1502108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -585541,7 +585599,7 @@ _G.pg.base.expedition_data_template[1502108] = {
 
 
 _G.pg.base.expedition_data_template[1502109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -586169,7 +586227,7 @@ _G.pg.base.expedition_data_template[1502206] = {
 
 
 _G.pg.base.expedition_data_template[1502207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -586248,7 +586306,7 @@ _G.pg.base.expedition_data_template[1502207] = {
 
 
 _G.pg.base.expedition_data_template[1502208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -586327,7 +586385,7 @@ _G.pg.base.expedition_data_template[1502208] = {
 
 
 _G.pg.base.expedition_data_template[1502209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -587508,7 +587566,7 @@ _G.pg.base.expedition_data_template[1503006] = {
 
 
 _G.pg.base.expedition_data_template[1503007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -587587,7 +587645,7 @@ _G.pg.base.expedition_data_template[1503007] = {
 
 
 _G.pg.base.expedition_data_template[1503008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -587666,7 +587724,7 @@ _G.pg.base.expedition_data_template[1503008] = {
 
 
 _G.pg.base.expedition_data_template[1503009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -588294,7 +588352,7 @@ _G.pg.base.expedition_data_template[1503106] = {
 
 
 _G.pg.base.expedition_data_template[1503107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -588373,7 +588431,7 @@ _G.pg.base.expedition_data_template[1503107] = {
 
 
 _G.pg.base.expedition_data_template[1503108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -588452,7 +588510,7 @@ _G.pg.base.expedition_data_template[1503108] = {
 
 
 _G.pg.base.expedition_data_template[1503109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -589080,7 +589138,7 @@ _G.pg.base.expedition_data_template[1503206] = {
 
 
 _G.pg.base.expedition_data_template[1503207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -589159,7 +589217,7 @@ _G.pg.base.expedition_data_template[1503207] = {
 
 
 _G.pg.base.expedition_data_template[1503208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -589238,7 +589296,7 @@ _G.pg.base.expedition_data_template[1503208] = {
 
 
 _G.pg.base.expedition_data_template[1503209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -590419,7 +590477,7 @@ _G.pg.base.expedition_data_template[1504006] = {
 
 
 _G.pg.base.expedition_data_template[1504007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -590498,7 +590556,7 @@ _G.pg.base.expedition_data_template[1504007] = {
 
 
 _G.pg.base.expedition_data_template[1504008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -590577,7 +590635,7 @@ _G.pg.base.expedition_data_template[1504008] = {
 
 
 _G.pg.base.expedition_data_template[1504009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -591421,7 +591479,7 @@ _G.pg.base.expedition_data_template[1510006] = {
 
 
 _G.pg.base.expedition_data_template[1510007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -591500,7 +591558,7 @@ _G.pg.base.expedition_data_template[1510007] = {
 
 
 _G.pg.base.expedition_data_template[1510008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -591579,7 +591637,7 @@ _G.pg.base.expedition_data_template[1510008] = {
 
 
 _G.pg.base.expedition_data_template[1510009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -592207,7 +592265,7 @@ _G.pg.base.expedition_data_template[1510106] = {
 
 
 _G.pg.base.expedition_data_template[1510107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -592286,7 +592344,7 @@ _G.pg.base.expedition_data_template[1510107] = {
 
 
 _G.pg.base.expedition_data_template[1510108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -592365,7 +592423,7 @@ _G.pg.base.expedition_data_template[1510108] = {
 
 
 _G.pg.base.expedition_data_template[1510109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -592993,7 +593051,7 @@ _G.pg.base.expedition_data_template[1510206] = {
 
 
 _G.pg.base.expedition_data_template[1510207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -593072,7 +593130,7 @@ _G.pg.base.expedition_data_template[1510207] = {
 
 
 _G.pg.base.expedition_data_template[1510208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -593151,7 +593209,7 @@ _G.pg.base.expedition_data_template[1510208] = {
 
 
 _G.pg.base.expedition_data_template[1510209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -594016,7 +594074,7 @@ _G.pg.base.expedition_data_template[1511006] = {
 
 
 _G.pg.base.expedition_data_template[1511007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -594095,7 +594153,7 @@ _G.pg.base.expedition_data_template[1511007] = {
 
 
 _G.pg.base.expedition_data_template[1511008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -594174,7 +594232,7 @@ _G.pg.base.expedition_data_template[1511008] = {
 
 
 _G.pg.base.expedition_data_template[1511009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -594802,7 +594860,7 @@ _G.pg.base.expedition_data_template[1511106] = {
 
 
 _G.pg.base.expedition_data_template[1511107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -594881,7 +594939,7 @@ _G.pg.base.expedition_data_template[1511107] = {
 
 
 _G.pg.base.expedition_data_template[1511108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -594960,7 +595018,7 @@ _G.pg.base.expedition_data_template[1511108] = {
 
 
 _G.pg.base.expedition_data_template[1511109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -595588,7 +595646,7 @@ _G.pg.base.expedition_data_template[1511206] = {
 
 
 _G.pg.base.expedition_data_template[1511207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -595667,7 +595725,7 @@ _G.pg.base.expedition_data_template[1511207] = {
 
 
 _G.pg.base.expedition_data_template[1511208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -595746,7 +595804,7 @@ _G.pg.base.expedition_data_template[1511208] = {
 
 
 _G.pg.base.expedition_data_template[1511209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -596927,7 +596985,7 @@ _G.pg.base.expedition_data_template[1512006] = {
 
 
 _G.pg.base.expedition_data_template[1512007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -597006,7 +597064,7 @@ _G.pg.base.expedition_data_template[1512007] = {
 
 
 _G.pg.base.expedition_data_template[1512008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -597085,7 +597143,7 @@ _G.pg.base.expedition_data_template[1512008] = {
 
 
 _G.pg.base.expedition_data_template[1512009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -597713,7 +597771,7 @@ _G.pg.base.expedition_data_template[1512106] = {
 
 
 _G.pg.base.expedition_data_template[1512107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -597792,7 +597850,7 @@ _G.pg.base.expedition_data_template[1512107] = {
 
 
 _G.pg.base.expedition_data_template[1512108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -597871,7 +597929,7 @@ _G.pg.base.expedition_data_template[1512108] = {
 
 
 _G.pg.base.expedition_data_template[1512109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -598499,7 +598557,7 @@ _G.pg.base.expedition_data_template[1512206] = {
 
 
 _G.pg.base.expedition_data_template[1512207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -598578,7 +598636,7 @@ _G.pg.base.expedition_data_template[1512207] = {
 
 
 _G.pg.base.expedition_data_template[1512208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -598657,7 +598715,7 @@ _G.pg.base.expedition_data_template[1512208] = {
 
 
 _G.pg.base.expedition_data_template[1512209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -599838,7 +599896,7 @@ _G.pg.base.expedition_data_template[1513006] = {
 
 
 _G.pg.base.expedition_data_template[1513007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -599917,7 +599975,7 @@ _G.pg.base.expedition_data_template[1513007] = {
 
 
 _G.pg.base.expedition_data_template[1513008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -599996,7 +600054,7 @@ _G.pg.base.expedition_data_template[1513008] = {
 
 
 _G.pg.base.expedition_data_template[1513009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -600624,7 +600682,7 @@ _G.pg.base.expedition_data_template[1513106] = {
 
 
 _G.pg.base.expedition_data_template[1513107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -600703,7 +600761,7 @@ _G.pg.base.expedition_data_template[1513107] = {
 
 
 _G.pg.base.expedition_data_template[1513108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -600782,7 +600840,7 @@ _G.pg.base.expedition_data_template[1513108] = {
 
 
 _G.pg.base.expedition_data_template[1513109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -601410,7 +601468,7 @@ _G.pg.base.expedition_data_template[1513206] = {
 
 
 _G.pg.base.expedition_data_template[1513207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -601489,7 +601547,7 @@ _G.pg.base.expedition_data_template[1513207] = {
 
 
 _G.pg.base.expedition_data_template[1513208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -601568,7 +601626,7 @@ _G.pg.base.expedition_data_template[1513208] = {
 
 
 _G.pg.base.expedition_data_template[1513209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -602907,7 +602965,7 @@ _G.pg.base.expedition_data_template[1514006] = {
 
 
 _G.pg.base.expedition_data_template[1514007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm4",
 	type = 7,
 	time_limit = 120,
@@ -602986,7 +603044,7 @@ _G.pg.base.expedition_data_template[1514007] = {
 
 
 _G.pg.base.expedition_data_template[1514008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm4",
 	type = 8,
 	time_limit = 120,
@@ -603065,7 +603123,7 @@ _G.pg.base.expedition_data_template[1514008] = {
 
 
 _G.pg.base.expedition_data_template[1514009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm4",
 	type = 9,
 	time_limit = 120,
@@ -603988,7 +604046,7 @@ _G.pg.base.expedition_data_template[1520006] = {
 
 
 _G.pg.base.expedition_data_template[1520007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -604067,7 +604125,7 @@ _G.pg.base.expedition_data_template[1520007] = {
 
 
 _G.pg.base.expedition_data_template[1520008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -604146,7 +604204,7 @@ _G.pg.base.expedition_data_template[1520008] = {
 
 
 _G.pg.base.expedition_data_template[1520009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -604774,7 +604832,7 @@ _G.pg.base.expedition_data_template[1520106] = {
 
 
 _G.pg.base.expedition_data_template[1520107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -604853,7 +604911,7 @@ _G.pg.base.expedition_data_template[1520107] = {
 
 
 _G.pg.base.expedition_data_template[1520108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -604932,7 +604990,7 @@ _G.pg.base.expedition_data_template[1520108] = {
 
 
 _G.pg.base.expedition_data_template[1520109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -605560,7 +605618,7 @@ _G.pg.base.expedition_data_template[1520206] = {
 
 
 _G.pg.base.expedition_data_template[1520207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -605639,7 +605697,7 @@ _G.pg.base.expedition_data_template[1520207] = {
 
 
 _G.pg.base.expedition_data_template[1520208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -605718,7 +605776,7 @@ _G.pg.base.expedition_data_template[1520208] = {
 
 
 _G.pg.base.expedition_data_template[1520209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -606583,7 +606641,7 @@ _G.pg.base.expedition_data_template[1521006] = {
 
 
 _G.pg.base.expedition_data_template[1521007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -606662,7 +606720,7 @@ _G.pg.base.expedition_data_template[1521007] = {
 
 
 _G.pg.base.expedition_data_template[1521008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -606741,7 +606799,7 @@ _G.pg.base.expedition_data_template[1521008] = {
 
 
 _G.pg.base.expedition_data_template[1521009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -607369,7 +607427,7 @@ _G.pg.base.expedition_data_template[1521106] = {
 
 
 _G.pg.base.expedition_data_template[1521107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -607448,7 +607506,7 @@ _G.pg.base.expedition_data_template[1521107] = {
 
 
 _G.pg.base.expedition_data_template[1521108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -607527,7 +607585,7 @@ _G.pg.base.expedition_data_template[1521108] = {
 
 
 _G.pg.base.expedition_data_template[1521109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -608155,7 +608213,7 @@ _G.pg.base.expedition_data_template[1521206] = {
 
 
 _G.pg.base.expedition_data_template[1521207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -608234,7 +608292,7 @@ _G.pg.base.expedition_data_template[1521207] = {
 
 
 _G.pg.base.expedition_data_template[1521208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -608313,7 +608371,7 @@ _G.pg.base.expedition_data_template[1521208] = {
 
 
 _G.pg.base.expedition_data_template[1521209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -609494,7 +609552,7 @@ _G.pg.base.expedition_data_template[1522006] = {
 
 
 _G.pg.base.expedition_data_template[1522007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -609573,7 +609631,7 @@ _G.pg.base.expedition_data_template[1522007] = {
 
 
 _G.pg.base.expedition_data_template[1522008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -609652,7 +609710,7 @@ _G.pg.base.expedition_data_template[1522008] = {
 
 
 _G.pg.base.expedition_data_template[1522009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -610280,7 +610338,7 @@ _G.pg.base.expedition_data_template[1522106] = {
 
 
 _G.pg.base.expedition_data_template[1522107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -610359,7 +610417,7 @@ _G.pg.base.expedition_data_template[1522107] = {
 
 
 _G.pg.base.expedition_data_template[1522108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -610438,7 +610496,7 @@ _G.pg.base.expedition_data_template[1522108] = {
 
 
 _G.pg.base.expedition_data_template[1522109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -611066,7 +611124,7 @@ _G.pg.base.expedition_data_template[1522206] = {
 
 
 _G.pg.base.expedition_data_template[1522207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -611145,7 +611203,7 @@ _G.pg.base.expedition_data_template[1522207] = {
 
 
 _G.pg.base.expedition_data_template[1522208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -611224,7 +611282,7 @@ _G.pg.base.expedition_data_template[1522208] = {
 
 
 _G.pg.base.expedition_data_template[1522209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -612405,7 +612463,7 @@ _G.pg.base.expedition_data_template[1523006] = {
 
 
 _G.pg.base.expedition_data_template[1523007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -612484,7 +612542,7 @@ _G.pg.base.expedition_data_template[1523007] = {
 
 
 _G.pg.base.expedition_data_template[1523008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -612563,7 +612621,7 @@ _G.pg.base.expedition_data_template[1523008] = {
 
 
 _G.pg.base.expedition_data_template[1523009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -613191,7 +613249,7 @@ _G.pg.base.expedition_data_template[1523106] = {
 
 
 _G.pg.base.expedition_data_template[1523107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -613270,7 +613328,7 @@ _G.pg.base.expedition_data_template[1523107] = {
 
 
 _G.pg.base.expedition_data_template[1523108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -613349,7 +613407,7 @@ _G.pg.base.expedition_data_template[1523108] = {
 
 
 _G.pg.base.expedition_data_template[1523109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -613977,7 +614035,7 @@ _G.pg.base.expedition_data_template[1523206] = {
 
 
 _G.pg.base.expedition_data_template[1523207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -614056,7 +614114,7 @@ _G.pg.base.expedition_data_template[1523207] = {
 
 
 _G.pg.base.expedition_data_template[1523208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -614135,7 +614193,7 @@ _G.pg.base.expedition_data_template[1523208] = {
 
 
 _G.pg.base.expedition_data_template[1523209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -615474,7 +615532,7 @@ _G.pg.base.expedition_data_template[1524006] = {
 
 
 _G.pg.base.expedition_data_template[1524007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fogsrqz",
 	type = 7,
 	time_limit = 120,
@@ -615553,7 +615611,7 @@ _G.pg.base.expedition_data_template[1524007] = {
 
 
 _G.pg.base.expedition_data_template[1524008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fogsrqz",
 	type = 8,
 	time_limit = 120,
@@ -615632,7 +615690,7 @@ _G.pg.base.expedition_data_template[1524008] = {
 
 
 _G.pg.base.expedition_data_template[1524009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fogsrqz",
 	type = 9,
 	time_limit = 120,
@@ -616555,7 +616613,7 @@ _G.pg.base.expedition_data_template[1540006] = {
 
 
 _G.pg.base.expedition_data_template[1540007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idom_hm",
 	type = 7,
 	time_limit = 120,
@@ -616634,7 +616692,7 @@ _G.pg.base.expedition_data_template[1540007] = {
 
 
 _G.pg.base.expedition_data_template[1540008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idom_hm",
 	type = 8,
 	time_limit = 120,
@@ -616713,7 +616771,7 @@ _G.pg.base.expedition_data_template[1540008] = {
 
 
 _G.pg.base.expedition_data_template[1540009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idom_hm",
 	type = 9,
 	time_limit = 120,
@@ -617424,7 +617482,7 @@ _G.pg.base.expedition_data_template[1541006] = {
 
 
 _G.pg.base.expedition_data_template[1541007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idom_hm",
 	type = 7,
 	time_limit = 120,
@@ -617503,7 +617561,7 @@ _G.pg.base.expedition_data_template[1541007] = {
 
 
 _G.pg.base.expedition_data_template[1541008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idom_hm",
 	type = 8,
 	time_limit = 120,
@@ -617582,7 +617640,7 @@ _G.pg.base.expedition_data_template[1541008] = {
 
 
 _G.pg.base.expedition_data_template[1541009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idom_hm",
 	type = 9,
 	time_limit = 120,
@@ -618293,7 +618351,7 @@ _G.pg.base.expedition_data_template[1542006] = {
 
 
 _G.pg.base.expedition_data_template[1542007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idom_hm",
 	type = 7,
 	time_limit = 120,
@@ -618372,7 +618430,7 @@ _G.pg.base.expedition_data_template[1542007] = {
 
 
 _G.pg.base.expedition_data_template[1542008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idom_hm",
 	type = 8,
 	time_limit = 120,
@@ -618451,7 +618509,7 @@ _G.pg.base.expedition_data_template[1542008] = {
 
 
 _G.pg.base.expedition_data_template[1542009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idom_hm",
 	type = 9,
 	time_limit = 120,
@@ -619241,7 +619299,7 @@ _G.pg.base.expedition_data_template[1543006] = {
 
 
 _G.pg.base.expedition_data_template[1543007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idom_hm",
 	type = 7,
 	time_limit = 120,
@@ -619320,7 +619378,7 @@ _G.pg.base.expedition_data_template[1543007] = {
 
 
 _G.pg.base.expedition_data_template[1543008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idom_hm",
 	type = 8,
 	time_limit = 120,
@@ -619399,7 +619457,7 @@ _G.pg.base.expedition_data_template[1543008] = {
 
 
 _G.pg.base.expedition_data_template[1543009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idom_hm",
 	type = 9,
 	time_limit = 120,
@@ -620268,7 +620326,7 @@ _G.pg.base.expedition_data_template[1544006] = {
 
 
 _G.pg.base.expedition_data_template[1544007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idom_hm",
 	type = 7,
 	time_limit = 120,
@@ -620347,7 +620405,7 @@ _G.pg.base.expedition_data_template[1544007] = {
 
 
 _G.pg.base.expedition_data_template[1544008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idom_hm",
 	type = 8,
 	time_limit = 120,
@@ -620426,7 +620484,7 @@ _G.pg.base.expedition_data_template[1544008] = {
 
 
 _G.pg.base.expedition_data_template[1544009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idom_hm",
 	type = 9,
 	time_limit = 120,
@@ -621353,7 +621411,7 @@ _G.pg.base.expedition_data_template[1560006] = {
 
 
 _G.pg.base.expedition_data_template[1560007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -621432,7 +621490,7 @@ _G.pg.base.expedition_data_template[1560007] = {
 
 
 _G.pg.base.expedition_data_template[1560008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -621511,7 +621569,7 @@ _G.pg.base.expedition_data_template[1560008] = {
 
 
 _G.pg.base.expedition_data_template[1560009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -622139,7 +622197,7 @@ _G.pg.base.expedition_data_template[1560106] = {
 
 
 _G.pg.base.expedition_data_template[1560107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -622218,7 +622276,7 @@ _G.pg.base.expedition_data_template[1560107] = {
 
 
 _G.pg.base.expedition_data_template[1560108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -622297,7 +622355,7 @@ _G.pg.base.expedition_data_template[1560108] = {
 
 
 _G.pg.base.expedition_data_template[1560109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -622925,7 +622983,7 @@ _G.pg.base.expedition_data_template[1560206] = {
 
 
 _G.pg.base.expedition_data_template[1560207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -623004,7 +623062,7 @@ _G.pg.base.expedition_data_template[1560207] = {
 
 
 _G.pg.base.expedition_data_template[1560208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -623083,7 +623141,7 @@ _G.pg.base.expedition_data_template[1560208] = {
 
 
 _G.pg.base.expedition_data_template[1560209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -624177,7 +624235,7 @@ _G.pg.base.expedition_data_template[1561006] = {
 
 
 _G.pg.base.expedition_data_template[1561007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -624256,7 +624314,7 @@ _G.pg.base.expedition_data_template[1561007] = {
 
 
 _G.pg.base.expedition_data_template[1561008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -624335,7 +624393,7 @@ _G.pg.base.expedition_data_template[1561008] = {
 
 
 _G.pg.base.expedition_data_template[1561009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -624963,7 +625021,7 @@ _G.pg.base.expedition_data_template[1561106] = {
 
 
 _G.pg.base.expedition_data_template[1561107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -625042,7 +625100,7 @@ _G.pg.base.expedition_data_template[1561107] = {
 
 
 _G.pg.base.expedition_data_template[1561108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -625121,7 +625179,7 @@ _G.pg.base.expedition_data_template[1561108] = {
 
 
 _G.pg.base.expedition_data_template[1561109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -625749,7 +625807,7 @@ _G.pg.base.expedition_data_template[1561206] = {
 
 
 _G.pg.base.expedition_data_template[1561207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -625828,7 +625886,7 @@ _G.pg.base.expedition_data_template[1561207] = {
 
 
 _G.pg.base.expedition_data_template[1561208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -625907,7 +625965,7 @@ _G.pg.base.expedition_data_template[1561208] = {
 
 
 _G.pg.base.expedition_data_template[1561209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -627538,7 +627596,7 @@ _G.pg.base.expedition_data_template[1562006] = {
 
 
 _G.pg.base.expedition_data_template[1562007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -627617,7 +627675,7 @@ _G.pg.base.expedition_data_template[1562007] = {
 
 
 _G.pg.base.expedition_data_template[1562008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -627696,7 +627754,7 @@ _G.pg.base.expedition_data_template[1562008] = {
 
 
 _G.pg.base.expedition_data_template[1562009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -628324,7 +628382,7 @@ _G.pg.base.expedition_data_template[1562106] = {
 
 
 _G.pg.base.expedition_data_template[1562107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -628403,7 +628461,7 @@ _G.pg.base.expedition_data_template[1562107] = {
 
 
 _G.pg.base.expedition_data_template[1562108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -628482,7 +628540,7 @@ _G.pg.base.expedition_data_template[1562108] = {
 
 
 _G.pg.base.expedition_data_template[1562109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -629110,7 +629168,7 @@ _G.pg.base.expedition_data_template[1562206] = {
 
 
 _G.pg.base.expedition_data_template[1562207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -629189,7 +629247,7 @@ _G.pg.base.expedition_data_template[1562207] = {
 
 
 _G.pg.base.expedition_data_template[1562208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -629268,7 +629326,7 @@ _G.pg.base.expedition_data_template[1562208] = {
 
 
 _G.pg.base.expedition_data_template[1562209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -630599,7 +630657,7 @@ _G.pg.base.expedition_data_template[1563006] = {
 
 
 _G.pg.base.expedition_data_template[1563007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -630678,7 +630736,7 @@ _G.pg.base.expedition_data_template[1563007] = {
 
 
 _G.pg.base.expedition_data_template[1563008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -630757,7 +630815,7 @@ _G.pg.base.expedition_data_template[1563008] = {
 
 
 _G.pg.base.expedition_data_template[1563009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -631385,7 +631443,7 @@ _G.pg.base.expedition_data_template[1563106] = {
 
 
 _G.pg.base.expedition_data_template[1563107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -631464,7 +631522,7 @@ _G.pg.base.expedition_data_template[1563107] = {
 
 
 _G.pg.base.expedition_data_template[1563108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -631543,7 +631601,7 @@ _G.pg.base.expedition_data_template[1563108] = {
 
 
 _G.pg.base.expedition_data_template[1563109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -632171,7 +632229,7 @@ _G.pg.base.expedition_data_template[1563206] = {
 
 
 _G.pg.base.expedition_data_template[1563207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -632250,7 +632308,7 @@ _G.pg.base.expedition_data_template[1563207] = {
 
 
 _G.pg.base.expedition_data_template[1563208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -632329,7 +632387,7 @@ _G.pg.base.expedition_data_template[1563208] = {
 
 
 _G.pg.base.expedition_data_template[1563209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -634118,7 +634176,7 @@ _G.pg.base.expedition_data_template[1564006] = {
 
 
 _G.pg.base.expedition_data_template[1564007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -634197,7 +634255,7 @@ _G.pg.base.expedition_data_template[1564007] = {
 
 
 _G.pg.base.expedition_data_template[1564008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -634276,7 +634334,7 @@ _G.pg.base.expedition_data_template[1564008] = {
 
 
 _G.pg.base.expedition_data_template[1564009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -637973,7 +638031,7 @@ _G.pg.base.expedition_data_template[1590006] = {
 
 
 _G.pg.base.expedition_data_template[1590007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "gulite_hm",
 	type = 7,
 	time_limit = 120,
@@ -638052,7 +638110,7 @@ _G.pg.base.expedition_data_template[1590007] = {
 
 
 _G.pg.base.expedition_data_template[1590008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "gulite_hm",
 	type = 8,
 	time_limit = 120,
@@ -638131,7 +638189,7 @@ _G.pg.base.expedition_data_template[1590008] = {
 
 
 _G.pg.base.expedition_data_template[1590009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "gulite_hm",
 	type = 9,
 	time_limit = 120,
@@ -638842,7 +638900,7 @@ _G.pg.base.expedition_data_template[1591006] = {
 
 
 _G.pg.base.expedition_data_template[1591007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "gulite_hm",
 	type = 7,
 	time_limit = 120,
@@ -638921,7 +638979,7 @@ _G.pg.base.expedition_data_template[1591007] = {
 
 
 _G.pg.base.expedition_data_template[1591008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "gulite_hm",
 	type = 8,
 	time_limit = 120,
@@ -639000,7 +639058,7 @@ _G.pg.base.expedition_data_template[1591008] = {
 
 
 _G.pg.base.expedition_data_template[1591009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "gulite_hm",
 	type = 9,
 	time_limit = 120,
@@ -639711,7 +639769,7 @@ _G.pg.base.expedition_data_template[1592006] = {
 
 
 _G.pg.base.expedition_data_template[1592007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "gulite_hm",
 	type = 7,
 	time_limit = 120,
@@ -639790,7 +639848,7 @@ _G.pg.base.expedition_data_template[1592007] = {
 
 
 _G.pg.base.expedition_data_template[1592008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "gulite_hm",
 	type = 8,
 	time_limit = 120,
@@ -639869,7 +639927,7 @@ _G.pg.base.expedition_data_template[1592008] = {
 
 
 _G.pg.base.expedition_data_template[1592009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "gulite_hm",
 	type = 9,
 	time_limit = 120,
@@ -640659,7 +640717,7 @@ _G.pg.base.expedition_data_template[1593006] = {
 
 
 _G.pg.base.expedition_data_template[1593007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "gulite_hm",
 	type = 7,
 	time_limit = 120,
@@ -640738,7 +640796,7 @@ _G.pg.base.expedition_data_template[1593007] = {
 
 
 _G.pg.base.expedition_data_template[1593008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "gulite_hm",
 	type = 8,
 	time_limit = 120,
@@ -640817,7 +640875,7 @@ _G.pg.base.expedition_data_template[1593008] = {
 
 
 _G.pg.base.expedition_data_template[1593009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "gulite_hm",
 	type = 9,
 	time_limit = 120,
@@ -641911,7 +641969,7 @@ _G.pg.base.expedition_data_template[1594006] = {
 
 
 _G.pg.base.expedition_data_template[1594007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "gulite_hm",
 	type = 7,
 	time_limit = 120,
@@ -641990,7 +642048,7 @@ _G.pg.base.expedition_data_template[1594007] = {
 
 
 _G.pg.base.expedition_data_template[1594008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "gulite_hm",
 	type = 8,
 	time_limit = 120,
@@ -642069,7 +642127,7 @@ _G.pg.base.expedition_data_template[1594008] = {
 
 
 _G.pg.base.expedition_data_template[1594009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "gulite_hm",
 	type = 9,
 	time_limit = 120,
@@ -643286,7 +643344,7 @@ _G.pg.base.expedition_data_template[1600006] = {
 
 
 _G.pg.base.expedition_data_template[1600007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -643365,7 +643423,7 @@ _G.pg.base.expedition_data_template[1600007] = {
 
 
 _G.pg.base.expedition_data_template[1600008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -643444,7 +643502,7 @@ _G.pg.base.expedition_data_template[1600008] = {
 
 
 _G.pg.base.expedition_data_template[1600009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -644072,7 +644130,7 @@ _G.pg.base.expedition_data_template[1600106] = {
 
 
 _G.pg.base.expedition_data_template[1600107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -644151,7 +644209,7 @@ _G.pg.base.expedition_data_template[1600107] = {
 
 
 _G.pg.base.expedition_data_template[1600108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -644230,7 +644288,7 @@ _G.pg.base.expedition_data_template[1600108] = {
 
 
 _G.pg.base.expedition_data_template[1600109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -644858,7 +644916,7 @@ _G.pg.base.expedition_data_template[1600206] = {
 
 
 _G.pg.base.expedition_data_template[1600207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -644937,7 +644995,7 @@ _G.pg.base.expedition_data_template[1600207] = {
 
 
 _G.pg.base.expedition_data_template[1600208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -645016,7 +645074,7 @@ _G.pg.base.expedition_data_template[1600208] = {
 
 
 _G.pg.base.expedition_data_template[1600209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -645960,7 +646018,7 @@ _G.pg.base.expedition_data_template[1601006] = {
 
 
 _G.pg.base.expedition_data_template[1601007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -646039,7 +646097,7 @@ _G.pg.base.expedition_data_template[1601007] = {
 
 
 _G.pg.base.expedition_data_template[1601008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -646118,7 +646176,7 @@ _G.pg.base.expedition_data_template[1601008] = {
 
 
 _G.pg.base.expedition_data_template[1601009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -646746,7 +646804,7 @@ _G.pg.base.expedition_data_template[1601106] = {
 
 
 _G.pg.base.expedition_data_template[1601107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -646825,7 +646883,7 @@ _G.pg.base.expedition_data_template[1601107] = {
 
 
 _G.pg.base.expedition_data_template[1601108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -646904,7 +646962,7 @@ _G.pg.base.expedition_data_template[1601108] = {
 
 
 _G.pg.base.expedition_data_template[1601109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -647532,7 +647590,7 @@ _G.pg.base.expedition_data_template[1601206] = {
 
 
 _G.pg.base.expedition_data_template[1601207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -647611,7 +647669,7 @@ _G.pg.base.expedition_data_template[1601207] = {
 
 
 _G.pg.base.expedition_data_template[1601208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -647690,7 +647748,7 @@ _G.pg.base.expedition_data_template[1601208] = {
 
 
 _G.pg.base.expedition_data_template[1601209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -648940,7 +648998,7 @@ _G.pg.base.expedition_data_template[1601406] = {
 
 
 _G.pg.base.expedition_data_template[1601407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -648998,7 +649056,7 @@ _G.pg.base.expedition_data_template[1601407] = {
 
 
 _G.pg.base.expedition_data_template[1601408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -649056,7 +649114,7 @@ _G.pg.base.expedition_data_template[1601408] = {
 
 
 _G.pg.base.expedition_data_template[1601409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -649655,7 +649713,7 @@ _G.pg.base.expedition_data_template[1602006] = {
 
 
 _G.pg.base.expedition_data_template[1602007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -649734,7 +649792,7 @@ _G.pg.base.expedition_data_template[1602007] = {
 
 
 _G.pg.base.expedition_data_template[1602008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -649813,7 +649871,7 @@ _G.pg.base.expedition_data_template[1602008] = {
 
 
 _G.pg.base.expedition_data_template[1602009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -650441,7 +650499,7 @@ _G.pg.base.expedition_data_template[1602106] = {
 
 
 _G.pg.base.expedition_data_template[1602107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -650520,7 +650578,7 @@ _G.pg.base.expedition_data_template[1602107] = {
 
 
 _G.pg.base.expedition_data_template[1602108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -650599,7 +650657,7 @@ _G.pg.base.expedition_data_template[1602108] = {
 
 
 _G.pg.base.expedition_data_template[1602109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -651227,7 +651285,7 @@ _G.pg.base.expedition_data_template[1602206] = {
 
 
 _G.pg.base.expedition_data_template[1602207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -651306,7 +651364,7 @@ _G.pg.base.expedition_data_template[1602207] = {
 
 
 _G.pg.base.expedition_data_template[1602208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -651385,7 +651443,7 @@ _G.pg.base.expedition_data_template[1602208] = {
 
 
 _G.pg.base.expedition_data_template[1602209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -652566,7 +652624,7 @@ _G.pg.base.expedition_data_template[1603006] = {
 
 
 _G.pg.base.expedition_data_template[1603007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -652645,7 +652703,7 @@ _G.pg.base.expedition_data_template[1603007] = {
 
 
 _G.pg.base.expedition_data_template[1603008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -652724,7 +652782,7 @@ _G.pg.base.expedition_data_template[1603008] = {
 
 
 _G.pg.base.expedition_data_template[1603009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -653352,7 +653410,7 @@ _G.pg.base.expedition_data_template[1603106] = {
 
 
 _G.pg.base.expedition_data_template[1603107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -653431,7 +653489,7 @@ _G.pg.base.expedition_data_template[1603107] = {
 
 
 _G.pg.base.expedition_data_template[1603108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -653510,7 +653568,7 @@ _G.pg.base.expedition_data_template[1603108] = {
 
 
 _G.pg.base.expedition_data_template[1603109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -654138,7 +654196,7 @@ _G.pg.base.expedition_data_template[1603206] = {
 
 
 _G.pg.base.expedition_data_template[1603207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -654217,7 +654275,7 @@ _G.pg.base.expedition_data_template[1603207] = {
 
 
 _G.pg.base.expedition_data_template[1603208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -654296,7 +654354,7 @@ _G.pg.base.expedition_data_template[1603208] = {
 
 
 _G.pg.base.expedition_data_template[1603209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -655762,7 +655820,7 @@ _G.pg.base.expedition_data_template[1603406] = {
 
 
 _G.pg.base.expedition_data_template[1603407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -655820,7 +655878,7 @@ _G.pg.base.expedition_data_template[1603407] = {
 
 
 _G.pg.base.expedition_data_template[1603408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -655878,7 +655936,7 @@ _G.pg.base.expedition_data_template[1603408] = {
 
 
 _G.pg.base.expedition_data_template[1603409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -656477,7 +656535,7 @@ _G.pg.base.expedition_data_template[1604006] = {
 
 
 _G.pg.base.expedition_data_template[1604007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -656556,7 +656614,7 @@ _G.pg.base.expedition_data_template[1604007] = {
 
 
 _G.pg.base.expedition_data_template[1604008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -656635,7 +656693,7 @@ _G.pg.base.expedition_data_template[1604008] = {
 
 
 _G.pg.base.expedition_data_template[1604009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -657695,7 +657753,7 @@ _G.pg.base.expedition_data_template[1620006] = {
 
 
 _G.pg.base.expedition_data_template[1620007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -657774,7 +657832,7 @@ _G.pg.base.expedition_data_template[1620007] = {
 
 
 _G.pg.base.expedition_data_template[1620008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -657853,7 +657911,7 @@ _G.pg.base.expedition_data_template[1620008] = {
 
 
 _G.pg.base.expedition_data_template[1620009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -658481,7 +658539,7 @@ _G.pg.base.expedition_data_template[1620106] = {
 
 
 _G.pg.base.expedition_data_template[1620107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -658560,7 +658618,7 @@ _G.pg.base.expedition_data_template[1620107] = {
 
 
 _G.pg.base.expedition_data_template[1620108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -658639,7 +658697,7 @@ _G.pg.base.expedition_data_template[1620108] = {
 
 
 _G.pg.base.expedition_data_template[1620109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -659267,7 +659325,7 @@ _G.pg.base.expedition_data_template[1620206] = {
 
 
 _G.pg.base.expedition_data_template[1620207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -659346,7 +659404,7 @@ _G.pg.base.expedition_data_template[1620207] = {
 
 
 _G.pg.base.expedition_data_template[1620208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -659425,7 +659483,7 @@ _G.pg.base.expedition_data_template[1620208] = {
 
 
 _G.pg.base.expedition_data_template[1620209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -660314,7 +660372,7 @@ _G.pg.base.expedition_data_template[1621006] = {
 
 
 _G.pg.base.expedition_data_template[1621007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -660397,7 +660455,7 @@ _G.pg.base.expedition_data_template[1621007] = {
 
 
 _G.pg.base.expedition_data_template[1621008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -660480,7 +660538,7 @@ _G.pg.base.expedition_data_template[1621008] = {
 
 
 _G.pg.base.expedition_data_template[1621009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -661140,7 +661198,7 @@ _G.pg.base.expedition_data_template[1621106] = {
 
 
 _G.pg.base.expedition_data_template[1621107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -661223,7 +661281,7 @@ _G.pg.base.expedition_data_template[1621107] = {
 
 
 _G.pg.base.expedition_data_template[1621108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -661306,7 +661364,7 @@ _G.pg.base.expedition_data_template[1621108] = {
 
 
 _G.pg.base.expedition_data_template[1621109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -662045,7 +662103,7 @@ _G.pg.base.expedition_data_template[1621206] = {
 
 
 _G.pg.base.expedition_data_template[1621207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -662128,7 +662186,7 @@ _G.pg.base.expedition_data_template[1621207] = {
 
 
 _G.pg.base.expedition_data_template[1621208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -662211,7 +662269,7 @@ _G.pg.base.expedition_data_template[1621208] = {
 
 
 _G.pg.base.expedition_data_template[1621209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -663590,7 +663648,7 @@ _G.pg.base.expedition_data_template[1622006] = {
 
 
 _G.pg.base.expedition_data_template[1622007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -663669,7 +663727,7 @@ _G.pg.base.expedition_data_template[1622007] = {
 
 
 _G.pg.base.expedition_data_template[1622008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -663748,7 +663806,7 @@ _G.pg.base.expedition_data_template[1622008] = {
 
 
 _G.pg.base.expedition_data_template[1622009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -664376,7 +664434,7 @@ _G.pg.base.expedition_data_template[1622106] = {
 
 
 _G.pg.base.expedition_data_template[1622107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -664455,7 +664513,7 @@ _G.pg.base.expedition_data_template[1622107] = {
 
 
 _G.pg.base.expedition_data_template[1622108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -664534,7 +664592,7 @@ _G.pg.base.expedition_data_template[1622108] = {
 
 
 _G.pg.base.expedition_data_template[1622109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -665162,7 +665220,7 @@ _G.pg.base.expedition_data_template[1622206] = {
 
 
 _G.pg.base.expedition_data_template[1622207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -665241,7 +665299,7 @@ _G.pg.base.expedition_data_template[1622207] = {
 
 
 _G.pg.base.expedition_data_template[1622208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -665320,7 +665378,7 @@ _G.pg.base.expedition_data_template[1622208] = {
 
 
 _G.pg.base.expedition_data_template[1622209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -666446,7 +666504,7 @@ _G.pg.base.expedition_data_template[1623006] = {
 
 
 _G.pg.base.expedition_data_template[1623007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -666529,7 +666587,7 @@ _G.pg.base.expedition_data_template[1623007] = {
 
 
 _G.pg.base.expedition_data_template[1623008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -666612,7 +666670,7 @@ _G.pg.base.expedition_data_template[1623008] = {
 
 
 _G.pg.base.expedition_data_template[1623009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -667272,7 +667330,7 @@ _G.pg.base.expedition_data_template[1623106] = {
 
 
 _G.pg.base.expedition_data_template[1623107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -667355,7 +667413,7 @@ _G.pg.base.expedition_data_template[1623107] = {
 
 
 _G.pg.base.expedition_data_template[1623108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -667438,7 +667496,7 @@ _G.pg.base.expedition_data_template[1623108] = {
 
 
 _G.pg.base.expedition_data_template[1623109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -668177,7 +668235,7 @@ _G.pg.base.expedition_data_template[1623206] = {
 
 
 _G.pg.base.expedition_data_template[1623207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -668260,7 +668318,7 @@ _G.pg.base.expedition_data_template[1623207] = {
 
 
 _G.pg.base.expedition_data_template[1623208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -668343,7 +668401,7 @@ _G.pg.base.expedition_data_template[1623208] = {
 
 
 _G.pg.base.expedition_data_template[1623209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -669746,7 +669804,7 @@ _G.pg.base.expedition_data_template[1624006] = {
 
 
 _G.pg.base.expedition_data_template[1624007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -669829,7 +669887,7 @@ _G.pg.base.expedition_data_template[1624007] = {
 
 
 _G.pg.base.expedition_data_template[1624008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -669912,7 +669970,7 @@ _G.pg.base.expedition_data_template[1624008] = {
 
 
 _G.pg.base.expedition_data_template[1624009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -671017,7 +671075,7 @@ _G.pg.base.expedition_data_template[1630006] = {
 
 
 _G.pg.base.expedition_data_template[1630007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -671096,7 +671154,7 @@ _G.pg.base.expedition_data_template[1630007] = {
 
 
 _G.pg.base.expedition_data_template[1630008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -671175,7 +671233,7 @@ _G.pg.base.expedition_data_template[1630008] = {
 
 
 _G.pg.base.expedition_data_template[1630009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -671961,7 +672019,7 @@ _G.pg.base.expedition_data_template[1631006] = {
 
 
 _G.pg.base.expedition_data_template[1631007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -672040,7 +672098,7 @@ _G.pg.base.expedition_data_template[1631007] = {
 
 
 _G.pg.base.expedition_data_template[1631008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -672119,7 +672177,7 @@ _G.pg.base.expedition_data_template[1631008] = {
 
 
 _G.pg.base.expedition_data_template[1631009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -672905,7 +672963,7 @@ _G.pg.base.expedition_data_template[1632006] = {
 
 
 _G.pg.base.expedition_data_template[1632007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -672984,7 +673042,7 @@ _G.pg.base.expedition_data_template[1632007] = {
 
 
 _G.pg.base.expedition_data_template[1632008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -673063,7 +673121,7 @@ _G.pg.base.expedition_data_template[1632008] = {
 
 
 _G.pg.base.expedition_data_template[1632009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -673849,7 +673907,7 @@ _G.pg.base.expedition_data_template[1633006] = {
 
 
 _G.pg.base.expedition_data_template[1633007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -673928,7 +673986,7 @@ _G.pg.base.expedition_data_template[1633007] = {
 
 
 _G.pg.base.expedition_data_template[1633008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -674007,7 +674065,7 @@ _G.pg.base.expedition_data_template[1633008] = {
 
 
 _G.pg.base.expedition_data_template[1633009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -674793,7 +674851,7 @@ _G.pg.base.expedition_data_template[1634006] = {
 
 
 _G.pg.base.expedition_data_template[1634007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -674872,7 +674930,7 @@ _G.pg.base.expedition_data_template[1634007] = {
 
 
 _G.pg.base.expedition_data_template[1634008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -674951,7 +675009,7 @@ _G.pg.base.expedition_data_template[1634008] = {
 
 
 _G.pg.base.expedition_data_template[1634009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -675795,7 +675853,7 @@ _G.pg.base.expedition_data_template[1640006] = {
 
 
 _G.pg.base.expedition_data_template[1640007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 7,
 	time_limit = 120,
@@ -675874,7 +675932,7 @@ _G.pg.base.expedition_data_template[1640007] = {
 
 
 _G.pg.base.expedition_data_template[1640008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 8,
 	time_limit = 120,
@@ -675953,7 +676011,7 @@ _G.pg.base.expedition_data_template[1640008] = {
 
 
 _G.pg.base.expedition_data_template[1640009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 9,
 	time_limit = 120,
@@ -676506,7 +676564,7 @@ _G.pg.base.expedition_data_template[1640026] = {
 
 
 _G.pg.base.expedition_data_template[1640027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -676585,7 +676643,7 @@ _G.pg.base.expedition_data_template[1640027] = {
 
 
 _G.pg.base.expedition_data_template[1640028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -676664,7 +676722,7 @@ _G.pg.base.expedition_data_template[1640028] = {
 
 
 _G.pg.base.expedition_data_template[1640029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -677292,7 +677350,7 @@ _G.pg.base.expedition_data_template[1640106] = {
 
 
 _G.pg.base.expedition_data_template[1640107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -677371,7 +677429,7 @@ _G.pg.base.expedition_data_template[1640107] = {
 
 
 _G.pg.base.expedition_data_template[1640108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -677450,7 +677508,7 @@ _G.pg.base.expedition_data_template[1640108] = {
 
 
 _G.pg.base.expedition_data_template[1640109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -678078,7 +678136,7 @@ _G.pg.base.expedition_data_template[1640206] = {
 
 
 _G.pg.base.expedition_data_template[1640207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -678157,7 +678215,7 @@ _G.pg.base.expedition_data_template[1640207] = {
 
 
 _G.pg.base.expedition_data_template[1640208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -678236,7 +678294,7 @@ _G.pg.base.expedition_data_template[1640208] = {
 
 
 _G.pg.base.expedition_data_template[1640209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -679180,7 +679238,7 @@ _G.pg.base.expedition_data_template[1641006] = {
 
 
 _G.pg.base.expedition_data_template[1641007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 7,
 	time_limit = 120,
@@ -679259,7 +679317,7 @@ _G.pg.base.expedition_data_template[1641007] = {
 
 
 _G.pg.base.expedition_data_template[1641008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 8,
 	time_limit = 120,
@@ -679338,7 +679396,7 @@ _G.pg.base.expedition_data_template[1641008] = {
 
 
 _G.pg.base.expedition_data_template[1641009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 9,
 	time_limit = 120,
@@ -679891,7 +679949,7 @@ _G.pg.base.expedition_data_template[1641026] = {
 
 
 _G.pg.base.expedition_data_template[1641027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -679970,7 +680028,7 @@ _G.pg.base.expedition_data_template[1641027] = {
 
 
 _G.pg.base.expedition_data_template[1641028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -680049,7 +680107,7 @@ _G.pg.base.expedition_data_template[1641028] = {
 
 
 _G.pg.base.expedition_data_template[1641029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -680677,7 +680735,7 @@ _G.pg.base.expedition_data_template[1641106] = {
 
 
 _G.pg.base.expedition_data_template[1641107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -680756,7 +680814,7 @@ _G.pg.base.expedition_data_template[1641107] = {
 
 
 _G.pg.base.expedition_data_template[1641108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -680835,7 +680893,7 @@ _G.pg.base.expedition_data_template[1641108] = {
 
 
 _G.pg.base.expedition_data_template[1641109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -681463,7 +681521,7 @@ _G.pg.base.expedition_data_template[1641206] = {
 
 
 _G.pg.base.expedition_data_template[1641207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -681542,7 +681600,7 @@ _G.pg.base.expedition_data_template[1641207] = {
 
 
 _G.pg.base.expedition_data_template[1641208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -681621,7 +681679,7 @@ _G.pg.base.expedition_data_template[1641208] = {
 
 
 _G.pg.base.expedition_data_template[1641209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -682802,7 +682860,7 @@ _G.pg.base.expedition_data_template[1642006] = {
 
 
 _G.pg.base.expedition_data_template[1642007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 7,
 	time_limit = 120,
@@ -682881,7 +682939,7 @@ _G.pg.base.expedition_data_template[1642007] = {
 
 
 _G.pg.base.expedition_data_template[1642008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 8,
 	time_limit = 120,
@@ -682960,7 +683018,7 @@ _G.pg.base.expedition_data_template[1642008] = {
 
 
 _G.pg.base.expedition_data_template[1642009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 9,
 	time_limit = 120,
@@ -683513,7 +683571,7 @@ _G.pg.base.expedition_data_template[1642026] = {
 
 
 _G.pg.base.expedition_data_template[1642027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -683592,7 +683650,7 @@ _G.pg.base.expedition_data_template[1642027] = {
 
 
 _G.pg.base.expedition_data_template[1642028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -683671,7 +683729,7 @@ _G.pg.base.expedition_data_template[1642028] = {
 
 
 _G.pg.base.expedition_data_template[1642029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -684299,7 +684357,7 @@ _G.pg.base.expedition_data_template[1642106] = {
 
 
 _G.pg.base.expedition_data_template[1642107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -684378,7 +684436,7 @@ _G.pg.base.expedition_data_template[1642107] = {
 
 
 _G.pg.base.expedition_data_template[1642108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -684457,7 +684515,7 @@ _G.pg.base.expedition_data_template[1642108] = {
 
 
 _G.pg.base.expedition_data_template[1642109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -685085,7 +685143,7 @@ _G.pg.base.expedition_data_template[1642206] = {
 
 
 _G.pg.base.expedition_data_template[1642207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -685164,7 +685222,7 @@ _G.pg.base.expedition_data_template[1642207] = {
 
 
 _G.pg.base.expedition_data_template[1642208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -685243,7 +685301,7 @@ _G.pg.base.expedition_data_template[1642208] = {
 
 
 _G.pg.base.expedition_data_template[1642209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -686424,7 +686482,7 @@ _G.pg.base.expedition_data_template[1643006] = {
 
 
 _G.pg.base.expedition_data_template[1643007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 7,
 	time_limit = 120,
@@ -686503,7 +686561,7 @@ _G.pg.base.expedition_data_template[1643007] = {
 
 
 _G.pg.base.expedition_data_template[1643008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 8,
 	time_limit = 120,
@@ -686582,7 +686640,7 @@ _G.pg.base.expedition_data_template[1643008] = {
 
 
 _G.pg.base.expedition_data_template[1643009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownhm_dxsr",
 	type = 9,
 	time_limit = 120,
@@ -687135,7 +687193,7 @@ _G.pg.base.expedition_data_template[1643026] = {
 
 
 _G.pg.base.expedition_data_template[1643027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -687214,7 +687272,7 @@ _G.pg.base.expedition_data_template[1643027] = {
 
 
 _G.pg.base.expedition_data_template[1643028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -687293,7 +687351,7 @@ _G.pg.base.expedition_data_template[1643028] = {
 
 
 _G.pg.base.expedition_data_template[1643029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -687921,7 +687979,7 @@ _G.pg.base.expedition_data_template[1643106] = {
 
 
 _G.pg.base.expedition_data_template[1643107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -688000,7 +688058,7 @@ _G.pg.base.expedition_data_template[1643107] = {
 
 
 _G.pg.base.expedition_data_template[1643108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -688079,7 +688137,7 @@ _G.pg.base.expedition_data_template[1643108] = {
 
 
 _G.pg.base.expedition_data_template[1643109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -688707,7 +688765,7 @@ _G.pg.base.expedition_data_template[1643206] = {
 
 
 _G.pg.base.expedition_data_template[1643207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -688786,7 +688844,7 @@ _G.pg.base.expedition_data_template[1643207] = {
 
 
 _G.pg.base.expedition_data_template[1643208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -688865,7 +688923,7 @@ _G.pg.base.expedition_data_template[1643208] = {
 
 
 _G.pg.base.expedition_data_template[1643209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -690204,7 +690262,7 @@ _G.pg.base.expedition_data_template[1644006] = {
 
 
 _G.pg.base.expedition_data_template[1644007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -690283,7 +690341,7 @@ _G.pg.base.expedition_data_template[1644007] = {
 
 
 _G.pg.base.expedition_data_template[1644008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -690362,7 +690420,7 @@ _G.pg.base.expedition_data_template[1644008] = {
 
 
 _G.pg.base.expedition_data_template[1644009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -692118,7 +692176,7 @@ _G.pg.base.expedition_data_template[1650006] = {
 
 
 _G.pg.base.expedition_data_template[1650007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -692197,7 +692255,7 @@ _G.pg.base.expedition_data_template[1650007] = {
 
 
 _G.pg.base.expedition_data_template[1650008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -692276,7 +692334,7 @@ _G.pg.base.expedition_data_template[1650008] = {
 
 
 _G.pg.base.expedition_data_template[1650009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -692904,7 +692962,7 @@ _G.pg.base.expedition_data_template[1650106] = {
 
 
 _G.pg.base.expedition_data_template[1650107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -692983,7 +693041,7 @@ _G.pg.base.expedition_data_template[1650107] = {
 
 
 _G.pg.base.expedition_data_template[1650108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -693062,7 +693120,7 @@ _G.pg.base.expedition_data_template[1650108] = {
 
 
 _G.pg.base.expedition_data_template[1650109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -693690,7 +693748,7 @@ _G.pg.base.expedition_data_template[1650206] = {
 
 
 _G.pg.base.expedition_data_template[1650207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -693769,7 +693827,7 @@ _G.pg.base.expedition_data_template[1650207] = {
 
 
 _G.pg.base.expedition_data_template[1650208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -693848,7 +693906,7 @@ _G.pg.base.expedition_data_template[1650208] = {
 
 
 _G.pg.base.expedition_data_template[1650209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -694792,7 +694850,7 @@ _G.pg.base.expedition_data_template[1651006] = {
 
 
 _G.pg.base.expedition_data_template[1651007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -694871,7 +694929,7 @@ _G.pg.base.expedition_data_template[1651007] = {
 
 
 _G.pg.base.expedition_data_template[1651008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -694950,7 +695008,7 @@ _G.pg.base.expedition_data_template[1651008] = {
 
 
 _G.pg.base.expedition_data_template[1651009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -695578,7 +695636,7 @@ _G.pg.base.expedition_data_template[1651106] = {
 
 
 _G.pg.base.expedition_data_template[1651107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -695657,7 +695715,7 @@ _G.pg.base.expedition_data_template[1651107] = {
 
 
 _G.pg.base.expedition_data_template[1651108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -695736,7 +695794,7 @@ _G.pg.base.expedition_data_template[1651108] = {
 
 
 _G.pg.base.expedition_data_template[1651109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -696364,7 +696422,7 @@ _G.pg.base.expedition_data_template[1651206] = {
 
 
 _G.pg.base.expedition_data_template[1651207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -696443,7 +696501,7 @@ _G.pg.base.expedition_data_template[1651207] = {
 
 
 _G.pg.base.expedition_data_template[1651208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -696522,7 +696580,7 @@ _G.pg.base.expedition_data_template[1651208] = {
 
 
 _G.pg.base.expedition_data_template[1651209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -697075,7 +697133,7 @@ _G.pg.base.expedition_data_template[1651226] = {
 
 
 _G.pg.base.expedition_data_template[1651227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -697154,7 +697212,7 @@ _G.pg.base.expedition_data_template[1651227] = {
 
 
 _G.pg.base.expedition_data_template[1651228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -697233,7 +697291,7 @@ _G.pg.base.expedition_data_template[1651228] = {
 
 
 _G.pg.base.expedition_data_template[1651229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -698568,7 +698626,7 @@ _G.pg.base.expedition_data_template[1652006] = {
 
 
 _G.pg.base.expedition_data_template[1652007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -698647,7 +698705,7 @@ _G.pg.base.expedition_data_template[1652007] = {
 
 
 _G.pg.base.expedition_data_template[1652008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -698726,7 +698784,7 @@ _G.pg.base.expedition_data_template[1652008] = {
 
 
 _G.pg.base.expedition_data_template[1652009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -699354,7 +699412,7 @@ _G.pg.base.expedition_data_template[1652106] = {
 
 
 _G.pg.base.expedition_data_template[1652107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -699433,7 +699491,7 @@ _G.pg.base.expedition_data_template[1652107] = {
 
 
 _G.pg.base.expedition_data_template[1652108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -699512,7 +699570,7 @@ _G.pg.base.expedition_data_template[1652108] = {
 
 
 _G.pg.base.expedition_data_template[1652109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -700140,7 +700198,7 @@ _G.pg.base.expedition_data_template[1652206] = {
 
 
 _G.pg.base.expedition_data_template[1652207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -700219,7 +700277,7 @@ _G.pg.base.expedition_data_template[1652207] = {
 
 
 _G.pg.base.expedition_data_template[1652208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -700298,7 +700356,7 @@ _G.pg.base.expedition_data_template[1652208] = {
 
 
 _G.pg.base.expedition_data_template[1652209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -701479,7 +701537,7 @@ _G.pg.base.expedition_data_template[1653006] = {
 
 
 _G.pg.base.expedition_data_template[1653007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -701558,7 +701616,7 @@ _G.pg.base.expedition_data_template[1653007] = {
 
 
 _G.pg.base.expedition_data_template[1653008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -701637,7 +701695,7 @@ _G.pg.base.expedition_data_template[1653008] = {
 
 
 _G.pg.base.expedition_data_template[1653009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -702265,7 +702323,7 @@ _G.pg.base.expedition_data_template[1653106] = {
 
 
 _G.pg.base.expedition_data_template[1653107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -702344,7 +702402,7 @@ _G.pg.base.expedition_data_template[1653107] = {
 
 
 _G.pg.base.expedition_data_template[1653108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -702423,7 +702481,7 @@ _G.pg.base.expedition_data_template[1653108] = {
 
 
 _G.pg.base.expedition_data_template[1653109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -703051,7 +703109,7 @@ _G.pg.base.expedition_data_template[1653206] = {
 
 
 _G.pg.base.expedition_data_template[1653207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -703130,7 +703188,7 @@ _G.pg.base.expedition_data_template[1653207] = {
 
 
 _G.pg.base.expedition_data_template[1653208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -703209,7 +703267,7 @@ _G.pg.base.expedition_data_template[1653208] = {
 
 
 _G.pg.base.expedition_data_template[1653209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -703762,7 +703820,7 @@ _G.pg.base.expedition_data_template[1653226] = {
 
 
 _G.pg.base.expedition_data_template[1653227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -703841,7 +703899,7 @@ _G.pg.base.expedition_data_template[1653227] = {
 
 
 _G.pg.base.expedition_data_template[1653228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -703920,7 +703978,7 @@ _G.pg.base.expedition_data_template[1653228] = {
 
 
 _G.pg.base.expedition_data_template[1653229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -705413,7 +705471,7 @@ _G.pg.base.expedition_data_template[1654006] = {
 
 
 _G.pg.base.expedition_data_template[1654007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -705492,7 +705550,7 @@ _G.pg.base.expedition_data_template[1654007] = {
 
 
 _G.pg.base.expedition_data_template[1654008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -705571,7 +705629,7 @@ _G.pg.base.expedition_data_template[1654008] = {
 
 
 _G.pg.base.expedition_data_template[1654009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -706867,7 +706925,7 @@ _G.pg.base.expedition_data_template[1660006] = {
 
 
 _G.pg.base.expedition_data_template[1660007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -706946,7 +707004,7 @@ _G.pg.base.expedition_data_template[1660007] = {
 
 
 _G.pg.base.expedition_data_template[1660008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -707025,7 +707083,7 @@ _G.pg.base.expedition_data_template[1660008] = {
 
 
 _G.pg.base.expedition_data_template[1660009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -707724,7 +707782,7 @@ _G.pg.base.expedition_data_template[1660026] = {
 
 
 _G.pg.base.expedition_data_template[1660027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -707803,7 +707861,7 @@ _G.pg.base.expedition_data_template[1660027] = {
 
 
 _G.pg.base.expedition_data_template[1660028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -707882,7 +707940,7 @@ _G.pg.base.expedition_data_template[1660028] = {
 
 
 _G.pg.base.expedition_data_template[1660029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -708510,7 +708568,7 @@ _G.pg.base.expedition_data_template[1660106] = {
 
 
 _G.pg.base.expedition_data_template[1660107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -708589,7 +708647,7 @@ _G.pg.base.expedition_data_template[1660107] = {
 
 
 _G.pg.base.expedition_data_template[1660108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -708668,7 +708726,7 @@ _G.pg.base.expedition_data_template[1660108] = {
 
 
 _G.pg.base.expedition_data_template[1660109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -709367,7 +709425,7 @@ _G.pg.base.expedition_data_template[1660126] = {
 
 
 _G.pg.base.expedition_data_template[1660127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -709446,7 +709504,7 @@ _G.pg.base.expedition_data_template[1660127] = {
 
 
 _G.pg.base.expedition_data_template[1660128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -709525,7 +709583,7 @@ _G.pg.base.expedition_data_template[1660128] = {
 
 
 _G.pg.base.expedition_data_template[1660129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -710153,7 +710211,7 @@ _G.pg.base.expedition_data_template[1660206] = {
 
 
 _G.pg.base.expedition_data_template[1660207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -710232,7 +710290,7 @@ _G.pg.base.expedition_data_template[1660207] = {
 
 
 _G.pg.base.expedition_data_template[1660208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -710311,7 +710369,7 @@ _G.pg.base.expedition_data_template[1660208] = {
 
 
 _G.pg.base.expedition_data_template[1660209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -711010,7 +711068,7 @@ _G.pg.base.expedition_data_template[1660226] = {
 
 
 _G.pg.base.expedition_data_template[1660227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -711089,7 +711147,7 @@ _G.pg.base.expedition_data_template[1660227] = {
 
 
 _G.pg.base.expedition_data_template[1660228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -711168,7 +711226,7 @@ _G.pg.base.expedition_data_template[1660228] = {
 
 
 _G.pg.base.expedition_data_template[1660229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -712270,7 +712328,7 @@ _G.pg.base.expedition_data_template[1661006] = {
 
 
 _G.pg.base.expedition_data_template[1661007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -712349,7 +712407,7 @@ _G.pg.base.expedition_data_template[1661007] = {
 
 
 _G.pg.base.expedition_data_template[1661008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -712428,7 +712486,7 @@ _G.pg.base.expedition_data_template[1661008] = {
 
 
 _G.pg.base.expedition_data_template[1661009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -713127,7 +713185,7 @@ _G.pg.base.expedition_data_template[1661106] = {
 
 
 _G.pg.base.expedition_data_template[1661107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -713206,7 +713264,7 @@ _G.pg.base.expedition_data_template[1661107] = {
 
 
 _G.pg.base.expedition_data_template[1661108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -713285,7 +713343,7 @@ _G.pg.base.expedition_data_template[1661108] = {
 
 
 _G.pg.base.expedition_data_template[1661109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -713984,7 +714042,7 @@ _G.pg.base.expedition_data_template[1661206] = {
 
 
 _G.pg.base.expedition_data_template[1661207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -714063,7 +714121,7 @@ _G.pg.base.expedition_data_template[1661207] = {
 
 
 _G.pg.base.expedition_data_template[1661208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -714142,7 +714200,7 @@ _G.pg.base.expedition_data_template[1661208] = {
 
 
 _G.pg.base.expedition_data_template[1661209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -715315,7 +715373,7 @@ _G.pg.base.expedition_data_template[1662006] = {
 
 
 _G.pg.base.expedition_data_template[1662007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -715394,7 +715452,7 @@ _G.pg.base.expedition_data_template[1662007] = {
 
 
 _G.pg.base.expedition_data_template[1662008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -715473,7 +715531,7 @@ _G.pg.base.expedition_data_template[1662008] = {
 
 
 _G.pg.base.expedition_data_template[1662009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -716172,7 +716230,7 @@ _G.pg.base.expedition_data_template[1662026] = {
 
 
 _G.pg.base.expedition_data_template[1662027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -716251,7 +716309,7 @@ _G.pg.base.expedition_data_template[1662027] = {
 
 
 _G.pg.base.expedition_data_template[1662028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -716330,7 +716388,7 @@ _G.pg.base.expedition_data_template[1662028] = {
 
 
 _G.pg.base.expedition_data_template[1662029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -716958,7 +717016,7 @@ _G.pg.base.expedition_data_template[1662106] = {
 
 
 _G.pg.base.expedition_data_template[1662107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -717037,7 +717095,7 @@ _G.pg.base.expedition_data_template[1662107] = {
 
 
 _G.pg.base.expedition_data_template[1662108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -717116,7 +717174,7 @@ _G.pg.base.expedition_data_template[1662108] = {
 
 
 _G.pg.base.expedition_data_template[1662109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -717815,7 +717873,7 @@ _G.pg.base.expedition_data_template[1662126] = {
 
 
 _G.pg.base.expedition_data_template[1662127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -717894,7 +717952,7 @@ _G.pg.base.expedition_data_template[1662127] = {
 
 
 _G.pg.base.expedition_data_template[1662128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -717973,7 +718031,7 @@ _G.pg.base.expedition_data_template[1662128] = {
 
 
 _G.pg.base.expedition_data_template[1662129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -718601,7 +718659,7 @@ _G.pg.base.expedition_data_template[1662206] = {
 
 
 _G.pg.base.expedition_data_template[1662207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -718680,7 +718738,7 @@ _G.pg.base.expedition_data_template[1662207] = {
 
 
 _G.pg.base.expedition_data_template[1662208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -718759,7 +718817,7 @@ _G.pg.base.expedition_data_template[1662208] = {
 
 
 _G.pg.base.expedition_data_template[1662209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -719458,7 +719516,7 @@ _G.pg.base.expedition_data_template[1662226] = {
 
 
 _G.pg.base.expedition_data_template[1662227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -719537,7 +719595,7 @@ _G.pg.base.expedition_data_template[1662227] = {
 
 
 _G.pg.base.expedition_data_template[1662228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -719616,7 +719674,7 @@ _G.pg.base.expedition_data_template[1662228] = {
 
 
 _G.pg.base.expedition_data_template[1662229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -721192,7 +721250,7 @@ _G.pg.base.expedition_data_template[1663006] = {
 
 
 _G.pg.base.expedition_data_template[1663007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -721271,7 +721329,7 @@ _G.pg.base.expedition_data_template[1663007] = {
 
 
 _G.pg.base.expedition_data_template[1663008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -721350,7 +721408,7 @@ _G.pg.base.expedition_data_template[1663008] = {
 
 
 _G.pg.base.expedition_data_template[1663009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -722049,7 +722107,7 @@ _G.pg.base.expedition_data_template[1663106] = {
 
 
 _G.pg.base.expedition_data_template[1663107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -722128,7 +722186,7 @@ _G.pg.base.expedition_data_template[1663107] = {
 
 
 _G.pg.base.expedition_data_template[1663108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -722207,7 +722265,7 @@ _G.pg.base.expedition_data_template[1663108] = {
 
 
 _G.pg.base.expedition_data_template[1663109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -722906,7 +722964,7 @@ _G.pg.base.expedition_data_template[1663206] = {
 
 
 _G.pg.base.expedition_data_template[1663207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -722985,7 +723043,7 @@ _G.pg.base.expedition_data_template[1663207] = {
 
 
 _G.pg.base.expedition_data_template[1663208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -723064,7 +723122,7 @@ _G.pg.base.expedition_data_template[1663208] = {
 
 
 _G.pg.base.expedition_data_template[1663209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -724237,7 +724295,7 @@ _G.pg.base.expedition_data_template[1664006] = {
 
 
 _G.pg.base.expedition_data_template[1664007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -724316,7 +724374,7 @@ _G.pg.base.expedition_data_template[1664007] = {
 
 
 _G.pg.base.expedition_data_template[1664008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -724395,7 +724453,7 @@ _G.pg.base.expedition_data_template[1664008] = {
 
 
 _G.pg.base.expedition_data_template[1664009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -725389,7 +725447,7 @@ _G.pg.base.expedition_data_template[1670006] = {
 
 
 _G.pg.base.expedition_data_template[1670007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -725468,7 +725526,7 @@ _G.pg.base.expedition_data_template[1670007] = {
 
 
 _G.pg.base.expedition_data_template[1670008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -725547,7 +725605,7 @@ _G.pg.base.expedition_data_template[1670008] = {
 
 
 _G.pg.base.expedition_data_template[1670009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -726412,7 +726470,7 @@ _G.pg.base.expedition_data_template[1671006] = {
 
 
 _G.pg.base.expedition_data_template[1671007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -726491,7 +726549,7 @@ _G.pg.base.expedition_data_template[1671007] = {
 
 
 _G.pg.base.expedition_data_template[1671008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -726570,7 +726628,7 @@ _G.pg.base.expedition_data_template[1671008] = {
 
 
 _G.pg.base.expedition_data_template[1671009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -727435,7 +727493,7 @@ _G.pg.base.expedition_data_template[1672006] = {
 
 
 _G.pg.base.expedition_data_template[1672007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -727514,7 +727572,7 @@ _G.pg.base.expedition_data_template[1672007] = {
 
 
 _G.pg.base.expedition_data_template[1672008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -727593,7 +727651,7 @@ _G.pg.base.expedition_data_template[1672008] = {
 
 
 _G.pg.base.expedition_data_template[1672009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -728458,7 +728516,7 @@ _G.pg.base.expedition_data_template[1673006] = {
 
 
 _G.pg.base.expedition_data_template[1673007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -728537,7 +728595,7 @@ _G.pg.base.expedition_data_template[1673007] = {
 
 
 _G.pg.base.expedition_data_template[1673008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -728616,7 +728674,7 @@ _G.pg.base.expedition_data_template[1673008] = {
 
 
 _G.pg.base.expedition_data_template[1673009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -729323,7 +729381,7 @@ _G.pg.base.expedition_data_template[1674006] = {
 
 
 _G.pg.base.expedition_data_template[1674007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -729402,7 +729460,7 @@ _G.pg.base.expedition_data_template[1674007] = {
 
 
 _G.pg.base.expedition_data_template[1674008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -729481,7 +729539,7 @@ _G.pg.base.expedition_data_template[1674008] = {
 
 
 _G.pg.base.expedition_data_template[1674009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -730325,7 +730383,7 @@ _G.pg.base.expedition_data_template[1680006] = {
 
 
 _G.pg.base.expedition_data_template[1680007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -730404,7 +730462,7 @@ _G.pg.base.expedition_data_template[1680007] = {
 
 
 _G.pg.base.expedition_data_template[1680008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -730483,7 +730541,7 @@ _G.pg.base.expedition_data_template[1680008] = {
 
 
 _G.pg.base.expedition_data_template[1680009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -731111,7 +731169,7 @@ _G.pg.base.expedition_data_template[1680106] = {
 
 
 _G.pg.base.expedition_data_template[1680107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -731190,7 +731248,7 @@ _G.pg.base.expedition_data_template[1680107] = {
 
 
 _G.pg.base.expedition_data_template[1680108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -731269,7 +731327,7 @@ _G.pg.base.expedition_data_template[1680108] = {
 
 
 _G.pg.base.expedition_data_template[1680109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -731897,7 +731955,7 @@ _G.pg.base.expedition_data_template[1680206] = {
 
 
 _G.pg.base.expedition_data_template[1680207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -731976,7 +732034,7 @@ _G.pg.base.expedition_data_template[1680207] = {
 
 
 _G.pg.base.expedition_data_template[1680208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -732055,7 +732113,7 @@ _G.pg.base.expedition_data_template[1680208] = {
 
 
 _G.pg.base.expedition_data_template[1680209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -733236,7 +733294,7 @@ _G.pg.base.expedition_data_template[1681006] = {
 
 
 _G.pg.base.expedition_data_template[1681007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -733315,7 +733373,7 @@ _G.pg.base.expedition_data_template[1681007] = {
 
 
 _G.pg.base.expedition_data_template[1681008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -733394,7 +733452,7 @@ _G.pg.base.expedition_data_template[1681008] = {
 
 
 _G.pg.base.expedition_data_template[1681009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -734022,7 +734080,7 @@ _G.pg.base.expedition_data_template[1681106] = {
 
 
 _G.pg.base.expedition_data_template[1681107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -734101,7 +734159,7 @@ _G.pg.base.expedition_data_template[1681107] = {
 
 
 _G.pg.base.expedition_data_template[1681108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -734180,7 +734238,7 @@ _G.pg.base.expedition_data_template[1681108] = {
 
 
 _G.pg.base.expedition_data_template[1681109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -734808,7 +734866,7 @@ _G.pg.base.expedition_data_template[1681206] = {
 
 
 _G.pg.base.expedition_data_template[1681207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -734887,7 +734945,7 @@ _G.pg.base.expedition_data_template[1681207] = {
 
 
 _G.pg.base.expedition_data_template[1681208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -734966,7 +735024,7 @@ _G.pg.base.expedition_data_template[1681208] = {
 
 
 _G.pg.base.expedition_data_template[1681209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -736463,7 +736521,7 @@ _G.pg.base.expedition_data_template[1682006] = {
 
 
 _G.pg.base.expedition_data_template[1682007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -736542,7 +736600,7 @@ _G.pg.base.expedition_data_template[1682007] = {
 
 
 _G.pg.base.expedition_data_template[1682008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -736621,7 +736679,7 @@ _G.pg.base.expedition_data_template[1682008] = {
 
 
 _G.pg.base.expedition_data_template[1682009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -737249,7 +737307,7 @@ _G.pg.base.expedition_data_template[1682106] = {
 
 
 _G.pg.base.expedition_data_template[1682107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -737328,7 +737386,7 @@ _G.pg.base.expedition_data_template[1682107] = {
 
 
 _G.pg.base.expedition_data_template[1682108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -737407,7 +737465,7 @@ _G.pg.base.expedition_data_template[1682108] = {
 
 
 _G.pg.base.expedition_data_template[1682109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -738035,7 +738093,7 @@ _G.pg.base.expedition_data_template[1682206] = {
 
 
 _G.pg.base.expedition_data_template[1682207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -738114,7 +738172,7 @@ _G.pg.base.expedition_data_template[1682207] = {
 
 
 _G.pg.base.expedition_data_template[1682208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -738193,7 +738251,7 @@ _G.pg.base.expedition_data_template[1682208] = {
 
 
 _G.pg.base.expedition_data_template[1682209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -739532,7 +739590,7 @@ _G.pg.base.expedition_data_template[1683006] = {
 
 
 _G.pg.base.expedition_data_template[1683007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -739611,7 +739669,7 @@ _G.pg.base.expedition_data_template[1683007] = {
 
 
 _G.pg.base.expedition_data_template[1683008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -739690,7 +739748,7 @@ _G.pg.base.expedition_data_template[1683008] = {
 
 
 _G.pg.base.expedition_data_template[1683009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -740318,7 +740376,7 @@ _G.pg.base.expedition_data_template[1683106] = {
 
 
 _G.pg.base.expedition_data_template[1683107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -740397,7 +740455,7 @@ _G.pg.base.expedition_data_template[1683107] = {
 
 
 _G.pg.base.expedition_data_template[1683108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -740476,7 +740534,7 @@ _G.pg.base.expedition_data_template[1683108] = {
 
 
 _G.pg.base.expedition_data_template[1683109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -741104,7 +741162,7 @@ _G.pg.base.expedition_data_template[1683206] = {
 
 
 _G.pg.base.expedition_data_template[1683207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -741183,7 +741241,7 @@ _G.pg.base.expedition_data_template[1683207] = {
 
 
 _G.pg.base.expedition_data_template[1683208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -741262,7 +741320,7 @@ _G.pg.base.expedition_data_template[1683208] = {
 
 
 _G.pg.base.expedition_data_template[1683209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -742759,7 +742817,7 @@ _G.pg.base.expedition_data_template[1684006] = {
 
 
 _G.pg.base.expedition_data_template[1684007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -742838,7 +742896,7 @@ _G.pg.base.expedition_data_template[1684007] = {
 
 
 _G.pg.base.expedition_data_template[1684008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -742917,7 +742975,7 @@ _G.pg.base.expedition_data_template[1684008] = {
 
 
 _G.pg.base.expedition_data_template[1684009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -744214,7 +744272,7 @@ _G.pg.base.expedition_data_template[1690006] = {
 
 
 _G.pg.base.expedition_data_template[1690007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -744293,7 +744351,7 @@ _G.pg.base.expedition_data_template[1690007] = {
 
 
 _G.pg.base.expedition_data_template[1690008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -744372,7 +744430,7 @@ _G.pg.base.expedition_data_template[1690008] = {
 
 
 _G.pg.base.expedition_data_template[1690009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -745083,7 +745141,7 @@ _G.pg.base.expedition_data_template[1691006] = {
 
 
 _G.pg.base.expedition_data_template[1691007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -745162,7 +745220,7 @@ _G.pg.base.expedition_data_template[1691007] = {
 
 
 _G.pg.base.expedition_data_template[1691008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -745241,7 +745299,7 @@ _G.pg.base.expedition_data_template[1691008] = {
 
 
 _G.pg.base.expedition_data_template[1691009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -746031,7 +746089,7 @@ _G.pg.base.expedition_data_template[1692006] = {
 
 
 _G.pg.base.expedition_data_template[1692007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -746110,7 +746168,7 @@ _G.pg.base.expedition_data_template[1692007] = {
 
 
 _G.pg.base.expedition_data_template[1692008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -746189,7 +746247,7 @@ _G.pg.base.expedition_data_template[1692008] = {
 
 
 _G.pg.base.expedition_data_template[1692009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -746979,7 +747037,7 @@ _G.pg.base.expedition_data_template[1693006] = {
 
 
 _G.pg.base.expedition_data_template[1693007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -747058,7 +747116,7 @@ _G.pg.base.expedition_data_template[1693007] = {
 
 
 _G.pg.base.expedition_data_template[1693008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -747137,7 +747195,7 @@ _G.pg.base.expedition_data_template[1693008] = {
 
 
 _G.pg.base.expedition_data_template[1693009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -747643,7 +747701,7 @@ _G.pg.base.expedition_data_template[1693026] = {
 
 
 _G.pg.base.expedition_data_template[1693027] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -747701,7 +747759,7 @@ _G.pg.base.expedition_data_template[1693027] = {
 
 
 _G.pg.base.expedition_data_template[1693028] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -747759,7 +747817,7 @@ _G.pg.base.expedition_data_template[1693028] = {
 
 
 _G.pg.base.expedition_data_template[1693029] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -748769,7 +748827,7 @@ _G.pg.base.expedition_data_template[1694006] = {
 
 
 _G.pg.base.expedition_data_template[1694007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -748848,7 +748906,7 @@ _G.pg.base.expedition_data_template[1694007] = {
 
 
 _G.pg.base.expedition_data_template[1694008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -748927,7 +748985,7 @@ _G.pg.base.expedition_data_template[1694008] = {
 
 
 _G.pg.base.expedition_data_template[1694009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -749796,7 +749854,7 @@ _G.pg.base.expedition_data_template[1695006] = {
 
 
 _G.pg.base.expedition_data_template[1695007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -749875,7 +749933,7 @@ _G.pg.base.expedition_data_template[1695007] = {
 
 
 _G.pg.base.expedition_data_template[1695008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -749954,7 +750012,7 @@ _G.pg.base.expedition_data_template[1695008] = {
 
 
 _G.pg.base.expedition_data_template[1695009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -750802,7 +750860,7 @@ _G.pg.base.expedition_data_template[1696006] = {
 
 
 _G.pg.base.expedition_data_template[1696007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -750881,7 +750939,7 @@ _G.pg.base.expedition_data_template[1696007] = {
 
 
 _G.pg.base.expedition_data_template[1696008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -750960,7 +751018,7 @@ _G.pg.base.expedition_data_template[1696008] = {
 
 
 _G.pg.base.expedition_data_template[1696009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -751750,7 +751808,7 @@ _G.pg.base.expedition_data_template[1697006] = {
 
 
 _G.pg.base.expedition_data_template[1697007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -751829,7 +751887,7 @@ _G.pg.base.expedition_data_template[1697007] = {
 
 
 _G.pg.base.expedition_data_template[1697008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -751908,7 +751966,7 @@ _G.pg.base.expedition_data_template[1697008] = {
 
 
 _G.pg.base.expedition_data_template[1697009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -752698,7 +752756,7 @@ _G.pg.base.expedition_data_template[1698006] = {
 
 
 _G.pg.base.expedition_data_template[1698007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -752777,7 +752835,7 @@ _G.pg.base.expedition_data_template[1698007] = {
 
 
 _G.pg.base.expedition_data_template[1698008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -752856,7 +752914,7 @@ _G.pg.base.expedition_data_template[1698008] = {
 
 
 _G.pg.base.expedition_data_template[1698009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -753646,7 +753704,7 @@ _G.pg.base.expedition_data_template[1699006] = {
 
 
 _G.pg.base.expedition_data_template[1699007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 7,
 	time_limit = 120,
@@ -753725,7 +753783,7 @@ _G.pg.base.expedition_data_template[1699007] = {
 
 
 _G.pg.base.expedition_data_template[1699008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 8,
 	time_limit = 120,
@@ -753804,7 +753862,7 @@ _G.pg.base.expedition_data_template[1699008] = {
 
 
 _G.pg.base.expedition_data_template[1699009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_hm",
 	type = 9,
 	time_limit = 120,
@@ -754594,7 +754652,7 @@ _G.pg.base.expedition_data_template[1700006] = {
 
 
 _G.pg.base.expedition_data_template[1700007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -754673,7 +754731,7 @@ _G.pg.base.expedition_data_template[1700007] = {
 
 
 _G.pg.base.expedition_data_template[1700008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -754752,7 +754810,7 @@ _G.pg.base.expedition_data_template[1700008] = {
 
 
 _G.pg.base.expedition_data_template[1700009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -755380,7 +755438,7 @@ _G.pg.base.expedition_data_template[1700106] = {
 
 
 _G.pg.base.expedition_data_template[1700107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -755459,7 +755517,7 @@ _G.pg.base.expedition_data_template[1700107] = {
 
 
 _G.pg.base.expedition_data_template[1700108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -755538,7 +755596,7 @@ _G.pg.base.expedition_data_template[1700108] = {
 
 
 _G.pg.base.expedition_data_template[1700109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -756166,7 +756224,7 @@ _G.pg.base.expedition_data_template[1700206] = {
 
 
 _G.pg.base.expedition_data_template[1700207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -756245,7 +756303,7 @@ _G.pg.base.expedition_data_template[1700207] = {
 
 
 _G.pg.base.expedition_data_template[1700208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -756324,7 +756382,7 @@ _G.pg.base.expedition_data_template[1700208] = {
 
 
 _G.pg.base.expedition_data_template[1700209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -757663,7 +757721,7 @@ _G.pg.base.expedition_data_template[1701006] = {
 
 
 _G.pg.base.expedition_data_template[1701007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -757742,7 +757800,7 @@ _G.pg.base.expedition_data_template[1701007] = {
 
 
 _G.pg.base.expedition_data_template[1701008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -757821,7 +757879,7 @@ _G.pg.base.expedition_data_template[1701008] = {
 
 
 _G.pg.base.expedition_data_template[1701009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -758449,7 +758507,7 @@ _G.pg.base.expedition_data_template[1701106] = {
 
 
 _G.pg.base.expedition_data_template[1701107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -758528,7 +758586,7 @@ _G.pg.base.expedition_data_template[1701107] = {
 
 
 _G.pg.base.expedition_data_template[1701108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -758607,7 +758665,7 @@ _G.pg.base.expedition_data_template[1701108] = {
 
 
 _G.pg.base.expedition_data_template[1701109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -759235,7 +759293,7 @@ _G.pg.base.expedition_data_template[1701206] = {
 
 
 _G.pg.base.expedition_data_template[1701207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -759314,7 +759372,7 @@ _G.pg.base.expedition_data_template[1701207] = {
 
 
 _G.pg.base.expedition_data_template[1701208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -759393,7 +759451,7 @@ _G.pg.base.expedition_data_template[1701208] = {
 
 
 _G.pg.base.expedition_data_template[1701209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -760653,7 +760711,7 @@ _G.pg.base.expedition_data_template[1702006] = {
 
 
 _G.pg.base.expedition_data_template[1702007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -760732,7 +760790,7 @@ _G.pg.base.expedition_data_template[1702007] = {
 
 
 _G.pg.base.expedition_data_template[1702008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -760811,7 +760869,7 @@ _G.pg.base.expedition_data_template[1702008] = {
 
 
 _G.pg.base.expedition_data_template[1702009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -761439,7 +761497,7 @@ _G.pg.base.expedition_data_template[1702106] = {
 
 
 _G.pg.base.expedition_data_template[1702107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -761518,7 +761576,7 @@ _G.pg.base.expedition_data_template[1702107] = {
 
 
 _G.pg.base.expedition_data_template[1702108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -761597,7 +761655,7 @@ _G.pg.base.expedition_data_template[1702108] = {
 
 
 _G.pg.base.expedition_data_template[1702109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -762225,7 +762283,7 @@ _G.pg.base.expedition_data_template[1702206] = {
 
 
 _G.pg.base.expedition_data_template[1702207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -762304,7 +762362,7 @@ _G.pg.base.expedition_data_template[1702207] = {
 
 
 _G.pg.base.expedition_data_template[1702208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -762383,7 +762441,7 @@ _G.pg.base.expedition_data_template[1702208] = {
 
 
 _G.pg.base.expedition_data_template[1702209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -763722,7 +763780,7 @@ _G.pg.base.expedition_data_template[1703006] = {
 
 
 _G.pg.base.expedition_data_template[1703007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -763801,7 +763859,7 @@ _G.pg.base.expedition_data_template[1703007] = {
 
 
 _G.pg.base.expedition_data_template[1703008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -763880,7 +763938,7 @@ _G.pg.base.expedition_data_template[1703008] = {
 
 
 _G.pg.base.expedition_data_template[1703009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -764508,7 +764566,7 @@ _G.pg.base.expedition_data_template[1703106] = {
 
 
 _G.pg.base.expedition_data_template[1703107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -764587,7 +764645,7 @@ _G.pg.base.expedition_data_template[1703107] = {
 
 
 _G.pg.base.expedition_data_template[1703108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -764666,7 +764724,7 @@ _G.pg.base.expedition_data_template[1703108] = {
 
 
 _G.pg.base.expedition_data_template[1703109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -765294,7 +765352,7 @@ _G.pg.base.expedition_data_template[1703206] = {
 
 
 _G.pg.base.expedition_data_template[1703207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -765373,7 +765431,7 @@ _G.pg.base.expedition_data_template[1703207] = {
 
 
 _G.pg.base.expedition_data_template[1703208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -765452,7 +765510,7 @@ _G.pg.base.expedition_data_template[1703208] = {
 
 
 _G.pg.base.expedition_data_template[1703209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -766712,7 +766770,7 @@ _G.pg.base.expedition_data_template[1704006] = {
 
 
 _G.pg.base.expedition_data_template[1704007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -766791,7 +766849,7 @@ _G.pg.base.expedition_data_template[1704007] = {
 
 
 _G.pg.base.expedition_data_template[1704008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -766870,7 +766928,7 @@ _G.pg.base.expedition_data_template[1704008] = {
 
 
 _G.pg.base.expedition_data_template[1704009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -768009,7 +768067,7 @@ _G.pg.base.expedition_data_template[1710006] = {
 
 
 _G.pg.base.expedition_data_template[1710007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -768088,7 +768146,7 @@ _G.pg.base.expedition_data_template[1710007] = {
 
 
 _G.pg.base.expedition_data_template[1710008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -768167,7 +768225,7 @@ _G.pg.base.expedition_data_template[1710008] = {
 
 
 _G.pg.base.expedition_data_template[1710009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -768795,7 +768853,7 @@ _G.pg.base.expedition_data_template[1710106] = {
 
 
 _G.pg.base.expedition_data_template[1710107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -768874,7 +768932,7 @@ _G.pg.base.expedition_data_template[1710107] = {
 
 
 _G.pg.base.expedition_data_template[1710108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -768953,7 +769011,7 @@ _G.pg.base.expedition_data_template[1710108] = {
 
 
 _G.pg.base.expedition_data_template[1710109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -769581,7 +769639,7 @@ _G.pg.base.expedition_data_template[1710206] = {
 
 
 _G.pg.base.expedition_data_template[1710207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -769660,7 +769718,7 @@ _G.pg.base.expedition_data_template[1710207] = {
 
 
 _G.pg.base.expedition_data_template[1710208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -769739,7 +769797,7 @@ _G.pg.base.expedition_data_template[1710208] = {
 
 
 _G.pg.base.expedition_data_template[1710209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -770841,7 +770899,7 @@ _G.pg.base.expedition_data_template[1711006] = {
 
 
 _G.pg.base.expedition_data_template[1711007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -770920,7 +770978,7 @@ _G.pg.base.expedition_data_template[1711007] = {
 
 
 _G.pg.base.expedition_data_template[1711008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -770999,7 +771057,7 @@ _G.pg.base.expedition_data_template[1711008] = {
 
 
 _G.pg.base.expedition_data_template[1711009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -771627,7 +771685,7 @@ _G.pg.base.expedition_data_template[1711106] = {
 
 
 _G.pg.base.expedition_data_template[1711107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -771706,7 +771764,7 @@ _G.pg.base.expedition_data_template[1711107] = {
 
 
 _G.pg.base.expedition_data_template[1711108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -771785,7 +771843,7 @@ _G.pg.base.expedition_data_template[1711108] = {
 
 
 _G.pg.base.expedition_data_template[1711109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -772413,7 +772471,7 @@ _G.pg.base.expedition_data_template[1711206] = {
 
 
 _G.pg.base.expedition_data_template[1711207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -772492,7 +772550,7 @@ _G.pg.base.expedition_data_template[1711207] = {
 
 
 _G.pg.base.expedition_data_template[1711208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -772571,7 +772629,7 @@ _G.pg.base.expedition_data_template[1711208] = {
 
 
 _G.pg.base.expedition_data_template[1711209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -773673,7 +773731,7 @@ _G.pg.base.expedition_data_template[1712006] = {
 
 
 _G.pg.base.expedition_data_template[1712007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -773752,7 +773810,7 @@ _G.pg.base.expedition_data_template[1712007] = {
 
 
 _G.pg.base.expedition_data_template[1712008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -773831,7 +773889,7 @@ _G.pg.base.expedition_data_template[1712008] = {
 
 
 _G.pg.base.expedition_data_template[1712009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -774459,7 +774517,7 @@ _G.pg.base.expedition_data_template[1712106] = {
 
 
 _G.pg.base.expedition_data_template[1712107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -774538,7 +774596,7 @@ _G.pg.base.expedition_data_template[1712107] = {
 
 
 _G.pg.base.expedition_data_template[1712108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -774617,7 +774675,7 @@ _G.pg.base.expedition_data_template[1712108] = {
 
 
 _G.pg.base.expedition_data_template[1712109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -775245,7 +775303,7 @@ _G.pg.base.expedition_data_template[1712206] = {
 
 
 _G.pg.base.expedition_data_template[1712207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -775324,7 +775382,7 @@ _G.pg.base.expedition_data_template[1712207] = {
 
 
 _G.pg.base.expedition_data_template[1712208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -775403,7 +775461,7 @@ _G.pg.base.expedition_data_template[1712208] = {
 
 
 _G.pg.base.expedition_data_template[1712209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -776505,7 +776563,7 @@ _G.pg.base.expedition_data_template[1713006] = {
 
 
 _G.pg.base.expedition_data_template[1713007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -776584,7 +776642,7 @@ _G.pg.base.expedition_data_template[1713007] = {
 
 
 _G.pg.base.expedition_data_template[1713008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -776663,7 +776721,7 @@ _G.pg.base.expedition_data_template[1713008] = {
 
 
 _G.pg.base.expedition_data_template[1713009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -777291,7 +777349,7 @@ _G.pg.base.expedition_data_template[1713106] = {
 
 
 _G.pg.base.expedition_data_template[1713107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -777370,7 +777428,7 @@ _G.pg.base.expedition_data_template[1713107] = {
 
 
 _G.pg.base.expedition_data_template[1713108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -777449,7 +777507,7 @@ _G.pg.base.expedition_data_template[1713108] = {
 
 
 _G.pg.base.expedition_data_template[1713109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -778077,7 +778135,7 @@ _G.pg.base.expedition_data_template[1713206] = {
 
 
 _G.pg.base.expedition_data_template[1713207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -778156,7 +778214,7 @@ _G.pg.base.expedition_data_template[1713207] = {
 
 
 _G.pg.base.expedition_data_template[1713208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -778235,7 +778293,7 @@ _G.pg.base.expedition_data_template[1713208] = {
 
 
 _G.pg.base.expedition_data_template[1713209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -779495,7 +779553,7 @@ _G.pg.base.expedition_data_template[1714006] = {
 
 
 _G.pg.base.expedition_data_template[1714007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -779574,7 +779632,7 @@ _G.pg.base.expedition_data_template[1714007] = {
 
 
 _G.pg.base.expedition_data_template[1714008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -779653,7 +779711,7 @@ _G.pg.base.expedition_data_template[1714008] = {
 
 
 _G.pg.base.expedition_data_template[1714009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -781917,7 +781975,7 @@ _G.pg.base.expedition_data_template[1720006] = {
 
 
 _G.pg.base.expedition_data_template[1720007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -781996,7 +782054,7 @@ _G.pg.base.expedition_data_template[1720007] = {
 
 
 _G.pg.base.expedition_data_template[1720008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -782075,7 +782133,7 @@ _G.pg.base.expedition_data_template[1720008] = {
 
 
 _G.pg.base.expedition_data_template[1720009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -782703,7 +782761,7 @@ _G.pg.base.expedition_data_template[1720106] = {
 
 
 _G.pg.base.expedition_data_template[1720107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -782782,7 +782840,7 @@ _G.pg.base.expedition_data_template[1720107] = {
 
 
 _G.pg.base.expedition_data_template[1720108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -782861,7 +782919,7 @@ _G.pg.base.expedition_data_template[1720108] = {
 
 
 _G.pg.base.expedition_data_template[1720109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -783489,7 +783547,7 @@ _G.pg.base.expedition_data_template[1720126] = {
 
 
 _G.pg.base.expedition_data_template[1720127] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -783568,7 +783626,7 @@ _G.pg.base.expedition_data_template[1720127] = {
 
 
 _G.pg.base.expedition_data_template[1720128] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -783647,7 +783705,7 @@ _G.pg.base.expedition_data_template[1720128] = {
 
 
 _G.pg.base.expedition_data_template[1720129] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -784267,7 +784325,7 @@ _G.pg.base.expedition_data_template[1720206] = {
 
 
 _G.pg.base.expedition_data_template[1720207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -784346,7 +784404,7 @@ _G.pg.base.expedition_data_template[1720207] = {
 
 
 _G.pg.base.expedition_data_template[1720208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -784425,7 +784483,7 @@ _G.pg.base.expedition_data_template[1720208] = {
 
 
 _G.pg.base.expedition_data_template[1720209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -785053,7 +785111,7 @@ _G.pg.base.expedition_data_template[1720226] = {
 
 
 _G.pg.base.expedition_data_template[1720227] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -785132,7 +785190,7 @@ _G.pg.base.expedition_data_template[1720227] = {
 
 
 _G.pg.base.expedition_data_template[1720228] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -785211,7 +785269,7 @@ _G.pg.base.expedition_data_template[1720228] = {
 
 
 _G.pg.base.expedition_data_template[1720229] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -786159,7 +786217,7 @@ _G.pg.base.expedition_data_template[1721006] = {
 
 
 _G.pg.base.expedition_data_template[1721007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -786238,7 +786296,7 @@ _G.pg.base.expedition_data_template[1721007] = {
 
 
 _G.pg.base.expedition_data_template[1721008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -786317,7 +786375,7 @@ _G.pg.base.expedition_data_template[1721008] = {
 
 
 _G.pg.base.expedition_data_template[1721009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -786945,7 +787003,7 @@ _G.pg.base.expedition_data_template[1721106] = {
 
 
 _G.pg.base.expedition_data_template[1721107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -787024,7 +787082,7 @@ _G.pg.base.expedition_data_template[1721107] = {
 
 
 _G.pg.base.expedition_data_template[1721108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -787103,7 +787161,7 @@ _G.pg.base.expedition_data_template[1721108] = {
 
 
 _G.pg.base.expedition_data_template[1721109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -787731,7 +787789,7 @@ _G.pg.base.expedition_data_template[1721126] = {
 
 
 _G.pg.base.expedition_data_template[1721127] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -787810,7 +787868,7 @@ _G.pg.base.expedition_data_template[1721127] = {
 
 
 _G.pg.base.expedition_data_template[1721128] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -787889,7 +787947,7 @@ _G.pg.base.expedition_data_template[1721128] = {
 
 
 _G.pg.base.expedition_data_template[1721129] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -788442,7 +788500,7 @@ _G.pg.base.expedition_data_template[1721206] = {
 
 
 _G.pg.base.expedition_data_template[1721207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -788521,7 +788579,7 @@ _G.pg.base.expedition_data_template[1721207] = {
 
 
 _G.pg.base.expedition_data_template[1721208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -788600,7 +788658,7 @@ _G.pg.base.expedition_data_template[1721208] = {
 
 
 _G.pg.base.expedition_data_template[1721209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -789228,7 +789286,7 @@ _G.pg.base.expedition_data_template[1721226] = {
 
 
 _G.pg.base.expedition_data_template[1721227] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -789307,7 +789365,7 @@ _G.pg.base.expedition_data_template[1721227] = {
 
 
 _G.pg.base.expedition_data_template[1721228] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -789386,7 +789444,7 @@ _G.pg.base.expedition_data_template[1721228] = {
 
 
 _G.pg.base.expedition_data_template[1721229] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -790638,7 +790696,7 @@ _G.pg.base.expedition_data_template[1722006] = {
 
 
 _G.pg.base.expedition_data_template[1722007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -790717,7 +790775,7 @@ _G.pg.base.expedition_data_template[1722007] = {
 
 
 _G.pg.base.expedition_data_template[1722008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -790796,7 +790854,7 @@ _G.pg.base.expedition_data_template[1722008] = {
 
 
 _G.pg.base.expedition_data_template[1722009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -791424,7 +791482,7 @@ _G.pg.base.expedition_data_template[1722106] = {
 
 
 _G.pg.base.expedition_data_template[1722107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -791503,7 +791561,7 @@ _G.pg.base.expedition_data_template[1722107] = {
 
 
 _G.pg.base.expedition_data_template[1722108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -791582,7 +791640,7 @@ _G.pg.base.expedition_data_template[1722108] = {
 
 
 _G.pg.base.expedition_data_template[1722109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -792210,7 +792268,7 @@ _G.pg.base.expedition_data_template[1722126] = {
 
 
 _G.pg.base.expedition_data_template[1722127] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -792289,7 +792347,7 @@ _G.pg.base.expedition_data_template[1722127] = {
 
 
 _G.pg.base.expedition_data_template[1722128] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -792368,7 +792426,7 @@ _G.pg.base.expedition_data_template[1722128] = {
 
 
 _G.pg.base.expedition_data_template[1722129] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -792988,7 +793046,7 @@ _G.pg.base.expedition_data_template[1722206] = {
 
 
 _G.pg.base.expedition_data_template[1722207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -793067,7 +793125,7 @@ _G.pg.base.expedition_data_template[1722207] = {
 
 
 _G.pg.base.expedition_data_template[1722208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -793146,7 +793204,7 @@ _G.pg.base.expedition_data_template[1722208] = {
 
 
 _G.pg.base.expedition_data_template[1722209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -793774,7 +793832,7 @@ _G.pg.base.expedition_data_template[1722226] = {
 
 
 _G.pg.base.expedition_data_template[1722227] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -793853,7 +793911,7 @@ _G.pg.base.expedition_data_template[1722227] = {
 
 
 _G.pg.base.expedition_data_template[1722228] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -793932,7 +793990,7 @@ _G.pg.base.expedition_data_template[1722228] = {
 
 
 _G.pg.base.expedition_data_template[1722229] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -795038,7 +795096,7 @@ _G.pg.base.expedition_data_template[1723006] = {
 
 
 _G.pg.base.expedition_data_template[1723007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -795117,7 +795175,7 @@ _G.pg.base.expedition_data_template[1723007] = {
 
 
 _G.pg.base.expedition_data_template[1723008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -795196,7 +795254,7 @@ _G.pg.base.expedition_data_template[1723008] = {
 
 
 _G.pg.base.expedition_data_template[1723009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -795824,7 +795882,7 @@ _G.pg.base.expedition_data_template[1723106] = {
 
 
 _G.pg.base.expedition_data_template[1723107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -795903,7 +795961,7 @@ _G.pg.base.expedition_data_template[1723107] = {
 
 
 _G.pg.base.expedition_data_template[1723108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -795982,7 +796040,7 @@ _G.pg.base.expedition_data_template[1723108] = {
 
 
 _G.pg.base.expedition_data_template[1723109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -796610,7 +796668,7 @@ _G.pg.base.expedition_data_template[1723126] = {
 
 
 _G.pg.base.expedition_data_template[1723127] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -796689,7 +796747,7 @@ _G.pg.base.expedition_data_template[1723127] = {
 
 
 _G.pg.base.expedition_data_template[1723128] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -796768,7 +796826,7 @@ _G.pg.base.expedition_data_template[1723128] = {
 
 
 _G.pg.base.expedition_data_template[1723129] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -797321,7 +797379,7 @@ _G.pg.base.expedition_data_template[1723206] = {
 
 
 _G.pg.base.expedition_data_template[1723207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -797400,7 +797458,7 @@ _G.pg.base.expedition_data_template[1723207] = {
 
 
 _G.pg.base.expedition_data_template[1723208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -797479,7 +797537,7 @@ _G.pg.base.expedition_data_template[1723208] = {
 
 
 _G.pg.base.expedition_data_template[1723209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -798107,7 +798165,7 @@ _G.pg.base.expedition_data_template[1723226] = {
 
 
 _G.pg.base.expedition_data_template[1723227] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -798186,7 +798244,7 @@ _G.pg.base.expedition_data_template[1723227] = {
 
 
 _G.pg.base.expedition_data_template[1723228] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -798265,7 +798323,7 @@ _G.pg.base.expedition_data_template[1723228] = {
 
 
 _G.pg.base.expedition_data_template[1723229] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -799517,7 +799575,7 @@ _G.pg.base.expedition_data_template[1724006] = {
 
 
 _G.pg.base.expedition_data_template[1724007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -799596,7 +799654,7 @@ _G.pg.base.expedition_data_template[1724007] = {
 
 
 _G.pg.base.expedition_data_template[1724008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -799675,7 +799733,7 @@ _G.pg.base.expedition_data_template[1724008] = {
 
 
 _G.pg.base.expedition_data_template[1724009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -801146,7 +801204,7 @@ _G.pg.base.expedition_data_template[1730006] = {
 
 
 _G.pg.base.expedition_data_template[1730007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -801225,7 +801283,7 @@ _G.pg.base.expedition_data_template[1730007] = {
 
 
 _G.pg.base.expedition_data_template[1730008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -801304,7 +801362,7 @@ _G.pg.base.expedition_data_template[1730008] = {
 
 
 _G.pg.base.expedition_data_template[1730009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -802015,7 +802073,7 @@ _G.pg.base.expedition_data_template[1731006] = {
 
 
 _G.pg.base.expedition_data_template[1731007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -802094,7 +802152,7 @@ _G.pg.base.expedition_data_template[1731007] = {
 
 
 _G.pg.base.expedition_data_template[1731008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -802173,7 +802231,7 @@ _G.pg.base.expedition_data_template[1731008] = {
 
 
 _G.pg.base.expedition_data_template[1731009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -802963,7 +803021,7 @@ _G.pg.base.expedition_data_template[1732006] = {
 
 
 _G.pg.base.expedition_data_template[1732007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -803042,7 +803100,7 @@ _G.pg.base.expedition_data_template[1732007] = {
 
 
 _G.pg.base.expedition_data_template[1732008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -803121,7 +803179,7 @@ _G.pg.base.expedition_data_template[1732008] = {
 
 
 _G.pg.base.expedition_data_template[1732009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -803832,7 +803890,7 @@ _G.pg.base.expedition_data_template[1740006] = {
 
 
 _G.pg.base.expedition_data_template[1740007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -803911,7 +803969,7 @@ _G.pg.base.expedition_data_template[1740007] = {
 
 
 _G.pg.base.expedition_data_template[1740008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -803990,7 +804048,7 @@ _G.pg.base.expedition_data_template[1740008] = {
 
 
 _G.pg.base.expedition_data_template[1740009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -804618,7 +804676,7 @@ _G.pg.base.expedition_data_template[1740106] = {
 
 
 _G.pg.base.expedition_data_template[1740107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 7,
 	time_limit = 120,
@@ -804697,7 +804755,7 @@ _G.pg.base.expedition_data_template[1740107] = {
 
 
 _G.pg.base.expedition_data_template[1740108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 8,
 	time_limit = 120,
@@ -804776,7 +804834,7 @@ _G.pg.base.expedition_data_template[1740108] = {
 
 
 _G.pg.base.expedition_data_template[1740109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 9,
 	time_limit = 120,
@@ -805404,7 +805462,7 @@ _G.pg.base.expedition_data_template[1740206] = {
 
 
 _G.pg.base.expedition_data_template[1740207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 7,
 	time_limit = 120,
@@ -805483,7 +805541,7 @@ _G.pg.base.expedition_data_template[1740207] = {
 
 
 _G.pg.base.expedition_data_template[1740208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 8,
 	time_limit = 120,
@@ -805562,7 +805620,7 @@ _G.pg.base.expedition_data_template[1740208] = {
 
 
 _G.pg.base.expedition_data_template[1740209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 9,
 	time_limit = 120,
@@ -806190,7 +806248,7 @@ _G.pg.base.expedition_data_template[1740226] = {
 
 
 _G.pg.base.expedition_data_template[1740227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -806269,7 +806327,7 @@ _G.pg.base.expedition_data_template[1740227] = {
 
 
 _G.pg.base.expedition_data_template[1740228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -806348,7 +806406,7 @@ _G.pg.base.expedition_data_template[1740228] = {
 
 
 _G.pg.base.expedition_data_template[1740229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -807296,7 +807354,7 @@ _G.pg.base.expedition_data_template[1741006] = {
 
 
 _G.pg.base.expedition_data_template[1741007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -807375,7 +807433,7 @@ _G.pg.base.expedition_data_template[1741007] = {
 
 
 _G.pg.base.expedition_data_template[1741008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -807454,7 +807512,7 @@ _G.pg.base.expedition_data_template[1741008] = {
 
 
 _G.pg.base.expedition_data_template[1741009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -808082,7 +808140,7 @@ _G.pg.base.expedition_data_template[1741106] = {
 
 
 _G.pg.base.expedition_data_template[1741107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -808161,7 +808219,7 @@ _G.pg.base.expedition_data_template[1741107] = {
 
 
 _G.pg.base.expedition_data_template[1741108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -808240,7 +808298,7 @@ _G.pg.base.expedition_data_template[1741108] = {
 
 
 _G.pg.base.expedition_data_template[1741109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -808868,7 +808926,7 @@ _G.pg.base.expedition_data_template[1741206] = {
 
 
 _G.pg.base.expedition_data_template[1741207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -808947,7 +809005,7 @@ _G.pg.base.expedition_data_template[1741207] = {
 
 
 _G.pg.base.expedition_data_template[1741208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -809026,7 +809084,7 @@ _G.pg.base.expedition_data_template[1741208] = {
 
 
 _G.pg.base.expedition_data_template[1741209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -809970,7 +810028,7 @@ _G.pg.base.expedition_data_template[1742006] = {
 
 
 _G.pg.base.expedition_data_template[1742007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -810049,7 +810107,7 @@ _G.pg.base.expedition_data_template[1742007] = {
 
 
 _G.pg.base.expedition_data_template[1742008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -810128,7 +810186,7 @@ _G.pg.base.expedition_data_template[1742008] = {
 
 
 _G.pg.base.expedition_data_template[1742009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -810756,7 +810814,7 @@ _G.pg.base.expedition_data_template[1742106] = {
 
 
 _G.pg.base.expedition_data_template[1742107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 7,
 	time_limit = 120,
@@ -810835,7 +810893,7 @@ _G.pg.base.expedition_data_template[1742107] = {
 
 
 _G.pg.base.expedition_data_template[1742108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 8,
 	time_limit = 120,
@@ -810914,7 +810972,7 @@ _G.pg.base.expedition_data_template[1742108] = {
 
 
 _G.pg.base.expedition_data_template[1742109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 9,
 	time_limit = 120,
@@ -811542,7 +811600,7 @@ _G.pg.base.expedition_data_template[1742206] = {
 
 
 _G.pg.base.expedition_data_template[1742207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 7,
 	time_limit = 120,
@@ -811621,7 +811679,7 @@ _G.pg.base.expedition_data_template[1742207] = {
 
 
 _G.pg.base.expedition_data_template[1742208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 8,
 	time_limit = 120,
@@ -811700,7 +811758,7 @@ _G.pg.base.expedition_data_template[1742208] = {
 
 
 _G.pg.base.expedition_data_template[1742209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 9,
 	time_limit = 120,
@@ -812328,7 +812386,7 @@ _G.pg.base.expedition_data_template[1742226] = {
 
 
 _G.pg.base.expedition_data_template[1742227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -812407,7 +812465,7 @@ _G.pg.base.expedition_data_template[1742227] = {
 
 
 _G.pg.base.expedition_data_template[1742228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -812486,7 +812544,7 @@ _G.pg.base.expedition_data_template[1742228] = {
 
 
 _G.pg.base.expedition_data_template[1742229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -813434,7 +813492,7 @@ _G.pg.base.expedition_data_template[1743006] = {
 
 
 _G.pg.base.expedition_data_template[1743007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -813513,7 +813571,7 @@ _G.pg.base.expedition_data_template[1743007] = {
 
 
 _G.pg.base.expedition_data_template[1743008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -813592,7 +813650,7 @@ _G.pg.base.expedition_data_template[1743008] = {
 
 
 _G.pg.base.expedition_data_template[1743009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -814220,7 +814278,7 @@ _G.pg.base.expedition_data_template[1743106] = {
 
 
 _G.pg.base.expedition_data_template[1743107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -814299,7 +814357,7 @@ _G.pg.base.expedition_data_template[1743107] = {
 
 
 _G.pg.base.expedition_data_template[1743108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -814378,7 +814436,7 @@ _G.pg.base.expedition_data_template[1743108] = {
 
 
 _G.pg.base.expedition_data_template[1743109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -815006,7 +815064,7 @@ _G.pg.base.expedition_data_template[1743206] = {
 
 
 _G.pg.base.expedition_data_template[1743207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -815085,7 +815143,7 @@ _G.pg.base.expedition_data_template[1743207] = {
 
 
 _G.pg.base.expedition_data_template[1743208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -815164,7 +815222,7 @@ _G.pg.base.expedition_data_template[1743208] = {
 
 
 _G.pg.base.expedition_data_template[1743209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -816108,7 +816166,7 @@ _G.pg.base.expedition_data_template[1744006] = {
 
 
 _G.pg.base.expedition_data_template[1744007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 7,
 	time_limit = 120,
@@ -816187,7 +816245,7 @@ _G.pg.base.expedition_data_template[1744007] = {
 
 
 _G.pg.base.expedition_data_template[1744008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 8,
 	time_limit = 120,
@@ -816266,7 +816324,7 @@ _G.pg.base.expedition_data_template[1744008] = {
 
 
 _G.pg.base.expedition_data_template[1744009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_hm",
 	type = 9,
 	time_limit = 120,
@@ -817326,7 +817384,7 @@ _G.pg.base.expedition_data_template[1750006] = {
 
 
 _G.pg.base.expedition_data_template[1750007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -817405,7 +817463,7 @@ _G.pg.base.expedition_data_template[1750007] = {
 
 
 _G.pg.base.expedition_data_template[1750008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -817484,7 +817542,7 @@ _G.pg.base.expedition_data_template[1750008] = {
 
 
 _G.pg.base.expedition_data_template[1750009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -818112,7 +818170,7 @@ _G.pg.base.expedition_data_template[1750106] = {
 
 
 _G.pg.base.expedition_data_template[1750107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -818191,7 +818249,7 @@ _G.pg.base.expedition_data_template[1750107] = {
 
 
 _G.pg.base.expedition_data_template[1750108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -818270,7 +818328,7 @@ _G.pg.base.expedition_data_template[1750108] = {
 
 
 _G.pg.base.expedition_data_template[1750109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -818898,7 +818956,7 @@ _G.pg.base.expedition_data_template[1750206] = {
 
 
 _G.pg.base.expedition_data_template[1750207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -818977,7 +819035,7 @@ _G.pg.base.expedition_data_template[1750207] = {
 
 
 _G.pg.base.expedition_data_template[1750208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -819056,7 +819114,7 @@ _G.pg.base.expedition_data_template[1750208] = {
 
 
 _G.pg.base.expedition_data_template[1750209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -820079,7 +820137,7 @@ _G.pg.base.expedition_data_template[1751006] = {
 
 
 _G.pg.base.expedition_data_template[1751007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -820158,7 +820216,7 @@ _G.pg.base.expedition_data_template[1751007] = {
 
 
 _G.pg.base.expedition_data_template[1751008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -820237,7 +820295,7 @@ _G.pg.base.expedition_data_template[1751008] = {
 
 
 _G.pg.base.expedition_data_template[1751009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -820865,7 +820923,7 @@ _G.pg.base.expedition_data_template[1751106] = {
 
 
 _G.pg.base.expedition_data_template[1751107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -820944,7 +821002,7 @@ _G.pg.base.expedition_data_template[1751107] = {
 
 
 _G.pg.base.expedition_data_template[1751108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -821023,7 +821081,7 @@ _G.pg.base.expedition_data_template[1751108] = {
 
 
 _G.pg.base.expedition_data_template[1751109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -821651,7 +821709,7 @@ _G.pg.base.expedition_data_template[1751206] = {
 
 
 _G.pg.base.expedition_data_template[1751207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -821730,7 +821788,7 @@ _G.pg.base.expedition_data_template[1751207] = {
 
 
 _G.pg.base.expedition_data_template[1751208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -821809,7 +821867,7 @@ _G.pg.base.expedition_data_template[1751208] = {
 
 
 _G.pg.base.expedition_data_template[1751209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -822832,7 +822890,7 @@ _G.pg.base.expedition_data_template[1752006] = {
 
 
 _G.pg.base.expedition_data_template[1752007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -822911,7 +822969,7 @@ _G.pg.base.expedition_data_template[1752007] = {
 
 
 _G.pg.base.expedition_data_template[1752008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -822990,7 +823048,7 @@ _G.pg.base.expedition_data_template[1752008] = {
 
 
 _G.pg.base.expedition_data_template[1752009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -823618,7 +823676,7 @@ _G.pg.base.expedition_data_template[1752106] = {
 
 
 _G.pg.base.expedition_data_template[1752107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -823697,7 +823755,7 @@ _G.pg.base.expedition_data_template[1752107] = {
 
 
 _G.pg.base.expedition_data_template[1752108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -823776,7 +823834,7 @@ _G.pg.base.expedition_data_template[1752108] = {
 
 
 _G.pg.base.expedition_data_template[1752109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -824404,7 +824462,7 @@ _G.pg.base.expedition_data_template[1752206] = {
 
 
 _G.pg.base.expedition_data_template[1752207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srdx_hm",
 	type = 7,
 	time_limit = 120,
@@ -824483,7 +824541,7 @@ _G.pg.base.expedition_data_template[1752207] = {
 
 
 _G.pg.base.expedition_data_template[1752208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srdx_hm",
 	type = 8,
 	time_limit = 120,
@@ -824562,7 +824620,7 @@ _G.pg.base.expedition_data_template[1752208] = {
 
 
 _G.pg.base.expedition_data_template[1752209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srdx_hm",
 	type = 9,
 	time_limit = 120,
@@ -825585,7 +825643,7 @@ _G.pg.base.expedition_data_template[1753006] = {
 
 
 _G.pg.base.expedition_data_template[1753007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -825664,7 +825722,7 @@ _G.pg.base.expedition_data_template[1753007] = {
 
 
 _G.pg.base.expedition_data_template[1753008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -825743,7 +825801,7 @@ _G.pg.base.expedition_data_template[1753008] = {
 
 
 _G.pg.base.expedition_data_template[1753009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -826371,7 +826429,7 @@ _G.pg.base.expedition_data_template[1753106] = {
 
 
 _G.pg.base.expedition_data_template[1753107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -826450,7 +826508,7 @@ _G.pg.base.expedition_data_template[1753107] = {
 
 
 _G.pg.base.expedition_data_template[1753108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -826529,7 +826587,7 @@ _G.pg.base.expedition_data_template[1753108] = {
 
 
 _G.pg.base.expedition_data_template[1753109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -827157,7 +827215,7 @@ _G.pg.base.expedition_data_template[1753206] = {
 
 
 _G.pg.base.expedition_data_template[1753207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -827236,7 +827294,7 @@ _G.pg.base.expedition_data_template[1753207] = {
 
 
 _G.pg.base.expedition_data_template[1753208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -827315,7 +827373,7 @@ _G.pg.base.expedition_data_template[1753208] = {
 
 
 _G.pg.base.expedition_data_template[1753209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -828417,7 +828475,7 @@ _G.pg.base.expedition_data_template[1754006] = {
 
 
 _G.pg.base.expedition_data_template[1754007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -828496,7 +828554,7 @@ _G.pg.base.expedition_data_template[1754007] = {
 
 
 _G.pg.base.expedition_data_template[1754008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -828575,7 +828633,7 @@ _G.pg.base.expedition_data_template[1754008] = {
 
 
 _G.pg.base.expedition_data_template[1754009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -834059,7 +834117,7 @@ _G.pg.base.expedition_data_template[1765006] = {
 
 
 _G.pg.base.expedition_data_template[1765007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm0",
 	type = 7,
 	time_limit = 120,
@@ -834138,7 +834196,7 @@ _G.pg.base.expedition_data_template[1765007] = {
 
 
 _G.pg.base.expedition_data_template[1765008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm0",
 	type = 8,
 	time_limit = 120,
@@ -834217,7 +834275,7 @@ _G.pg.base.expedition_data_template[1765008] = {
 
 
 _G.pg.base.expedition_data_template[1765009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm0",
 	type = 9,
 	time_limit = 120,
@@ -836150,7 +836208,7 @@ _G.pg.base.expedition_data_template[1770006] = {
 
 
 _G.pg.base.expedition_data_template[1770007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 7,
 	time_limit = 120,
@@ -836229,7 +836287,7 @@ _G.pg.base.expedition_data_template[1770007] = {
 
 
 _G.pg.base.expedition_data_template[1770008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 8,
 	time_limit = 120,
@@ -836308,7 +836366,7 @@ _G.pg.base.expedition_data_template[1770008] = {
 
 
 _G.pg.base.expedition_data_template[1770009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -837098,7 +837156,7 @@ _G.pg.base.expedition_data_template[1771006] = {
 
 
 _G.pg.base.expedition_data_template[1771007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 7,
 	time_limit = 120,
@@ -837177,7 +837235,7 @@ _G.pg.base.expedition_data_template[1771007] = {
 
 
 _G.pg.base.expedition_data_template[1771008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 8,
 	time_limit = 120,
@@ -837256,7 +837314,7 @@ _G.pg.base.expedition_data_template[1771008] = {
 
 
 _G.pg.base.expedition_data_template[1771009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -838125,7 +838183,7 @@ _G.pg.base.expedition_data_template[1772006] = {
 
 
 _G.pg.base.expedition_data_template[1772007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 7,
 	time_limit = 120,
@@ -838204,7 +838262,7 @@ _G.pg.base.expedition_data_template[1772007] = {
 
 
 _G.pg.base.expedition_data_template[1772008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 8,
 	time_limit = 120,
@@ -838283,7 +838341,7 @@ _G.pg.base.expedition_data_template[1772008] = {
 
 
 _G.pg.base.expedition_data_template[1772009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -839152,7 +839210,7 @@ _G.pg.base.expedition_data_template[1773006] = {
 
 
 _G.pg.base.expedition_data_template[1773007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 7,
 	time_limit = 120,
@@ -839231,7 +839289,7 @@ _G.pg.base.expedition_data_template[1773007] = {
 
 
 _G.pg.base.expedition_data_template[1773008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 8,
 	time_limit = 120,
@@ -839310,7 +839368,7 @@ _G.pg.base.expedition_data_template[1773008] = {
 
 
 _G.pg.base.expedition_data_template[1773009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -840179,7 +840237,7 @@ _G.pg.base.expedition_data_template[1774006] = {
 
 
 _G.pg.base.expedition_data_template[1774007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 7,
 	time_limit = 120,
@@ -840258,7 +840316,7 @@ _G.pg.base.expedition_data_template[1774007] = {
 
 
 _G.pg.base.expedition_data_template[1774008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 8,
 	time_limit = 120,
@@ -840337,7 +840395,7 @@ _G.pg.base.expedition_data_template[1774008] = {
 
 
 _G.pg.base.expedition_data_template[1774009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -841206,7 +841264,7 @@ _G.pg.base.expedition_data_template[1775006] = {
 
 
 _G.pg.base.expedition_data_template[1775007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 7,
 	time_limit = 120,
@@ -841285,7 +841343,7 @@ _G.pg.base.expedition_data_template[1775007] = {
 
 
 _G.pg.base.expedition_data_template[1775008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 8,
 	time_limit = 120,
@@ -841364,7 +841422,7 @@ _G.pg.base.expedition_data_template[1775008] = {
 
 
 _G.pg.base.expedition_data_template[1775009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -841917,7 +841975,7 @@ _G.pg.base.expedition_data_template[1775305] = {
 
 
 _G.pg.base.expedition_data_template[1775306] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "shanluan_hm",
 	type = 9,
 	time_limit = 120,
@@ -842897,7 +842955,7 @@ _G.pg.base.expedition_data_template[1780006] = {
 
 
 _G.pg.base.expedition_data_template[1780007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -842976,7 +843034,7 @@ _G.pg.base.expedition_data_template[1780007] = {
 
 
 _G.pg.base.expedition_data_template[1780008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -843055,7 +843113,7 @@ _G.pg.base.expedition_data_template[1780008] = {
 
 
 _G.pg.base.expedition_data_template[1780009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -843683,7 +843741,7 @@ _G.pg.base.expedition_data_template[1780106] = {
 
 
 _G.pg.base.expedition_data_template[1780107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -843762,7 +843820,7 @@ _G.pg.base.expedition_data_template[1780107] = {
 
 
 _G.pg.base.expedition_data_template[1780108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -843841,7 +843899,7 @@ _G.pg.base.expedition_data_template[1780108] = {
 
 
 _G.pg.base.expedition_data_template[1780109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -844469,7 +844527,7 @@ _G.pg.base.expedition_data_template[1780206] = {
 
 
 _G.pg.base.expedition_data_template[1780207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -844548,7 +844606,7 @@ _G.pg.base.expedition_data_template[1780207] = {
 
 
 _G.pg.base.expedition_data_template[1780208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -844627,7 +844685,7 @@ _G.pg.base.expedition_data_template[1780208] = {
 
 
 _G.pg.base.expedition_data_template[1780209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -845492,7 +845550,7 @@ _G.pg.base.expedition_data_template[1781006] = {
 
 
 _G.pg.base.expedition_data_template[1781007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "udf_hm1",
 	type = 7,
 	time_limit = 120,
@@ -845571,7 +845629,7 @@ _G.pg.base.expedition_data_template[1781007] = {
 
 
 _G.pg.base.expedition_data_template[1781008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "udf_hm1",
 	type = 8,
 	time_limit = 120,
@@ -845650,7 +845708,7 @@ _G.pg.base.expedition_data_template[1781008] = {
 
 
 _G.pg.base.expedition_data_template[1781009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "udf_hm1",
 	type = 9,
 	time_limit = 120,
@@ -846278,7 +846336,7 @@ _G.pg.base.expedition_data_template[1781106] = {
 
 
 _G.pg.base.expedition_data_template[1781107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "udf_hm1",
 	type = 7,
 	time_limit = 120,
@@ -846357,7 +846415,7 @@ _G.pg.base.expedition_data_template[1781107] = {
 
 
 _G.pg.base.expedition_data_template[1781108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "udf_hm1",
 	type = 8,
 	time_limit = 120,
@@ -846436,7 +846494,7 @@ _G.pg.base.expedition_data_template[1781108] = {
 
 
 _G.pg.base.expedition_data_template[1781109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "udf_hm1",
 	type = 9,
 	time_limit = 120,
@@ -847064,7 +847122,7 @@ _G.pg.base.expedition_data_template[1781206] = {
 
 
 _G.pg.base.expedition_data_template[1781207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -847143,7 +847201,7 @@ _G.pg.base.expedition_data_template[1781207] = {
 
 
 _G.pg.base.expedition_data_template[1781208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -847222,7 +847280,7 @@ _G.pg.base.expedition_data_template[1781208] = {
 
 
 _G.pg.base.expedition_data_template[1781209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -848324,7 +848382,7 @@ _G.pg.base.expedition_data_template[1782006] = {
 
 
 _G.pg.base.expedition_data_template[1782007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ofs_hm",
 	type = 7,
 	time_limit = 120,
@@ -848403,7 +848461,7 @@ _G.pg.base.expedition_data_template[1782007] = {
 
 
 _G.pg.base.expedition_data_template[1782008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ofs_hm",
 	type = 8,
 	time_limit = 120,
@@ -848482,7 +848540,7 @@ _G.pg.base.expedition_data_template[1782008] = {
 
 
 _G.pg.base.expedition_data_template[1782009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ofs_hm",
 	type = 9,
 	time_limit = 120,
@@ -849110,7 +849168,7 @@ _G.pg.base.expedition_data_template[1782106] = {
 
 
 _G.pg.base.expedition_data_template[1782107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -849189,7 +849247,7 @@ _G.pg.base.expedition_data_template[1782107] = {
 
 
 _G.pg.base.expedition_data_template[1782108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -849268,7 +849326,7 @@ _G.pg.base.expedition_data_template[1782108] = {
 
 
 _G.pg.base.expedition_data_template[1782109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -849896,7 +849954,7 @@ _G.pg.base.expedition_data_template[1782206] = {
 
 
 _G.pg.base.expedition_data_template[1782207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -849975,7 +850033,7 @@ _G.pg.base.expedition_data_template[1782207] = {
 
 
 _G.pg.base.expedition_data_template[1782208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -850054,7 +850112,7 @@ _G.pg.base.expedition_data_template[1782208] = {
 
 
 _G.pg.base.expedition_data_template[1782209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -851077,7 +851135,7 @@ _G.pg.base.expedition_data_template[1783006] = {
 
 
 _G.pg.base.expedition_data_template[1783007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "udf_hm1",
 	type = 7,
 	time_limit = 120,
@@ -851156,7 +851214,7 @@ _G.pg.base.expedition_data_template[1783007] = {
 
 
 _G.pg.base.expedition_data_template[1783008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "udf_hm1",
 	type = 8,
 	time_limit = 120,
@@ -851235,7 +851293,7 @@ _G.pg.base.expedition_data_template[1783008] = {
 
 
 _G.pg.base.expedition_data_template[1783009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "udf_hm1",
 	type = 9,
 	time_limit = 120,
@@ -851863,7 +851921,7 @@ _G.pg.base.expedition_data_template[1783106] = {
 
 
 _G.pg.base.expedition_data_template[1783107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "udf_hm1",
 	type = 7,
 	time_limit = 120,
@@ -851942,7 +852000,7 @@ _G.pg.base.expedition_data_template[1783107] = {
 
 
 _G.pg.base.expedition_data_template[1783108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "udf_hm1",
 	type = 8,
 	time_limit = 120,
@@ -852021,7 +852079,7 @@ _G.pg.base.expedition_data_template[1783108] = {
 
 
 _G.pg.base.expedition_data_template[1783109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "udf_hm1",
 	type = 9,
 	time_limit = 120,
@@ -852649,7 +852707,7 @@ _G.pg.base.expedition_data_template[1783206] = {
 
 
 _G.pg.base.expedition_data_template[1783207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -852728,7 +852786,7 @@ _G.pg.base.expedition_data_template[1783207] = {
 
 
 _G.pg.base.expedition_data_template[1783208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -852807,7 +852865,7 @@ _G.pg.base.expedition_data_template[1783208] = {
 
 
 _G.pg.base.expedition_data_template[1783209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -853909,7 +853967,7 @@ _G.pg.base.expedition_data_template[1784006] = {
 
 
 _G.pg.base.expedition_data_template[1784007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "udf_hm1",
 	type = 7,
 	time_limit = 120,
@@ -853988,7 +854046,7 @@ _G.pg.base.expedition_data_template[1784007] = {
 
 
 _G.pg.base.expedition_data_template[1784008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "udf_hm1",
 	type = 8,
 	time_limit = 120,
@@ -854067,7 +854125,7 @@ _G.pg.base.expedition_data_template[1784008] = {
 
 
 _G.pg.base.expedition_data_template[1784009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "udf_hm1",
 	type = 9,
 	time_limit = 120,
@@ -855343,7 +855401,7 @@ _G.pg.base.expedition_data_template[1790006] = {
 
 
 _G.pg.base.expedition_data_template[1790007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -855422,7 +855480,7 @@ _G.pg.base.expedition_data_template[1790007] = {
 
 
 _G.pg.base.expedition_data_template[1790008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -855501,7 +855559,7 @@ _G.pg.base.expedition_data_template[1790008] = {
 
 
 _G.pg.base.expedition_data_template[1790009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -856129,7 +856187,7 @@ _G.pg.base.expedition_data_template[1790106] = {
 
 
 _G.pg.base.expedition_data_template[1790107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -856208,7 +856266,7 @@ _G.pg.base.expedition_data_template[1790107] = {
 
 
 _G.pg.base.expedition_data_template[1790108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -856287,7 +856345,7 @@ _G.pg.base.expedition_data_template[1790108] = {
 
 
 _G.pg.base.expedition_data_template[1790109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -856915,7 +856973,7 @@ _G.pg.base.expedition_data_template[1790206] = {
 
 
 _G.pg.base.expedition_data_template[1790207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -856994,7 +857052,7 @@ _G.pg.base.expedition_data_template[1790207] = {
 
 
 _G.pg.base.expedition_data_template[1790208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -857073,7 +857131,7 @@ _G.pg.base.expedition_data_template[1790208] = {
 
 
 _G.pg.base.expedition_data_template[1790209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -857701,7 +857759,7 @@ _G.pg.base.expedition_data_template[1790226] = {
 
 
 _G.pg.base.expedition_data_template[1790227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -857780,7 +857838,7 @@ _G.pg.base.expedition_data_template[1790227] = {
 
 
 _G.pg.base.expedition_data_template[1790228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -857859,7 +857917,7 @@ _G.pg.base.expedition_data_template[1790228] = {
 
 
 _G.pg.base.expedition_data_template[1790229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -859119,7 +859177,7 @@ _G.pg.base.expedition_data_template[1791006] = {
 
 
 _G.pg.base.expedition_data_template[1791007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -859198,7 +859256,7 @@ _G.pg.base.expedition_data_template[1791007] = {
 
 
 _G.pg.base.expedition_data_template[1791008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -859277,7 +859335,7 @@ _G.pg.base.expedition_data_template[1791008] = {
 
 
 _G.pg.base.expedition_data_template[1791009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -859905,7 +859963,7 @@ _G.pg.base.expedition_data_template[1791106] = {
 
 
 _G.pg.base.expedition_data_template[1791107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -859984,7 +860042,7 @@ _G.pg.base.expedition_data_template[1791107] = {
 
 
 _G.pg.base.expedition_data_template[1791108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -860063,7 +860121,7 @@ _G.pg.base.expedition_data_template[1791108] = {
 
 
 _G.pg.base.expedition_data_template[1791109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -860691,7 +860749,7 @@ _G.pg.base.expedition_data_template[1791206] = {
 
 
 _G.pg.base.expedition_data_template[1791207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -860770,7 +860828,7 @@ _G.pg.base.expedition_data_template[1791207] = {
 
 
 _G.pg.base.expedition_data_template[1791208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -860849,7 +860907,7 @@ _G.pg.base.expedition_data_template[1791208] = {
 
 
 _G.pg.base.expedition_data_template[1791209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -861627,7 +861685,7 @@ _G.pg.base.expedition_data_template[1791226] = {
 
 
 _G.pg.base.expedition_data_template[1791227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -861706,7 +861764,7 @@ _G.pg.base.expedition_data_template[1791227] = {
 
 
 _G.pg.base.expedition_data_template[1791228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -861785,7 +861843,7 @@ _G.pg.base.expedition_data_template[1791228] = {
 
 
 _G.pg.base.expedition_data_template[1791229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -862958,7 +863016,7 @@ _G.pg.base.expedition_data_template[1792006] = {
 
 
 _G.pg.base.expedition_data_template[1792007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -863037,7 +863095,7 @@ _G.pg.base.expedition_data_template[1792007] = {
 
 
 _G.pg.base.expedition_data_template[1792008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -863116,7 +863174,7 @@ _G.pg.base.expedition_data_template[1792008] = {
 
 
 _G.pg.base.expedition_data_template[1792009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -863744,7 +863802,7 @@ _G.pg.base.expedition_data_template[1792106] = {
 
 
 _G.pg.base.expedition_data_template[1792107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -863823,7 +863881,7 @@ _G.pg.base.expedition_data_template[1792107] = {
 
 
 _G.pg.base.expedition_data_template[1792108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -863902,7 +863960,7 @@ _G.pg.base.expedition_data_template[1792108] = {
 
 
 _G.pg.base.expedition_data_template[1792109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -864530,7 +864588,7 @@ _G.pg.base.expedition_data_template[1792206] = {
 
 
 _G.pg.base.expedition_data_template[1792207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -864609,7 +864667,7 @@ _G.pg.base.expedition_data_template[1792207] = {
 
 
 _G.pg.base.expedition_data_template[1792208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -864688,7 +864746,7 @@ _G.pg.base.expedition_data_template[1792208] = {
 
 
 _G.pg.base.expedition_data_template[1792209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -865316,7 +865374,7 @@ _G.pg.base.expedition_data_template[1792226] = {
 
 
 _G.pg.base.expedition_data_template[1792227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "pcv",
 	type = 7,
 	time_limit = 120,
@@ -865395,7 +865453,7 @@ _G.pg.base.expedition_data_template[1792227] = {
 
 
 _G.pg.base.expedition_data_template[1792228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -865474,7 +865532,7 @@ _G.pg.base.expedition_data_template[1792228] = {
 
 
 _G.pg.base.expedition_data_template[1792229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 9,
 	time_limit = 120,
@@ -866734,7 +866792,7 @@ _G.pg.base.expedition_data_template[1793006] = {
 
 
 _G.pg.base.expedition_data_template[1793007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -866813,7 +866871,7 @@ _G.pg.base.expedition_data_template[1793007] = {
 
 
 _G.pg.base.expedition_data_template[1793008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -866892,7 +866950,7 @@ _G.pg.base.expedition_data_template[1793008] = {
 
 
 _G.pg.base.expedition_data_template[1793009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -867520,7 +867578,7 @@ _G.pg.base.expedition_data_template[1793106] = {
 
 
 _G.pg.base.expedition_data_template[1793107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -867599,7 +867657,7 @@ _G.pg.base.expedition_data_template[1793107] = {
 
 
 _G.pg.base.expedition_data_template[1793108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -867678,7 +867736,7 @@ _G.pg.base.expedition_data_template[1793108] = {
 
 
 _G.pg.base.expedition_data_template[1793109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -868306,7 +868364,7 @@ _G.pg.base.expedition_data_template[1793206] = {
 
 
 _G.pg.base.expedition_data_template[1793207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -868385,7 +868443,7 @@ _G.pg.base.expedition_data_template[1793207] = {
 
 
 _G.pg.base.expedition_data_template[1793208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -868464,7 +868522,7 @@ _G.pg.base.expedition_data_template[1793208] = {
 
 
 _G.pg.base.expedition_data_template[1793209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -869242,7 +869300,7 @@ _G.pg.base.expedition_data_template[1793226] = {
 
 
 _G.pg.base.expedition_data_template[1793227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -869321,7 +869379,7 @@ _G.pg.base.expedition_data_template[1793227] = {
 
 
 _G.pg.base.expedition_data_template[1793228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -869400,7 +869458,7 @@ _G.pg.base.expedition_data_template[1793228] = {
 
 
 _G.pg.base.expedition_data_template[1793229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -870573,7 +870631,7 @@ _G.pg.base.expedition_data_template[1794006] = {
 
 
 _G.pg.base.expedition_data_template[1794007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "udf_hm1",
 	type = 7,
 	time_limit = 120,
@@ -870652,7 +870710,7 @@ _G.pg.base.expedition_data_template[1794007] = {
 
 
 _G.pg.base.expedition_data_template[1794008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "udf_hm1",
 	type = 8,
 	time_limit = 120,
@@ -870731,7 +870789,7 @@ _G.pg.base.expedition_data_template[1794008] = {
 
 
 _G.pg.base.expedition_data_template[1794009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "udf_hm1",
 	type = 9,
 	time_limit = 120,
@@ -872592,7 +872650,7 @@ _G.pg.base.expedition_data_template[1800006] = {
 
 
 _G.pg.base.expedition_data_template[1800007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idol_hm",
 	type = 7,
 	time_limit = 120,
@@ -872671,7 +872729,7 @@ _G.pg.base.expedition_data_template[1800007] = {
 
 
 _G.pg.base.expedition_data_template[1800008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idol_hm",
 	type = 8,
 	time_limit = 120,
@@ -872750,7 +872808,7 @@ _G.pg.base.expedition_data_template[1800008] = {
 
 
 _G.pg.base.expedition_data_template[1800009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idol_hm",
 	type = 9,
 	time_limit = 120,
@@ -873461,7 +873519,7 @@ _G.pg.base.expedition_data_template[1801006] = {
 
 
 _G.pg.base.expedition_data_template[1801007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idol_hm",
 	type = 7,
 	time_limit = 120,
@@ -873540,7 +873598,7 @@ _G.pg.base.expedition_data_template[1801007] = {
 
 
 _G.pg.base.expedition_data_template[1801008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idol_hm",
 	type = 8,
 	time_limit = 120,
@@ -873619,7 +873677,7 @@ _G.pg.base.expedition_data_template[1801008] = {
 
 
 _G.pg.base.expedition_data_template[1801009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idol_hm",
 	type = 9,
 	time_limit = 120,
@@ -874409,7 +874467,7 @@ _G.pg.base.expedition_data_template[1802006] = {
 
 
 _G.pg.base.expedition_data_template[1802007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idol_hm",
 	type = 7,
 	time_limit = 120,
@@ -874488,7 +874546,7 @@ _G.pg.base.expedition_data_template[1802007] = {
 
 
 _G.pg.base.expedition_data_template[1802008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idol_hm",
 	type = 8,
 	time_limit = 120,
@@ -874567,7 +874625,7 @@ _G.pg.base.expedition_data_template[1802008] = {
 
 
 _G.pg.base.expedition_data_template[1802009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idol_hm",
 	type = 9,
 	time_limit = 120,
@@ -875357,7 +875415,7 @@ _G.pg.base.expedition_data_template[1803006] = {
 
 
 _G.pg.base.expedition_data_template[1803007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idol_hm",
 	type = 7,
 	time_limit = 120,
@@ -875436,7 +875494,7 @@ _G.pg.base.expedition_data_template[1803007] = {
 
 
 _G.pg.base.expedition_data_template[1803008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idol_hm",
 	type = 8,
 	time_limit = 120,
@@ -875515,7 +875573,7 @@ _G.pg.base.expedition_data_template[1803008] = {
 
 
 _G.pg.base.expedition_data_template[1803009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idol_hm",
 	type = 9,
 	time_limit = 120,
@@ -876305,7 +876363,7 @@ _G.pg.base.expedition_data_template[1804006] = {
 
 
 _G.pg.base.expedition_data_template[1804007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idol_hm",
 	type = 7,
 	time_limit = 120,
@@ -876384,7 +876442,7 @@ _G.pg.base.expedition_data_template[1804007] = {
 
 
 _G.pg.base.expedition_data_template[1804008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idol_hm",
 	type = 8,
 	time_limit = 120,
@@ -876463,7 +876521,7 @@ _G.pg.base.expedition_data_template[1804008] = {
 
 
 _G.pg.base.expedition_data_template[1804009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idol_hm",
 	type = 9,
 	time_limit = 120,
@@ -877253,7 +877311,7 @@ _G.pg.base.expedition_data_template[1805006] = {
 
 
 _G.pg.base.expedition_data_template[1805007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "idol_hm",
 	type = 7,
 	time_limit = 120,
@@ -877332,7 +877390,7 @@ _G.pg.base.expedition_data_template[1805007] = {
 
 
 _G.pg.base.expedition_data_template[1805008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "idol_hm",
 	type = 8,
 	time_limit = 120,
@@ -877411,7 +877469,7 @@ _G.pg.base.expedition_data_template[1805008] = {
 
 
 _G.pg.base.expedition_data_template[1805009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "idol_hm",
 	type = 9,
 	time_limit = 120,
@@ -878765,7 +878823,7 @@ _G.pg.base.expedition_data_template[1810006] = {
 
 
 _G.pg.base.expedition_data_template[1810007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -878844,7 +878902,7 @@ _G.pg.base.expedition_data_template[1810007] = {
 
 
 _G.pg.base.expedition_data_template[1810008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -878923,7 +878981,7 @@ _G.pg.base.expedition_data_template[1810008] = {
 
 
 _G.pg.base.expedition_data_template[1810009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -879551,7 +879609,7 @@ _G.pg.base.expedition_data_template[1810106] = {
 
 
 _G.pg.base.expedition_data_template[1810107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -879630,7 +879688,7 @@ _G.pg.base.expedition_data_template[1810107] = {
 
 
 _G.pg.base.expedition_data_template[1810108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -879709,7 +879767,7 @@ _G.pg.base.expedition_data_template[1810108] = {
 
 
 _G.pg.base.expedition_data_template[1810109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -880337,7 +880395,7 @@ _G.pg.base.expedition_data_template[1810206] = {
 
 
 _G.pg.base.expedition_data_template[1810207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -880416,7 +880474,7 @@ _G.pg.base.expedition_data_template[1810207] = {
 
 
 _G.pg.base.expedition_data_template[1810208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -880495,7 +880553,7 @@ _G.pg.base.expedition_data_template[1810208] = {
 
 
 _G.pg.base.expedition_data_template[1810209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -881518,7 +881576,7 @@ _G.pg.base.expedition_data_template[1811006] = {
 
 
 _G.pg.base.expedition_data_template[1811007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -881597,7 +881655,7 @@ _G.pg.base.expedition_data_template[1811007] = {
 
 
 _G.pg.base.expedition_data_template[1811008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -881676,7 +881734,7 @@ _G.pg.base.expedition_data_template[1811008] = {
 
 
 _G.pg.base.expedition_data_template[1811009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -882304,7 +882362,7 @@ _G.pg.base.expedition_data_template[1811106] = {
 
 
 _G.pg.base.expedition_data_template[1811107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -882383,7 +882441,7 @@ _G.pg.base.expedition_data_template[1811107] = {
 
 
 _G.pg.base.expedition_data_template[1811108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -882462,7 +882520,7 @@ _G.pg.base.expedition_data_template[1811108] = {
 
 
 _G.pg.base.expedition_data_template[1811109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -883090,7 +883148,7 @@ _G.pg.base.expedition_data_template[1811206] = {
 
 
 _G.pg.base.expedition_data_template[1811207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -883169,7 +883227,7 @@ _G.pg.base.expedition_data_template[1811207] = {
 
 
 _G.pg.base.expedition_data_template[1811208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -883248,7 +883306,7 @@ _G.pg.base.expedition_data_template[1811208] = {
 
 
 _G.pg.base.expedition_data_template[1811209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -884271,7 +884329,7 @@ _G.pg.base.expedition_data_template[1812006] = {
 
 
 _G.pg.base.expedition_data_template[1812007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -884350,7 +884408,7 @@ _G.pg.base.expedition_data_template[1812007] = {
 
 
 _G.pg.base.expedition_data_template[1812008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -884429,7 +884487,7 @@ _G.pg.base.expedition_data_template[1812008] = {
 
 
 _G.pg.base.expedition_data_template[1812009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -885057,7 +885115,7 @@ _G.pg.base.expedition_data_template[1812106] = {
 
 
 _G.pg.base.expedition_data_template[1812107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -885136,7 +885194,7 @@ _G.pg.base.expedition_data_template[1812107] = {
 
 
 _G.pg.base.expedition_data_template[1812108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -885215,7 +885273,7 @@ _G.pg.base.expedition_data_template[1812108] = {
 
 
 _G.pg.base.expedition_data_template[1812109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -885843,7 +885901,7 @@ _G.pg.base.expedition_data_template[1812206] = {
 
 
 _G.pg.base.expedition_data_template[1812207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -885922,7 +885980,7 @@ _G.pg.base.expedition_data_template[1812207] = {
 
 
 _G.pg.base.expedition_data_template[1812208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -886001,7 +886059,7 @@ _G.pg.base.expedition_data_template[1812208] = {
 
 
 _G.pg.base.expedition_data_template[1812209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -887024,7 +887082,7 @@ _G.pg.base.expedition_data_template[1813006] = {
 
 
 _G.pg.base.expedition_data_template[1813007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -887103,7 +887161,7 @@ _G.pg.base.expedition_data_template[1813007] = {
 
 
 _G.pg.base.expedition_data_template[1813008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -887182,7 +887240,7 @@ _G.pg.base.expedition_data_template[1813008] = {
 
 
 _G.pg.base.expedition_data_template[1813009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -887810,7 +887868,7 @@ _G.pg.base.expedition_data_template[1813106] = {
 
 
 _G.pg.base.expedition_data_template[1813107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -887889,7 +887947,7 @@ _G.pg.base.expedition_data_template[1813107] = {
 
 
 _G.pg.base.expedition_data_template[1813108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -887968,7 +888026,7 @@ _G.pg.base.expedition_data_template[1813108] = {
 
 
 _G.pg.base.expedition_data_template[1813109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -888596,7 +888654,7 @@ _G.pg.base.expedition_data_template[1813206] = {
 
 
 _G.pg.base.expedition_data_template[1813207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -888675,7 +888733,7 @@ _G.pg.base.expedition_data_template[1813207] = {
 
 
 _G.pg.base.expedition_data_template[1813208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -888754,7 +888812,7 @@ _G.pg.base.expedition_data_template[1813208] = {
 
 
 _G.pg.base.expedition_data_template[1813209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -889777,7 +889835,7 @@ _G.pg.base.expedition_data_template[1814006] = {
 
 
 _G.pg.base.expedition_data_template[1814007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -889856,7 +889914,7 @@ _G.pg.base.expedition_data_template[1814007] = {
 
 
 _G.pg.base.expedition_data_template[1814008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -889935,7 +889993,7 @@ _G.pg.base.expedition_data_template[1814008] = {
 
 
 _G.pg.base.expedition_data_template[1814009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -892020,7 +892078,7 @@ _G.pg.base.expedition_data_template[1820006] = {
 
 
 _G.pg.base.expedition_data_template[1820007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -892099,7 +892157,7 @@ _G.pg.base.expedition_data_template[1820007] = {
 
 
 _G.pg.base.expedition_data_template[1820008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -892178,7 +892236,7 @@ _G.pg.base.expedition_data_template[1820008] = {
 
 
 _G.pg.base.expedition_data_template[1820009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -892964,7 +893022,7 @@ _G.pg.base.expedition_data_template[1821006] = {
 
 
 _G.pg.base.expedition_data_template[1821007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -893043,7 +893101,7 @@ _G.pg.base.expedition_data_template[1821007] = {
 
 
 _G.pg.base.expedition_data_template[1821008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -893122,7 +893180,7 @@ _G.pg.base.expedition_data_template[1821008] = {
 
 
 _G.pg.base.expedition_data_template[1821009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -893908,7 +893966,7 @@ _G.pg.base.expedition_data_template[1822006] = {
 
 
 _G.pg.base.expedition_data_template[1822007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -893987,7 +894045,7 @@ _G.pg.base.expedition_data_template[1822007] = {
 
 
 _G.pg.base.expedition_data_template[1822008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -894066,7 +894124,7 @@ _G.pg.base.expedition_data_template[1822008] = {
 
 
 _G.pg.base.expedition_data_template[1822009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -894852,7 +894910,7 @@ _G.pg.base.expedition_data_template[1823006] = {
 
 
 _G.pg.base.expedition_data_template[1823007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -894931,7 +894989,7 @@ _G.pg.base.expedition_data_template[1823007] = {
 
 
 _G.pg.base.expedition_data_template[1823008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -895010,7 +895068,7 @@ _G.pg.base.expedition_data_template[1823008] = {
 
 
 _G.pg.base.expedition_data_template[1823009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -895912,7 +895970,7 @@ _G.pg.base.expedition_data_template[1827006] = {
 
 
 _G.pg.base.expedition_data_template[1827007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -895991,7 +896049,7 @@ _G.pg.base.expedition_data_template[1827007] = {
 
 
 _G.pg.base.expedition_data_template[1827008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -896070,7 +896128,7 @@ _G.pg.base.expedition_data_template[1827008] = {
 
 
 _G.pg.base.expedition_data_template[1827009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -896856,7 +896914,7 @@ _G.pg.base.expedition_data_template[1828006] = {
 
 
 _G.pg.base.expedition_data_template[1828007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -896935,7 +896993,7 @@ _G.pg.base.expedition_data_template[1828007] = {
 
 
 _G.pg.base.expedition_data_template[1828008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -897014,7 +897072,7 @@ _G.pg.base.expedition_data_template[1828008] = {
 
 
 _G.pg.base.expedition_data_template[1828009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -897800,7 +897858,7 @@ _G.pg.base.expedition_data_template[1829006] = {
 
 
 _G.pg.base.expedition_data_template[1829007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -897879,7 +897937,7 @@ _G.pg.base.expedition_data_template[1829007] = {
 
 
 _G.pg.base.expedition_data_template[1829008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -897958,7 +898016,7 @@ _G.pg.base.expedition_data_template[1829008] = {
 
 
 _G.pg.base.expedition_data_template[1829009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -898744,7 +898802,7 @@ _G.pg.base.expedition_data_template[1830006] = {
 
 
 _G.pg.base.expedition_data_template[1830007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -898823,7 +898881,7 @@ _G.pg.base.expedition_data_template[1830007] = {
 
 
 _G.pg.base.expedition_data_template[1830008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -898902,7 +898960,7 @@ _G.pg.base.expedition_data_template[1830008] = {
 
 
 _G.pg.base.expedition_data_template[1830009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -899530,7 +899588,7 @@ _G.pg.base.expedition_data_template[1830106] = {
 
 
 _G.pg.base.expedition_data_template[1830107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -899609,7 +899667,7 @@ _G.pg.base.expedition_data_template[1830107] = {
 
 
 _G.pg.base.expedition_data_template[1830108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -899688,7 +899746,7 @@ _G.pg.base.expedition_data_template[1830108] = {
 
 
 _G.pg.base.expedition_data_template[1830109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -900316,7 +900374,7 @@ _G.pg.base.expedition_data_template[1830206] = {
 
 
 _G.pg.base.expedition_data_template[1830207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -900395,7 +900453,7 @@ _G.pg.base.expedition_data_template[1830207] = {
 
 
 _G.pg.base.expedition_data_template[1830208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -900474,7 +900532,7 @@ _G.pg.base.expedition_data_template[1830208] = {
 
 
 _G.pg.base.expedition_data_template[1830209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -901339,7 +901397,7 @@ _G.pg.base.expedition_data_template[1831006] = {
 
 
 _G.pg.base.expedition_data_template[1831007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -901418,7 +901476,7 @@ _G.pg.base.expedition_data_template[1831007] = {
 
 
 _G.pg.base.expedition_data_template[1831008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -901497,7 +901555,7 @@ _G.pg.base.expedition_data_template[1831008] = {
 
 
 _G.pg.base.expedition_data_template[1831009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -902125,7 +902183,7 @@ _G.pg.base.expedition_data_template[1831106] = {
 
 
 _G.pg.base.expedition_data_template[1831107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -902204,7 +902262,7 @@ _G.pg.base.expedition_data_template[1831107] = {
 
 
 _G.pg.base.expedition_data_template[1831108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -902283,7 +902341,7 @@ _G.pg.base.expedition_data_template[1831108] = {
 
 
 _G.pg.base.expedition_data_template[1831109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -902911,7 +902969,7 @@ _G.pg.base.expedition_data_template[1831206] = {
 
 
 _G.pg.base.expedition_data_template[1831207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -902990,7 +903048,7 @@ _G.pg.base.expedition_data_template[1831207] = {
 
 
 _G.pg.base.expedition_data_template[1831208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -903069,7 +903127,7 @@ _G.pg.base.expedition_data_template[1831208] = {
 
 
 _G.pg.base.expedition_data_template[1831209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -904092,7 +904150,7 @@ _G.pg.base.expedition_data_template[1832006] = {
 
 
 _G.pg.base.expedition_data_template[1832007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -904171,7 +904229,7 @@ _G.pg.base.expedition_data_template[1832007] = {
 
 
 _G.pg.base.expedition_data_template[1832008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -904250,7 +904308,7 @@ _G.pg.base.expedition_data_template[1832008] = {
 
 
 _G.pg.base.expedition_data_template[1832009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -904878,7 +904936,7 @@ _G.pg.base.expedition_data_template[1832106] = {
 
 
 _G.pg.base.expedition_data_template[1832107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -904957,7 +905015,7 @@ _G.pg.base.expedition_data_template[1832107] = {
 
 
 _G.pg.base.expedition_data_template[1832108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -905036,7 +905094,7 @@ _G.pg.base.expedition_data_template[1832108] = {
 
 
 _G.pg.base.expedition_data_template[1832109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -905664,7 +905722,7 @@ _G.pg.base.expedition_data_template[1832206] = {
 
 
 _G.pg.base.expedition_data_template[1832207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -905743,7 +905801,7 @@ _G.pg.base.expedition_data_template[1832207] = {
 
 
 _G.pg.base.expedition_data_template[1832208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -905822,7 +905880,7 @@ _G.pg.base.expedition_data_template[1832208] = {
 
 
 _G.pg.base.expedition_data_template[1832209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -906924,7 +906982,7 @@ _G.pg.base.expedition_data_template[1833006] = {
 
 
 _G.pg.base.expedition_data_template[1833007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -907003,7 +907061,7 @@ _G.pg.base.expedition_data_template[1833007] = {
 
 
 _G.pg.base.expedition_data_template[1833008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -907082,7 +907140,7 @@ _G.pg.base.expedition_data_template[1833008] = {
 
 
 _G.pg.base.expedition_data_template[1833009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -907710,7 +907768,7 @@ _G.pg.base.expedition_data_template[1833106] = {
 
 
 _G.pg.base.expedition_data_template[1833107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -907789,7 +907847,7 @@ _G.pg.base.expedition_data_template[1833107] = {
 
 
 _G.pg.base.expedition_data_template[1833108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -907868,7 +907926,7 @@ _G.pg.base.expedition_data_template[1833108] = {
 
 
 _G.pg.base.expedition_data_template[1833109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -908496,7 +908554,7 @@ _G.pg.base.expedition_data_template[1833206] = {
 
 
 _G.pg.base.expedition_data_template[1833207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm6",
 	type = 7,
 	time_limit = 120,
@@ -908575,7 +908633,7 @@ _G.pg.base.expedition_data_template[1833207] = {
 
 
 _G.pg.base.expedition_data_template[1833208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm6",
 	type = 8,
 	time_limit = 120,
@@ -908654,7 +908712,7 @@ _G.pg.base.expedition_data_template[1833208] = {
 
 
 _G.pg.base.expedition_data_template[1833209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm6",
 	type = 9,
 	time_limit = 120,
@@ -909677,7 +909735,7 @@ _G.pg.base.expedition_data_template[1834006] = {
 
 
 _G.pg.base.expedition_data_template[1834007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -909756,7 +909814,7 @@ _G.pg.base.expedition_data_template[1834007] = {
 
 
 _G.pg.base.expedition_data_template[1834008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -909835,7 +909893,7 @@ _G.pg.base.expedition_data_template[1834008] = {
 
 
 _G.pg.base.expedition_data_template[1834009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -910816,7 +910874,7 @@ _G.pg.base.expedition_data_template[1840006] = {
 
 
 _G.pg.base.expedition_data_template[1840007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -910895,7 +910953,7 @@ _G.pg.base.expedition_data_template[1840007] = {
 
 
 _G.pg.base.expedition_data_template[1840008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -910974,7 +911032,7 @@ _G.pg.base.expedition_data_template[1840008] = {
 
 
 _G.pg.base.expedition_data_template[1840009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -911685,7 +911743,7 @@ _G.pg.base.expedition_data_template[1841006] = {
 
 
 _G.pg.base.expedition_data_template[1841007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -911764,7 +911822,7 @@ _G.pg.base.expedition_data_template[1841007] = {
 
 
 _G.pg.base.expedition_data_template[1841008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -911843,7 +911901,7 @@ _G.pg.base.expedition_data_template[1841008] = {
 
 
 _G.pg.base.expedition_data_template[1841009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -912633,7 +912691,7 @@ _G.pg.base.expedition_data_template[1842006] = {
 
 
 _G.pg.base.expedition_data_template[1842007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -912712,7 +912770,7 @@ _G.pg.base.expedition_data_template[1842007] = {
 
 
 _G.pg.base.expedition_data_template[1842008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -912791,7 +912849,7 @@ _G.pg.base.expedition_data_template[1842008] = {
 
 
 _G.pg.base.expedition_data_template[1842009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -913455,7 +913513,7 @@ _G.pg.base.expedition_data_template[1843006] = {
 
 
 _G.pg.base.expedition_data_template[1843007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 150,
@@ -913513,7 +913571,7 @@ _G.pg.base.expedition_data_template[1843007] = {
 
 
 _G.pg.base.expedition_data_template[1843008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 150,
@@ -913571,7 +913629,7 @@ _G.pg.base.expedition_data_template[1843008] = {
 
 
 _G.pg.base.expedition_data_template[1843009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 150,
@@ -914277,7 +914335,7 @@ _G.pg.base.expedition_data_template[1850006] = {
 
 
 _G.pg.base.expedition_data_template[1850007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -914356,7 +914414,7 @@ _G.pg.base.expedition_data_template[1850007] = {
 
 
 _G.pg.base.expedition_data_template[1850008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -914435,7 +914493,7 @@ _G.pg.base.expedition_data_template[1850008] = {
 
 
 _G.pg.base.expedition_data_template[1850009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -915063,7 +915121,7 @@ _G.pg.base.expedition_data_template[1850106] = {
 
 
 _G.pg.base.expedition_data_template[1850107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -915142,7 +915200,7 @@ _G.pg.base.expedition_data_template[1850107] = {
 
 
 _G.pg.base.expedition_data_template[1850108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -915221,7 +915279,7 @@ _G.pg.base.expedition_data_template[1850108] = {
 
 
 _G.pg.base.expedition_data_template[1850109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -915849,7 +915907,7 @@ _G.pg.base.expedition_data_template[1850206] = {
 
 
 _G.pg.base.expedition_data_template[1850207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -915928,7 +915986,7 @@ _G.pg.base.expedition_data_template[1850207] = {
 
 
 _G.pg.base.expedition_data_template[1850208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -916007,7 +916065,7 @@ _G.pg.base.expedition_data_template[1850208] = {
 
 
 _G.pg.base.expedition_data_template[1850209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -917109,7 +917167,7 @@ _G.pg.base.expedition_data_template[1851006] = {
 
 
 _G.pg.base.expedition_data_template[1851007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -917188,7 +917246,7 @@ _G.pg.base.expedition_data_template[1851007] = {
 
 
 _G.pg.base.expedition_data_template[1851008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -917267,7 +917325,7 @@ _G.pg.base.expedition_data_template[1851008] = {
 
 
 _G.pg.base.expedition_data_template[1851009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -917895,7 +917953,7 @@ _G.pg.base.expedition_data_template[1851106] = {
 
 
 _G.pg.base.expedition_data_template[1851107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -917974,7 +918032,7 @@ _G.pg.base.expedition_data_template[1851107] = {
 
 
 _G.pg.base.expedition_data_template[1851108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -918053,7 +918111,7 @@ _G.pg.base.expedition_data_template[1851108] = {
 
 
 _G.pg.base.expedition_data_template[1851109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -918681,7 +918739,7 @@ _G.pg.base.expedition_data_template[1851206] = {
 
 
 _G.pg.base.expedition_data_template[1851207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -918760,7 +918818,7 @@ _G.pg.base.expedition_data_template[1851207] = {
 
 
 _G.pg.base.expedition_data_template[1851208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -918839,7 +918897,7 @@ _G.pg.base.expedition_data_template[1851208] = {
 
 
 _G.pg.base.expedition_data_template[1851209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -919783,7 +919841,7 @@ _G.pg.base.expedition_data_template[1852006] = {
 
 
 _G.pg.base.expedition_data_template[1852007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -919862,7 +919920,7 @@ _G.pg.base.expedition_data_template[1852007] = {
 
 
 _G.pg.base.expedition_data_template[1852008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -919941,7 +919999,7 @@ _G.pg.base.expedition_data_template[1852008] = {
 
 
 _G.pg.base.expedition_data_template[1852009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -920569,7 +920627,7 @@ _G.pg.base.expedition_data_template[1852106] = {
 
 
 _G.pg.base.expedition_data_template[1852107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -920648,7 +920706,7 @@ _G.pg.base.expedition_data_template[1852107] = {
 
 
 _G.pg.base.expedition_data_template[1852108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -920727,7 +920785,7 @@ _G.pg.base.expedition_data_template[1852108] = {
 
 
 _G.pg.base.expedition_data_template[1852109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -921355,7 +921413,7 @@ _G.pg.base.expedition_data_template[1852206] = {
 
 
 _G.pg.base.expedition_data_template[1852207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 7,
 	time_limit = 120,
@@ -921434,7 +921492,7 @@ _G.pg.base.expedition_data_template[1852207] = {
 
 
 _G.pg.base.expedition_data_template[1852208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 8,
 	time_limit = 120,
@@ -921513,7 +921571,7 @@ _G.pg.base.expedition_data_template[1852208] = {
 
 
 _G.pg.base.expedition_data_template[1852209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "wuxing_hm",
 	type = 9,
 	time_limit = 120,
@@ -922615,7 +922673,7 @@ _G.pg.base.expedition_data_template[1853006] = {
 
 
 _G.pg.base.expedition_data_template[1853007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -922694,7 +922752,7 @@ _G.pg.base.expedition_data_template[1853007] = {
 
 
 _G.pg.base.expedition_data_template[1853008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -922773,7 +922831,7 @@ _G.pg.base.expedition_data_template[1853008] = {
 
 
 _G.pg.base.expedition_data_template[1853009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -923401,7 +923459,7 @@ _G.pg.base.expedition_data_template[1853106] = {
 
 
 _G.pg.base.expedition_data_template[1853107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -923480,7 +923538,7 @@ _G.pg.base.expedition_data_template[1853107] = {
 
 
 _G.pg.base.expedition_data_template[1853108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -923559,7 +923617,7 @@ _G.pg.base.expedition_data_template[1853108] = {
 
 
 _G.pg.base.expedition_data_template[1853109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -924187,7 +924245,7 @@ _G.pg.base.expedition_data_template[1853206] = {
 
 
 _G.pg.base.expedition_data_template[1853207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -924266,7 +924324,7 @@ _G.pg.base.expedition_data_template[1853207] = {
 
 
 _G.pg.base.expedition_data_template[1853208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -924345,7 +924403,7 @@ _G.pg.base.expedition_data_template[1853208] = {
 
 
 _G.pg.base.expedition_data_template[1853209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -925289,7 +925347,7 @@ _G.pg.base.expedition_data_template[1854006] = {
 
 
 _G.pg.base.expedition_data_template[1854007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 7,
 	time_limit = 120,
@@ -925368,7 +925426,7 @@ _G.pg.base.expedition_data_template[1854007] = {
 
 
 _G.pg.base.expedition_data_template[1854008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 8,
 	time_limit = 120,
@@ -925447,7 +925505,7 @@ _G.pg.base.expedition_data_template[1854008] = {
 
 
 _G.pg.base.expedition_data_template[1854009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_m_hm",
 	type = 9,
 	time_limit = 120,
@@ -931295,7 +931353,7 @@ _G.pg.base.expedition_data_template[1870006] = {
 
 
 _G.pg.base.expedition_data_template[1870007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "tolove_hm",
 	type = 7,
 	time_limit = 120,
@@ -931374,7 +931432,7 @@ _G.pg.base.expedition_data_template[1870007] = {
 
 
 _G.pg.base.expedition_data_template[1870008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "tolove_hm",
 	type = 8,
 	time_limit = 120,
@@ -931453,7 +931511,7 @@ _G.pg.base.expedition_data_template[1870008] = {
 
 
 _G.pg.base.expedition_data_template[1870009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "tolove_hm",
 	type = 9,
 	time_limit = 120,
@@ -932164,7 +932222,7 @@ _G.pg.base.expedition_data_template[1871006] = {
 
 
 _G.pg.base.expedition_data_template[1871007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "tolove_hm",
 	type = 7,
 	time_limit = 120,
@@ -932243,7 +932301,7 @@ _G.pg.base.expedition_data_template[1871007] = {
 
 
 _G.pg.base.expedition_data_template[1871008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "tolove_hm",
 	type = 8,
 	time_limit = 120,
@@ -932322,7 +932380,7 @@ _G.pg.base.expedition_data_template[1871008] = {
 
 
 _G.pg.base.expedition_data_template[1871009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "tolove_hm",
 	type = 9,
 	time_limit = 120,
@@ -933112,7 +933170,7 @@ _G.pg.base.expedition_data_template[1872006] = {
 
 
 _G.pg.base.expedition_data_template[1872007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "tolove_hm",
 	type = 7,
 	time_limit = 120,
@@ -933191,7 +933249,7 @@ _G.pg.base.expedition_data_template[1872007] = {
 
 
 _G.pg.base.expedition_data_template[1872008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "tolove_hm",
 	type = 8,
 	time_limit = 120,
@@ -933270,7 +933328,7 @@ _G.pg.base.expedition_data_template[1872008] = {
 
 
 _G.pg.base.expedition_data_template[1872009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "tolove_hm",
 	type = 9,
 	time_limit = 120,
@@ -934060,7 +934118,7 @@ _G.pg.base.expedition_data_template[1873006] = {
 
 
 _G.pg.base.expedition_data_template[1873007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "tolove_hm",
 	type = 7,
 	time_limit = 120,
@@ -934139,7 +934197,7 @@ _G.pg.base.expedition_data_template[1873007] = {
 
 
 _G.pg.base.expedition_data_template[1873008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "tolove_hm",
 	type = 8,
 	time_limit = 120,
@@ -934218,7 +934276,7 @@ _G.pg.base.expedition_data_template[1873008] = {
 
 
 _G.pg.base.expedition_data_template[1873009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "tolove_hm",
 	type = 9,
 	time_limit = 120,
@@ -935008,7 +935066,7 @@ _G.pg.base.expedition_data_template[1874006] = {
 
 
 _G.pg.base.expedition_data_template[1874007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "tolove_hm",
 	type = 7,
 	time_limit = 120,
@@ -935087,7 +935145,7 @@ _G.pg.base.expedition_data_template[1874007] = {
 
 
 _G.pg.base.expedition_data_template[1874008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "tolove_hm",
 	type = 8,
 	time_limit = 120,
@@ -935166,7 +935224,7 @@ _G.pg.base.expedition_data_template[1874008] = {
 
 
 _G.pg.base.expedition_data_template[1874009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "tolove_hm",
 	type = 9,
 	time_limit = 120,
@@ -935956,7 +936014,7 @@ _G.pg.base.expedition_data_template[1875006] = {
 
 
 _G.pg.base.expedition_data_template[1875007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "tolove_hm",
 	type = 7,
 	time_limit = 120,
@@ -936035,7 +936093,7 @@ _G.pg.base.expedition_data_template[1875007] = {
 
 
 _G.pg.base.expedition_data_template[1875008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "tolove_hm",
 	type = 8,
 	time_limit = 120,
@@ -936114,7 +936172,7 @@ _G.pg.base.expedition_data_template[1875008] = {
 
 
 _G.pg.base.expedition_data_template[1875009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "tolove_hm",
 	type = 9,
 	time_limit = 120,
@@ -937600,7 +937658,7 @@ _G.pg.base.expedition_data_template[1880006] = {
 
 
 _G.pg.base.expedition_data_template[1880007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -937679,7 +937737,7 @@ _G.pg.base.expedition_data_template[1880007] = {
 
 
 _G.pg.base.expedition_data_template[1880008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -937758,7 +937816,7 @@ _G.pg.base.expedition_data_template[1880008] = {
 
 
 _G.pg.base.expedition_data_template[1880009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -938386,7 +938444,7 @@ _G.pg.base.expedition_data_template[1880106] = {
 
 
 _G.pg.base.expedition_data_template[1880107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -938465,7 +938523,7 @@ _G.pg.base.expedition_data_template[1880107] = {
 
 
 _G.pg.base.expedition_data_template[1880108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -938544,7 +938602,7 @@ _G.pg.base.expedition_data_template[1880108] = {
 
 
 _G.pg.base.expedition_data_template[1880109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -939172,7 +939230,7 @@ _G.pg.base.expedition_data_template[1880206] = {
 
 
 _G.pg.base.expedition_data_template[1880207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -939251,7 +939309,7 @@ _G.pg.base.expedition_data_template[1880207] = {
 
 
 _G.pg.base.expedition_data_template[1880208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -939330,7 +939388,7 @@ _G.pg.base.expedition_data_template[1880208] = {
 
 
 _G.pg.base.expedition_data_template[1880209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -940195,7 +940253,7 @@ _G.pg.base.expedition_data_template[1881006] = {
 
 
 _G.pg.base.expedition_data_template[1881007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -940274,7 +940332,7 @@ _G.pg.base.expedition_data_template[1881007] = {
 
 
 _G.pg.base.expedition_data_template[1881008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -940353,7 +940411,7 @@ _G.pg.base.expedition_data_template[1881008] = {
 
 
 _G.pg.base.expedition_data_template[1881009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -940981,7 +941039,7 @@ _G.pg.base.expedition_data_template[1881106] = {
 
 
 _G.pg.base.expedition_data_template[1881107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -941060,7 +941118,7 @@ _G.pg.base.expedition_data_template[1881107] = {
 
 
 _G.pg.base.expedition_data_template[1881108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -941139,7 +941197,7 @@ _G.pg.base.expedition_data_template[1881108] = {
 
 
 _G.pg.base.expedition_data_template[1881109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -941767,7 +941825,7 @@ _G.pg.base.expedition_data_template[1881206] = {
 
 
 _G.pg.base.expedition_data_template[1881207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -941846,7 +941904,7 @@ _G.pg.base.expedition_data_template[1881207] = {
 
 
 _G.pg.base.expedition_data_template[1881208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -941925,7 +941983,7 @@ _G.pg.base.expedition_data_template[1881208] = {
 
 
 _G.pg.base.expedition_data_template[1881209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -943027,7 +943085,7 @@ _G.pg.base.expedition_data_template[1882006] = {
 
 
 _G.pg.base.expedition_data_template[1882007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -943106,7 +943164,7 @@ _G.pg.base.expedition_data_template[1882007] = {
 
 
 _G.pg.base.expedition_data_template[1882008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -943185,7 +943243,7 @@ _G.pg.base.expedition_data_template[1882008] = {
 
 
 _G.pg.base.expedition_data_template[1882009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -943813,7 +943871,7 @@ _G.pg.base.expedition_data_template[1882106] = {
 
 
 _G.pg.base.expedition_data_template[1882107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -943892,7 +943950,7 @@ _G.pg.base.expedition_data_template[1882107] = {
 
 
 _G.pg.base.expedition_data_template[1882108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -943971,7 +944029,7 @@ _G.pg.base.expedition_data_template[1882108] = {
 
 
 _G.pg.base.expedition_data_template[1882109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -944599,7 +944657,7 @@ _G.pg.base.expedition_data_template[1882206] = {
 
 
 _G.pg.base.expedition_data_template[1882207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -944678,7 +944736,7 @@ _G.pg.base.expedition_data_template[1882207] = {
 
 
 _G.pg.base.expedition_data_template[1882208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -944757,7 +944815,7 @@ _G.pg.base.expedition_data_template[1882208] = {
 
 
 _G.pg.base.expedition_data_template[1882209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -945859,7 +945917,7 @@ _G.pg.base.expedition_data_template[1883006] = {
 
 
 _G.pg.base.expedition_data_template[1883007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -945938,7 +945996,7 @@ _G.pg.base.expedition_data_template[1883007] = {
 
 
 _G.pg.base.expedition_data_template[1883008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -946017,7 +946075,7 @@ _G.pg.base.expedition_data_template[1883008] = {
 
 
 _G.pg.base.expedition_data_template[1883009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -946645,7 +946703,7 @@ _G.pg.base.expedition_data_template[1883106] = {
 
 
 _G.pg.base.expedition_data_template[1883107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -946724,7 +946782,7 @@ _G.pg.base.expedition_data_template[1883107] = {
 
 
 _G.pg.base.expedition_data_template[1883108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -946803,7 +946861,7 @@ _G.pg.base.expedition_data_template[1883108] = {
 
 
 _G.pg.base.expedition_data_template[1883109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -947431,7 +947489,7 @@ _G.pg.base.expedition_data_template[1883206] = {
 
 
 _G.pg.base.expedition_data_template[1883207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -947510,7 +947568,7 @@ _G.pg.base.expedition_data_template[1883207] = {
 
 
 _G.pg.base.expedition_data_template[1883208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -947589,7 +947647,7 @@ _G.pg.base.expedition_data_template[1883208] = {
 
 
 _G.pg.base.expedition_data_template[1883209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -948691,7 +948749,7 @@ _G.pg.base.expedition_data_template[1884006] = {
 
 
 _G.pg.base.expedition_data_template[1884007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -948770,7 +948828,7 @@ _G.pg.base.expedition_data_template[1884007] = {
 
 
 _G.pg.base.expedition_data_template[1884008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -948849,7 +948907,7 @@ _G.pg.base.expedition_data_template[1884008] = {
 
 
 _G.pg.base.expedition_data_template[1884009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -950410,7 +950468,7 @@ _G.pg.base.expedition_data_template[1890006] = {
 
 
 _G.pg.base.expedition_data_template[1890007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -950489,7 +950547,7 @@ _G.pg.base.expedition_data_template[1890007] = {
 
 
 _G.pg.base.expedition_data_template[1890008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -950568,7 +950626,7 @@ _G.pg.base.expedition_data_template[1890008] = {
 
 
 _G.pg.base.expedition_data_template[1890009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -951196,7 +951254,7 @@ _G.pg.base.expedition_data_template[1890106] = {
 
 
 _G.pg.base.expedition_data_template[1890107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -951275,7 +951333,7 @@ _G.pg.base.expedition_data_template[1890107] = {
 
 
 _G.pg.base.expedition_data_template[1890108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -951354,7 +951412,7 @@ _G.pg.base.expedition_data_template[1890108] = {
 
 
 _G.pg.base.expedition_data_template[1890109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -951982,7 +952040,7 @@ _G.pg.base.expedition_data_template[1890206] = {
 
 
 _G.pg.base.expedition_data_template[1890207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -952061,7 +952119,7 @@ _G.pg.base.expedition_data_template[1890207] = {
 
 
 _G.pg.base.expedition_data_template[1890208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -952140,7 +952198,7 @@ _G.pg.base.expedition_data_template[1890208] = {
 
 
 _G.pg.base.expedition_data_template[1890209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -953242,7 +953300,7 @@ _G.pg.base.expedition_data_template[1891006] = {
 
 
 _G.pg.base.expedition_data_template[1891007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -953321,7 +953379,7 @@ _G.pg.base.expedition_data_template[1891007] = {
 
 
 _G.pg.base.expedition_data_template[1891008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -953400,7 +953458,7 @@ _G.pg.base.expedition_data_template[1891008] = {
 
 
 _G.pg.base.expedition_data_template[1891009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -954028,7 +954086,7 @@ _G.pg.base.expedition_data_template[1891106] = {
 
 
 _G.pg.base.expedition_data_template[1891107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -954107,7 +954165,7 @@ _G.pg.base.expedition_data_template[1891107] = {
 
 
 _G.pg.base.expedition_data_template[1891108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -954186,7 +954244,7 @@ _G.pg.base.expedition_data_template[1891108] = {
 
 
 _G.pg.base.expedition_data_template[1891109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -954814,7 +954872,7 @@ _G.pg.base.expedition_data_template[1891206] = {
 
 
 _G.pg.base.expedition_data_template[1891207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -954893,7 +954951,7 @@ _G.pg.base.expedition_data_template[1891207] = {
 
 
 _G.pg.base.expedition_data_template[1891208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -954972,7 +955030,7 @@ _G.pg.base.expedition_data_template[1891208] = {
 
 
 _G.pg.base.expedition_data_template[1891209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -956074,7 +956132,7 @@ _G.pg.base.expedition_data_template[1892006] = {
 
 
 _G.pg.base.expedition_data_template[1892007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -956153,7 +956211,7 @@ _G.pg.base.expedition_data_template[1892007] = {
 
 
 _G.pg.base.expedition_data_template[1892008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -956232,7 +956290,7 @@ _G.pg.base.expedition_data_template[1892008] = {
 
 
 _G.pg.base.expedition_data_template[1892009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -956860,7 +956918,7 @@ _G.pg.base.expedition_data_template[1892106] = {
 
 
 _G.pg.base.expedition_data_template[1892107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -956939,7 +956997,7 @@ _G.pg.base.expedition_data_template[1892107] = {
 
 
 _G.pg.base.expedition_data_template[1892108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -957018,7 +957076,7 @@ _G.pg.base.expedition_data_template[1892108] = {
 
 
 _G.pg.base.expedition_data_template[1892109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -957646,7 +957704,7 @@ _G.pg.base.expedition_data_template[1892206] = {
 
 
 _G.pg.base.expedition_data_template[1892207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -957725,7 +957783,7 @@ _G.pg.base.expedition_data_template[1892207] = {
 
 
 _G.pg.base.expedition_data_template[1892208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -957804,7 +957862,7 @@ _G.pg.base.expedition_data_template[1892208] = {
 
 
 _G.pg.base.expedition_data_template[1892209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -958906,7 +958964,7 @@ _G.pg.base.expedition_data_template[1893006] = {
 
 
 _G.pg.base.expedition_data_template[1893007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 7,
 	time_limit = 120,
@@ -958985,7 +959043,7 @@ _G.pg.base.expedition_data_template[1893007] = {
 
 
 _G.pg.base.expedition_data_template[1893008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 8,
 	time_limit = 120,
@@ -959064,7 +959122,7 @@ _G.pg.base.expedition_data_template[1893008] = {
 
 
 _G.pg.base.expedition_data_template[1893009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiaotang_white_hm",
 	type = 9,
 	time_limit = 120,
@@ -959692,7 +959750,7 @@ _G.pg.base.expedition_data_template[1893106] = {
 
 
 _G.pg.base.expedition_data_template[1893107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -959771,7 +959829,7 @@ _G.pg.base.expedition_data_template[1893107] = {
 
 
 _G.pg.base.expedition_data_template[1893108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -959850,7 +959908,7 @@ _G.pg.base.expedition_data_template[1893108] = {
 
 
 _G.pg.base.expedition_data_template[1893109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -960478,7 +960536,7 @@ _G.pg.base.expedition_data_template[1893206] = {
 
 
 _G.pg.base.expedition_data_template[1893207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm1",
 	type = 7,
 	time_limit = 120,
@@ -960557,7 +960615,7 @@ _G.pg.base.expedition_data_template[1893207] = {
 
 
 _G.pg.base.expedition_data_template[1893208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -960636,7 +960694,7 @@ _G.pg.base.expedition_data_template[1893208] = {
 
 
 _G.pg.base.expedition_data_template[1893209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 9,
 	time_limit = 120,
@@ -961738,7 +961796,7 @@ _G.pg.base.expedition_data_template[1894006] = {
 
 
 _G.pg.base.expedition_data_template[1894007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm7",
 	type = 7,
 	time_limit = 120,
@@ -961817,7 +961875,7 @@ _G.pg.base.expedition_data_template[1894007] = {
 
 
 _G.pg.base.expedition_data_template[1894008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm7",
 	type = 8,
 	time_limit = 120,
@@ -961896,7 +961954,7 @@ _G.pg.base.expedition_data_template[1894008] = {
 
 
 _G.pg.base.expedition_data_template[1894009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm7",
 	type = 9,
 	time_limit = 120,
@@ -964221,7 +964279,7 @@ _G.pg.base.expedition_data_template[1910006] = {
 
 
 _G.pg.base.expedition_data_template[1910007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -964300,7 +964358,7 @@ _G.pg.base.expedition_data_template[1910007] = {
 
 
 _G.pg.base.expedition_data_template[1910008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -964379,7 +964437,7 @@ _G.pg.base.expedition_data_template[1910008] = {
 
 
 _G.pg.base.expedition_data_template[1910009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -965165,7 +965223,7 @@ _G.pg.base.expedition_data_template[1910106] = {
 
 
 _G.pg.base.expedition_data_template[1910107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -965244,7 +965302,7 @@ _G.pg.base.expedition_data_template[1910107] = {
 
 
 _G.pg.base.expedition_data_template[1910108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -965323,7 +965381,7 @@ _G.pg.base.expedition_data_template[1910108] = {
 
 
 _G.pg.base.expedition_data_template[1910109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -966109,7 +966167,7 @@ _G.pg.base.expedition_data_template[1910206] = {
 
 
 _G.pg.base.expedition_data_template[1910207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -966188,7 +966246,7 @@ _G.pg.base.expedition_data_template[1910207] = {
 
 
 _G.pg.base.expedition_data_template[1910208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -966267,7 +966325,7 @@ _G.pg.base.expedition_data_template[1910208] = {
 
 
 _G.pg.base.expedition_data_template[1910209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -966974,7 +967032,7 @@ _G.pg.base.expedition_data_template[1911006] = {
 
 
 _G.pg.base.expedition_data_template[1911007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -967053,7 +967111,7 @@ _G.pg.base.expedition_data_template[1911007] = {
 
 
 _G.pg.base.expedition_data_template[1911008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -967132,7 +967190,7 @@ _G.pg.base.expedition_data_template[1911008] = {
 
 
 _G.pg.base.expedition_data_template[1911009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -967918,7 +967976,7 @@ _G.pg.base.expedition_data_template[1911106] = {
 
 
 _G.pg.base.expedition_data_template[1911107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -967997,7 +968055,7 @@ _G.pg.base.expedition_data_template[1911107] = {
 
 
 _G.pg.base.expedition_data_template[1911108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -968076,7 +968134,7 @@ _G.pg.base.expedition_data_template[1911108] = {
 
 
 _G.pg.base.expedition_data_template[1911109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -968862,7 +968920,7 @@ _G.pg.base.expedition_data_template[1911206] = {
 
 
 _G.pg.base.expedition_data_template[1911207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -968941,7 +968999,7 @@ _G.pg.base.expedition_data_template[1911207] = {
 
 
 _G.pg.base.expedition_data_template[1911208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -969020,7 +969078,7 @@ _G.pg.base.expedition_data_template[1911208] = {
 
 
 _G.pg.base.expedition_data_template[1911209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -969727,7 +969785,7 @@ _G.pg.base.expedition_data_template[1914006] = {
 
 
 _G.pg.base.expedition_data_template[1914007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm2",
 	type = 7,
 	time_limit = 120,
@@ -969806,7 +969864,7 @@ _G.pg.base.expedition_data_template[1914007] = {
 
 
 _G.pg.base.expedition_data_template[1914008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -969885,7 +969943,7 @@ _G.pg.base.expedition_data_template[1914008] = {
 
 
 _G.pg.base.expedition_data_template[1914009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -970708,7 +970766,7 @@ _G.pg.base.expedition_data_template[1920006] = {
 
 
 _G.pg.base.expedition_data_template[1920007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -970787,7 +970845,7 @@ _G.pg.base.expedition_data_template[1920007] = {
 
 
 _G.pg.base.expedition_data_template[1920008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -970866,7 +970924,7 @@ _G.pg.base.expedition_data_template[1920008] = {
 
 
 _G.pg.base.expedition_data_template[1920009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -971494,7 +971552,7 @@ _G.pg.base.expedition_data_template[1920106] = {
 
 
 _G.pg.base.expedition_data_template[1920107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -971573,7 +971631,7 @@ _G.pg.base.expedition_data_template[1920107] = {
 
 
 _G.pg.base.expedition_data_template[1920108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -971652,7 +971710,7 @@ _G.pg.base.expedition_data_template[1920108] = {
 
 
 _G.pg.base.expedition_data_template[1920109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -972280,7 +972338,7 @@ _G.pg.base.expedition_data_template[1920206] = {
 
 
 _G.pg.base.expedition_data_template[1920207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -972359,7 +972417,7 @@ _G.pg.base.expedition_data_template[1920207] = {
 
 
 _G.pg.base.expedition_data_template[1920208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -972438,7 +972496,7 @@ _G.pg.base.expedition_data_template[1920208] = {
 
 
 _G.pg.base.expedition_data_template[1920209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -973303,7 +973361,7 @@ _G.pg.base.expedition_data_template[1921006] = {
 
 
 _G.pg.base.expedition_data_template[1921007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -973382,7 +973440,7 @@ _G.pg.base.expedition_data_template[1921007] = {
 
 
 _G.pg.base.expedition_data_template[1921008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -973461,7 +973519,7 @@ _G.pg.base.expedition_data_template[1921008] = {
 
 
 _G.pg.base.expedition_data_template[1921009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -974089,7 +974147,7 @@ _G.pg.base.expedition_data_template[1921106] = {
 
 
 _G.pg.base.expedition_data_template[1921107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -974168,7 +974226,7 @@ _G.pg.base.expedition_data_template[1921107] = {
 
 
 _G.pg.base.expedition_data_template[1921108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -974247,7 +974305,7 @@ _G.pg.base.expedition_data_template[1921108] = {
 
 
 _G.pg.base.expedition_data_template[1921109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -974875,7 +974933,7 @@ _G.pg.base.expedition_data_template[1921206] = {
 
 
 _G.pg.base.expedition_data_template[1921207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -974954,7 +975012,7 @@ _G.pg.base.expedition_data_template[1921207] = {
 
 
 _G.pg.base.expedition_data_template[1921208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -975033,7 +975091,7 @@ _G.pg.base.expedition_data_template[1921208] = {
 
 
 _G.pg.base.expedition_data_template[1921209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -976135,7 +976193,7 @@ _G.pg.base.expedition_data_template[1922006] = {
 
 
 _G.pg.base.expedition_data_template[1922007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -976214,7 +976272,7 @@ _G.pg.base.expedition_data_template[1922007] = {
 
 
 _G.pg.base.expedition_data_template[1922008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -976293,7 +976351,7 @@ _G.pg.base.expedition_data_template[1922008] = {
 
 
 _G.pg.base.expedition_data_template[1922009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -976921,7 +976979,7 @@ _G.pg.base.expedition_data_template[1922106] = {
 
 
 _G.pg.base.expedition_data_template[1922107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -977000,7 +977058,7 @@ _G.pg.base.expedition_data_template[1922107] = {
 
 
 _G.pg.base.expedition_data_template[1922108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -977079,7 +977137,7 @@ _G.pg.base.expedition_data_template[1922108] = {
 
 
 _G.pg.base.expedition_data_template[1922109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -977707,7 +977765,7 @@ _G.pg.base.expedition_data_template[1922206] = {
 
 
 _G.pg.base.expedition_data_template[1922207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -977786,7 +977844,7 @@ _G.pg.base.expedition_data_template[1922207] = {
 
 
 _G.pg.base.expedition_data_template[1922208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -977865,7 +977923,7 @@ _G.pg.base.expedition_data_template[1922208] = {
 
 
 _G.pg.base.expedition_data_template[1922209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -978967,7 +979025,7 @@ _G.pg.base.expedition_data_template[1923006] = {
 
 
 _G.pg.base.expedition_data_template[1923007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -979046,7 +979104,7 @@ _G.pg.base.expedition_data_template[1923007] = {
 
 
 _G.pg.base.expedition_data_template[1923008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -979125,7 +979183,7 @@ _G.pg.base.expedition_data_template[1923008] = {
 
 
 _G.pg.base.expedition_data_template[1923009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -979753,7 +979811,7 @@ _G.pg.base.expedition_data_template[1923106] = {
 
 
 _G.pg.base.expedition_data_template[1923107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 7,
 	time_limit = 120,
@@ -979832,7 +979890,7 @@ _G.pg.base.expedition_data_template[1923107] = {
 
 
 _G.pg.base.expedition_data_template[1923108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 8,
 	time_limit = 120,
@@ -979911,7 +979969,7 @@ _G.pg.base.expedition_data_template[1923108] = {
 
 
 _G.pg.base.expedition_data_template[1923109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm2",
 	type = 9,
 	time_limit = 120,
@@ -980539,7 +980597,7 @@ _G.pg.base.expedition_data_template[1923206] = {
 
 
 _G.pg.base.expedition_data_template[1923207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -980618,7 +980676,7 @@ _G.pg.base.expedition_data_template[1923207] = {
 
 
 _G.pg.base.expedition_data_template[1923208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -980697,7 +980755,7 @@ _G.pg.base.expedition_data_template[1923208] = {
 
 
 _G.pg.base.expedition_data_template[1923209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -981799,7 +981857,7 @@ _G.pg.base.expedition_data_template[1924006] = {
 
 
 _G.pg.base.expedition_data_template[1924007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -981878,7 +981936,7 @@ _G.pg.base.expedition_data_template[1924007] = {
 
 
 _G.pg.base.expedition_data_template[1924008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -981957,7 +982015,7 @@ _G.pg.base.expedition_data_template[1924008] = {
 
 
 _G.pg.base.expedition_data_template[1924009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -984353,7 +984411,7 @@ _G.pg.base.expedition_data_template[1940006] = {
 
 
 _G.pg.base.expedition_data_template[1940007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -984432,7 +984490,7 @@ _G.pg.base.expedition_data_template[1940007] = {
 
 
 _G.pg.base.expedition_data_template[1940008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -984511,7 +984569,7 @@ _G.pg.base.expedition_data_template[1940008] = {
 
 
 _G.pg.base.expedition_data_template[1940009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -985222,7 +985280,7 @@ _G.pg.base.expedition_data_template[1941006] = {
 
 
 _G.pg.base.expedition_data_template[1941007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -985301,7 +985359,7 @@ _G.pg.base.expedition_data_template[1941007] = {
 
 
 _G.pg.base.expedition_data_template[1941008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -985380,7 +985438,7 @@ _G.pg.base.expedition_data_template[1941008] = {
 
 
 _G.pg.base.expedition_data_template[1941009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -986091,7 +986149,7 @@ _G.pg.base.expedition_data_template[1942006] = {
 
 
 _G.pg.base.expedition_data_template[1942007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -986170,7 +986228,7 @@ _G.pg.base.expedition_data_template[1942007] = {
 
 
 _G.pg.base.expedition_data_template[1942008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -986249,7 +986307,7 @@ _G.pg.base.expedition_data_template[1942008] = {
 
 
 _G.pg.base.expedition_data_template[1942009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -986960,7 +987018,7 @@ _G.pg.base.expedition_data_template[1943006] = {
 
 
 _G.pg.base.expedition_data_template[1943007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -987039,7 +987097,7 @@ _G.pg.base.expedition_data_template[1943007] = {
 
 
 _G.pg.base.expedition_data_template[1943008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -987118,7 +987176,7 @@ _G.pg.base.expedition_data_template[1943008] = {
 
 
 _G.pg.base.expedition_data_template[1943009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -987829,7 +987887,7 @@ _G.pg.base.expedition_data_template[1944006] = {
 
 
 _G.pg.base.expedition_data_template[1944007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -987908,7 +987966,7 @@ _G.pg.base.expedition_data_template[1944007] = {
 
 
 _G.pg.base.expedition_data_template[1944008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -987987,7 +988045,7 @@ _G.pg.base.expedition_data_template[1944008] = {
 
 
 _G.pg.base.expedition_data_template[1944009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -989014,7 +989072,7 @@ _G.pg.base.expedition_data_template[1944206] = {
 
 
 _G.pg.base.expedition_data_template[1944207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -989093,7 +989151,7 @@ _G.pg.base.expedition_data_template[1944207] = {
 
 
 _G.pg.base.expedition_data_template[1944208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -989172,7 +989230,7 @@ _G.pg.base.expedition_data_template[1944208] = {
 
 
 _G.pg.base.expedition_data_template[1944209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -989725,7 +989783,7 @@ _G.pg.base.expedition_data_template[1944216] = {
 
 
 _G.pg.base.expedition_data_template[1944217] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -989804,7 +989862,7 @@ _G.pg.base.expedition_data_template[1944217] = {
 
 
 _G.pg.base.expedition_data_template[1944218] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -989883,7 +989941,7 @@ _G.pg.base.expedition_data_template[1944218] = {
 
 
 _G.pg.base.expedition_data_template[1944219] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -990436,7 +990494,7 @@ _G.pg.base.expedition_data_template[1944226] = {
 
 
 _G.pg.base.expedition_data_template[1944227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -990515,7 +990573,7 @@ _G.pg.base.expedition_data_template[1944227] = {
 
 
 _G.pg.base.expedition_data_template[1944228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -990594,7 +990652,7 @@ _G.pg.base.expedition_data_template[1944228] = {
 
 
 _G.pg.base.expedition_data_template[1944229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -991147,7 +991205,7 @@ _G.pg.base.expedition_data_template[1944236] = {
 
 
 _G.pg.base.expedition_data_template[1944237] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -991226,7 +991284,7 @@ _G.pg.base.expedition_data_template[1944237] = {
 
 
 _G.pg.base.expedition_data_template[1944238] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -991305,7 +991363,7 @@ _G.pg.base.expedition_data_template[1944238] = {
 
 
 _G.pg.base.expedition_data_template[1944239] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -991858,7 +991916,7 @@ _G.pg.base.expedition_data_template[1944246] = {
 
 
 _G.pg.base.expedition_data_template[1944247] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -991937,7 +991995,7 @@ _G.pg.base.expedition_data_template[1944247] = {
 
 
 _G.pg.base.expedition_data_template[1944248] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -992016,7 +992074,7 @@ _G.pg.base.expedition_data_template[1944248] = {
 
 
 _G.pg.base.expedition_data_template[1944249] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -992964,7 +993022,7 @@ _G.pg.base.expedition_data_template[1945006] = {
 
 
 _G.pg.base.expedition_data_template[1945007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 7,
 	time_limit = 120,
@@ -993043,7 +993101,7 @@ _G.pg.base.expedition_data_template[1945007] = {
 
 
 _G.pg.base.expedition_data_template[1945008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 8,
 	time_limit = 120,
@@ -993122,7 +993180,7 @@ _G.pg.base.expedition_data_template[1945008] = {
 
 
 _G.pg.base.expedition_data_template[1945009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "lianjin_ii_hm",
 	type = 9,
 	time_limit = 120,
@@ -994281,7 +994339,7 @@ _G.pg.base.expedition_data_template[1950006] = {
 
 
 _G.pg.base.expedition_data_template[1950007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -994360,7 +994418,7 @@ _G.pg.base.expedition_data_template[1950007] = {
 
 
 _G.pg.base.expedition_data_template[1950008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -994439,7 +994497,7 @@ _G.pg.base.expedition_data_template[1950008] = {
 
 
 _G.pg.base.expedition_data_template[1950009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -995067,7 +995125,7 @@ _G.pg.base.expedition_data_template[1950106] = {
 
 
 _G.pg.base.expedition_data_template[1950107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -995146,7 +995204,7 @@ _G.pg.base.expedition_data_template[1950107] = {
 
 
 _G.pg.base.expedition_data_template[1950108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -995225,7 +995283,7 @@ _G.pg.base.expedition_data_template[1950108] = {
 
 
 _G.pg.base.expedition_data_template[1950109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -995853,7 +995911,7 @@ _G.pg.base.expedition_data_template[1950206] = {
 
 
 _G.pg.base.expedition_data_template[1950207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -995932,7 +995990,7 @@ _G.pg.base.expedition_data_template[1950207] = {
 
 
 _G.pg.base.expedition_data_template[1950208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -996011,7 +996069,7 @@ _G.pg.base.expedition_data_template[1950208] = {
 
 
 _G.pg.base.expedition_data_template[1950209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -997350,7 +997408,7 @@ _G.pg.base.expedition_data_template[1951006] = {
 
 
 _G.pg.base.expedition_data_template[1951007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -997429,7 +997487,7 @@ _G.pg.base.expedition_data_template[1951007] = {
 
 
 _G.pg.base.expedition_data_template[1951008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -997508,7 +997566,7 @@ _G.pg.base.expedition_data_template[1951008] = {
 
 
 _G.pg.base.expedition_data_template[1951009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -998136,7 +998194,7 @@ _G.pg.base.expedition_data_template[1951106] = {
 
 
 _G.pg.base.expedition_data_template[1951107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -998215,7 +998273,7 @@ _G.pg.base.expedition_data_template[1951107] = {
 
 
 _G.pg.base.expedition_data_template[1951108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -998294,7 +998352,7 @@ _G.pg.base.expedition_data_template[1951108] = {
 
 
 _G.pg.base.expedition_data_template[1951109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -998922,7 +998980,7 @@ _G.pg.base.expedition_data_template[1951206] = {
 
 
 _G.pg.base.expedition_data_template[1951207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -999001,7 +999059,7 @@ _G.pg.base.expedition_data_template[1951207] = {
 
 
 _G.pg.base.expedition_data_template[1951208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -999080,7 +999138,7 @@ _G.pg.base.expedition_data_template[1951208] = {
 
 
 _G.pg.base.expedition_data_template[1951209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1000103,7 +1000161,7 @@ _G.pg.base.expedition_data_template[1952006] = {
 
 
 _G.pg.base.expedition_data_template[1952007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1000182,7 +1000240,7 @@ _G.pg.base.expedition_data_template[1952007] = {
 
 
 _G.pg.base.expedition_data_template[1952008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1000261,7 +1000319,7 @@ _G.pg.base.expedition_data_template[1952008] = {
 
 
 _G.pg.base.expedition_data_template[1952009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1000889,7 +1000947,7 @@ _G.pg.base.expedition_data_template[1952106] = {
 
 
 _G.pg.base.expedition_data_template[1952107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1000968,7 +1001026,7 @@ _G.pg.base.expedition_data_template[1952107] = {
 
 
 _G.pg.base.expedition_data_template[1952108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1001047,7 +1001105,7 @@ _G.pg.base.expedition_data_template[1952108] = {
 
 
 _G.pg.base.expedition_data_template[1952109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1001675,7 +1001733,7 @@ _G.pg.base.expedition_data_template[1952206] = {
 
 
 _G.pg.base.expedition_data_template[1952207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1001754,7 +1001812,7 @@ _G.pg.base.expedition_data_template[1952207] = {
 
 
 _G.pg.base.expedition_data_template[1952208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1001833,7 +1001891,7 @@ _G.pg.base.expedition_data_template[1952208] = {
 
 
 _G.pg.base.expedition_data_template[1952209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1003172,7 +1003230,7 @@ _G.pg.base.expedition_data_template[1953006] = {
 
 
 _G.pg.base.expedition_data_template[1953007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1003251,7 +1003309,7 @@ _G.pg.base.expedition_data_template[1953007] = {
 
 
 _G.pg.base.expedition_data_template[1953008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1003330,7 +1003388,7 @@ _G.pg.base.expedition_data_template[1953008] = {
 
 
 _G.pg.base.expedition_data_template[1953009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1003958,7 +1004016,7 @@ _G.pg.base.expedition_data_template[1953106] = {
 
 
 _G.pg.base.expedition_data_template[1953107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1004037,7 +1004095,7 @@ _G.pg.base.expedition_data_template[1953107] = {
 
 
 _G.pg.base.expedition_data_template[1953108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1004116,7 +1004174,7 @@ _G.pg.base.expedition_data_template[1953108] = {
 
 
 _G.pg.base.expedition_data_template[1953109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1004744,7 +1004802,7 @@ _G.pg.base.expedition_data_template[1953206] = {
 
 
 _G.pg.base.expedition_data_template[1953207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1004823,7 +1004881,7 @@ _G.pg.base.expedition_data_template[1953207] = {
 
 
 _G.pg.base.expedition_data_template[1953208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1004902,7 +1004960,7 @@ _G.pg.base.expedition_data_template[1953208] = {
 
 
 _G.pg.base.expedition_data_template[1953209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1005925,7 +1005983,7 @@ _G.pg.base.expedition_data_template[1954006] = {
 
 
 _G.pg.base.expedition_data_template[1954007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 7,
 	time_limit = 120,
@@ -1006004,7 +1006062,7 @@ _G.pg.base.expedition_data_template[1954007] = {
 
 
 _G.pg.base.expedition_data_template[1954008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 8,
 	time_limit = 120,
@@ -1006083,7 +1006141,7 @@ _G.pg.base.expedition_data_template[1954008] = {
 
 
 _G.pg.base.expedition_data_template[1954009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "jiulaimu_hm",
 	type = 9,
 	time_limit = 120,
@@ -1007196,7 +1007254,7 @@ _G.pg.base.expedition_data_template[1960006] = {
 
 
 _G.pg.base.expedition_data_template[1960007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1007275,7 +1007333,7 @@ _G.pg.base.expedition_data_template[1960007] = {
 
 
 _G.pg.base.expedition_data_template[1960008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1007354,7 +1007412,7 @@ _G.pg.base.expedition_data_template[1960008] = {
 
 
 _G.pg.base.expedition_data_template[1960009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1007982,7 +1008040,7 @@ _G.pg.base.expedition_data_template[1960106] = {
 
 
 _G.pg.base.expedition_data_template[1960107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1008061,7 +1008119,7 @@ _G.pg.base.expedition_data_template[1960107] = {
 
 
 _G.pg.base.expedition_data_template[1960108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1008140,7 +1008198,7 @@ _G.pg.base.expedition_data_template[1960108] = {
 
 
 _G.pg.base.expedition_data_template[1960109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1008768,7 +1008826,7 @@ _G.pg.base.expedition_data_template[1960206] = {
 
 
 _G.pg.base.expedition_data_template[1960207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_zl",
 	type = 7,
 	time_limit = 120,
@@ -1008847,7 +1008905,7 @@ _G.pg.base.expedition_data_template[1960207] = {
 
 
 _G.pg.base.expedition_data_template[1960208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1008926,7 +1008984,7 @@ _G.pg.base.expedition_data_template[1960208] = {
 
 
 _G.pg.base.expedition_data_template[1960209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1009815,7 +1009873,7 @@ _G.pg.base.expedition_data_template[1961006] = {
 
 
 _G.pg.base.expedition_data_template[1961007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1009898,7 +1009956,7 @@ _G.pg.base.expedition_data_template[1961007] = {
 
 
 _G.pg.base.expedition_data_template[1961008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1009981,7 +1010039,7 @@ _G.pg.base.expedition_data_template[1961008] = {
 
 
 _G.pg.base.expedition_data_template[1961009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1010641,7 +1010699,7 @@ _G.pg.base.expedition_data_template[1961106] = {
 
 
 _G.pg.base.expedition_data_template[1961107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1010724,7 +1010782,7 @@ _G.pg.base.expedition_data_template[1961107] = {
 
 
 _G.pg.base.expedition_data_template[1961108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1010807,7 +1010865,7 @@ _G.pg.base.expedition_data_template[1961108] = {
 
 
 _G.pg.base.expedition_data_template[1961109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1011467,7 +1011525,7 @@ _G.pg.base.expedition_data_template[1961206] = {
 
 
 _G.pg.base.expedition_data_template[1961207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1011550,7 +1011608,7 @@ _G.pg.base.expedition_data_template[1961207] = {
 
 
 _G.pg.base.expedition_data_template[1961208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1011633,7 +1011691,7 @@ _G.pg.base.expedition_data_template[1961208] = {
 
 
 _G.pg.base.expedition_data_template[1961209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1012518,7 +1012576,7 @@ _G.pg.base.expedition_data_template[1962006] = {
 
 
 _G.pg.base.expedition_data_template[1962007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1012597,7 +1012655,7 @@ _G.pg.base.expedition_data_template[1962007] = {
 
 
 _G.pg.base.expedition_data_template[1962008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1012676,7 +1012734,7 @@ _G.pg.base.expedition_data_template[1962008] = {
 
 
 _G.pg.base.expedition_data_template[1962009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1013304,7 +1013362,7 @@ _G.pg.base.expedition_data_template[1962106] = {
 
 
 _G.pg.base.expedition_data_template[1962107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1013383,7 +1013441,7 @@ _G.pg.base.expedition_data_template[1962107] = {
 
 
 _G.pg.base.expedition_data_template[1962108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1013462,7 +1013520,7 @@ _G.pg.base.expedition_data_template[1962108] = {
 
 
 _G.pg.base.expedition_data_template[1962109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1014090,7 +1014148,7 @@ _G.pg.base.expedition_data_template[1962206] = {
 
 
 _G.pg.base.expedition_data_template[1962207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_zl",
 	type = 7,
 	time_limit = 120,
@@ -1014169,7 +1014227,7 @@ _G.pg.base.expedition_data_template[1962207] = {
 
 
 _G.pg.base.expedition_data_template[1962208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1014248,7 +1014306,7 @@ _G.pg.base.expedition_data_template[1962208] = {
 
 
 _G.pg.base.expedition_data_template[1962209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1015374,7 +1015432,7 @@ _G.pg.base.expedition_data_template[1963006] = {
 
 
 _G.pg.base.expedition_data_template[1963007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1015457,7 +1015515,7 @@ _G.pg.base.expedition_data_template[1963007] = {
 
 
 _G.pg.base.expedition_data_template[1963008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1015540,7 +1015598,7 @@ _G.pg.base.expedition_data_template[1963008] = {
 
 
 _G.pg.base.expedition_data_template[1963009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1016200,7 +1016258,7 @@ _G.pg.base.expedition_data_template[1963106] = {
 
 
 _G.pg.base.expedition_data_template[1963107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1016283,7 +1016341,7 @@ _G.pg.base.expedition_data_template[1963107] = {
 
 
 _G.pg.base.expedition_data_template[1963108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1016366,7 +1016424,7 @@ _G.pg.base.expedition_data_template[1963108] = {
 
 
 _G.pg.base.expedition_data_template[1963109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1017026,7 +1017084,7 @@ _G.pg.base.expedition_data_template[1963206] = {
 
 
 _G.pg.base.expedition_data_template[1963207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1017109,7 +1017167,7 @@ _G.pg.base.expedition_data_template[1963207] = {
 
 
 _G.pg.base.expedition_data_template[1963208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1017192,7 +1017250,7 @@ _G.pg.base.expedition_data_template[1963208] = {
 
 
 _G.pg.base.expedition_data_template[1963209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1018077,7 +1018135,7 @@ _G.pg.base.expedition_data_template[1964006] = {
 
 
 _G.pg.base.expedition_data_template[1964007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 7,
 	time_limit = 120,
@@ -1018156,7 +1018214,7 @@ _G.pg.base.expedition_data_template[1964007] = {
 
 
 _G.pg.base.expedition_data_template[1964008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 8,
 	time_limit = 120,
@@ -1018235,7 +1018293,7 @@ _G.pg.base.expedition_data_template[1964008] = {
 
 
 _G.pg.base.expedition_data_template[1964009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "chongying_u_hm",
 	type = 9,
 	time_limit = 120,
@@ -1023835,7 +1023893,7 @@ _G.pg.base.expedition_data_template[1975006] = {
 
 
 _G.pg.base.expedition_data_template[1975007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fengfan_haigu_hangmu",
 	type = 7,
 	time_limit = 120,
@@ -1023914,7 +1023972,7 @@ _G.pg.base.expedition_data_template[1975007] = {
 
 
 _G.pg.base.expedition_data_template[1975008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fengfan_haigu_hangmu",
 	type = 8,
 	time_limit = 120,
@@ -1023993,7 +1024051,7 @@ _G.pg.base.expedition_data_template[1975008] = {
 
 
 _G.pg.base.expedition_data_template[1975009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fengfan_haigu_hangmu",
 	type = 9,
 	time_limit = 120,
@@ -1028456,7 +1028514,7 @@ _G.pg.base.expedition_data_template[1990006] = {
 
 
 _G.pg.base.expedition_data_template[1990007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1028535,7 +1028593,7 @@ _G.pg.base.expedition_data_template[1990007] = {
 
 
 _G.pg.base.expedition_data_template[1990008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1028614,7 +1028672,7 @@ _G.pg.base.expedition_data_template[1990008] = {
 
 
 _G.pg.base.expedition_data_template[1990009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1029242,7 +1029300,7 @@ _G.pg.base.expedition_data_template[1990106] = {
 
 
 _G.pg.base.expedition_data_template[1990107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1029321,7 +1029379,7 @@ _G.pg.base.expedition_data_template[1990107] = {
 
 
 _G.pg.base.expedition_data_template[1990108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1029400,7 +1029458,7 @@ _G.pg.base.expedition_data_template[1990108] = {
 
 
 _G.pg.base.expedition_data_template[1990109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1030028,7 +1030086,7 @@ _G.pg.base.expedition_data_template[1990206] = {
 
 
 _G.pg.base.expedition_data_template[1990207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1030107,7 +1030165,7 @@ _G.pg.base.expedition_data_template[1990207] = {
 
 
 _G.pg.base.expedition_data_template[1990208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1030186,7 +1030244,7 @@ _G.pg.base.expedition_data_template[1990208] = {
 
 
 _G.pg.base.expedition_data_template[1990209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1031051,7 +1031109,7 @@ _G.pg.base.expedition_data_template[1991006] = {
 
 
 _G.pg.base.expedition_data_template[1991007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1031130,7 +1031188,7 @@ _G.pg.base.expedition_data_template[1991007] = {
 
 
 _G.pg.base.expedition_data_template[1991008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1031209,7 +1031267,7 @@ _G.pg.base.expedition_data_template[1991008] = {
 
 
 _G.pg.base.expedition_data_template[1991009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1031762,7 +1031820,7 @@ _G.pg.base.expedition_data_template[1991026] = {
 
 
 _G.pg.base.expedition_data_template[1991027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1031841,7 +1031899,7 @@ _G.pg.base.expedition_data_template[1991027] = {
 
 
 _G.pg.base.expedition_data_template[1991028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1031920,7 +1031978,7 @@ _G.pg.base.expedition_data_template[1991028] = {
 
 
 _G.pg.base.expedition_data_template[1991029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1032548,7 +1032606,7 @@ _G.pg.base.expedition_data_template[1991106] = {
 
 
 _G.pg.base.expedition_data_template[1991107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1032627,7 +1032685,7 @@ _G.pg.base.expedition_data_template[1991107] = {
 
 
 _G.pg.base.expedition_data_template[1991108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1032706,7 +1032764,7 @@ _G.pg.base.expedition_data_template[1991108] = {
 
 
 _G.pg.base.expedition_data_template[1991109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1033259,7 +1033317,7 @@ _G.pg.base.expedition_data_template[1991126] = {
 
 
 _G.pg.base.expedition_data_template[1991127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1033338,7 +1033396,7 @@ _G.pg.base.expedition_data_template[1991127] = {
 
 
 _G.pg.base.expedition_data_template[1991128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1033417,7 +1033475,7 @@ _G.pg.base.expedition_data_template[1991128] = {
 
 
 _G.pg.base.expedition_data_template[1991129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1034045,7 +1034103,7 @@ _G.pg.base.expedition_data_template[1991206] = {
 
 
 _G.pg.base.expedition_data_template[1991207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1034124,7 +1034182,7 @@ _G.pg.base.expedition_data_template[1991207] = {
 
 
 _G.pg.base.expedition_data_template[1991208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1034203,7 +1034261,7 @@ _G.pg.base.expedition_data_template[1991208] = {
 
 
 _G.pg.base.expedition_data_template[1991209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1034756,7 +1034814,7 @@ _G.pg.base.expedition_data_template[1991226] = {
 
 
 _G.pg.base.expedition_data_template[1991227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1034835,7 +1034893,7 @@ _G.pg.base.expedition_data_template[1991227] = {
 
 
 _G.pg.base.expedition_data_template[1991228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1034914,7 +1034972,7 @@ _G.pg.base.expedition_data_template[1991228] = {
 
 
 _G.pg.base.expedition_data_template[1991229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1036016,7 +1036074,7 @@ _G.pg.base.expedition_data_template[1992006] = {
 
 
 _G.pg.base.expedition_data_template[1992007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1036095,7 +1036153,7 @@ _G.pg.base.expedition_data_template[1992007] = {
 
 
 _G.pg.base.expedition_data_template[1992008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1036174,7 +1036232,7 @@ _G.pg.base.expedition_data_template[1992008] = {
 
 
 _G.pg.base.expedition_data_template[1992009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1036802,7 +1036860,7 @@ _G.pg.base.expedition_data_template[1992106] = {
 
 
 _G.pg.base.expedition_data_template[1992107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1036881,7 +1036939,7 @@ _G.pg.base.expedition_data_template[1992107] = {
 
 
 _G.pg.base.expedition_data_template[1992108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1036960,7 +1037018,7 @@ _G.pg.base.expedition_data_template[1992108] = {
 
 
 _G.pg.base.expedition_data_template[1992109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1037588,7 +1037646,7 @@ _G.pg.base.expedition_data_template[1992206] = {
 
 
 _G.pg.base.expedition_data_template[1992207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1037667,7 +1037725,7 @@ _G.pg.base.expedition_data_template[1992207] = {
 
 
 _G.pg.base.expedition_data_template[1992208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1037746,7 +1037804,7 @@ _G.pg.base.expedition_data_template[1992208] = {
 
 
 _G.pg.base.expedition_data_template[1992209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1038611,7 +1038669,7 @@ _G.pg.base.expedition_data_template[1993006] = {
 
 
 _G.pg.base.expedition_data_template[1993007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1038690,7 +1038748,7 @@ _G.pg.base.expedition_data_template[1993007] = {
 
 
 _G.pg.base.expedition_data_template[1993008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1038769,7 +1038827,7 @@ _G.pg.base.expedition_data_template[1993008] = {
 
 
 _G.pg.base.expedition_data_template[1993009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1039322,7 +1039380,7 @@ _G.pg.base.expedition_data_template[1993026] = {
 
 
 _G.pg.base.expedition_data_template[1993027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1039401,7 +1039459,7 @@ _G.pg.base.expedition_data_template[1993027] = {
 
 
 _G.pg.base.expedition_data_template[1993028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1039480,7 +1039538,7 @@ _G.pg.base.expedition_data_template[1993028] = {
 
 
 _G.pg.base.expedition_data_template[1993029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1040108,7 +1040166,7 @@ _G.pg.base.expedition_data_template[1993106] = {
 
 
 _G.pg.base.expedition_data_template[1993107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1040187,7 +1040245,7 @@ _G.pg.base.expedition_data_template[1993107] = {
 
 
 _G.pg.base.expedition_data_template[1993108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1040266,7 +1040324,7 @@ _G.pg.base.expedition_data_template[1993108] = {
 
 
 _G.pg.base.expedition_data_template[1993109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1040819,7 +1040877,7 @@ _G.pg.base.expedition_data_template[1993126] = {
 
 
 _G.pg.base.expedition_data_template[1993127] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1040898,7 +1040956,7 @@ _G.pg.base.expedition_data_template[1993127] = {
 
 
 _G.pg.base.expedition_data_template[1993128] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1040977,7 +1041035,7 @@ _G.pg.base.expedition_data_template[1993128] = {
 
 
 _G.pg.base.expedition_data_template[1993129] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1041605,7 +1041663,7 @@ _G.pg.base.expedition_data_template[1993206] = {
 
 
 _G.pg.base.expedition_data_template[1993207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1041684,7 +1041742,7 @@ _G.pg.base.expedition_data_template[1993207] = {
 
 
 _G.pg.base.expedition_data_template[1993208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1041763,7 +1041821,7 @@ _G.pg.base.expedition_data_template[1993208] = {
 
 
 _G.pg.base.expedition_data_template[1993209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1042316,7 +1042374,7 @@ _G.pg.base.expedition_data_template[1993226] = {
 
 
 _G.pg.base.expedition_data_template[1993227] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1042395,7 +1042453,7 @@ _G.pg.base.expedition_data_template[1993227] = {
 
 
 _G.pg.base.expedition_data_template[1993228] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1042474,7 +1042532,7 @@ _G.pg.base.expedition_data_template[1993228] = {
 
 
 _G.pg.base.expedition_data_template[1993229] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1043600,7 +1043658,7 @@ _G.pg.base.expedition_data_template[1994006] = {
 
 
 _G.pg.base.expedition_data_template[1994007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 7,
 	time_limit = 120,
@@ -1043683,7 +1043741,7 @@ _G.pg.base.expedition_data_template[1994007] = {
 
 
 _G.pg.base.expedition_data_template[1994008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 8,
 	time_limit = 120,
@@ -1043766,7 +1043824,7 @@ _G.pg.base.expedition_data_template[1994008] = {
 
 
 _G.pg.base.expedition_data_template[1994009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm3",
 	type = 9,
 	time_limit = 120,
@@ -1044347,7 +1044405,7 @@ _G.pg.base.expedition_data_template[1994026] = {
 
 
 _G.pg.base.expedition_data_template[1994027] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1044430,7 +1044488,7 @@ _G.pg.base.expedition_data_template[1994027] = {
 
 
 _G.pg.base.expedition_data_template[1994028] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1044513,7 +1044571,7 @@ _G.pg.base.expedition_data_template[1994028] = {
 
 
 _G.pg.base.expedition_data_template[1994029] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1047319,7 +1047377,7 @@ _G.pg.base.expedition_data_template[2000006] = {
 
 
 _G.pg.base.expedition_data_template[2000007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1047398,7 +1047456,7 @@ _G.pg.base.expedition_data_template[2000007] = {
 
 
 _G.pg.base.expedition_data_template[2000008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1047477,7 +1047535,7 @@ _G.pg.base.expedition_data_template[2000008] = {
 
 
 _G.pg.base.expedition_data_template[2000009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1048105,7 +1048163,7 @@ _G.pg.base.expedition_data_template[2000106] = {
 
 
 _G.pg.base.expedition_data_template[2000107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1048184,7 +1048242,7 @@ _G.pg.base.expedition_data_template[2000107] = {
 
 
 _G.pg.base.expedition_data_template[2000108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1048263,7 +1048321,7 @@ _G.pg.base.expedition_data_template[2000108] = {
 
 
 _G.pg.base.expedition_data_template[2000109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1048891,7 +1048949,7 @@ _G.pg.base.expedition_data_template[2000206] = {
 
 
 _G.pg.base.expedition_data_template[2000207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1048970,7 +1049028,7 @@ _G.pg.base.expedition_data_template[2000207] = {
 
 
 _G.pg.base.expedition_data_template[2000208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1049049,7 +1049107,7 @@ _G.pg.base.expedition_data_template[2000208] = {
 
 
 _G.pg.base.expedition_data_template[2000209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1049914,7 +1049972,7 @@ _G.pg.base.expedition_data_template[2001006] = {
 
 
 _G.pg.base.expedition_data_template[2001007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1049993,7 +1050051,7 @@ _G.pg.base.expedition_data_template[2001007] = {
 
 
 _G.pg.base.expedition_data_template[2001008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1050072,7 +1050130,7 @@ _G.pg.base.expedition_data_template[2001008] = {
 
 
 _G.pg.base.expedition_data_template[2001009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1050700,7 +1050758,7 @@ _G.pg.base.expedition_data_template[2001106] = {
 
 
 _G.pg.base.expedition_data_template[2001107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1050779,7 +1050837,7 @@ _G.pg.base.expedition_data_template[2001107] = {
 
 
 _G.pg.base.expedition_data_template[2001108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1050858,7 +1050916,7 @@ _G.pg.base.expedition_data_template[2001108] = {
 
 
 _G.pg.base.expedition_data_template[2001109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1051486,7 +1051544,7 @@ _G.pg.base.expedition_data_template[2001206] = {
 
 
 _G.pg.base.expedition_data_template[2001207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1051565,7 +1051623,7 @@ _G.pg.base.expedition_data_template[2001207] = {
 
 
 _G.pg.base.expedition_data_template[2001208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1051644,7 +1051702,7 @@ _G.pg.base.expedition_data_template[2001208] = {
 
 
 _G.pg.base.expedition_data_template[2001209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1052746,7 +1052804,7 @@ _G.pg.base.expedition_data_template[2002006] = {
 
 
 _G.pg.base.expedition_data_template[2002007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1052825,7 +1052883,7 @@ _G.pg.base.expedition_data_template[2002007] = {
 
 
 _G.pg.base.expedition_data_template[2002008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1052904,7 +1052962,7 @@ _G.pg.base.expedition_data_template[2002008] = {
 
 
 _G.pg.base.expedition_data_template[2002009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1053532,7 +1053590,7 @@ _G.pg.base.expedition_data_template[2002106] = {
 
 
 _G.pg.base.expedition_data_template[2002107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1053611,7 +1053669,7 @@ _G.pg.base.expedition_data_template[2002107] = {
 
 
 _G.pg.base.expedition_data_template[2002108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1053690,7 +1053748,7 @@ _G.pg.base.expedition_data_template[2002108] = {
 
 
 _G.pg.base.expedition_data_template[2002109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1054318,7 +1054376,7 @@ _G.pg.base.expedition_data_template[2002206] = {
 
 
 _G.pg.base.expedition_data_template[2002207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1054397,7 +1054455,7 @@ _G.pg.base.expedition_data_template[2002207] = {
 
 
 _G.pg.base.expedition_data_template[2002208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1054476,7 +1054534,7 @@ _G.pg.base.expedition_data_template[2002208] = {
 
 
 _G.pg.base.expedition_data_template[2002209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1055341,7 +1055399,7 @@ _G.pg.base.expedition_data_template[2003006] = {
 
 
 _G.pg.base.expedition_data_template[2003007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1055420,7 +1055478,7 @@ _G.pg.base.expedition_data_template[2003007] = {
 
 
 _G.pg.base.expedition_data_template[2003008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1055499,7 +1055557,7 @@ _G.pg.base.expedition_data_template[2003008] = {
 
 
 _G.pg.base.expedition_data_template[2003009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1056127,7 +1056185,7 @@ _G.pg.base.expedition_data_template[2003106] = {
 
 
 _G.pg.base.expedition_data_template[2003107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1056206,7 +1056264,7 @@ _G.pg.base.expedition_data_template[2003107] = {
 
 
 _G.pg.base.expedition_data_template[2003108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1056285,7 +1056343,7 @@ _G.pg.base.expedition_data_template[2003108] = {
 
 
 _G.pg.base.expedition_data_template[2003109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1056913,7 +1056971,7 @@ _G.pg.base.expedition_data_template[2003206] = {
 
 
 _G.pg.base.expedition_data_template[2003207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1056992,7 +1057050,7 @@ _G.pg.base.expedition_data_template[2003207] = {
 
 
 _G.pg.base.expedition_data_template[2003208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1057071,7 +1057129,7 @@ _G.pg.base.expedition_data_template[2003208] = {
 
 
 _G.pg.base.expedition_data_template[2003209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1058173,7 +1058231,7 @@ _G.pg.base.expedition_data_template[2004006] = {
 
 
 _G.pg.base.expedition_data_template[2004007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1058252,7 +1058310,7 @@ _G.pg.base.expedition_data_template[2004007] = {
 
 
 _G.pg.base.expedition_data_template[2004008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1058331,7 +1058389,7 @@ _G.pg.base.expedition_data_template[2004008] = {
 
 
 _G.pg.base.expedition_data_template[2004009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "kezhan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1059233,7 +1059291,7 @@ _G.pg.base.expedition_data_template[2010006] = {
 
 
 _G.pg.base.expedition_data_template[2010007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1059312,7 +1059370,7 @@ _G.pg.base.expedition_data_template[2010007] = {
 
 
 _G.pg.base.expedition_data_template[2010008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1059391,7 +1059449,7 @@ _G.pg.base.expedition_data_template[2010008] = {
 
 
 _G.pg.base.expedition_data_template[2010009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1060098,7 +1060156,7 @@ _G.pg.base.expedition_data_template[2010106] = {
 
 
 _G.pg.base.expedition_data_template[2010107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1060177,7 +1060235,7 @@ _G.pg.base.expedition_data_template[2010107] = {
 
 
 _G.pg.base.expedition_data_template[2010108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1060256,7 +1060314,7 @@ _G.pg.base.expedition_data_template[2010108] = {
 
 
 _G.pg.base.expedition_data_template[2010109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1060963,7 +1061021,7 @@ _G.pg.base.expedition_data_template[2010206] = {
 
 
 _G.pg.base.expedition_data_template[2010207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1061042,7 +1061100,7 @@ _G.pg.base.expedition_data_template[2010207] = {
 
 
 _G.pg.base.expedition_data_template[2010208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1061121,7 +1061179,7 @@ _G.pg.base.expedition_data_template[2010208] = {
 
 
 _G.pg.base.expedition_data_template[2010209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1061828,7 +1061886,7 @@ _G.pg.base.expedition_data_template[2011006] = {
 
 
 _G.pg.base.expedition_data_template[2011007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1061907,7 +1061965,7 @@ _G.pg.base.expedition_data_template[2011007] = {
 
 
 _G.pg.base.expedition_data_template[2011008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1061986,7 +1062044,7 @@ _G.pg.base.expedition_data_template[2011008] = {
 
 
 _G.pg.base.expedition_data_template[2011009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1062772,7 +1062830,7 @@ _G.pg.base.expedition_data_template[2011106] = {
 
 
 _G.pg.base.expedition_data_template[2011107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1062851,7 +1062909,7 @@ _G.pg.base.expedition_data_template[2011107] = {
 
 
 _G.pg.base.expedition_data_template[2011108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1062930,7 +1062988,7 @@ _G.pg.base.expedition_data_template[2011108] = {
 
 
 _G.pg.base.expedition_data_template[2011109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1063716,7 +1063774,7 @@ _G.pg.base.expedition_data_template[2011206] = {
 
 
 _G.pg.base.expedition_data_template[2011207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1063795,7 +1063853,7 @@ _G.pg.base.expedition_data_template[2011207] = {
 
 
 _G.pg.base.expedition_data_template[2011208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1063874,7 +1063932,7 @@ _G.pg.base.expedition_data_template[2011208] = {
 
 
 _G.pg.base.expedition_data_template[2011209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1064660,7 +1064718,7 @@ _G.pg.base.expedition_data_template[2014006] = {
 
 
 _G.pg.base.expedition_data_template[2014007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "dushi_hm",
 	type = 7,
 	time_limit = 120,
@@ -1064739,7 +1064797,7 @@ _G.pg.base.expedition_data_template[2014007] = {
 
 
 _G.pg.base.expedition_data_template[2014008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "dushi_hm",
 	type = 8,
 	time_limit = 120,
@@ -1064818,7 +1064876,7 @@ _G.pg.base.expedition_data_template[2014008] = {
 
 
 _G.pg.base.expedition_data_template[2014009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "dushi_hm",
 	type = 9,
 	time_limit = 120,
@@ -1065604,7 +1065662,7 @@ _G.pg.base.expedition_data_template[2020006] = {
 
 
 _G.pg.base.expedition_data_template[2020007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 7,
 	time_limit = 120,
@@ -1065683,7 +1065741,7 @@ _G.pg.base.expedition_data_template[2020007] = {
 
 
 _G.pg.base.expedition_data_template[2020008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 8,
 	time_limit = 120,
@@ -1065762,7 +1065820,7 @@ _G.pg.base.expedition_data_template[2020008] = {
 
 
 _G.pg.base.expedition_data_template[2020009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 9,
 	time_limit = 120,
@@ -1066473,7 +1066531,7 @@ _G.pg.base.expedition_data_template[2021006] = {
 
 
 _G.pg.base.expedition_data_template[2021007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 7,
 	time_limit = 120,
@@ -1066552,7 +1066610,7 @@ _G.pg.base.expedition_data_template[2021007] = {
 
 
 _G.pg.base.expedition_data_template[2021008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 8,
 	time_limit = 120,
@@ -1066631,7 +1066689,7 @@ _G.pg.base.expedition_data_template[2021008] = {
 
 
 _G.pg.base.expedition_data_template[2021009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 9,
 	time_limit = 120,
@@ -1067342,7 +1067400,7 @@ _G.pg.base.expedition_data_template[2022006] = {
 
 
 _G.pg.base.expedition_data_template[2022007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 7,
 	time_limit = 120,
@@ -1067421,7 +1067479,7 @@ _G.pg.base.expedition_data_template[2022007] = {
 
 
 _G.pg.base.expedition_data_template[2022008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 8,
 	time_limit = 120,
@@ -1067500,7 +1067558,7 @@ _G.pg.base.expedition_data_template[2022008] = {
 
 
 _G.pg.base.expedition_data_template[2022009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 9,
 	time_limit = 120,
@@ -1068290,7 +1068348,7 @@ _G.pg.base.expedition_data_template[2023006] = {
 
 
 _G.pg.base.expedition_data_template[2023007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 7,
 	time_limit = 120,
@@ -1068369,7 +1068427,7 @@ _G.pg.base.expedition_data_template[2023007] = {
 
 
 _G.pg.base.expedition_data_template[2023008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 8,
 	time_limit = 120,
@@ -1068448,7 +1068506,7 @@ _G.pg.base.expedition_data_template[2023008] = {
 
 
 _G.pg.base.expedition_data_template[2023009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 9,
 	time_limit = 120,
@@ -1069238,7 +1069296,7 @@ _G.pg.base.expedition_data_template[2024006] = {
 
 
 _G.pg.base.expedition_data_template[2024007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 7,
 	time_limit = 120,
@@ -1069317,7 +1069375,7 @@ _G.pg.base.expedition_data_template[2024007] = {
 
 
 _G.pg.base.expedition_data_template[2024008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 8,
 	time_limit = 120,
@@ -1069396,7 +1069454,7 @@ _G.pg.base.expedition_data_template[2024008] = {
 
 
 _G.pg.base.expedition_data_template[2024009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "nanguo_hm",
 	type = 9,
 	time_limit = 120,
@@ -1070302,7 +1070360,7 @@ _G.pg.base.expedition_data_template[2030006] = {
 
 
 _G.pg.base.expedition_data_template[2030007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1070381,7 +1070439,7 @@ _G.pg.base.expedition_data_template[2030007] = {
 
 
 _G.pg.base.expedition_data_template[2030008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1070460,7 +1070518,7 @@ _G.pg.base.expedition_data_template[2030008] = {
 
 
 _G.pg.base.expedition_data_template[2030009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1071088,7 +1071146,7 @@ _G.pg.base.expedition_data_template[2030106] = {
 
 
 _G.pg.base.expedition_data_template[2030107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1071167,7 +1071225,7 @@ _G.pg.base.expedition_data_template[2030107] = {
 
 
 _G.pg.base.expedition_data_template[2030108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1071246,7 +1071304,7 @@ _G.pg.base.expedition_data_template[2030108] = {
 
 
 _G.pg.base.expedition_data_template[2030109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1071874,7 +1071932,7 @@ _G.pg.base.expedition_data_template[2030206] = {
 
 
 _G.pg.base.expedition_data_template[2030207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1071953,7 +1072011,7 @@ _G.pg.base.expedition_data_template[2030207] = {
 
 
 _G.pg.base.expedition_data_template[2030208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1072032,7 +1072090,7 @@ _G.pg.base.expedition_data_template[2030208] = {
 
 
 _G.pg.base.expedition_data_template[2030209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1072897,7 +1072955,7 @@ _G.pg.base.expedition_data_template[2031006] = {
 
 
 _G.pg.base.expedition_data_template[2031007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1072976,7 +1073034,7 @@ _G.pg.base.expedition_data_template[2031007] = {
 
 
 _G.pg.base.expedition_data_template[2031008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1073055,7 +1073113,7 @@ _G.pg.base.expedition_data_template[2031008] = {
 
 
 _G.pg.base.expedition_data_template[2031009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1073683,7 +1073741,7 @@ _G.pg.base.expedition_data_template[2031106] = {
 
 
 _G.pg.base.expedition_data_template[2031107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1073762,7 +1073820,7 @@ _G.pg.base.expedition_data_template[2031107] = {
 
 
 _G.pg.base.expedition_data_template[2031108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1073841,7 +1073899,7 @@ _G.pg.base.expedition_data_template[2031108] = {
 
 
 _G.pg.base.expedition_data_template[2031109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1074469,7 +1074527,7 @@ _G.pg.base.expedition_data_template[2031206] = {
 
 
 _G.pg.base.expedition_data_template[2031207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1074548,7 +1074606,7 @@ _G.pg.base.expedition_data_template[2031207] = {
 
 
 _G.pg.base.expedition_data_template[2031208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1074627,7 +1074685,7 @@ _G.pg.base.expedition_data_template[2031208] = {
 
 
 _G.pg.base.expedition_data_template[2031209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1075729,7 +1075787,7 @@ _G.pg.base.expedition_data_template[2032006] = {
 
 
 _G.pg.base.expedition_data_template[2032007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1075808,7 +1075866,7 @@ _G.pg.base.expedition_data_template[2032007] = {
 
 
 _G.pg.base.expedition_data_template[2032008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1075887,7 +1075945,7 @@ _G.pg.base.expedition_data_template[2032008] = {
 
 
 _G.pg.base.expedition_data_template[2032009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1076515,7 +1076573,7 @@ _G.pg.base.expedition_data_template[2032106] = {
 
 
 _G.pg.base.expedition_data_template[2032107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1076594,7 +1076652,7 @@ _G.pg.base.expedition_data_template[2032107] = {
 
 
 _G.pg.base.expedition_data_template[2032108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1076673,7 +1076731,7 @@ _G.pg.base.expedition_data_template[2032108] = {
 
 
 _G.pg.base.expedition_data_template[2032109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1077301,7 +1077359,7 @@ _G.pg.base.expedition_data_template[2032206] = {
 
 
 _G.pg.base.expedition_data_template[2032207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1077380,7 +1077438,7 @@ _G.pg.base.expedition_data_template[2032207] = {
 
 
 _G.pg.base.expedition_data_template[2032208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1077459,7 +1077517,7 @@ _G.pg.base.expedition_data_template[2032208] = {
 
 
 _G.pg.base.expedition_data_template[2032209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1078324,7 +1078382,7 @@ _G.pg.base.expedition_data_template[2033006] = {
 
 
 _G.pg.base.expedition_data_template[2033007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1078403,7 +1078461,7 @@ _G.pg.base.expedition_data_template[2033007] = {
 
 
 _G.pg.base.expedition_data_template[2033008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1078482,7 +1078540,7 @@ _G.pg.base.expedition_data_template[2033008] = {
 
 
 _G.pg.base.expedition_data_template[2033009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1079110,7 +1079168,7 @@ _G.pg.base.expedition_data_template[2033106] = {
 
 
 _G.pg.base.expedition_data_template[2033107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1079189,7 +1079247,7 @@ _G.pg.base.expedition_data_template[2033107] = {
 
 
 _G.pg.base.expedition_data_template[2033108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1079268,7 +1079326,7 @@ _G.pg.base.expedition_data_template[2033108] = {
 
 
 _G.pg.base.expedition_data_template[2033109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1079896,7 +1079954,7 @@ _G.pg.base.expedition_data_template[2033206] = {
 
 
 _G.pg.base.expedition_data_template[2033207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1079975,7 +1080033,7 @@ _G.pg.base.expedition_data_template[2033207] = {
 
 
 _G.pg.base.expedition_data_template[2033208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1080054,7 +1080112,7 @@ _G.pg.base.expedition_data_template[2033208] = {
 
 
 _G.pg.base.expedition_data_template[2033209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1081156,7 +1081214,7 @@ _G.pg.base.expedition_data_template[2034006] = {
 
 
 _G.pg.base.expedition_data_template[2034007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 7,
 	time_limit = 120,
@@ -1081235,7 +1081293,7 @@ _G.pg.base.expedition_data_template[2034007] = {
 
 
 _G.pg.base.expedition_data_template[2034008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 8,
 	time_limit = 120,
@@ -1081314,7 +1081372,7 @@ _G.pg.base.expedition_data_template[2034008] = {
 
 
 _G.pg.base.expedition_data_template[2034009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_mal_hm",
 	type = 9,
 	time_limit = 120,
@@ -1082564,7 +1082622,7 @@ _G.pg.base.expedition_data_template[2040006] = {
 
 
 _G.pg.base.expedition_data_template[2040007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1082643,7 +1082701,7 @@ _G.pg.base.expedition_data_template[2040007] = {
 
 
 _G.pg.base.expedition_data_template[2040008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1082722,7 +1082780,7 @@ _G.pg.base.expedition_data_template[2040008] = {
 
 
 _G.pg.base.expedition_data_template[2040009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1083429,7 +1083487,7 @@ _G.pg.base.expedition_data_template[2040106] = {
 
 
 _G.pg.base.expedition_data_template[2040107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1083508,7 +1083566,7 @@ _G.pg.base.expedition_data_template[2040107] = {
 
 
 _G.pg.base.expedition_data_template[2040108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1083587,7 +1083645,7 @@ _G.pg.base.expedition_data_template[2040108] = {
 
 
 _G.pg.base.expedition_data_template[2040109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1084294,7 +1084352,7 @@ _G.pg.base.expedition_data_template[2040206] = {
 
 
 _G.pg.base.expedition_data_template[2040207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1084373,7 +1084431,7 @@ _G.pg.base.expedition_data_template[2040207] = {
 
 
 _G.pg.base.expedition_data_template[2040208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1084452,7 +1084510,7 @@ _G.pg.base.expedition_data_template[2040208] = {
 
 
 _G.pg.base.expedition_data_template[2040209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1085159,7 +1085217,7 @@ _G.pg.base.expedition_data_template[2041006] = {
 
 
 _G.pg.base.expedition_data_template[2041007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1085238,7 +1085296,7 @@ _G.pg.base.expedition_data_template[2041007] = {
 
 
 _G.pg.base.expedition_data_template[2041008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1085317,7 +1085375,7 @@ _G.pg.base.expedition_data_template[2041008] = {
 
 
 _G.pg.base.expedition_data_template[2041009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1086103,7 +1086161,7 @@ _G.pg.base.expedition_data_template[2041106] = {
 
 
 _G.pg.base.expedition_data_template[2041107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1086182,7 +1086240,7 @@ _G.pg.base.expedition_data_template[2041107] = {
 
 
 _G.pg.base.expedition_data_template[2041108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1086261,7 +1086319,7 @@ _G.pg.base.expedition_data_template[2041108] = {
 
 
 _G.pg.base.expedition_data_template[2041109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1087047,7 +1087105,7 @@ _G.pg.base.expedition_data_template[2041206] = {
 
 
 _G.pg.base.expedition_data_template[2041207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1087126,7 +1087184,7 @@ _G.pg.base.expedition_data_template[2041207] = {
 
 
 _G.pg.base.expedition_data_template[2041208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1087205,7 +1087263,7 @@ _G.pg.base.expedition_data_template[2041208] = {
 
 
 _G.pg.base.expedition_data_template[2041209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1087991,7 +1088049,7 @@ _G.pg.base.expedition_data_template[2044006] = {
 
 
 _G.pg.base.expedition_data_template[2044007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 7,
 	time_limit = 120,
@@ -1088070,7 +1088128,7 @@ _G.pg.base.expedition_data_template[2044007] = {
 
 
 _G.pg.base.expedition_data_template[2044008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 8,
 	time_limit = 120,
@@ -1088149,7 +1088207,7 @@ _G.pg.base.expedition_data_template[2044008] = {
 
 
 _G.pg.base.expedition_data_template[2044009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "youeryuan_hm",
 	type = 9,
 	time_limit = 120,
@@ -1090687,7 +1090745,7 @@ _G.pg.base.expedition_data_template[2050006] = {
 
 
 _G.pg.base.expedition_data_template[2050007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "emotion_hm",
 	type = 7,
 	time_limit = 120,
@@ -1090766,7 +1090824,7 @@ _G.pg.base.expedition_data_template[2050007] = {
 
 
 _G.pg.base.expedition_data_template[2050008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "emotion_hm",
 	type = 8,
 	time_limit = 120,
@@ -1090845,7 +1090903,7 @@ _G.pg.base.expedition_data_template[2050008] = {
 
 
 _G.pg.base.expedition_data_template[2050009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "emotion_hm",
 	type = 9,
 	time_limit = 120,
@@ -1091473,7 +1091531,7 @@ _G.pg.base.expedition_data_template[2050106] = {
 
 
 _G.pg.base.expedition_data_template[2050107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "emotion_hm",
 	type = 7,
 	time_limit = 120,
@@ -1091552,7 +1091610,7 @@ _G.pg.base.expedition_data_template[2050107] = {
 
 
 _G.pg.base.expedition_data_template[2050108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "emotion_hm",
 	type = 8,
 	time_limit = 120,
@@ -1091631,7 +1091689,7 @@ _G.pg.base.expedition_data_template[2050108] = {
 
 
 _G.pg.base.expedition_data_template[2050109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "emotion_hm",
 	type = 9,
 	time_limit = 120,
@@ -1092259,7 +1092317,7 @@ _G.pg.base.expedition_data_template[2050206] = {
 
 
 _G.pg.base.expedition_data_template[2050207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "emotion_hm",
 	type = 7,
 	time_limit = 120,
@@ -1092338,7 +1092396,7 @@ _G.pg.base.expedition_data_template[2050207] = {
 
 
 _G.pg.base.expedition_data_template[2050208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "emotion_hm",
 	type = 8,
 	time_limit = 120,
@@ -1092417,7 +1092475,7 @@ _G.pg.base.expedition_data_template[2050208] = {
 
 
 _G.pg.base.expedition_data_template[2050209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "emotion_hm",
 	type = 9,
 	time_limit = 120,
@@ -1093282,7 +1093340,7 @@ _G.pg.base.expedition_data_template[2051006] = {
 
 
 _G.pg.base.expedition_data_template[2051007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -1093361,7 +1093419,7 @@ _G.pg.base.expedition_data_template[2051007] = {
 
 
 _G.pg.base.expedition_data_template[2051008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -1093440,7 +1093498,7 @@ _G.pg.base.expedition_data_template[2051008] = {
 
 
 _G.pg.base.expedition_data_template[2051009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -1094068,7 +1094126,7 @@ _G.pg.base.expedition_data_template[2051106] = {
 
 
 _G.pg.base.expedition_data_template[2051107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -1094147,7 +1094205,7 @@ _G.pg.base.expedition_data_template[2051107] = {
 
 
 _G.pg.base.expedition_data_template[2051108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -1094226,7 +1094284,7 @@ _G.pg.base.expedition_data_template[2051108] = {
 
 
 _G.pg.base.expedition_data_template[2051109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -1094854,7 +1094912,7 @@ _G.pg.base.expedition_data_template[2051206] = {
 
 
 _G.pg.base.expedition_data_template[2051207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -1094933,7 +1094991,7 @@ _G.pg.base.expedition_data_template[2051207] = {
 
 
 _G.pg.base.expedition_data_template[2051208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -1095012,7 +1095070,7 @@ _G.pg.base.expedition_data_template[2051208] = {
 
 
 _G.pg.base.expedition_data_template[2051209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -1096114,7 +1096172,7 @@ _G.pg.base.expedition_data_template[2052006] = {
 
 
 _G.pg.base.expedition_data_template[2052007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "emotion_hm",
 	type = 7,
 	time_limit = 120,
@@ -1096193,7 +1096251,7 @@ _G.pg.base.expedition_data_template[2052007] = {
 
 
 _G.pg.base.expedition_data_template[2052008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "emotion_hm",
 	type = 8,
 	time_limit = 120,
@@ -1096272,7 +1096330,7 @@ _G.pg.base.expedition_data_template[2052008] = {
 
 
 _G.pg.base.expedition_data_template[2052009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "emotion_hm",
 	type = 9,
 	time_limit = 120,
@@ -1096900,7 +1096958,7 @@ _G.pg.base.expedition_data_template[2052106] = {
 
 
 _G.pg.base.expedition_data_template[2052107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "emotion_hm",
 	type = 7,
 	time_limit = 120,
@@ -1096979,7 +1097037,7 @@ _G.pg.base.expedition_data_template[2052107] = {
 
 
 _G.pg.base.expedition_data_template[2052108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "emotion_hm",
 	type = 8,
 	time_limit = 120,
@@ -1097058,7 +1097116,7 @@ _G.pg.base.expedition_data_template[2052108] = {
 
 
 _G.pg.base.expedition_data_template[2052109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "emotion_hm",
 	type = 9,
 	time_limit = 120,
@@ -1097686,7 +1097744,7 @@ _G.pg.base.expedition_data_template[2052206] = {
 
 
 _G.pg.base.expedition_data_template[2052207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "emotion_hm",
 	type = 7,
 	time_limit = 120,
@@ -1097765,7 +1097823,7 @@ _G.pg.base.expedition_data_template[2052207] = {
 
 
 _G.pg.base.expedition_data_template[2052208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "emotion_hm",
 	type = 8,
 	time_limit = 120,
@@ -1097844,7 +1097902,7 @@ _G.pg.base.expedition_data_template[2052208] = {
 
 
 _G.pg.base.expedition_data_template[2052209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "emotion_hm",
 	type = 9,
 	time_limit = 120,
@@ -1098709,7 +1098767,7 @@ _G.pg.base.expedition_data_template[2053006] = {
 
 
 _G.pg.base.expedition_data_template[2053007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -1098788,7 +1098846,7 @@ _G.pg.base.expedition_data_template[2053007] = {
 
 
 _G.pg.base.expedition_data_template[2053008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -1098867,7 +1098925,7 @@ _G.pg.base.expedition_data_template[2053008] = {
 
 
 _G.pg.base.expedition_data_template[2053009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -1099495,7 +1099553,7 @@ _G.pg.base.expedition_data_template[2053106] = {
 
 
 _G.pg.base.expedition_data_template[2053107] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -1099574,7 +1099632,7 @@ _G.pg.base.expedition_data_template[2053107] = {
 
 
 _G.pg.base.expedition_data_template[2053108] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -1099653,7 +1099711,7 @@ _G.pg.base.expedition_data_template[2053108] = {
 
 
 _G.pg.base.expedition_data_template[2053109] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -1100281,7 +1100339,7 @@ _G.pg.base.expedition_data_template[2053206] = {
 
 
 _G.pg.base.expedition_data_template[2053207] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "srhm3",
 	type = 7,
 	time_limit = 120,
@@ -1100360,7 +1100418,7 @@ _G.pg.base.expedition_data_template[2053207] = {
 
 
 _G.pg.base.expedition_data_template[2053208] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm3",
 	type = 8,
 	time_limit = 120,
@@ -1100439,7 +1100497,7 @@ _G.pg.base.expedition_data_template[2053208] = {
 
 
 _G.pg.base.expedition_data_template[2053209] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm3",
 	type = 9,
 	time_limit = 120,
@@ -1101541,7 +1101599,7 @@ _G.pg.base.expedition_data_template[2054006] = {
 
 
 _G.pg.base.expedition_data_template[2054007] = {
-	name = "Small Air Formation",
+	name = "Small Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 7,
 	time_limit = 120,
@@ -1101620,7 +1101678,7 @@ _G.pg.base.expedition_data_template[2054007] = {
 
 
 _G.pg.base.expedition_data_template[2054008] = {
-	name = "Medium Air Formation",
+	name = "Medium Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 8,
 	time_limit = 120,
@@ -1101699,7 +1101757,7 @@ _G.pg.base.expedition_data_template[2054008] = {
 
 
 _G.pg.base.expedition_data_template[2054009] = {
-	name = "Large Air Formation",
+	name = "Large Carrier Fleet",
 	icon = "unknownV_hm1",
 	type = 9,
 	time_limit = 120,
@@ -1102754,7 +1102812,7 @@ _G.pg.base.expedition_data_template[2060006] = {
 
 
 _G.pg.base.expedition_data_template[2060007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1102833,7 +1102891,7 @@ _G.pg.base.expedition_data_template[2060007] = {
 
 
 _G.pg.base.expedition_data_template[2060008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1102912,7 +1102970,7 @@ _G.pg.base.expedition_data_template[2060008] = {
 
 
 _G.pg.base.expedition_data_template[2060009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1103540,7 +1103598,7 @@ _G.pg.base.expedition_data_template[2060106] = {
 
 
 _G.pg.base.expedition_data_template[2060107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1103619,7 +1103677,7 @@ _G.pg.base.expedition_data_template[2060107] = {
 
 
 _G.pg.base.expedition_data_template[2060108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1103698,7 +1103756,7 @@ _G.pg.base.expedition_data_template[2060108] = {
 
 
 _G.pg.base.expedition_data_template[2060109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1104326,7 +1104384,7 @@ _G.pg.base.expedition_data_template[2060206] = {
 
 
 _G.pg.base.expedition_data_template[2060207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1104405,7 +1104463,7 @@ _G.pg.base.expedition_data_template[2060207] = {
 
 
 _G.pg.base.expedition_data_template[2060208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1104484,7 +1104542,7 @@ _G.pg.base.expedition_data_template[2060208] = {
 
 
 _G.pg.base.expedition_data_template[2060209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1105349,7 +1105407,7 @@ _G.pg.base.expedition_data_template[2061006] = {
 
 
 _G.pg.base.expedition_data_template[2061007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1105428,7 +1105486,7 @@ _G.pg.base.expedition_data_template[2061007] = {
 
 
 _G.pg.base.expedition_data_template[2061008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1105507,7 +1105565,7 @@ _G.pg.base.expedition_data_template[2061008] = {
 
 
 _G.pg.base.expedition_data_template[2061009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1106135,7 +1106193,7 @@ _G.pg.base.expedition_data_template[2061106] = {
 
 
 _G.pg.base.expedition_data_template[2061107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1106214,7 +1106272,7 @@ _G.pg.base.expedition_data_template[2061107] = {
 
 
 _G.pg.base.expedition_data_template[2061108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1106293,7 +1106351,7 @@ _G.pg.base.expedition_data_template[2061108] = {
 
 
 _G.pg.base.expedition_data_template[2061109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1106921,7 +1106979,7 @@ _G.pg.base.expedition_data_template[2061206] = {
 
 
 _G.pg.base.expedition_data_template[2061207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1107000,7 +1107058,7 @@ _G.pg.base.expedition_data_template[2061207] = {
 
 
 _G.pg.base.expedition_data_template[2061208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1107079,7 +1107137,7 @@ _G.pg.base.expedition_data_template[2061208] = {
 
 
 _G.pg.base.expedition_data_template[2061209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1108181,7 +1108239,7 @@ _G.pg.base.expedition_data_template[2062006] = {
 
 
 _G.pg.base.expedition_data_template[2062007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1108260,7 +1108318,7 @@ _G.pg.base.expedition_data_template[2062007] = {
 
 
 _G.pg.base.expedition_data_template[2062008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1108339,7 +1108397,7 @@ _G.pg.base.expedition_data_template[2062008] = {
 
 
 _G.pg.base.expedition_data_template[2062009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1108967,7 +1109025,7 @@ _G.pg.base.expedition_data_template[2062106] = {
 
 
 _G.pg.base.expedition_data_template[2062107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1109046,7 +1109104,7 @@ _G.pg.base.expedition_data_template[2062107] = {
 
 
 _G.pg.base.expedition_data_template[2062108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1109125,7 +1109183,7 @@ _G.pg.base.expedition_data_template[2062108] = {
 
 
 _G.pg.base.expedition_data_template[2062109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1109753,7 +1109811,7 @@ _G.pg.base.expedition_data_template[2062206] = {
 
 
 _G.pg.base.expedition_data_template[2062207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1109832,7 +1109890,7 @@ _G.pg.base.expedition_data_template[2062207] = {
 
 
 _G.pg.base.expedition_data_template[2062208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1109911,7 +1109969,7 @@ _G.pg.base.expedition_data_template[2062208] = {
 
 
 _G.pg.base.expedition_data_template[2062209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1110776,7 +1110834,7 @@ _G.pg.base.expedition_data_template[2063006] = {
 
 
 _G.pg.base.expedition_data_template[2063007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1110855,7 +1110913,7 @@ _G.pg.base.expedition_data_template[2063007] = {
 
 
 _G.pg.base.expedition_data_template[2063008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1110934,7 +1110992,7 @@ _G.pg.base.expedition_data_template[2063008] = {
 
 
 _G.pg.base.expedition_data_template[2063009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1111562,7 +1111620,7 @@ _G.pg.base.expedition_data_template[2063106] = {
 
 
 _G.pg.base.expedition_data_template[2063107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1111641,7 +1111699,7 @@ _G.pg.base.expedition_data_template[2063107] = {
 
 
 _G.pg.base.expedition_data_template[2063108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1111720,7 +1111778,7 @@ _G.pg.base.expedition_data_template[2063108] = {
 
 
 _G.pg.base.expedition_data_template[2063109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1112348,7 +1112406,7 @@ _G.pg.base.expedition_data_template[2063206] = {
 
 
 _G.pg.base.expedition_data_template[2063207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1112427,7 +1112485,7 @@ _G.pg.base.expedition_data_template[2063207] = {
 
 
 _G.pg.base.expedition_data_template[2063208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1112506,7 +1112564,7 @@ _G.pg.base.expedition_data_template[2063208] = {
 
 
 _G.pg.base.expedition_data_template[2063209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1113608,7 +1113666,7 @@ _G.pg.base.expedition_data_template[2064006] = {
 
 
 _G.pg.base.expedition_data_template[2064007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "ghosthm",
 	type = 7,
 	time_limit = 120,
@@ -1113687,7 +1113745,7 @@ _G.pg.base.expedition_data_template[2064007] = {
 
 
 _G.pg.base.expedition_data_template[2064008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "ghosthm",
 	type = 8,
 	time_limit = 120,
@@ -1113766,7 +1113824,7 @@ _G.pg.base.expedition_data_template[2064008] = {
 
 
 _G.pg.base.expedition_data_template[2064009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "ghosthm",
 	type = 9,
 	time_limit = 120,
@@ -1119440,7 +1119498,7 @@ _G.pg.base.expedition_data_template[2075006] = {
 
 
 _G.pg.base.expedition_data_template[2075007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "fengfan_lingti_hangmu",
 	type = 7,
 	time_limit = 120,
@@ -1119519,7 +1119577,7 @@ _G.pg.base.expedition_data_template[2075007] = {
 
 
 _G.pg.base.expedition_data_template[2075008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "fengfan_lingti_hangmu",
 	type = 8,
 	time_limit = 120,
@@ -1119598,7 +1119656,7 @@ _G.pg.base.expedition_data_template[2075008] = {
 
 
 _G.pg.base.expedition_data_template[2075009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "fengfan_lingti_hangmu",
 	type = 9,
 	time_limit = 120,
@@ -1122487,6 +1122545,13195 @@ _G.pg.base.expedition_data_template[2079602] = {
 }
 
 
+_G.pg.base.expedition_data_template[2080001] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "srqz3",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 105,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720101,
+	level = 21,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17021
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080002] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "srqz3",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 121,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720102,
+	level = 22,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17021
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080003] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "srqz3",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 138,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720103,
+	level = 23,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17021
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080004] = {
+	name = "Small Main Fleet",
+	icon = "srzl3",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 105,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720104,
+	level = 21,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17011
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080005] = {
+	name = "Medium Main Fleet",
+	icon = "srzl3",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 121,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720105,
+	level = 22,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17011
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080006] = {
+	name = "Large Main Fleet",
+	icon = "srzl3",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 138,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720106,
+	level = 23,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17011
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080007] = {
+	name = "Small Carrier Fleet",
+	icon = "srhm3",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 105,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720107,
+	level = 21,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17041
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080008] = {
+	name = "Medium Carrier Fleet",
+	icon = "srhm3",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 121,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720108,
+	level = 22,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17041
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080009] = {
+	name = "Large Carrier Fleet",
+	icon = "srhm3",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 138,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720109,
+	level = 23,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17041
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080013] = {
+	name = "Enemy Flagship",
+	icon = "shi",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 181,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2080013,
+	level = 25,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2080013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200932
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080101] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 130,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030001,
+	level = 26,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080102] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 148,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030002,
+	level = 27,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080103] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 168,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030003,
+	level = 28,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080104] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 130,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030004,
+	level = 26,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080105] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 148,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030005,
+	level = 27,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080106] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 168,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030006,
+	level = 28,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080107] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 130,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030007,
+	level = 26,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080108] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 148,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030008,
+	level = 27,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080109] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 168,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030009,
+	level = 28,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080113] = {
+	name = "Enemy Flagship",
+	icon = "fuxu_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 217,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2080113,
+	level = 30,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2080113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200933
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080201] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 155,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030001,
+	level = 31,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080202] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 176,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030002,
+	level = 32,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080203] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 198,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030003,
+	level = 33,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080204] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 155,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030004,
+	level = 31,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080205] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 176,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030005,
+	level = 32,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080206] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 198,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030006,
+	level = 33,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080207] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 155,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030007,
+	level = 31,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080208] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 176,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030008,
+	level = 32,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080209] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 198,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030009,
+	level = 33,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080213] = {
+	name = "Enemy Flagship",
+	icon = "kaiersheng_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 254,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2080213,
+	level = 35,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2080213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200934
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080301] = {
+	name = "Elite Fleet",
+	icon = "unknownV_mal_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 162,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2080301,
+	level = 24,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200932
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080302] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 196,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2080302,
+	level = 29,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200933
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080303] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 229,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2080303,
+	level = 34,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200934
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081001] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 205,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031001,
+	level = 41,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081002] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 231,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031002,
+	level = 42,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081003] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 258,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031003,
+	level = 43,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081004] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 205,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031004,
+	level = 41,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081005] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 231,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031005,
+	level = 42,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081006] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 258,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031006,
+	level = 43,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081007] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 205,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031007,
+	level = 41,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081008] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 231,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031008,
+	level = 42,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081009] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 258,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031009,
+	level = 43,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081013] = {
+	name = "Enemy Flagship",
+	icon = "mingyunnvshen_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 326,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081013,
+	level = 45,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2081013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200935
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081101] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 255,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031001,
+	level = 51,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081102] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 286,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031002,
+	level = 52,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081103] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 318,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031003,
+	level = 53,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081104] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 255,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031004,
+	level = 51,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081105] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 286,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031005,
+	level = 52,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081106] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 318,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031006,
+	level = 53,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081107] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 255,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031007,
+	level = 51,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081108] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 286,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031008,
+	level = 52,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081109] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 318,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031009,
+	level = 53,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081113] = {
+	name = "Enemy Flagship",
+	icon = "dunkeerke_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 399,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081113,
+	level = 55,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2081113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200936
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081201] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 280,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081001,
+	level = 56,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081202] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 313,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081002,
+	level = 57,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081203] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 348,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081003,
+	level = 58,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081204] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 280,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081004,
+	level = 56,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081205] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 313,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081005,
+	level = 57,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081206] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 348,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081006,
+	level = 58,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081207] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 280,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081007,
+	level = 56,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081208] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 313,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081008,
+	level = 57,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081209] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 348,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081009,
+	level = 58,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081213] = {
+	name = "Enemy Flagship",
+	icon = "z46_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 435,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081213,
+	level = 60,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2081213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-maxiImmelmann-ironbloodmeta",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56000
+		},
+		{
+			2,
+			200937
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081301] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 297,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081301,
+	level = 44,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200935
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081302] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 297,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081302,
+	level = 44,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200935
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081303] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 364,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081303,
+	level = 54,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200936
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081304] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 364,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081304,
+	level = 54,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081304,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200936
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081305] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 398,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081305,
+	level = 59,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081305,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200937
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081306] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 398,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081306,
+	level = 59,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081306,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200937
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082001] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "srqz3",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 355,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722101,
+	level = 71,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082002] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "srqz3",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 396,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722102,
+	level = 72,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082003] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "srqz3",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 438,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722103,
+	level = 73,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082004] = {
+	name = "Small Main Fleet",
+	icon = "srzl3",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 355,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722104,
+	level = 71,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082005] = {
+	name = "Medium Main Fleet",
+	icon = "srzl3",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 396,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722105,
+	level = 72,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082006] = {
+	name = "Large Main Fleet",
+	icon = "srzl3",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 438,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722106,
+	level = 73,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082007] = {
+	name = "Small Carrier Fleet",
+	icon = "srhm3",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 355,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722107,
+	level = 71,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082008] = {
+	name = "Medium Carrier Fleet",
+	icon = "srhm3",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 396,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722108,
+	level = 72,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082009] = {
+	name = "Large Carrier Fleet",
+	icon = "srhm3",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 438,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722109,
+	level = 73,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082013] = {
+	name = "Enemy Flagship",
+	icon = "shi",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 544,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2082013,
+	level = 75,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2082013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200938
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082101] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 380,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032001,
+	level = 76,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082102] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 423,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032002,
+	level = 77,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082103] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 468,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032003,
+	level = 78,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082104] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 380,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032004,
+	level = 76,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082105] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 423,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032005,
+	level = 77,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082106] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 468,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032006,
+	level = 78,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082107] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 380,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032007,
+	level = 76,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082108] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 423,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032008,
+	level = 77,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082109] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 468,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032009,
+	level = 78,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082113] = {
+	name = "Enemy Flagship",
+	icon = "fuxu_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 580,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2082113,
+	level = 80,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2082113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200939
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082201] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 405,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032001,
+	level = 81,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082202] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 451,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032002,
+	level = 82,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082203] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 498,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032003,
+	level = 83,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082204] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 405,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032004,
+	level = 81,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082205] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 451,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032005,
+	level = 82,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082206] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 498,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032006,
+	level = 83,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082207] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 405,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032007,
+	level = 81,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082208] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 451,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032008,
+	level = 82,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082209] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 498,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032009,
+	level = 83,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082213] = {
+	name = "Enemy Flagship",
+	icon = "kaiersheng_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 616,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2082213,
+	level = 85,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2082213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200940
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082301] = {
+	name = "Elite Fleet",
+	icon = "unknownV_mal_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 499,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2082301,
+	level = 74,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200938
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082302] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2082302,
+	level = 79,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200939
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082303] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 567,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2082303,
+	level = 84,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200940
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083001] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 455,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033001,
+	level = 91,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083002] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 506,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033002,
+	level = 92,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083003] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 558,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033003,
+	level = 93,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083004] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 455,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033004,
+	level = 91,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083005] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 506,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033005,
+	level = 92,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083006] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 558,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033006,
+	level = 93,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083007] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 455,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033007,
+	level = 91,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083008] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 506,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033008,
+	level = 92,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083009] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 558,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033009,
+	level = 93,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083013] = {
+	name = "Enemy Flagship",
+	icon = "mingyunnvshen_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 689,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083013,
+	level = 95,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2083013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200941
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083101] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 480,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033001,
+	level = 96,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083102] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033002,
+	level = 97,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083103] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 588,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033003,
+	level = 98,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083104] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 480,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033004,
+	level = 96,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083105] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033005,
+	level = 97,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083106] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 588,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033006,
+	level = 98,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083107] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 480,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033007,
+	level = 96,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083108] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033008,
+	level = 97,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083109] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 588,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033009,
+	level = 98,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083113] = {
+	name = "Enemy Flagship",
+	icon = "dunkeerke_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 725,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083113,
+	level = 100,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2083113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200942
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083201] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 505,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083001,
+	level = 101,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083202] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 561,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083002,
+	level = 102,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083203] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 618,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083003,
+	level = 103,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083204] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 505,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083004,
+	level = 101,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083205] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 561,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083005,
+	level = 102,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083206] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 618,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083006,
+	level = 103,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083207] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 505,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083007,
+	level = 101,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083208] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 561,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083008,
+	level = 102,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083209] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 618,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083009,
+	level = 103,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083213] = {
+	name = "Enemy Flagship",
+	icon = "z46_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 761,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083213,
+	level = 105,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2083213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-maxiImmelmann-ironbloodmeta",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56000
+		},
+		{
+			2,
+			200943
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083301] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 634,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083301,
+	level = 94,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200941
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083302] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 634,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083302,
+	level = 94,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200941
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083303] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 668,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083303,
+	level = 99,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200942
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083304] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 668,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083304,
+	level = 99,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083304,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200942
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083305] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 702,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083305,
+	level = 104,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083305,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200943
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083306] = {
+	name = "Elite Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 702,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083306,
+	level = 104,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083306,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200943
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084001] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084001,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084002] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084002,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084003] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_bhr_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084003,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084004] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084004,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084005] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084005,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084006] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_bhr_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084006,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084007] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084007,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084008] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084008,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084009] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_bhr_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084009,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084101] = {
+	name = "Small Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034001,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084102] = {
+	name = "Medium Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034002,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084103] = {
+	name = "Large Reconnaissance Fleet",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034003,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084104] = {
+	name = "Small Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034004,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084105] = {
+	name = "Medium Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034005,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084106] = {
+	name = "Large Main Fleet",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034006,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084107] = {
+	name = "Small Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034007,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084108] = {
+	name = "Medium Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034008,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084109] = {
+	name = "Large Carrier Fleet",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034009,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084013] = {
+	name = "Enemy Flagship",
+	icon = "z46_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 797,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084013,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-maxiImmelmann-ironbloodmeta",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56000
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084301] = {
+	name = "Elite Fleet",
+	icon = "kaiersheng_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084301,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084302] = {
+	name = "Elite Fleet",
+	icon = "mingyunnvshen_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084302,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084303] = {
+	name = "Elite Fleet",
+	icon = "fuxu_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084303,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084304] = {
+	name = "Elite Fleet",
+	icon = "dunkeerke_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084304,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084304,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2085001] = {
+	name = "Enemy Flagship",
+	icon = "nuomandi",
+	type = 99,
+	time_limit = 150,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2085001,
+	level = 125,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2085001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		150
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2085002] = {
+	name = "Enemy Flagship",
+	icon = "nuomandi",
+	type = 99,
+	time_limit = 150,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2085002,
+	level = 125,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2085002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		150
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086001] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086001,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086002] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086002,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lion",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086003] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086003,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086004] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086004,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-vichy-slaughter",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086005] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086005,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086006] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086006,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "story-normandy-pv",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086007] = {
+	name = "Enemy Flagship",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086007,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
 _G.pg.base.expedition_data_template[5000020] = {
 	name = "Elite Fleet",
 	icon = "sairenquzhu",
@@ -1124019,7 +1137266,7 @@ _G.pg.base.expedition_data_template[5000050] = {
 
 
 _G.pg.base.expedition_data_template[5000051] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1124090,7 +1137337,7 @@ _G.pg.base.expedition_data_template[5000051] = {
 
 
 _G.pg.base.expedition_data_template[5000052] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1124161,7 +1137408,7 @@ _G.pg.base.expedition_data_template[5000052] = {
 
 
 _G.pg.base.expedition_data_template[5000053] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1124859,7 +1138106,7 @@ _G.pg.base.expedition_data_template[5000062] = {
 
 
 _G.pg.base.expedition_data_template[5000063] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1124930,7 +1138177,7 @@ _G.pg.base.expedition_data_template[5000063] = {
 
 
 _G.pg.base.expedition_data_template[5000064] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1125001,7 +1138248,7 @@ _G.pg.base.expedition_data_template[5000064] = {
 
 
 _G.pg.base.expedition_data_template[5000065] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1125699,7 +1138946,7 @@ _G.pg.base.expedition_data_template[5000074] = {
 
 
 _G.pg.base.expedition_data_template[5000075] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1125770,7 +1139017,7 @@ _G.pg.base.expedition_data_template[5000075] = {
 
 
 _G.pg.base.expedition_data_template[5000076] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1125841,7 +1139088,7 @@ _G.pg.base.expedition_data_template[5000076] = {
 
 
 _G.pg.base.expedition_data_template[5000077] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1126587,7 +1139834,7 @@ _G.pg.base.expedition_data_template[3000006] = {
 
 
 _G.pg.base.expedition_data_template[3000007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1126666,7 +1139913,7 @@ _G.pg.base.expedition_data_template[3000007] = {
 
 
 _G.pg.base.expedition_data_template[3000008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1126745,7 +1139992,7 @@ _G.pg.base.expedition_data_template[3000008] = {
 
 
 _G.pg.base.expedition_data_template[3000009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1127590,7 +1140837,7 @@ _G.pg.base.expedition_data_template[3000106] = {
 
 
 _G.pg.base.expedition_data_template[3000107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1127669,7 +1140916,7 @@ _G.pg.base.expedition_data_template[3000107] = {
 
 
 _G.pg.base.expedition_data_template[3000108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1127748,7 +1140995,7 @@ _G.pg.base.expedition_data_template[3000108] = {
 
 
 _G.pg.base.expedition_data_template[3000109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1128593,7 +1141840,7 @@ _G.pg.base.expedition_data_template[3000206] = {
 
 
 _G.pg.base.expedition_data_template[3000207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1128672,7 +1141919,7 @@ _G.pg.base.expedition_data_template[3000207] = {
 
 
 _G.pg.base.expedition_data_template[3000208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1128751,7 +1141998,7 @@ _G.pg.base.expedition_data_template[3000208] = {
 
 
 _G.pg.base.expedition_data_template[3000209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1130544,7 +1143791,7 @@ _G.pg.base.expedition_data_template[3000306] = {
 
 
 _G.pg.base.expedition_data_template[3000307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1130623,7 +1143870,7 @@ _G.pg.base.expedition_data_template[3000307] = {
 
 
 _G.pg.base.expedition_data_template[3000308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1130702,7 +1143949,7 @@ _G.pg.base.expedition_data_template[3000308] = {
 
 
 _G.pg.base.expedition_data_template[3000309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1131547,7 +1144794,7 @@ _G.pg.base.expedition_data_template[3000406] = {
 
 
 _G.pg.base.expedition_data_template[3000407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1131626,7 +1144873,7 @@ _G.pg.base.expedition_data_template[3000407] = {
 
 
 _G.pg.base.expedition_data_template[3000408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1131705,7 +1144952,7 @@ _G.pg.base.expedition_data_template[3000408] = {
 
 
 _G.pg.base.expedition_data_template[3000409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1132550,7 +1145797,7 @@ _G.pg.base.expedition_data_template[3000506] = {
 
 
 _G.pg.base.expedition_data_template[3000507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1132629,7 +1145876,7 @@ _G.pg.base.expedition_data_template[3000507] = {
 
 
 _G.pg.base.expedition_data_template[3000508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1132708,7 +1145955,7 @@ _G.pg.base.expedition_data_template[3000508] = {
 
 
 _G.pg.base.expedition_data_template[3000509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1134501,7 +1147748,7 @@ _G.pg.base.expedition_data_template[3000606] = {
 
 
 _G.pg.base.expedition_data_template[3000607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1134580,7 +1147827,7 @@ _G.pg.base.expedition_data_template[3000607] = {
 
 
 _G.pg.base.expedition_data_template[3000608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1134659,7 +1147906,7 @@ _G.pg.base.expedition_data_template[3000608] = {
 
 
 _G.pg.base.expedition_data_template[3000609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1135500,7 +1148747,7 @@ _G.pg.base.expedition_data_template[3000706] = {
 
 
 _G.pg.base.expedition_data_template[3000707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1135579,7 +1148826,7 @@ _G.pg.base.expedition_data_template[3000707] = {
 
 
 _G.pg.base.expedition_data_template[3000708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1135658,7 +1148905,7 @@ _G.pg.base.expedition_data_template[3000708] = {
 
 
 _G.pg.base.expedition_data_template[3000709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1136499,7 +1149746,7 @@ _G.pg.base.expedition_data_template[3000806] = {
 
 
 _G.pg.base.expedition_data_template[3000807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1136578,7 +1149825,7 @@ _G.pg.base.expedition_data_template[3000807] = {
 
 
 _G.pg.base.expedition_data_template[3000808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1136657,7 +1149904,7 @@ _G.pg.base.expedition_data_template[3000808] = {
 
 
 _G.pg.base.expedition_data_template[3000809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1138920,7 +1152167,7 @@ _G.pg.base.expedition_data_template[3000906] = {
 
 
 _G.pg.base.expedition_data_template[3000907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1138999,7 +1152246,7 @@ _G.pg.base.expedition_data_template[3000907] = {
 
 
 _G.pg.base.expedition_data_template[3000908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1139078,7 +1152325,7 @@ _G.pg.base.expedition_data_template[3000908] = {
 
 
 _G.pg.base.expedition_data_template[3000909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1139919,7 +1153166,7 @@ _G.pg.base.expedition_data_template[3001006] = {
 
 
 _G.pg.base.expedition_data_template[3001007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1139998,7 +1153245,7 @@ _G.pg.base.expedition_data_template[3001007] = {
 
 
 _G.pg.base.expedition_data_template[3001008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1140077,7 +1153324,7 @@ _G.pg.base.expedition_data_template[3001008] = {
 
 
 _G.pg.base.expedition_data_template[3001009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1140918,7 +1154165,7 @@ _G.pg.base.expedition_data_template[3001106] = {
 
 
 _G.pg.base.expedition_data_template[3001107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1140997,7 +1154244,7 @@ _G.pg.base.expedition_data_template[3001107] = {
 
 
 _G.pg.base.expedition_data_template[3001108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1141076,7 +1154323,7 @@ _G.pg.base.expedition_data_template[3001108] = {
 
 
 _G.pg.base.expedition_data_template[3001109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1143397,7 +1156644,7 @@ _G.pg.base.expedition_data_template[4000006] = {
 
 
 _G.pg.base.expedition_data_template[4000007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1143476,7 +1156723,7 @@ _G.pg.base.expedition_data_template[4000007] = {
 
 
 _G.pg.base.expedition_data_template[4000008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1143555,7 +1156802,7 @@ _G.pg.base.expedition_data_template[4000008] = {
 
 
 _G.pg.base.expedition_data_template[4000009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1144396,7 +1157643,7 @@ _G.pg.base.expedition_data_template[4000106] = {
 
 
 _G.pg.base.expedition_data_template[4000107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1144475,7 +1157722,7 @@ _G.pg.base.expedition_data_template[4000107] = {
 
 
 _G.pg.base.expedition_data_template[4000108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1144554,7 +1157801,7 @@ _G.pg.base.expedition_data_template[4000108] = {
 
 
 _G.pg.base.expedition_data_template[4000109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1145395,7 +1158642,7 @@ _G.pg.base.expedition_data_template[4000206] = {
 
 
 _G.pg.base.expedition_data_template[4000207] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1145474,7 +1158721,7 @@ _G.pg.base.expedition_data_template[4000207] = {
 
 
 _G.pg.base.expedition_data_template[4000208] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1145553,7 +1158800,7 @@ _G.pg.base.expedition_data_template[4000208] = {
 
 
 _G.pg.base.expedition_data_template[4000209] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1147342,7 +1160589,7 @@ _G.pg.base.expedition_data_template[4000306] = {
 
 
 _G.pg.base.expedition_data_template[4000307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1147421,7 +1160668,7 @@ _G.pg.base.expedition_data_template[4000307] = {
 
 
 _G.pg.base.expedition_data_template[4000308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1147500,7 +1160747,7 @@ _G.pg.base.expedition_data_template[4000308] = {
 
 
 _G.pg.base.expedition_data_template[4000309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1148341,7 +1161588,7 @@ _G.pg.base.expedition_data_template[4000406] = {
 
 
 _G.pg.base.expedition_data_template[4000407] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1148420,7 +1161667,7 @@ _G.pg.base.expedition_data_template[4000407] = {
 
 
 _G.pg.base.expedition_data_template[4000408] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1148499,7 +1161746,7 @@ _G.pg.base.expedition_data_template[4000408] = {
 
 
 _G.pg.base.expedition_data_template[4000409] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1149340,7 +1162587,7 @@ _G.pg.base.expedition_data_template[4000506] = {
 
 
 _G.pg.base.expedition_data_template[4000507] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1149419,7 +1162666,7 @@ _G.pg.base.expedition_data_template[4000507] = {
 
 
 _G.pg.base.expedition_data_template[4000508] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1149498,7 +1162745,7 @@ _G.pg.base.expedition_data_template[4000508] = {
 
 
 _G.pg.base.expedition_data_template[4000509] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1151761,7 +1165008,7 @@ _G.pg.base.expedition_data_template[4000606] = {
 
 
 _G.pg.base.expedition_data_template[4000607] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1151840,7 +1165087,7 @@ _G.pg.base.expedition_data_template[4000607] = {
 
 
 _G.pg.base.expedition_data_template[4000608] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1151919,7 +1165166,7 @@ _G.pg.base.expedition_data_template[4000608] = {
 
 
 _G.pg.base.expedition_data_template[4000609] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1152760,7 +1166007,7 @@ _G.pg.base.expedition_data_template[4000706] = {
 
 
 _G.pg.base.expedition_data_template[4000707] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1152839,7 +1166086,7 @@ _G.pg.base.expedition_data_template[4000707] = {
 
 
 _G.pg.base.expedition_data_template[4000708] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1152918,7 +1166165,7 @@ _G.pg.base.expedition_data_template[4000708] = {
 
 
 _G.pg.base.expedition_data_template[4000709] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1153759,7 +1167006,7 @@ _G.pg.base.expedition_data_template[4000806] = {
 
 
 _G.pg.base.expedition_data_template[4000807] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1153838,7 +1167085,7 @@ _G.pg.base.expedition_data_template[4000807] = {
 
 
 _G.pg.base.expedition_data_template[4000808] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1153917,7 +1167164,7 @@ _G.pg.base.expedition_data_template[4000808] = {
 
 
 _G.pg.base.expedition_data_template[4000809] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1155706,7 +1168953,7 @@ _G.pg.base.expedition_data_template[4000906] = {
 
 
 _G.pg.base.expedition_data_template[4000907] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1155785,7 +1169032,7 @@ _G.pg.base.expedition_data_template[4000907] = {
 
 
 _G.pg.base.expedition_data_template[4000908] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1155864,7 +1169111,7 @@ _G.pg.base.expedition_data_template[4000908] = {
 
 
 _G.pg.base.expedition_data_template[4000909] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1156705,7 +1169952,7 @@ _G.pg.base.expedition_data_template[4001006] = {
 
 
 _G.pg.base.expedition_data_template[4001007] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1156784,7 +1170031,7 @@ _G.pg.base.expedition_data_template[4001007] = {
 
 
 _G.pg.base.expedition_data_template[4001008] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1156863,7 +1170110,7 @@ _G.pg.base.expedition_data_template[4001008] = {
 
 
 _G.pg.base.expedition_data_template[4001009] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1157704,7 +1170951,7 @@ _G.pg.base.expedition_data_template[4001106] = {
 
 
 _G.pg.base.expedition_data_template[4001107] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1157783,7 +1171030,7 @@ _G.pg.base.expedition_data_template[4001107] = {
 
 
 _G.pg.base.expedition_data_template[4001108] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1157862,7 +1171109,7 @@ _G.pg.base.expedition_data_template[4001108] = {
 
 
 _G.pg.base.expedition_data_template[4001109] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1160441,7 +1173688,7 @@ _G.pg.base.expedition_data_template[4001306] = {
 
 
 _G.pg.base.expedition_data_template[4001307] = {
-	name = "Small Air formation",
+	name = "Small Carrier Fleet",
 	icon = "hm1",
 	type = 7,
 	time_limit = 120,
@@ -1160520,7 +1173767,7 @@ _G.pg.base.expedition_data_template[4001307] = {
 
 
 _G.pg.base.expedition_data_template[4001308] = {
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1160599,7 +1173846,7 @@ _G.pg.base.expedition_data_template[4001308] = {
 
 
 _G.pg.base.expedition_data_template[4001309] = {
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1161979,7 +1175226,7 @@ _G.pg.base.expedition_data_template[211217] = {
 
 _G.pg.base.expedition_data_template[211411] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1162032,7 +1175279,7 @@ _G.pg.base.expedition_data_template[211411] = {
 
 _G.pg.base.expedition_data_template[211412] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1162085,7 +1175332,7 @@ _G.pg.base.expedition_data_template[211412] = {
 
 _G.pg.base.expedition_data_template[211413] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1162562,7 +1175809,7 @@ _G.pg.base.expedition_data_template[213017] = {
 
 _G.pg.base.expedition_data_template[213211] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1162615,7 +1175862,7 @@ _G.pg.base.expedition_data_template[213211] = {
 
 _G.pg.base.expedition_data_template[213212] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1162668,7 +1175915,7 @@ _G.pg.base.expedition_data_template[213212] = {
 
 _G.pg.base.expedition_data_template[213213] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1164311,7 +1177558,7 @@ _G.pg.base.expedition_data_template[221216] = {
 
 _G.pg.base.expedition_data_template[221411] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1164364,7 +1177611,7 @@ _G.pg.base.expedition_data_template[221411] = {
 
 _G.pg.base.expedition_data_template[221412] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1164735,7 +1177982,7 @@ _G.pg.base.expedition_data_template[223016] = {
 
 _G.pg.base.expedition_data_template[223211] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1164788,7 +1178035,7 @@ _G.pg.base.expedition_data_template[223211] = {
 
 _G.pg.base.expedition_data_template[223212] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1166431,7 +1179678,7 @@ _G.pg.base.expedition_data_template[231216] = {
 
 _G.pg.base.expedition_data_template[231411] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1166484,7 +1179731,7 @@ _G.pg.base.expedition_data_template[231411] = {
 
 _G.pg.base.expedition_data_template[231412] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1166537,7 +1179784,7 @@ _G.pg.base.expedition_data_template[231412] = {
 
 _G.pg.base.expedition_data_template[231413] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1166908,7 +1180155,7 @@ _G.pg.base.expedition_data_template[233016] = {
 
 _G.pg.base.expedition_data_template[233211] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1166961,7 +1180208,7 @@ _G.pg.base.expedition_data_template[233211] = {
 
 _G.pg.base.expedition_data_template[233212] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1167014,7 +1180261,7 @@ _G.pg.base.expedition_data_template[233212] = {
 
 _G.pg.base.expedition_data_template[233213] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1167862,7 +1181109,7 @@ _G.pg.base.expedition_data_template[235017] = {
 
 _G.pg.base.expedition_data_template[236011] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1168975,7 +1182222,7 @@ _G.pg.base.expedition_data_template[241217] = {
 
 _G.pg.base.expedition_data_template[241411] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1169028,7 +1182275,7 @@ _G.pg.base.expedition_data_template[241411] = {
 
 _G.pg.base.expedition_data_template[241412] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1169452,7 +1182699,7 @@ _G.pg.base.expedition_data_template[243017] = {
 
 _G.pg.base.expedition_data_template[243211] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1169505,7 +1182752,7 @@ _G.pg.base.expedition_data_template[243211] = {
 
 _G.pg.base.expedition_data_template[243212] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1170618,7 +1183865,7 @@ _G.pg.base.expedition_data_template[251011] = {
 
 _G.pg.base.expedition_data_template[251211] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1170724,7 +1183971,7 @@ _G.pg.base.expedition_data_template[251411] = {
 
 _G.pg.base.expedition_data_template[252011] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1171148,7 +1184395,7 @@ _G.pg.base.expedition_data_template[260011] = {
 
 _G.pg.base.expedition_data_template[260012] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1171254,7 +1184501,7 @@ _G.pg.base.expedition_data_template[260511] = {
 
 _G.pg.base.expedition_data_template[260512] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1171678,7 +1184925,7 @@ _G.pg.base.expedition_data_template[263011] = {
 
 _G.pg.base.expedition_data_template[263211] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1171784,7 +1185031,7 @@ _G.pg.base.expedition_data_template[264011] = {
 
 _G.pg.base.expedition_data_template[266011] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1172314,7 +1185561,7 @@ _G.pg.base.expedition_data_template[272211] = {
 
 _G.pg.base.expedition_data_template[272411] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "hm1",
 	type = 8,
 	time_limit = 120,
@@ -1172420,7 +1185667,7 @@ _G.pg.base.expedition_data_template[273011] = {
 
 _G.pg.base.expedition_data_template[273211] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "hm1",
 	type = 9,
 	time_limit = 120,
@@ -1175441,7 +1188688,7 @@ _G.pg.base.expedition_data_template[291361] = {
 
 _G.pg.base.expedition_data_template[291411] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175494,7 +1188741,7 @@ _G.pg.base.expedition_data_template[291411] = {
 
 _G.pg.base.expedition_data_template[291421] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175547,7 +1188794,7 @@ _G.pg.base.expedition_data_template[291421] = {
 
 _G.pg.base.expedition_data_template[291431] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175600,7 +1188847,7 @@ _G.pg.base.expedition_data_template[291431] = {
 
 _G.pg.base.expedition_data_template[291441] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175653,7 +1188900,7 @@ _G.pg.base.expedition_data_template[291441] = {
 
 _G.pg.base.expedition_data_template[291491] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175706,7 +1188953,7 @@ _G.pg.base.expedition_data_template[291491] = {
 
 _G.pg.base.expedition_data_template[291492] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175759,7 +1189006,7 @@ _G.pg.base.expedition_data_template[291492] = {
 
 _G.pg.base.expedition_data_template[291493] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm1",
 	type = 8,
 	time_limit = 120,
@@ -1175812,7 +1189059,7 @@ _G.pg.base.expedition_data_template[291493] = {
 
 _G.pg.base.expedition_data_template[291500] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1175865,7 +1189112,7 @@ _G.pg.base.expedition_data_template[291500] = {
 
 _G.pg.base.expedition_data_template[291501] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1175918,7 +1189165,7 @@ _G.pg.base.expedition_data_template[291501] = {
 
 _G.pg.base.expedition_data_template[291502] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1175971,7 +1189218,7 @@ _G.pg.base.expedition_data_template[291502] = {
 
 _G.pg.base.expedition_data_template[291503] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1176024,7 +1189271,7 @@ _G.pg.base.expedition_data_template[291503] = {
 
 _G.pg.base.expedition_data_template[291550] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -1176077,7 +1189324,7 @@ _G.pg.base.expedition_data_template[291550] = {
 
 _G.pg.base.expedition_data_template[291551] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -1176130,7 +1189377,7 @@ _G.pg.base.expedition_data_template[291551] = {
 
 _G.pg.base.expedition_data_template[291552] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -1176183,7 +1189430,7 @@ _G.pg.base.expedition_data_template[291552] = {
 
 _G.pg.base.expedition_data_template[291553] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -1176236,7 +1189483,7 @@ _G.pg.base.expedition_data_template[291553] = {
 
 _G.pg.base.expedition_data_template[291560] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -1176289,7 +1189536,7 @@ _G.pg.base.expedition_data_template[291560] = {
 
 _G.pg.base.expedition_data_template[291561] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "pcv",
 	type = 8,
 	time_limit = 120,
@@ -1176872,7 +1190119,7 @@ _G.pg.base.expedition_data_template[292013] = {
 
 _G.pg.base.expedition_data_template[292020] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1176925,7 +1190172,7 @@ _G.pg.base.expedition_data_template[292020] = {
 
 _G.pg.base.expedition_data_template[292021] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1176978,7 +1190225,7 @@ _G.pg.base.expedition_data_template[292021] = {
 
 _G.pg.base.expedition_data_template[292022] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1177031,7 +1190278,7 @@ _G.pg.base.expedition_data_template[292022] = {
 
 _G.pg.base.expedition_data_template[292023] = {
 	objective_3 = "",
-	name = "Medium Air formation",
+	name = "Medium Carrier Fleet",
 	icon = "srhm2",
 	type = 8,
 	time_limit = 120,
@@ -1177508,7 +1190755,7 @@ _G.pg.base.expedition_data_template[292063] = {
 
 _G.pg.base.expedition_data_template[292070] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -1177561,7 +1190808,7 @@ _G.pg.base.expedition_data_template[292070] = {
 
 _G.pg.base.expedition_data_template[292071] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -1177614,7 +1190861,7 @@ _G.pg.base.expedition_data_template[292071] = {
 
 _G.pg.base.expedition_data_template[292072] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -1177667,7 +1190914,7 @@ _G.pg.base.expedition_data_template[292072] = {
 
 _G.pg.base.expedition_data_template[292073] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 9,
 	time_limit = 120,
@@ -1178197,7 +1191444,7 @@ _G.pg.base.expedition_data_template[292211] = {
 
 _G.pg.base.expedition_data_template[292220] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1178250,7 +1191497,7 @@ _G.pg.base.expedition_data_template[292220] = {
 
 _G.pg.base.expedition_data_template[292221] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1180317,7 +1193564,7 @@ _G.pg.base.expedition_data_template[293361] = {
 
 _G.pg.base.expedition_data_template[293411] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180370,7 +1193617,7 @@ _G.pg.base.expedition_data_template[293411] = {
 
 _G.pg.base.expedition_data_template[293421] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180423,7 +1193670,7 @@ _G.pg.base.expedition_data_template[293421] = {
 
 _G.pg.base.expedition_data_template[293431] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180476,7 +1193723,7 @@ _G.pg.base.expedition_data_template[293431] = {
 
 _G.pg.base.expedition_data_template[293441] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180529,7 +1193776,7 @@ _G.pg.base.expedition_data_template[293441] = {
 
 _G.pg.base.expedition_data_template[293491] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180582,7 +1193829,7 @@ _G.pg.base.expedition_data_template[293491] = {
 
 _G.pg.base.expedition_data_template[293492] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180635,7 +1193882,7 @@ _G.pg.base.expedition_data_template[293492] = {
 
 _G.pg.base.expedition_data_template[293493] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm1",
 	type = 3,
 	time_limit = 120,
@@ -1180688,7 +1193935,7 @@ _G.pg.base.expedition_data_template[293493] = {
 
 _G.pg.base.expedition_data_template[293500] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1180741,7 +1193988,7 @@ _G.pg.base.expedition_data_template[293500] = {
 
 _G.pg.base.expedition_data_template[293501] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1180794,7 +1194041,7 @@ _G.pg.base.expedition_data_template[293501] = {
 
 _G.pg.base.expedition_data_template[293502] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1180847,7 +1194094,7 @@ _G.pg.base.expedition_data_template[293502] = {
 
 _G.pg.base.expedition_data_template[293503] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1180900,7 +1194147,7 @@ _G.pg.base.expedition_data_template[293503] = {
 
 _G.pg.base.expedition_data_template[293504] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "srhm2",
 	type = 3,
 	time_limit = 120,
@@ -1180953,7 +1194200,7 @@ _G.pg.base.expedition_data_template[293504] = {
 
 _G.pg.base.expedition_data_template[293550] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,
@@ -1181006,7 +1194253,7 @@ _G.pg.base.expedition_data_template[293550] = {
 
 _G.pg.base.expedition_data_template[293551] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,
@@ -1181059,7 +1194306,7 @@ _G.pg.base.expedition_data_template[293551] = {
 
 _G.pg.base.expedition_data_template[293552] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,
@@ -1181112,7 +1194359,7 @@ _G.pg.base.expedition_data_template[293552] = {
 
 _G.pg.base.expedition_data_template[293553] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,
@@ -1181165,7 +1194412,7 @@ _G.pg.base.expedition_data_template[293553] = {
 
 _G.pg.base.expedition_data_template[293554] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,
@@ -1181218,7 +1194465,7 @@ _G.pg.base.expedition_data_template[293554] = {
 
 _G.pg.base.expedition_data_template[293560] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,
@@ -1181271,7 +1194518,7 @@ _G.pg.base.expedition_data_template[293560] = {
 
 _G.pg.base.expedition_data_template[293561] = {
 	objective_3 = "",
-	name = "Large Air formation",
+	name = "Large Carrier Fleet",
 	icon = "pcv",
 	type = 3,
 	time_limit = 120,

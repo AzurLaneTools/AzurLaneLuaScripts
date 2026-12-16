@@ -92,7 +92,7 @@ slot0.Update = function(slot0, slot1)
 			onButton(uv1, slot2, function ()
 				existCall(uv0.onAwardClick(uv1))
 			end, SFX_PANEL)
-			setActive(slot2:Find("Mask"), RefluxSummaryView.ExistDrop(slot3))
+			setActive(slot2:Find("Mask"), RefluxSummaryView.IsDropGot(slot3))
 		end
 	end)
 end

@@ -39,6 +39,12 @@ slot0.execute = function(slot0, slot1)
 
 			return true
 		end
+
+		if uv0.type == ChapterConst.OpStrategy and uv0.arg1 and pg.strategy_data_template[uv0.arg1] and slot2.type == ChapterConst.StgTypeSpecialForm and not (slot1:getFleetById(uv0.id) or slot1.fleet):canActivateSpecialForm(slot2.id) then
+			pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_ban"))
+
+			return true
+		end
 	end)() then
 		return
 	end

@@ -487,7 +487,21 @@ pg.ship_skin_words_extra.all = {
 	408060,
 	702130,
 	705100,
-	705110
+	705110,
+	805040,
+	801100,
+	802050,
+	901150,
+	901160,
+	102130,
+	107170,
+	102120,
+	301160,
+	102180,
+	107050,
+	108020,
+	603020,
+	603030
 }
 pg.base = pg.base or {}
 pg.base.ship_skin_words_extra = {}
@@ -2134,10 +2148,8 @@ pg.base.ship_skin_words_extra = {}
 		feeling4 = "",
 		feeling1 = "",
 		hp_warning = "",
-		feeling5 = "",
 		profile = "",
 		mission_complete = "",
-		headtouch = "",
 		feeling2 = "",
 		battle = "",
 		login = {
@@ -2150,6 +2162,12 @@ pg.base.ship_skin_words_extra = {}
 			{
 				1100,
 				"One who is bestowed the Iris' power must always be humble. We must take care to not let ourselves be swayed by the outcome of a single battle, Commander."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"If... you'd allow me to ask for one thing... I would love to bask in your sweet presence just a moment longer."
 			}
 		},
 		detail = {
@@ -2174,6 +2192,12 @@ pg.base.ship_skin_words_extra = {}
 			{
 				1100,
 				"D-don't touch me there!"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Before I even realized, I started leaning on your kindness whenever my heart hung heavy with the weight of it all... And I do believe I might be asking for too much even now. Still, all I want is to share these scarce moments of peace and joy with you. Why, you're the one person I trust the most in this whole world."
 			}
 		}
 	}
@@ -11771,7 +11795,6 @@ end)()
 		main = "",
 		profile = "",
 		mission_complete = "",
-		headtouch = "",
 		feeling2 = "",
 		battle = "",
 		login = {
@@ -11790,6 +11813,12 @@ end)()
 			{
 				1100,
 				"Well done, Commander. As for the after-action report... You'd like me to handle it? Naturally, I'd be delighted to!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Can you pet my ears, too... please?"
 			}
 		},
 		detail = {
@@ -12521,23 +12550,16 @@ end)()
 	}
 	pg.base.ship_skin_words_extra[107100] = {
 		feeling3 = "",
-		upgrade = "",
-		mission = "",
 		id = 107100,
 		skill = "",
 		unlock = "",
-		mail = "",
 		lose = "",
 		feeling4 = "",
 		feeling1 = "",
 		hp_warning = "",
-		feeling5 = "",
 		main = "",
 		profile = "",
-		mission_complete = "",
-		headtouch = "",
 		feeling2 = "",
-		battle = "",
 		login = {
 			{
 				1100,
@@ -12556,10 +12578,28 @@ end)()
 				"Why don't we crack open some celebratory wine? Don't worry, I'm limiting myself to one glass. Honestly, I was hoping I could be a little bolder if I drank enough... Oh, n-never mind! Ignore that."
 			}
 		},
+		battle = {
+			{
+				1100,
+				"For freedom, for victory, and for the glory of the Commander!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Let me give you head pats in return, okay?"
+			}
+		},
 		detail = {
 			{
 				1100,
 				"Come to me with any worries you have, okay? When I see that you're troubled, I start to feel so down... And then that's two people for everyone to worry about. Heehee!"
+			}
+		},
+		upgrade = {
+			{
+				1100,
+				"I've grown a little stronger... I hope I can be of more use to you now!"
 			}
 		},
 		main_extra = {
@@ -12580,10 +12620,34 @@ end)()
 				"The commission team is back safe and sound. Shall we go and meet them together?"
 			}
 		},
+		mission = {
+			{
+				1100,
+				"Commander, you have missions left to do. Let's work on them together."
+			}
+		},
+		mission_complete = {
+			{
+				1100,
+				"My little eagle told me that your mission rewards are in. Shall we go check on them?"
+			}
+		},
+		mail = {
+			{
+				1100,
+				"Commander, you have new mail. May I help you sort it out?"
+			}
+		},
 		touch2 = {
 			{
 				1100,
 				"There, there. Good Commander... Heehee!"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Heehee... Your hands are always so warm. As long as my hand is in yours, I feel like I can happily go anywhere... whether into the abyss or to the end of the world."
 			}
 		}
 	}
@@ -34115,6 +34179,948 @@ end)()
 			{
 				1100,
 				"Whenever I'm away from you, I feel a terrible chill that penetrates all the way to the bone, like I've been torn away from the sun... So please, pardon my whims. I need you, so no matter what stands in my way... I will never let go of your hand."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[805040] = {
+		touch = "",
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 805040,
+		skill = "",
+		unlock = "",
+		mail = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		detail = "",
+		login = {
+			{
+				1100,
+				"Welcome back. I've already taken care of a few things within my authority to handle. As for the remainder... Heheh, we'll just have to conquer it together."
+			}
+		},
+		lose = {
+			{
+				1100,
+				"Commander, I suggest using our reserve fleet to prepare an ambush along the way. Heheh... This defeat could be bait to lure out a chance for victory."
+			}
+		},
+		home = {
+			{
+				1100,
+				"I calculated the time of your return and came out to wait for you. Leave the rest of your work to me – and no acting tough. You're clearly exhausted. Go home and rest."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Heheh... Fine by me. It's my turn now. Will you offer up your head willingly, or should we do this the hard way? Heheh."
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"What to have for lunch IS a big question, but dinner is an even bigger one... Commander, I'll leave that to you again.|I admit, this popular new strategy game is addictive... Commander, what say we play a round after work?|I bought a model castle, and I was thinking of placing it on the left side of the bookshelf, but it might look nice next to the lion statue on the right... What do you think? You'd better not say \"either way.\"|Commander, I need emergency aid! Ah... It isn't a military emergency – I just need your help picking out a dress for tonight's party..."
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Mm... That's twice now, which means I owe you double. Heheh... It's too late to beg for mercy♡"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Now that we've sworn our oath, I won't let you face everything alone. Whether it's victory or defeat, advance or retreat... Your future is mine, too."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[801100] = {
+		feeling3 = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 801100,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"Oh, wonderful, I finally get to see my Hero again... Ah. I didn't mean to say that out loud... Well, there's no un-saying it. I'll just confess – I missed you soooo much♡"
+			}
+		},
+		win_mvp = {
+			{
+				1100,
+				"MVP secured! Today wasn't about raw firepower or luck, but the determination to keep you safe, my Hero."
+			}
+		},
+		home = {
+			{
+				1100,
+				"Thank you for your hard work, my Hero! Huuug! I wanted to hold myself back so I could tell you how gallant you were during that battle, but I couldn't stop myself! I just HAD to hug you!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Hmm... I wanted to talk about something serious, but the moment you touched me... every thought in my mind was replaced with pure love♡"
+			}
+		},
+		detail = {
+			{
+				1100,
+				"We've expanded our productions lately! We have books, movies, events, and more! But the most special of all... is the Commander's Romantiverse exhibition! There are just too many stories I want to share with you, my Hero♡"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Gosh, you're just too much! Your radiance is too dazzling! Do you even know how hard you make my heart pound?|Le Terrible and the others tell me that I tend to mess up exactly when it matters most... Even a dignified big sister like me struggles to balance the charisma of a producer and the innocent heart of a maiden. It's like seeing past, present, and future all at once!|I love curling up in your arms! Nuzzle, nuzzle!~|Romance doesn't always need meticulous planning. As long as you come to me and stay by my side... that's most romantic to me."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Let's trade good feelings today! You hug me, and I'll kiss you... Oh! The other way around is just fine, too~"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"H-how strange... I usually have so much to say, so why am I feeling so blank now...?"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"I used to go around telling everyone I wanted to be your bride... Just remembering it embarrasses me to death! Your charms are no fair, my Hero!"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[802050] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 802050,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		detail = "",
+		login = {
+			{
+				1100,
+				"That plant on the windowsill? I put it there. It smells nice, so I wanted to share it with you... I hope you like it."
+			}
+		},
+		home = {
+			{
+				1100,
+				"You brought me a flower? Thank you. I love it... It's in great condition, too. If I take good enough care of it, it'll be perfect for placing in your office in a few days."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Mmh... Aah... Huh?! O-oh... Did I let my guard down a little too much?"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"What could the Commander be doing right now? Oh, I want to look... Okay, I'll take a quick peek, and then I'll buckle down on work!|My thoughts keep drifting toward the Commander, but I don't want to prune them now... I'll just have to make up for this lack of productivity with overtime work.|The Commander just glanced at me... Thinking of inviting me to a date, maybe? Oh no, I'm so distracted now..."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"I am currently on duty, but if you have any orders for me, I'll carry them out at once."
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Mm?! Th-this time... I will forgive your distractions."
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Is this what \"love\" feels like? You can prune and prune, but it always grows back. Incredible... Maybe that's what makes it so special."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[901150] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 901150,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"I've finished organizing today's work. Your admin tasks and pending missions are over here, so look over them when you can. If there's anything I can do, just leave it to me!"
+			}
+		},
+		home = {
+			{
+				1100,
+				"Welcome back. Take a rest already, would you? I picked out a few things I thought you'd like from our loot, so I'll go get them for you now."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Heheh, you're getting good at this... Since you're doing such a nice job, I'll let you touch me wherever you like."
+			}
+		},
+		detail = {
+			{
+				1100,
+				"I know the difference between simple business partners, personal friendships, and people who I can really trust... As for you? You're my beloved, so you're better than all of the above!"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Commander, I invested the money sitting idle in your funds in some profitable ventures, so sit back and look forward to counting your earnings!|If anyone tries to make a move on you in front of me, money alone would not settle it. I'll show them how I do things!|Great timing, Commander! I just got my hands on fine wine! It's a great vintage and the perfect color, so I knew it'd be a waste to let anyone else have it. This one's for you and me!"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Hmm? Pulling back after one little touch? Heheh, are you trying to bait me to touch you? Okay... I'd be happy to~"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Whoa?! A-another surprise attack... Hmph! Now it's my turn! You're not getting away this time!"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Don't try to handle everything alone, okay? And don't you forget that I'm here for you, either. I'm going to help you shoulder your burdens and protect you from hardship. Because... I love you more than anybody, after all!"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[901160] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 901160,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"Commander, welcome back! Hehe, there's nowhere more relaxing than by your side. My shield feels stronger, too... I-I'm not just imagining it, am I?"
+			}
+		},
+		home = {
+			{
+				1100,
+				"You're back! Come here... Okay, everything looks in order! Now for a hug... I mean, a close-up inspection!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Hehe, so warm... No wonder everyone wants this when they feel down."
+			}
+		},
+		detail = {
+			{
+				1100,
+				"This shield is made from the strongest materials at port, AND I've added an expanding powerfield to it so I can protect even more people... Shield bash? I-is that a real technique?! Tell me more!"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Commander, umm... Would you be willing to lead the Blueblossom Knights? We're the only members, so nobody can get mad if we do... stuff outside of our usual duties...|Huh? You want me to hug you and give you headpats? Sure! There, there... Everything's okay... I'll baby you as much as you like~|*sob*... I bumped my knee on the desk, Commander... Hyah?! I didn't think you'd hug me and stroke my hair... Huh? Where'd the pain go? I can't believe that worked!"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Hyah?! C-Commander, it really tickles when you touch me there..."
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Eep?! W-wait... Umm, let me take my armor off first..."
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Commander, hold your arms out for me... Huuug! Hehe, and now, mwah! How was that? Do you feel happy and healed? In that case... can you do the same for me?"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[102130] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 102130,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"You're looking eager today, Commander. But you'll need a little more luck to overcome today's challenges... Heehee, come here. I'll give you a little boost."
+			}
+		},
+		home = {
+			{
+				1100,
+				"Good work today. You've had enough of boring numbers and documents – you need a sweet embrace where you can truly relax. Heehee, don't be embarrassed. Just come here, you."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"You can pet me more. I'm already obsessed with you, you know."
+			}
+		},
+		detail = {
+			{
+				1100,
+				"Keep staring at me like that, and I'll get shy... Juist kidding! Heehee. Is it my turn to give YOU a head-to-toe inspection? Well... Com-man-der?♡"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Even if we're just listening to the rain, having you by my side makes it fun. Don't you feel the same way? Heehee.|Stay still, Commander. I'll button your shirt for you... Heehee, I felt your pulse quicken. Are you that nervous over a little contact?|You've been working so hard. Lay your head here, and I'll help you fully relax in my own special way..."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Commander... Are you testing me? Or do you just want to be spoiled? Heehee, so naughty~"
+			}
+		},
+		mission_complete = {
+			{
+				1100,
+				"Perfectly done. Here's your reward for being so good for me. Mwah!"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Looks like you can't bear to wait any longer... Should we lock the door, Commander?♡"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Whenever I catch you staring at me, it makes me really happy. But now that I think about it, my eyes always drift to you, too... Oh? Why have you gone quiet, Commander? Are you waiting for me to take your hand? Heehee."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[107170] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 107170,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"How are you supposed to look \"natural\"? My research says you're supposed to relax, but this IS my relaxed face..."
+			}
+		},
+		home = {
+			{
+				1100,
+				"Welcome back, Commander... How did my expression look when I greeted you? I hope it was welcoming, rather than cold."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"...Keep going. Nobody gets to see this look on my face except for you."
+			}
+		},
+		detail = {
+			{
+				1100,
+				"Your word choice, tone of voice, and changes in expression and eye contact... They all make you seem so much more alive than someone like me. I'd like to learn from you."
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"I've prepared some topics of conversation for today. For example, \"The weather is nice today.\" \"Are you hungry?\" \"Are you tired from working overtime?\" Hmm... Did those sound too stilted?|Some girls used to run away when they saw me, but lately, they've started talking to me... It's amazing how changing your expression can soften your vibe.|Commander, are you free today? Oh no, that's not what I'm supposed to say... \"Would you please go on a date with me?\" For some reason, it's so hard to say out loud..."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Can you come a little closer, please? If we sat shoulder to shoulder and linked our arms, like so... Wouldn't that be relaxing?"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Commander... Can you warn me next time?"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Would you mind if I keep coming to you, gazing at you and holding you in my arms like I just did? Hehe, if you don't mind... then it might get hard to control myself..."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[102120] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 102120,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		detail = "",
+		login = {
+			{
+				1100,
+				"Phew... You're here. Don't just stand there like a doofus – get to work, already... Don't you have a lot left to do? Just call me if you need help. I'll... stay with you all day."
+			}
+		},
+		home = {
+			{
+				1100,
+				"You're late... If you're that busy, then I can help you out a little, alright? Don't shoulder everything alone."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Feels like I've calmed down enough to act normal... C-can you keep doing that, please?"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Wh-what do you think you're looking at me for? Staring at me won't make me all sweet and friendly... Ugh, what's with the look in your eye? Turn away, or something...|Hey... If you're tired, give me your hand. I can't say any mushy stuff, but if holding hands helps... then I can do that.|I can be a little hard to deal with sometimes, but you never let go of my hand... Should I thank you at times like this? Ugh... Come on, it's way too corny for me to say..."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Geez... I know I said you can do what you want, but... time and place, you know?"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"D-do what you want. It's not like I... don't like this, or anything."
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"You always see through my facade and keep me from pushing you away... If you're going to hold my hand that tightly, then you can't let go anymore, okay? If you leave me all alone... I-I'll never forgive you!"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[301160] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 301160,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		detail = "",
+		login = {
+			{
+				1100,
+				"Heheh. You've come for an audience with Yukikaze the Great on time today, I see. Your reward shall be... the opportunity to play with me! ...What? You need to work first? You're such a handful. In that case, I will help you complete your work!"
+			}
+		},
+		home = {
+			{
+				1100,
+				"Allow Yukikaze the Great to examine you at once! ...Good, I am glad that you're not hurt. I will always protect you, Commander!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Heheh... Hmm? I hope you don't think you can pet me however you please just because I give you special treatment! Gentler, now! ...There, yes, good. Just like that."
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"I am in a good mood, so I've come to see if I can help you with... Hmm? You don't need my help? Hmph! See if I care!|Do you want to share in Yukikaze the Great's good fortune? Hahahah! Don't be shy!|Commander, rely on me more! Hahahah! Yes, give all of your work to me, just like... Wait, ALL of it?! That's not how I meant it!"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Is it FINALLY time for us to play? You've kept me waiting far too long! Let's go!"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Y-Yukikaze the Great can handle this just fine! So... Whoa, y-you're still going?!"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Isn't my bow just adorable? You may have one, too! Now the fortune of Yukikaze the Great will always be by your side! Heheh."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[102180] = {
+		feeling3 = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 102180,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		detail = "",
+		login = {
+			{
+				1100,
+				"Ooh, welcome back~ Candy? I'm all out... Just kidding! I saved one just for you, Commander. Open that mouth for me, and say \"ah\"!"
+			}
+		},
+		win_mvp = {
+			{
+				1100,
+				"Another win for me~ For my reward... I want you to unwrap my candy and feed it to me."
+			}
+		},
+		home = {
+			{
+				1100,
+				"You're finally back! Hold out your hand... Here's a new flavor of candy they just released today. I was patient and waited for you to try it with me, hehe!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"You think this spot is cuter? Pssh, no way... Kick, kick~ I'm gonna need to correct those tastes of yours."
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Bored... Commander, play a game with me. Try and guess what flavor of candy is in my mouth right now. If you guess right, you can have half!|What if we opened a candy store together someday? You can work the register, and I... will be the taste-tester, of course.|My feet are kinda sore... Can you give me a massage? Satisfy me, and I'll treat you to my favorite ice cream."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Want some candy? But I just put the last one in my mouth... Hehe, you can still have it if you want it, though♪"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Heheh... Want me to step on you again? You like this, don't you?"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"Mwah... Is that enough sugar for one day? If not, I can kiss you a little more~ Oh, by the way, which one did you like more? Today's, or yesterday's? Hehe."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[107050] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		mission = "",
+		id = 107050,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"Welcome back, Commander. If you have any hard work, share it with me, okay? It's okay if you don't – I'm happy just being by your side, hehe."
+			}
+		},
+		home = {
+			{
+				1100,
+				"I was waiting at the harbor for your return... As much faith as I have in you, I still wish to see you earlier sometimes..."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Heehee. Your affirmation means the world to me."
+			}
+		},
+		detail = {
+			{
+				1100,
+				"I won't avoid your gaze any longer. In fact, I feel more at ease when you're looking at me now..."
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Lately, I've started to think that thinking of myself wouldn't be so bad. So, for example... can we go for a walk on the beach together later? Heehee.|You look tired. Would you like to rest your head in my lap for a while? Don't worry about me... I'll be happy as long as I get to see you sleep peacefully.|A gentle breeze, drifting clouds, happy voices outside... It's all so relaxing. Most of all, you're here by my side. This must be the kind of peace I've been searching for."
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Your hand is so warm... It's not just fortune that brought it to me, is it? Let's keep doing our best together, Commander."
+			}
+		},
+		expedition = {
+			{
+				1100,
+				"My little eagle is calling for us... Let's get back to port. The commission team is waiting for your praise."
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Finally, you can feel my love in full..."
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"When I go to sleep, you're there. When I wake up, you're there... No matter the time, I'll never let go of your hand... and I'll never waver. Wherever you go is my home now."
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[108020] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 108020,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"Surprise! Bet I scared you real good that time! ...Huh? You were ready for me? Darn, looks like you've gotten more vigilant!"
+			}
+		},
+		home = {
+			{
+				1100,
+				"Welcome back! I made myself useful and cleaned up the break room for you– Hey, don't go looking under every nook and cranny! I didn't set up any unnecessary traps this time!"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Urgh... Whenever you pat my head, all the prank plans I've been cooking up immediately go out the window... Commander, are you doing this on purpose?"
+			}
+		},
+		detail = {
+			{
+				1100,
+				"Lately, my success rate of pranking you has been falling off a cliff. It's as if you're predicting my every move... But how?!"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Starting from today, Albacore will be your ever-reliable secretary ship! First, I'll start by helping you de-stress... by hiding all that troublesome paperwork of yours until tomorrow... Huh? What do you mean that's not okay?|I've decided – no more pranks for the time being! I've noticed: I become a good girl all of a sudden, you won't stop looking over at me~♪|Commander, hear me out. Let's build a pool inside the office! Then, I can do secretary things while still staying underwater! ...No? Why not? We could build a smaller one!"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"You've been tugging my cheeks this whole time! Time for some payback! Huh? You're not even trying to get away? That just makes it look like I've lost!"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Ehehe~ I've memorized every last word. Now, time to make the Commander blush~♪"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"If you can't find me one day, try searching one of the places we've been to together! I'll probably be hiding there, waiting for you to come~♪"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[603020] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 603020,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		detail = "",
+		login = {
+			{
+				1100,
+				"Welcome back, Commander. Which task will you tackle first today? ...Of course, you could always give me a little attention first."
+			}
+		},
+		home = {
+			{
+				1100,
+				"I've prepared another glass of celebratory wine for you. Yes, I'll be right here, so take your time and savor it."
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Heehee~♪ Feel free to pat me more, Commander~♪"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"Hey, have you decided what to wear for our date tonight? If not, leave it to me. I know what suits you best~♪|My sword, my hair ornament, or my demeanor... I wonder what you like best about me, Commander? Though, it'd also please me if you simply said \"everything\"~♪|You've done a great job today. As a reward... Heehee, should I give you a big hug?"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Does this mean... you want something from me too~? ♡"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Ahhn~♡ Ehehe, now you've done it. Since you started it, no matter what I do with you afterwards... you'd better just take it all, hm?"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"What a spoiled brat~♪ I love you. Yes, I love you more than anyone else. Heehee~ it's always nice to be the mature big sister, but... it's also not bad to be more true to my feelings every once in a while~♪"
+			}
+		}
+	}
+	pg.base.ship_skin_words_extra[603030] = {
+		feeling3 = "",
+		win_mvp = "",
+		upgrade = "",
+		expedition = "",
+		mission = "",
+		id = 603030,
+		skill = "",
+		unlock = "",
+		mail = "",
+		lose = "",
+		feeling4 = "",
+		feeling1 = "",
+		hp_warning = "",
+		main = "",
+		profile = "",
+		mission_complete = "",
+		feeling2 = "",
+		battle = "",
+		login = {
+			{
+				1100,
+				"You sure took your sweet time, Commander~ Isn't making me wait this long a serious violation of the spirit of our contract? Heehee~♡ ...I'm sure you're prepared to receive your special \"education,\" yes?"
+			}
+		},
+		home = {
+			{
+				1100,
+				"Trying to get back to work as soon as you return? Not on my watch. At least for now, your duty is to stay by my side, understand? It's a contractual obligation~"
+			}
+		},
+		headtouch = {
+			{
+				1100,
+				"Commander, did the scent of my hair linger on your fingertips? Heehee~ you'd better not go and wash it off right away~♡"
+			}
+		},
+		detail = {
+			{
+				1100,
+				"You've been staring at me this whole time, haven't you? Heehee~♡ Since we've made a contract, the privilege of inspecting me from head to toe is yours alone, is it not?"
+			}
+		},
+		main_extra = {
+			{
+				1100,
+				"...Mmfhah~♡ Commander's scent has completely seeped into my cape...|Zara told me that giving people a lap pillow is the best way of making them feel safe. Maybe we should give it a try~♪ Come on, Commander, want to lie down?|I'll be in charge of all your plans today. Your daytime duties, our nighttime plans... you'll spend every moment under my watchful eye~♡"
+			}
+		},
+		touch = {
+			{
+				1100,
+				"Should I take off my cape right now~? ♡"
+			}
+		},
+		touch2 = {
+			{
+				1100,
+				"Oh my, you're getting pretty worked up, aren't you? ...It's too late to turn back now~♡"
+			}
+		},
+		feeling5 = {
+			{
+				1100,
+				"I love the side of you that's kind and considerate, as well as the side that keeps pushing forward even when you're tired... But, you have to ask me for permission before overexerting yourself. It's also a part of our contract, after all~♡"
 			}
 		}
 	}

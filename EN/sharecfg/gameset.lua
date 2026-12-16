@@ -1937,7 +1937,7 @@ end)()
 	}
 	pg.base.gameset.skin_ticket = {
 		description = "",
-		key_value = 786
+		key_value = 794
 	}
 	pg.base.gameset.order_pt_max = {
 		key_value = 0,
@@ -4826,5 +4826,22 @@ end)()
 	pg.base.gameset.skip_duplicate_characters_rarity = {
 		description = "",
 		key_value = 5
+	}
+	pg.base.gameset.npc_tip_time = {
+		description = "",
+		key_value = 3
+	}
+	pg.base.gameset["favorability‌_special_character"] = {
+		key_value = 0,
+		description = {
+			{
+				801101,
+				8100
+			}
+		}
+	}
+	pg.base.gameset.special_npc_flag = {
+		description = "",
+		key_value = 80110
 	}
 end)()

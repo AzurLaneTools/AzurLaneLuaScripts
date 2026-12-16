@@ -2080,6 +2080,25 @@ pg.skill_data_display.all = {
 	153092,
 	153101,
 	153102,
+	153113,
+	153122,
+	153142,
+	153143,
+	153151,
+	153152,
+	153153,
+	153162,
+	153191,
+	153211,
+	153228,
+	153229,
+	153231,
+	153234,
+	153240,
+	153241,
+	153242,
+	153250,
+	153251,
 	18010,
 	18040,
 	18041,
@@ -3704,6 +3723,11 @@ pg.skill_data_display.all = {
 	802437,
 	802443,
 	802444,
+	802481,
+	802482,
+	802501,
+	802511,
+	802517,
 	902201,
 	1010140,
 	1010143,
@@ -3986,6 +4010,9 @@ pg.skill_data_display.all = {
 	201972,
 	201973,
 	201974,
+	201999,
+	202001,
+	202003,
 	1011540,
 	1011541,
 	1090010,
@@ -12642,6 +12669,82 @@ end)()
 		id = 153102,
 		name = "Praxis of Mutual Aid"
 	}
+	pg.base.skill_data_display[153113] = {
+		id = 153113,
+		name = "Prune Away"
+	}
+	pg.base.skill_data_display[153122] = {
+		id = 153122,
+		name = "The Meticulous Targeteer"
+	}
+	pg.base.skill_data_display[153142] = {
+		id = 153142,
+		name = "Greedy Gunslinger"
+	}
+	pg.base.skill_data_display[153143] = {
+		id = 153143,
+		name = "Greedy Gunslinger"
+	}
+	pg.base.skill_data_display[153151] = {
+		id = 153151,
+		name = "Steadfast Pursuit"
+	}
+	pg.base.skill_data_display[153152] = {
+		id = 153152,
+		name = "Steadfast Pursuit"
+	}
+	pg.base.skill_data_display[153153] = {
+		id = 153153,
+		name = "Steadfast Pursuit"
+	}
+	pg.base.skill_data_display[153162] = {
+		id = 153162,
+		name = "Doomsday Burst"
+	}
+	pg.base.skill_data_display[153191] = {
+		id = 153191,
+		name = "Invincible March"
+	}
+	pg.base.skill_data_display[153211] = {
+		id = 153211,
+		name = "A Story With a Dash of Romance"
+	}
+	pg.base.skill_data_display[153228] = {
+		id = 153228,
+		name = "I'll Decide How This Story Ends!"
+	}
+	pg.base.skill_data_display[153229] = {
+		id = 153229,
+		name = "Perfect Conclusion!"
+	}
+	pg.base.skill_data_display[153231] = {
+		id = 153231,
+		name = "Guardian of Love and Happiness"
+	}
+	pg.base.skill_data_display[153234] = {
+		id = 153234,
+		name = "Guardian of Love and Happiness"
+	}
+	pg.base.skill_data_display[153240] = {
+		id = 153240,
+		name = "Savior's Shieldwings"
+	}
+	pg.base.skill_data_display[153241] = {
+		id = 153241,
+		name = "Savior's Shieldwings"
+	}
+	pg.base.skill_data_display[153242] = {
+		id = 153242,
+		name = "Savior's Shieldwings"
+	}
+	pg.base.skill_data_display[153250] = {
+		id = 153250,
+		name = "The Swordsworn Chevalier"
+	}
+	pg.base.skill_data_display[153251] = {
+		id = 153251,
+		name = "The Swordsworn Chevalier"
+	}
 	pg.base.skill_data_display[18010] = {
 		id = 18010,
 		name = "MKV-Class AP Shells 194/160+"
@@ -12662,6 +12765,8 @@ end)()
 		id = 18070,
 		name = "A Legend's Inheritance +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[18071] = {
 		id = 18071,
 		name = "A Legend's Inheritance +"
@@ -12738,8 +12843,6 @@ end)()
 		id = 18252,
 		name = "Emotion Inhibition Module+ "
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[18270] = {
 		id = 18270,
 		name = "Bounce Right Back+"
@@ -13064,6 +13167,8 @@ end)()
 		id = 19161,
 		name = "Heavy Barrel Blaster"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19170] = {
 		id = 19170,
 		name = "Kitakaze Style - Horizon Splitter"
@@ -13140,8 +13245,6 @@ end)()
 		id = 19250,
 		name = "Emotion Inhibition Module"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19260] = {
 		id = 19260,
 		name = "Precision Salvo Protocol"
@@ -13466,6 +13569,8 @@ end)()
 		id = 19581,
 		name = "Impactful Torpedoes"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19582] = {
 		id = 19582,
 		name = "Impactful Torpedoes"
@@ -13542,8 +13647,6 @@ end)()
 		id = 19672,
 		name = "Air Raid Assistance - Kearsarge"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19673] = {
 		id = 19673,
 		name = "Amplifier - Shelling"
@@ -13868,6 +13971,8 @@ end)()
 		id = 20142,
 		name = "All Out Assault Ⅱ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[20211] = {
 		id = 20211,
 		name = "All Out Assault Ⅰ"
@@ -13944,8 +14049,6 @@ end)()
 		id = 21021,
 		name = "All Out Assault Ⅰ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[21022] = {
 		id = 21022,
 		name = "All Out Assault Ⅱ"
@@ -14270,6 +14373,8 @@ end)()
 		id = 22254,
 		name = "All Out Assault Ⅰ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[22255] = {
 		id = 22255,
 		name = "All Out Assault Ⅱ"
@@ -14346,8 +14451,6 @@ end)()
 		id = 23212,
 		name = "All Out Assault Ⅱ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[23221] = {
 		id = 23221,
 		name = "All Out Assault Ⅰ"
@@ -14672,6 +14775,8 @@ end)()
 		id = 29061,
 		name = "EX Barrage: Glowworm Ⅰ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29062] = {
 		id = 29062,
 		name = "EX Barrage: Glowworm Ⅱ"
@@ -14748,8 +14853,6 @@ end)()
 		id = 29152,
 		name = "EX Barrage: {namecode:44} Ⅱ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29161] = {
 		id = 29161,
 		name = "EX Barrage: {namecode:45} Ⅰ"
@@ -15074,6 +15177,8 @@ end)()
 		id = 29561,
 		name = "All Out Assault Ⅰ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29562] = {
 		id = 29562,
 		name = "All Out Assault Ⅱ"
@@ -15150,8 +15255,6 @@ end)()
 		id = 29813,
 		name = "All Out Assault III"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29841] = {
 		id = 29841,
 		name = "All Out Assault Ⅰ"
@@ -15476,6 +15579,8 @@ end)()
 		id = 30722,
 		name = "All Out Assault - I-14 II"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[30741] = {
 		id = 30741,
 		name = "All Out Assault I"
@@ -15552,8 +15657,6 @@ end)()
 		id = 78160,
 		name = "VIII-XIV Linked Jamming Protocol"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[78172] = {
 		id = 78172,
 		name = "All-Out Assault"
@@ -15878,6 +15981,8 @@ end)()
 		id = 106040,
 		name = "Super Mega Explosion"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[106045] = {
 		id = 106045,
 		name = "Super Mega Explosion"
@@ -15954,8 +16059,6 @@ end)()
 		id = 106121,
 		name = "Royal Flush"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[106130] = {
 		id = 106130,
 		name = "Dance of the Heavens"
@@ -16280,6 +16383,8 @@ end)()
 		id = 107080,
 		name = "Iori Defense!"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[107081] = {
 		id = 107081,
 		name = "Iori Defense!"
@@ -16356,8 +16461,6 @@ end)()
 		id = 107160,
 		name = "Prankster's Cheer - Mami"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[107170] = {
 		id = 107170,
 		name = "Double Trouble - Mami"
@@ -16682,6 +16785,8 @@ end)()
 		id = 109171,
 		name = "Elemental Link"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[109172] = {
 		id = 109172,
 		name = "Elemental Link"
@@ -16758,8 +16863,6 @@ end)()
 		id = 109222,
 		name = "Holy Trail"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[109223] = {
 		id = 109223,
 		name = "Holy Trail"
@@ -17084,6 +17187,8 @@ end)()
 		id = 112032,
 		name = "Heart of Faith"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[112033] = {
 		id = 112033,
 		name = "Heart of Faith"
@@ -17160,8 +17265,6 @@ end)()
 		id = 112117,
 		name = "Strike Arts"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[112121] = {
 		id = 112121,
 		name = "Synthesize"
@@ -17486,6 +17589,8 @@ end)()
 		id = 117062,
 		name = "Vengeance"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[117063] = {
 		id = 117063,
 		name = "Vengeance"
@@ -17562,8 +17667,6 @@ end)()
 		id = 180004,
 		name = "Steelsurge Concerto+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[190001] = {
 		id = 190001,
 		name = "Steelsurge Concerto"
@@ -17888,6 +17991,8 @@ end)()
 		id = 800031,
 		name = "Glorious Onslaught"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[800032] = {
 		id = 800032,
 		name = "Glorious Onslaught"
@@ -17964,8 +18069,6 @@ end)()
 		id = 800100,
 		name = "Scanner Hacking"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[800101] = {
 		id = 800101,
 		name = "Scanner Hacking"
@@ -18290,6 +18393,8 @@ end)()
 		id = 800501,
 		name = "Blade of Shattered Dreams"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[800502] = {
 		id = 800502,
 		name = "Blade of Shattered Dreams"
@@ -18366,8 +18471,6 @@ end)()
 		id = 800656,
 		name = "No More Tears"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[800662] = {
 		id = 800662,
 		name = "Yesterday Once More"
@@ -18692,6 +18795,8 @@ end)()
 		id = 801390,
 		name = "Skysieging Slash"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[801391] = {
 		id = 801391,
 		name = "Skysieging Slash"
@@ -18768,8 +18873,6 @@ end)()
 		id = 801562,
 		name = "Cinders of Hope - Admiral Hipper II"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[801565] = {
 		id = 801565,
 		name = "Cinders of Hope - Admiral Hipper I"
@@ -19094,6 +19197,8 @@ end)()
 		id = 802221,
 		name = "This One's for Good Measure!"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[802222] = {
 		id = 802222,
 		name = "This One's for Good Measure!"
@@ -19170,8 +19275,26 @@ end)()
 		id = 802444,
 		name = "Rapid Invocation"
 	}
-end)()
-(function ()
+	pg.base.skill_data_display[802481] = {
+		id = 802481,
+		name = "Corona of the Black Sun"
+	}
+	pg.base.skill_data_display[802482] = {
+		id = 802482,
+		name = "Corona of the Black Sun"
+	}
+	pg.base.skill_data_display[802501] = {
+		id = 802501,
+		name = "Gospel of the Order"
+	}
+	pg.base.skill_data_display[802511] = {
+		id = 802511,
+		name = "Cinders of Hope - Clemenceau I"
+	}
+	pg.base.skill_data_display[802517] = {
+		id = 802517,
+		name = "Cinders of Hope - Clemenceau II"
+	}
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
 		name = "Fantastic Loop"
@@ -19476,6 +19599,8 @@ end)()
 		id = 200347,
 		name = "The Iris's Vindication"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200348] = {
 		id = 200348,
 		name = "Words of Power"
@@ -19572,8 +19697,6 @@ end)()
 		id = 200541,
 		name = "Tribunal's Support"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200547] = {
 		id = 200547,
 		name = "False God's Domain I"
@@ -19878,6 +20001,8 @@ end)()
 		id = 200992,
 		name = "Freezing Rain Rocket Support"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201025] = {
 		id = 201025,
 		name = "Musashi's Thunder"
@@ -19974,8 +20099,6 @@ end)()
 		id = 201193,
 		name = "IB-50 Pterosaur"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201196] = {
 		id = 201196,
 		name = "Eternal Star"
@@ -20280,6 +20403,8 @@ end)()
 		id = 201905,
 		name = "Resonant Voice"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201952] = {
 		id = 201952,
 		name = "Prinz Eugen's Protection"
@@ -20303,6 +20428,18 @@ end)()
 	pg.base.skill_data_display[201974] = {
 		id = 201974,
 		name = "Denouement of Judgment"
+	}
+	pg.base.skill_data_display[201999] = {
+		id = 201999,
+		name = "Conquest Preparations"
+	}
+	pg.base.skill_data_display[202001] = {
+		id = 202001,
+		name = "Fantasque Black Sun"
+	}
+	pg.base.skill_data_display[202003] = {
+		id = 202003,
+		name = "Spacetime-Devouring Big Bang Destruction Cannon"
 	}
 	pg.base.skill_data_display[1011540] = {
 		id = 1011540,
@@ -20376,8 +20513,6 @@ end)()
 		id = 1090032,
 		name = "Anti-Air Mode - Montpelier"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090033] = {
 		id = 1090033,
 		name = "Anti-Air Mode - Montpelier"
@@ -20670,6 +20805,8 @@ end)()
 		id = 10150640,
 		name = "\"Spiritual\" Healing+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[10150642] = {
 		id = 10150642,
 		name = "\"Spiritual\" Healing+"
@@ -20778,8 +20915,6 @@ end)()
 		id = 1010961,
 		name = "Special Lead Ship+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1010962] = {
 		id = 1010962,
 		name = "Special Lead Ship+"
@@ -21072,6 +21207,8 @@ end)()
 		id = 1014202,
 		name = "Memorial of Ice and Iron+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1014203] = {
 		id = 1014203,
 		name = "Memorial of Ice and Iron+"
@@ -21180,8 +21317,6 @@ end)()
 		id = 1090090,
 		name = "Fading Memories of Glory - Cavour"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090091] = {
 		id = 1090091,
 		name = "Fading Memories of Glory - Cavour"
@@ -21474,6 +21609,8 @@ end)()
 		id = 1090453,
 		name = "Target Designator: Torpedo - Matchless"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090462] = {
 		id = 1090462,
 		name = "Artillery Command: Grenville"

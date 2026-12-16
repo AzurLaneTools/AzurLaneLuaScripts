@@ -6826,7 +6826,7 @@ _G.pg.base.ship_skin_words[102120] = {
 	gift_prefer = "...You must be giving me something nice just so you can do something weird to me...",
 	profile = "I'm Honolulu of the Brooklyn-class. I've basically only ever served in the Pacific. I was damaged pretty bad once, but somehow I managed to make it... At least I was luckier than Helena...",
 	voice_key = 10212,
-	headtouch = "",
+	headtouch = "Eep! Wh-why'd you go and do that? You're making a mess of my hair...",
 	feeling2 = "Do I really need to chat with you...? But I guess I don't have anything else to do, so I'll keep you company for a while.",
 	login = "Why do I have to wait for you here...",
 	detail = "Maintenance? Fine, as long as you don't do anything weird...",
@@ -7045,7 +7045,7 @@ _G.pg.base.ship_skin_words[102130] = {
 	gift_prefer = "Thanks~ In exchange, I'll share some of my luck with you.",
 	profile = "I'm St. Louis, Helena's big sister. I got my nickname, Lucky Lou, from getting through the attack on Pearl Harbor unscathed. After that, however, my missions didn't go all that well. I guess luck really does come and go after all...",
 	voice_key = 10213,
-	headtouch = "",
+	headtouch = "If it'll help you relax, then I'm happy to spoil you all you want.",
 	feeling2 = "Things might have gone differently at Kolombangara, had Helena been there...",
 	login = "Luck never stays with one person for too long, Commander. We should make the best use of it while we still have it.",
 	detail = "Unlike those Sakura Empire ships, I don't bring any misfortune to my allies. Probably… I hope…",
@@ -7213,6 +7213,43 @@ _G.pg.base.ship_skin_words[102134] = {
 	headtouch = "Heehee. Is that enough to satisfy you, Commander?",
 	feeling2 = "",
 	login = "Welcome back. Heheh, I think my sunscreen is starting to wear off. Commander, it's time for you to make up for making me wait♪",
+	detail = "",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[102139] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "Heehee. Perfect from start to finish.",
+	home = "Aww, you little hard worker. You look like you're dying for a hug~ There, there. We're the only ones here, so you can be honest.",
+	unlock = "Mm... The feeling of being truly in control is honestly addictive. Commander, I don't need to wait for fortune to smile on me any longer – I'll seize victory with my own hands for you.",
+	touch2 = "Is that really enough for you? Here... You can take it further, if you want♡",
+	mission = "",
+	vote = "",
+	drop_descrip = "Mm... The feeling of being truly in control is honestly addictive. Commander, I don't need to wait for fortune to smile on me any longer – I'll seize victory with my own hands for you.",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "You have eyes for nothing but me now... Heehee, I just love feeling like we're melting into one another. Don't you think that's the perfect kind of relationship? My dear Commander...♡",
+	main = "...You think I've changed? Heehee, I'm still the same person no matter how strong I become. I'll always be the St. Louis who holds you gently whenever you're feeling tired.|When I love something, I want to keep it firmly in hand. Otherwise, someone else might snatch it away... Right, Commander of mine?♥|That brow is awfully furrowed. Why don't you take a little break? I'll help you relax~",
+	touch = "Oh? Are you using my new gear as an excuse to touch me? Heehee, well? Do you like what you feel?",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 102139,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Surrendering myself to you and letting you pamper me is such a special feeling... Don't you stop until I say so, okay?",
+	feeling2 = "",
+	login = "Welcome back. You can't take your eyes off me, can you? Heehee, I can tell♪",
 	detail = "",
 	couple_encourage = {}
 }
@@ -7664,7 +7701,7 @@ _G.pg.base.ship_skin_words[102180] = {
 	gift_prefer = "Good stuff~ You're making me fall for you all over again♪",
 	profile = "I am an Omaha-class light Cruiser, Concord, of the Eagle Union~ After many weapon modifications, you can certainly count on me~ probably? Hehe.",
 	voice_key = 10218,
-	headtouch = "",
+	headtouch = "Haha! Finally turning your attention to my face, huh~",
 	feeling2 = "Help me grab these desserts! Then follow me around and help carry these things for me~",
 	login = "It’s nice to see you again, Commander~ Did you bring me any yummy candy?",
 	detail = "Do your best, Commander, if you perform well then there’ll be lollipops waiting for you~",
@@ -14928,7 +14965,7 @@ _G.pg.base.ship_skin_words[107050] = {
 	gift_prefer = "I thought I told you that going this far... is going to make me seriously...",
 	profile = "Lead ship of the Yorktown class aircraft carriers, Yorktown. \nAbandoned...? It wasn't their fault, but I do not have the courage to reach out for light from that darkness. Will you leave me, Commander? Or will you guide me by my hand...?",
 	voice_key = 10705,
-	headtouch = "",
+	headtouch = "Am I... really worthy of your attention?",
 	feeling2 = "I want to maintain the current superior-subordinate relationship, Commander... Don't mind me...",
 	login = "Greetings, Commander. If there's a problem, please leave it to me.",
 	detail = "It's alright if you don't remember me...",
@@ -16270,6 +16307,43 @@ _G.pg.base.ship_skin_words[107103] = {
 }
 
 
+_G.pg.base.ship_skin_words[107104] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Zzzz... Oh, I'm so sorry... This bed is so comfortable that I couldn't help myself... Heehee. Come and sleep with me soon, okay?",
+	unlock = "A soft bed, beautiful dreams, and a warm embrace... I can offer you everything you would ever want. Just relax, and entrust yourself to me completely~♪",
+	touch2 = "Do you want me to spoil you? Let's get to it, then...♡",
+	mission = "",
+	vote = "",
+	drop_descrip = "A soft bed, beautiful dreams, and a warm embrace... I can offer you everything you would ever want. Just relax, and entrust yourself to me completely~♪",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "If work has you exhausted, then snuggle into my arms and forget all your worries for a while. If my embrace can bring you peace... then I'd be more than happy to oblige♡",
+	main = "Zzzz... Commander, don't leave my side... Mmnh...|In reality and in your dreams, I'll always be there with you. Let's have a peaceful rest, Commander.|I saw you open your eyes just now... Were you worried I wouldn't be there when you woke up? Heehee, I'd never leave you~|Soft and comfy... Sleep tight, my sweet baby... Hmm? Commander, what's wrong? You don't want me to call you that? Heehee♡",
+	touch = "Commander, you're staring... Do you want to sleep on my chest? Be my guest... Come on~",
+	voice_key_2 = 0,
+	mission_complete = "",
+	battle = "",
+	id = 107104,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Mm... Your hands are warm. At this rate, I might just fall asleep in your arms...",
+	feeling2 = "",
+	login = "Commander, you worked really hard today. Lie down next to me, and let's share sweet dreams together~",
+	detail = "",
+	couple_encourage = {}
+}
+
+
 _G.pg.base.ship_skin_words[107110] = {
 	hp_warning = "Crap, I didn't think there'd be so many of them...",
 	feeling3 = "Oh, Commander! This– yeowwwch! Who decided it was a good idea to leave a trolley here?! Jeez, why does this always happen to me...Ah, um, nevermind, I'm fine! More importantly, when do I get to sortie?",
@@ -16806,7 +16880,7 @@ _G.pg.base.ship_skin_words[107170] = {
 	gift_prefer = "I never thought I'd be getting a present from you. Thanks.",
 	profile = "Essex-class, Bunker Hill. My name comes from a battlefield in the Revolutionary War. I've seen my fair share of battles... and know that war brings nothing but sorrow and pain. Let's not talk about it any more.",
 	voice_key = 10717,
-	headtouch = "",
+	headtouch = "...I don't mind. Proceed.",
 	feeling2 = "There is no beauty in warfare. There is only ugliness in the suffering and loss of life we inflict upon each other.",
 	login = "We're in a state of emergency. Be prepared to run the Holiday Express, even if it's a holiday.",
 	detail = "Commander, why are you staring at me...?",
@@ -18028,7 +18102,7 @@ _G.pg.base.ship_skin_words[108020] = {
 	gift_prefer = "Oooh! Yeah, I'm taking that!",
 	profile = "My achievements? Let's see... Oh, right! I sank Taihou! She shouldn't have sunk so easily, though... Actually, why DID she sink?",
 	voice_key = 10802,
-	headtouch = "",
+	headtouch = "Ahaha~ Looks like you caught me, Commander~♪",
 	feeling2 = "You wonder what'd happen if you tick me off? I'd host something like a public exhibit of your greatest blunders!",
 	login = "The Commander's back? Sweet, today's gonna be jam-packed with mischie... Err, I mean, time for work!",
 	detail = "Hohoh, I must've caught your attention~ Let me guess... you like 'em young, don't you, Commander?",
@@ -32634,7 +32708,7 @@ _G.pg.base.ship_skin_words[206070] = {
 	gift_prefer = "A gift bestowed upon me by my Elder... Heehee.",
 	profile = "I am the Royal Navy light carrier, Albion. I was constructed along with Centaur after that great war, and was one of the first aircraft carriers to carry out newly-developed tactics. Please watch over my growth under the tutelage of my Elders, Commander.",
 	voice_key = 20607,
-	headtouch = "",
+	headtouch = "When you pat me, I can really feel your approval... Heehee.",
 	feeling2 = "As a Childe of the fleet, I can only hope to learn from the examples my Elders set in battle, as well as from how you manage the fleet. There is much for me to learn in terms of techniques, mental attitude, as well as everyday customs.",
 	login = "Light carrier, Albion, at your service. I await your orders.",
 	detail = "You want to know about my appearance? Unlike Elder Centaur, my name is not based on a mythological creature. If I had to say, the land where those with my appearance lived in the ancient times when legends roamed the world... Oh, am I talking your head off?",
@@ -32766,6 +32840,43 @@ _G.pg.base.ship_skin_words[206073] = {
 	feeling2 = "",
 	login = "Ugh, I even spilled the milk... It's not on my clothes, is it? Phew. I'd better get this fixed up before the Commander wakes up... Huh? Commander, you're... already awake?",
 	detail = "I wanted to make you a tasty, healthy breakfast... Umm, when I was checking the milk temperature, I remembered your warmth, lost my wits for a moment, and... Well, I'm sorry...",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[206074] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "I cleared the level! Huh? Where did my prize tickets go...?",
+	home = "Your drink and towel are ready, Commander. Also... Can we keep playing the two-player mode? I'll do my best not to make it harder for you!",
+	unlock = "This outfit is meant to be... a \"change of pace\" for me? Well, we are on a date together... so I'll do my best to get used to it!",
+	touch2 = "Hyah! C-Commander, I promise I'm not hiding any coins there...",
+	mission = "",
+	vote = "",
+	drop_descrip = "This outfit is meant to be... a \"change of pace\" for me? Well, we are on a date together... so I'll do my best to get used to it!",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "I haven't won the prize yet... but if I can bring a smile to your face, then I would call that enough of a win... Heehee♡",
+	main = "So for this dancing machine, you just have to step on the arrows in time with the notes, right? Oww! Did I bump into you? I'm sorry! It's hard to keep my distance!|Commander, they have a photo booth over there... Sh-shall we take a picture together?|Since you told me to... I'll try riding it, okay? Is this the right pose? ...Hyah?! The game started out of nowhere... Commander, help meee!",
+	touch = "Oh, you were just helping me collect coins? You snuck up behind me so suddenly, it made me feel a little embarrassed...",
+	voice_key_2 = 0,
+	mission_complete = "",
+	battle = "",
+	id = 206074,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "I'm not sad about losing to you. You're so amazing that I've always been proud of you!",
+	feeling2 = "",
+	login = "Commander, for our \"arcade date\" today... Umm, would it be okay if we started with the easiest game? If we went immediately to something like a dance rhythm game and I tripped over myself, it would be quite embarrassing...",
+	detail = "My goal today is to win a prize that I can give to the Commander! But I don't even know the basic gameplay yet...",
 	couple_encourage = {}
 }
 
@@ -73705,7 +73816,7 @@ _G.pg.base.ship_skin_words[603020] = {
 	gift_prefer = "Did you prepare this just for me? Grazie! I'll keep it well cared for.",
 	profile = "I am the first ship of the Zara class of heavy cruisers, Zara. I was born to be a marine battery, with my magnificent guns and armor plating. I served as the flagship of my squadron, at least until that fateful night...",
 	voice_key = 60302,
-	headtouch = "",
+	headtouch = "Heehee~♪ Being treated like this feels rather refreshing, actually. I don't mind it at all~",
 	feeling2 = "Is there something bothering you, Commander? Let's hear it then.",
 	login = "Welcome back. I've gathered everyone up and we're awaiting your inspection.",
 	detail = "Now, Pola and I are often praised for our beauty, but aren't you worried that all this ogling might cause some unsavory rumors?",
@@ -73788,7 +73899,7 @@ _G.pg.base.ship_skin_words[603030] = {
 	gift_prefer = "Grazie. You have good taste – I'd be happy to take this off your hands.",
 	profile = "I'm the fourth ship of the Zara-class heavy cruisers, Pola. My sisters and I have stronger armor rarely seen on heavy cruisers, which gives us an advantage in artillery battles. In terms of my abilities to serve as flagship... I might be a bit more suitable than Zara?",
 	voice_key = 60303,
-	headtouch = "",
+	headtouch = "I spent all that time styling my hair nice and pretty, and look what you've done~ Now then, can I count on you to fix it up for me?",
 	feeling2 = "My gentle and compassionate Zara simply doesn't know how to say no to others. I wonder, what should I do...",
 	login = "Hehe, you sure took your sweet time. The fleet exercises are about to start without you~",
 	detail = "My Zara is always so gentle and lovely, I just can't take my eyes off her.",
@@ -81319,6 +81430,144 @@ _G.pg.base.ship_skin_words[801090] = {
 }
 
 
+_G.pg.base.ship_skin_words[801100] = {
+	hp_warning = "This would hurt a thousand times more if my Hero was the one getting wounded... I won't retreat, not now!",
+	feeling3 = "Oh, no! Emergency romance alert! A dangerous individual who captivates my attention is fast approaching! I'll have to place you under arrest, my Hero!",
+	mail = "New mail has arrived! Could it be an invitation to a book-sharing event? Or feedback from readers? Let's open it together and see!",
+	expedition = "A warm welcome soothes the heart! Let's go see the girls who just returned.",
+	win_mvp = "The villains beat a hasty retreat, while Le Fantasque and her Hero found their happy ending – Pretty good story, huh?",
+	home = "One delicate girl waits in the sea breeze for her beloved... Isn't that captivating? I can feel my inspiration surging!",
+	unlock = "Lighting, check. Distance, check. Expression, check... Everything is perfect for the most romantic moment of my story. Come, my Hero! The next big romance will be penned by you and me, so get ready♡",
+	touch2 = "Mmm... This is a good way to express romantic feelings♡",
+	mission = "Your work is almost done! May I help? Hehe, having company can make you feel better!",
+	vote = "拉票描述",
+	drop_descrip = "Le Fantasque-class destroyer – Le Fantasque.",
+	feeling4 = "What a strange feeling! I want to tell you earnestly how I love you, but just one four-letter word isn't enough to convey my feelings! Hmm... How am I meant to capture what's truly in my heart?",
+	lose = "Life is all about falling seven times and getting back up eight times. Don't worry! I'll be there with you while you work your hardest, my Hero!",
+	feeling1 = "I'd love to go on a date with you today, my Hero, but you're just far too busy for me... No, it's okay~ I'll be here with you. Even if you neglect me at the moment, you'll always be in my heart...",
+	skill = "It's time for the big climax!",
+	upgrade = "Never-ending fun and heart-pounding moments! I feel a little closer to you now, my Hero.",
+	propose = "It's finally time! My dream is coming true! ...I'll muster my courage to ask you the same thing: my Hero, may Le Fantasque have the honor and privilege of making you happy?",
+	feeling5 = "Being with you at all times of day was just for this moment, so that I could be closer to you... Goodness, I can't wait another moment! Now is the time! I must be your bride right this second!",
+	main = "My pen looks rather unique? That's because it's my transformation wand~! When I'm writing, I'm a creator; when I'm revising something, I'm a director; and when I'm composing a story about you... I'm the happiest girl in the world!|The way you address your beloved is different all around the world, right? Mon amour, anata, my darling – well, whatever the name might be, the person in my heart will always be you.|...Oh! I just had a flash of inspiration, and... ugh, it's gone again... Well, whatever! Whenever I'm with you, the inspiration just keeps on flowing!|I wanted to look cool in front of my little sisters and proudly proclaim, \"Just leave it to your big sis!\" But the moment I spun around, I stepped on the ribbon on my dress... Ugh, I'm just not cut out for it after all...",
+	touch = "Did you notice? You've been the only thing on my mind for a while...♡",
+	voice_key_2 = -1,
+	mission_complete = "All missions completed, and with elegance! Hehe, everything is perfectly organized... There's a sense of romance in the peace of mind that comes with that.",
+	battle = "The battle to protect all that is romantic has begun!",
+	id = 801100,
+	gift_dislike = "",
+	gift_prefer = "What a romantic choice! You have wonderful taste, my Hero.",
+	profile = "I am Le Fantasque, the director of Dash of Romance Publishing! Hehe, just between you and me, I'm planning a special exposition called Commander's Romantiverse! It's full of every romantic moment we've shared, and I promise, it's for your eyes only.",
+	voice_key = 80110,
+	headtouch = "Suddenly, my heart is racing. It's like... a bunny, hopping all around!",
+	feeling2 = "The way you look when you're working hard practically begs for the perfect theme... Oh, I know! \"Yet again, the Commander makes my heart skip a beat without even trying!\" Hm? You think it's too direct? But my love for you is as direct as can be, my Hero.",
+	login = "I was agonizing over how to make today's encounter scene perfect, but as soon as you appeared, all of the scenarios I'd thought of just slipped away! Could it be that... everything involving you is inherently romantic to me?",
+	detail = "Welcome to Dash of Romance Publishing! We only handle love stories. Now, my Hero, what kind of wild, heart-pounding romance are you looking for today? Make any request, and I'll write just the thing for you.",
+	couple_encourage = {
+		{
+			{
+				80107
+			},
+			1,
+			" I'll do it right this time! ...I mean it!",
+			0
+		},
+		{
+			{
+				90111
+			},
+			1,
+			" The Le Fantasque class's elegant strength is peerless!",
+			0
+		},
+		{
+			{
+				80101,
+				90113,
+				90114
+			},
+			1,
+			" Show them just how formidable my little sisters are!",
+			0
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_words[801101] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Welcome back, my Hero~♪ Err, I mean, umm... Welcome to this humble maid's romantic tale~♪",
+	unlock = "Today, Le Fantasque experiences another life! A toiling maid by day, but by night, she meets... Hey, Hero! Why are you here so early? My perfect romantic encounter wasn't supposed to happen just yet...",
+	touch2 = "Unable to hold it in any longer, the Hero approaches the maid, and... Hyah?!♡",
+	mission = "",
+	vote = "",
+	drop_descrip = "Today, Le Fantasque experiences another life! A toiling maid by day, but by night, she meets... Hey, Hero! Why are you here so early? My perfect romantic encounter wasn't supposed to happen just yet...",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "If romance is a miracle, then that makes you a miracle too, my Hero! Even without glass slippers or a fancy dress, I can still come to you and find happiness.",
+	main = "While I was cleaning, an idea struck... Wouldn't it be more romantic if the maid was in love with her Hero before they even met? Wait, that's it! Now THIS is good!|First impressions are important, you know. The maid's first encounter with her Hero is the opening to the entire love story!|\"A devoted older sister, the maid works tirelessly, doing chore after chore for the sake of her little sisters...\" That was the backstory I wanted, but my sisters said it made no sense... *sniffle*|Scrub, scrub, scrub♪ Now the stage is set for our romantic encounter!",
+	touch = "You're coming so close... Surely you're not just checking on my work, are you?",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 801101,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "I put on these cat ears just for this moment~ Aren't they so soft and fuzzy?",
+	feeling2 = "",
+	login = "Our encounter may not have been perfect, but it's okay! I'm certain that our love story will grow to be even more brilliant and heart-pounding!",
+	detail = "",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[801102] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "You worked so hard today, my Hero. Hehe, you must be hungry. Order anything you want, and I will satisfy... So be honest with what you want♡",
+	unlock = "Stories always end with \"happily ever after,\" but I think the future they're omitting is the most important part. My Hero, let's write the story of our future together!",
+	touch2 = "I'm getting all soft and sticky, just like my snacks...",
+	mission = "",
+	vote = "",
+	drop_descrip = "Stories always end with \"happily ever after,\" but I think the future they're omitting is the most important part. My Hero, let's write the story of our future together!",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "Waking up together in the morning, dozing off together in the afternoon, and cuddling by your side again at night... This kind of life is the ultimate romance for me.",
+	main = "I've fed you so many snacks... Are you thirsty? Wait here while I open the wine for us.|I polished the table to a perfect shine! If I'm going to play a maid, then I'd like to do my job right!|Hm? My Hero, there are crumbs on your mouth. Let me clean that up... *lick*|If I wrote a romance themed around sweets... Goodness, there's so much room for imagination there...♡",
+	touch = "Is it your time to feed me now? Yay! I'll enjoy every last bite... *munch*♡",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 801102,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Mmm~ My sweets have stolen your heart, haven't they?",
+	feeling2 = "",
+	login = "Open wide~ This is to commemorate our happily ever after together. Happiness is something you should savor one bite at a time, just like sweets.",
+	detail = "",
+	couple_encourage = {}
+}
+
+
 _G.pg.base.ship_skin_words[802010] = {
 	hp_warning = "It seems I'm not in pace with the battlefield...",
 	feeling3 = "Because we focus on the details, we can see the beauty of everyday things. I believe a true romanticist values even the smallest of life's beautiful things.",
@@ -81570,7 +81819,7 @@ _G.pg.base.ship_skin_words[802020] = {
 	gift_prefer = "I'd almost forgotten something that I once loved so dearly... Thank you, Commander.",
 	profile = "Even though I had previously been a training cruiser in charge of raising excellent warriors, I am now standing at the front lines for my country with sword in hand. I pledge my all for my beloved homeland!",
 	voice_key = 80202,
-	headtouch = "",
+	headtouch = "My heart is calm at last. I thank you, Commander.",
 	feeling2 = "If thorns block my path, I will clear a way. If flames obstruct my path, I will overcome them. I will not let any obstacle keep me from walking the path of God!",
 	login = "May the port be ever blessed with our Lord's grace.",
 	detail = "Jeanne d'Arc... While this name imparts a heavy responsibility, I refuse to run away from it. After all, bearing that burden is my duty.",
@@ -81657,6 +81906,43 @@ _G.pg.base.ship_skin_words[802022] = {
 	feeling2 = "",
 	login = "Pray that our wishes and blessings become eternal and protect everything we hold dear...",
 	detail = "You want to know what I wrote on my lantern? Heehee, they say that wishes don't come true if you tell others what they are. For now, it stays a secret.",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[802023] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "May Heaven watch over today's practice... and may the power of \"magic\" aid me... Ah, Commander, you're here? I'm not quite– Phew... Alright, I'll try to do my very best, so please give me your advice during today's session, Commander!",
+	unlock = "According to Guichen, this \"performance\" is a grand magic ritual to bind us close together and make love bloom... Ahem! F-forgive me! I've said too much! Let's continue with the practice!",
+	touch2 = "W-wait, please! I can't keep my balance like this!",
+	mission = "",
+	vote = "",
+	drop_descrip = "According to Guichen, this \"performance\" is a grand magic ritual to bind us close together and make love bloom... Ahem! F-forgive me! I've said too much! Let's continue with the practice!",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "The love brought forth by this \"performance\" is no \"magic\" trick. It is the very beat of our hearts syncing as our gazes meet. If this love in my heart is truly a revelation from Heavens, I will embrace and nurture it with my whole being.",
+	main = "Now, for my next move... Yes, I did it! No mistakes! Commander, did I dazzle you just now?|This outfit suits me well, you say? Yes, having your encouragement makes me feel I can face whatever comes my way.|About just now... It seems I'm still not fully committed to the act. Commander, could you assist me with one more drill?",
+	touch = "Th-this will help me? Thank you for your guidance.",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 802023,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "I must look very nervous to worry you... But I'm fine. I can do this.",
+	feeling2 = "",
+	login = "Upon the Templar Knight's sword, I hereby declare – that I shall bring joy and peace to the Commander I have sworn to protect. So, umm... how was my performance just now? Was I able to bring a smile to your face?",
+	detail = "",
 	couple_encourage = {}
 }
 
@@ -81973,6 +82259,97 @@ _G.pg.base.ship_skin_words[802041] = {
 	feeling2 = "",
 	login = "Ah, Commander, I can't see anything through this steam! Heehee... If you tried anything right now, I'd have no way to stop you. Getting excited yet?",
 	detail = "You'd confess before a naked nun, now of all times? Incredible... You know, Commander, this is a rare opportunity. Don't you think we should be doing something more... special?",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[802050] = {
+	hp_warning = "Assess the situation... calmly, now!",
+	feeling3 = "Vibrant or elegant, loud or subtle, flowers' beauty comes in many forms. Commander... What flowers do you prefer?",
+	mail = "There's a letter for you. You'd better hide it quickly – pruning away my curiosity is troublesome...",
+	expedition = "The commission team has brought back bountiful supplies, but I'm struggling over how to organize it all. Could you come and help me?",
+	win_mvp = "Phew... A good trimming makes me feel so much better.",
+	home = "Are you feeling peckish, Commander? I have some nutritional bars I can share... Yes, this is how I have my lunch. It's very convenient.",
+	unlock = "Commander, Guardian of the Port... I've heard a lot about you. I am the Iris light cruiser Georges Leygues, and I am ready to clear the way for you to protect all the beauty of this world.",
+	touch2 = "Hm?! It seems I'll have to trim away some of your distracting thoughts...",
+	mission = "There are new missions. Will you be clearing away weeds that threaten the world's proper function? Let me help.",
+	vote = "",
+	drop_descrip = "La Galissonnière-class light cruiser – Georges Leygues.",
+	feeling4 = "You say I smell like flowers...? Th-thank you. But how did you manage to catch the scent? Were we that close...?",
+	lose = "My mind is too full of distractions...",
+	feeling1 = "I'm busy with work, so please don't speak to me.",
+	skill = "I'll whittle away their will to fight.",
+	upgrade = "Phew, I feel refreshed. I'll try not to be intoxicated by this feeling...",
+	propose = "Slipping a ring onto my finger would have been enough... Why put together such an elaborate ceremony? Embarrassment is sprouting up inside me... but oddly, I don't want to prune this emotion.",
+	feeling5 = "Lately, even when I'm working, I find myself distracted by the urge to look at you... The feeling keeps coming back, no matter how much I prune it. Do you think I've fallen ill with something?",
+	main = "If I get hungry while working, I could simply prune away the feeling of hunger... Huh? You think that's a bad idea?|Commander, let's read this book of jokes together. Not funny? But this one's supposed to be a classic... Pfft, hahahaha... I'm sorry. I can't help but laugh when I see that one... Haha!|Flowers ask for nothing in return for their beauty, but they can't defend themselves. I will happily lend my aid to protect such lovely, fragile things.",
+	touch = "Commander, I'm on duty right now. Please refrain from implanting any more distracting thoughts in my mind.",
+	voice_key_2 = -1,
+	mission_complete = "Mission accomplished. There's quite the reward, too... This could buy a hundred boxes of nutritional bars, couldn't it?",
+	battle = "Distractions pruned. Ready for battle.",
+	id = 802050,
+	gift_dislike = "",
+	gift_prefer = "Oh, thank you! Where should I put it? There isn't much space at my place... Maybe I'll just carry it around with me.",
+	profile = "If the world is a garden, then I will be its gardener, tasked with its preserving its beauty. I must prune the thorns that would threaten its majesty, all while casting aside my own distractions.",
+	voice_key = 80205,
+	headtouch = "Mm... Commander, this is only distracting me further.",
+	feeling2 = "I love gardening. When I'm with lovely flowers, I don't have to overthink things. I can simply focus on protecting their beauty.",
+	login = "You don't look fully awake yet. Why don't I prune that drowsiness for you?",
+	detail = "Emotions can be pruned in many ways. Trimming away distracting thoughts can boost work efficiency, while exhausting an opponent's fighting spirit can break their morale and coordination. However, these are only temporary – never let your guard down.",
+	couple_encourage = {
+		{
+			{
+				90202
+			},
+			1,
+			" I'm not sure if you and I have the same taste in music...",
+			0
+		},
+		{
+			{
+				90201
+			},
+			1,
+			" What masterful technique you display.",
+			0
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_words[802051] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "You look low on energy. Perhaps you could use a refill? If you were to \"devour\" me... Hmm? Oh, I learned that phrase from a book I was reading. Why?",
+	unlock = "I wanted to try being true to my feelings, so I changed into this bunny girl outfit... But since this is my first time doing something like this, strange thoughts keep hopping into my head... Maybe I should \"prune\" them after all?",
+	touch2 = "Keep being disobedient, and you might just get \"devoured\"♡",
+	mission = "",
+	vote = "",
+	drop_descrip = "I wanted to try being true to my feelings, so I changed into this bunny girl outfit... But since this is my first time doing something like this, strange thoughts keep hopping into my head... Maybe I should \"prune\" them after all?",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "Phew, now I'm satisfied... Goodness, is it already so late? It's almost time to return to my normal self. Just a moment, Commander... Ah?! Wh-what have I done to you?! I hope you don't hate me now... *sob*...",
+	main = "I'll be sitting on you next, so you'd better get ready... Hmm? Of course, this is a necessary part of a massage.|The manual says this is where my service is supposed to end. Hmm... But I think we can agree that we're just getting started...♡|Phew... I can't think of anything but how to satisfy you. This isn't a distraction, so there's no need to prune those thoughts... Yes, no need at all...♡",
+	touch = "It seems you've developed some... distracting thoughts about me. Don't worry – instead of pruning them, today, I'll soothe them for you.",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 802051,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Hm? I'm perfectly calm right now. There's no need for concern...♡",
+	feeling2 = "",
+	login = "I've pruned any sense of shame in order to offer you better service, but it's been replaced by anticipation... Hmm, maybe I don't mind this one as much.",
+	detail = "",
 	couple_encourage = {}
 }
 
@@ -82761,6 +83138,105 @@ _G.pg.base.ship_skin_words[805032] = {
 	feeling2 = "",
 	login = "Welcome, Commander. The holy task awai– Mrgh! N-no, it's... It's nothing...",
 	detail = "(I'm powerless to resist anything the Commander does to me in this pose... I thought I'd get to flaunt my cool side, but I just can't stay composed around the Commander... Oh, god... My emotion module... Drinking this sake has made its temperature go up... Ugh...)",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[805040] = {
+	hp_warning = "We're not the only ones in danger. Keep up the offensive!",
+	feeling3 = "I've redrawn the war map for you, so please take it. Good information can cut casualties in half, and I'm sure a capable leader such as yourself can wield it even more effectively. I know your distaste for unnecessary sacrifice... as it's similar to mine.",
+	mail = "A new message came for you. Whether it's an urgent military dispatch or an inappropriate greeting, I suggest you check it promptly.",
+	expedition = "The commission fleet has returned right on schedule. Reliable logistics are the basis of any conquest.",
+	win_mvp = "Obliterating their military might is only the first step. Next... Heheh, we must discuss the seizure of their assets.",
+	home = "Commander, I have prepared a combat report, a resource report, and an operational plan for our next steps. Which would you like to read first? Or... Heheh, would you prefer I explain them myself?",
+	unlock = "I am Normandie, otherwise known as la Conquérante of the Holy Iris. Should you desire a spear to reshape a new order in your image, I am yours to wield. But if you prefer an equal collaborator... heheh, then I look forward to a pleasant working relationship.",
+	touch2 = "*sigh*... Fine. Have it your way this time. But I'll get my revenge on you when the time is right... Heheh.",
+	mission = "New missions? Heheh... If they will expand the port's sphere of influence, then I will personally draft the plans and lead the operation myself.",
+	vote = "拉票描述",
+	drop_descrip = "Alsace-class battleship – Normandie.",
+	feeling4 = "Commander, I'd like to leave routine decisions to you. Hmm... Even though I can manage split decisions on the battlefield, I always trip over trivial matters... It makes life a lot easier having you around.",
+	lose = "Ngh... Unfortunately, this battle ends in defeat. I will cover the rear, and you lead the fleet to support each other while they withdraw in an orderly fashion.",
+	feeling1 = "I suppose our partnership has effectively ended. I will remain your spear to wield, but do be careful where you aim.",
+	skill = "Perish under the might of la Conquérante!",
+	upgrade = "Individual capabilities are one thing, but we must not neglect the greater army's strength.",
+	propose = "I have heard your oath loud and clear, Commander. In return, I vow to be your Conquérante – who will continue to fight, to achieve great feats, and to be a place to return to whenever you need me. This is what I bestow upon you... \"Amour.\"",
+	feeling5 = "I understand the rarity – and danger – of people like me, who insist on being equal partners with you. However, you have always respected, understood, and supported me... Commander, la Conquérante will not let you down.",
+	main = "I always pay appropriate respect, no matter who I'm dealing with. As for how long that respect lasts... Heheh, I judge based on the circumstances.|True elegance balances intimidation and order, like a pack of lions ready to fall upon their prey. Even the wind stays still in that moment.|Coordinating outfits, choosing between tea and coffee, picking out gifts... All of these are harder than felling an entire army. An army reveals its own weaknesses to me, but these do not.|Instead of fretting over my clothing, I'd rather spend that time triple-checking battle deployments... But most of the time, I end up doing both.",
+	touch = "Heheheh. Conquering me won't be that easy.",
+	voice_key_2 = -1,
+	mission_complete = "Spoils of war piling up in a warehouse are nothing more than shiny junk. Heheh... Think carefully about how to put them to good use.",
+	battle = "Heheh... Let the conquête begin!",
+	id = 805040,
+	gift_dislike = "",
+	gift_prefer = "A present? For me? Well, now I have to figure out how to return the favor.",
+	profile = "As subordinate, I will obey your commands. However, don't take this for granted. A positive relationship requires effort to maintain. Besides... Heheh, I don't intend to stand behind you forever.",
+	voice_key = 80504,
+	headtouch = "Heheh, you're bold. I understand you only want to express a sense of closeness, so I'll generously let it slide... this time.",
+	feeling2 = "I understand why you chose me. You need not a sycophant who obeys your every order, but an equal partner who will challenge you when needs must. Isn't that right?",
+	login = "Let's split today's workload down the middle and both do half. But if you're looking to add some excitement to your humdrum routine... Heheh, I'm more than happy to be a spectator.",
+	detail = "You are the finest Commandant, and I am the finest Conquérante. We have our own strengths and things to learn from each other. So let us move forward together, until all know our names.",
+	couple_encourage = {
+		{
+			{
+				20516
+			},
+			1,
+			" May I see your collection after the battle?",
+			0
+		},
+		{
+			{
+				80503
+			},
+			1,
+			" Valiant warrior, charge into their ranks with me!",
+			0
+		},
+		{
+			{
+				99901
+			},
+			1,
+			" I came up with a new sand castle idea. Let's try building it later.",
+			0
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_words[805041] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Would you like another drink to celebrate your triumphant return? Heheh, go on, Commander.",
+	unlock = "Commander, la Conquérante de la nuit greets you. Though I am serving as a waitress right now, it should've been quite clear who the true master of this establishment is from the moment I sat down... Heheh~♪",
+	touch2 = "Heheheh...♡ So you're taking the initiative now? I look forward to what comes next♡",
+	mission = "",
+	vote = "",
+	drop_descrip = "Commander, la Conquérante de la nuit greets you. Though I am serving as a waitress right now, it should've been quite clear who the true master of this establishment is from the moment I sat down... Heheh~♪",
+	feeling4 = "",
+	lose = "Why wouldn't you just yield? Next time, I won't be so gentle.",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "Let's conquer each other to the fullest tonight... until we're all out of wine♡",
+	main = "Setting firm rules, then gradually ceding the initiative... Heheh, do you enjoy this sense of danger?|Conquer me, or be conquered by me... Which do you want, Commander? Heheh, if you're struggling to choose, then why don't we figure it out with a game?|I know a game that makes wine taste even better. Care to try it out?|What wine do I recommend? A-ahem... Well, I think you should just... go with what YOU like, dear guest.",
+	touch = "Just by sitting here, I can conquer the whole bar. But what must I do to conquer YOU, Commander?",
+	voice_key_2 = -1,
+	mission_complete = "Neglected spoils are like spilled wine... Well, maybe it's not the best analogy. At least the wine we've spilled here may not go to waste...",
+	battle = "",
+	id = 805041,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "",
+	feeling2 = "",
+	login = "Dearest guest, what would you like to order tonight? Wine? Companionship? Or... Heheh, an opportunity to be conquered by me?",
+	detail = "You've gone to such lengths to understand me – to conquer me. Before long... you'll fall for my trap, dearest guest.",
 	couple_encourage = {}
 }
 
@@ -83818,6 +84294,80 @@ _G.pg.base.ship_skin_words[901033] = {
 }
 
 
+_G.pg.base.ship_skin_words[901150] = {
+	hp_warning = "Tch! Don't go breaking the stuff I just looted!",
+	feeling3 = "Aah... It feels good to work with someone as reliable as you. I don't have to worry about when you'll up and betray me... Heheh, I'm complimenting you as a partner, okay?",
+	mail = "This is all private mail – no requests for me, as far as I can see. Am I that unknown? Oh... Wait, this is YOUR mail. No wonder! Hahaha!",
+	expedition = "The commission team returned. Wanna go see what they brought back? I hope they snagged some valuables!",
+	win_mvp = "Haha! Time to go check out the spoils.",
+	home = "Welcome back, Commander. I happened to be counting today's loot. I've set aside what we need to turn in and pulled our cut out of it... Keeping a clear accounting of things is the best way to maintain a partnership, after all.",
+	unlock = "Well hello there, Commander. My name is Cassard, and I will be your partner from now on. I've heard that you're reliable and well-tempered, and it seems the rumors are true. Here's to a fruitful partnership♪",
+	touch2 = "Huh?! C-Commander, I didn't know you were this bold...",
+	mission = "Commander, are you seriously planning to leave all this unfinished work to me? Let's see... Ngh, doesn't look very profitable.",
+	vote = "",
+	drop_descrip = "Vauquelin-class destroyer – Cassard.",
+	feeling4 = "Some people squander their windfall, while others tirelessly put their money to work. I happen to prefer the latter... Commander, are you capable of that?",
+	lose = "Don't rush things. As long as we're still alive, we can turn things around.",
+	feeling1 = "Commander... Lose all the money you want on bad deals, but don't ruin your reputation. There's no coming back from that.",
+	skill = "Hand over your valuables now♪",
+	upgrade = "Heheh. Don't worry, I'll make you a handsome return on your investment.",
+	propose = "I've never been one to turn down money, fame, or plunder, but compared to you, all of these things just seem so... Ugh, how come I'm getting all tongue-tied now of all times... I-in any case, our fates and fortunes are bound from now on, so don't even think about letting go!",
+	feeling5 = "If there's anything worth staking all I have on, it would be the person who's stayed by my side and never disappointed me... I mean you, of course. This isn't an impulsive gamble – I've put a lot of thought into it.",
+	main = "Collaboration is all about mutual trust and compromise. If you consider me your partner, then I'll return the favor.|With a privateering license, I can work for both my employer's benefit and my own, all above board. The profits I make go to fine wine, nice clothing, and the refined lifestyle I like, of course.|Commander, I noticed you have a lot of liquid cash just sitting around. Why not let me handle it? Ahem... I'm not saying I'd take it for myself, but I can use it as capital to make your money grow. Care to hear more?",
+	touch = "Commander, I don't take requests not covered by the contract... Pssh, I'm not that serious about it. Just tell me first next time, alright?",
+	voice_key_2 = -1,
+	mission_complete = "We finished up that mission, Commander. Let's see what rewards we've reaped. If they match the effort, then I'd call it a good deal!",
+	battle = "Let's get to work. Keep an eye out for valuables!",
+	id = 901150,
+	gift_dislike = "",
+	gift_prefer = "You've got good taste. This is exactly what I like – elegant, but substantial... I love it!",
+	profile = "I'm Cassard, a Vichya Dominion destroyer. Heheh, don't mistake me for some stubborn geezer obsessed with tradition and manners. I love the breeze on a ship's deck, the roar of cannon fire, and... the pleasure of plundering our enemies' coffers!",
+	voice_key = 90115,
+	headtouch = "Oh? Is this how you encourage your business partners? Heheh, fine by me!",
+	feeling2 = "You've got a lot on your plate. Wanna delegate anything to me? Errands, escorts, more dangerous stuff... As long as my profit is guaranteed, I'll get the job done.",
+	login = "Oh? Commander... Do you have work for me? Sure, just say the word. We're close enough to get the work done and leave the chat for later.",
+	detail = "Whether seizing the enemy's valuables or safeguarding my client's interests, it all comes down to professionalism and skill. Of course, I've never lacked either.",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[901151] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Commander, it's over! The venue is a mess, and we've got their accounting logs... Hahaha, this mission is a complete success!",
+	unlock = "Take THIS! Hahahaha! How does it feel to be struck by a high-pressure water gun? ...Ah, Commander! Over here! Stay close to me, and I'll lead the charge!",
+	touch2 = "Whoa! Commander, now is NOT the time for that!",
+	mission = "",
+	vote = "",
+	drop_descrip = "Take THIS! Hahahaha! How does it feel to be struck by a high-pressure water gun? ...Ah, Commander! Over here! Stay close to me, and I'll lead the charge!",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "We make the perfect team, don't we? To be honest, I only agreed to this because you're the legendary Commander. I wouldn't bother protecting anybody else.",
+	main = "Look at them now! They were so high and mighty before, but now, they're running from me like little chickens! Hahahah, this is the best!|You look for evidence, and I'll take care of anyone who might get in your way. Since I'm undertaking your request, I'll clear a path for you in style!|(Oooh! What a spectacle this has become! The Commander is having fun, too, so it's about time I fired away! Even if it's just a water gun... Heh.)",
+	touch = "Crazy about my outfit? Well, I had to fit the location. Better I don't stand out if I'm infiltrating, right?",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 901151,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Huh?! There's no evidence here!",
+	feeling2 = "",
+	login = "Hahahah! Look how things are heating up now! While they're all having fun, go find evidence... Me? Heheh, I'll cause even more of a ruckus to help you sneak around!",
+	detail = "I wanted to simmer down a little now that we're partners... but with things as they are, I might as well go all out!",
+	couple_encourage = {}
+}
+
+
 _G.pg.base.ship_skin_words[901040] = {
 	hp_warning = "If I keep on praying...!",
 	feeling3 = "Sometimes, Tartu asks me how she can be a more gentle, charming woman. Do you have any advice, Commander? It's honestly beyond me...",
@@ -84808,6 +85358,90 @@ _G.pg.base.ship_skin_words[901141] = {
 	feeling2 = "",
 	login = "Whew... There you are, Commander. You're welcome to stand beneath my parasol and cool off before the race starts!",
 	detail = "Speeding cars, rising smoke, fiery hot enthusiasm in the air... I never knew races were such adrenaline-charged things, in every right rivaling jousting matches.",
+	couple_encourage = {}
+}
+
+
+_G.pg.base.ship_skin_words[901160] = {
+	hp_warning = "M-my shield! Oww, that hurts...",
+	feeling3 = "Umm, I know I'm not one to say anything deep... I just like to listen to people's troubles and try my best to console them. But for some reason, everyone says that they feel a lot better after talking to me. Some of them even say they feel... \"purified\"?",
+	mail = "Commander, may I help you sort your mail? If any of it gives you a headache, I'd be happy to help soothe you after you read it.",
+	expedition = "Commander, the commission team just got home! I'll go stand by in the infirmary, so if anybody is wounded, bring them over ASAP!",
+	win_mvp = "Is anybody hurt? Oh, thank goodness...",
+	home = "Welcome back, Commander! Sit down and rest for a while, and I'll get you water and a towel! Just stay there, okay? I'll wipe you down~",
+	unlock = "I-it's a pleasure to meet you, Commander. I am Chevalier Paul, a member of the Blueblossom Knights... While I do have a chivalric title, I'm honestly not much of a fighter... B-but if anybody does need support, I will rush to the vanguard with my shield at the ready!",
+	touch2 = "Huh? What?! My physical defenses aren't working at all!",
+	mission = "You have missions to do, Commander. It's hard to relax when you have unfinished work... Get it done sooner rather than later, okay?",
+	vote = "",
+	drop_descrip = "Vauquelin-class destroyer – Chevalier Paul.",
+	feeling4 = "Inhale... and exhale. There you go! Keep your breathing steady, and tell me all of your worries... Things have been tough for you, I know. I'll be here to listen, so let it all out, okay?",
+	lose = "W-we should beat a hasty retreat! Let the injured go first while I hold them off!",
+	feeling1 = "Commander... Why are you so neglectful of your health? You need to do better.",
+	skill = "You won't be hurting anyone!",
+	upgrade = "My defense went up? Great! Now I can protect everyone even more!",
+	propose = "Thank you for choosing me... When you're hurt, tired, scared, or just want to talk to someone... I'll always be there. I hope I can be your... very own little angel...",
+	feeling5 = "If you're ever in danger, I will be there to protect you, even if I don't have a shield! S-so please... let me stay by your side, Commander! That's a knight's duty, after all!",
+	main = "Urgh... This armor is mostly for peace of mind, honestly. It still hurts when I get hit... Th-the shield is a lot more reliable, so I'd better reinforce it!|Commander, are you tired? Lie down in my lap and rest... There! Empty your mind, close your eyes, and relax... Sleep now, sleep tight... I'll be here~|People call me the \"Little Nursing Angel.\" Isn't that kind of an exaggeration? I-I'm just doing what I have to, so please don't keep calling me that...",
+	touch = "Hyah?! D-don't touch me in my vulnerable spots... It tickles. Pain isn't the only thing I'm sensitive to, you know...",
+	voice_key_2 = -1,
+	mission_complete = "Commander! The mission is over, but you haven't gotten your rewards yet. Hehe, giving you reminders means I'm helping out, right?",
+	battle = "Everybody, behind my shield!",
+	id = 901160,
+	gift_dislike = "",
+	gift_prefer = "Huh? Commander... You know what I like? I'm overjoyed!",
+	profile = "Chevalier Paul of the Blueblossom Knights, reporting in. I spend most of my time in the infirmary tending to the wounded and keeping them company. If you get hurt, feel unwell, or just need somebody to sit with you quietly, call me any time!",
+	voice_key = 90116,
+	headtouch = "Huh? Oh, you want to pat my head? I'll take my hat off... There. That should make it easier~",
+	feeling2 = "Commander, do you think adding some cushioning to my shield would work? With that, maybe it wouldn't hurt my hands when I have to block a powerful blow... Hmm. I'd better look into that.",
+	login = "Whoa?! O-oh, it's just you... Phew. I was just looking into what I could do to raise my shield's defensive capabilities, so I didn't notice you coming in. Umm... Haha...",
+	detail = "Kind words can heal more than you think. When things are rough and you're hurting or anxious, the least I can do is help you feel a little more at ease, even if I can't solve all of your problems for you.",
+	couple_encourage = {
+		{
+			{
+				11201,
+				60112
+			},
+			1,
+			" W-would you like to join my order of knights?",
+			0
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_words[901161] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	expedition = "",
+	win_mvp = "",
+	home = "Your legs must be getting numb by now, right? Hmm... Let me give you a massage! I have some basic medical knowledge, so I know that if I press here, it should help... How is it? Better at all?",
+	unlock = "W-welcome in... I came to work because I heard they were short-staffed, but this job is too hard for me. *sob*... Let me just hide down here and pretend I'm somewhere else for a while...",
+	touch2 = "Hyah?! D-do you think they heard me?!",
+	mission = "",
+	vote = "",
+	drop_descrip = "W-welcome in... I came to work because I heard they were short-staffed, but this job is too hard for me. *sob*... Let me just hide down here and pretend I'm somewhere else for a while...",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "May I serve you privately tonight, Commander? I'd like to hear your troubles and help ease your worries. That's all it would take to make me happy...",
+	main = "Commander, would you like something to drink? Umm, if you're just looking for a quiet place to relax, you're more than welcome here...|I learned how to make some relaxing drinks, and I prepared tea and hot towels to help with hangovers. Drinking too much is bad for your health, though, so I'd rather you relieved stress another way...|Ugh, if only I'd brought my shield... With that, I could... Huh? People don't use shields for this line of work? I-I'm sorry, maybe I'm overly reliant on it...",
+	touch = "Phew... I didn't think I'd be the one getting comforted today. Thanks for making me feel better, Commander.",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 901161,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = 0,
+	headtouch = "Whoa... D-do you always comfort people like this? Mmm... Honestly, it is nice...",
+	feeling2 = "",
+	login = "There isn't much space here, but at least I can feel safe... If you're feeling as nervous as I am, then... y-you can hold on to me!",
+	detail = "",
 	couple_encourage = {}
 }
 
@@ -91767,6 +92401,80 @@ _G.pg.base.ship_skin_words[900550] = {
 }
 
 
+_G.pg.base.ship_skin_words[900570] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	couple_encourage = "",
+	expedition = "",
+	win_mvp = "",
+	home = "",
+	unlock = "",
+	touch2 = "",
+	mission = "",
+	vote = "",
+	drop_descrip = "",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "",
+	main = "",
+	touch = "",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 900570,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = -1,
+	headtouch = "",
+	feeling2 = "",
+	login = "",
+	detail = ""
+}
+
+
+_G.pg.base.ship_skin_words[900571] = {
+	hp_warning = "",
+	feeling3 = "",
+	mail = "",
+	couple_encourage = "",
+	expedition = "",
+	win_mvp = "",
+	home = "",
+	unlock = "",
+	touch2 = "",
+	mission = "",
+	vote = "",
+	drop_descrip = "",
+	feeling4 = "",
+	lose = "",
+	feeling1 = "",
+	skill = "",
+	upgrade = "",
+	propose = "",
+	feeling5 = "",
+	main = "",
+	touch = "",
+	voice_key_2 = -1,
+	mission_complete = "",
+	battle = "",
+	id = 900571,
+	gift_dislike = "",
+	gift_prefer = "",
+	profile = "",
+	voice_key = -1,
+	headtouch = "",
+	feeling2 = "",
+	login = "",
+	detail = ""
+}
+
+
 _G.pg.base.ship_skin_words[1101010] = {
 	hp_warning = "I'm okay. I can treat these wounds myself.",
 	feeling3 = "This moss is growing much faster than expected. See how the sporangia develop 37% faster than the control group... Hm? Why are you looking at me like that? Did I use too many big words? ...You like seeing me smile?",
@@ -96327,6 +97035,70 @@ _G.pg.base.ship_skin_words[9705100] = {
 			},
 			1,
 			" For the sake of our comrades further back, we mustn't fall!",
+			0
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_words[9705110] = {
+	hp_warning = "All this noise is grating on me...",
+	feeling3 = "Compassion, integrity, uprightness... They're lovely words, but in the end, somebody has to do the dirty work for the sake of progress. Even if you offer to share the burden, I won't let you sully your hands, my brave and sweet Commander.",
+	mail = "Your mail is here. Try to respond to all those girls who admire you, okay?",
+	expedition = "Among the expedition fleet's cargo is something that you and I both need. Go and get it, please.",
+	win_mvp = "A well-executed trial comes with the weight of victory. Keep up the good work, everybody.",
+	home = "As usual, it's time for a mission review. I'll play the baddies this time!",
+	unlock = "The Cardinal of the Order of the Black Sun stands before you. This is the first time I've met you in this manner... Oh, don't be worried or afraid. I am me, just the same as ever – the uncompleted third ship of the Richelieu class, Clemenceau of the Tribunal.",
+	touch2 = "You ought to know that I'm an expert at turning these little offenses of yours into excuses for future retribution... Heehee, you've gotten awfully bold, Commander.",
+	mission = "We ought to divide this mission into two parts... I'll handle the paperwork over to the Tribunal, and the fighting part can be done by the Order. Easy stuff.",
+	vote = "",
+	drop_descrip = "The Cardinal of the Order of the Black Sun stands before you. This is the first time I've met you in this manner... Oh, don't be worried or afraid. I am me, just the same as ever – the uncompleted third ship of the Richelieu class, Clemenceau of the Tribunal.",
+	feeling4 = "What a coincidence, bumping into you on the beach at this time. My meeting was cancelled at the last minute... Yours, too? Heehee! Then let's leave work aside for a while and relax a little. By the way, I'll be very sad if you refuse, so I guess you CAN'T refuse.",
+	lose = "This is a threat that cannot be ignored... Commander, I trust this isn't over yet?",
+	feeling1 = "I've moved your office, Commander. From now on, I'll manage both your work and your personal life~",
+	skill = "Judgment is come. There is no escape now.",
+	upgrade = "This might help me come up with even more... \"exciting\" judgments.",
+	propose = "An oath... So this was your secret plan. You know that I'm bad to my core, but you've still taken this next step... How could I possibly refuse you? Besides, this will let me do something bad more openly. Heehee!",
+	feeling5 = "If this is the path you've chosen, then... Heehee. Don't look so surprised. The instant I saw you preparing something in secret, I stopped investigating you. I would gladly walk anywhere with you, even if I didn't know a thing about what's going to happen.",
+	main = "The Black Sun is a symbol of judgment. Apart from that, it would make lovely mood lighting for banquets.|Interested in my sword? Well, allow me to sate your curiosity. Its power is derived not from the Black Sun, but from the \"Morning Star.\"|Commander, you're spacing out. Are you mesmerized by my new attire? Heehee, you're free to feel it, if you'd like.",
+	touch = "What's wrong, my cute and cautious Commander? Trying to see if I've changed at all? Or are you just trying to get my attention?",
+	voice_key_2 = -1,
+	mission_complete = "Your work is all done. Since there's so much time left over, why don't you come walk in the garden with me?",
+	battle = "Now begins your trial.",
+	id = 9705110,
+	gift_dislike = "",
+	gift_prefer = "You've gotten even better at making women happy, I see. Heehee!",
+	profile = "Though I introduced myself as a Cardinal of the Order of the Black Sun, I am still the Clemenceau you know and love. Hmm... If you're really unsure, then why not come and see for yourself?",
+	voice_key = 970511,
+	headtouch = "I happen to like this Black Sun diadem, so treat it with care, please.",
+	feeling2 = "How does it feel to undergo METAmorphosis? Hmm... Not bad, I suppose. I can see better and reach further now. Results that used to take enormous sacrifice can now be obtained with a simple tipping of the scales. To be quite frank with you, I enjoy it!",
+	login = "Your office has changed a little bit since yesterday. If you haven't noticed yet, try to spot WHERE it's changed first.",
+	detail = "I brought a nice vintage from my collection. If you'd like to probe into a lady's secrets, at least join her for a drink first.",
+	couple_encourage = {
+		{
+			{
+				970115,
+				970302,
+				970204
+			},
+			1,
+			" Let's seize victory, the Black Sun way.",
+			0
+		},
+		{
+			{
+				970114
+			},
+			1,
+			" Fight with me, until we can have true peace.",
+			0
+		},
+		{
+			{
+				970504
+			},
+			1,
+			" Will we be trustworthy allies this time? Heehee.",
 			0
 		}
 	}

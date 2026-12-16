@@ -395,6 +395,7 @@ pg.skill_data_template.all = {
 	61160,
 	61170,
 	61180,
+	61190,
 	7000,
 	9010,
 	9020,
@@ -1510,6 +1511,21 @@ pg.skill_data_template.all = {
 	153082,
 	153090,
 	153100,
+	153110,
+	153120,
+	153130,
+	153140,
+	153150,
+	153160,
+	153170,
+	153180,
+	153190,
+	153200,
+	153210,
+	153220,
+	153230,
+	153240,
+	153250,
 	18010,
 	18040,
 	18050,
@@ -2268,6 +2284,10 @@ pg.skill_data_template.all = {
 	30742,
 	30751,
 	30752,
+	30761,
+	30762,
+	30771,
+	30772,
 	101010,
 	101020,
 	101030,
@@ -3045,6 +3065,13 @@ pg.skill_data_template.all = {
 	802472,
 	802475,
 	802477,
+	802480,
+	802490,
+	802500,
+	802511,
+	802512,
+	802515,
+	802517,
 	901010,
 	901020,
 	902010,
@@ -14079,6 +14106,20 @@ When equipped by Yumia Liessfeldt: adds a special Anti-Air Gun and, 25s after th
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61190] = {
+		desc_get = "",
+		name = "Protector's Heart",
+		type = 0,
+		max_level = 0,
+		desc = "When equipped by Le Fantasque: 15s after the start of battle, Le Fantasque fires a Lv. 10 supporting barrage and generates a barrier for both Le Fantasque and the frontmost ship of the Vanguard fleet that absorbs up to 2.0% of their Max HP, lasting up to 15s (if Le Fantasque is also the frontmost ship of the Vanguard: instead generates 1 barrier for her worth 4.0% of her Max HP).",
+		id = 61190,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "Rhine Drill",
@@ -14191,6 +14232,8 @@ When equipped by Yumia Liessfeldt: adds a special Anti-Air Gun and, 25s after th
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[9037] = {
 		desc_get = "",
 		name = "Shining Ultra Rainbow Hammer!",
@@ -14205,8 +14248,6 @@ When equipped by Yumia Liessfeldt: adds a special Anti-Air Gun and, 25s after th
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[9050] = {
 		desc_get = "",
 		name = "Lucky E",
@@ -21210,6 +21251,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[10880] = {
 		desc_get = "",
 		name = "Lucky Lou",
@@ -21316,8 +21359,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[10890] = {
 		desc_get = "Decreases the DMG this ship takes by 20.0%. While this ship is afloat: increases all your DDs' and CLs' Torpedo Crit Rate by 4.0% (10.0% when fully upgraded). Also increases their Torpedo Crit DMG by 30.0% when fully upgraded.",
 		name = "The Unyielding Jintsuu",
@@ -29641,6 +29682,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[11870] = {
 		desc_get = "10s after the battle begins and every 35s (15s when fully upgraded) after that: fires a special guaranteed Critical Hit barrage towards the enemy farthest away from this ship. When your Royal Navy ships automatically fire their Main Guns, they have a higher chance of targetting the enemy hit by this barrage. The first time each battle the barrage is fired, its damage is increased by 80.0% (130.0% when fully upgraded.)",
 		name = "Divine Marksman ®",
@@ -29770,8 +29813,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[11880] = {
 		desc_get = "Decreases the Spread Range of this ship's equipped Main Guns by 0.5 (5 when fully upgraded.) Increases this ship's FP by 3.0% (15.0% when fully upgraded) and its Hit Rate against DDs by 3.0% (15.0% when fully upgraded.)",
 		name = "The Royal Navy Legend",
@@ -39081,6 +39122,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[12940] = {
 		desc_get = "",
 		name = "For the Queen",
@@ -39232,8 +39275,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[12950] = {
 		desc_get = "",
 		name = "The Fighting G",
@@ -48603,6 +48644,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[13940] = {
 		desc_get = "",
 		name = "Wolf Pack Formation - U-37",
@@ -48711,8 +48754,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[13950] = {
 		desc_get = "",
 		name = "The Lonesome Lookout",
@@ -59999,6 +60040,8 @@ Increases this ship's EVA and AA by $1. Activates one of the following effects b
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[14950] = {
 		desc_get = "",
 		name = "Templar's Holy Advance",
@@ -60105,8 +60148,6 @@ Increases this ship's EVA and AA by $1. Activates one of the following effects b
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[14960] = {
 		desc_get = "",
 		name = "The Flawless Knife-Thrower",
@@ -71785,6 +71826,8 @@ Once per battle, when a ship in your Vanguard (other than this ship) falls below
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[15950] = {
 		desc_get = "",
 		name = "Urd's Fate-Piercer",
@@ -71882,8 +71925,6 @@ Once per battle, when a ship in your Vanguard (other than this ship) falls below
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[15960] = {
 		desc_get = "",
 		name = "Pantheon of War",
@@ -83429,6 +83470,8 @@ When this ship launches an airstrike: launches an additional $1 special airstrik
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[16960] = {
 		desc_get = "",
 		name = "Will of the Tribunal",
@@ -83580,8 +83623,6 @@ When this ship launches an airstrike: launches an additional $1 special airstrik
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[16970] = {
 		desc_get = "",
 		name = "Guiding Flames of Intrigue",
@@ -94813,6 +94854,8 @@ Every 20s:
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[150020] = {
 		desc_get = "",
 		name = "Attack Command: Holy Judgment",
@@ -94914,8 +94957,6 @@ When $1 Holy Judgment activates, the following occurs:
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[150030] = {
 		desc_get = "",
 		name = "Combat Protocol: Divine Sanction",
@@ -106197,6 +106238,8 @@ If any enemies are affected by Jet-Black Paint, the Crit Rate of this special ba
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[151010] = {
 		desc_get = "",
 		name = "Bad Girls in the House!",
@@ -106258,8 +106301,6 @@ If any enemies are affected by Jet-Black Paint, the Crit Rate of this special ba
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[151020] = {
 		desc_get = "",
 		name = "Sea-Air Strike",
@@ -117851,6 +117892,8 @@ During battle, when this ship has taken DMG totaling to 25.0% of her max HP, or 
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[152120] = {
 		desc_get = "",
 		name = "Dazzling Fan Dance",
@@ -118038,8 +118081,6 @@ During battle, when this ship has taken DMG totaling to 25.0% of her max HP, or 
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[152130] = {
 		desc_get = "",
 		name = "Serpentine Brushstrokes",
@@ -129707,6 +129748,8 @@ At the start of battle, applies [Blazing Bastion] to all Main Fleet ships. Ships
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[153060] = {
 		desc_get = "",
 		name = "Explosions are my Art",
@@ -129849,8 +129892,6 @@ At the start of battle, applies [Blazing Bastion] to all Main Fleet ships. Ships
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[153070] = {
 		desc_get = "",
 		name = "Collecting is my Uniqueness",
@@ -130240,6 +130281,1795 @@ end)()
 				{
 					"9.0%",
 					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153110] = {
+		desc_get = "",
+		name = "Prune Away",
+		type = 1,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's FP and RLD by $1. Every 15s during battle: fires a $2 special barrage (DMG is based on the skill's level); enemies hit by this special barrage are inflicted with the [Pruned Away] status for 8s, reducing their SPD by 20.0% and increasing their DMG taken by 5.0% for 8s (this effect does not stack). If an enemy with [Pruned Away] is sunk by a subsequent attack: triggers this skill's $2 special barrage again (DMG is based on the skill's level).",
+		id = 153110,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"10.0%",
+				"20.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"10.0%",
+					"+1.1%"
+				},
+				{
+					"11.1%",
+					"+1.1%"
+				},
+				{
+					"12.2%",
+					"+1.1%"
+				},
+				{
+					"13.3%",
+					"+1.1%"
+				},
+				{
+					"14.4%",
+					"+1.1%"
+				},
+				{
+					"15.5%",
+					"+1.1%"
+				},
+				{
+					"16.6%",
+					"+1.1%"
+				},
+				{
+					"17.7%",
+					"+1.1%"
+				},
+				{
+					"18.8%",
+					"+1.2%"
+				},
+				{
+					"20.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153120] = {
+		desc_get = "",
+		name = "The Meticulous Targeteer",
+		type = 2,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's AA and EVA by $1, and SPD by 4. Once per battle, when allied Vanguard ships have taken a total of 10 instances of DMG: until the end of battle, reduces this ship's SPD by 4, and reduces the Vanguard fleet's DMG taken by $2.",
+		id = 153120,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"10.0%",
+				"20.0%"
+			},
+			{
+				"4.0%",
+				"10.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"10.0%",
+					"+1.1%"
+				},
+				{
+					"11.1%",
+					"+1.1%"
+				},
+				{
+					"12.2%",
+					"+1.1%"
+				},
+				{
+					"13.3%",
+					"+1.1%"
+				},
+				{
+					"14.4%",
+					"+1.1%"
+				},
+				{
+					"15.5%",
+					"+1.1%"
+				},
+				{
+					"16.6%",
+					"+1.1%"
+				},
+				{
+					"17.7%",
+					"+1.1%"
+				},
+				{
+					"18.8%",
+					"+1.2%"
+				},
+				{
+					"20.0%"
+				}
+			},
+			{
+				{
+					"4.0%",
+					"+0.6%"
+				},
+				{
+					"4.6%",
+					"+0.6%"
+				},
+				{
+					"5.2%",
+					"+0.8%"
+				},
+				{
+					"6.0%",
+					"+0.6%"
+				},
+				{
+					"6.6%",
+					"+0.6%"
+				},
+				{
+					"7.2%",
+					"+0.8%"
+				},
+				{
+					"8.0%",
+					"+0.6%"
+				},
+				{
+					"8.6%",
+					"+0.6%"
+				},
+				{
+					"9.2%",
+					"+0.8%"
+				},
+				{
+					"10.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153130] = {
+		desc_get = "",
+		name = "Lucky and Luxurious",
+		type = 1,
+		max_level = 10,
+		desc = "Increases this ship's FP by $3. Every 25s: fires a $1 special barrage (DMG is based on the skill's level); enemies hit by this barrage are inflicted with [Radar Designated] for 10s. During battle, increases the DMG taken by enemies with [Radar Designated] by $2.",
+		id = 153130,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"1.5%",
+				"6.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"1.5%",
+					"+0.5%"
+				},
+				{
+					"2.0%",
+					"+0.5%"
+				},
+				{
+					"2.5%",
+					"+0.5%"
+				},
+				{
+					"3.0%",
+					"+0.5%"
+				},
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153140] = {
+		desc_get = "",
+		name = "Greedy Gunslinger",
+		type = 1,
+		max_level = 10,
+		desc = "3s after the start of battle, and every 15s during battle: fires a $1 special barrage (DMG is based on the skill's level). Every 5s, and every time this ship defeats an enemy: increases this ship's FP and RLD by $2 until the end of battle (stacks up to 4 times).",
+		id = 153140,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"1.0%",
+				"5.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+0.4%"
+				},
+				{
+					"1.4%",
+					"+0.4%"
+				},
+				{
+					"1.8%",
+					"+0.4%"
+				},
+				{
+					"2.2%",
+					"+0.4%"
+				},
+				{
+					"2.6%",
+					"+0.4%"
+				},
+				{
+					"3.0%",
+					"+0.5%"
+				},
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153150] = {
+		desc_get = "",
+		name = "Steadfast Pursuit",
+		type = 2,
+		max_level = 10,
+		desc = "At the start of battle: increases this ship's TRP and EVA by $1. Once per battle, if another Vanguard ship falls below 20.0% Max HP as a result of DMG taken: reduces that ship's DMG taken by $1 until the end of battle; if that ship is an Iris Libre or Vichya Dominion ship: also restores 8.0% of that ship's Max HP.",
+		id = 153150,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5%",
+				"15%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153160] = {
+		desc_get = "",
+		name = "Doomsday Burst: Judgment Cannon",
+		type = 1,
+		max_level = 10,
+		desc = "Increases this ship's Salvo capacity by 1. At the start of battle, increases this ship's FP by $1 and RLD by $2. 3s after this ship fires her second Salvo each battle: instantly loads 1 additional Salvo (does not affect any Salvos that are currently reloading, and cannot exceed the Salvo capacity limit), then increases this ship's AA and EVA by $2 until the end of battle.",
+		id = 153160,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			},
+			{
+				"5.0%",
+				"15.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			},
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153170] = {
+		desc_get = "",
+		name = "Spear Module: Ordershaper",
+		type = 2,
+		max_level = 10,
+		desc = "When this ship fires her equipped Main Guns: performs a $1 special spear attack, creating a damaging zone around the point of impact that lasts for 3s (DMG is based on the skill's level); enemies inside the zone are inflicted with 1 stack of [Ordershaper] (1 stack is removed when the zone disappears or when the affected target leaves the zone). Enemies with [Ordershaper] have their AA reduced by 3.0%, SPD reduced by $2, and take DMG over time for each stack of [Ordershaper] (DMG is based on the skill's level). When a stack of [Ordershaper] is removed, the affected target's speed becomes 0 for 1s, then gradually recovers over 2s. If any enemies with [Ordershaper] are present on the battlefield: reduces the Vanguard fleet's DMG taken by $3. Once per battle, if an allied ship's HP falls below 25.0% as a result of DMG taken: Normandie's next special spear attack restores $4 of that ship's Max HP.",
+		id = 153170,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"30.0%",
+				"60.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			},
+			{
+				"4.5%",
+				"12.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"30.0%",
+					"+3.3%"
+				},
+				{
+					"33.3%",
+					"+3.3%"
+				},
+				{
+					"36.6%",
+					"+3.3%"
+				},
+				{
+					"39.9%",
+					"+3.3%"
+				},
+				{
+					"43.2%",
+					"+3.3%"
+				},
+				{
+					"46.5%",
+					"+3.3%"
+				},
+				{
+					"49.8%",
+					"+3.3%"
+				},
+				{
+					"53.1%",
+					"+3.3%"
+				},
+				{
+					"56.4%",
+					"+3.6%"
+				},
+				{
+					"60.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			},
+			{
+				{
+					"4.5%",
+					"+0.8%"
+				},
+				{
+					"5.3%",
+					"+0.8%"
+				},
+				{
+					"6.1%",
+					"+0.9%"
+				},
+				{
+					"7.0%",
+					"+0.8%"
+				},
+				{
+					"7.8%",
+					"+0.8%"
+				},
+				{
+					"8.6%",
+					"+0.9%"
+				},
+				{
+					"9.5%",
+					"+0.8%"
+				},
+				{
+					"10.3%",
+					"+0.8%"
+				},
+				{
+					"11.1%",
+					"+0.9%"
+				},
+				{
+					"12.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153180] = {
+		desc_get = "",
+		name = "Conquérante Unit: Invincible March",
+		type = 3,
+		max_level = 10,
+		desc = "At the start of battle: increases the whole fleet's ACC by $1 (increases Iris Libre and Vichya Dominion ships' ACC by $2). As long as this ship is afloat, whenever a fleet that this ship is NOT in engages in battle: at the start of battle, increases the FP of BBs, BCs, and BBVs in that fleet by $3; then, 18s after the start of battle: fires a $4 supporting barrage (DMG is based on the skill's level).",
+		id = 153180,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"3.5%",
+				"8.0%"
+			},
+			{
+				"4.5%",
+				"12.0%"
+			},
+			{
+				"3.5%",
+				"8.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%",
+					"+0.5%"
+				},
+				{
+					"6.5%",
+					"+0.5%"
+				},
+				{
+					"7.0%",
+					"+0.5%"
+				},
+				{
+					"7.5%",
+					"+0.5%"
+				},
+				{
+					"8.0%"
+				}
+			},
+			{
+				{
+					"4.5%",
+					"+0.7%"
+				},
+				{
+					"5.2%",
+					"+0.8%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+0.7%"
+				},
+				{
+					"7.7%",
+					"+0.8%"
+				},
+				{
+					"8.5%",
+					"+1.0%"
+				},
+				{
+					"9.5%",
+					"+0.7%"
+				},
+				{
+					"10.2%",
+					"+0.8%"
+				},
+				{
+					"11.0%",
+					"+1.0%"
+				},
+				{
+					"12.0%"
+				}
+			},
+			{
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%",
+					"+0.5%"
+				},
+				{
+					"6.5%",
+					"+0.5%"
+				},
+				{
+					"7.0%",
+					"+0.5%"
+				},
+				{
+					"7.5%",
+					"+0.5%"
+				},
+				{
+					"8.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153190] = {
+		desc_get = "",
+		name = "所向披靡的征服跨队效果",
+		type = 3,
+		max_level = 10,
+		desc = "所向披靡的征服跨队效果使用ID",
+		id = 153190,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153200] = {
+		desc_get = "",
+		name = "A Story With a Dash of Romance",
+		type = 3,
+		max_level = 10,
+		desc = "When sortied: the fleet that this ship is in can use the special [Dash of Romance] formation. [Dash of Romance] increases the Vanguard fleet's EVA by 40.0% but reduces its FP by 8.0%.\nAs long as this ship is afloat, whenever a fleet that this ship is NOT in engages in battle: fires a $2 supporting barrage 5s after the start of battle (DMG is based on the skill's level); when the flagship of that fleet launches her first Airstrike or fires her first Salvo during that battle: fires another $2 supporting barrage (DMG is based on the skill's level), reducing the EVA of enemies hit by 5.0% for 5s.\nAt the start of battle, increases Le Fantasque-class ships' DMG dealt to enemies with lower EVA than Le Fantasque by $1.",
+		id = 153200,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"3.5%",
+				"8.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%",
+					"+0.5%"
+				},
+				{
+					"6.5%",
+					"+0.5%"
+				},
+				{
+					"7.0%",
+					"+0.5%"
+				},
+				{
+					"7.5%",
+					"+0.5%"
+				},
+				{
+					"8.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153210] = {
+		desc_get = "",
+		name = "A Story With a Dash of Romance",
+		type = 3,
+		max_level = 10,
+		desc = "空想跨队和阵型buff预留",
+		id = 153210,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[153220] = {
+		desc_get = "",
+		name = "I'll Decide How This Story Ends!",
+		type = 1,
+		max_level = 10,
+		desc = [[
+At the start of battle: increases this ship's FP and TRP by $4. During battle, each time this ship fires her equipped Main Guns: fires an additional $2 barrage (DMG is based on the skill's level), reducing the EVA of enemies hit by 5.0% for 3s (does not stack).
+During battle, when an allied Main Fleet ship fires a Salvo or launches an Airstrike: Le Fantasque enters the [Romantic Advent] state if she is currently not in the [Romantic Advent] state; upon doing so, she targets 1 enemy (prioritizes humanoid enemies) and increases its DMG taken by 5.0% for 5s. Additionally, activates one of the following effects depending on the type of attack performed by the ally which triggered [Romantic Advent]:
+1) If activated by a Salvo: increases Le Fantasque's FP by $1 for 5s, then fires a $2 special barrage (DMG is based on the skill's level and this ship's FP; the barrage prioritizes the enemy targeted by [Romantic Advent]). If the fleet is in the [Dash of Romance] formation: Le Fantasque also performs a $2 special slash attack.
+2) If activated by an Airstrike: increases Le Fantasque's AVI by $3 for 5s, then launches a $2 special airstrike (DMG is based on the skill's level and this ship's AVI). If the fleet is in the [Dash of Romance] formation: also performs a sonar scan that renders enemy SSs detected for 5s;
+5s after entering the [Romantic Advent] state: Le Fantasque fires a $2 special barrage lasting for 1.5s (DMG is based on the skill's level and this ship's TRP), then exits the [Romantic Advent] state.]],
+		id = 153220,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"150",
+				"600"
+			},
+			{
+				"10.0%",
+				"20.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"150",
+					"+50"
+				},
+				{
+					"200",
+					"+50"
+				},
+				{
+					"250",
+					"+50"
+				},
+				{
+					"300",
+					"+50"
+				},
+				{
+					"350",
+					"+50"
+				},
+				{
+					"400",
+					"+50"
+				},
+				{
+					"450",
+					"+50"
+				},
+				{
+					"500",
+					"+50"
+				},
+				{
+					"550",
+					"+50"
+				},
+				{
+					"600"
+				}
+			},
+			{
+				{
+					"10.0%",
+					"+1.1%"
+				},
+				{
+					"11.1%",
+					"+1.1%"
+				},
+				{
+					"12.2%",
+					"+1.1%"
+				},
+				{
+					"13.3%",
+					"+1.1%"
+				},
+				{
+					"14.4%",
+					"+1.1%"
+				},
+				{
+					"15.5%",
+					"+1.1%"
+				},
+				{
+					"16.6%",
+					"+1.1%"
+				},
+				{
+					"17.7%",
+					"+1.1%"
+				},
+				{
+					"18.8%",
+					"+1.2%"
+				},
+				{
+					"20.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153230] = {
+		desc_get = "",
+		name = "Guardian of Love and Happiness",
+		type = 2,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's EVA by $1. Whenever this ship takes DMG: $3 chance to increase her SPD by 3 and reduce her DMG taken by $1 for 5s (8s cooldown between activations).\nDuring battle, each time this ship fires her torpedoes: restores 2.0% of this ship's Max HP; if the fleet is in the [Dash of Romance] formation when this effect activates: additionally restores 2.0% HP to the ship with the lowest HP percentage in the fleet.\nOnce per battle, when this ship's HP falls below 40.0% as a result of DMG taken: increases this ship's Evasion Rate by $2 for 5s; if the fleet is in the [Dash of Romance] formation: this ship additionally restores 2.0% HP per second for 5s.",
+		id = 153230,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"10.0%",
+				"20.0%"
+			},
+			{
+				"4.0%",
+				"10.0%"
+			},
+			{
+				"5.0%",
+				"15.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"10.0%",
+					"+1.1%"
+				},
+				{
+					"11.1%",
+					"+1.1%"
+				},
+				{
+					"12.2%",
+					"+1.1%"
+				},
+				{
+					"13.3%",
+					"+1.1%"
+				},
+				{
+					"14.4%",
+					"+1.1%"
+				},
+				{
+					"15.5%",
+					"+1.1%"
+				},
+				{
+					"16.6%",
+					"+1.1%"
+				},
+				{
+					"17.7%",
+					"+1.1%"
+				},
+				{
+					"18.8%",
+					"+1.2%"
+				},
+				{
+					"20.0%"
+				}
+			},
+			{
+				{
+					"4.0%",
+					"+0.6%"
+				},
+				{
+					"4.6%",
+					"+0.6%"
+				},
+				{
+					"5.2%",
+					"+0.8%"
+				},
+				{
+					"6.0%",
+					"+0.6%"
+				},
+				{
+					"6.6%",
+					"+0.6%"
+				},
+				{
+					"7.2%",
+					"+0.8%"
+				},
+				{
+					"8.0%",
+					"+0.6%"
+				},
+				{
+					"8.6%",
+					"+0.6%"
+				},
+				{
+					"9.2%",
+					"+0.8%"
+				},
+				{
+					"10.0%"
+				}
+			},
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153240] = {
+		desc_get = "",
+		name = "Savior's Shieldwings",
+		type = 2,
+		max_level = 10,
+		desc = "At the start of battle, reduces this ship's DMG taken by $1 and increases this ship's EVA by $1. Every 20s: generates a barrier that can absorb up to $2 of this ship's Max HP, lasting for 10s. When this effect is activated: $3 chance to additionally reduce the Vanguard fleet's DMG taken by 50.0% for 8s.",
+		id = 153240,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"1.5%",
+				"6.0%"
+			},
+			{
+				"40.0%",
+				"70.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"1.5%",
+					"+0.5%"
+				},
+				{
+					"2.0%",
+					"+0.5%"
+				},
+				{
+					"2.5%",
+					"+0.5%"
+				},
+				{
+					"3.0%",
+					"+0.5%"
+				},
+				{
+					"3.5%",
+					"+0.5%"
+				},
+				{
+					"4.0%",
+					"+0.5%"
+				},
+				{
+					"4.5%",
+					"+0.5%"
+				},
+				{
+					"5.0%",
+					"+0.5%"
+				},
+				{
+					"5.5%",
+					"+0.5%"
+				},
+				{
+					"6.0%"
+				}
+			},
+			{
+				{
+					"40.0%",
+					"+3.3%"
+				},
+				{
+					"43.3%",
+					"+3.3%"
+				},
+				{
+					"46.6%",
+					"+3.3%"
+				},
+				{
+					"49.9%",
+					"+3.3%"
+				},
+				{
+					"53.2%",
+					"+3.3%"
+				},
+				{
+					"56.5%",
+					"+3.3%"
+				},
+				{
+					"59.8%",
+					"+3.3%"
+				},
+				{
+					"63.1%",
+					"+3.3%"
+				},
+				{
+					"66.4%",
+					"+3.6%"
+				},
+				{
+					"70%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[153250] = {
+		desc_get = "",
+		name = "The Swordsworn Chevalier",
+		type = 1,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's FP and TRP by $1. Every 20s: fires a $2 special barrage (DMG is based on the skill's level); enemies hit by this barrage take $3 increased DMG from Chevalier Paul for 10s.",
+		id = 153250,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			},
+			{
+				"4.0%",
+				"10.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			},
+			{
+				{
+					"4.0%",
+					"+0.6%"
+				},
+				{
+					"4.6%",
+					"+0.6%"
+				},
+				{
+					"5.2%",
+					"+0.8%"
+				},
+				{
+					"6.0%",
+					"+0.6%"
+				},
+				{
+					"6.6%",
+					"+0.6%"
+				},
+				{
+					"7.2%",
+					"+0.8%"
+				},
+				{
+					"8.0%",
+					"+0.6%"
+				},
+				{
+					"8.6%",
+					"+0.6%"
+				},
+				{
+					"9.2%",
+					"+0.8%"
 				},
 				{
 					"10.0%"
@@ -137997,6 +139827,8 @@ When this ship fires her Main Guns: spends all Charge and increases this ship's 
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[19380] = {
 		desc_get = "",
 		name = "Sky-Rending Retribution",
@@ -139621,8 +141453,6 @@ When this ship fires her Main Guns: spends all Charge and increases this ship's 
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[19540] = {
 		desc_get = "",
 		name = "Pathfinder's Shroud",
@@ -146245,6 +148075,8 @@ Once per battle, this ship gains the following effects upon falling below 40.0% 
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[20222] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -146469,8 +148301,6 @@ Once per battle, this ship gains the following effects upon falling below 40.0% 
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[20322] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -147647,6 +149477,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[22222] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -147871,8 +149703,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[22311] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -149049,6 +150879,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[26211] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -149273,8 +151105,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[28221] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -150451,6 +152281,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29312] = {
 		desc_get = "",
 		name = "All Out Assault Ⅱ",
@@ -150679,8 +152511,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29401] = {
 		desc_get = "",
 		name = "All Out Assault Ⅰ",
@@ -151861,6 +153691,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29831] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -152085,8 +153917,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29921] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -153263,6 +155093,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[30361] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -153487,8 +155319,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[30441] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -154386,6 +156216,62 @@ end)()
 		max_level = 1,
 		desc = "Activates All Out Assault II: Molotov once every 8 times the Main Guns are fired.",
 		id = 30752,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30761] = {
+		desc_get = "",
+		name = "All Out Assault I",
+		type = 1,
+		max_level = 1,
+		desc = "Activates All Out Assault I: Georges Leygues once every 12 times the Main Guns are fired.",
+		id = 30761,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30762] = {
+		desc_get = "",
+		name = "All Out Assault II",
+		type = 1,
+		max_level = 1,
+		desc = "Activates All Out Assault II: Georges Leygues once every 8 times the Main Guns are fired.",
+		id = 30762,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30771] = {
+		desc_get = "",
+		name = "All Out Assault I",
+		type = 1,
+		max_level = 1,
+		desc = "Activates All Out Assault I: Le Fantasque once every 15 times the Main Guns are fired.",
+		id = 30771,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[30772] = {
+		desc_get = "",
+		name = "All Out Assault II",
+		type = 1,
+		max_level = 1,
+		desc = "Activates All Out Assault II: Le Fantasque once every 10 times the Main Guns are fired.",
+		id = 30772,
 		system_transform = {},
 		world_death_mark = {
 			1
@@ -155857,6 +157743,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[104020] = {
 		desc_get = "",
 		name = "Crisis Prevention!",
@@ -157551,8 +159439,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[105140] = {
 		desc_get = "",
 		name = "Wild Dualism",
@@ -164895,6 +166781,8 @@ At the start of battle and every 20s after that: performs a feat of mixology and
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[108020] = {
 		desc_get = "",
 		name = "Slash & Circus",
@@ -166614,8 +168502,6 @@ At the start of battle and every 20s after that: performs a feat of mixology and
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[108250] = {
 		desc_get = "",
 		name = "Something Beam+",
@@ -172736,6 +174622,8 @@ When this ship's Main or Secondary Gun hits an enemy: $1 chance to increase this
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[111010] = {
 		desc_get = "",
 		name = "Go Go Vacuum-Kun!",
@@ -175102,8 +176990,6 @@ Once per battle, when this ship's HP falls below 80.0% as a result of DMG taken,
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[111120] = {
 		desc_get = "",
 		name = "I Love Taiyaki!",
@@ -182028,6 +183914,8 @@ Berserk Mode lasts for up to 40s, or until this character's HP falls to 0 as a r
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[190000] = {
 		desc_get = "",
 		name = "Steelsurge Concerto",
@@ -184310,8 +186198,6 @@ At the start of battle, this ship gains the following effects if equipping any p
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800072] = {
 		desc_get = "",
 		name = "Ashen Might - Hiryuu II",
@@ -187660,6 +189546,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800520] = {
 		desc_get = "",
 		name = "Bulwark of Shattered Dreams",
@@ -188574,8 +190462,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800631] = {
 		desc_get = "",
 		name = "Cinders of Hope - Fortune",
@@ -192787,6 +194673,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801055] = {
 		desc_get = "",
 		name = "Cinders of Hope - Kirov",
@@ -193782,8 +195670,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801165] = {
 		desc_get = "",
 		name = "Framework of Logic - Rodney",
@@ -198182,6 +200068,8 @@ Activates one of the following 2 effects based on what weapon this ship has equi
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801600] = {
 		desc_get = "",
 		name = "Shadow of Eternal Night",
@@ -199420,8 +201308,6 @@ Activates one of the following 2 effects based on what weapon this ship has equi
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801710] = {
 		desc_get = "",
 		name = "Uncompromising Duty",
@@ -203736,6 +205622,8 @@ Additionally, once per battle each, the following effects activate based on the 
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[802171] = {
 		desc_get = "",
 		name = "Cinders of Hope - Köln I",
@@ -204699,8 +206587,6 @@ Whenever this ship launches an airstrike: launches an additional $1 special airs
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[802272] = {
 		desc_get = "",
 		name = "Cinders of Hope - Bristol II",
@@ -207004,6 +208890,379 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[802480] = {
+		desc_get = "",
+		name = "Corona of the Black Sun",
+		type = 1,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's FP and ACC by $1. At the start of battle, and every time this ship finishes loading a Salvo: inflicts [Black Sun's Judgment] on one random enemy (prioritizes humanoid enemies), increasing its DMG taken from Clemenceau META by $2 (does not stack).\nWhen this ship fires a Salvo: fires a $3 special barrage (DMG is based on the skill's level); additionally, if there is another META, Iris Libre, or Vichya Dominion ship in the fleet: reduces the SPD of all enemies with [Black Sun's Judgment] to 0 for 1.5s, and reduces their FP, TRP, and AVI by 10.0% for 3s.",
+		id = 802480,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			},
+			{
+				"Lv.1",
+				"Lv.10"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			},
+			{
+				{
+					"Lv.1"
+				},
+				{
+					"Lv.2"
+				},
+				{
+					"Lv.3"
+				},
+				{
+					"Lv.4"
+				},
+				{
+					"Lv.5"
+				},
+				{
+					"Lv.6"
+				},
+				{
+					"Lv.7"
+				},
+				{
+					"Lv.8"
+				},
+				{
+					"Lv.9"
+				},
+				{
+					"Lv.10"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802490] = {
+		desc_get = "",
+		name = "The Dawnstar of Hope",
+		type = 3,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's AA by $1; if there is at least one Iris Libre or Vichya Dominion ship in the fleet: increases this ship's RLD by $1; if there is at least one other META ship in the fleet: increases this ship's Main Gun Crit Rate by $1. If this ship is in the Flagship position: increases this ship's EVA by $1, and reduces the number of ships needed to activate the RLD and Main Gun Crit Rate-increasing effects of this skill by 1.",
+		id = 802490,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802500] = {
+		desc_get = "",
+		name = "Gospel of the Order",
+		type = 1,
+		max_level = 10,
+		desc = "At the start of battle, increases this ship's Main Gun Crit DMG by $1; additionally, this ship's first manually aimed salvo of each battle is guaranteed to critically hit. During battle, reduces this ship's shelling and torpedo DMG taken by $2. When this ship fires a Salvo: if this ship has the lowest current percentage of HP, restores 2.0% of this ship's Max HP.",
+		id = 802500,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {
+			{
+				"5.0%",
+				"15.0%"
+			},
+			{
+				"1.0%",
+				"10.0%"
+			}
+		},
+		desc_add = {
+			{
+				{
+					"5.0%",
+					"+1.1%"
+				},
+				{
+					"6.1%",
+					"+1.1%"
+				},
+				{
+					"7.2%",
+					"+1.1%"
+				},
+				{
+					"8.3%",
+					"+1.1%"
+				},
+				{
+					"9.4%",
+					"+1.1%"
+				},
+				{
+					"10.5%",
+					"+1.1%"
+				},
+				{
+					"11.6%",
+					"+1.1%"
+				},
+				{
+					"12.7%",
+					"+1.1%"
+				},
+				{
+					"13.8%",
+					"+1.2%"
+				},
+				{
+					"15.0%"
+				}
+			},
+			{
+				{
+					"1.0%",
+					"+1.0%"
+				},
+				{
+					"2.0%",
+					"+1.0%"
+				},
+				{
+					"3.0%",
+					"+1.0%"
+				},
+				{
+					"4.0%",
+					"+1.0%"
+				},
+				{
+					"5.0%",
+					"+1.0%"
+				},
+				{
+					"6.0%",
+					"+1.0%"
+				},
+				{
+					"7.0%",
+					"+1.0%"
+				},
+				{
+					"8.0%",
+					"+1.0%"
+				},
+				{
+					"9.0%",
+					"+1.0%"
+				},
+				{
+					"10.0%"
+				}
+			}
+		}
+	}
+	pg.base.skill_data_template[802511] = {
+		desc_get = "",
+		name = "Cinders of Hope - Clemenceau I",
+		type = 3,
+		max_level = 1,
+		desc = "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+		id = 802511,
+		system_transform = {
+			[51.0] = 802515
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[802512] = {
+		desc_get = "",
+		name = "Cinders of Hope - Clemenceau II",
+		type = 3,
+		max_level = 1,
+		desc = "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 8.0%.",
+		id = 802512,
+		system_transform = {
+			[51.0] = 802517
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[802515] = {
+		desc_get = "",
+		name = "Cinders of Hope - Clemenceau I",
+		type = 3,
+		max_level = 1,
+		desc = "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 3.0%.",
+		id = 802515,
+		system_transform = {
+			[51.0] = 802515
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
+	pg.base.skill_data_template[802517] = {
+		desc_get = "",
+		name = "Cinders of Hope - Clemenceau II",
+		type = 3,
+		max_level = 1,
+		desc = "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 8.0%.",
+		id = 802517,
+		system_transform = {
+			[51.0] = 802517
+		},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[901010] = {
 		desc_get = "",
 		name = "Slash Attack - Spread",
@@ -207452,6 +209711,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[902310] = {
 		desc_get = "",
 		name = "A Royal's Glory",
@@ -209827,8 +212088,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1011670] = {
 		desc_get = "5s after this boat enters the battle, when she resurfaces, and when she leaves the battle: fires a $1 special torpedo barrage (DMG is based on the skill's level) that Burns enemies hit (Burn DMG is based on this boat's TRP stat).",
 		name = "Surpriiiiiiiise!+",
@@ -219261,6 +221520,8 @@ When this ship's Divine Marksman barrage activates, if there is an enemy with th
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1010790] = {
 		desc_get = "",
 		name = "Fifth Carrier Division+",
@@ -223552,8 +225813,6 @@ Increases this ship's AVI and ACC by $2. When this ship has Royal Navy gear equi
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1012470] = {
 		desc_get = "",
 		name = "Double The Gato+",

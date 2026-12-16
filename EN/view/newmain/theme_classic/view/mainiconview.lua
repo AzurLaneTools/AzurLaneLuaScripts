@@ -1,6 +1,7 @@
 slot0 = class("MainIconView", import("...base.MainBaseView"))
 slot1 = 1
 slot2 = 2
+slot3 = 3
 
 slot0.Ctor = function(slot0, slot1)
 	uv0.super.Ctor(slot0, slot1, nil)
@@ -9,15 +10,18 @@ slot0.Ctor = function(slot0, slot1)
 	slot0._go = slot1.gameObject
 	slot0.iconList = {
 		[uv1] = MainSpineIcon.New(slot1),
-		[uv2] = MainEducateCharIcon.New(slot1)
+		[uv2] = MainEducateCharIcon.New(slot1),
+		[uv3] = MainCGCharIcon.New(slot1)
 	}
 end
 
 slot0.GetIconType = function(slot0, slot1)
 	if isa(slot1, VirtualEducateCharShip) then
 		return uv0
-	else
+	elseif isa(slot1, VirtualCgCharShip) then
 		return uv1
+	else
+		return uv2
 	end
 end
 

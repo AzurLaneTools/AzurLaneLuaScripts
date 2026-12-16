@@ -1049,6 +1049,18 @@ pg.transform_data_template.all = {
 	30110,
 	30111,
 	30112,
+	30501,
+	30502,
+	30503,
+	30504,
+	30505,
+	30506,
+	30507,
+	30508,
+	30509,
+	30510,
+	30511,
+	30512,
 	30801,
 	30802,
 	30803,
@@ -41193,6 +41205,459 @@ end)()
 			30
 		}
 	}
+	pg.base.transform_data_template[30501] = {
+		level_limit = 1,
+		name = "Hull Improvement Ⅰ",
+		descrip = "HP +70",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 2,
+		icon = "hp_1",
+		skill_id = 0,
+		use_gold = 400,
+		id = 30501,
+		condition_id = {},
+		effect = {
+			{
+				durability = 70
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18011,
+					2
+				}
+			}
+		},
+		gear_score = {
+			10
+		}
+	}
+	pg.base.transform_data_template[30502] = {
+		level_limit = 5,
+		name = "Reload Enhancement Ⅰ",
+		descrip = "RLD +5",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 2,
+		icon = "rl_1",
+		skill_id = 0,
+		use_gold = 600,
+		id = 30502,
+		condition_id = {
+			30501
+		},
+		effect = {
+			{
+				reload = 5
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18011,
+					3
+				}
+			}
+		},
+		gear_score = {
+			10
+		}
+	}
+	pg.base.transform_data_template[30503] = {
+		level_limit = 20,
+		name = "Anti-Air Gun Improvement Ⅰ",
+		descrip = "Anti-Air Gun efficiency +5%",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 3,
+		icon = "aaup_1",
+		skill_id = 0,
+		use_gold = 800,
+		id = 30503,
+		condition_id = {
+			30501
+		},
+		effect = {
+			{
+				equipment_proficiency_3 = 0.05
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18011,
+					3
+				}
+			}
+		},
+		gear_score = {
+			15
+		}
+	}
+	pg.base.transform_data_template[30504] = {
+		level_limit = 25,
+		name = "Anti-Air Enhancement Ⅰ",
+		descrip = "AA +15",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 3,
+		icon = "aa_1",
+		skill_id = 0,
+		use_gold = 1000,
+		id = 30504,
+		condition_id = {
+			30503
+		},
+		effect = {
+			{
+				antiaircraft = 15
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18011,
+					5
+				}
+			}
+		},
+		gear_score = {
+			15
+		}
+	}
+	pg.base.transform_data_template[30505] = {
+		level_limit = 35,
+		name = "Main Gun Improvement Ⅰ",
+		descrip = "Main Gun efficiency +5%",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 4,
+		icon = "mgup_1",
+		skill_id = 0,
+		use_gold = 1200,
+		id = 30505,
+		condition_id = {
+			30503
+		},
+		effect = {
+			{
+				equipment_proficiency_1 = 0.05
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18012,
+					3
+				}
+			}
+		},
+		gear_score = {
+			20
+		}
+	}
+	pg.base.transform_data_template[30506] = {
+		level_limit = 40,
+		name = "Firepower Enhancement Ⅰ",
+		descrip = "FP +10",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 4,
+		icon = "cn_1",
+		skill_id = 0,
+		use_gold = 1500,
+		id = 30506,
+		condition_id = {
+			30502,
+			30505
+		},
+		effect = {
+			{
+				cannon = 10
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18012,
+					2
+				}
+			}
+		},
+		gear_score = {
+			20
+		}
+	}
+	pg.base.transform_data_template[30507] = {
+		level_limit = 50,
+		name = "Hull Improvement Ⅱ",
+		descrip = "HP +70/HP +100",
+		max_level = 2,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 4,
+		icon = "hp_2",
+		skill_id = 0,
+		use_gold = 1800,
+		id = 30507,
+		condition_id = {
+			30505
+		},
+		effect = {
+			{
+				durability = 70
+			},
+			{
+				durability = 100
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18012,
+					2
+				}
+			},
+			{
+				{
+					18012,
+					3
+				}
+			}
+		},
+		gear_score = {
+			10,
+			15
+		}
+	}
+	pg.base.transform_data_template[30508] = {
+		level_limit = 55,
+		name = "Hit Enhancement Ⅰ",
+		descrip = "ACC +5",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 4,
+		icon = "hit_1",
+		skill_id = 0,
+		use_gold = 2000,
+		id = 30508,
+		condition_id = {
+			30507
+		},
+		effect = {
+			{
+				hit = 5
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18012,
+					3
+				}
+			}
+		},
+		gear_score = {
+			25
+		}
+	}
+	pg.base.transform_data_template[30509] = {
+		level_limit = 70,
+		name = "Anti-Air Gun Improvement Ⅱ",
+		descrip = "Anti-Air Gun efficiency +5%/Anti-Air Gun efficiency +5%",
+		max_level = 2,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 5,
+		icon = "Aaup_2",
+		skill_id = 0,
+		use_gold = 2500,
+		id = 30509,
+		condition_id = {
+			30507
+		},
+		effect = {
+			{
+				equipment_proficiency_3 = 0.05
+			},
+			{
+				equipment_proficiency_3 = 0.05
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18013,
+					1
+				}
+			},
+			{
+				{
+					18013,
+					1
+				}
+			}
+		},
+		gear_score = {
+			10,
+			20
+		}
+	}
+	pg.base.transform_data_template[30510] = {
+		level_limit = 75,
+		name = "Anti-Air Enhancement Ⅱ",
+		descrip = "AA +15/AA +25",
+		max_level = 2,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 5,
+		icon = "Aa_2",
+		skill_id = 0,
+		use_gold = 3000,
+		id = 30510,
+		condition_id = {
+			30504,
+			30509
+		},
+		effect = {
+			{
+				antiaircraft = 15
+			},
+			{
+				antiaircraft = 25
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18013,
+					1
+				},
+				{
+					17033,
+					5
+				}
+			},
+			{
+				{
+					18013,
+					2
+				},
+				{
+					17033,
+					15
+				}
+			}
+		},
+		gear_score = {
+			10,
+			20
+		}
+	}
+	pg.base.transform_data_template[30511] = {
+		level_limit = 85,
+		name = "Modernization",
+		descrip = "Retrofit complete. The following changes have been applied: ACC +10, AA +35",
+		max_level = 1,
+		skin_id = 102139,
+		use_ship = 1,
+		star_limit = 5,
+		icon = "mt_yellow",
+		skill_id = 0,
+		use_gold = 4000,
+		id = 30511,
+		condition_id = {
+			30509,
+			30510
+		},
+		effect = {
+			{
+				antiaircraft = 35,
+				hit = 10
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18013,
+					3
+				}
+			}
+		},
+		gear_score = {
+			50
+		}
+	}
+	pg.base.transform_data_template[30512] = {
+		level_limit = 90,
+		name = "Tactical Learning",
+		descrip = "Learn Lucky and Luxurious",
+		max_level = 1,
+		skin_id = 0,
+		use_ship = 0,
+		star_limit = 5,
+		icon = "skill_red",
+		skill_id = 153130,
+		use_gold = 3000,
+		id = 30512,
+		condition_id = {
+			30508,
+			30511
+		},
+		effect = {
+			{
+				skill_id = 153130
+			}
+		},
+		ship_id = {},
+		edit_trans = {},
+		use_item = {
+			{
+				{
+					18013,
+					2
+				},
+				{
+					17003,
+					50
+				}
+			}
+		},
+		gear_score = {
+			30
+		}
+	}
 	pg.base.transform_data_template[30801] = {
 		level_limit = 1,
 		name = "Hull Improvement Ⅰ",
@@ -42769,6 +43234,8 @@ end)()
 			20
 		}
 	}
+end)()
+(function ()
 	pg.base.transform_data_template[31910] = {
 		level_limit = 75,
 		name = "Torpedo Enhancement Ⅱ",
@@ -43217,8 +43684,6 @@ end)()
 			30
 		}
 	}
-end)()
-(function ()
 	pg.base.transform_data_template[34811] = {
 		level_limit = 85,
 		name = "Modernization",
@@ -46529,6 +46994,8 @@ After retrofit, this ship has gained the following: <color=#92fc63>All Fighters 
 			25
 		}
 	}
+end)()
+(function ()
 	pg.base.transform_data_template[42408] = {
 		level_limit = 55,
 		name = "Reload Enhancement Ⅱ",
@@ -47018,8 +47485,6 @@ This ship's skill, "Foo and Friends", has been improved.]],
 			15
 		}
 	}
-end)()
-(function ()
 	pg.base.transform_data_template[43408] = {
 		level_limit = 55,
 		name = "Hit Enhancement Ⅰ",

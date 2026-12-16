@@ -92,6 +92,7 @@ pg.equip_skin_theme_template.all = {
 	90,
 	91,
 	92,
+	93,
 	101,
 	102,
 	103,
@@ -2129,6 +2130,30 @@ pg.base.equip_skin_theme_template = {}
 			4492
 		}
 	}
+	pg.base.equip_skin_theme_template[93] = {
+		id = 93,
+		name = "Romantique",
+		ids = {
+			4493,
+			4494,
+			4495,
+			4496,
+			4497,
+			4498,
+			4499,
+			4500,
+			4501,
+			4502,
+			4503,
+			4504,
+			4505,
+			4506,
+			4507,
+			4508,
+			4509,
+			4510
+		}
+	}
 	pg.base.equip_skin_theme_template[101] = {
 		id = 101,
 		name = "Power of the Stars",
@@ -2321,6 +2346,8 @@ pg.base.equip_skin_theme_template = {}
 			2136
 		}
 	}
+end)()
+(function ()
 	pg.base.equip_skin_theme_template[199] = {
 		id = 199,
 		name = "Misc",
@@ -2431,7 +2458,12 @@ pg.base.equip_skin_theme_template = {}
 			3098,
 			3099,
 			3102,
-			3103
+			3103,
+			3111,
+			3112,
+			3113,
+			3114,
+			3115
 		}
 	}
 end)()

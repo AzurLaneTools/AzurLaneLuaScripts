@@ -148753,7 +148753,7 @@ _G.pg.base.task_data_template[19169] = {
 	is_head = 0,
 	count_inherit = 0,
 	name = "『五十铃运动会复刻』七日任务7",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -325592,6 +325592,569 @@ _G.pg.base.task_data_template[25756] = {
 }
 
 
+_G.pg.base.task_data_template[25757] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911816,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念任务1（只送勋章）",
+	desc = "Collect all stickers in To You, My Hero.",
+	sub_type = 131,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 1,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25757,
+	target_num = 8,
+	fix_task = 0,
+	target_id = "51227",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66144,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25758] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911817,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取1",
+	desc = "Collect 7 stickers in To You, My Hero.",
+	sub_type = 131,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25758,
+	target_num = 7,
+	fix_task = 0,
+	target_id = "51227",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66145,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25759] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911818,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取2",
+	desc = "Read the whole story in To You, My Hero.",
+	sub_type = 1005,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25759,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		8290
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66146,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25760] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911819,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取3",
+	desc = "Clear the A3/C3 stage in To You, My Hero",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25760,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080003,
+		2080023
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66147,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25761] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911820,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取4",
+	desc = "Defeat 300 enemies in To You, My Hero event stages.",
+	sub_type = 12,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25761,
+	target_num = 300,
+	fix_task = 0,
+	target_id = {
+		16920001,
+		16920002,
+		16920003,
+		16920004,
+		16920005,
+		16920006,
+		16920007,
+		16920202,
+		16920203,
+		16920301,
+		16920302,
+		16920303,
+		16921001,
+		16921002,
+		16921003,
+		16921004,
+		16921005,
+		16921006,
+		16921007,
+		16921201,
+		16921202,
+		16921203,
+		16921204,
+		16921205,
+		16921206,
+		16921301,
+		16921302,
+		16921303,
+		16922001,
+		16922002,
+		16922003,
+		16922004,
+		16922005,
+		16922006,
+		16922007,
+		16922202,
+		16922203,
+		16922301,
+		16922302,
+		16922303,
+		16923001,
+		16923002,
+		16923003,
+		16923004,
+		16923005,
+		16923006,
+		16923007,
+		16923301,
+		16923302,
+		16923303,
+		16923201,
+		16923202,
+		16923203,
+		16923204,
+		16923205,
+		16923206,
+		16924001,
+		16924002,
+		16924003,
+		16924004,
+		16924005,
+		16924006,
+		16924007,
+		16924201,
+		16924202,
+		16924203,
+		16924204,
+		16924301,
+		16925001,
+		16925101,
+		16520011,
+		16520012,
+		16520013,
+		16520014,
+		16520015,
+		16520016,
+		16520017,
+		16520101,
+		16520102,
+		16520103,
+		16520104,
+		16520105,
+		16522011,
+		16522012,
+		16522013,
+		16522014,
+		16522015,
+		16522016,
+		16522017,
+		16522101,
+		16522102,
+		16522103,
+		16522104,
+		16522105,
+		16850001,
+		16850002,
+		16850003,
+		16850004,
+		16850005,
+		16850006,
+		16851001,
+		16851002,
+		16851003,
+		16851004,
+		16851005,
+		16851006,
+		16852001,
+		16852002,
+		16852003,
+		16852004,
+		16852005,
+		16852006,
+		16853001,
+		16853002,
+		16853003,
+		16853004,
+		16853005,
+		16853006
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66148,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25762] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911821,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取5",
+	desc = "Clear 50 stages in To You, My Hero.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25762,
+	target_num = 50,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080002,
+		2080003,
+		2080004,
+		2080005,
+		2080006,
+		2080021,
+		2080022,
+		2080023,
+		2080024,
+		2080025,
+		2080026,
+		2080041,
+		2080051,
+		2080052
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66149,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25763] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911822,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取6",
+	desc = "Clear the B3/D3 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25763,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080006,
+		2080026
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66150,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25764] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911823,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取7",
+	desc = "Clear the SP stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25764,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "2080041",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66151,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25765] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911824,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』纪念贴纸获取8",
+	desc = "Collect a total of 10,000 Paraclete Crystals.",
+	sub_type = 1032,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25765,
+	target_num = 10000,
+	fix_task = 0,
+	target_id = "51217",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66152,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[25766] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911825,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底UR活动』大佬章获取任务",
+	desc = "Clear the D3 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 25766,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "2080026",
+	open_need = {},
+	award_display = {
+		{
+			5,
+			355,
+			1
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[27001] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -342420,6 +342983,2304 @@ _G.pg.base.task_data_template[27819] = {
 }
 
 
+_G.pg.base.task_data_template[27831] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911401,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』-日常建造",
+	desc = "Build 3 times.",
+	sub_type = 30,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27831,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66141,
+			300
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27832] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911402,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』-日常出击",
+	desc = "Sortie and obtain 15 victories.",
+	sub_type = 20,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27832,
+	target_num = 15,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66141,
+			300
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[27833] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911403,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』-日常困难本",
+	desc = "Clear any Hard Mode stage 1 time.",
+	sub_type = 185,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27833,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66141,
+			150
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[27834] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911404,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关A1/C1",
+	desc = "Clear the A1/C1 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27835",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27834,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080021
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			8,
+			66141,
+			200
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27835] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911405,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关A2/C2",
+	desc = "Clear the A2/C2 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27836",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27835,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080002,
+		2080022
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			8,
+			66141,
+			400
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27836] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911406,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关A3/C3",
+	desc = "Clear the A3/C3 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27837",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27836,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080003,
+		2080023
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			2
+		},
+		{
+			8,
+			66141,
+			600
+		},
+		{
+			1,
+			1,
+			1500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27837] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911407,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关B1/D1",
+	desc = "Clear the B1/D1 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27838",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27837,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080004,
+		2080024
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			8,
+			66141,
+			400
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51212
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27838] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911408,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关B2/D2",
+	desc = "Clear the B2/D2 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27839",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27838,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080005,
+		2080025
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			8,
+			66141,
+			600
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51212
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27839] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911409,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关B3/D3",
+	desc = "Clear the B3/D3 stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27840",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27839,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080006,
+		2080026
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			2
+		},
+		{
+			8,
+			66141,
+			800
+		},
+		{
+			1,
+			1,
+			1500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51212
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27840] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911410,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关SP",
+	desc = "Clear the SP stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27840,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "2080041",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			2
+		},
+		{
+			8,
+			66142,
+			50
+		},
+		{
+			1,
+			1,
+			1500
+		}
+	},
+	scene = {
+		"LEVEL",
+		{
+			mapIdx = 2080025,
+			chapterId = 2080041
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27841] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911411,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关EX",
+	desc = "Clear the EX stage in To You, My Hero.",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27841,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080051,
+		2080052
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15008,
+			500
+		}
+	},
+	scene = {
+		"LEVEL",
+		{
+			mapIdx = 2080026,
+			chapterId = 2080051
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27842] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911412,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』A1/C1的3星",
+	desc = "Clear the A1/C1 stage in To You, My Hero with 3 stars.",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27843",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27842,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080021
+	},
+	open_need = {},
+	award_display = {
+		{
+			1,
+			2,
+			500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27843] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911413,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』A2/C2的3星",
+	desc = "Clear the A2/C2 stage in To You, My Hero with 3 stars.",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27844",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27843,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080002,
+		2080022
+	},
+	open_need = {},
+	award_display = {
+		{
+			4,
+			100001,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27844] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911414,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』A3/C3的3星",
+	desc = "Clear the A3/C3 stage in To You, My Hero with 3 stars.",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27845",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27844,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080003,
+		2080023
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			18023,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27845] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911415,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』B1/D1的3星",
+	desc = "Clear the B1/D1 stage in To You, My Hero with 3 stars.",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27846",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27845,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080004,
+		2080024
+	},
+	open_need = {},
+	award_display = {
+		{
+			1,
+			2,
+			500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51212
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27846] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911416,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』B2/D2的3星",
+	desc = "Clear the B2/D2 stage in To You, My Hero with 3 stars.",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "27847",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27846,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080005,
+		2080025
+	},
+	open_need = {},
+	award_display = {
+		{
+			4,
+			100011,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51212
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27847] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911417,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『诺曼底活动』B3/D3的3星",
+	desc = "Clear the B3/C3 stage in To You, My Hero with 3 stars.",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27847,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2080006,
+		2080026
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			18023,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51212
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27849] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911419,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关任务10次",
+	desc = "Clear any 10 stages in To You, My Hero.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27849,
+	target_num = 10,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080002,
+		2080003,
+		2080004,
+		2080005,
+		2080006,
+		2080021,
+		2080022,
+		2080023,
+		2080024,
+		2080025,
+		2080026,
+		2080041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66141,
+			500
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27850] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911420,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关任务30次",
+	desc = "Clear any 30 stages in To You, My Hero.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27850,
+	target_num = 30,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080002,
+		2080003,
+		2080004,
+		2080005,
+		2080006,
+		2080021,
+		2080022,
+		2080023,
+		2080024,
+		2080025,
+		2080026,
+		2080041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66141,
+			1500
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27851] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911421,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』通关任务60次",
+	desc = "Clear any 60 stages in To You, My Hero.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27851,
+	target_num = 60,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080002,
+		2080003,
+		2080004,
+		2080005,
+		2080006,
+		2080021,
+		2080022,
+		2080023,
+		2080024,
+		2080025,
+		2080026,
+		2080041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66141,
+			3000
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27852] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911422,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』外观装备箱保底",
+	desc = "Buy 20 Gear Skin Boxes (Romantique) from either the Event Exchange or the Supply Shop.",
+	sub_type = 52,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27852,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "30391",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			30575,
+			1
+		}
+	},
+	scene = {
+		"SHOP",
+		{
+			warp = "shopstreet"
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27853] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Clear any event stage 3 times.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27853,
+	target_num = 3,
+	fix_task = 0,
+	target_id = {
+		2080001,
+		2080002,
+		2080003,
+		2080004,
+		2080005,
+		2080006,
+		2080021,
+		2080022,
+		2080023,
+		2080024,
+		2080025,
+		2080026,
+		2080041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27854] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Reinforce gear 2 times.",
+	sub_type = 40,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27854,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27855] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Complete 2 commissions.",
+	sub_type = 80,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27855,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27856] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Conduct 2 exercises.",
+	sub_type = 27,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27856,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27857] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Retire 2 ships.",
+	sub_type = 31,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27857,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27858] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Build 1 time.",
+	sub_type = 30,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27858,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27859] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Conduct tactical training 2 times.",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27859,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27860] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Defeat 20 enemies.",
+	sub_type = 11,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27860,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27861] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Resupply the Dorm 5 times.",
+	sub_type = 61,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27861,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27862] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Spend a total of 300 Oil.",
+	sub_type = 121,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27862,
+	target_num = 300,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27863] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Enhance ships 5 times.",
+	sub_type = 34,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27863,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27864] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Open 1 Tech Box.",
+	sub_type = 50,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27864,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27865] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Conduct Research 1 time.",
+	sub_type = 110,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27865,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27866] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Interact with a shipgirl 1 time in the Dorm.",
+	sub_type = 2010,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27866,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27867] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911423,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT每日随机任务",
+	desc = "Interact with your secretary 1 time.",
+	sub_type = 2011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27867,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27868] = {
+	guild_coin_award = 0,
+	award = 911424,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT挑战任务-诺曼底",
+	desc = "With Normandie afloat in your fleet, defeat the Boss fleet of stage B3/D3.",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27868,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2081213,
+		2083213
+	},
+	target_id_2 = {
+		805041,
+		805042,
+		805043,
+		805044
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27869] = {
+	guild_coin_award = 0,
+	award = 911424,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT挑战任务-乔治·莱格",
+	desc = "With Georges Leygues afloat in your fleet, defeat the Boss fleet of stage B3/D3.",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27869,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2081213,
+		2083213
+	},
+	target_id_2 = {
+		802051,
+		802052,
+		802053,
+		802054
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27870] = {
+	guild_coin_award = 0,
+	award = 911424,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT挑战任务-克莱蒙梭·META",
+	desc = "With Clemenceau META afloat in your fleet, defeat the Boss fleet of stage B3/D3.",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27870,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2081213,
+		2083213
+	},
+	target_id_2 = {
+		9705111,
+		9705112,
+		9705113,
+		9705114
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27871] = {
+	guild_coin_award = 0,
+	award = 911424,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT挑战任务-卡萨尔",
+	desc = "With Cassard afloat in your fleet, defeat the Boss fleet of stage B3/D3.",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27871,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2081213,
+		2083213
+	},
+	target_id_2 = {
+		901151,
+		901152,
+		901153,
+		901154
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27872] = {
+	guild_coin_award = 0,
+	award = 911424,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』进阶PT挑战任务-骑士保罗",
+	desc = "With Chevalier Paul afloat in your fleet, defeat the Boss fleet of stage B3/D3.",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27872,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		2081213,
+		2083213
+	},
+	target_id_2 = {
+		901161,
+		901162,
+		901163,
+		901164
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66142,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			51211
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27873] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911425,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』剧情模式通关",
+	desc = "Read the whole story.",
+	sub_type = 1005,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27873,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		8290
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			5
+		}
+	},
+	scene = {
+		"LEVEL",
+		{
+			mapIdx = 2080001,
+			displayMode = 2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28881] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911481,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28881,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28882] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911482,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28882,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28883] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911483,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28883,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28884] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911484,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28884,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28885] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911485,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28885,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[29001] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -344539,6 +347400,48 @@ _G.pg.base.task_data_template[29213] = {
 		{
 			1,
 			786,
+			3
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[29215] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 88559,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261216』登录送皮肤体验券活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29215,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			794,
 			3
 		}
 	}
@@ -354986,7 +357889,7 @@ _G.pg.base.task_data_template[35180] = {
 	is_head = 0,
 	count_inherit = 0,
 	name = "【常驻活动】吹雪偶像皮肤活动7",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -355710,7 +358613,7 @@ _G.pg.base.task_data_template[35197] = {
 	is_head = 0,
 	count_inherit = 0,
 	name = "【常驻活动】z23教师皮肤活动2",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -356428,7 +359331,7 @@ _G.pg.base.task_data_template[35214] = {
 	is_head = 0,
 	count_inherit = 0,
 	name = "【常驻活动】z23教师皮肤活动19",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -395100,7 +398003,7 @@ _G.pg.base.task_data_template[43806] = {
 	is_head = 1,
 	count_inherit = 0,
 	name = "黑五通行证第二日任务1（仅美服）",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -395608,7 +398511,7 @@ _G.pg.base.task_data_template[43818] = {
 	is_head = 1,
 	count_inherit = 0,
 	name = "黑五通行证第五日任务1（仅美服）",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -396116,7 +399019,7 @@ _G.pg.base.task_data_template[43830] = {
 	is_head = 1,
 	count_inherit = 0,
 	name = "黑五通行证第八日任务1（仅美服）",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",
@@ -396624,7 +399527,7 @@ _G.pg.base.task_data_template[43842] = {
 	is_head = 1,
 	count_inherit = 0,
 	name = "黑五通行证第十一日任务1（仅美服）",
-	desc = "Enhance gear 2 times.",
+	desc = "Reinforce gear 2 times.",
 	sub_type = 40,
 	task_fold = 0,
 	story_icon = "",

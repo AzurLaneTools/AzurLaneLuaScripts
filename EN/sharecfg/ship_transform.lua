@@ -70,7 +70,8 @@ pg.ship_transform.all = {
 	970709,
 	970113,
 	970114,
-	970115
+	970115,
+	970511
 }
 pg.base = pg.base or {}
 pg.base.ship_transform = {}
@@ -1221,6 +1222,23 @@ pg.base.ship_transform = {}
 			{
 				2,
 				21068,
+				1
+			}
+		},
+		common_item = {
+			{
+				2,
+				21000,
+				10
+			}
+		}
+	}
+	pg.base.ship_transform[970511] = {
+		id = 970511,
+		exclusive_item = {
+			{
+				2,
+				21069,
 				1
 			}
 		},

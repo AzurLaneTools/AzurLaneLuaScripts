@@ -4427,6 +4427,49 @@ pg.memory_template.all = {
 	5695,
 	5696,
 	5697,
+	5701,
+	5702,
+	5703,
+	5704,
+	5705,
+	5706,
+	5707,
+	5708,
+	5709,
+	5710,
+	5711,
+	5712,
+	5713,
+	5714,
+	5715,
+	5716,
+	5717,
+	5718,
+	5719,
+	5720,
+	5721,
+	5722,
+	5723,
+	5724,
+	5725,
+	5726,
+	5727,
+	5728,
+	5729,
+	5730,
+	5731,
+	5732,
+	5733,
+	5734,
+	5735,
+	5736,
+	5741,
+	5742,
+	5745,
+	5746,
+	5747,
+	5748,
+	5749,
 	10011,
 	10012,
 	10013,
@@ -84411,6 +84454,780 @@ end)()
 			"XIAZHONGXUMU7"
 		}
 	}
+	pg.base.memory_template[5701] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Act I",
+		condition = "Start EPS-1.",
+		story = "ZHIWODEZHUJUE1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5701,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE1"
+		}
+	}
+	pg.base.memory_template[5702] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Light of the Holy Iris",
+		condition = "Start EP1-1.",
+		story = "ZHIWODEZHUJUE2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5702,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE2"
+		}
+	}
+	pg.base.memory_template[5703] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "The Mesektet Sallies Forth",
+		condition = "Start EP2-1.",
+		story = "ZHIWODEZHUJUE3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5703,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE3"
+		}
+	}
+	pg.base.memory_template[5704] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "Anomalies Abound",
+		condition = "Start EP1-2.",
+		story = "2086001",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5704,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086001"
+		}
+	}
+	pg.base.memory_template[5705] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "An Odd Combo",
+		condition = "Start EP2-2.",
+		story = "2086002",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5705,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086002"
+		}
+	}
+	pg.base.memory_template[5706] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "The Black Sun's Radiance",
+		condition = "Start EPS-2.",
+		story = "ZHIWODEZHUJUE6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5706,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE6"
+		}
+	}
+	pg.base.memory_template[5707] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A Shortcut to Class",
+		condition = "Start EPS-3.",
+		story = "ZHIWODEZHUJUE7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5707,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE7"
+		}
+	}
+	pg.base.memory_template[5708] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "The First Line",
+		condition = "Start EPS-4.",
+		story = "ZHIWODEZHUJUE8",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5708,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE8"
+		}
+	}
+	pg.base.memory_template[5709] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Eternal Suns Converge",
+		condition = "Start EPS-5.",
+		story = "ZHIWODEZHUJUE9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5709,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE9"
+		}
+	}
+	pg.base.memory_template[5710] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Conquer First, Investigate After",
+		condition = "Start EP3-1.",
+		story = "ZHIWODEZHUJUE10",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5710,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE10"
+		}
+	}
+	pg.base.memory_template[5711] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Multi-Layered Projection",
+		condition = "Start EP4-1.",
+		story = "ZHIWODEZHUJUE11",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5711,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE11"
+		}
+	}
+	pg.base.memory_template[5712] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "Beyond the Simulacrum",
+		condition = "Start EP3-2.",
+		story = "2086003",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5712,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086003"
+		}
+	}
+	pg.base.memory_template[5713] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Throwing Down the Gauntlet",
+		condition = "Start EP4-2.",
+		story = "ZHIWODEZHUJUE13",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5713,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE13"
+		}
+	}
+	pg.base.memory_template[5714] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Regrouping",
+		condition = "Start EP5-1.",
+		story = "ZHIWODEZHUJUE14",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5714,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE14"
+		}
+	}
+	pg.base.memory_template[5715] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Conjunction Point",
+		condition = "Start EP5-2.",
+		story = "ZHIWODEZHUJUE15",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5715,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE15"
+		}
+	}
+	pg.base.memory_template[5716] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Reinforcements for the Resistance",
+		condition = "Unlock EP5-3",
+		story = "ZHIWODEZHUJUE16",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5716,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE16"
+		}
+	}
+	pg.base.memory_template[5717] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Swimming Fish and Soaring Birds",
+		condition = "Start EP6-1.",
+		story = "ZHIWODEZHUJUE17",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5717,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE17"
+		}
+	}
+	pg.base.memory_template[5718] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "Hell's Warlord",
+		condition = "Start EP6-2.",
+		story = "2086004",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5718,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"2086004"
+		}
+	}
+	pg.base.memory_template[5719] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "The Sin-Eating Nun",
+		condition = "Start EP6-3.",
+		story = "2086005",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5719,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"2086005"
+		}
+	}
+	pg.base.memory_template[5720] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Thread of Fate",
+		condition = "Start EP6-4.",
+		story = "ZHIWODEZHUJUE20",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5720,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE20"
+		}
+	}
+	pg.base.memory_template[5721] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A Glimmer Set Ablaze",
+		condition = "Start EPS-6.",
+		story = "ZHIWODEZHUJUE21",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5721,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE21"
+		}
+	}
+	pg.base.memory_template[5722] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Multi-Pronged Progress",
+		condition = "Unlock EP7-1",
+		story = "ZHIWODEZHUJUE22",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5722,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE22"
+		}
+	}
+	pg.base.memory_template[5723] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Antiochus Tactics",
+		condition = "Unlock EP7-2",
+		story = "ZHIWODEZHUJUE23",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5723,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE23"
+		}
+	}
+	pg.base.memory_template[5724] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "Class R Mimic Entities",
+		condition = "Unlock EP7-3",
+		story = "2086006",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5724,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"2086006"
+		}
+	}
+	pg.base.memory_template[5725] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "To the Promised Land",
+		condition = "Unlock EP8-1",
+		story = "ZHIWODEZHUJUE25",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5725,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE25"
+		}
+	}
+	pg.base.memory_template[5726] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "The Meaning of a Name",
+		condition = "Unlock EP8-2",
+		story = "2086007",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5726,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"2086007"
+		}
+	}
+	pg.base.memory_template[5727] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Our Third Meeting",
+		condition = "Start EPS-7.",
+		story = "ZHIWODEZHUJUE27",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5727,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE27"
+		}
+	}
+	pg.base.memory_template[5728] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "The Name Reflects the Heart",
+		condition = "Unlock EP8-3",
+		story = "ZHIWODEZHUJUE28",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5728,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE28"
+		}
+	}
+	pg.base.memory_template[5729] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A Dream in Fantasy's Court",
+		condition = "Start EP9-1.",
+		story = "ZHIWODEZHUJUE29",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5729,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE29"
+		}
+	}
+	pg.base.memory_template[5730] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Reconvening",
+		condition = "Start EP9-2.",
+		story = "ZHIWODEZHUJUE30",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5730,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE30"
+		}
+	}
+	pg.base.memory_template[5731] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Ashen Flower",
+		condition = "Start EP9-3.",
+		story = "ZHIWODEZHUJUE31",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5731,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE31"
+		}
+	}
+	pg.base.memory_template[5732] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Aftermath",
+		condition = "Start EP9-4.",
+		story = "ZHIWODEZHUJUE32",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5732,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE32"
+		}
+	}
+	pg.base.memory_template[5733] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Epilogue",
+		condition = "Start EP9-5.",
+		story = "ZHIWODEZHUJUE33",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5733,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE33"
+		}
+	}
+	pg.base.memory_template[5734] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Act II: Black's Move",
+		condition = "Start EX-1.",
+		story = "ZHIWODEZHUJUE34",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5734,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE34"
+		}
+	}
+	pg.base.memory_template[5735] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Act II: White's Move",
+		condition = "Start EX-2.",
+		story = "ZHIWODEZHUJUE35",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5735,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE35"
+		}
+	}
+	pg.base.memory_template[5736] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Omen",
+		condition = "Start EX-3.",
+		story = "ZHIWODEZHUJUE36",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5736,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE36"
+		}
+	}
+	pg.base.memory_template[5741] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "An Invitation With a Dash of Romance",
+		condition = "Access the event page of Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5741,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN1"
+		}
+	}
+	pg.base.memory_template[5742] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Another Heartwarming Day",
+		condition = "Read all the stories in Part 1 of Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5742,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN2"
+		}
+	}
+	pg.base.memory_template[5745] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "The Bunny Saintess' Performance",
+		condition = "Unlock Jeanne d'Arc's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN5",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5745,
+		icon = "memory_jintianqingzhuiruzhechanglangman2",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN5"
+		}
+	}
+	pg.base.memory_template[5746] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Unorthodox Practice",
+		condition = "Unlock Albion's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5746,
+		icon = "memory_jintianqingzhuiruzhechanglangman3",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN6"
+		}
+	}
+	pg.base.memory_template[5747] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Romance Blooms on Stage!",
+		condition = "Unlock Le Fantasque's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5747,
+		icon = "memory_jintianqingzhuiruzhechanglangman4",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN7"
+		}
+	}
+	pg.base.memory_template[5748] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Out of Control",
+		condition = "Unlock Georges Leygues's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN8",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5748,
+		icon = "memory_jintianqingzhuiruzhechanglangman5",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN8"
+		}
+	}
+	pg.base.memory_template[5749] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Retaking the Initiative",
+		condition = "Unlock Normandie's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5749,
+		icon = "memory_jintianqingzhuiruzhechanglangman6",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+		}
+	}
 	pg.base.memory_template[10011] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85023,6 +85840,8 @@ end)()
 			"YINGHUA1"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10052] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85797,8 +86616,6 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA20"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20020] = {
 		ship_group = 0,
 		subtitle = "",
@@ -86825,6 +87642,8 @@ end)()
 			"LINGHANGYUANTANXIN25"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20077] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87599,8 +88418,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA39"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20120] = {
 		ship_group = 0,
 		subtitle = "",
@@ -88627,6 +89444,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA28"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20178] = {
 		ship_group = 0,
 		subtitle = "",

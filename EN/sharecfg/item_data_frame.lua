@@ -718,7 +718,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 345,
 		time_limit_type = 0,
-		desc = "Obtained in a future event.",
+		desc = "\"To walk the path of Conquête, to forge the grand opus of my achievements.\"\n<color=#A7A7AA>Obtained from the \"To You, My Hero\" event.</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[406] = {

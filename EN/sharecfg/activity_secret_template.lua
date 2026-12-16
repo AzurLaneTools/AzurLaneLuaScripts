@@ -20,7 +20,7 @@ pg.base.activity_secret_template = {}
 		effect = "maozhuatexiao",
 		resource = "caidantexiao",
 		id = 68771,
-		page = "",
+		page = "Sortie",
 		resource_transform = {
 			{
 				100,
@@ -71,7 +71,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68772,
-		page = "",
+		page = "Depot",
 		resource_transform = {
 			{
 				-1280,
@@ -122,7 +122,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68773,
-		page = "",
+		page = "FleetChat",
 		resource_transform = {
 			{
 				-1335,
@@ -173,7 +173,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68774,
-		page = "",
+		page = "Memories",
 		resource_transform = {
 			{
 				-320,

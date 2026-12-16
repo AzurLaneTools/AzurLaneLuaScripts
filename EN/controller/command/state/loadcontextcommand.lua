@@ -148,7 +148,7 @@ slot0.loadScene = function(slot0, slot1, slot2, slot3, slot4)
 	end), function ()
 		existCall(uv0)
 		pg.UIMgr.GetInstance():LoadingOff()
-		uv1:sendNotification(GAME.LOAD_SCENE_DONE, uv2.scene)
+		uv1:sendNotification(GAME.LOAD_SCENE_DONE, uv2.scene, uv2)
 	end)
 end
 

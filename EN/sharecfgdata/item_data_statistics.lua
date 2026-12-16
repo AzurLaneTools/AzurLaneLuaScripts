@@ -16946,6 +16946,37 @@ _G.pg.base.item_data_statistics[21068] = {
 }
 
 
+_G.pg.base.item_data_statistics[21069] = {
+	open_directly = 0,
+	name = "META Crystal - Clemenceau META",
+	type = 4,
+	display = "An item that increases the potential of Clemenceau META. Used in the META Lab during Somatic Activation.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21069",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21069,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[21101] = {
 	open_directly = 0,
 	name = "Crystallized Heat-Resistant Steel",
@@ -30826,6 +30857,131 @@ _G.pg.base.item_data_statistics[30390] = {
 		{
 			9,
 			4491,
+			1
+		}
+	},
+	price = {
+		1,
+		7000
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30391] = {
+	open_directly = 1,
+	name = "Gear Skin Box (Romantique)",
+	type = 11,
+	display = "Use to receive 1 random Romantique-themed gear skin.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyi",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "30388",
+	id = 30391,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
 			1
 		}
 	},
@@ -48584,6 +48740,219 @@ _G.pg.base.item_data_statistics[30574] = {
 }
 
 
+_G.pg.base.item_data_statistics[30575] = {
+	open_directly = 0,
+	name = "Selection Gear Skin Box (Romantique)",
+	type = 13,
+	display = "Use to receive 1 Romantique-themed gear skin of your choosing.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop_appointed",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyizixuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 30575,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[30900] = {
 	open_directly = 0,
 	name = "Universal T4 Part",
@@ -53209,6 +53578,90 @@ _G.pg.base.item_data_statistics[40092] = {
 		{
 			31,
 			211,
+			1
+		},
+		{
+			1,
+			14,
+			3060
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40093] = {
+	open_directly = 1,
+	name = "Battle UI Pack - Chocolate Tidings (Basic)",
+	type = 17,
+	display = "Contains the Battle UI - Chocolate Tidings theme and 1,000 Coins.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4093",
+	id = 40093,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
+			1
+		},
+		{
+			1,
+			1,
+			1000
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40094] = {
+	open_directly = 1,
+	name = "Battle UI Pack - Chocolate Tidings (Premium)",
+	type = 17,
+	display = "Contains the Battle UI - Chocolate Tidings theme and 3,060 Gems.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4094",
+	id = 40094,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
 			1
 		},
 		{
@@ -118123,6 +118576,73 @@ _G.pg.base.item_data_statistics[81239] = {
 			1,
 			14,
 			2026
+		},
+		{
+			2,
+			42086,
+			2
+		},
+		{
+			2,
+			15008,
+			50
+		},
+		{
+			2,
+			20001,
+			20
+		},
+		{
+			2,
+			15003,
+			10
+		},
+		{
+			1,
+			6,
+			100
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81250] = {
+	open_directly = 1,
+	name = "Bunny Blessings Lucky Bag A",
+	type = 17,
+	display = "Contains 1 random skin from the December 16th, 2026 update, Gems x2027, Cognitive Chips x50, Wisdom Cubes x20, Special General Blueprint - Series 9 x2, Decor Tokens x100, and Quick Finishers x10.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/fudai42",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "998341",
+	id = 81250,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			86235,
+			1
+		},
+		{
+			1,
+			14,
+			2027
 		},
 		{
 			2,

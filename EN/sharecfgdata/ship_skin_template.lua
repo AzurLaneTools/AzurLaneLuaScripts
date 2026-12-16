@@ -22878,6 +22878,132 @@ _G.pg.base.ship_skin_template[102134] = {
 }
 
 
+_G.pg.base.ship_skin_template[102139] = {
+	name = "St. Louis (Retrofit)",
+	change_skin = "",
+	desc = "Mm... The feeling of being truly in control is honestly addictive. Commander, I don't need to wait for fortune to smile on me any longer – I'll seize victory with my own hands for you.",
+	illustrator2 = -1,
+	ship_group = 10213,
+	group_index = 9,
+	purchase_offset = "",
+	painting = "shengluyisi_g",
+	lover_hand = "hand_1_02",
+	skin_type = 2,
+	shop_type_id = 9997,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 102139,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "shengluyisi_g",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 114,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = 30,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.28,
+				1.24,
+				0
+			}
+		},
+		vicegun = {
+			{
+				0.99,
+				0.88,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.05,
+				0.13,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.77,
+				2.16,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.62,
+						2.28,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[102140] = {
 	name = "Montpelier",
 	change_skin = "",
@@ -50441,6 +50567,174 @@ _G.pg.base.ship_skin_template[107103] = {
 		-678,
 		0,
 		0.68
+	},
+	special_effects = {
+		"lihui_yuekechengII_2",
+		{
+			1585,
+			-99,
+			0
+		},
+		{
+			1.3
+		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1240.8,
+				-483,
+				2,
+				0,
+				135,
+				1.6
+			},
+			{
+				-757.4,
+				437,
+				2,
+				189,
+				0,
+				2
+			},
+			{
+				54.1,
+				-201.52,
+				2,
+				0,
+				-222,
+				2.5
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[107104] = {
+	name = "Peaceful Sleep, Tranquil Dreams",
+	change_skin = "",
+	desc = "A soft bed, beautiful dreams, and a warm embrace... I can offer you everything you would ever want. Just relax, and entrust yourself to me completely~♪",
+	illustrator2 = -1,
+	ship_group = 10710,
+	group_index = 4,
+	purchase_offset = "",
+	painting = "yuekechengII_5",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 20,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	id = 107104,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "yuekechengII_5",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 42,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "3",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		30,
+		70,
+		0,
+		0.45
+	},
+	spine_offset_profile = {
+		9,
+		69,
+		0,
+		0.35
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		antiaircraft = {
+			{
+				0.661,
+				2.288,
+				0
+			}
+		},
+		plane = {
+			{
+				1.17,
+				0.94,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.827,
+						2.397,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-142,
+		-24,
+		0,
+		0.45
 	},
 	special_effects = {
 		"lihui_yuekechengII_2",
@@ -102566,6 +102860,290 @@ _G.pg.base.ship_skin_template[206073] = {
 		-1097.6,
 		0,
 		0.7
+	}
+}
+
+
+_G.pg.base.ship_skin_template[206074] = {
+	name = "Awkward Fairy of the Arcade",
+	change_skin = "",
+	desc = "This outfit is meant to be... a \"change of pace\" for me? Well, we are on a date together... so I'll do my best to get used to it!",
+	illustrator2 = -1,
+	ship_group = 20607,
+	group_index = 4,
+	purchase_offset = "",
+	painting = "aerbien_5",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "607",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	special_effects = "",
+	id = 206074,
+	voice_actor_2 = -1,
+	gyro = 0,
+	prefab = "aerbien_5",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71433,
+	voice_actor = 344,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		9,
+		2
+	},
+	live2d_offset = {
+		-36,
+		-86,
+		0,
+		45
+	},
+	shop_offset = {
+		21,
+		-37,
+		0,
+		32.5
+	},
+	live2d_offset_profile = {
+		54,
+		-73,
+		0,
+		40
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.27,
+				1.04,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.24,
+				1.02,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.65,
+				2.27,
+				0
+			}
+		},
+		plane = {
+			{
+				1.283,
+				1.014,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.52,
+						2.21,
+						-0.55
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	l2d_para_range = {
+		ParamEyeBallX = {
+			-0.1,
+			0.1
+		},
+		ParamEyeBallY = {
+			-0.1,
+			0.1
+		}
+	},
+	ship_l2d_id = {
+		20607401,
+		20607402,
+		20607403,
+		20607404,
+		20607405,
+		20607406,
+		20607407,
+		20607408,
+		20607409,
+		20607410,
+		20607411,
+		20607412,
+		20607413,
+		20607414,
+		20607415,
+		20607416,
+		20607417,
+		20607418,
+		20607419,
+		20607420,
+		20607421,
+		20607422,
+		20607423,
+		20607424,
+		20607425,
+		20607426,
+		20607427,
+		20607428,
+		20607429,
+		20607430,
+		20607431,
+		20607432,
+		20607433,
+		20607434,
+		20607435,
+		20607436,
+		20607437,
+		20607438,
+		20607439,
+		20607440,
+		20607441,
+		20607442,
+		20607443,
+		20607444,
+		20607445,
+		20607446,
+		20607447,
+		20607448,
+		20607449,
+		20607450,
+		20607451,
+		20607452,
+		20607453,
+		20607454,
+		20607455,
+		20607456,
+		20607457,
+		20607458,
+		20607459,
+		20607460,
+		20607461,
+		20607462,
+		20607463,
+		20607464,
+		20607465,
+		20607466,
+		20607467,
+		20607468,
+		20607469,
+		20607470,
+		20607471,
+		20607472,
+		20607473,
+		20607474,
+		20607475,
+		20607476,
+		20607477,
+		20607478,
+		20607479,
+		20607480
+	},
+	l2d_drag_rate = {
+		0.2,
+		0.2,
+		0.2
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-400,
+				1282,
+				2,
+				168,
+				0,
+				2
+			},
+			{
+				745,
+				277,
+				2,
+				0,
+				-168,
+				2
+			},
+			{
+				717,
+				-428,
+				2,
+				-113,
+				0,
+				2
+			}
+		}
 	}
 }
 
@@ -256268,6 +256846,559 @@ _G.pg.base.ship_skin_template[801090] = {
 }
 
 
+_G.pg.base.ship_skin_template[801100] = {
+	name = "Le Fantasque",
+	change_skin = "",
+	desc = "Le Fantasque-class destroyer – Le Fantasque.",
+	illustrator2 = -1,
+	ship_group = 80110,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kongxiang",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	shop_offset = "",
+	special_effects = "",
+	id = 801100,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kongxiang",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 269,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	spine_offset_profile = {
+		-73,
+		-102.1,
+		0,
+		0.5
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.4,
+				1.22,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.28,
+				0.77,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.69,
+				2.4,
+				0
+			}
+		},
+		remote = {
+			-50,
+			0,
+			0
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.68,
+						2.29,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		123,
+		-125,
+		0,
+		0.5
+	}
+}
+
+
+_G.pg.base.ship_skin_template[801101] = {
+	name = "Fantastic Cinderella",
+	desc = "Today, Le Fantasque experiences another life! A toiling maid by day, but by night, she meets... Hey, Hero! Why are you here so early? My perfect romantic encounter wasn't supposed to happen just yet...",
+	illustrator2 = -1,
+	ship_group = 80110,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "kongxiang_2",
+	lover_hand = "hand_2_02",
+	skin_type = 0,
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 801101,
+	voice_actor_2 = -1,
+	gyro = 0,
+	prefab = "kongxiang_2",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 269,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		8,
+		1
+	},
+	change_skin = {
+		group = 80110,
+		action = "changeBlack",
+		next = 801102,
+		state = 4,
+		index = 2
+	},
+	live2d_offset = {
+		-60,
+		-103,
+		0,
+		59.5
+	},
+	live2d_offset_profile = {
+		-54.6,
+		0,
+		0,
+		42.4
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.03,
+				1.22,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.36,
+				0.9,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.77,
+				2.27,
+				0
+			}
+		},
+		remote = {
+			-50,
+			0,
+			0
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.54,
+						2.446,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		80110101,
+		80110102,
+		80110103,
+		80110104,
+		80110105,
+		80110106,
+		80110107,
+		80110108,
+		80110109,
+		80110110,
+		80110111,
+		80110112,
+		80110113,
+		80110114,
+		80110115,
+		80110116,
+		80110117,
+		80110118,
+		80110119,
+		80110120,
+		80110121,
+		80110122,
+		80110123,
+		80110124,
+		80110125,
+		80110126,
+		80110127,
+		80110128,
+		80110129,
+		80110130,
+		80110131,
+		80110132,
+		80110133,
+		80110134,
+		80110135,
+		80110136,
+		80110137,
+		80110138,
+		80110139,
+		80110140,
+		80110141,
+		80110142,
+		80110143,
+		80110144,
+		80110145,
+		80110146,
+		80110147,
+		80110148,
+		80110149,
+		80110150,
+		80110151,
+		80110152,
+		80110153,
+		80110154,
+		80110155,
+		80110156,
+		80110157,
+		80110158,
+		80110159,
+		80110160,
+		80110161,
+		80110162
+	},
+	l2d_drag_rate = {
+		0.5,
+		0.5,
+		0.5
+	}
+}
+
+
+_G.pg.base.ship_skin_template[801102] = {
+	name = "Fantastic Cinderella",
+	desc = "Stories always end with \"happily ever after,\" but I think the future they're omitting is the most important part. My Hero, let's write the story of our future together!",
+	illustrator2 = -1,
+	ship_group = 80110,
+	group_index = 2,
+	purchase_offset = "",
+	painting = "kongxiang_3",
+	lover_hand = "hand_2_02",
+	skin_type = 0,
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "145",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 801102,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kongxiang_3",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71431,
+	voice_actor = 269,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		8,
+		6,
+		2
+	},
+	change_skin = {
+		group = 80110,
+		action = "changeBlack",
+		next = 801101,
+		state = 4,
+		index = 1
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		-143,
+		0,
+		0,
+		0.3
+	},
+	spine_offset_profile = {
+		-80,
+		0,
+		0,
+		0.3
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.03,
+				1.22,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.36,
+				0.9,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.77,
+				2.27,
+				0
+			}
+		},
+		remote = {
+			-50,
+			0,
+			0
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.54,
+						2.446,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-1.5,
+		25,
+		0,
+		0.35
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				847,
+				99,
+				2,
+				0,
+				131,
+				2
+			},
+			{
+				-708,
+				397,
+				2,
+				-161,
+				0,
+				2
+			},
+			{
+				-483,
+				-402,
+				2,
+				0,
+				-147,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[802010] = {
 	name = "Émile Bertin",
 	change_skin = "",
@@ -257458,6 +258589,178 @@ _G.pg.base.ship_skin_template[802022] = {
 }
 
 
+_G.pg.base.ship_skin_template[802023] = {
+	name = "Sacramental Magic \"Performance\"",
+	change_skin = "",
+	desc = "According to Guichen, this \"performance\" is a grand magic ritual to bind us close together and make love bloom... Ahem! F-forgive me! I've said too much! Let's continue with the practice!",
+	illustrator2 = -1,
+	ship_group = 80202,
+	group_index = 3,
+	purchase_offset = "",
+	painting = "shengnvzhende_4",
+	lover_hand = "hand_2_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 802023,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "shengnvzhende_4",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71435,
+	voice_actor = 146,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		7,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		-47,
+		34,
+		0,
+		0.48
+	},
+	spine_offset_profile = {
+		-47,
+		34,
+		0,
+		0.48
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.43,
+				1.21,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.17,
+				0.83,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.684,
+				2.23,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.72,
+						2.51,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		140,
+		-15,
+		0,
+		0.6
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-606,
+				734,
+				2,
+				-120,
+				0,
+				2
+			},
+			{
+				-1078,
+				256,
+				2,
+				0,
+				-153,
+				2
+			},
+			{
+				-746,
+				-478,
+				2,
+				183,
+				0,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[802030] = {
 	name = "Guichen",
 	change_skin = "",
@@ -258363,6 +259666,304 @@ _G.pg.base.ship_skin_template[802041] = {
 			{
 				350,
 				-484,
+				2,
+				0,
+				-120,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[802050] = {
+	name = "Georges Leygues",
+	change_skin = "",
+	desc = "La Galissonnière-class light cruiser - Georges Leygues.",
+	illustrator2 = -1,
+	ship_group = 80205,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "qiaozhilaige",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 802050,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qiaozhilaige",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 535,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.28,
+				0.94,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.28,
+				0.78,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.75,
+				2.23,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[802051] = {
+	name = "Hopping to the Brink",
+	change_skin = "",
+	desc = "I wanted to try being true to my feelings, so I changed into this bunny girl outfit... But since this is my first time doing something like this, strange thoughts keep hopping into my head... Maybe I should \"prune\" them after all?",
+	illustrator2 = -1,
+	ship_group = 80205,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "qiaozhilaige_2",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 802051,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qiaozhilaige_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71434,
+	voice_actor = 535,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		-151,
+		100,
+		0,
+		0.45
+	},
+	spine_offset_profile = {
+		-78,
+		98,
+		0,
+		0.45
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.484,
+				0.919,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.401,
+				1.277,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.684,
+				2.184,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.8,
+						2.35,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		148,
+		-2,
+		0,
+		0.6
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				722,
+				227,
+				2,
+				0,
+				100,
+				2
+			},
+			{
+				-519,
+				676,
+				2,
+				-148,
+				0,
+				2
+			},
+			{
+				-915,
+				-198,
 				2,
 				0,
 				-120,
@@ -261035,6 +262636,406 @@ _G.pg.base.ship_skin_template[805032] = {
 				2,
 				0,
 				120,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[805040] = {
+	name = "Normandie",
+	change_skin = "",
+	desc = "Alsace-class battleship - Normandie.",
+	illustrator2 = -1,
+	ship_group = 80504,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "nuomandi",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	shop_offset = "",
+	special_effects = "",
+	id = 805040,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "nuomandi",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 534,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	spine_offset_profile = {
+		-47,
+		-2180,
+		0,
+		0.65
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.79,
+				2.03,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.45,
+				1.89,
+				0
+			}
+		},
+		torpedo = {
+			{
+				-0.02,
+				0.62,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.58,
+				3.51,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.56,
+						2.43,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-47,
+		-2180,
+		0,
+		0.65
+	}
+}
+
+
+_G.pg.base.ship_skin_template[805041] = {
+	name = "Who Shall be Conquered Tonight?",
+	change_skin = "",
+	desc = "Commander, la Conquérante de la nuit greets you. Though I am serving as a waitress right now, it should've been quite clear who the true master of this establishment is from the moment I sat down... Heheh~♪",
+	illustrator2 = -1,
+	ship_group = 80504,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "nuomandi_2",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "607",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	special_effects = "",
+	id = 805041,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "nuomandi_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71432,
+	voice_actor = 534,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		9,
+		2
+	},
+	live2d_offset = {
+		0,
+		3,
+		0,
+		54
+	},
+	shop_offset = {
+		40,
+		18,
+		0,
+		48
+	},
+	live2d_offset_profile = {
+		85,
+		27,
+		0,
+		47.8
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.82,
+				2.05,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.43,
+				1.54,
+				0
+			}
+		},
+		torpedo = {
+			{
+				-0.09,
+				0.67,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.69,
+				3.47,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.69,
+						2.31,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		8050401,
+		8050402,
+		8050403,
+		8050404,
+		8050405,
+		8050406,
+		8050407,
+		8050408,
+		8050409,
+		8050410,
+		8050411,
+		8050412,
+		8050413,
+		8050414,
+		8050415,
+		8050416,
+		8050417,
+		8050418,
+		8050419,
+		8050420,
+		8050421,
+		8050422,
+		8050423,
+		8050424,
+		8050425,
+		8050426,
+		8050427,
+		8050428,
+		8050429,
+		8050430,
+		8050431,
+		8050432,
+		8050433,
+		8050434,
+		8050435,
+		8050436,
+		8050437,
+		8050438,
+		8050439,
+		8050440,
+		8050441,
+		8050442,
+		8050443,
+		8050444,
+		8050445,
+		8050446,
+		8050447,
+		8050448,
+		8050449,
+		8050450,
+		8050451,
+		8050452,
+		8050453,
+		8050454,
+		8050455,
+		8050456,
+		8050457,
+		8050458,
+		8050459,
+		8050460,
+		8050461,
+		8050462,
+		8050463,
+		8050464,
+		8050465,
+		8050466,
+		8050467,
+		8050468,
+		8050469,
+		8050470,
+		8050471,
+		8050472,
+		8050473,
+		8050474,
+		8050475,
+		8050476,
+		8050477,
+		8050478,
+		8050479,
+		8050480
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-907,
+				-201,
+				2,
+				0,
+				145,
+				2
+			},
+			{
+				-174,
+				399,
+				2,
+				127,
+				0,
+				2
+			},
+			{
+				323,
+				-391,
+				3,
+				0,
+				-176,
 				2
 			}
 		}
@@ -267975,6 +269976,570 @@ _G.pg.base.ship_skin_template[901141] = {
 						0
 					}
 				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901150] = {
+	name = "Cassard",
+	change_skin = "",
+	desc = "Vauquelin-class destroyer - Cassard.",
+	illustrator2 = -1,
+	ship_group = 90115,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kasaer",
+	lover_hand = "hand_2_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 901150,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kasaer",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 380,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.42,
+				0.73,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.09,
+				0.99,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.67,
+				2.31,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901151] = {
+	name = "Une Nuit de Réjouissance!",
+	change_skin = "",
+	desc = "Take THIS! Hahahaha! How does it feel to be struck by a high-pressure water gun? ...Ah, Commander! Over here! Stay close to me, and I'll lead the charge!",
+	illustrator2 = -1,
+	ship_group = 90115,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "kasaer_2",
+	lover_hand = "hand_2_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "608",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 901151,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kasaer_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71436,
+	voice_actor = 380,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.53,
+				0.79,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.32,
+				0.75,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.62,
+				2.39,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.59,
+						2.51,
+						0
+					}
+				}
+			}
+		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-96,
+				496,
+				2,
+				-192,
+				0,
+				2
+			},
+			{
+				-603,
+				207,
+				2,
+				0,
+				-155,
+				2
+			},
+			{
+				-451,
+				-383,
+				2,
+				114,
+				0,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901160] = {
+	name = "Chevalier Paul",
+	change_skin = "",
+	desc = "Vauquelin-class destroyer - Chevalier Paul.",
+	illustrator2 = -1,
+	ship_group = 90116,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "qishibaoluo",
+	lover_hand = "hand_2_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 901160,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qishibaoluo",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 536,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				0.98,
+				0.8,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.32,
+				1,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.76,
+				2.2,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901161] = {
+	name = "Cowering Beneath the Bar Counter",
+	change_skin = "",
+	desc = "W-welcome in... I came to work because I heard they were short-staffed, but this job is too hard for me. *sob*... Let me just hide down here and pretend I'm somewhere else for a while...",
+	illustrator2 = -1,
+	ship_group = 90116,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "qishibaoluo_2",
+	lover_hand = "hand_2_02",
+	skin_type = 0,
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "160",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 901161,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qishibaoluo_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71437,
+	voice_actor = 536,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.09,
+				0.85,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.32,
+				1.09,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.69,
+				2.35,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1886,
+				-16,
+				2,
+				0,
+				131,
+				2
+			},
+			{
+				-1080,
+				633,
+				2,
+				118,
+				0,
+				2
+			},
+			{
+				-243,
+				-305,
+				2,
+				0,
+				-137,
+				2
 			}
 		}
 	}
@@ -319218,7 +321783,7 @@ _G.pg.base.ship_skin_template[900564] = {
 _G.pg.base.ship_skin_template[900565] = {
 	name = "Clemenceau META",
 	change_skin = "",
-	desc = "无描述",
+	desc = "No description",
 	illustrator2 = -1,
 	ship_group = 900565,
 	group_index = 0,
@@ -319298,6 +321863,720 @@ _G.pg.base.ship_skin_template[900565] = {
 			{
 				1.17,
 				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900566] = {
+	name = "？？？",
+	change_skin = "",
+	desc = "No description",
+	illustrator2 = -1,
+	ship_group = 900566,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npcnuomandi",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900566,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npcnuomandi",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900567] = {
+	name = "？？？",
+	change_skin = "",
+	desc = "No description",
+	illustrator2 = -1,
+	ship_group = 900567,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npcqiaozhilaige",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900567,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npcqiaozhilaige",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900568] = {
+	name = "？？？",
+	change_skin = "",
+	desc = "No description",
+	illustrator2 = -1,
+	ship_group = 900568,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npcz46_alter",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900568,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npcz46_alter",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900569] = {
+	name = "？？？",
+	change_skin = "",
+	desc = "No description",
+	illustrator2 = -1,
+	ship_group = 900569,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "z46_alter",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900569,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "z46_alter",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900570] = {
+	name = "Omitter",
+	change_skin = "",
+	desc = "No description",
+	illustrator2 = -1,
+	ship_group = 900570,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "qingchuzhe",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900570,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qingchuzhe",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				1.74,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900571] = {
+	name = "Tester",
+	change_skin = "",
+	desc = "No description",
+	illustrator2 = -1,
+	ship_group = 900571,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "unknown1",
+	lover_hand = "hand_1_02",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 900571,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "unknown1",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				1.74,
 				0
 			}
 		},
@@ -324754,8 +328033,8 @@ _G.pg.base.ship_skin_template[9600122] = {
 		use_event = true
 	},
 	spine_offset = {
-		166.4,
-		-848.6,
+		-85,
+		-845,
 		0,
 		0.9
 	},
@@ -333861,6 +337140,125 @@ _G.pg.base.ship_skin_template[9705100] = {
 					{
 						-0.782,
 						2.36,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[9705110] = {
+	name = "Clemenceau META",
+	change_skin = "",
+	desc = "Judgment is come. There is no escape now.",
+	illustrator2 = -1,
+	ship_group = 970511,
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kelaimengsuo_alter",
+	lover_hand = "",
+	skin_type = -1,
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "",
+	bg_sp = "",
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 9705110,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kelaimengsuo_alter",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 377,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.19,
+				0.9,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.39,
+				1.19,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.52,
+				2.32,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.7,
+						2.35,
 						0
 					}
 				}

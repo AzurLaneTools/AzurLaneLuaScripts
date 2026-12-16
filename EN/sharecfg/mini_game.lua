@@ -91,6 +91,7 @@ pg.mini_game.all = {
 	84,
 	88,
 	89,
+	91,
 	1001,
 	1002,
 	1003,
@@ -3444,6 +3445,59 @@ pg.base.mini_game = {}
 		},
 		config_data = {}
 	}
+	pg.base.mini_game[91] = {
+		is_ranking = 1,
+		view_name = "CarRacingGameView",
+		game_room = 0,
+		type = 2,
+		mediator_name = "MiniHubMediator",
+		config_csv_key = "",
+		name = "Minigame",
+		config_csv = "",
+		id = 91,
+		hub_id = 80,
+		request_data = 1,
+		simple_config_data = {
+			drop_ids = {
+				{
+					2,
+					54006,
+					1
+				},
+				{
+					2,
+					50004,
+					5
+				},
+				{
+					1,
+					2,
+					300
+				},
+				{
+					2,
+					54034,
+					2
+				},
+				{
+					2,
+					20013,
+					1
+				},
+				{
+					2,
+					54051,
+					1
+				},
+				{
+					5,
+					356,
+					1
+				}
+			}
+		},
+		config_data = {}
+	}
 	pg.base.mini_game[1001] = {
 		is_ranking = 0,
 		view_name = "GameRoomFushun3View",
@@ -3715,6 +3769,8 @@ pg.base.mini_game = {}
 		hub_id = 45,
 		request_data = 1
 	}
+end)()
+(function ()
 	pg.base.mini_game[1012] = {
 		is_ranking = 0,
 		view_name = "GameRoomSnowballView",
@@ -3730,8 +3786,6 @@ pg.base.mini_game = {}
 		hub_id = 45,
 		request_data = 1
 	}
-end)()
-(function ()
 	pg.base.mini_game[1013] = {
 		is_ranking = 0,
 		view_name = "GameRoomPipeView",

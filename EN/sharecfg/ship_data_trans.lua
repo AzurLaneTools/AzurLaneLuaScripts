@@ -16,6 +16,7 @@ pg.ship_data_trans.all = {
 	10205,
 	10207,
 	10208,
+	10213,
 	10306,
 	10501,
 	10502,
@@ -960,6 +961,73 @@ pg.base.ship_data_trans = {}
 				{
 					4,
 					3612
+				}
+			}
+		}
+	}
+	pg.base.ship_data_trans[10213] = {
+		group_id = 10213,
+		skill_id = 30512,
+		skin_id = 102139,
+		transform_list = {
+			{
+				{
+					3,
+					30501
+				},
+				{
+					2,
+					30502
+				}
+			},
+			{
+				{
+					3,
+					30503
+				},
+				{
+					4,
+					30504
+				}
+			},
+			{
+				{
+					3,
+					30505
+				},
+				{
+					2,
+					30506
+				}
+			},
+			{
+				{
+					3,
+					30507
+				},
+				{
+					2,
+					30508
+				}
+			},
+			{
+				{
+					3,
+					30509
+				},
+				{
+					4,
+					30510
+				}
+			},
+			{
+				{
+					3,
+					30511
+				},
+				{
+					2,
+					30512
 				}
 			}
 		}
@@ -6538,6 +6606,8 @@ pg.base.ship_data_trans = {}
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.ship_data_trans[50202] = {
 		group_id = 50202,
 		skill_id = 25812,
@@ -6605,8 +6675,6 @@ pg.base.ship_data_trans = {}
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.ship_data_trans[50203] = {
 		group_id = 50203,
 		skill_id = 25912,

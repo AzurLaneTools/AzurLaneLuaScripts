@@ -62,6 +62,7 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.id = slot1.id
 	slot0.configId = slot0.id
 	slot0.stopTime = slot1.stop_time
+	slot0.level = defaultValue(slot1.level, 0)
 	slot0.data1 = defaultValue(slot1.data1, 0)
 	slot0.data2 = defaultValue(slot1.data2, 0)
 	slot0.data3 = defaultValue(slot1.data3, 0)
@@ -246,8 +247,16 @@ slot0.isIslandShow = function(slot0)
 	return slot0:getIslandConfigTable() and slot0:getIslandConfig("is_show") > 0
 end
 
+slot0.isHide = function(slot0)
+	return slot0:isEnd() or slot0:isLevelLimited()
+end
+
 slot0.isEnd = function(slot0)
 	return slot0.stopTime > 0 and slot0.stopTime <= pg.TimeMgr.GetInstance():GetServerTime()
+end
+
+slot0.isLevelLimited = function(slot0, slot1)
+	return slot0.level > 0 and (slot1 or getProxy(PlayerProxy):getRawData().level) < slot0.level
 end
 
 slot0.increaseUsedCount = function(slot0, slot1)
@@ -996,6 +1005,10 @@ slot0.isShow = function(slot0)
 		return false
 	end
 
+	if slot0:isLevelLimited() then
+		return false
+	end
+
 	if slot0:getConfig("type") == ActivityConst.ACTIVITY_TYPE_RETURN_AWARD then
 		return slot0.data1 ~= 0
 	elseif slot0:getConfig("type") == ActivityConst.ACTIVITY_TYPE_CLIENT_DISPLAY then
@@ -1076,6 +1089,10 @@ end
 
 slot0.isCorePage = function(slot0, slot1)
 	return slot0:getConfig("page_core") == slot1
+end
+
+slot0.GetLeftDay = function(slot0)
+	return math.ceil((slot0.stopTime - pg.TimeMgr.GetInstance():GetServerTime()) / 86400)
 end
 
 slot0.left4Day = function(slot0)

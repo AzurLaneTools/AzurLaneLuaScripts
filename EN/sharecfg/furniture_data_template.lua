@@ -209,6 +209,8 @@ pg.furniture_data_template.all = {
 	351,
 	353,
 	354,
+	355,
+	356,
 	100002,
 	100003,
 	100004,
@@ -3727,7 +3729,34 @@ pg.furniture_data_template.all = {
 	346120,
 	346121,
 	346122,
-	346123
+	346123,
+	347001,
+	347002,
+	347101,
+	347102,
+	347103,
+	347104,
+	347105,
+	347106,
+	347107,
+	347108,
+	347109,
+	347110,
+	347111,
+	347112,
+	347113,
+	347114,
+	347115,
+	347116,
+	347117,
+	347118,
+	347119,
+	347120,
+	347301,
+	347302,
+	347303,
+	347304,
+	347305
 }
 pg.furniture_data_template.get_id_list_by_themeId = {
 	[0] = {
@@ -3934,6 +3963,8 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		351,
 		353,
 		354,
+		355,
+		356,
 		100002,
 		100003,
 		100004,
@@ -7719,6 +7750,35 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		346121,
 		346122,
 		346123
+	},
+	[147] = {
+		347001,
+		347002,
+		347101,
+		347102,
+		347103,
+		347104,
+		347105,
+		347106,
+		347107,
+		347108,
+		347109,
+		347110,
+		347111,
+		347112,
+		347113,
+		347114,
+		347115,
+		347116,
+		347117,
+		347118,
+		347119,
+		347120,
+		347301,
+		347302,
+		347303,
+		347304,
+		347305
 	}
 }
 pg.furniture_data_template.get_id_list_by_tag = {
@@ -10107,7 +10167,26 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		346119,
 		346120,
 		346121,
-		346122
+		346122,
+		347101,
+		347102,
+		347103,
+		347104,
+		347105,
+		347106,
+		347107,
+		347108,
+		347109,
+		347110,
+		347111,
+		347112,
+		347113,
+		347114,
+		347115,
+		347116,
+		347117,
+		347118,
+		347119
 	},
 	{
 		1108,
@@ -10405,7 +10484,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		343002,
 		344002,
 		345002,
-		346002
+		346002,
+		347002
 	},
 	{
 		1001,
@@ -10539,7 +10619,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		343001,
 		344001,
 		345001,
-		346001
+		346001,
+		347001
 	},
 	{
 		1301,
@@ -10944,7 +11025,12 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		344303,
 		344304,
 		344305,
-		344306
+		344306,
+		347301,
+		347302,
+		347303,
+		347304,
+		347305
 	},
 	{
 		1,
@@ -11063,6 +11149,7 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		349,
 		350,
 		354,
+		356,
 		100002,
 		100003,
 		100004,
@@ -11373,7 +11460,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		343119,
 		344119,
 		345108,
-		346123
+		346123,
+		347120
 	},
 	{
 		106,
@@ -11460,7 +11548,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		347,
 		348,
 		351,
-		353
+		353,
+		355
 	}
 }
 pg.furniture_data_template.get_id_list_by_type = {
@@ -11597,7 +11686,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		343002,
 		344002,
 		345002,
-		346002
+		346002,
+		347002
 	},
 	{
 		120,
@@ -13985,7 +14075,27 @@ pg.furniture_data_template.get_id_list_by_type = {
 		346120,
 		346121,
 		346122,
-		346123
+		346123,
+		347101,
+		347102,
+		347103,
+		347104,
+		347105,
+		347106,
+		347107,
+		347108,
+		347109,
+		347110,
+		347111,
+		347112,
+		347113,
+		347114,
+		347115,
+		347116,
+		347117,
+		347118,
+		347119,
+		347120
 	},
 	{
 		1108,
@@ -14283,7 +14393,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		343001,
 		344001,
 		345001,
-		346001
+		346001,
+		347001
 	},
 	{
 		1101,
@@ -14847,7 +14958,12 @@ pg.furniture_data_template.get_id_list_by_type = {
 		344303,
 		344304,
 		344305,
-		344306
+		344306,
+		347301,
+		347302,
+		347303,
+		347304,
+		347305
 	},
 	{
 		1,
@@ -15025,6 +15141,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		351,
 		353,
 		354,
+		355,
+		356,
 		100002,
 		100004,
 		100005,
@@ -25461,6 +25579,135 @@ end)()
 		},
 		interAction_group = {}
 	}
+	pg.base.furniture_data_template[355] = {
+		can_rotate = 0,
+		name = "Battle for the Conjunction Commemorative Medal",
+		gain_by = "To You, My Hero",
+		type = 7,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 1,
+		belong = 1,
+		rarity = 5,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 0,
+		icon = "haixiaqundaoxunzhangicon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "A miniature model of crystal and steel, made to commemorate the victory achieved at Test Site SQ-3770. Awarded to Commanders who participated in the \"To You, My Hero\" event.",
+		advice = 0,
+		id = 355,
+		tag = 8,
+		comfortable = 0,
+		deblocking = 1,
+		size = {
+			3,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			1
+		},
+		spine = {
+			{
+				"haixiaqundaoxunzhang",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[356] = {
+		advice = 0,
+		name = "Trouble Express",
+		count = 1,
+		type = 7,
+		dir = 0,
+		rarity = 4,
+		belong = 1,
+		is_get_time_note = 0,
+		is_3d_obj = 0,
+		gain_by = "",
+		themeId = 0,
+		icon = "guzhangcheicon",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		effect = "",
+		spine_combine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		id = 356,
+		comfortable = 4,
+		describe = "I'm rarin' to go, but my engine just can't keep up~",
+		dorm_id = 0,
+		tag = 6,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			6,
+			4
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"guzhangcheB",
+				"normal"
+			},
+			{
+				"guzhangcheT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"sit"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{
+				{
+					-18.5,
+					117.6
+				},
+				{
+					400,
+					430
+				},
+				"chuanmo/kadingcheyaoyaole_mask"
+			},
+			{
+				33,
+				-117.5
+			},
+			{
+				1,
+				1
+			}
+		},
+		followBone = {
+			"char",
+			-1
+		},
+		interAction_group = {}
+	}
 	pg.base.furniture_data_template[100002] = {
 		advice = 0,
 		name = "Air Pump of Friendship",
@@ -32089,6 +32336,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[1101] = {
 		can_rotate = 0,
 		name = "Tattered Mat",
@@ -32165,8 +32414,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[1103] = {
 		can_rotate = 0,
 		name = "Flooring",
@@ -36197,6 +36444,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[5105] = {
 		can_rotate = 0,
 		name = "Repair Station",
@@ -36297,8 +36546,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[5107] = {
 		can_rotate = 0,
 		name = "Ironblood Sofa",
@@ -40583,6 +40830,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[11001] = {
 		can_rotate = 0,
 		name = "Tea Time Floor",
@@ -40653,8 +40902,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[11101] = {
 		can_rotate = 0,
 		name = "Teacup Bath",
@@ -44913,6 +45160,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[14106] = {
 		can_rotate = 0,
 		name = "Star Screen",
@@ -44989,8 +45238,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[14108] = {
 		can_rotate = 0,
 		name = "Yellow Star",
@@ -49906,6 +50153,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[18122] = {
 		can_rotate = 0,
 		name = "CPU Barrier",
@@ -50011,8 +50260,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[18202] = {
 		can_rotate = 0,
 		name = "Dogoo Plushie (Small)",
@@ -54549,6 +54796,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[22117] = {
 		can_rotate = 0,
 		name = "Royal Crown",
@@ -54650,8 +54899,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[22119] = {
 		can_rotate = 0,
 		name = "Metropolis Staircase",
@@ -59442,6 +59689,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[27126] = {
 		can_rotate = 0,
 		name = "Unrestricted Pool Area",
@@ -59558,8 +59807,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[27202] = {
 		can_rotate = 0,
 		name = "Frozen Watermelon",
@@ -64025,6 +64272,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[30116] = {
 		can_rotate = 0,
 		name = "Pretty Balloons",
@@ -64101,8 +64350,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[30118] = {
 		can_rotate = 0,
 		name = "Rainbow Lacquer Bathtub",
@@ -68675,6 +68922,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[37110] = {
 		can_rotate = 0,
 		name = "Chocolate Fountain",
@@ -68777,8 +69026,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[37112] = {
 		can_rotate = 0,
 		name = "Christmas Tree",
@@ -73059,6 +73306,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[40107] = {
 		can_rotate = 0,
 		name = "Baked Potato Grill",
@@ -73135,8 +73384,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[40109] = {
 		can_rotate = 0,
 		name = "Scarf Manjuu",
@@ -77637,6 +77884,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[43306] = {
 		can_rotate = 0,
 		name = "Heart-Shaped Shelf",
@@ -77713,8 +77962,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[44001] = {
 		can_rotate = 0,
 		name = "Rain-Drenched Flooring",
@@ -81842,6 +82089,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[46122] = {
 		can_rotate = 0,
 		name = "Purple Air Cube",
@@ -81944,8 +82193,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[46124] = {
 		can_rotate = 0,
 		name = "Blue Air Cube",
@@ -86247,6 +86494,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[49117] = {
 		can_rotate = 0,
 		name = "New Office Chair",
@@ -86337,8 +86586,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[49119] = {
 		can_rotate = 0,
 		name = "Royal Tea Set",
@@ -90657,6 +90904,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[53301] = {
 		can_rotate = 1,
 		name = "Decorative Light Sign",
@@ -90733,8 +90982,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[53303] = {
 		can_rotate = 0,
 		name = "Backstage Door",
@@ -94951,6 +95198,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[58109] = {
 		can_rotate = 0,
 		name = "Porcelain Plate",
@@ -95027,8 +95276,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[58111] = {
 		can_rotate = 0,
 		name = "Manjuu Statue",
@@ -99305,6 +99552,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[62103] = {
 		can_rotate = 0,
 		name = "City Merchant",
@@ -99394,8 +99643,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[62105] = {
 		can_rotate = 0,
 		name = "Iris Villa",
@@ -103708,6 +103955,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[68108] = {
 		can_rotate = 1,
 		name = "Studio Landmarks Sign",
@@ -103798,8 +104047,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[68110] = {
 		can_rotate = 0,
 		name = "Tour Trolley",
@@ -108482,6 +108729,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[72109] = {
 		can_rotate = 0,
 		name = "Lounge Light Fixture",
@@ -108558,8 +108807,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[72111] = {
 		can_rotate = 0,
 		name = "Beach Flag",
@@ -112857,6 +113104,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[76111] = {
 		can_rotate = 0,
 		name = "Panda Paradise Table",
@@ -112986,8 +113235,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[76113] = {
 		can_rotate = 0,
 		name = "Panda Recliner",
@@ -117280,6 +117527,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[80113] = {
 		advice = 0,
 		name = "Bar Stage",
@@ -117420,8 +117669,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[80115] = {
 		can_rotate = 1,
 		name = "Darts Board",
@@ -121477,6 +121724,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[84166] = {
 		can_rotate = 0,
 		name = "Flood Gate Chair",
@@ -121590,8 +121839,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[84168] = {
 		can_rotate = 0,
 		name = "Miniature Campus",
@@ -125974,6 +126221,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[88105] = {
 		can_rotate = 0,
 		name = "Count's Castle Piano",
@@ -126050,8 +126299,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[88107] = {
 		can_rotate = 0,
 		name = "Count's Castle Coffin",
@@ -130102,6 +130349,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[91127] = {
 		can_rotate = 0,
 		name = "Yellow Yoga Ball",
@@ -130178,8 +130427,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[91129] = {
 		advice = 0,
 		name = "Miniature Stage",
@@ -134234,6 +134481,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[95129] = {
 		can_rotate = 0,
 		name = "Atelier Potted Plant",
@@ -134310,8 +134559,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[95131] = {
 		can_rotate = 0,
 		name = "Atelier Alchemy Cauldron",
@@ -138722,6 +138969,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[98202] = {
 		can_rotate = 0,
 		name = "Small Candelabra",
@@ -138798,8 +139047,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[98302] = {
 		can_rotate = 0,
 		name = "Classic Column Row",
@@ -143414,6 +143661,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[302108] = {
 		can_rotate = 0,
 		name = "Javelin Statue",
@@ -143490,8 +143739,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[302110] = {
 		can_rotate = 0,
 		name = "Ayanami Statue",
@@ -148042,6 +148289,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[305110] = {
 		can_rotate = 0,
 		name = "Shinobi Bookcase",
@@ -148118,8 +148367,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[305112] = {
 		can_rotate = 0,
 		name = "Shinobi Stone Lantern",
@@ -152846,6 +153093,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[310106] = {
 		can_rotate = 0,
 		name = "Backstage Floor Mirror",
@@ -152922,8 +153171,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[310108] = {
 		can_rotate = 0,
 		name = "Backstage Couch",
@@ -157557,6 +157804,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[315108] = {
 		can_rotate = 0,
 		name = "Shadowy Signboard",
@@ -157676,8 +157925,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[315110] = {
 		advice = 0,
 		name = "Shadowy Tavern",
@@ -162247,6 +162494,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[319303] = {
 		can_rotate = 0,
 		name = "Pyramid Wall Ornaments",
@@ -162333,8 +162582,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[320001] = {
 		can_rotate = 0,
 		name = "Med Station Flooring",
@@ -167019,6 +167266,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[325112] = {
 		can_rotate = 0,
 		name = "Houseplant",
@@ -167095,8 +167344,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[325114] = {
 		can_rotate = 0,
 		name = "Resort Couch",
@@ -171572,6 +171819,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[332102] = {
 		can_rotate = 0,
 		name = "Temple Magic Carpet",
@@ -171668,8 +171917,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[332104] = {
 		can_rotate = 0,
 		name = "Temple Staircase",
@@ -176285,6 +176532,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[335109] = {
 		can_rotate = 0,
 		name = "Spring Auction Guest Table",
@@ -176375,8 +176624,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[335111] = {
 		can_rotate = 0,
 		name = "Spring Auction VIP Seat 1",
@@ -180956,6 +181203,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[341108] = {
 		can_rotate = 0,
 		name = "Torn Cubicle Curtains",
@@ -181038,8 +181287,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[341110] = {
 		can_rotate = 0,
 		name = "Abandoned Hospital Nursejuu",
@@ -185456,6 +185703,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[345108] = {
 		advice = 0,
 		name = "Sparkling Angels' Stage",
@@ -185575,8 +185824,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[346002] = {
 		can_rotate = 0,
 		name = "Sizzling Siesta Wallpaper",
@@ -186809,6 +187056,1224 @@ end)()
 		followBone = {
 			"char",
 			1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347001] = {
+		can_rotate = 0,
+		name = "Synthwave Flooring",
+		gain_by = "",
+		type = 4,
+		dir = 0,
+		dorm_id = 0,
+		size = "",
+		is_get_time_note = 0,
+		belong = 0,
+		rarity = 4,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "dibancp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/dibancp2",
+		canputon = 0,
+		count = 1,
+		describe = "Synthwave Overload! Go wild in a sea of electronic music and cheers!",
+		advice = 0,
+		tag = 4,
+		id = 347001,
+		deblocking = 1,
+		comfortable = 4,
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347002] = {
+		can_rotate = 0,
+		name = "Synthwave Wallpaper",
+		gain_by = "",
+		type = 1,
+		dir = 0,
+		dorm_id = 0,
+		size = "",
+		is_get_time_note = 0,
+		belong = 0,
+		rarity = 4,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "qiangbicp2icon",
+		spine_extra = "",
+		level = 5,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/qiangbicp2",
+		canputon = 0,
+		count = 1,
+		describe = "Synthwave Overload! Go wild in a sea of electronic music and cheers!",
+		advice = 0,
+		tag = 3,
+		id = 347002,
+		deblocking = 1,
+		comfortable = 4,
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347101] = {
+		can_rotate = 0,
+		name = "Synthwave Bouncerjuu",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "baoanjiucp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Leave security to me and dance your heart away, peep!",
+		advice = 0,
+		id = 347101,
+		tag = 1,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"baoanjiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347102] = {
+		can_rotate = 0,
+		name = "Synthwave Counter",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 4,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "bataicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Grab your favorite drink and go back to the dance floor!",
+		advice = 0,
+		id = 347102,
+		tag = 1,
+		comfortable = 4,
+		deblocking = 1,
+		size = {
+			3,
+			8
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"bataicp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347103] = {
+		can_rotate = 0,
+		name = "Synthwave Bass",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 1,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "beisicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/beisicp2",
+		canputon = 0,
+		count = 1,
+		describe = "When that bass drops, you can feel the rhythm in your bones.",
+		advice = 0,
+		tag = 1,
+		id = 347103,
+		deblocking = 1,
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347104] = {
+		can_rotate = 1,
+		name = "Synthwave Locker",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 3,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "cunbaoguicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/cunbaoguicp2",
+		canputon = 0,
+		count = 1,
+		describe = "Put away anything that might get in the way of dancing, baby!",
+		advice = 0,
+		tag = 1,
+		id = 347104,
+		deblocking = 1,
+		comfortable = 3,
+		size = {
+			7,
+			5
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347105] = {
+		can_rotate = 0,
+		name = "Synthwave Light Plant",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "dengguanzhiwucp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/dengguanzhiwucp2",
+		canputon = 0,
+		count = 2,
+		describe = "Even the plants are glistening with electric energy tonight!",
+		advice = 0,
+		tag = 1,
+		id = 347105,
+		deblocking = 1,
+		comfortable = 2,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347106] = {
+		can_rotate = 0,
+		name = "Synthwave DJ Table",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 4,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "djtaicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Scratch that track and hit the cross fade! The dance floor is on fire!",
+		advice = 0,
+		id = 347106,
+		tag = 1,
+		comfortable = 4,
+		deblocking = 1,
+		size = {
+			9,
+			5
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"djtaicp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347107] = {
+		can_rotate = 0,
+		name = "Synthwave Chair",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 1,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "fangyizicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/fangyizicp2",
+		canputon = 0,
+		count = 1,
+		describe = "Feet tired? Take a seat and enjoy the vibes.",
+		advice = 0,
+		id = 347107,
+		tag = 1,
+		comfortable = 1,
+		deblocking = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					-11.5,
+					44.1
+				},
+				{
+					-1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347108] = {
+		can_rotate = 0,
+		name = "Synthwave Record Shelf",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 1,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "guangpancp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/guangpancp2",
+		canputon = 0,
+		count = 1,
+		describe = "My record collection is super hot! Get ready for a killer playlist♪",
+		advice = 0,
+		tag = 1,
+		id = 347108,
+		deblocking = 1,
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347109] = {
+		can_rotate = 0,
+		name = "Synthwave Drum Set",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "jiazigucp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/jiazigucp2",
+		canputon = 0,
+		count = 1,
+		describe = "Boom, boom, badump! Boom, boom, badump! Boom, boom, badumptss!",
+		advice = 0,
+		tag = 1,
+		id = 347109,
+		deblocking = 1,
+		comfortable = 2,
+		size = {
+			4,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347110] = {
+		can_rotate = 0,
+		name = "Synthwave Guitar",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 1,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "jitacp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/jitacp2",
+		canputon = 0,
+		count = 1,
+		describe = "Rip those notes and become tonight's star!",
+		advice = 0,
+		tag = 1,
+		id = 347110,
+		deblocking = 1,
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347111] = {
+		can_rotate = 0,
+		name = "Synthwave Trash Can",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 1,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "lajitongcp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/lajitongcp2",
+		canputon = 0,
+		count = 1,
+		describe = "The empty cans go here! Don't litter on the dancefloor, baby!",
+		advice = 0,
+		tag = 1,
+		id = 347111,
+		deblocking = 1,
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347112] = {
+		can_rotate = 0,
+		name = "Synthwave Neon Sign",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "nihongdengcp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "When the lights go up, you know the party's getting heated!",
+		advice = 0,
+		id = 347112,
+		tag = 1,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			1,
+			4
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"nihongdengcp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347113] = {
+		can_rotate = 0,
+		name = "Synthwave DJuu",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "saibojiucp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Party signal synced. Let the happy times roll on, peep!",
+		advice = 0,
+		id = 347113,
+		tag = 1,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"saibojiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347114] = {
+		can_rotate = 0,
+		name = "Synthwave Sofa",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "shafacp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/shafacp2",
+		canputon = 0,
+		count = 1,
+		describe = "Rest for one song, and go dance for the next!",
+		advice = 0,
+		id = 347114,
+		tag = 1,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			5,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					20.5,
+					21.7
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347115] = {
+		can_rotate = 0,
+		name = "Synthwave Storage",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 3,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "shounaguicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Space-styled storage space. Surprisingly practical despite its groovy design.",
+		advice = 0,
+		id = 347115,
+		tag = 1,
+		comfortable = 3,
+		deblocking = 1,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shounaguicp2",
+				"normal",
+				{
+					"action",
+					true
+				}
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347116] = {
+		can_rotate = 0,
+		name = "Synthwave Pixeljuu",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "xiangsujiucp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "You can downsize it to 8x8, but it won't stop this bad boy's hardcore rhythm, peep!",
+		advice = 0,
+		id = 347116,
+		tag = 1,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			3,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"xiangsujiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347117] = {
+		can_rotate = 0,
+		name = "Synthwave Can Chair",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 1,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "yizicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/yizicp2",
+		canputon = 0,
+		count = 2,
+		describe = "Use it as a can, or another chair at the counter! Your choice!",
+		advice = 0,
+		id = 347117,
+		tag = 1,
+		comfortable = 1,
+		deblocking = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					-1.1,
+					65.8
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347118] = {
+		can_rotate = 0,
+		name = "Synthwave Table",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "zhuozicp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/zhuozicp2",
+		canputon = 0,
+		count = 1,
+		describe = "A table designed as a media player for max thematic cohesion, baby!",
+		advice = 0,
+		tag = 1,
+		id = 347118,
+		deblocking = 1,
+		comfortable = 2,
+		size = {
+			5,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347119] = {
+		can_rotate = 0,
+		name = "Synthwave Partyjuu",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 1,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "zuijiucp2icon",
+		spine_extra = "",
+		level = 1,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "I'm not drunk, peep! The floor's just shaking too much, peep!",
+		advice = 0,
+		id = 347119,
+		tag = 1,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"zuijiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347120] = {
+		advice = 0,
+		name = "Synthwave Stage",
+		count = 1,
+		type = 2,
+		dir = 0,
+		rarity = 4,
+		belong = 1,
+		is_get_time_note = 0,
+		is_3d_obj = 0,
+		gain_by = "",
+		themeId = 147,
+		icon = "wutaicp2icon",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		effect = "",
+		spine_combine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		id = 347120,
+		comfortable = 4,
+		describe = "The stage is set! You're tonight's star!",
+		dorm_id = 0,
+		tag = 7,
+		spine_action_replace = "",
+		size = {
+			10,
+			10
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"wutaicp2",
+				"normal"
+			},
+			{},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"dance"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		spine_extra = {
+			{
+				{},
+				{
+					0,
+					0
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		followBone = {
+			{
+				"char1",
+				1
+			},
+			{
+				"char2",
+				-1
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347301] = {
+		can_rotate = 1,
+		name = "Synthwave Lights",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 3,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "dengshicp2icon",
+		spine_extra = "",
+		level = 5,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Adds some pizzazz to the edges of the dance floor.",
+		advice = 0,
+		id = 347301,
+		tag = 5,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			6,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dengshicp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347302] = {
+		advice = 0,
+		name = "Synthwave Electric Door",
+		count = 1,
+		type = 6,
+		dir = 0,
+		rarity = 4,
+		belong = 2,
+		is_get_time_note = 0,
+		is_3d_obj = 0,
+		gain_by = "",
+		themeId = 147,
+		icon = "diandongmencp2icon",
+		deblocking = 1,
+		level = 5,
+		can_rotate = 0,
+		effect = "",
+		spine_combine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		id = 347302,
+		comfortable = 4,
+		describe = "Open the door and let the groovy heat wash over you.",
+		dorm_id = 0,
+		tag = 5,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			8,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"diandongmencp2B",
+				"normal"
+			},
+			{
+				"diandongmencp2T"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"walk"
+					}
+				},
+				{
+					nil,
+					1
+				},
+				{
+					0
+				}
+			},
+			{},
+			{
+				0,
+				0
+			},
+			{
+				1,
+				1
+			}
+		},
+		followBone = {
+			"char",
+			-1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347303] = {
+		can_rotate = 0,
+		name = "Synthwave Screen #1",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 2,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "dianziping1cp2icon",
+		spine_extra = "",
+		level = 5,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "A live signal from another planet! You wanna get in on this groovy interplanetary action?",
+		advice = 0,
+		id = 347303,
+		tag = 5,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			6,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dianziping1cp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347304] = {
+		can_rotate = 0,
+		name = "Synthwave Screen #2",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 2,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "dianziping2cp2icon",
+		spine_extra = "",
+		level = 5,
+		effect = "",
+		spine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		count = 1,
+		describe = "Even the pixelated manjuu want in on the groovy train!",
+		advice = 0,
+		id = 347304,
+		tag = 5,
+		comfortable = 2,
+		deblocking = 1,
+		size = {
+			4,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dianziping2cp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347305] = {
+		can_rotate = 0,
+		name = "Synthwave Wall Deco",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		is_get_time_note = 0,
+		belong = 2,
+		rarity = 2,
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		icon = "zhuangshihuacp2icon",
+		spine_extra = "",
+		level = 5,
+		effect = "",
+		spine_action_replace = "",
+		picture = "cp2/zhuangshihuacp2",
+		canputon = 0,
+		count = 1,
+		describe = "The UFO and pixel art motifs give the walls a groovy feel.",
+		advice = 0,
+		tag = 5,
+		id = 347305,
+		deblocking = 1,
+		comfortable = 2,
+		size = {
+			8,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
 		},
 		interAction_group = {}
 	}

@@ -98,6 +98,8 @@ pg.pay_data_display.all = {
 	9022,
 	9023,
 	9024,
+	9031,
+	9032,
 	100,
 	101,
 	102,
@@ -292,6 +294,9 @@ pg.pay_data_display.all = {
 	2097,
 	2098,
 	2099,
+	2100,
+	2101,
+	2102,
 	5011,
 	5012,
 	5013,
@@ -307,7 +312,9 @@ pg.pay_data_display.all = {
 	5026,
 	5027,
 	70001,
-	70002
+	70002,
+	70003,
+	80001
 }
 pg.pay_data_display.get_id_list_by_extra_service = {
 	[0] = {
@@ -409,6 +416,8 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9022,
 		9023,
 		9024,
+		9031,
+		9032,
 		100,
 		101,
 		102,
@@ -569,6 +578,9 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		2097,
 		2098,
 		2099,
+		2100,
+		2101,
+		2102,
 		5011,
 		5012,
 		5013,
@@ -622,7 +634,9 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 	},
 	[6] = {
 		70001,
-		70002
+		70002,
+		70003,
+		80001
 	}
 }
 pg.base = pg.base or {}
@@ -12302,6 +12316,276 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
+	pg.base.pay_data_display[9031] = {
+		picture = "fudai42",
+		name = "Bunny Blessings Lucky Bag A",
+		type = 1,
+		second_text = "Many Rewards",
+		tag = 2,
+		subject = "Bunny Blessings Lucky Bag A",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 2999,
+		descrip_extra = "*The contents of the Lucky Bag will be sent to your in-game inbox. Please remember to check it. \n*It is possible to obtain an outfit you already own. In such cases, you will instead receive Gems equivalent to the value of that outfit.",
+		limit_group = 0,
+		id = 9031,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.luckybag100",
+		extra_gem = 0,
+		descrip = "Contains a random Bunny Blessings Lucky Bag A skin and Gems x2027.",
+		airijp_id = "com.yostaren.azurlane.luckybag100",
+		name_display = "Bunny Blessings Lucky Bag A",
+		first_text = "Random Skin & Abundant Gems",
+		akashi_pick = 1,
+		skin_inquire_relation = 86235,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86235,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81250,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86235,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			}
+		}
+	}
+	pg.base.pay_data_display[9032] = {
+		picture = "fudai30",
+		name = "Maidly Service Lucky Box A Rerun",
+		type = 1,
+		second_text = "Many Rewards",
+		tag = 2,
+		subject = "Maidly Service Lucky Box A Rerun",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 2999,
+		descrip_extra = "*The contents of the Lucky Bag will be sent to your in-game inbox. Please remember to check it. \n*It is possible to obtain an outfit you already own. In such cases, you will instead receive Gems equivalent to the value of that outfit.",
+		limit_group = 0,
+		id = 9032,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.luckybag101",
+		extra_gem = 0,
+		descrip = "Contains a random Maidly Service Lucky Box A skin and Gems x2026.",
+		airijp_id = "com.yostaren.azurlane.luckybag101",
+		name_display = "Maidly Service Lucky Box A Rerun",
+		first_text = "Random Skin & Abundant Gems",
+		akashi_pick = 1,
+		skin_inquire_relation = 86222,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86222,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81230,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86222,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
 	pg.base.pay_data_display[100] = {
 		picture = "usfudai1",
 		name = "Nep's Lucky Bag ",
@@ -12754,6 +13038,8 @@ pg.base.pay_data_display = {}
 		limit_args = {},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[104] = {
 		picture = "fudai50",
 		name = "Santa's Lucky Sack (Daily)",
@@ -12975,8 +13261,6 @@ pg.base.pay_data_display = {}
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[106] = {
 		picture = "fudai52",
 		name = "Lunar New Year Lucky Bag (2019)",
@@ -24057,6 +24341,8 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[1027] = {
 		picture = "battlepass_1",
 		name = "Fair Winds Cruise Pass (2026.4)",
@@ -24229,8 +24515,6 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[1029] = {
 		picture = "battlepass_1",
 		name = "Fair Winds Cruise Pass (2026.8)",
@@ -31942,6 +32226,272 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[2100] = {
+		picture = "ui13",
+		name = "Battle UI Pack - Chocolate Tidings",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "Battle UI Pack - Chocolate Tidings",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 1199,
+		descrip_extra = "*After your purchase, the Pack will be sent to your mailbox.",
+		limit_group = 113,
+		id = 2100,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "",
+		extra_gem = 0,
+		descrip = "Contains the Battle UI - Chocolate Tidings theme.",
+		airijp_id = "",
+		name_display = "Battle UI Pack - Chocolate Tidings",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 0,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[2101] = {
+		picture = "ui13",
+		name = "Battle UI Pack - Chocolate Tidings (Basic)",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "Battle UI Pack - Chocolate Tidings (Basic)",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 1199,
+		descrip_extra = "*After your purchase, the Pack will be sent to your mailbox.",
+		limit_group = 113,
+		id = 2101,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.pack8v2",
+		extra_gem = 0,
+		descrip = "Contains the Battle UI - Chocolate Tidings theme and 1000 Coins.",
+		airijp_id = "com.yostaren.azurlane.pack8v2",
+		name_display = "Battle UI Pack - Chocolate Tidings (Basic)",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				1,
+				1000
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				1,
+				1000
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40093,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[2102] = {
+		picture = "ui13",
+		name = "Battle UI Pack - Chocolate Tidings (Premium)",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "Battle UI Pack - Chocolate Tidings (Premium)",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 3699,
+		descrip_extra = "*After your purchase, the Pack will be sent to your mailbox.",
+		limit_group = 113,
+		id = 2102,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.pack10v2",
+		extra_gem = 0,
+		descrip = "Contains the Battle UI - Chocolate Tidings theme and 3060 Gems.",
+		airijp_id = "com.yostaren.azurlane.pack10v2",
+		name_display = "Battle UI Pack - Chocolate Tidings (Premium)",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				14,
+				3060
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				14,
+				3060
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40094,
+				1
+			}
+		}
+	}
 	pg.base.pay_data_display[5011] = {
 		picture = "pack_day1",
 		name = "Daily Paid Pack (Day 1)",
@@ -32580,6 +33130,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[5021] = {
 		picture = "fengfanv4_day1",
 		name = "Tempesta Building Pack (Day 1)",
@@ -33030,8 +33582,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[5026] = {
 		picture = "fengfanv4_day6",
 		name = "Tempesta Building Pack (Day 6)",
@@ -33363,5 +33913,155 @@ end)()
 		},
 		limit_args = {},
 		drop_item = {}
+	}
+	pg.base.pay_data_display[70003] = {
+		picture = "",
+		name = "Fantastic Cinderella",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "Fantastic Cinderella",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 1999,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 70003,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 2799,
+		id_str = "com.yostaren.azurlane.pack68",
+		extra_gem = 0,
+		descrip = "Fantastic Cinderella",
+		airijp_id = "com.yostaren.azurlane.pack68",
+		display = "",
+		name_display = "Fantastic Cinderella",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				7,
+				801102,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[80001] = {
+		picture = "",
+		name = "A Dream Rippling in Dawnlight",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "A Dream Rippling in Dawnlight",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 499,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 80001,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.pack67",
+		extra_gem = 0,
+		descrip = "A Dream Rippling in Dawnlight",
+		airijp_id = "com.yostaren.azurlane.pack67",
+		display = "",
+		name_display = "A Dream Rippling in Dawnlight",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				34,
+				1,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {
+			{
+				34,
+				1,
+				1
+			}
+		}
 	}
 end)()

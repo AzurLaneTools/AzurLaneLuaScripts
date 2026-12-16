@@ -32,7 +32,8 @@ pg.item_data_battleui.all = {
 	208,
 	209,
 	210,
-	211
+	211,
+	212
 }
 pg.base = pg.base or {}
 pg.base.item_data_battleui = {}
@@ -501,6 +502,23 @@ pg.base.item_data_battleui = {}
 		desc = "Feathers of light drift down from above, and a dazzling halo illuminates the stage. Whether backstage or in front of the crowd, capture every moment of the angels' descent!",
 		id = 211,
 		icon = "211",
+		scene = {},
+		rare_display = {
+			1,
+			2,
+			3
+		}
+	}
+	pg.base.item_data_battleui[212] = {
+		name = "Chocolate Tidings",
+		key = "SkinElite_20261216",
+		display_icon = "ui_212",
+		unlock = "Buy the Battle UI Pack - Chocolate Tidings",
+		is_unlock = 1,
+		rare = 4,
+		desc = "The rich yet delicate fragrance of chocolate fills your screen, bringing a gentle surprise and a sweet atmosphere. It evokes the sensation of a throbbing heart on the verge of melting away.",
+		id = 212,
+		icon = "212",
 		scene = {},
 		rare_display = {
 			1,

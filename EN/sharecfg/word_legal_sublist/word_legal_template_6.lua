@@ -507,18 +507,7 @@ temp = function()
 			}
 		},
 		["怖"] = {
-			this = true,
-			["·"] = {
-				M = {
-					E = {
-						T = {
-							A = {
-								this = true
-							}
-						}
-					}
-				}
-			}
+			this = true
 		}
 	}
 end

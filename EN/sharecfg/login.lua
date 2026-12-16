@@ -91,6 +91,7 @@ pg.login.all = {
 	102,
 	105,
 	106,
+	108,
 	4001,
 	4002,
 	4003,
@@ -4013,6 +4014,42 @@ pg.base.login = {}
 					23,
 					59,
 					59
+				}
+			}
+		}
+	}
+	pg.base.login[108] = {
+		op_play = 0,
+		op_time = "stop",
+		effective_channel = 0,
+		id = 108,
+		login_static = "login_261216",
+		login_cri = "",
+		bgm = "",
+		date = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					16,
+					0,
+					0
 				}
 			}
 		}

@@ -5,6 +5,7 @@ slot3 = 3
 slot4 = 1
 slot0.RANDOM_FLAG_SHIP_PAGE = 2
 slot0.EDUCATE_CHAR_SLOT_ID = 6
+slot0.CG_CHAR_SLOT_ID = 7
 slot0.ON_BEGIN_DRAG_CARD = "PlayerVitaeShipsPage:ON_BEGIN_DRAG_CARD"
 slot0.ON_DRAGING_CARD = "PlayerVitaeShipsPage:ON_DRAGING_CARD"
 slot0.ON_DRAG_END_CARD = "PlayerVitaeShipsPage:ON_DRAG_END_CARD"
@@ -21,13 +22,17 @@ slot0.GetSlotIndexList = function()
 		table.insert(slot2, uv0.EDUCATE_CHAR_SLOT_ID)
 	end
 
+	if NewEducateHelper.GetCGCharSlotMaxCnt() > 0 then
+		table.insert(slot2, uv0.CG_CHAR_SLOT_ID)
+	end
+
 	return slot2
 end
 
 slot0.GetAllUnlockSlotCnt = function()
 	slot0, slot1 = uv0.GetSlotMaxCnt()
 
-	return slot1 + NewEducateHelper.GetEducateCharSlotMaxCnt()
+	return slot1 + NewEducateHelper.GetEducateCharSlotMaxCnt() + NewEducateHelper.GetCGCharSlotMaxCnt()
 end
 
 slot0.GetSlotMaxCnt = function()
@@ -141,9 +146,20 @@ slot0.OnLoaded = function(slot0)
 	slot0.nativeBtnOff = slot0.nativeBtn:Find("off")
 	slot0.getMailBtn = slot0._tf:Find("get_mail")
 	slot0.educateCharTr = slot0._tf:Find("educate_char")
+
+	setActive(slot0._tf:Find("educate_char/shipCard/settings/panel"), false)
+
 	slot0.educateCharSettingList = UIItemList.New(slot0._tf:Find("educate_char/shipCard/settings/panel"), slot0._tf:Find("educate_char/shipCard/settings/panel/tpl"))
 	slot0.educateCharSettingBtn = slot0._tf:Find("educate_char/shipCard/settings/tpl")
 	slot0.educateCharTrTip = slot0.educateCharTr:Find("tip")
+	slot0.cgCharTr = slot0._tf:Find("cg_char")
+
+	setActive(slot0._tf:Find("cg_char/shipCard/settings/panel"), false)
+
+	slot0.cgCharSettingList = UIItemList.New(slot0._tf:Find("cg_char/shipCard/settings/panel"), slot0._tf:Find("cg_char/shipCard/settings/panel/tpl"))
+	slot0.cgCharSettingBtn = slot0._tf:Find("cg_char/shipCard/settings/tpl")
+
+	setText(findTF(slot0.cgCharTr, "addCard/desc/Text"), i18n("cg_skin_title"))
 
 	if LOCK_EDUCATE_SYSTEM then
 		setActive(slot0.educateCharTr, false)
@@ -165,6 +181,10 @@ slot0.OnLoaded = function(slot0)
 		[uv0] = PlayerVitaeEducateShipCard.New(slot0._tf:Find("educate_char/shipCard"), slot0.event),
 		[uv1] = PlayerVitaeEducateAddCard.New(slot0._tf:Find("educate_char/addCard"), slot0.event),
 		[uv2] = PlayerVitaeEducateLockCard.New(slot0._tf:Find("educate_char/lockCard"), slot0.event)
+	}
+	slot0.cgCharCards = {
+		[uv0] = PlayerVitaeCgShipCard.New(slot0._tf:Find("cg_char/shipCard"), slot0.event),
+		[uv1] = PlayerVitaeCgAddCard.New(slot0._tf:Find("cg_char/addCard"), slot0.event)
 	}
 	slot0.tip = slot0._tf:Find("tip"):GetComponent(typeof(Text))
 	slot0.flagShipMark = slot0._tf:Find("flagship")
@@ -380,6 +400,9 @@ slot0.OnInit = function(slot0)
 	onButton(slot0, slot0.educateCharSettingBtn, function ()
 		setActive(uv0.educateCharSettingList.container, not isActive(uv0.educateCharSettingList.container))
 	end, SFX_PANEL)
+	onButton(slot0, slot0.cgCharSettingBtn, function ()
+		setActive(uv0.cgCharSettingList.container, not isActive(uv0.cgCharSettingList.container))
+	end, SFX_PANEL)
 	onButton(slot0, slot0.settingSeceneBtn, function ()
 		uv0.contextData.showSelectCharacters = true
 
@@ -409,6 +432,7 @@ slot0.Update = function(slot0)
 
 	slot0:SwitchToPage(slot0.randomFlag and slot0.nativeFlag and uv0 or getProxy(SettingsProxy):IsOpenRandomFlagShip() and uv1 or uv0)
 	slot0:UpdateEducateChar()
+	slot0:UpdateCgChar()
 	slot0:UpdateGetMailBtn()
 	slot0:Show()
 end
@@ -417,6 +441,11 @@ slot0.UpdateEducateChar = function(slot0)
 	slot0:UpdateEducateCharSettings()
 	slot0:UpdateEducateSlot()
 	slot0:UpdateEducateCharTrTip()
+end
+
+slot0.UpdateCgChar = function(slot0)
+	slot0:UpdateCgCharSettings()
+	slot0:UpdateCgSlot()
 end
 
 slot0.UpdateEducateCharTrTip = function(slot0)
@@ -433,6 +462,14 @@ slot6 = function()
 	end
 
 	return uv2
+end
+
+slot7 = function()
+	if getProxy(PlayerProxy):getRawData():ExistCgChar() then
+		return uv0
+	end
+
+	return uv1
 end
 
 slot0.UpdateEducateSlot = function(slot0)
@@ -452,32 +489,72 @@ slot0.UpdateEducateSlot = function(slot0)
 	slot2:Flush()
 end
 
+slot0.UpdateCgSlot = function(slot0)
+	slot1 = uv0()
+	slot2 = nil
+
+	for slot6, slot7 in pairs(slot0.cgCharCards) do
+		slot8 = slot6 == slot1
+
+		slot7:ShowOrHide(slot8)
+
+		if slot8 then
+			slot2 = slot7
+		end
+	end
+
+	slot2:Flush()
+end
+
 slot0.UpdateEducateCharSettings = function(slot0)
 	slot1 = getProxy(SettingsProxy)
-	slot4 = slot0.educateCharSettingList
 
-	slot4:make(function (slot0, slot1, slot2)
+	slot0.educateCharSettingList:make(function (slot0, slot1, slot2)
 		if slot0 == UIItemList.EventUpdate then
 			setText(slot2:Find("Text"), i18n("flagship_display_mode_" .. uv0[slot1 + 1]))
 			onButton(uv1, slot2, function ()
 				uv0:SetFlagShipDisplayMode(uv1)
-				uv2()
-				setActive(uv3.educateCharSettingList.container, false)
+				uv2:UpdateDisplayBtn()
+				setActive(uv2.educateCharSettingList.container, false)
 			end, SFX_PANEL)
 			setActive(slot2:Find("line"), slot1 + 1 ~= #uv0)
 		end
 	end)
-
-	slot4 = slot0.educateCharSettingList
-
-	slot4:align(#{
-		FlAG_SHIP_DISPLAY_ONLY_SHIP,
+	slot0.educateCharSettingList:align(#{
+		FlAG_SHIP_DISPLAY_NO_EDUCATECHAR,
 		FlAG_SHIP_DISPLAY_ONLY_EDUCATECHAR,
 		FlAG_SHIP_DISPLAY_ALL
 	})
-	(function ()
-		setText(uv1.educateCharSettingBtn:Find("Text"), i18n("flagship_display_mode_" .. uv0:GetFlagShipDisplayMode()))
-	end)()
+	slot0:UpdateDisplayBtn()
+end
+
+slot0.UpdateDisplayBtn = function(slot0)
+	slot1 = getProxy(SettingsProxy)
+
+	setText(slot0.educateCharSettingBtn:Find("Text"), i18n("flagship_display_mode_" .. slot1:GetFlagShipDisplayMode()))
+	setText(slot0.cgCharSettingBtn:Find("Text"), i18n("flagship_display_mode_cg_" .. slot1:GetFlagCgShipDisplayMode()))
+end
+
+slot0.UpdateCgCharSettings = function(slot0)
+	slot1 = getProxy(SettingsProxy)
+
+	slot0.cgCharSettingList:make(function (slot0, slot1, slot2)
+		if slot0 == UIItemList.EventUpdate then
+			setText(slot2:Find("Text"), i18n("flagship_display_mode_cg_" .. uv0[slot1 + 1]))
+			onButton(uv1, slot2, function ()
+				uv0:SetFlagCgShipDisplayMode(uv1)
+				uv2:UpdateDisplayBtn()
+				setActive(uv2.cgCharSettingList.container, false)
+			end, SFX_PANEL)
+			setActive(slot2:Find("line"), slot1 + 1 ~= #uv0)
+		end
+	end)
+	slot0.cgCharSettingList:align(#{
+		FlAG_SHIP_DISPLAY_NO_CG,
+		FlAG_SHIP_DISPLAY_ONLY_CG,
+		FlAG_SHIP_DISPLAY_ALL_CG
+	})
+	slot0:UpdateDisplayBtn()
 end
 
 slot0.SwitchToPage = function(slot0, slot1)

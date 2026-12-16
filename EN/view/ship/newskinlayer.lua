@@ -207,6 +207,24 @@ slot0.didEnter = function(slot0)
 	slot0.sameShipVOs = slot0:GetShips(slot0.contextData.skinId)
 
 	slot0:onSwitch(slot0.changeSkinBtn, #slot0.sameShipVOs > 0)
+	slot0:DoNpcSkinTip(slot0.contextData.skinId)
+end
+
+slot0.DoNpcSkinTip = function(slot0, slot1)
+	slot3, slot4 = ShipSkin.New({
+		id = slot1
+	}):AvailableForNpc()
+
+	if slot3 then
+		if not getProxy(ActivityProxy):RawGetActivityById(slot4.activityNpc) or slot5:isEnd() then
+			return
+		end
+
+		slot7 = MainNpcFlagShipExpirationReminder.New()
+
+		slot7:ShowMsgBox(slot5.id, slot5:GetLeftDay(), function ()
+		end)
+	end
 end
 
 slot0.GetShips = function(slot0, slot1)

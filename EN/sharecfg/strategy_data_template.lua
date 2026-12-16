@@ -178,6 +178,7 @@ pg.strategy_data_template.all = {
 	10031,
 	10032,
 	10033,
+	80110,
 	200000,
 	200003,
 	200006,
@@ -390,6 +391,11 @@ pg.strategy_data_template.all = {
 	201928,
 	201935,
 	201940,
+	201983,
+	201985,
+	201986,
+	201987,
+	201988,
 	205001,
 	205002,
 	205003,
@@ -425,7 +431,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[1] = {
 		buff_id = 100,
 		name = "Single Line Assault",
-		desc = "Your fleet has 15% increased Firepower and Torpedo, and 10% reduced Evasion.",
+		desc = "During the next battle, increases the Vanguard fleet's FP and TRP by 15.0% but reduces their EVA by 10.0%.",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -436,7 +442,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[2] = {
 		buff_id = 110,
 		name = "Double Line Advance",
-		desc = "Your fleet Evasion has increased by 30%, while Firepower and Torpedo has reduced by 5%.",
+		desc = "During the next battle, increases the Vanguard fleet's EVA by 30.0% but reduces their FP and TRP by 5.0%.",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -2381,6 +2387,19 @@ end)()
 		icon = "10033",
 		arg = {}
 	}
+	pg.base.strategy_data_template[80110] = {
+		buff_id = 153219,
+		name = "Dash of Romance",
+		desc = "During the next battle, increases the Vanguard fleet's EVA by 40.0% but reduces their FP by 8.0%.",
+		type = 11,
+		iconSize = "",
+		buff_type = 0,
+		id = 80110,
+		icon = "80110",
+		arg = {
+			80110
+		}
+	}
 	pg.base.strategy_data_template[200000] = {
 		buff_id = 200000,
 		name = "Air Armada Support",
@@ -2656,6 +2675,8 @@ end)()
 		icon = "200081",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[200082] = {
 		buff_id = 0,
 		name = "The Desolate Capital",
@@ -2667,8 +2688,6 @@ end)()
 		icon = "200082",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[200083] = {
 		buff_id = 0,
 		name = "The Central Foundation",
@@ -3817,6 +3836,8 @@ Enemies deal significantly more DMG. Their shells ignore shields and penetrate t
 		icon = "201193",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[201194] = {
 		buff_id = 201194,
 		name = "IB-50 Pterosaurs",
@@ -3828,8 +3849,6 @@ Enemies deal significantly more DMG. Their shells ignore shields and penetrate t
 		icon = "201194",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[201197] = {
 		buff_id = 201197,
 		name = "Eternal Star",
@@ -4933,6 +4952,78 @@ The <color=#92fc63>DMG reduction/evasion effects</color> of the following gear o
 		icon = "200908",
 		arg = {}
 	}
+	pg.base.strategy_data_template[201983] = {
+		buff_id = 201983,
+		name = "Conjunction Point Support",
+		desc = "Conjunction Point deployment and support operations are complete. During battle, increases all stats of allied ships by 3.0%; additionally increases Royal Navy, Iris Libre, and Vichya Dominion ships' stats by 2.0% and restores 1.0% of their Max HP at the start of battle.",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201983,
+		icon = "201983",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201985] = {
+		buff_id = 0,
+		name = "Class R Mimic Entity",
+		desc = "When Class R Mimic Entities are destroyed, they will release [Class R Mimic Entity], granting [Class R Mimic Entity] to nearby Class R Mimic Entities.\n\n––\"So, you've noticed the existence of Class R Mimic Entities. Hey, are Class R Mimic Entities cute~?\"",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201985,
+		icon = "201985",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201986] = {
+		buff_id = 201986,
+		name = "Pandora's Gift",
+		desc = "Due to the effects of a mysterious shockwave, all allied META ships' stats are reduced by 3.0% while enemy META ships and Class R Mimic Entities' stats are increased by 3.0%.\n––Give in. Accept Pandora's gift.",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201986,
+		icon = "201986",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201987] = {
+		buff_id = 0,
+		name = "Challenge Mode",
+		desc = [[
+During battle, Normandie unleashes two types of spear attacks.
+1) Piercing Thrust: Normandie's spear thrusts in a straight line at a target, <color=#92fc63>leaves the screen, then locks on that target again upon return</color>.
+2) Orbital Crash: Normandie's spear falls from the sky, dealing <color=#92fc63>impact damage and creating a damaging zone</color>. Ships hit by either part of this attack are inflicted with the [Ordershaper] debuff, <color=#92fc63>reducing their SPD by 30.0% and increasing their DMG taken by 40.0% for 8s</color>.
+The above returning lock-on attack and the damaging zone attack <color=#ffff00>affects both allies and enemies</color>.]],
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201987,
+		icon = "200908",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201988] = {
+		buff_id = 0,
+		name = "Challenge Mode",
+		desc = [[
+During battle, Normandie unleashes two types of spear attacks.
+1) Piercing Thrust: Normandie's spear thrusts in a straight line at a target, <color=#92fc63>leaves the screen, then locks on that target again upon return</color>.
+2) Orbital Crash: Normandie's spear falls from the sky, dealing <color=#92fc63>impact damage and creating a damaging zone</color>. Ships hit by either part of this attack are inflicted with the [Ordershaper] debuff, <color=#92fc63>reducing their SPD by 30.0% and increasing their DMG taken by 40.0% for 8s</color>.
+The above returning lock-on attack and the damaging zone attack <color=#ffff00>affects both allies and enemies</color>.
+
+- Hard Mode Details -
+The hitbox of your Vanguard fleet is <color=#92fc63>limited to only the frontmost ship, and the size of the hitbox is also significantly reduced</color>.
+When your ship is hit, it will become invulnerable for a short period of time.
+
+Enemy DMG dealt is <color=#ffc038>significantly increased</color>. Enemy projectiles cannot be nullified by airstrikes; however, when an ally launches an airstrike, the frontmost ship of the Vanguard fleet becomes invulnerable for 3s.
+
+The <color=#92fc63>DMG reduction/evasion effects</color> of the following gear or skills are rendered ineffective:
+[Fiercer When Cornered], [Operation Rainbow], [Eleventh Hour], [I Will Not Yield!]]],
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201988,
+		icon = "200908",
+		arg = {}
+	}
 	pg.base.strategy_data_template[205001] = {
 		buff_id = 205001,
 		name = "活动关卡标志A",
@@ -5021,6 +5112,8 @@ The <color=#92fc63>DMG reduction/evasion effects</color> of the following gear o
 		icon = "buff_yumia_1",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[300002] = {
 		buff_id = 0,
 		name = "Core Level 2",
@@ -5087,8 +5180,6 @@ The <color=#92fc63>DMG reduction/evasion effects</color> of the following gear o
 		icon = "buff_yumia_3",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[300008] = {
 		buff_id = 0,
 		name = "Core Level 4",

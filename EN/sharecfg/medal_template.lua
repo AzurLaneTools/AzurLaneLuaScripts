@@ -138,7 +138,8 @@ pg.medal_template.all = {
 	200221,
 	200231,
 	200241,
-	200251
+	200251,
+	200261
 }
 pg.base = pg.base or {}
 pg.base.medal_template = {}
@@ -3116,6 +3117,27 @@ A medal based on the Anchorage National Observatory.
 		rank = 1,
 		id = 200251,
 		explain1 = "The Transfer Student of Veritas Academy",
+		explain2 = "Event"
+	}
+	pg.base.medal_template[200261] = {
+		target_id = "51227",
+		name = "Battle for the Conjunction Commemorative Medal",
+		target_num = 8,
+		type = 0,
+		is_out_of_print = 0,
+		count_inherit = 0,
+		desc = "A medal awarded by the Azur Lane headquarters to commemorate the great victory achieved at Test Site SQ-3770. At the end of the story, the Hero and their companions emerged triumphant.",
+		next = 0,
+		icon = "9261",
+		page = 2,
+		target_type = 131,
+		start = 0,
+		hide = 0,
+		label = "l_9261",
+		condition = "Collect 8 stickers in To You, My Hero.",
+		rank = 1,
+		id = 200261,
+		explain1 = "To You, My Hero",
 		explain2 = "Event"
 	}
 end)()
