@@ -252,6 +252,19 @@ slot0.IslandPageIdLinks = {
 		slot0.ISLAND_BAR_TASK_ACT_ID
 	}
 }
+slot0.PAGE_SYNC_REASON = {
+	GMT_LEVEL_LIMIT = "gmt_level_limit",
+	PLAYER_LEVEL_UP = "player_level_up"
+}
+slot0.PageSyncPolicy = {
+	[slot0.PAGE_SYNC_REASON.GMT_LEVEL_LIMIT] = {
+		closeOpened = true,
+		tip = "activity_level_limit_close"
+	},
+	[slot0.PAGE_SYNC_REASON.PLAYER_LEVEL_UP] = {
+		closeOpened = false
+	}
+}
 
 slot0.GetLatestPermanentActivityIds = function()
 	slot0 = {}

@@ -76,7 +76,7 @@ slot0.setShip = function(slot0, slot1)
 			return
 		end
 
-		setActive(uv0.npcFlagTF, uv1:isActivityNpc())
+		UpdateNpcTag(uv0.npcFlagTF, uv1)
 		uv0:setToggleEnable()
 
 		uv0.isSpBg = pg.ship_skin_template[uv0.shipVO:getSkinId()].rarity_bg and slot0.rarity_bg ~= ""

@@ -138,7 +138,8 @@ pg.medal_template.all = {
 	200221,
 	200231,
 	200241,
-	200251
+	200251,
+	200261
 }
 pg.base = pg.base or {}
 pg.base.medal_template = {}
@@ -3116,6 +3117,27 @@ end)()
 		rank = 1,
 		id = 200251,
 		explain1 = "「真理学園の転校生」",
+		explain2 = "イベント"
+	}
+	pg.base.medal_template[200261] = {
+		target_id = "51227",
+		name = "合流点戦役紀念勲章",
+		target_num = 8,
+		type = 0,
+		is_out_of_print = 0,
+		count_inherit = 0,
+		desc = "実験場SQ-3770で収めた偉大なる勝利を紀念するために、アズールレーンが叙勲した紀念勲章。主人公とその仲間たちが、物語の最後に勝利を得た。",
+		next = 0,
+		icon = "9261",
+		page = 2,
+		target_type = 131,
+		start = 0,
+		hide = 0,
+		label = "l_9261",
+		condition = "「私の主人公へ」のステッカーを8個集める",
+		rank = 1,
+		id = 200261,
+		explain1 = "「私の主人公へ」",
 		explain2 = "イベント"
 	}
 end)()

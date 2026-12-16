@@ -230,6 +230,12 @@ pg.expedition_data_by_map.all = {
 	2070002,
 	2070003,
 	2070004,
+	2080001,
+	2080002,
+	2080011,
+	2080012,
+	2080025,
+	2080026,
 	2100000,
 	2100001,
 	2100010,
@@ -503,6 +509,8 @@ pg.expedition_data_by_map.get_id_list_by_type = {
 		2060002,
 		2070001,
 		2070002,
+		2080001,
+		2080002,
 		2100000,
 		2100001,
 		2100020,
@@ -630,6 +638,8 @@ pg.expedition_data_by_map.get_id_list_by_type = {
 		2050012,
 		2060011,
 		2060012,
+		2080011,
+		2080012,
 		2100010,
 		2100011,
 		2100030,
@@ -775,7 +785,9 @@ pg.expedition_data_by_map.get_id_list_by_type = {
 		2060025,
 		2060026,
 		2070003,
-		2070004
+		2070004,
+		2080025,
+		2080026
 	},
 	[9] = {
 		70000
@@ -17680,6 +17692,595 @@ end)()
 			576
 		}
 	}
+	pg.base.expedition_data_by_map[2080001] = {
+		map = 2080001,
+		name = "私の主人公へ·前編|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 4,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_2080001",
+		ani_controller = "",
+		default_background = "bg_zhuiluo_2",
+		on_activity = 51211,
+		map_name = "levelscene_mapselect_part1",
+		cloud_suffix = "",
+		story_inactive_color = "162443",
+		bgm = "theme-normandy",
+		ui_type = 10,
+		bg = "Map_2080001",
+		destory_icon_suffix = "blue",
+		default_bgm = "Story-darkplan",
+		uifx = "",
+		bind_map = 2080011,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2080001,
+				2080021
+			},
+			{
+				2080002,
+				2080022
+			},
+			{
+				2080003,
+				2080023
+			}
+		},
+		story_id = {
+			601,
+			602,
+			603,
+			604,
+			605,
+			606,
+			607,
+			608,
+			609,
+			610,
+			611,
+			612,
+			613,
+			614,
+			615,
+			616,
+			617,
+			618,
+			619,
+			620,
+			621,
+			622,
+			623,
+			624,
+			625,
+			626,
+			627,
+			628,
+			629,
+			630,
+			631,
+			632,
+			633,
+			634,
+			635,
+			636
+		}
+	}
+	pg.base.expedition_data_by_map[2080002] = {
+		map = 2080002,
+		name = "私の主人公へ·後編|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 4,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_2080002",
+		ani_controller = "",
+		default_background = "bg_zhuiluo_2",
+		on_activity = 51211,
+		map_name = "levelscene_mapselect_part2",
+		cloud_suffix = "",
+		story_inactive_color = "162443",
+		bgm = "theme-lefantasque-dream",
+		ui_type = 10,
+		bg = "Map_2080001",
+		destory_icon_suffix = "blue",
+		default_bgm = "Story-darkplan",
+		uifx = "",
+		bind_map = 2080012,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2080004,
+				2080024
+			},
+			{
+				2080005,
+				2080025
+			},
+			{
+				2080006,
+				2080026
+			}
+		},
+		story_id = {
+			601,
+			602,
+			603,
+			604,
+			605,
+			606,
+			607,
+			608,
+			609,
+			610,
+			611,
+			612,
+			613,
+			614,
+			615,
+			616,
+			617,
+			618,
+			619,
+			620,
+			621,
+			622,
+			623,
+			624,
+			625,
+			626,
+			627,
+			628,
+			629,
+			630,
+			631,
+			632,
+			633,
+			634,
+			635,
+			636
+		}
+	}
+	pg.base.expedition_data_by_map[2080011] = {
+		map = 2080011,
+		name = "私の主人公へ·前編|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 5,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_2080001",
+		ani_controller = "",
+		default_background = "bg_zhuiluo_2",
+		on_activity = 51211,
+		map_name = "levelscene_mapselect_part1",
+		cloud_suffix = "",
+		story_inactive_color = "162443",
+		bgm = "theme-normandy",
+		ui_type = 10,
+		bg = "Map_2080001",
+		destory_icon_suffix = "blue",
+		default_bgm = "Story-darkplan",
+		uifx = "",
+		bind_map = 2080001,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2080001,
+				2080021
+			},
+			{
+				2080002,
+				2080022
+			},
+			{
+				2080003,
+				2080023
+			}
+		},
+		story_id = {
+			601,
+			602,
+			603,
+			604,
+			605,
+			606,
+			607,
+			608,
+			609,
+			610,
+			611,
+			612,
+			613,
+			614,
+			615,
+			616,
+			617,
+			618,
+			619,
+			620,
+			621,
+			622,
+			623,
+			624,
+			625,
+			626,
+			627,
+			628,
+			629,
+			630,
+			631,
+			632,
+			633,
+			634,
+			635,
+			636
+		}
+	}
+	pg.base.expedition_data_by_map[2080012] = {
+		map = 2080012,
+		name = "私の主人公へ·後編|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 5,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_2080002",
+		ani_controller = "",
+		default_background = "bg_zhuiluo_2",
+		on_activity = 51211,
+		map_name = "levelscene_mapselect_part2",
+		cloud_suffix = "",
+		story_inactive_color = "162443",
+		bgm = "theme-lefantasque-dream",
+		ui_type = 10,
+		bg = "Map_2080001",
+		destory_icon_suffix = "blue",
+		default_bgm = "Story-darkplan",
+		uifx = "",
+		bind_map = 2080002,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2080004,
+				2080024
+			},
+			{
+				2080005,
+				2080025
+			},
+			{
+				2080006,
+				2080026
+			}
+		},
+		story_id = {
+			601,
+			602,
+			603,
+			604,
+			605,
+			606,
+			607,
+			608,
+			609,
+			610,
+			611,
+			612,
+			613,
+			614,
+			615,
+			616,
+			617,
+			618,
+			619,
+			620,
+			621,
+			622,
+			623,
+			624,
+			625,
+			626,
+			627,
+			628,
+			629,
+			630,
+			631,
+			632,
+			633,
+			634,
+			635,
+			636
+		}
+	}
+	pg.base.expedition_data_by_map[2080025] = {
+		map = 2080025,
+		name = "私の主人公へ·SP|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 8,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_2080003",
+		ani_controller = "",
+		default_background = "bg_zhuiluo_2",
+		on_activity = 51211,
+		map_name = "levelscene_mapselect_sp",
+		cloud_suffix = "",
+		story_inactive_color = "162443",
+		bgm = "battle-holyiris-union",
+		ui_type = 10,
+		bg = "Map_2080003",
+		destory_icon_suffix = "blue",
+		default_bgm = "Story-darkplan",
+		uifx = "",
+		bind_map = 2080011,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2080041
+			}
+		},
+		story_id = {
+			601,
+			602,
+			603,
+			604,
+			605,
+			606,
+			607,
+			608,
+			609,
+			610,
+			611,
+			612,
+			613,
+			614,
+			615,
+			616,
+			617,
+			618,
+			619,
+			620,
+			621,
+			622,
+			623,
+			624,
+			625,
+			626,
+			627,
+			628,
+			629,
+			630,
+			631,
+			632,
+			633,
+			634,
+			635,
+			636
+		}
+	}
+	pg.base.expedition_data_by_map[2080026] = {
+		map = 2080026,
+		name = "私の主人公へ·EX|| ||CHAPTER EX||E.X.",
+		pos_type = 0,
+		type = 8,
+		anchor = "",
+		title = "EX",
+		drop_by_map_display = "",
+		level_limit = 1,
+		enter_story = "",
+		animtor = 1,
+		guide_id = "",
+		ani_name = "Map_2080003",
+		ani_controller = "",
+		default_background = "bg_zhuiluo_2",
+		on_activity = 51211,
+		map_name = "levelscene_mapselect_ex",
+		cloud_suffix = "",
+		story_inactive_color = "162443",
+		bgm = "theme-maxiImmelmann-ironbloodmeta",
+		ui_type = 10,
+		bg = "Map_2080003",
+		destory_icon_suffix = "blue",
+		default_bgm = "Story-darkplan",
+		uifx = "",
+		bind_map = 2080012,
+		clouds_pos = {
+			{
+				332,
+				271
+			},
+			{
+				896,
+				110
+			},
+			{
+				-280,
+				0
+			},
+			{
+				990,
+				-90
+			},
+			{
+				0,
+				-465
+			}
+		},
+		chapterGroups = {
+			{
+				2080051,
+				2080052
+			}
+		},
+		story_id = {
+			601,
+			602,
+			603,
+			604,
+			605,
+			606,
+			607,
+			608,
+			609,
+			610,
+			611,
+			612,
+			613,
+			614,
+			615,
+			616,
+			617,
+			618,
+			619,
+			620,
+			621,
+			622,
+			623,
+			624,
+			625,
+			626,
+			627,
+			628,
+			629,
+			630,
+			631,
+			632,
+			633,
+			634,
+			635,
+			636
+		}
+	}
 	pg.base.expedition_data_by_map[2100000] = {
 		map = 2100000,
 		name = "『紅染の来訪者』-前編|| ||CHAPTER EX||E.X.",
@@ -21064,6 +21665,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.expedition_data_by_map[2100341] = {
 		map = 2100341,
 		name = "照らす螺旋の鏡海·前編|| ||CHAPTER EX||E.X.",
@@ -21370,8 +21973,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.expedition_data_by_map[2100371] = {
 		map = 2100371,
 		name = "暁射す氷華の嵐·前編|| ||CHAPTER EX||E.X.",

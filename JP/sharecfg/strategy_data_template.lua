@@ -177,6 +177,7 @@ pg.strategy_data_template.all = {
 	10031,
 	10032,
 	10033,
+	80110,
 	200000,
 	200003,
 	200006,
@@ -389,6 +390,11 @@ pg.strategy_data_template.all = {
 	201928,
 	201935,
 	201940,
+	201983,
+	201985,
+	201986,
+	201987,
+	201988,
 	205001,
 	205002,
 	205003,
@@ -424,7 +430,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[1] = {
 		buff_id = 100,
 		name = "単縦陣",
-		desc = "次の戦闘で、全艦火力・雷装+15%、回避-10%。",
+		desc = "次の戦闘中、味方前衛艦隊の火力・雷装が15%アップするが、回避が10％ダウン",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -435,7 +441,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[2] = {
 		buff_id = 110,
 		name = "複縦陣",
-		desc = "次の戦闘で、全艦回避+30%、火力・雷装-5%。",
+		desc = "次の戦闘中、味方前衛艦隊の回避が30%アップするが、火力・雷装が5％ダウン",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -2367,6 +2373,19 @@ end)()
 		icon = "10033",
 		arg = {}
 	}
+	pg.base.strategy_data_template[80110] = {
+		buff_id = 153219,
+		name = "ちょいロマン物語",
+		desc = "次の戦闘中、味方前衛艦隊の回避が40％アップし、火力が8%ダウンする",
+		type = 11,
+		iconSize = "",
+		buff_type = 0,
+		id = 80110,
+		icon = "80110",
+		arg = {
+			80110
+		}
+	}
 	pg.base.strategy_data_template[200000] = {
 		buff_id = 200000,
 		name = "飛行船団支援",
@@ -2653,6 +2672,8 @@ end)()
 		icon = "200082",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[200083] = {
 		buff_id = 0,
 		name = "中枢の拠",
@@ -2664,8 +2685,6 @@ end)()
 		icon = "200083",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[200084] = {
 		buff_id = 0,
 		name = "サイレントシックル",
@@ -3819,6 +3838,8 @@ META艦船など一部の艦船は侵食レベルによる被ダメージアッ�
 		icon = "201194",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[201197] = {
 		buff_id = 201197,
 		name = "エターナル・スター",
@@ -3830,8 +3851,6 @@ META艦船など一部の艦船は侵食レベルによる被ダメージアッ�
 		icon = "201197",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[201198] = {
 		buff_id = 0,
 		name = "外なる獣の群れ",
@@ -4919,6 +4938,71 @@ META艦船：【侵食】1個につき、自身が<color=#92fc63>受けるダメ
 		icon = "200908",
 		arg = {}
 	}
+	pg.base.strategy_data_template[201983] = {
+		buff_id = 201983,
+		name = "合流点支援",
+		desc = "「合流点」展開、支援体制確立完了。戦闘中、味方艦隊の艦船の全ステータスが3％アップする；ロイヤル・アイリス・ヴィシア艦船はさらに全ステータス2％アップし、戦闘開始時耐久が上限の1％分回復する",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201983,
+		icon = "201983",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201985] = {
+		buff_id = 0,
+		name = "R型偽相体",
+		desc = "「R型偽相体」が撃破された場合、「R型偽相体」が放出され、周りの「R型偽相体」に「R型偽相体」を提供する。\n\n——「R型偽相体」の存在に気づいたんだ。「R型偽相体」はかわいい？",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201985,
+		icon = "201985",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201986] = {
+		buff_id = 201986,
+		name = "パンドラの贈り物",
+		desc = "謎の衝撃の影響により、味方META艦船の全ステータスが3％ダウンし、敵のMETA艦船が与えるダメージ・受けるダメージが3％アップ、R型擬相体の全ステータスが3％アップ。\n——受け取って。パンドラからの贈り物を",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201986,
+		icon = "201986",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201987] = {
+		buff_id = 0,
+		name = "チャレンジモード",
+		desc = "戦闘中、ノルマンディーは槍で2種類の攻撃を繰り出す。\n直接投射：槍が一度目標に向けて直線で突っ切り、<color=#92fc63>視界外に出てから、戻った後</color>目標を攻撃する；落下攻撃：槍は空から<color=#92fc63>落下して攻撃を行い、その後スリップダメージエリアを生成する</color>。これらの攻撃が命中した艦船は【秩序再創】状態になり、<color=#92fc63>8秒間速力が30％ダウンし、さらに受けるダメージが40%アップ</color>。\n投射攻撃とスリップダメージエリアは<color=#ffff00>敵にも有効</color>。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201987,
+		icon = "200908",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201988] = {
+		buff_id = 0,
+		name = "チャレンジモード",
+		desc = [[
+戦闘中、ノルマンディーは槍で2種類の攻撃を繰り出す。
+直接投射：槍が一度目標に向けて直線で突っ切り、<color=#92fc63>視界外に出てから、戻った後</color>目標を攻撃する；落下攻撃：槍は空から<color=#92fc63>落下して攻撃を行い、その後スリップダメージエリアを生成する</color>。これらの攻撃が命中した艦船は【秩序再創】状態になり、<color=#92fc63>8秒間速力が30％ダウンし、さらに受けるダメージが40%アップ</color>。
+投射攻撃とスリップダメージエリアは<color=#ffff00>敵にも有効</color>。
+ハードモード仕様：
+味方前衛艦隊の<color=#92fc63>当たり判定が前衛艦隊先頭艦だけになり、さらに当たり判定の大きさが大幅に小さくなる</color>。
+艦船が被弾した時、一定時間無敵になる。
+
+敵が与えるダメージが<color=#ffc038>極大アップ</color>し、さらに敵弾を一部の方法によって消すことができなくなるが、味方が航空攻撃を発動した時、前衛艦隊先頭の艦船に3秒間持続・すべてのダメージを無効にできる強化を付与する。
+下記装備・スキルは無効になる：
+【ウサウサラストスタンド】、【レインボー・プラン】、【絶対絶命】、【決して屈さぬぞ！】]],
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201988,
+		icon = "200908",
+		arg = {}
+	}
 	pg.base.strategy_data_template[205001] = {
 		buff_id = 205001,
 		name = "活动关卡标志A",
@@ -5018,6 +5102,8 @@ META艦船：【侵食】1個につき、自身が<color=#92fc63>受けるダメ
 		icon = "buff_yumia_2",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[300003] = {
 		buff_id = 0,
 		name = "コアレベルLv3",
@@ -5084,8 +5170,6 @@ META艦船：【侵食】1個につき、自身が<color=#92fc63>受けるダメ
 		icon = "buff_yumia_4",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[300009] = {
 		buff_id = 0,
 		name = "コアレベルLv1",

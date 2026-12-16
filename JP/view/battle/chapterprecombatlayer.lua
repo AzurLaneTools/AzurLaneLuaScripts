@@ -547,43 +547,79 @@ slot0.updateStrategyIcon = function(slot0)
 	setText(slot0._strategy:Find("nums"), slot2.count)
 	setActive(slot0._strategy:Find("mask"), slot2.count == 0)
 	setActive(slot0._strategy:Find("selected"), false)
-
-	slot4 = slot0.rtAdapt:Find("middle/formation_list")
-	slot5 = slot4:Find("formation")
-
-	setActive(slot5, false)
+	setActive(slot0.rtAdapt:Find("middle/formation_list"):Find("formation"), false)
 
 	slot6 = ChapterConst.StrategyForms
-	slot7 = {}
 
-	table.insert(slot7, 1, {
+	table.insert({}, {
+		isNormalForm = true,
 		id = slot0.chapter.fleet:getFormationStg()
 	})
 
-	slot9 = UIItemList.New(slot4, slot5)
+	if #slot0.chapter.fleet:getOwnedSpecialForms() > 0 then
+		slot11 = nil
 
-	slot9:make(function (slot0, slot1, slot2)
+		table.insert(slot7, {
+			isSpecialFormSlot = true,
+			id = slot0.chapter.fleet:getStoredSpecialFormStg() ~= 0 and slot0.chapter.fleet:ownsSpecialFormTrigger(slot10) and slot10 or slot0.chapter.fleet:getUsableSpecialForms()[1] or slot9[1]
+		})
+	end
+
+	slot10 = slot0.chapter.fleet:getActiveFormationStg()
+	slot11 = UIItemList.New(slot4, slot5)
+
+	slot11:make(function (slot0, slot1, slot2)
 		if slot0 == UIItemList.EventUpdate then
-			if pg.strategy_data_template[uv0[slot1 + 1].id].type ~= ChapterConst.StgTypeForm then
+			if not pg.strategy_data_template[uv0[slot1 + 1].id] then
+				return
+			end
+
+			if slot4.type ~= ChapterConst.StgTypeForm and slot4.type ~= ChapterConst.StgTypeSpecialForm then
 				return
 			end
 
 			GetImageSpriteFromAtlasAsync("strategyicon/" .. slot4.icon, "", slot2:Find("icon"))
 			onButton(uv1, slot2, function ()
-				if uv0.type == ChapterConst.StgTypeForm then
-					uv1:emit(ChapterPreCombatMediator.ON_OP, {
+				slot0 = uv0.chapter.fleet
+				slot1 = uv1.id == uv2
+
+				if uv1.isNormalForm then
+					slot2 = nil
+					slot2 = (not slot1 or uv3[table.indexof(uv3, uv1.id) % #uv3 + 1]) and uv1.id
+
+					uv0:emit(ChapterPreCombatMediator.ON_OP, {
 						type = ChapterConst.OpStrategy,
-						id = uv1.chapter.fleet:getNextStgUser(uv2.id),
-						arg1 = uv3[table.indexof(uv3, uv2.id) % #uv3 + 1]
+						id = slot0:getNextStgUser(slot2),
+						arg1 = slot2
+					})
+				elseif uv1.isSpecialFormSlot then
+					if slot0:getSpecialFormClickTarget(uv1.id, slot1) == 0 then
+						pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_ban"))
+
+						return
+					end
+
+					uv0:emit(ChapterPreCombatMediator.ON_OP, {
+						type = ChapterConst.OpStrategy,
+						id = slot0:getNextStgUser(slot2),
+						arg1 = slot2
 					})
 				end
 			end, SFX_PANEL)
 			setText(slot2:Find("nums"), "")
-			setActive(slot2:Find("mask"), false)
-			setActive(slot2:Find("selected"), false)
+
+			slot5 = uv1.chapter.fleet
+
+			setActive(slot2:Find("selected"), slot3.id == uv2)
+
+			if slot3.isSpecialFormSlot then
+				setActive(slot2:Find("mask"), not slot5:canActivateSpecialForm(slot3.id))
+			else
+				setActive(slot2:Find("mask"), false)
+			end
 		end
 	end)
-	slot9:align(#slot7)
+	slot11:align(#slot7)
 end
 
 slot0.displayStrategyInfo = function(slot0, slot1)

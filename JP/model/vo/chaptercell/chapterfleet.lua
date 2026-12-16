@@ -66,6 +66,8 @@ slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.skills = {}
 
 	slot0:updateCommanderSkills()
+	slot0:cleanupInvalidSpecialForm()
+	slot0:initSpecialForm()
 end
 
 slot0.setup = function(slot0, slot1)
@@ -683,10 +685,156 @@ slot0.getFormationStg = function(slot0)
 	return PlayerPrefs.GetInt("team_formation_" .. slot0.id, 1)
 end
 
+slot0.ownsSpecialFormTrigger = function(slot0, slot1)
+	if not ChapterConst.SpecialFormations[slot1] or #slot2 == 0 then
+		return false
+	end
+
+	slot3 = pairs
+	slot4 = slot0.ships or {}
+
+	for slot6, slot7 in slot3(slot4) do
+		if table.contains(slot2, slot7:getGroupId()) then
+			return true
+		end
+	end
+
+	return false
+end
+
+slot0.canActivateSpecialForm = function(slot0, slot1)
+	if not ChapterConst.SpecialFormations[slot1] or #slot2 == 0 then
+		return false
+	end
+
+	slot3 = pairs
+	slot4 = slot0.ships or {}
+
+	for slot6, slot7 in slot3(slot4) do
+		if (slot7.hpRant or 0) > 0 and table.contains(slot2, slot7:getGroupId()) then
+			return true
+		end
+	end
+
+	return false
+end
+
+slot0.getStoredSpecialFormStg = function(slot0)
+	return PlayerPrefs.GetInt("team_special_form_" .. slot0.id, 0)
+end
+
+slot0.setStoredSpecialFormStg = function(slot0, slot1)
+	PlayerPrefs.SetInt("team_special_form_" .. slot0.id, slot1 or 0)
+end
+
+slot0.getSpecialFormFrozen = function(slot0)
+	return PlayerPrefs.GetInt("team_special_form_frozen_" .. slot0.id, 0) ~= 0
+end
+
+slot0.setSpecialFormFrozen = function(slot0, slot1)
+	PlayerPrefs.SetInt("team_special_form_frozen_" .. slot0.id, slot1 and 1 or 0)
+end
+
+slot0.getOwnedSpecialForms = function(slot0)
+	slot1 = {}
+
+	for slot5, slot6 in pairs(ChapterConst.SpecialFormations) do
+		if slot0:ownsSpecialFormTrigger(slot5) then
+			table.insert(slot1, slot5)
+		end
+	end
+
+	table.sort(slot1)
+
+	return slot1
+end
+
+slot0.getUsableSpecialForms = function(slot0)
+	slot1 = {}
+
+	for slot5, slot6 in pairs(ChapterConst.SpecialFormations) do
+		if slot0:canActivateSpecialForm(slot5) then
+			table.insert(slot1, slot5)
+		end
+	end
+
+	table.sort(slot1)
+
+	return slot1
+end
+
+slot0.getNextSpecialFormStg = function(slot0)
+	if #slot0:getUsableSpecialForms() == 0 then
+		return 0
+	end
+
+	if slot0:getStoredSpecialFormStg() == 0 then
+		return slot1[1]
+	end
+
+	if not table.indexof(slot1, slot2) then
+		return slot1[1]
+	end
+
+	return slot1[slot3 % #slot1 + 1]
+end
+
+slot0.getSpecialFormClickTarget = function(slot0, slot1, slot2)
+	if slot2 then
+		return slot0:getNextSpecialFormStg()
+	end
+
+	if slot0:canActivateSpecialForm(slot1) then
+		return slot1
+	end
+
+	return slot0:getUsableSpecialForms()[1] or 0
+end
+
+slot0.getActiveFormationStg = function(slot0)
+	if slot0:getStoredSpecialFormStg() ~= 0 and not slot0:getSpecialFormFrozen() and slot0:canActivateSpecialForm(slot1) then
+		return slot1
+	end
+
+	return slot0:getFormationStg()
+end
+
+slot0.isSpecialFormEnabled = function(slot0, slot1)
+	if slot1 then
+		return slot0:getStoredSpecialFormStg() == slot1
+	end
+
+	return slot0:getStoredSpecialFormStg() ~= 0
+end
+
+slot0.cleanupInvalidSpecialForm = function(slot0)
+	if slot0:getStoredSpecialFormStg() == 0 and slot0:getSpecialFormFrozen() then
+		slot0:setSpecialFormFrozen(false)
+	end
+end
+
+slot0.initSpecialForm = function(slot0)
+	if slot0:getStoredSpecialFormStg() ~= 0 and slot0:ownsSpecialFormTrigger(slot1) then
+		if slot0:canActivateSpecialForm(slot1) then
+			if slot0:getSpecialFormFrozen() then
+				slot0:setSpecialFormFrozen(false)
+			end
+		elseif not slot0:getSpecialFormFrozen() then
+			slot0:setSpecialFormFrozen(true)
+		end
+	end
+end
+
 slot0.canUseStrategy = function(slot0, slot1)
 	if pg.strategy_data_template[slot1.id].type == ChapterConst.StgTypeForm then
-		if slot0:getFormationStg() == slot2.id then
+		if slot0:getFormationStg() == slot2.id and not slot0:isSpecialFormEnabled() then
 			pg.TipsMgr.GetInstance():ShowTips(i18n("level_scene_formation_active_already"))
+
+			return false
+		end
+	elseif slot2.type == ChapterConst.StgTypeSpecialForm then
+		if #slot0:getUsableSpecialForms() == 0 then
+			pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_ban"))
 
 			return false
 		end

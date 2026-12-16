@@ -710,7 +710,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 345,
 		time_limit_type = 0,
-		desc = "今後開催するイベントにて入手可能",
+		desc = "「征服（コンケリール）の道を歩み、偉業を残して伝説を作ろう」\n<color=#A7A7AA>「私の主人公へ」イベント参加で入手</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[401] = {

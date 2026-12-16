@@ -123,6 +123,8 @@ pg.pay_data_display.all = {
 	9022,
 	9023,
 	9024,
+	9031,
+	9032,
 	1000,
 	1001,
 	1002,
@@ -240,6 +242,9 @@ pg.pay_data_display.all = {
 	2097,
 	2098,
 	2099,
+	2100,
+	2101,
+	2102,
 	5001,
 	5002,
 	5003,
@@ -262,7 +267,9 @@ pg.pay_data_display.all = {
 	5026,
 	5027,
 	70001,
-	70002
+	70002,
+	70003,
+	80001
 }
 pg.pay_data_display.get_id_list_by_extra_service = {
 	[0] = {
@@ -389,6 +396,8 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9022,
 		9023,
 		9024,
+		9031,
+		9032,
 		2001,
 		2002,
 		2003,
@@ -473,6 +482,9 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		2097,
 		2098,
 		2099,
+		2100,
+		2101,
+		2102,
 		5001,
 		5002,
 		5003,
@@ -532,7 +544,9 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 	},
 	[6] = {
 		70001,
-		70002
+		70002,
+		70003,
+		80001
 	}
 }
 pg.base = pg.base or {}
@@ -15287,6 +15301,276 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[9031] = {
+		picture = "fudai42",
+		name = "新年福袋2027A",
+		type = 1,
+		second_text = "大量の報酬",
+		tag = 2,
+		subject = "新年福袋2027A",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 3800,
+		descrip_extra = "※福袋は購入後、メールボックスに送られます。\n既に所持している着せ替えを入手した場合、自動的に衣装の価格分の無償ダイヤに変換されます。",
+		limit_group = 0,
+		id = 9031,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.zuanshi230",
+		extra_gem = 0,
+		descrip = "ランダムな新年衣装2027A・ダイヤ×2027などを入手可能",
+		airijp_id = "com.yostarjp.azurlane.diamond218",
+		name_display = "新年福袋2027A",
+		first_text = "ランダム着せ替えとダイヤ",
+		akashi_pick = 1,
+		skin_inquire_relation = 86235,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86235,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81250,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86235,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			}
+		}
+	}
+	pg.base.pay_data_display[9032] = {
+		picture = "fudai30",
+		name = "新年福袋2026A・復刻",
+		type = 1,
+		second_text = "大量の報酬",
+		tag = 2,
+		subject = "新年福袋2026A・復刻",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 3800,
+		descrip_extra = "※福袋は購入後、メールボックスに送られます。\n既に所持している着せ替えを入手した場合、自動的に衣装の価格分の無償ダイヤに変換されます。",
+		limit_group = 0,
+		id = 9032,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.zuanshi231",
+		extra_gem = 0,
+		descrip = "ランダムな新年衣装2026A・ダイヤ×2026などを入手可能",
+		airijp_id = "com.yostarjp.azurlane.diamond219",
+		name_display = "新年福袋2026A・復刻",
+		first_text = "ランダム着せ替えとダイヤ",
+		akashi_pick = 1,
+		skin_inquire_relation = 86222,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86222,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81230,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86222,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
 	pg.base.pay_data_display[1000] = {
 		picture = "battlepass_1",
 		name = "クルーズパス",
@@ -22141,6 +22425,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[2049] = {
 		picture = "boxSkill",
 		name = "教科書パック",
@@ -22338,8 +22624,6 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[2051] = {
 		picture = "ui5",
 		name = "戦闘UI・シーサイド（単品）",
@@ -25517,6 +25801,272 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[2100] = {
+		picture = "ui13",
+		name = "戦闘UI・チョコ",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "戦闘UI・チョコ",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 1600,
+		descrip_extra = "-",
+		limit_group = 113,
+		id = 2100,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "",
+		extra_gem = 0,
+		descrip = "戦闘UI・チョコを入手可能",
+		airijp_id = "",
+		name_display = "戦闘UI・チョコ",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 0,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[2101] = {
+		picture = "ui13",
+		name = "戦闘UI・チョコ（単品）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "戦闘UI・チョコ（単品）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 1600,
+		descrip_extra = "※購入したアイテムはメールボックスに送られます",
+		limit_group = 113,
+		id = 2101,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.ui33",
+		extra_gem = 0,
+		descrip = "戦闘UI・チョコ、資金×1000を入手可能",
+		airijp_id = "com.yostarjp.azurlane.ui33",
+		name_display = "戦闘UI・チョコ（単品）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				1,
+				1000
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				1,
+				1000
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40093,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[2102] = {
+		picture = "ui13",
+		name = "戦闘UI・チョコ（セット）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "戦闘UI・チョコ（セット）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 4700,
+		descrip_extra = "※購入したアイテムはメールボックスに送られます",
+		limit_group = 113,
+		id = 2102,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.ui34",
+		extra_gem = 0,
+		descrip = "戦闘UI・チョコ、ダイヤ×3060を入手可能",
+		airijp_id = "com.yostarjp.azurlane.ui34",
+		name_display = "戦闘UI・チョコ（セット）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				14,
+				3060
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				14,
+				3060
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40094,
+				1
+			}
+		}
+	}
 	pg.base.pay_data_display[5001] = {
 		picture = "pack_day1",
 		name = "お得デイリーパック①",
@@ -27574,5 +28124,155 @@ end)()
 		},
 		limit_args = {},
 		drop_item = {}
+	}
+	pg.base.pay_data_display[70003] = {
+		picture = "",
+		name = "空想のシンデレラ",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "空想のシンデレラ",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 2580,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 70003,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 4000,
+		id_str = "com.bilibili.blhx.skin3",
+		extra_gem = 0,
+		descrip = "空想のシンデレラ",
+		airijp_id = "com.yostarjp.azurlane.skin3",
+		display = "",
+		name_display = "空想のシンデレラ",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				7,
+				801102,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[80001] = {
+		picture = "",
+		name = "朝焼けのドリームプリント",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "朝焼けのドリームプリント",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 750,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 80001,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.cgskin1",
+		extra_gem = 0,
+		descrip = "朝焼けのドリームプリント",
+		airijp_id = "com.yostarjp.azurlane.cgskin1",
+		display = "",
+		name_display = "朝焼けのドリームプリント",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				34,
+				1,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {
+			{
+				34,
+				1,
+				1
+			}
+		}
 	}
 end)()

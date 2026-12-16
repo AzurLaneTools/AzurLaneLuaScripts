@@ -181,6 +181,18 @@ pg.chapter_auto_statistics.all = {
 	2070004,
 	2070005,
 	2070006,
+	2080001,
+	2080002,
+	2080003,
+	2080004,
+	2080005,
+	2080006,
+	2080021,
+	2080022,
+	2080023,
+	2080024,
+	2080025,
+	2080026,
 	2100001,
 	2100002,
 	2100003,
@@ -3252,6 +3264,183 @@ end)()
 		},
 		drop_display_extra = {}
 	}
+	pg.base.chapter_auto_statistics[2080001] = {
+		enemy_times = 2,
+		time_correction = 0,
+		base_class_exp = 62,
+		drop_expbook = 0,
+		id = 2080001,
+		oil_limit = 22,
+		time_rate = 1,
+		boss_expedition_id = {
+			2080013,
+			2080301
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080002] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 75,
+		drop_expbook = 0,
+		id = 2080002,
+		oil_limit = 25,
+		time_rate = 1,
+		boss_expedition_id = {
+			2080113,
+			2080302
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080003] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 122,
+		drop_expbook = 0,
+		id = 2080003,
+		oil_limit = 25,
+		time_rate = 1,
+		boss_expedition_id = {
+			2080213,
+			2080303
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080004] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 157,
+		drop_expbook = 0,
+		id = 2080004,
+		oil_limit = 25,
+		time_rate = 1,
+		boss_expedition_id = {
+			2081013,
+			2081301
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080005] = {
+		enemy_times = 4,
+		time_correction = 0,
+		base_class_exp = 192,
+		drop_expbook = 0,
+		id = 2080005,
+		oil_limit = 28,
+		time_rate = 1,
+		boss_expedition_id = {
+			2081113,
+			2081303
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080006] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 210,
+		drop_expbook = 0,
+		id = 2080006,
+		oil_limit = 28,
+		time_rate = 1,
+		boss_expedition_id = {
+			2081213,
+			2081305,
+			2081306
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080021] = {
+		enemy_times = 2,
+		time_correction = 0,
+		base_class_exp = 262,
+		drop_expbook = 0,
+		id = 2080021,
+		oil_limit = 25,
+		time_rate = 1,
+		boss_expedition_id = {
+			2082013,
+			2082301,
+			2082301
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080022] = {
+		enemy_times = 2,
+		time_correction = 0,
+		base_class_exp = 360,
+		drop_expbook = 0,
+		id = 2080022,
+		oil_limit = 25,
+		time_rate = 1,
+		boss_expedition_id = {
+			2082113,
+			2082302,
+			2082302
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080023] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 382,
+		drop_expbook = 0,
+		id = 2080023,
+		oil_limit = 28,
+		time_rate = 1,
+		boss_expedition_id = {
+			2082213,
+			2082303,
+			2082303
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080024] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 427,
+		drop_expbook = 0,
+		id = 2080024,
+		oil_limit = 194,
+		time_rate = 1,
+		boss_expedition_id = {
+			2083013,
+			2083301,
+			2083302
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080025] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 450,
+		drop_expbook = 0,
+		id = 2080025,
+		oil_limit = 245,
+		time_rate = 1,
+		boss_expedition_id = {
+			2083113,
+			2083303,
+			2083304,
+			2083303
+		},
+		drop_display_extra = {}
+	}
+	pg.base.chapter_auto_statistics[2080026] = {
+		enemy_times = 3,
+		time_correction = 0,
+		base_class_exp = 577,
+		drop_expbook = 0,
+		id = 2080026,
+		oil_limit = 267,
+		time_rate = 1,
+		boss_expedition_id = {
+			2083213,
+			2083305,
+			2083306,
+			2083305
+		},
+		drop_display_extra = {}
+	}
 	pg.base.chapter_auto_statistics[2100001] = {
 		enemy_times = 5,
 		time_correction = 0,
@@ -3382,6 +3571,8 @@ end)()
 		},
 		drop_display_extra = {}
 	}
+end)()
+(function ()
 	pg.base.chapter_auto_statistics[2100015] = {
 		enemy_times = 7,
 		time_correction = 0,
@@ -3558,8 +3749,6 @@ end)()
 		},
 		drop_display_extra = {}
 	}
-end)()
-(function ()
 	pg.base.chapter_auto_statistics[2100035] = {
 		enemy_times = 3,
 		time_correction = 0,
@@ -4839,6 +5028,8 @@ end)()
 		},
 		drop_display_extra = {}
 	}
+end)()
+(function ()
 	pg.base.chapter_auto_statistics[2100177] = {
 		enemy_times = 3,
 		time_correction = 0,
@@ -5016,8 +5207,6 @@ end)()
 		},
 		drop_display_extra = {}
 	}
-end)()
-(function ()
 	pg.base.chapter_auto_statistics[2100195] = {
 		enemy_times = 3,
 		time_correction = 0,
@@ -6317,6 +6506,8 @@ end)()
 		},
 		drop_display_extra = {}
 	}
+end)()
+(function ()
 	pg.base.chapter_auto_statistics[2100343] = {
 		enemy_times = 3,
 		time_correction = 0,
@@ -6494,8 +6685,6 @@ end)()
 		},
 		drop_display_extra = {}
 	}
-end)()
-(function ()
 	pg.base.chapter_auto_statistics[2100363] = {
 		enemy_times = 3,
 		time_correction = 0,
@@ -7798,6 +7987,8 @@ end)()
 		},
 		drop_display_extra = {}
 	}
+end)()
+(function ()
 	pg.base.chapter_auto_statistics[2100511] = {
 		enemy_times = 2,
 		time_correction = 0,
@@ -7975,8 +8166,6 @@ end)()
 		},
 		drop_display_extra = {}
 	}
-end)()
-(function ()
 	pg.base.chapter_auto_statistics[2100531] = {
 		enemy_times = 2,
 		time_correction = 0,
@@ -9254,6 +9443,8 @@ end)()
 		},
 		drop_display_extra = {}
 	}
+end)()
+(function ()
 	pg.base.chapter_auto_statistics[2200063] = {
 		enemy_times = 2,
 		time_correction = 0,
@@ -9430,8 +9621,6 @@ end)()
 		},
 		drop_display_extra = {}
 	}
-end)()
-(function ()
 	pg.base.chapter_auto_statistics[2200101] = {
 		enemy_times = 3,
 		time_correction = 0,

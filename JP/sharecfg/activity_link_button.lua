@@ -183,7 +183,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51601
+			51211
 		}
 	}
 	pg.base.activity_link_button[11] = {
@@ -585,17 +585,17 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[122] = {
-		param = "ShadowCityCoreActivityUI",
+		param = "BlackSunCoreActivityUI",
 		name = "event_core",
 		text_pic = "text_event_core3",
 		type = 16,
 		pic = "event_core3",
 		id = 122,
-		group_id = 1,
+		group_id = 2,
 		order = 1,
 		time = {
 			"default",
-			51130
+			51213
 		}
 	}
 	pg.base.activity_link_button[123] = {

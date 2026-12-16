@@ -2101,6 +2101,25 @@ pg.skill_data_display.all = {
 	153092,
 	153101,
 	153102,
+	153113,
+	153122,
+	153142,
+	153143,
+	153151,
+	153152,
+	153153,
+	153162,
+	153191,
+	153211,
+	153228,
+	153229,
+	153231,
+	153234,
+	153240,
+	153241,
+	153242,
+	153250,
+	153251,
 	18010,
 	18040,
 	18041,
@@ -3737,6 +3756,11 @@ pg.skill_data_display.all = {
 	802437,
 	802443,
 	802444,
+	802481,
+	802482,
+	802501,
+	802511,
+	802517,
 	902201,
 	1010140,
 	1010143,
@@ -4019,6 +4043,9 @@ pg.skill_data_display.all = {
 	201972,
 	201973,
 	201974,
+	201999,
+	202001,
+	202003,
 	1011540,
 	1011541,
 	1090010,
@@ -12759,6 +12786,84 @@ end)()
 		id = 153102,
 		name = "革命互助同盟"
 	}
+	pg.base.skill_data_display[153113] = {
+		id = 153113,
+		name = "剪り落すべき意思"
+	}
+	pg.base.skill_data_display[153122] = {
+		id = 153122,
+		name = "守り抜く意志"
+	}
+	pg.base.skill_data_display[153142] = {
+		id = 153142,
+		name = "がめついガンストライク"
+	}
+end)()
+(function ()
+	pg.base.skill_data_display[153143] = {
+		id = 153143,
+		name = "がめついガンストライク"
+	}
+	pg.base.skill_data_display[153151] = {
+		id = 153151,
+		name = "辛抱強いガンスリング"
+	}
+	pg.base.skill_data_display[153152] = {
+		id = 153152,
+		name = "辛抱強いガンスリング"
+	}
+	pg.base.skill_data_display[153153] = {
+		id = 153153,
+		name = "辛抱強いガンスリング"
+	}
+	pg.base.skill_data_display[153162] = {
+		id = 153162,
+		name = "ドゥームズデイバースト"
+	}
+	pg.base.skill_data_display[153191] = {
+		id = 153191,
+		name = "無敵なる征服"
+	}
+	pg.base.skill_data_display[153211] = {
+		id = 153211,
+		name = "ちょいロマン物語"
+	}
+	pg.base.skill_data_display[153228] = {
+		id = 153228,
+		name = "物語の結末は私が決める！"
+	}
+	pg.base.skill_data_display[153229] = {
+		id = 153229,
+		name = "Story Finish！"
+	}
+	pg.base.skill_data_display[153231] = {
+		id = 153231,
+		name = "愛と幸せの守護者"
+	}
+	pg.base.skill_data_display[153234] = {
+		id = 153234,
+		name = "愛と幸せの守護者"
+	}
+	pg.base.skill_data_display[153240] = {
+		id = 153240,
+		name = "救護のシールダーウィング"
+	}
+	pg.base.skill_data_display[153241] = {
+		id = 153241,
+		name = "救護のシールダーウィング"
+	}
+	pg.base.skill_data_display[153242] = {
+		id = 153242,
+		name = "救護のシールダーウィング"
+	}
+	pg.base.skill_data_display[153250] = {
+		id = 153250,
+		name = "剣に誓うシュヴァリエ"
+	}
+	pg.base.skill_data_display[153251] = {
+		id = 153251,
+		name = "剣に誓うシュヴァリエ"
+	}
 	pg.base.skill_data_display[18010] = {
 		id = 18010,
 		name = "MKV徹甲弾 +"
@@ -12771,8 +12876,6 @@ end)()
 		id = 18041,
 		name = "力戦奮闘 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[18050] = {
 		id = 18050,
 		name = "心舷合一 +"
@@ -13097,6 +13200,8 @@ end)()
 		id = 19010,
 		name = "MKV徹甲弾"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19020] = {
 		id = 19020,
 		name = "蒼海の女神"
@@ -13173,8 +13278,6 @@ end)()
 		id = 19150,
 		name = "アイアンサイト・キャリバー"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19160] = {
 		id = 19160,
 		name = "ヘビーバレル・バスター"
@@ -13499,6 +13602,8 @@ end)()
 		id = 19492,
 		name = "鼓動と呼吸のCoraggio"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[19495] = {
 		id = 19495,
 		name = "鼓動と呼吸のCoraggio"
@@ -13575,8 +13680,6 @@ end)()
 		id = 19563,
 		name = "邪竜艤装-プロテクトオーブ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[19580] = {
 		id = 19580,
 		name = "雷撃、虚発ならず"
@@ -13901,6 +14004,8 @@ end)()
 		id = 20022,
 		name = "全弾発射-マハン級Ⅱ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[20031] = {
 		id = 20031,
 		name = "全弾発射-グリッドレイ級Ⅰ"
@@ -13977,8 +14082,6 @@ end)()
 		id = 20133,
 		name = "全弾発射-アトランタ級Ⅲ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[20141] = {
 		id = 20141,
 		name = "全弾発射-クリーブランド級Ⅰ"
@@ -14303,6 +14406,8 @@ end)()
 		id = 22121,
 		name = "全弾発射-球磨型Ⅰ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[22122] = {
 		id = 22122,
 		name = "全弾発射-球磨型Ⅱ"
@@ -14379,8 +14484,6 @@ end)()
 		id = 22252,
 		name = "全弾発射-最上型Ⅱ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[22253] = {
 		id = 22253,
 		name = "全弾発射-最上型改"
@@ -14705,6 +14808,8 @@ end)()
 		id = 28032,
 		name = "全弾発射Ⅱ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[28111] = {
 		id = 28111,
 		name = "全弾発射Ⅰ"
@@ -14781,8 +14886,6 @@ end)()
 		id = 29041,
 		name = "特殊弾幕-ジョンストンⅠ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29042] = {
 		id = 29042,
 		name = "特殊弾幕-ジョンストンⅡ"
@@ -15107,6 +15210,8 @@ end)()
 		id = 29471,
 		name = "特殊弾幕-アドミラル·ヒッパーμI"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[29472] = {
 		id = 29472,
 		name = "特殊弾幕-アドミラル·ヒッパーμII"
@@ -15183,8 +15288,6 @@ end)()
 		id = 29561,
 		name = "特殊弾幕-ドレイクⅠ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[29562] = {
 		id = 29562,
 		name = "特殊弾幕-ドレイクⅡ"
@@ -15509,6 +15612,8 @@ end)()
 		id = 30442,
 		name = "特殊弾幕-デ・ゼーヴェン・プロヴィンシェンⅡ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[30461] = {
 		id = 30461,
 		name = "特殊弾幕-クレオパトラⅡ"
@@ -15585,8 +15690,6 @@ end)()
 		id = 30722,
 		name = "特殊弾幕-伊14Ⅱ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[30741] = {
 		id = 30741,
 		name = "特殊弾幕-メルクーリィⅠ"
@@ -15911,6 +16014,8 @@ end)()
 		id = 105061,
 		name = "天使の声・攻撃"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[105062] = {
 		id = 105062,
 		name = "天使の声・防御"
@@ -15987,8 +16092,6 @@ end)()
 		id = 105151,
 		name = "AA UP!"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[105152] = {
 		id = 105152,
 		name = "RLD UP!"
@@ -16313,6 +16416,8 @@ end)()
 		id = 106471,
 		name = "危険察知の本能"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[106490] = {
 		id = 106490,
 		name = "エリーゼの戦術指導"
@@ -16389,8 +16494,6 @@ end)()
 		id = 106580,
 		name = "インパクトのある構図+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[106590] = {
 		id = 106590,
 		name = "インドア派のくつろぎ時間"
@@ -16715,6 +16818,8 @@ end)()
 		id = 108417,
 		name = "グリッドビーム +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[108454] = {
 		id = 108454,
 		name = "なんとかビーム +"
@@ -16791,8 +16896,6 @@ end)()
 		id = 109090,
 		name = "紅焔斬"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[109095] = {
 		id = 109095,
 		name = "紅焔斬"
@@ -17117,6 +17220,8 @@ end)()
 		id = 111071,
 		name = "異星植物仲間"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[111074] = {
 		id = 111074,
 		name = "異星植物仲間"
@@ -17193,8 +17298,6 @@ end)()
 		id = 111145,
 		name = "秘めた思い +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[111151] = {
 		id = 111151,
 		name = "ドキドキ止まらない！"
@@ -17519,6 +17622,8 @@ end)()
 		id = 115075,
 		name = "イフリートの力 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[115091] = {
 		id = 115091,
 		name = "縛める者"
@@ -17595,8 +17700,6 @@ end)()
 		id = 115200,
 		name = "氷結傀儡（ザドキエル）"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[115210] = {
 		id = 115210,
 		name = "氷結傀儡（ザドキエル）"
@@ -17921,6 +18024,8 @@ end)()
 		id = 600092,
 		name = "アングリーチャージ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[600100] = {
 		id = 600100,
 		name = "明星の輝き"
@@ -17997,8 +18102,6 @@ end)()
 		id = 600165,
 		name = "沈まぬのだ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[600170] = {
 		id = 600170,
 		name = "ライフボールなのだ"
@@ -18323,6 +18426,8 @@ end)()
 		id = 800342,
 		name = "二手の狙撃"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[800350] = {
 		id = 800350,
 		name = "雷閃のフランメ"
@@ -18399,8 +18504,6 @@ end)()
 		id = 800420,
 		name = "サプレッション・シュート"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[800430] = {
 		id = 800430,
 		name = "ターゲット・リコグナイズ"
@@ -18725,6 +18828,8 @@ end)()
 		id = 801020,
 		name = "フスプィーシカの咆吼"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[801030] = {
 		id = 801030,
 		name = "カミエータの輝き"
@@ -18801,8 +18906,6 @@ end)()
 		id = 801212,
 		name = "降臨せよ聖裁の嵐"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[801214] = {
 		id = 801214,
 		name = "降臨せよ聖裁の嵐"
@@ -19127,6 +19230,8 @@ end)()
 		id = 802042,
 		name = "炬火の力·クリーブランドⅡ"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[802045] = {
 		id = 802045,
 		name = "炬火の力·クリーブランドⅠ"
@@ -19203,8 +19308,6 @@ end)()
 		id = 802205,
 		name = "焔追の灰-ケーニヒスベルクⅠ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[802207] = {
 		id = 802207,
 		name = "焔追の灰-ケーニヒスベルクⅡ"
@@ -19336,6 +19439,26 @@ end)()
 	pg.base.skill_data_display[802444] = {
 		id = 802444,
 		name = "高速詠唱"
+	}
+	pg.base.skill_data_display[802481] = {
+		id = 802481,
+		name = "黒陽ノ冠"
+	}
+	pg.base.skill_data_display[802482] = {
+		id = 802482,
+		name = "黒陽ノ冠"
+	}
+	pg.base.skill_data_display[802501] = {
+		id = 802501,
+		name = "聖座の福音"
+	}
+	pg.base.skill_data_display[802511] = {
+		id = 802511,
+		name = "焔追の灰-クレマンソーⅠ"
+	}
+	pg.base.skill_data_display[802517] = {
+		id = 802517,
+		name = "焔追の灰-クレマンソーⅡ"
 	}
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
@@ -19509,6 +19632,8 @@ end)()
 		id = 200038,
 		name = "炬火の力-烈"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200040] = {
 		id = 200040,
 		name = "炬火の力-静"
@@ -19605,8 +19730,6 @@ end)()
 		id = 200194,
 		name = "コア強化-緊急回復Lv3"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200201] = {
 		id = 200201,
 		name = "真珠の涙"
@@ -19911,6 +20034,8 @@ end)()
 		id = 200839,
 		name = "審判の槍"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200840] = {
 		id = 200840,
 		name = "ロイヤルセイバー"
@@ -20007,8 +20132,6 @@ end)()
 		id = 295009,
 		name = "知恵の加護"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200897] = {
 		id = 200897,
 		name = "アイアンクローチャージ"
@@ -20313,6 +20436,8 @@ end)()
 		id = 201532,
 		name = "アマハラ加護-鱗"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201547] = {
 		id = 201547,
 		name = "群島遺跡支援"
@@ -20409,8 +20534,6 @@ end)()
 		id = 201798,
 		name = "ランプ下暗し"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201821] = {
 		id = 201821,
 		name = "雨中の花海"
@@ -20470,6 +20593,18 @@ end)()
 	pg.base.skill_data_display[201974] = {
 		id = 201974,
 		name = "終幕の審判"
+	}
+	pg.base.skill_data_display[201999] = {
+		id = 201999,
+		name = "征服準備"
+	}
+	pg.base.skill_data_display[202001] = {
+		id = 202001,
+		name = "黒陽の空想よ！"
+	}
+	pg.base.skill_data_display[202003] = {
+		id = 202003,
+		name = "時空貪食銀河爆誕湮滅砲"
 	}
 	pg.base.skill_data_display[1011540] = {
 		id = 1011540,
@@ -20703,6 +20838,8 @@ end)()
 		id = 1011370,
 		name = "貫通攻撃 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1011371] = {
 		id = 1011371,
 		name = "貫通攻撃 +"
@@ -20811,8 +20948,6 @@ end)()
 		id = 1011496,
 		name = "正面火力投射 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1011003] = {
 		id = 1011003,
 		name = "勇敢なる砲撃 +"
@@ -21105,6 +21240,8 @@ end)()
 		id = 1014662,
 		name = "水雷先鋒ミミ活躍せり！ +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1012580] = {
 		id = 1012580,
 		name = "じっとしてなさい！"
@@ -21213,8 +21350,6 @@ end)()
 		id = 1014171,
 		name = "キーロフ、レポーティング！ +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1012471] = {
 		id = 1012471,
 		name = "ダブルガトー +"
@@ -21507,6 +21642,8 @@ end)()
 		id = 1090350,
 		name = "火力全開・夕張"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090351] = {
 		id = 1090351,
 		name = "携行型落雷発生装置"
@@ -21615,8 +21752,6 @@ end)()
 		id = 1090422,
 		name = "火力全開·グロズヌイ"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090432] = {
 		id = 1090432,
 		name = "我が身を盾に・妙高"

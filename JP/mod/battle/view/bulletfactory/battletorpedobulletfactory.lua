@@ -15,7 +15,6 @@ end
 slot1.onBulletHitFunc = function(slot0, slot1, slot2)
 	slot6 = uv0.GetDataProxy()
 	slot7 = slot0:GetBulletData()
-	slot8 = slot7:GetTemplate()
 
 	uv1.Battle.PlayBattleSFX(slot7:GetHitSFX())
 	slot7:BuffTrigger(uv1.Battle.BattleConst.BuffEffectType.ON_TORPEDO_BULLET_BANG, {
@@ -45,7 +44,10 @@ slot1.onBulletHitFunc = function(slot0, slot1, slot2)
 		end
 	end
 
-	((not slot0:GetBulletData():GetTemplate().hit_type.range or slot6:SpawnColumnArea(slot7:GetEffectField(), slot7:GetIFF(), pg.Tool.FilterY(slot0:GetPosition():Clone()), slot5.range, slot5.time, slot12)) and slot6:SpawnCubeArea(slot7:GetEffectField(), slot7:GetIFF(), pg.Tool.FilterY(slot0:GetPosition():Clone()), slot5.width, slot5.height, slot5.time, slot12)):SetDiveFilter(slot7:GetDiveFilter())
+	slot11 = (not slot0:GetBulletData():GetTemplate().hit_type.range or slot6:SpawnColumnArea(slot7:GetEffectField(), slot7:GetIFF(), pg.Tool.FilterY(slot0:GetPosition():Clone()), slot5.range, slot5.time, slot12)) and slot6:SpawnCubeArea(slot7:GetEffectField(), slot7:GetIFF(), pg.Tool.FilterY(slot0:GetPosition():Clone()), slot5.width, slot5.height, slot5.time, slot12)
+
+	slot11:SetDiveFilter(slot7:GetDiveFilter())
+	slot11:SetIndiscriminate(slot7:GetTemplate().extra_param.indiscriminate)
 
 	slot13, slot14 = uv0.GetFXPool():GetFX(slot0:GetFXID())
 

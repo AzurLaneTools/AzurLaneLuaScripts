@@ -31,7 +31,8 @@ pg.item_data_battleui.all = {
 	208,
 	209,
 	210,
-	211
+	211,
+	212
 }
 pg.base = pg.base or {}
 pg.base.item_data_battleui = {}
@@ -485,6 +486,23 @@ pg.base.item_data_battleui = {}
 		desc = "羽根が光とともに舞い落ちる、ヘイローはステージを煌めく照らし出す。舞台裏でもステージの上でも、降臨する天使たちを見逃しなく！",
 		id = 211,
 		icon = "211",
+		scene = {},
+		rare_display = {
+			1,
+			2,
+			3
+		}
+	}
+	pg.base.item_data_battleui[212] = {
+		name = "チョコ",
+		key = "SkinElite_20261216",
+		display_icon = "ui_212",
+		unlock = "ショップ購入（戦闘UI・チョコ）",
+		is_unlock = 1,
+		rare = 4,
+		desc = "濃厚なチョコの香りに溢れる画面で、優しいサプライズと甘いアトモスフィアがふんわりと広がっていく。心のドキドキが、今にもとろけてしまいそう",
+		id = 212,
+		icon = "212",
 		scene = {},
 		rare_display = {
 			1,

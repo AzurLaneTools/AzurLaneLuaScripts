@@ -355606,6 +355606,510 @@ _G.pg.base.ship_data_statistics[801094] = {
 }
 
 
+_G.pg.base.ship_data_statistics[801101] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 1,
+	name = "ル・ファンタスク",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 801101,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Le Fantasque",
+	oxy_cost = 0,
+	skin_id = 801100,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		338,
+		25,
+		69,
+		32,
+		0,
+		83,
+		0,
+		77,
+		80,
+		49.2,
+		74,
+		51
+	},
+	attrs_growth = {
+		9631,
+		345,
+		890,
+		693,
+		0,
+		578,
+		0,
+		1187,
+		1533,
+		0,
+		0,
+		582
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.3,
+		1.15,
+		1.15
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Le Fantasque-Class",
+		"Le Fantasque"
+	},
+	gift_dislike = {}
+}
+
+
+_G.pg.base.ship_data_statistics[801102] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 1,
+	name = "ル・ファンタスク",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 801102,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Le Fantasque",
+	oxy_cost = 0,
+	skin_id = 801100,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		420,
+		31,
+		86,
+		40,
+		0,
+		83,
+		0,
+		77,
+		80,
+		49.2,
+		74,
+		64
+	},
+	attrs_growth = {
+		9631,
+		345,
+		890,
+		693,
+		0,
+		578,
+		0,
+		1187,
+		1533,
+		0,
+		0,
+		582
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.35,
+		1.15,
+		1.15
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Le Fantasque-Class",
+		"Le Fantasque"
+	},
+	gift_dislike = {}
+}
+
+
+_G.pg.base.ship_data_statistics[801103] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 1,
+	name = "ル・ファンタスク",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 801103,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Le Fantasque",
+	oxy_cost = 0,
+	skin_id = 801100,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		585,
+		43,
+		120,
+		55,
+		0,
+		83,
+		0,
+		77,
+		80,
+		49.2,
+		74,
+		89
+	},
+	attrs_growth = {
+		9631,
+		345,
+		890,
+		693,
+		0,
+		578,
+		0,
+		1187,
+		1533,
+		0,
+		0,
+		582
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.45,
+		1.15,
+		1.15
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Le Fantasque-Class",
+		"Le Fantasque"
+	},
+	gift_dislike = {}
+}
+
+
+_G.pg.base.ship_data_statistics[801104] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 1,
+	name = "ル・ファンタスク",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 801104,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Le Fantasque",
+	oxy_cost = 0,
+	skin_id = 801100,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		833,
+		62,
+		172,
+		79,
+		0,
+		83,
+		0,
+		77,
+		80,
+		49.2,
+		74,
+		127
+	},
+	attrs_growth = {
+		9631,
+		345,
+		890,
+		693,
+		0,
+		578,
+		0,
+		1187,
+		1533,
+		0,
+		0,
+		582
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.5,
+		1.2,
+		1.2
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Le Fantasque-Class",
+		"Le Fantasque"
+	},
+	gift_dislike = {}
+}
+
+
 _G.pg.base.ship_data_statistics[802011] = {
 	nationality = 8,
 	oxy_max = 0,
@@ -357714,6 +358218,538 @@ _G.pg.base.ship_data_statistics[802044] = {
 	gift_dislike = {
 		180005,
 		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[802051] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 2,
+	name = "ジョルジュ・レイグ",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 802051,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Georges Leygues",
+	oxy_cost = 0,
+	skin_id = 802050,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		601,
+		34,
+		55,
+		70,
+		0,
+		71,
+		0,
+		60,
+		38,
+		31,
+		60,
+		38
+	},
+	attrs_growth = {
+		17124,
+		470,
+		734,
+		1453,
+		0,
+		496,
+		0,
+		881,
+		736,
+		0,
+		0,
+		447
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {
+		271
+	},
+	default_equip_list = {
+		101,
+		105,
+		104
+	},
+	depth_charge_list = {
+		147
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.45,
+		1.4,
+		0.9,
+		0.3
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Georges Leygues"
+	},
+	gift_dislike = {
+		180004,
+		180006
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[802052] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 2,
+	name = "ジョルジュ・レイグ",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 802052,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Georges Leygues",
+	oxy_cost = 0,
+	skin_id = 802050,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		748,
+		42,
+		69,
+		87,
+		0,
+		71,
+		0,
+		60,
+		38,
+		31,
+		60,
+		47
+	},
+	attrs_growth = {
+		17124,
+		470,
+		734,
+		1453,
+		0,
+		496,
+		0,
+		881,
+		736,
+		0,
+		0,
+		447
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {
+		272
+	},
+	default_equip_list = {
+		101,
+		105,
+		104
+	},
+	depth_charge_list = {
+		147
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.47,
+		1.42,
+		0.92,
+		0.3
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Georges Leygues"
+	},
+	gift_dislike = {
+		180004,
+		180006
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[802053] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 2,
+	name = "ジョルジュ・レイグ",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 802053,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Georges Leygues",
+	oxy_cost = 0,
+	skin_id = 802050,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		1041,
+		59,
+		96,
+		121,
+		0,
+		71,
+		0,
+		60,
+		38,
+		31,
+		60,
+		66
+	},
+	attrs_growth = {
+		17124,
+		470,
+		734,
+		1453,
+		0,
+		496,
+		0,
+		881,
+		736,
+		0,
+		0,
+		447
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {
+		273
+	},
+	default_equip_list = {
+		101,
+		105,
+		104
+	},
+	depth_charge_list = {
+		147
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.5,
+		1.45,
+		0.95,
+		0.3
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Georges Leygues"
+	},
+	gift_dislike = {
+		180004,
+		180006
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[802054] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 2,
+	name = "ジョルジュ・レイグ",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 802054,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Georges Leygues",
+	oxy_cost = 0,
+	skin_id = 802050,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		1481,
+		84,
+		136,
+		172,
+		0,
+		71,
+		0,
+		60,
+		38,
+		31,
+		60,
+		94
+	},
+	attrs_growth = {
+		17124,
+		470,
+		734,
+		1453,
+		0,
+		496,
+		0,
+		881,
+		736,
+		0,
+		0,
+		447
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {
+		274
+	},
+	default_equip_list = {
+		101,
+		105,
+		104
+	},
+	depth_charge_list = {
+		147
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.55,
+		1.5,
+		1,
+		0.3
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Georges Leygues"
+	},
+	gift_dislike = {
+		180004,
+		180006
 	}
 }
 
@@ -361372,6 +362408,530 @@ _G.pg.base.ship_data_statistics[805034] = {
 	gift_dislike = {
 		180002,
 		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[805041] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 5,
+	name = "ノルマンディー",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 805041,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Normandie",
+	oxy_cost = 0,
+	skin_id = 805040,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		1510,
+		86,
+		0,
+		55,
+		0,
+		66,
+		0,
+		26,
+		9,
+		32,
+		66,
+		0
+	},
+	attrs_growth = {
+		40843,
+		1045,
+		0,
+		1183,
+		0,
+		457,
+		0,
+		379,
+		263,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		2,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.2,
+		2,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Normandie",
+		"NormandieHealReady"
+	},
+	gift_dislike = {
+		180002,
+		180005
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[805042] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 5,
+	name = "ノルマンディー",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 805042,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Normandie",
+	oxy_cost = 0,
+	skin_id = 805040,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		1878,
+		107,
+		0,
+		69,
+		0,
+		66,
+		0,
+		26,
+		9,
+		32,
+		66,
+		0
+	},
+	attrs_growth = {
+		40843,
+		1045,
+		0,
+		1183,
+		0,
+		457,
+		0,
+		379,
+		263,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		2,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		1,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.25,
+		2,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Normandie",
+		"NormandieHealReady"
+	},
+	gift_dislike = {
+		180002,
+		180005
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[805043] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 5,
+	name = "ノルマンディー",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 805043,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Normandie",
+	oxy_cost = 0,
+	skin_id = 805040,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		2615,
+		150,
+		0,
+		96,
+		0,
+		66,
+		0,
+		26,
+		9,
+		32,
+		66,
+		0
+	},
+	attrs_growth = {
+		40843,
+		1045,
+		0,
+		1183,
+		0,
+		457,
+		0,
+		379,
+		263,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		2,
+		3,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		1,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.35,
+		2,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Normandie",
+		"NormandieHealReady"
+	},
+	gift_dislike = {
+		180002,
+		180005
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[805044] = {
+	nationality = 8,
+	oxy_max = 0,
+	type = 5,
+	name = "ノルマンディー",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 805044,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Normandie",
+	oxy_cost = 0,
+	skin_id = 805040,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		3719,
+		214,
+		0,
+		136,
+		0,
+		66,
+		0,
+		26,
+		9,
+		32,
+		66,
+		0
+	},
+	attrs_growth = {
+		40843,
+		1045,
+		0,
+		1183,
+		0,
+		457,
+		0,
+		379,
+		263,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		2,
+		3,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		1,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.5,
+		2,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Normandie",
+		"NormandieHealReady"
+	},
+	gift_dislike = {
+		180002,
+		180005
 	}
 }
 
@@ -366524,6 +368084,530 @@ _G.pg.base.ship_data_statistics[901034] = {
 }
 
 
+_G.pg.base.ship_data_statistics[901151] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "カサール",
+	huntingrange_level = 0,
+	star = 2,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901151,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Cassard",
+	oxy_cost = 0,
+	skin_id = 901150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		301,
+		25,
+		57,
+		30,
+		0,
+		77,
+		0,
+		77,
+		78,
+		43.2,
+		50,
+		51
+	},
+	attrs_growth = {
+		8580,
+		342,
+		756,
+		656,
+		0,
+		534,
+		0,
+		1187,
+		1445,
+		0,
+		0,
+		583
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.2,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class",
+		"CassardHA"
+	},
+	gift_dislike = {
+		180003,
+		180005
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901152] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "カサール",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901152,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Cassard",
+	oxy_cost = 0,
+	skin_id = 901150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		374,
+		31,
+		71,
+		37,
+		0,
+		77,
+		0,
+		77,
+		78,
+		43.2,
+		50,
+		64
+	},
+	attrs_growth = {
+		8580,
+		342,
+		756,
+		656,
+		0,
+		534,
+		0,
+		1187,
+		1445,
+		0,
+		0,
+		583
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.25,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class",
+		"CassardHA"
+	},
+	gift_dislike = {
+		180003,
+		180005
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901153] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "カサール",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901153,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Cassard",
+	oxy_cost = 0,
+	skin_id = 901150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		521,
+		43,
+		99,
+		52,
+		0,
+		77,
+		0,
+		77,
+		78,
+		43.2,
+		50,
+		89
+	},
+	attrs_growth = {
+		8580,
+		342,
+		756,
+		656,
+		0,
+		534,
+		0,
+		1187,
+		1445,
+		0,
+		0,
+		583
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.35,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class",
+		"CassardHA"
+	},
+	gift_dislike = {
+		180003,
+		180005
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901154] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "カサール",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901154,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Cassard",
+	oxy_cost = 0,
+	skin_id = 901150,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		742,
+		62,
+		141,
+		74,
+		0,
+		77,
+		0,
+		77,
+		78,
+		43.2,
+		50,
+		127
+	},
+	attrs_growth = {
+		8580,
+		342,
+		756,
+		656,
+		0,
+		534,
+		0,
+		1187,
+		1445,
+		0,
+		0,
+		583
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.4,
+		1.4,
+		0.75
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class",
+		"CassardHA"
+	},
+	gift_dislike = {
+		180003,
+		180005
+	}
+}
+
+
 _G.pg.base.ship_data_statistics[901041] = {
 	nationality = 9,
 	oxy_max = 0,
@@ -370704,6 +372788,526 @@ _G.pg.base.ship_data_statistics[901144] = {
 	gift_dislike = {
 		180006,
 		180007
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901161] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "シュヴァリエ・ポール",
+	huntingrange_level = 0,
+	star = 2,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901161,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Chevalier Paul",
+	oxy_cost = 0,
+	skin_id = 901160,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		301,
+		25,
+		57,
+		31,
+		0,
+		77,
+		0,
+		76,
+		78,
+		43.2,
+		41,
+		52
+	},
+	attrs_growth = {
+		8580,
+		350,
+		765,
+		673,
+		0,
+		534,
+		0,
+		1163,
+		1445,
+		0,
+		0,
+		593
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.2,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class"
+	},
+	gift_dislike = {
+		180007,
+		180008
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901162] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "シュヴァリエ・ポール",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901162,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Chevalier Paul",
+	oxy_cost = 0,
+	skin_id = 901160,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		374,
+		31,
+		71,
+		39,
+		0,
+		77,
+		0,
+		76,
+		78,
+		43.2,
+		41,
+		65
+	},
+	attrs_growth = {
+		8580,
+		350,
+		765,
+		673,
+		0,
+		534,
+		0,
+		1163,
+		1445,
+		0,
+		0,
+		593
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.25,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class"
+	},
+	gift_dislike = {
+		180007,
+		180008
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901163] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "シュヴァリエ・ポール",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901163,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Chevalier Paul",
+	oxy_cost = 0,
+	skin_id = 901160,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		521,
+		44,
+		100,
+		54,
+		0,
+		77,
+		0,
+		76,
+		78,
+		43.2,
+		41,
+		91
+	},
+	attrs_growth = {
+		8580,
+		350,
+		765,
+		673,
+		0,
+		534,
+		0,
+		1163,
+		1445,
+		0,
+		0,
+		593
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.35,
+		1.35,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class"
+	},
+	gift_dislike = {
+		180007,
+		180008
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[901164] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "シュヴァリエ・ポール",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 4,
+	ammo = 0,
+	id = 901164,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "MNF Chevalier Paul",
+	oxy_cost = 0,
+	skin_id = 901160,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		742,
+		63,
+		142,
+		76,
+		0,
+		77,
+		0,
+		76,
+		78,
+		43.2,
+		41,
+		130
+	},
+	attrs_growth = {
+		8580,
+		350,
+		765,
+		673,
+		0,
+		534,
+		0,
+		1163,
+		1445,
+		0,
+		0,
+		593
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.4,
+		1.4,
+		0.75
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Vauquelin-Class"
+	},
+	gift_dislike = {
+		180007,
+		180008
 	}
 }
 
@@ -430373,7 +432977,9 @@ _G.pg.base.ship_data_statistics[900506] = {
 	hunting_range = {
 		{}
 	},
-	tag_list = {}
+	tag_list = {
+		"Siren Compiler"
+	}
 }
 
 
@@ -434181,6 +436787,258 @@ _G.pg.base.ship_data_statistics[900565] = {
 }
 
 
+_G.pg.base.ship_data_statistics[900570] = {
+	nationality = 99,
+	oxy_max = 0,
+	type = 18,
+	name = "オミッター",
+	huntingrange_level = 0,
+	gift_dislike = "",
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 900570,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Siren Omitter",
+	oxy_cost = 0,
+	skin_id = 900570,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	attrs_growth = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		33133,
+		22293,
+		90633
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1,
+		1,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Siren Omitter"
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[900571] = {
+	nationality = 99,
+	oxy_max = 0,
+	type = 5,
+	name = "テスター",
+	huntingrange_level = 0,
+	gift_dislike = "",
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 900571,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Siren Tester",
+	oxy_cost = 0,
+	skin_id = 900571,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	attrs_growth = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"air"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		90173,
+		96033,
+		90633
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1,
+		1,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Siren Tester"
+	}
+}
+
+
 _G.pg.base.ship_data_statistics[900801] = {
 	nationality = 105,
 	oxy_max = 0,
@@ -434245,7 +437103,9 @@ _G.pg.base.ship_data_statistics[900801] = {
 		0,
 		447
 	},
-	lock = {},
+	lock = {
+		"air"
+	},
 	cld_box = {
 		4,
 		5,
@@ -436244,6 +439104,261 @@ _G.pg.base.ship_data_statistics[900815] = {
 	gift_dislike = {
 		180005,
 		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[900816] = {
+	nationality = 9,
+	oxy_max = 0,
+	type = 1,
+	name = "ル・ファンタスク",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 900816,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "FFNF Le Fantasque",
+	oxy_cost = 0,
+	skin_id = 801100,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 1,
+	attrs = {
+		833,
+		62,
+		172,
+		79,
+		0,
+		83,
+		0,
+		77,
+		80,
+		49.2,
+		74,
+		127
+	},
+	attrs_growth = {
+		9631,
+		345,
+		890,
+		693,
+		0,
+		578,
+		0,
+		1187,
+		1533,
+		0,
+		0,
+		582
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		100,
+		106,
+		104
+	},
+	depth_charge_list = {
+		141
+	},
+	base_list = {
+		1,
+		2,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		1,
+		0
+	},
+	equipment_proficiency = {
+		1.5,
+		1.25,
+		1.2
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Le Fantasque-Class",
+		"Le Fantasque"
+	},
+	gift_dislike = {}
+}
+
+
+_G.pg.base.ship_data_statistics[900817] = {
+	nationality = 1,
+	oxy_max = 0,
+	type = 10,
+	name = "キアサージ",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 6,
+	ammo = 0,
+	id = 900817,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "simulation",
+	oxy_cost = 0,
+	skin_id = 199040,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		1571,
+		83,
+		0,
+		63,
+		70,
+		56,
+		0,
+		28,
+		8,
+		30,
+		0,
+		0
+	},
+	attrs_growth = {
+		40236,
+		1695,
+		0,
+		1333,
+		1661,
+		391,
+		0,
+		397,
+		233,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		14550,
+		17390,
+		16470
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		4,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.3,
+		1.8,
+		1
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"Plan-Class"
+	},
+	gift_dislike = {
+		180006,
+		180007
 	}
 }
 
@@ -483460,6 +486575,526 @@ _G.pg.base.ship_data_statistics[9705104] = {
 	gift_dislike = {
 		180005,
 		180007
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9705111] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 5,
+	name = "クレマンソー(META)",
+	huntingrange_level = 0,
+	star = 3,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9705111,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Clemenceau.META",
+	oxy_cost = 0,
+	skin_id = 9705110,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		1334,
+		89,
+		0,
+		49,
+		0,
+		64,
+		0,
+		19,
+		7,
+		32,
+		60,
+		0
+	},
+	attrs_growth = {
+		25156,
+		1017,
+		0,
+		664,
+		0,
+		446,
+		0,
+		291,
+		226,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		0,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.3,
+		2,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"ClemenceauMETA"
+	},
+	gift_dislike = {
+		180005,
+		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9705112] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 5,
+	name = "クレマンソー(META)",
+	huntingrange_level = 0,
+	star = 4,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9705112,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Clemenceau.META",
+	oxy_cost = 0,
+	skin_id = 9705110,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		1659,
+		111,
+		0,
+		61,
+		0,
+		64,
+		0,
+		19,
+		7,
+		32,
+		60,
+		0
+	},
+	attrs_growth = {
+		25156,
+		1017,
+		0,
+		664,
+		0,
+		446,
+		0,
+		291,
+		226,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		1,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		1,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.35,
+		2,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"ClemenceauMETA"
+	},
+	gift_dislike = {
+		180005,
+		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9705113] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 5,
+	name = "クレマンソー(META)",
+	huntingrange_level = 0,
+	star = 5,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9705113,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Clemenceau.META",
+	oxy_cost = 0,
+	skin_id = 9705110,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		2310,
+		155,
+		0,
+		85,
+		0,
+		64,
+		0,
+		19,
+		7,
+		32,
+		60,
+		0
+	},
+	attrs_growth = {
+		25156,
+		1017,
+		0,
+		664,
+		0,
+		446,
+		0,
+		291,
+		226,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		3,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		1,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.45,
+		2,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"ClemenceauMETA"
+	},
+	gift_dislike = {
+		180005,
+		180009
+	}
+}
+
+
+_G.pg.base.ship_data_statistics[9705114] = {
+	nationality = 97,
+	oxy_max = 0,
+	type = 5,
+	name = "クレマンソー(META)",
+	huntingrange_level = 0,
+	star = 6,
+	oxy_recovery = 0,
+	backyard_speed = "0.3",
+	rarity = 5,
+	ammo = 0,
+	id = 9705114,
+	summon_offset = 0,
+	scale = 100,
+	raid_distance = 0,
+	english_name = "Clemenceau.META",
+	oxy_cost = 0,
+	skin_id = 9705110,
+	attack_duration = 0,
+	oxy_recovery_surface = 0,
+	oxy_recovery_bench = 0,
+	armor_type = 3,
+	attrs = {
+		3286,
+		221,
+		0,
+		122,
+		0,
+		64,
+		0,
+		19,
+		7,
+		32,
+		60,
+		0
+	},
+	attrs_growth = {
+		25156,
+		1017,
+		0,
+		664,
+		0,
+		446,
+		0,
+		291,
+		226,
+		0,
+		0,
+		0
+	},
+	attrs_growth_extra = {
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0
+	},
+	lock = {
+		"torpedo",
+		"air",
+		"antisub"
+	},
+	cld_box = {
+		4,
+		5,
+		5
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	aim_offset = {
+		0,
+		0,
+		0
+	},
+	position_offset = {
+		0,
+		0,
+		0
+	},
+	fix_equip_list = {},
+	default_equip_list = {
+		103,
+		101,
+		104
+	},
+	depth_charge_list = {},
+	base_list = {
+		1,
+		3,
+		1
+	},
+	parallel_max = {
+		1,
+		1,
+		1
+	},
+	preload_count = {
+		1,
+		0,
+		0
+	},
+	equipment_proficiency = {
+		1.6,
+		2,
+		0.7
+	},
+	strategy_list = {},
+	hunting_range = {
+		{}
+	},
+	tag_list = {
+		"ClemenceauMETA"
+	},
+	gift_dislike = {
+		180005,
+		180009
 	}
 }
 

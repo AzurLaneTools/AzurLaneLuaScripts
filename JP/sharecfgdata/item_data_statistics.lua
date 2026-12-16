@@ -16873,6 +16873,37 @@ _G.pg.base.item_data_statistics[21068] = {
 }
 
 
+_G.pg.base.item_data_statistics[21069] = {
+	open_directly = 0,
+	name = "結晶：クレマンソー(META)",
+	type = 4,
+	display = "クレマンソー(META)の能力を上昇させるアイテム。メタラボの限界突破に使用可能",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21069",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21069,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[21101] = {
 	open_directly = 0,
 	name = "耐熱強化結晶鋼",
@@ -30873,6 +30904,131 @@ _G.pg.base.item_data_statistics[30390] = {
 		{
 			9,
 			4491,
+			1
+		}
+	},
+	price = {
+		1,
+		7000
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30391] = {
+	open_directly = 1,
+	name = "装備外装箱（ロマンハート）",
+	type = 11,
+	display = "装備外装（ロマンハート）からランダムの装備外装を1個入手できます",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyi",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "30388",
+	id = 30391,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
 			1
 		}
 	},
@@ -48631,6 +48787,219 @@ _G.pg.base.item_data_statistics[30574] = {
 }
 
 
+_G.pg.base.item_data_statistics[30575] = {
+	open_directly = 0,
+	name = "指向型装備外装箱（ロマンハート）",
+	type = 13,
+	display = "使用すると、装備外装（ロマンハート）から任意の装備外装を1個選択して入手できます",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop_appointed",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyizixuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 30575,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[30900] = {
 	open_directly = 0,
 	name = "指向性強化パーツT4",
@@ -53421,6 +53790,90 @@ _G.pg.base.item_data_statistics[40092] = {
 		{
 			31,
 			211,
+			1
+		},
+		{
+			1,
+			14,
+			3060
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40093] = {
+	open_directly = 1,
+	name = "戦闘UI・チョコ（単品）",
+	type = 17,
+	display = "購入すると戦闘UI・チョコ、資金×1000を入手できます",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4093",
+	id = 40093,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
+			1
+		},
+		{
+			1,
+			1,
+			1000
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40094] = {
+	open_directly = 1,
+	name = "戦闘UI・チョコ（セット）",
+	type = 17,
+	display = "購入すると戦闘UI・チョコ、ダイヤ×3060を入手できます",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4094",
+	id = 40094,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
 			1
 		},
 		{
@@ -127289,6 +127742,73 @@ _G.pg.base.item_data_statistics[81239] = {
 			1,
 			14,
 			2026
+		},
+		{
+			2,
+			42086,
+			2
+		},
+		{
+			2,
+			15008,
+			50
+		},
+		{
+			2,
+			20001,
+			20
+		},
+		{
+			2,
+			15003,
+			10
+		},
+		{
+			1,
+			6,
+			100
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81250] = {
+	open_directly = 1,
+	name = "新年福袋2027A",
+	type = 17,
+	display = "購入すると2026.12.16更新着せ替えランダム1着、ダイヤ×2027、上級指向型強化ユニット・Ⅸ期×2、メンタルユニット×50、キューブ×20、高速建造材×10、家具コイン×100を入手可能",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/fudai42",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "998341",
+	id = 81250,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			86235,
+			1
+		},
+		{
+			1,
+			14,
+			2027
 		},
 		{
 			2,

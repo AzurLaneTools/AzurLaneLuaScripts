@@ -20,7 +20,7 @@ pg.base.activity_secret_template = {}
 		effect = "maozhuatexiao",
 		resource = "caidantexiao",
 		id = 68771,
-		page = "",
+		page = "出撃",
 		resource_transform = {
 			{
 				100,
@@ -71,7 +71,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68772,
-		page = "",
+		page = "倉庫",
 		resource_transform = {
 			{
 				-1280,
@@ -122,7 +122,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68773,
-		page = "",
+		page = "艦船通信",
 		resource_transform = {
 			{
 				-1335,
@@ -173,7 +173,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68774,
-		page = "",
+		page = "思い出",
 		resource_transform = {
 			{
 				-320,

@@ -56,6 +56,7 @@ slot0.RefreshBtnState = function(slot0)
 	setActive(slot0.uiComplateImage, slot3)
 	setGray(slot0.uiRewardIcon, not slot3)
 	setButtonEnabled(slot0.uiRewardBtn, slot3)
+	setActive(slot0.uiBtnTipGo, slot1.data1 == 0 and slot3)
 	setText(slot0.uiCntText, string.format("<color=#ce659f>%s</color>/%s", #slot1.data2_list, slot0:GetMaxBtnCnt()))
 end
 

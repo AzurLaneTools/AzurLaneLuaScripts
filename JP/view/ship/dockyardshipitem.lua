@@ -134,7 +134,7 @@ slot0.flush = function(slot0)
 		end
 
 		flushShipCard(slot0.tr, slot1)
-		setActive(slot0.npc, slot1:isActivityNpc())
+		UpdateNpcTag(slot0.npc, slot1)
 
 		if slot0.lock then
 			slot0.lock.gameObject:SetActive(slot1:GetLockState() == Ship.LOCK_STATE_LOCK)
@@ -145,26 +145,26 @@ slot0.flush = function(slot0)
 				warning("找不到疲劳")
 			end
 
-			setImageSprite(slot0.energyTF, slot6)
+			setImageSprite(slot0.energyTF, slot5)
 		end
 
-		setActive(slot0.energyTF, slot5)
+		setActive(slot0.energyTF, slot4)
 		setText(slot0.nameTF, slot1:GetColorName(shortenString(slot1:getName(), PLATFORM_CODE == PLATFORM_US and 6 or 7)))
 
-		slot6 = nil
+		slot5 = nil
 
 		if slot1.user then
-			slot7 = Clone(slot1)
-			slot7.id = GuildAssaultFleet.GetRealId(slot7.id)
-			slot6 = ShipStatus.ShipStatusToTag(slot7, slot0.hideTagFlags)
+			slot6 = Clone(slot1)
+			slot6.id = GuildAssaultFleet.GetRealId(slot6.id)
+			slot5 = ShipStatus.ShipStatusToTag(slot6, slot0.hideTagFlags)
 		else
-			slot6 = ShipStatus.ShipStatusToTag(slot1, slot0.hideTagFlags)
+			slot5 = ShipStatus.ShipStatusToTag(slot1, slot0.hideTagFlags)
 		end
 
-		if slot6 then
-			slot0.iconStatusTxt.text = slot6[3]
+		if slot5 then
+			slot0.iconStatusTxt.text = slot5[3]
 
-			GetSpriteFromAtlasAsync(slot6[1], slot6[2], function (slot0)
+			GetSpriteFromAtlasAsync(slot5[1], slot5[2], function (slot0)
 				setImageSprite(uv0.iconStatus, slot0, true)
 				setActive(uv0.iconStatus, true)
 
@@ -184,9 +184,9 @@ slot0.flush = function(slot0)
 				slot0.sg.enabled = slot0:CheckHeartState()
 			elseif slot0:CheckHeartState() and not slot0.heartLoading then
 				slot0.heartLoading = true
-				slot7 = pg.PoolMgr.GetInstance()
+				slot6 = pg.PoolMgr.GetInstance()
 
-				slot7:GetUI("heartShipCard", false, function (slot0)
+				slot6:GetUI("heartShipCard", false, function (slot0)
 					if uv0.isClear or uv0.proposeModel then
 						pg.PoolMgr.GetInstance():ReturnUI("heartShipCard", slot0)
 					else

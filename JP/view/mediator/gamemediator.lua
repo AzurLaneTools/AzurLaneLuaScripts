@@ -54,6 +54,8 @@ slot0.handleNotification = function(slot0, slot1)
 
 		if slot3 == SCENE.LOGIN then
 			pg.UIMgr.GetInstance():displayLoadingBG(false)
+		else
+			ScenePopupMessageHelper.OnSceneLoaded(slot1:getType())
 		end
 	elseif slot2 == GAME.SEND_CMD_DONE then
 		-- Nothing

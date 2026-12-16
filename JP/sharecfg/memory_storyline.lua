@@ -101,7 +101,8 @@ pg.memory_storyline.all = {
 	96,
 	97,
 	98,
-	99
+	99,
+	100
 }
 pg.base = pg.base or {}
 pg.base.memory_storyline = {}
@@ -2666,18 +2667,47 @@ pg.base.memory_storyline = {}
 		}
 	}
 	pg.base.memory_storyline[99] = {
+		description = "「はじめまして、私の主人公くん。改めて挨拶させてもらうよ！私はル・ファンタスクっていうの！あなたは？」",
+		name = "私の主人公へ",
+		column = 63,
+		world_id = "",
+		bgm = "theme-lefantasque-dream",
+		row = 0,
+		chapter = 5,
+		memory_lock = 0,
+		id = 99,
+		icon = "InterludeOne_6",
+		sort = 1,
+		memory_id = {
+			1,
+			388
+		},
+		shipnation = {
+			97,
+			1,
+			2,
+			3,
+			4,
+			8,
+			9
+		},
+		link_event = {
+			100
+		}
+	}
+	pg.base.memory_storyline[100] = {
 		description = "敬请期待",
 		name = "敬请期待",
 		shipnation = 0,
 		memory_id = "",
 		link_event = "",
-		column = 63,
+		column = 64,
 		world_id = "",
 		bgm = "",
 		row = 0,
 		chapter = 0,
 		memory_lock = 1,
-		id = 99,
+		id = 100,
 		icon = "",
 		sort = 0
 	}
