@@ -168,9 +168,9 @@ slot3.GetBuffBulletRes = function(slot0, slot1, slot2, slot3, slot4)
 	return slot5
 end
 
-slot3.getWeaponResource = function(slot0, slot1)
-	for slot6, slot7 in ipairs(uv0.Battle.BattleResourceManager.GetWeaponResource(slot0)) do
-		slot1[#slot1 + 1] = slot7
+slot3.getWeaponResource = function(slot0, slot1, slot2)
+	for slot7, slot8 in ipairs(uv0.Battle.BattleResourceManager.GetWeaponResource(slot0, nil, slot2)) do
+		slot1[#slot1 + 1] = slot8
 	end
 end
 
@@ -239,18 +239,18 @@ slot3.GetResFromBuff = function(slot0, slot1, slot2, slot3)
 		end
 
 		if slot11.arg_list.bullet_id then
-			for slot20, slot21 in ipairs(uv1.Battle.BattleResourceManager.GetBulletResource(slot15)) do
+			for slot20, slot21 in ipairs(uv1.Battle.BattleResourceManager.GetBulletResource(slot15, nil, slot2)) do
 				slot4[#slot4 + 1] = slot21
 			end
 		end
 
 		if slot11.arg_list.weapon_id then
-			uv0.getWeaponResource(slot16, slot4)
+			uv0.getWeaponResource(slot16, slot4, slot2)
 		end
 
 		if slot11.arg_list.aircraft_id_list then
 			for slot21, slot22 in ipairs(slot17) do
-				uv0.getWeaponResource(slot22, slot4)
+				uv0.getWeaponResource(slot22, slot4, slot2)
 			end
 		end
 
@@ -329,6 +329,12 @@ slot3.GetResFromSkill = function(slot0, slot1, slot2, slot3)
 				table.insert(uv1, "UI/combatgridmanskillfloat")
 			end
 
+			if slot5.type == uv0.Battle.BattleSkillFloatSpecial.__name then
+				assert(type(slot5.arg_list.prefabName) == "string" and slot6 ~= "", "BattleSkillFloatSpecial requires arg_list.prefabName")
+				table.insert(uv1, uv0.Battle.BattleResourceManager.GetUIPath("CombatSkillFloatSpecial"))
+				table.insert(uv1, uv0.Battle.BattleResourceManager.GetUIPath(slot6))
+			end
+
 			if slot5.type == uv0.Battle.BattleSkillFusion.__name then
 				slot6 = slot5.arg_list
 
@@ -337,22 +343,22 @@ slot3.GetResFromSkill = function(slot0, slot1, slot2, slot3)
 				end
 
 				for slot12, slot13 in ipairs(slot6.weapon_id_list) do
-					uv2.getWeaponResource(slot13, uv1)
+					uv2.getWeaponResource(slot13, uv1, uv3)
 				end
 
 				for slot13, slot14 in ipairs(slot6.buff_list) do
-					for slot19, slot20 in ipairs(uv2.GetResFromBuff(slot14, uv3, uv4)) do
+					for slot19, slot20 in ipairs(uv2.GetResFromBuff(slot14, uv4, uv3)) do
 						uv1[#uv1 + 1] = slot20
 					end
 				end
 			end
 
 			if slot5.arg_list.weapon_id ~= nil then
-				uv2.getWeaponResource(slot6, uv1)
+				uv2.getWeaponResource(slot6, uv1, uv3)
 			end
 
 			if slot5.arg_list.buff_id then
-				for slot12, slot13 in ipairs(uv2.GetResFromBuff(slot7, uv3, uv4)) do
+				for slot12, slot13 in ipairs(uv2.GetResFromBuff(slot7, uv4, uv3)) do
 					uv1[#uv1 + 1] = slot13
 				end
 			end
@@ -360,7 +366,7 @@ slot3.GetResFromSkill = function(slot0, slot1, slot2, slot3)
 			if slot5.arg_list.damage_buff_id then
 				slot9 = slot5.arg_list.damage_buff_lv or 1
 
-				for slot14, slot15 in ipairs(uv2.GetResFromBuff(slot8, slot9, uv4)) do
+				for slot14, slot15 in ipairs(uv2.GetResFromBuff(slot8, slot9, uv3)) do
 					uv1[#uv1 + 1] = slot15
 				end
 			end

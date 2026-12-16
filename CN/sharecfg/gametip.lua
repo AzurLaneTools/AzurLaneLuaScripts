@@ -17444,15144 +17444,15256 @@ cs.gametip = {
 		843333,
 		133
 	},
-	series_enemy_mood = {
+	battle_text_kongxiang_1 = {
 		843466,
+		124
+	},
+	series_enemy_mood = {
+		843590,
 		93
 	},
 	series_enemy_mood_error = {
-		843559,
+		843683,
 		153
 	},
 	series_enemy_reward_tip1 = {
-		843712,
+		843836,
 		107
 	},
 	series_enemy_reward_tip2 = {
-		843819,
+		843943,
 		113
 	},
 	series_enemy_reward_tip3 = {
-		843932,
+		844056,
 		101
 	},
 	series_enemy_reward_tip4 = {
-		844033,
+		844157,
 		107
 	},
 	series_enemy_cost = {
-		844140,
+		844264,
 		96
 	},
 	series_enemy_SP_count = {
-		844236,
+		844360,
 		100
 	},
 	series_enemy_SP_error = {
-		844336,
+		844460,
 		111
 	},
 	series_enemy_unlock = {
-		844447,
+		844571,
 		117
 	},
 	series_enemy_storyunlock = {
-		844564,
+		844688,
 		112
 	},
 	series_enemy_storyreward = {
-		844676,
+		844800,
 		106
 	},
 	series_enemy_help = {
-		844782,
+		844906,
 		997
 	},
 	series_enemy_score = {
-		845779,
+		845903,
 		88
 	},
 	series_enemy_total_score = {
-		845867,
+		845991,
 		97
 	},
 	setting_label_private = {
-		845964,
+		846088,
 		97
 	},
 	setting_label_licence = {
-		846061,
+		846185,
 		97
 	},
 	series_enemy_reward = {
-		846158,
+		846282,
 		95
 	},
 	series_enemy_mode_1 = {
-		846253,
+		846377,
 		98
 	},
 	series_enemy_mode_2 = {
-		846351,
+		846475,
 		96
 	},
 	series_enemy_fleet_prefix = {
-		846447,
+		846571,
 		97
 	},
 	series_enemy_team_notenough = {
-		846544,
+		846668,
 		201
 	},
 	series_enemy_empty_commander_main = {
-		846745,
+		846869,
 		109
 	},
 	series_enemy_empty_commander_assistant = {
-		846854,
+		846978,
 		114
 	},
 	limit_team_character_tips = {
-		846968,
+		847092,
 		135
 	},
 	game_room_help = {
-		847103,
+		847227,
 		779
 	},
 	game_cannot_go = {
-		847882,
+		848006,
 		114
 	},
 	game_ticket_notenough = {
-		847996,
+		848120,
 		143
 	},
 	game_ticket_max_all = {
-		848139,
+		848263,
 		204
 	},
 	game_ticket_max_month = {
-		848343,
+		848467,
 		213
 	},
 	game_icon_notenough = {
-		848556,
+		848680,
 		154
 	},
 	game_goldbyicon = {
-		848710,
+		848834,
 		117
 	},
 	game_icon_max = {
-		848827,
+		848951,
 		180
 	},
 	caibulin_tip1 = {
-		849007,
+		849131,
 		121
 	},
 	caibulin_tip2 = {
-		849128,
+		849252,
 		149
 	},
 	caibulin_tip3 = {
-		849277,
+		849401,
 		121
 	},
 	caibulin_tip4 = {
-		849398,
+		849522,
 		149
 	},
 	caibulin_tip5 = {
-		849547,
+		849671,
 		121
 	},
 	caibulin_tip6 = {
-		849668,
+		849792,
 		149
 	},
 	caibulin_tip7 = {
-		849817,
+		849941,
 		121
 	},
 	caibulin_tip8 = {
-		849938,
+		850062,
 		149
 	},
 	caibulin_tip9 = {
-		850087,
+		850211,
 		152
 	},
 	caibulin_tip10 = {
-		850239,
+		850363,
 		153
 	},
 	caibulin_help = {
-		850392,
+		850516,
 		416
 	},
 	caibulin_tip11 = {
-		850808,
+		850932,
 		150
 	},
 	caibulin_lock_tip = {
-		850958,
+		851082,
 		124
 	},
 	gametip_xiaoqiye = {
-		851082,
+		851206,
 		1026
 	},
 	event_recommend_level1 = {
-		852108,
+		852232,
 		181
 	},
 	doa_minigame_Luna = {
-		852289,
+		852413,
 		87
 	},
 	doa_minigame_Misaki = {
-		852376,
+		852500,
 		89
 	},
 	doa_minigame_Marie = {
-		852465,
+		852589,
 		94
 	},
 	doa_minigame_Tamaki = {
-		852559,
+		852683,
 		86
 	},
 	doa_minigame_help = {
-		852645,
+		852769,
 		308
 	},
 	gametip_xiaokewei = {
-		852953,
+		853077,
 		1030
 	},
 	doa_character_select_confirm = {
-		853983,
+		854107,
 		223
 	},
 	blueprint_combatperformance = {
-		854206,
+		854330,
 		103
 	},
 	blueprint_shipperformance = {
-		854309,
+		854433,
 		101
 	},
 	blueprint_researching = {
-		854410,
+		854534,
 		103
 	},
 	sculpture_drawline_tip = {
-		854513,
+		854637,
 		111
 	},
 	sculpture_drawline_done = {
-		854624,
+		854748,
 		151
 	},
 	sculpture_drawline_exit = {
-		854775,
+		854899,
 		176
 	},
 	sculpture_puzzle_tip = {
-		854951,
+		855075,
 		158
 	},
 	sculpture_gratitude_tip = {
-		855109,
+		855233,
 		115
 	},
 	sculpture_close_tip = {
-		855224,
+		855348,
 		102
 	},
 	gift_act_help = {
-		855326,
+		855450,
 		456
 	},
 	gift_act_drawline_help = {
-		855782,
+		855906,
 		465
 	},
 	gift_act_tips = {
-		856247,
+		856371,
 		85
 	},
 	expedition_award_tip = {
-		856332,
+		856456,
 		151
 	},
 	island_act_tips1 = {
-		856483,
+		856607,
 		107
 	},
 	haidaojudian_help = {
-		856590,
+		856714,
 		1318
 	},
 	haidaojudian_building_tip = {
-		857908,
+		858032,
 		119
 	},
 	workbench_help = {
-		858027,
+		858151,
 		600
 	},
 	workbench_need_materials = {
-		858627,
+		858751,
 		100
 	},
 	workbench_tips1 = {
-		858727,
+		858851,
 		100
 	},
 	workbench_tips2 = {
-		858827,
+		858951,
 		91
 	},
 	workbench_tips3 = {
-		858918,
+		859042,
 		115
 	},
 	workbench_tips4 = {
-		859033,
+		859157,
 		105
 	},
 	workbench_tips5 = {
-		859138,
+		859262,
 		105
 	},
 	workbench_tips6 = {
-		859243,
+		859367,
 		97
 	},
 	workbench_tips7 = {
-		859340,
+		859464,
 		85
 	},
 	workbench_tips8 = {
-		859425,
+		859549,
 		91
 	},
 	workbench_tips9 = {
-		859516,
+		859640,
 		91
 	},
 	workbench_tips10 = {
-		859607,
+		859731,
 		98
 	},
 	island_help = {
-		859705,
+		859829,
 		610
 	},
 	islandnode_tips1 = {
-		860315,
+		860439,
 		92
 	},
 	islandnode_tips2 = {
-		860407,
+		860531,
 		86
 	},
 	islandnode_tips3 = {
-		860493,
+		860617,
 		102
 	},
 	islandnode_tips4 = {
-		860595,
+		860719,
 		107
 	},
 	islandnode_tips5 = {
-		860702,
+		860826,
 		138
 	},
 	islandnode_tips6 = {
-		860840,
+		860964,
 		114
 	},
 	islandnode_tips7 = {
-		860954,
+		861078,
 		137
 	},
 	islandnode_tips8 = {
-		861091,
+		861215,
 		168
 	},
 	islandnode_tips9 = {
-		861259,
+		861383,
 		154
 	},
 	islandshop_tips1 = {
-		861413,
+		861537,
 		98
 	},
 	islandshop_tips2 = {
-		861511,
+		861635,
 		86
 	},
 	islandshop_tips3 = {
-		861597,
+		861721,
 		86
 	},
 	islandshop_tips4 = {
-		861683,
+		861807,
 		88
 	},
 	island_shop_limit_error = {
-		861771,
+		861895,
 		136
 	},
 	haidaojudian_upgrade_limit = {
-		861907,
+		862031,
 		167
 	},
 	chargetip_monthcard_1 = {
-		862074,
+		862198,
 		127
 	},
 	chargetip_monthcard_2 = {
-		862201,
+		862325,
 		134
 	},
 	chargetip_crusing = {
-		862335,
+		862459,
 		108
 	},
 	chargetip_giftpackage = {
-		862443,
+		862567,
 		115
 	},
 	package_view_1 = {
-		862558,
+		862682,
 		117
 	},
 	package_view_2 = {
-		862675,
+		862799,
 		133
 	},
 	package_view_3 = {
-		862808,
+		862932,
 		105
 	},
 	package_view_4 = {
-		862913,
+		863037,
 		90
 	},
 	probabilityskinshop_tip = {
-		863003,
+		863127,
 		142
 	},
 	skin_gift_desc = {
-		863145,
+		863269,
 		233
 	},
 	springtask_tip = {
-		863378,
+		863502,
 		311
 	},
 	island_build_desc = {
-		863689,
+		863813,
 		124
 	},
 	island_history_desc = {
-		863813,
+		863937,
 		151
 	},
 	island_build_level = {
-		863964,
+		864088,
 		94
 	},
 	island_game_limit_help = {
-		864058,
+		864182,
 		138
 	},
 	island_game_limit_num = {
-		864196,
+		864320,
 		94
 	},
 	ore_minigame_help = {
-		864290,
+		864414,
 		596
 	},
 	meta_shop_exchange_limit_2 = {
-		864886,
+		865010,
 		102
 	},
 	meta_shop_tip = {
-		864988,
+		865112,
 		135
 	},
 	pt_shop_tran_tip = {
-		865123,
+		865247,
 		309
 	},
 	urdraw_tip = {
-		865432,
+		865556,
 		138
 	},
 	urdraw_complement = {
-		865570,
+		865694,
 		169
 	},
 	meta_class_t_level_1 = {
-		865739,
+		865863,
 		96
 	},
 	meta_class_t_level_2 = {
-		865835,
+		865959,
 		96
 	},
 	meta_class_t_level_3 = {
-		865931,
+		866055,
 		96
 	},
 	meta_class_t_level_4 = {
-		866027,
+		866151,
 		96
 	},
 	meta_class_t_level_5 = {
-		866123,
+		866247,
 		96
 	},
 	meta_shop_exchange_limit_tip = {
-		866219,
+		866343,
 		112
 	},
 	meta_shop_exchange_limit_2_tip = {
-		866331,
+		866455,
 		149
 	},
 	charge_tip_crusing_label = {
-		866480,
+		866604,
 		100
 	},
 	mktea_1 = {
-		866580,
+		866704,
 		132
 	},
 	mktea_2 = {
-		866712,
+		866836,
 		132
 	},
 	mktea_3 = {
-		866844,
+		866968,
 		132
 	},
 	mktea_4 = {
-		866976,
+		867100,
 		177
 	},
 	mktea_5 = {
-		867153,
+		867277,
 		186
 	},
 	random_skin_list_item_desc_label = {
-		867339,
+		867463,
 		103
 	},
 	notice_input_desc = {
-		867442,
+		867566,
 		104
 	},
 	notice_label_send = {
-		867546,
+		867670,
 		93
 	},
 	notice_label_room = {
-		867639,
+		867763,
 		96
 	},
 	notice_label_recv = {
-		867735,
+		867859,
 		93
 	},
 	notice_label_tip = {
-		867828,
+		867952,
 		130
 	},
 	littleTaihou_npc = {
-		867958,
+		868082,
 		1209
 	},
 	disassemble_selected = {
-		869167,
+		869291,
 		93
 	},
 	disassemble_available = {
-		869260,
+		869384,
 		94
 	},
 	ship_formationUI_fleetName_challenge = {
-		869354,
+		869478,
 		118
 	},
 	ship_formationUI_fleetName_challenge_sub = {
-		869472,
+		869596,
 		122
 	},
 	word_status_activity = {
-		869594,
+		869718,
 		99
 	},
 	word_status_challenge = {
-		869693,
+		869817,
 		106
 	},
 	shipmodechange_reject_inactivity = {
-		869799,
+		869923,
 		167
 	},
 	shipmodechange_reject_inchallenge = {
-		869966,
+		870090,
 		161
 	},
 	battle_result_total_time = {
-		870127,
+		870251,
 		103
 	},
 	charge_game_room_coin_tip = {
-		870230,
+		870354,
 		231
 	},
 	game_room_shooting_tip = {
-		870461,
+		870585,
 		101
 	},
 	mini_game_shop_ticked_not_enough = {
-		870562,
+		870686,
 		154
 	},
 	game_ticket_current_month = {
-		870716,
+		870840,
 		101
 	},
 	game_icon_max_full = {
-		870817,
+		870941,
 		128
 	},
 	pre_combat_consume = {
-		870945,
+		871069,
 		91
 	},
 	file_down_msgbox = {
-		871036,
+		871160,
 		232
 	},
 	file_down_mgr_title = {
-		871268,
+		871392,
 		98
 	},
 	file_down_mgr_progress = {
-		871366,
+		871490,
 		91
 	},
 	file_down_mgr_error = {
-		871457,
+		871581,
 		135
 	},
 	last_building_not_shown = {
-		871592,
+		871716,
 		133
 	},
 	setting_group_prefs_tip = {
-		871725,
+		871849,
 		108
 	},
 	group_prefs_switch_tip = {
-		871833,
+		871957,
 		144
 	},
 	main_group_msgbox_content = {
-		871977,
+		872101,
 		225
 	},
 	word_maingroup_checking = {
-		872202,
+		872326,
 		96
 	},
 	word_maingroup_checktoupdate = {
-		872298,
+		872422,
 		104
 	},
 	word_maingroup_checkfailure = {
-		872402,
+		872526,
 		118
 	},
 	word_maingroup_updating = {
-		872520,
+		872644,
 		99
 	},
 	word_maingroup_idle = {
-		872619,
+		872743,
 		92
 	},
 	word_maingroup_latest = {
-		872711,
+		872835,
 		97
 	},
 	word_maingroup_updatesuccess = {
-		872808,
+		872932,
 		104
 	},
 	word_maingroup_updatefailure = {
-		872912,
+		873036,
 		119
 	},
 	group_download_tip = {
-		873031,
+		873155,
 		136
 	},
 	word_manga_checking = {
-		873167,
+		873291,
 		92
 	},
 	word_manga_checktoupdate = {
-		873259,
+		873383,
 		100
 	},
 	word_manga_checkfailure = {
-		873359,
+		873483,
 		114
 	},
 	word_manga_updating = {
-		873473,
+		873597,
 		107
 	},
 	word_manga_updatesuccess = {
-		873580,
+		873704,
 		100
 	},
 	word_manga_updatefailure = {
-		873680,
+		873804,
 		115
 	},
 	cryptolalia_lock_res = {
-		873795,
+		873919,
 		102
 	},
 	cryptolalia_not_download_res = {
-		873897,
+		874021,
 		113
 	},
 	cryptolalia_timelimie = {
-		874010,
+		874134,
 		91
 	},
 	cryptolalia_label_downloading = {
-		874101,
+		874225,
 		114
 	},
 	cryptolalia_delete_res = {
-		874215,
+		874339,
 		102
 	},
 	cryptolalia_delete_res_tip = {
-		874317,
+		874441,
 		118
 	},
 	cryptolalia_delete_res_title = {
-		874435,
+		874559,
 		104
 	},
 	cryptolalia_use_gem_title = {
-		874539,
+		874663,
 		112
 	},
 	cryptolalia_use_ticket_title = {
-		874651,
+		874775,
 		115
 	},
 	cryptolalia_exchange = {
-		874766,
+		874890,
 		96
 	},
 	cryptolalia_exchange_success = {
-		874862,
+		874986,
 		104
 	},
 	cryptolalia_list_title = {
-		874966,
+		875090,
 		98
 	},
 	cryptolalia_list_subtitle = {
-		875064,
+		875188,
 		97
 	},
 	cryptolalia_download_done = {
-		875161,
+		875285,
 		101
 	},
 	cryptolalia_coming_soom = {
-		875262,
+		875386,
 		102
 	},
 	cryptolalia_unopen = {
-		875364,
+		875488,
 		94
 	},
 	cryptolalia_no_ticket = {
-		875458,
+		875582,
 		146
 	},
 	cryptolalia_entrance_coming_soom = {
-		875604,
+		875728,
 		123
 	},
 	ship_formationUI_fleetName_sp = {
-		875727,
+		875851,
 		111
 	},
 	ship_formationUI_fleetName_sp_ss = {
-		875838,
+		875962,
 		120
 	},
 	activityboss_sp_all_buff = {
-		875958,
+		876082,
 		100
 	},
 	activityboss_sp_best_score = {
-		876058,
+		876182,
 		102
 	},
 	activityboss_sp_display_reward = {
-		876160,
+		876284,
 		106
 	},
 	activityboss_sp_score_bonus = {
-		876266,
+		876390,
 		103
 	},
 	activityboss_sp_active_buff = {
-		876369,
+		876493,
 		103
 	},
 	activityboss_sp_window_best_score = {
-		876472,
+		876596,
 		115
 	},
 	activityboss_sp_score_target = {
-		876587,
+		876711,
 		107
 	},
 	activityboss_sp_score = {
-		876694,
+		876818,
 		97
 	},
 	activityboss_sp_score_update = {
-		876791,
+		876915,
 		110
 	},
 	activityboss_sp_score_not_update = {
-		876901,
+		877025,
 		111
 	},
 	collect_page_got = {
-		877012,
+		877136,
 		92
 	},
 	charge_menu_month_tip = {
-		877104,
+		877228,
 		136
 	},
 	activity_shop_title = {
-		877240,
+		877364,
 		89
 	},
 	street_shop_title = {
-		877329,
+		877453,
 		87
 	},
 	military_shop_title = {
-		877416,
+		877540,
 		89
 	},
 	quota_shop_title1 = {
-		877505,
+		877629,
 		109
 	},
 	sham_shop_title = {
-		877614,
+		877738,
 		107
 	},
 	fragment_shop_title = {
-		877721,
+		877845,
 		89
 	},
 	guild_shop_title = {
-		877810,
+		877934,
 		86
 	},
 	medal_shop_title = {
-		877896,
+		878020,
 		86
 	},
 	meta_shop_title = {
-		877982,
+		878106,
 		83
 	},
 	mini_game_shop_title = {
-		878065,
+		878189,
 		90
 	},
 	metaskill_up = {
-		878155,
+		878279,
 		196
 	},
 	metaskill_overflow_tip = {
-		878351,
+		878475,
 		157
 	},
 	msgbox_repair_cipher = {
-		878508,
+		878632,
 		96
 	},
 	msgbox_repair_title = {
-		878604,
+		878728,
 		89
 	},
 	equip_skin_detail_count = {
-		878693,
+		878817,
 		94
 	},
 	faest_nothing_to_get = {
-		878787,
+		878911,
 		108
 	},
 	feast_click_to_close = {
-		878895,
+		879019,
 		112
 	},
 	feast_invitation_btn_label = {
-		879007,
+		879131,
 		102
 	},
 	feast_task_btn_label = {
-		879109,
+		879233,
 		96
 	},
 	feast_task_pt_label = {
-		879205,
+		879329,
 		93
 	},
 	feast_task_pt_level = {
-		879298,
+		879422,
 		88
 	},
 	feast_task_pt_get = {
-		879386,
+		879510,
 		90
 	},
 	feast_task_pt_got = {
-		879476,
+		879600,
 		90
 	},
 	feast_task_tag_daily = {
-		879566,
+		879690,
 		97
 	},
 	feast_task_tag_activity = {
-		879663,
+		879787,
 		100
 	},
 	feast_label_make_invitation = {
-		879763,
+		879887,
 		106
 	},
 	feast_no_invitation = {
-		879869,
+		879993,
 		98
 	},
 	feast_no_gift = {
-		879967,
+		880091,
 		98
 	},
 	feast_label_give_invitation = {
-		880065,
+		880189,
 		106
 	},
 	feast_label_give_invitation_finish = {
-		880171,
+		880295,
 		107
 	},
 	feast_label_give_gift = {
-		880278,
+		880402,
 		100
 	},
 	feast_label_give_gift_finish = {
-		880378,
+		880502,
 		101
 	},
 	feast_label_make_ticket_tip = {
-		880479,
+		880603,
 		140
 	},
 	feast_label_make_ticket_click_tip = {
-		880619,
+		880743,
 		121
 	},
 	feast_label_make_ticket_failed_tip = {
-		880740,
+		880864,
 		139
 	},
 	feast_res_window_title = {
-		880879,
+		881003,
 		92
 	},
 	feast_res_window_go_label = {
-		880971,
+		881095,
 		95
 	},
 	feast_tip = {
-		881066,
+		881190,
 		422
 	},
 	feast_invitation_part1 = {
-		881488,
+		881612,
 		188
 	},
 	feast_invitation_part2 = {
-		881676,
+		881800,
 		241
 	},
 	feast_invitation_part3 = {
-		881917,
+		882041,
 		259
 	},
 	feast_invitation_part4 = {
-		882176,
+		882300,
 		189
 	},
 	uscastle2023_help = {
-		882365,
+		882489,
 		933
 	},
 	feast_cant_give_gift_tip = {
-		883298,
+		883422,
 		147
 	},
 	uscastle2023_minigame_help = {
-		883445,
+		883569,
 		367
 	},
 	feast_drag_invitation_tip = {
-		883812,
+		883936,
 		130
 	},
 	feast_drag_gift_tip = {
-		883942,
+		884066,
 		120
 	},
 	shoot_preview = {
-		884062,
+		884186,
 		89
 	},
 	hit_preview = {
-		884151,
+		884275,
 		87
 	},
 	story_label_skip = {
-		884238,
+		884362,
 		86
 	},
 	story_label_auto = {
-		884324,
+		884448,
 		86
 	},
 	launch_ball_skill_desc = {
-		884410,
+		884534,
 		98
 	},
 	launch_ball_hatsuduki_skill_1 = {
-		884508,
+		884632,
 		118
 	},
 	launch_ball_hatsuduki_skill_1_desc = {
-		884626,
+		884750,
 		190
 	},
 	launch_ball_hatsuduki_skill_2 = {
-		884816,
+		884940,
 		132
 	},
 	launch_ball_hatsuduki_skill_2_desc = {
-		884948,
+		885072,
 		337
 	},
 	launch_ball_shinano_skill_1 = {
-		885285,
+		885409,
 		116
 	},
 	launch_ball_shinano_skill_1_desc = {
-		885401,
+		885525,
 		175
 	},
 	launch_ball_shinano_skill_2 = {
-		885576,
+		885700,
 		116
 	},
 	launch_ball_shinano_skill_2_desc = {
-		885692,
+		885816,
 		215
 	},
 	launch_ball_yura_skill_1 = {
-		885907,
+		886031,
 		113
 	},
 	launch_ball_yura_skill_1_desc = {
-		886020,
+		886144,
 		149
 	},
 	launch_ball_yura_skill_2 = {
-		886169,
+		886293,
 		113
 	},
 	launch_ball_yura_skill_2_desc = {
-		886282,
+		886406,
 		188
 	},
 	launch_ball_shimakaze_skill_1 = {
-		886470,
+		886594,
 		118
 	},
 	launch_ball_shimakaze_skill_1_desc = {
-		886588,
+		886712,
 		201
 	},
 	launch_ball_shimakaze_skill_2 = {
-		886789,
+		886913,
 		118
 	},
 	launch_ball_shimakaze_skill_2_desc = {
-		886907,
+		887031,
 		184
 	},
 	jp6th_spring_tip1 = {
-		887091,
+		887215,
 		162
 	},
 	jp6th_spring_tip2 = {
-		887253,
+		887377,
 		100
 	},
 	jp6th_biaohoushan_help = {
-		887353,
+		887477,
 		734
 	},
 	jp6th_lihoushan_help = {
-		888087,
+		888211,
 		1928
 	},
 	jp6th_lihoushan_time = {
-		890015,
+		890139,
 		116
 	},
 	jp6th_lihoushan_order = {
-		890131,
+		890255,
 		110
 	},
 	jp6th_lihoushan_pt1 = {
-		890241,
+		890365,
 		113
 	},
 	launchball_minigame_help = {
-		890354,
+		890478,
 		357
 	},
 	launchball_minigame_select = {
-		890711,
+		890835,
 		111
 	},
 	launchball_minigame_un_select = {
-		890822,
+		890946,
 		133
 	},
 	launchball_minigame_shop = {
-		890955,
+		891079,
 		107
 	},
 	launchball_lock_Shinano = {
-		891062,
+		891186,
 		165
 	},
 	launchball_lock_Yura = {
-		891227,
+		891351,
 		162
 	},
 	launchball_lock_Shimakaze = {
-		891389,
+		891513,
 		166
 	},
 	launchball_spilt_series = {
-		891555,
+		891679,
 		151
 	},
 	launchball_spilt_mix = {
-		891706,
+		891830,
 		233
 	},
 	launchball_spilt_over = {
-		891939,
+		892063,
 		191
 	},
 	launchball_spilt_many = {
-		892130,
+		892254,
 		168
 	},
 	luckybag_skin_isani = {
-		892298,
+		892422,
 		95
 	},
 	luckybag_skin_islive2d = {
-		892393,
+		892517,
 		93
 	},
 	SkinMagazinePage2_tip = {
-		892486,
+		892610,
 		97
 	},
 	racing_cost = {
-		892583,
+		892707,
 		88
 	},
 	racing_rank_top_text = {
-		892671,
+		892795,
 		96
 	},
 	racing_rank_half_h = {
-		892767,
+		892891,
 		104
 	},
 	racing_rank_no_data = {
-		892871,
+		892995,
 		106
 	},
 	racing_minigame_help = {
-		892977,
+		893101,
 		357
 	},
 	child_msg_title_detail = {
-		893334,
+		893458,
 		92
 	},
 	child_msg_title_tip = {
-		893426,
+		893550,
 		89
 	},
 	child_msg_owned = {
-		893515,
+		893639,
 		93
 	},
 	child_polaroid_get_tip = {
-		893608,
+		893732,
 		125
 	},
 	child_close_tip = {
-		893733,
+		893857,
 		106
 	},
 	word_month = {
-		893839,
+		893963,
 		77
 	},
 	word_which_month = {
-		893916,
+		894040,
 		88
 	},
 	word_which_week = {
-		894004,
+		894128,
 		87
 	},
 	word_in_one_week = {
-		894091,
+		894215,
 		89
 	},
 	word_week_title = {
-		894180,
+		894304,
 		85
 	},
 	word_harbour = {
-		894265,
+		894389,
 		82
 	},
 	child_btn_target = {
-		894347,
+		894471,
 		86
 	},
 	child_btn_collect = {
-		894433,
+		894557,
 		87
 	},
 	child_btn_mind = {
-		894520,
+		894644,
 		84
 	},
 	child_btn_bag = {
-		894604,
+		894728,
 		83
 	},
 	child_btn_news = {
-		894687,
+		894811,
 		96
 	},
 	child_main_help = {
-		894783,
+		894907,
 		526
 	},
 	child_archive_name = {
-		895309,
+		895433,
 		88
 	},
 	child_news_import_title = {
-		895397,
+		895521,
 		99
 	},
 	child_news_other_title = {
-		895496,
+		895620,
 		98
 	},
 	child_favor_progress = {
-		895594,
+		895718,
 		101
 	},
 	child_favor_lock1 = {
-		895695,
+		895819,
 		101
 	},
 	child_favor_lock2 = {
-		895796,
+		895920,
 		92
 	},
 	child_target_lock_tip = {
-		895888,
+		896012,
 		127
 	},
 	child_target_progress = {
-		896015,
+		896139,
 		97
 	},
 	child_target_finish_tip = {
-		896112,
+		896236,
 		112
 	},
 	child_target_time_title = {
-		896224,
+		896348,
 		108
 	},
 	child_target_title1 = {
-		896332,
+		896456,
 		95
 	},
 	child_target_title2 = {
-		896427,
+		896551,
 		95
 	},
 	child_item_type0 = {
-		896522,
+		896646,
 		86
 	},
 	child_item_type1 = {
-		896608,
+		896732,
 		86
 	},
 	child_item_type2 = {
-		896694,
+		896818,
 		86
 	},
 	child_item_type3 = {
-		896780,
+		896904,
 		86
 	},
 	child_item_type4 = {
-		896866,
+		896990,
 		86
 	},
 	child_mind_empty_tip = {
-		896952,
+		897076,
 		110
 	},
 	child_mind_finish_title = {
-		897062,
+		897186,
 		96
 	},
 	child_mind_processing_title = {
-		897158,
+		897282,
 		100
 	},
 	child_mind_time_title = {
-		897258,
+		897382,
 		100
 	},
 	child_collect_lock = {
-		897358,
+		897482,
 		93
 	},
 	child_nature_title = {
-		897451,
+		897575,
 		91
 	},
 	child_btn_review = {
-		897542,
+		897666,
 		92
 	},
 	child_schedule_empty_tip = {
-		897634,
+		897758,
 		121
 	},
 	child_schedule_event_tip = {
-		897755,
+		897879,
 		128
 	},
 	child_schedule_sure_tip = {
-		897883,
+		898007,
 		169
 	},
 	child_schedule_sure_tip2 = {
-		898052,
+		898176,
 		152
 	},
 	child_plan_check_tip1 = {
-		898204,
+		898328,
 		140
 	},
 	child_plan_check_tip2 = {
-		898344,
+		898468,
 		112
 	},
 	child_plan_check_tip3 = {
-		898456,
+		898580,
 		118
 	},
 	child_plan_check_tip4 = {
-		898574,
+		898698,
 		109
 	},
 	child_plan_check_tip5 = {
-		898683,
+		898807,
 		109
 	},
 	child_plan_event = {
-		898792,
+		898916,
 		92
 	},
 	child_btn_home = {
-		898884,
+		899008,
 		84
 	},
 	child_option_limit = {
-		898968,
+		899092,
 		88
 	},
 	child_shop_tip1 = {
-		899056,
+		899180,
 		111
 	},
 	child_shop_tip2 = {
-		899167,
+		899291,
 		115
 	},
 	child_filter_title = {
-		899282,
+		899406,
 		88
 	},
 	child_filter_type1 = {
-		899370,
+		899494,
 		94
 	},
 	child_filter_type2 = {
-		899464,
+		899588,
 		94
 	},
 	child_filter_type3 = {
-		899558,
+		899682,
 		94
 	},
 	child_plan_type1 = {
-		899652,
+		899776,
 		92
 	},
 	child_plan_type2 = {
-		899744,
+		899868,
 		92
 	},
 	child_plan_type3 = {
-		899836,
+		899960,
 		92
 	},
 	child_plan_type4 = {
-		899928,
+		900052,
 		92
 	},
 	child_filter_award_res = {
-		900020,
+		900144,
 		92
 	},
 	child_filter_award_nature = {
-		900112,
+		900236,
 		95
 	},
 	child_filter_award_attr1 = {
-		900207,
+		900331,
 		94
 	},
 	child_filter_award_attr2 = {
-		900301,
+		900425,
 		94
 	},
 	child_mood_desc1 = {
-		900395,
+		900519,
 		155
 	},
 	child_mood_desc2 = {
-		900550,
+		900674,
 		155
 	},
 	child_mood_desc3 = {
-		900705,
+		900829,
 		157
 	},
 	child_mood_desc4 = {
-		900862,
+		900986,
 		155
 	},
 	child_mood_desc5 = {
-		901017,
+		901141,
 		155
 	},
 	child_stage_desc1 = {
-		901172,
+		901296,
 		93
 	},
 	child_stage_desc2 = {
-		901265,
+		901389,
 		93
 	},
 	child_stage_desc3 = {
-		901358,
+		901482,
 		93
 	},
 	child_default_callname = {
-		901451,
+		901575,
 		95
 	},
 	flagship_display_mode_1 = {
-		901546,
+		901670,
 		111
 	},
 	flagship_display_mode_2 = {
-		901657,
+		901781,
 		111
 	},
 	flagship_display_mode_3 = {
-		901768,
+		901892,
 		96
 	},
+	flagship_display_mode_cg_1 = {
+		901988,
+		105
+	},
+	flagship_display_mode_cg_2 = {
+		902093,
+		105
+	},
+	flagship_display_mode_cg_3 = {
+		902198,
+		99
+	},
 	flagship_educate_slot_lock_tip = {
-		901864,
+		902297,
 		199
 	},
 	child_story_name = {
-		902063,
+		902496,
 		89
 	},
 	secretary_special_name = {
-		902152,
+		902585,
 		98
 	},
 	secretary_special_lock_tip = {
-		902250,
+		902683,
 		130
 	},
 	secretary_special_title_age = {
-		902380,
+		902813,
 		109
 	},
 	secretary_special_title_physiognomy = {
-		902489,
+		902922,
 		117
 	},
 	child_plan_skip = {
-		902606,
+		903039,
 		97
 	},
 	child_attr_name1 = {
-		902703,
+		903136,
 		86
 	},
 	child_attr_name2 = {
-		902789,
+		903222,
 		86
 	},
 	child_task_system_type2 = {
-		902875,
+		903308,
 		93
 	},
 	child_task_system_type3 = {
-		902968,
+		903401,
 		93
 	},
 	child_plan_perform_title = {
-		903061,
+		903494,
 		100
 	},
 	child_date_text1 = {
-		903161,
+		903594,
 		92
 	},
 	child_date_text2 = {
-		903253,
+		903686,
 		92
 	},
 	child_date_text3 = {
-		903345,
+		903778,
 		92
 	},
 	child_date_text4 = {
-		903437,
+		903870,
 		92
 	},
 	child_upgrade_sure_tip = {
-		903529,
+		903962,
 		214
 	},
 	child_school_sure_tip = {
-		903743,
+		904176,
 		194
 	},
 	child_extraAttr_sure_tip = {
-		903937,
+		904370,
 		140
 	},
 	child_reset_sure_tip = {
-		904077,
+		904510,
 		187
 	},
 	child_end_sure_tip = {
-		904264,
+		904697,
 		106
 	},
 	child_buff_name = {
-		904370,
+		904803,
 		85
 	},
 	child_unlock_tip = {
-		904455,
+		904888,
 		86
 	},
 	child_unlock_out = {
-		904541,
+		904974,
 		86
 	},
 	child_unlock_memory = {
-		904627,
+		905060,
 		89
 	},
 	child_unlock_polaroid = {
-		904716,
+		905149,
 		91
 	},
 	child_unlock_ending = {
-		904807,
+		905240,
 		89
 	},
 	child_unlock_intimacy = {
-		904896,
+		905329,
 		94
 	},
 	child_unlock_buff = {
-		904990,
+		905423,
 		87
 	},
 	child_unlock_attr2 = {
-		905077,
+		905510,
 		88
 	},
 	child_unlock_attr3 = {
-		905165,
+		905598,
 		88
 	},
 	child_unlock_bag = {
-		905253,
+		905686,
 		86
 	},
 	child_shop_empty_tip = {
-		905339,
+		905772,
 		119
 	},
 	child_bag_empty_tip = {
-		905458,
+		905891,
 		109
 	},
 	levelscene_deploy_submarine = {
-		905567,
+		906000,
 		103
 	},
 	levelscene_deploy_submarine_cancel = {
-		905670,
+		906103,
 		110
 	},
 	levelscene_airexpel_cancel = {
-		905780,
+		906213,
 		102
 	},
 	levelscene_airexpel_select_enemy = {
-		905882,
+		906315,
 		133
 	},
 	levelscene_airexpel_outrange = {
-		906015,
+		906448,
 		122
 	},
 	levelscene_airexpel_select_boss = {
-		906137,
+		906570,
 		132
 	},
 	levelscene_airexpel_select_battle = {
-		906269,
+		906702,
 		156
 	},
 	levelscene_airexpel_select_confirm_left = {
-		906425,
+		906858,
 		203
 	},
 	levelscene_airexpel_select_confirm_right = {
-		906628,
+		907061,
 		204
 	},
 	levelscene_airexpel_select_confirm_up = {
-		906832,
+		907265,
 		201
 	},
 	levelscene_airexpel_select_confirm_down = {
-		907033,
+		907466,
 		203
 	},
 	shipyard_phase_1 = {
-		907236,
+		907669,
 		611
 	},
 	shipyard_phase_2 = {
-		907847,
+		908280,
 		86
 	},
 	shipyard_button_1 = {
-		907933,
+		908366,
 		93
 	},
 	shipyard_button_2 = {
-		908026,
+		908459,
 		137
 	},
 	shipyard_introduce = {
-		908163,
+		908596,
 		219
 	},
 	help_supportfleet = {
-		908382,
+		908815,
 		358
 	},
 	help_supportfleet_16 = {
-		908740,
+		909173,
 		363
 	},
 	help_supportfleet_16_submarine = {
-		909103,
+		909536,
 		391
 	},
 	word_status_inSupportFleet = {
-		909494,
+		909927,
 		105
 	},
 	ship_formationMediator_request_replace_support = {
-		909599,
+		910032,
 		165
 	},
 	courtyard_label_train = {
-		909764,
+		910197,
 		91
 	},
 	courtyard_label_rest = {
-		909855,
+		910288,
 		90
 	},
 	courtyard_label_capacity = {
-		909945,
+		910378,
 		94
 	},
 	courtyard_label_share = {
-		910039,
+		910472,
 		91
 	},
 	courtyard_label_shop = {
-		910130,
+		910563,
 		90
 	},
 	courtyard_label_decoration = {
-		910220,
+		910653,
 		96
 	},
 	courtyard_label_template = {
-		910316,
+		910749,
 		94
 	},
 	courtyard_label_floor = {
-		910410,
+		910843,
 		98
 	},
 	courtyard_label_exp_addition = {
-		910508,
+		910941,
 		105
 	},
 	courtyard_label_total_exp_addition = {
-		910613,
+		911046,
 		117
 	},
 	courtyard_label_comfortable_addition = {
-		910730,
+		911163,
 		125
 	},
 	courtyard_label_placed_furniture = {
-		910855,
+		911288,
 		111
 	},
 	courtyard_label_shop_1 = {
-		910966,
+		911399,
 		98
 	},
 	courtyard_label_clear = {
-		911064,
+		911497,
 		91
 	},
 	courtyard_label_save = {
-		911155,
+		911588,
 		90
 	},
 	courtyard_label_save_theme = {
-		911245,
+		911678,
 		102
 	},
 	courtyard_label_using = {
-		911347,
+		911780,
 		97
 	},
 	courtyard_label_search_holder = {
-		911444,
+		911877,
 		105
 	},
 	courtyard_label_filter = {
-		911549,
+		911982,
 		92
 	},
 	courtyard_label_time = {
-		911641,
+		912074,
 		90
 	},
 	courtyard_label_week = {
-		911731,
+		912164,
 		93
 	},
 	courtyard_label_month = {
-		911824,
+		912257,
 		94
 	},
 	courtyard_label_year = {
-		911918,
+		912351,
 		93
 	},
 	courtyard_label_putlist_title = {
-		912011,
+		912444,
 		114
 	},
 	courtyard_label_custom_theme = {
-		912125,
+		912558,
 		107
 	},
 	courtyard_label_system_theme = {
-		912232,
+		912665,
 		104
 	},
 	courtyard_tip_furniture_not_in_layer = {
-		912336,
+		912769,
 		124
 	},
 	courtyard_label_detail = {
-		912460,
+		912893,
 		92
 	},
 	courtyard_label_place_pnekey = {
-		912552,
+		912985,
 		104
 	},
 	courtyard_label_delete = {
-		912656,
+		913089,
 		92
 	},
 	courtyard_label_cancel_share = {
-		912748,
+		913181,
 		104
 	},
 	courtyard_label_empty_template_list = {
-		912852,
+		913285,
 		139
 	},
 	courtyard_label_empty_custom_template_list = {
-		912991,
+		913424,
 		195
 	},
 	courtyard_label_empty_collection_list = {
-		913186,
+		913619,
 		135
 	},
 	courtyard_label_go = {
-		913321,
+		913754,
 		88
 	},
 	mot_class_t_level_1 = {
-		913409,
+		913842,
 		92
 	},
 	mot_class_t_level_2 = {
-		913501,
+		913934,
 		95
 	},
 	equip_share_label_1 = {
-		913596,
+		914029,
 		95
 	},
 	equip_share_label_2 = {
-		913691,
+		914124,
 		95
 	},
 	equip_share_label_3 = {
-		913786,
+		914219,
 		95
 	},
 	equip_share_label_4 = {
-		913881,
+		914314,
 		95
 	},
 	equip_share_label_5 = {
-		913976,
+		914409,
 		95
 	},
 	equip_share_label_6 = {
-		914071,
+		914504,
 		95
 	},
 	equip_share_label_7 = {
-		914166,
+		914599,
 		95
 	},
 	equip_share_label_8 = {
-		914261,
+		914694,
 		95
 	},
 	equip_share_label_9 = {
-		914356,
+		914789,
 		95
 	},
 	equipcode_input = {
-		914451,
+		914884,
 		97
 	},
 	equipcode_slot_unmatch = {
-		914548,
+		914981,
 		138
 	},
 	equipcode_share_nolabel = {
-		914686,
+		915119,
 		133
 	},
 	equipcode_share_exceedlimit = {
-		914819,
+		915252,
 		127
 	},
 	equipcode_illegal = {
-		914946,
+		915379,
 		102
 	},
 	equipcode_confirm_doublecheck = {
-		915048,
+		915481,
 		133
 	},
 	equipcode_import_success = {
-		915181,
+		915614,
 		106
 	},
 	equipcode_share_success = {
-		915287,
+		915720,
 		111
 	},
 	equipcode_like_limited = {
-		915398,
+		915831,
 		125
 	},
 	equipcode_like_success = {
-		915523,
+		915956,
 		98
 	},
 	equipcode_dislike_success = {
-		915621,
+		916054,
 		101
 	},
 	equipcode_report_type_1 = {
-		915722,
+		916155,
 		105
 	},
 	equipcode_report_type_2 = {
-		915827,
+		916260,
 		105
 	},
 	equipcode_report_warning = {
-		915932,
+		916365,
 		147
 	},
 	equipcode_level_unmatched = {
-		916079,
+		916512,
 		101
 	},
 	equipcode_equipment_unowned = {
-		916180,
+		916613,
 		100
 	},
 	equipcode_diff_selected = {
-		916280,
+		916713,
 		99
 	},
 	equipcode_export_success = {
-		916379,
+		916812,
 		109
 	},
 	equipcode_unsaved_tips = {
-		916488,
+		916921,
 		135
 	},
 	equipcode_share_ruletips = {
-		916623,
+		917056,
 		155
 	},
 	equipcode_share_errorcode7 = {
-		916778,
+		917211,
 		136
 	},
 	equipcode_share_errorcode44 = {
-		916914,
+		917347,
 		140
 	},
 	equipcode_share_title = {
-		917054,
+		917487,
 		97
 	},
 	equipcode_share_titleeng = {
-		917151,
+		917584,
 		98
 	},
 	equipcode_share_listempty = {
-		917249,
+		917682,
 		107
 	},
 	equipcode_equip_occupied = {
-		917356,
+		917789,
 		97
 	},
 	sail_boat_equip_tip_1 = {
-		917453,
+		917886,
 		199
 	},
 	sail_boat_equip_tip_2 = {
-		917652,
+		918085,
 		199
 	},
 	sail_boat_equip_tip_3 = {
-		917851,
+		918284,
 		199
 	},
 	sail_boat_equip_tip_4 = {
-		918050,
+		918483,
 		184
 	},
 	sail_boat_equip_tip_5 = {
-		918234,
+		918667,
 		169
 	},
 	sail_boat_minigame_help = {
-		918403,
+		918836,
 		356
 	},
 	pirate_wanted_help = {
-		918759,
+		919192,
 		376
 	},
 	harbor_backhill_help = {
-		919135,
+		919568,
 		939
 	},
 	cryptolalia_download_task_already_exists = {
-		920074,
+		920507,
 		127
 	},
 	charge_scene_buy_confirm_backyard = {
-		920201,
+		920634,
 		172
 	},
 	roll_room1 = {
-		920373,
+		920806,
 		89
 	},
 	roll_room2 = {
-		920462,
+		920895,
 		80
 	},
 	roll_room3 = {
-		920542,
+		920975,
 		83
 	},
 	roll_room4 = {
-		920625,
+		921058,
 		80
 	},
 	roll_room5 = {
-		920705,
+		921138,
 		83
 	},
 	roll_room6 = {
-		920788,
+		921221,
 		83
 	},
 	roll_room7 = {
-		920871,
+		921304,
 		80
 	},
 	roll_room8 = {
-		920951,
+		921384,
 		80
 	},
 	roll_room9 = {
-		921031,
+		921464,
 		83
 	},
 	roll_room10 = {
-		921114,
+		921547,
 		84
 	},
 	roll_room11 = {
-		921198,
+		921631,
 		81
 	},
 	roll_room12 = {
-		921279,
+		921712,
 		84
 	},
 	roll_room13 = {
-		921363,
+		921796,
 		81
 	},
 	roll_room14 = {
-		921444,
+		921877,
 		81
 	},
 	roll_room15 = {
-		921525,
+		921958,
 		81
 	},
 	roll_room16 = {
-		921606,
+		922039,
 		81
 	},
 	roll_room17 = {
-		921687,
+		922120,
 		84
 	},
 	roll_attr_list = {
-		921771,
+		922204,
 		631
 	},
 	roll_notimes = {
-		922402,
+		922835,
 		115
 	},
 	roll_tip2 = {
-		922517,
+		922950,
 		124
 	},
 	roll_reward_word1 = {
-		922641,
+		923074,
 		87
 	},
 	roll_reward_word2 = {
-		922728,
+		923161,
 		90
 	},
 	roll_reward_word3 = {
-		922818,
+		923251,
 		90
 	},
 	roll_reward_word4 = {
-		922908,
+		923341,
 		90
 	},
 	roll_reward_word5 = {
-		922998,
+		923431,
 		90
 	},
 	roll_reward_word6 = {
-		923088,
+		923521,
 		90
 	},
 	roll_reward_word7 = {
-		923178,
+		923611,
 		90
 	},
 	roll_reward_word8 = {
-		923268,
+		923701,
 		87
 	},
 	roll_reward_tip = {
-		923355,
+		923788,
 		93
 	},
 	roll_unlock = {
-		923448,
+		923881,
 		159
 	},
 	roll_noname = {
-		923607,
+		924040,
 		93
 	},
 	roll_card_info = {
-		923700,
+		924133,
 		90
 	},
 	roll_card_attr = {
-		923790,
+		924223,
 		84
 	},
 	roll_card_skill = {
-		923874,
+		924307,
 		85
 	},
 	roll_times_left = {
-		923959,
+		924392,
 		94
 	},
 	roll_room_unexplored = {
-		924053,
+		924486,
 		87
 	},
 	roll_reward_got = {
-		924140,
+		924573,
 		88
 	},
 	roll_gametip = {
-		924228,
+		924661,
 		1177
 	},
 	roll_ending_tip1 = {
-		925405,
+		925838,
 		139
 	},
 	roll_ending_tip2 = {
-		925544,
+		925977,
 		142
 	},
 	commandercat_label_raw_name = {
-		925686,
+		926119,
 		103
 	},
 	commandercat_label_custom_name = {
-		925789,
+		926222,
 		109
 	},
 	commandercat_label_display_name = {
-		925898,
+		926331,
 		110
 	},
 	commander_selected_max = {
-		926008,
+		926441,
 		112
 	},
 	word_talent = {
-		926120,
+		926553,
 		81
 	},
 	word_click_to_close = {
-		926201,
+		926634,
 		101
 	},
 	commander_subtile_ablity = {
-		926302,
+		926735,
 		100
 	},
 	commander_subtile_talent = {
-		926402,
+		926835,
 		100
 	},
 	commander_confirm_tip = {
-		926502,
+		926935,
 		128
 	},
 	commander_level_up_tip = {
-		926630,
+		927063,
 		128
 	},
 	commander_skill_effect = {
-		926758,
+		927191,
 		98
 	},
 	commander_choice_talent_1 = {
-		926856,
+		927289,
 		125
 	},
 	commander_choice_talent_2 = {
-		926981,
+		927414,
 		104
 	},
 	commander_choice_talent_3 = {
-		927085,
+		927518,
 		132
 	},
 	commander_get_box_tip_1 = {
-		927217,
+		927650,
 		98
 	},
 	commander_get_box_tip = {
-		927315,
+		927748,
 		139
 	},
 	commander_total_gold = {
-		927454,
+		927887,
 		99
 	},
 	commander_use_box_tip = {
-		927553,
+		927986,
 		97
 	},
 	commander_use_box_queue = {
-		927650,
+		928083,
 		99
 	},
 	commander_command_ability = {
-		927749,
+		928182,
 		101
 	},
 	commander_logistics_ability = {
-		927850,
+		928283,
 		103
 	},
 	commander_tactical_ability = {
-		927953,
+		928386,
 		102
 	},
 	commander_choice_talent_4 = {
-		928055,
+		928488,
 		133
 	},
 	commander_rename_tip = {
-		928188,
+		928621,
 		138
 	},
 	commander_home_level_label = {
-		928326,
+		928759,
 		102
 	},
 	commander_get_commander_coptyright = {
-		928428,
+		928861,
 		125
 	},
 	commander_choice_talent_reset = {
-		928553,
+		928986,
 		202
 	},
 	commander_lock_setting_title = {
-		928755,
+		929188,
 		159
 	},
 	skin_exchange_confirm = {
-		928914,
+		929347,
 		160
 	},
 	skin_purchase_confirm = {
-		929074,
+		929507,
 		231
 	},
 	blackfriday_pack_lock = {
-		929305,
+		929738,
 		112
 	},
 	skin_exchange_title = {
-		929417,
+		929850,
 		98
 	},
 	blackfriday_pack_select_skinall = {
-		929515,
+		929948,
 		213
 	},
 	skin_discount_desc = {
-		929728,
+		930161,
 		124
 	},
 	skin_exchange_timelimit = {
-		929852,
+		930285,
 		172
 	},
 	blackfriday_pack_purchased = {
-		930024,
+		930457,
 		99
 	},
 	commander_unsel_lock_flag_tip = {
-		930123,
+		930556,
 		190
 	},
 	skin_discount_timelimit = {
-		930313,
+		930746,
 		155
 	},
 	shan_luan_task_progress_tip = {
-		930468,
+		930901,
 		104
 	},
 	shan_luan_task_level_tip = {
-		930572,
+		931005,
 		104
 	},
 	shan_luan_task_help = {
-		930676,
+		931109,
 		551
 	},
 	shan_luan_task_buff_default = {
-		931227,
+		931660,
 		100
 	},
 	senran_pt_consume_tip = {
-		931327,
+		931760,
 		204
 	},
 	senran_pt_not_enough = {
-		931531,
+		931964,
 		122
 	},
 	senran_pt_help = {
-		931653,
+		932086,
 		472
 	},
 	senran_pt_rank = {
-		932125,
+		932558,
 		95
 	},
 	senran_pt_words_feiniao = {
-		932220,
+		932653,
 		368
 	},
 	senran_pt_words_banjiu = {
-		932588,
+		933021,
 		423
 	},
 	senran_pt_words_yan = {
-		933011,
+		933444,
 		439
 	},
 	senran_pt_words_xuequan = {
-		933450,
+		933883,
 		415
 	},
 	senran_pt_words_xuebugui = {
-		933865,
+		934298,
 		422
 	},
 	senran_pt_words_zi = {
-		934287,
+		934720,
 		371
 	},
 	senran_pt_words_xishao = {
-		934658,
+		935091,
 		378
 	},
 	senrankagura_backhill_help = {
-		935036,
+		935469,
 		1007
 	},
 	dorm3d_furnitrue_type_wallpaper = {
-		936043,
+		936476,
 		101
 	},
 	dorm3d_furnitrue_type_floor = {
-		936144,
+		936577,
 		97
 	},
 	dorm3d_furnitrue_type_decoration = {
-		936241,
+		936674,
 		102
 	},
 	dorm3d_furnitrue_type_bed = {
-		936343,
+		936776,
 		92
 	},
 	dorm3d_furnitrue_type_couch = {
-		936435,
+		936868,
 		97
 	},
 	dorm3d_furnitrue_type_table = {
-		936532,
+		936965,
 		97
 	},
 	vote_lable_not_start = {
-		936629,
+		937062,
 		93
 	},
 	vote_lable_voting = {
-		936722,
+		937155,
 		90
 	},
 	vote_lable_title = {
-		936812,
+		937245,
 		155
 	},
 	vote_lable_acc_title_1 = {
-		936967,
+		937400,
 		98
 	},
 	vote_lable_acc_title_2 = {
-		937065,
+		937498,
 		105
 	},
 	vote_lable_curr_title_1 = {
-		937170,
+		937603,
 		99
 	},
 	vote_lable_curr_title_2 = {
-		937269,
+		937702,
 		106
 	},
 	vote_lable_window_title = {
-		937375,
+		937808,
 		99
 	},
 	vote_lable_rearch = {
-		937474,
+		937907,
 		90
 	},
 	vote_lable_daily_task_title = {
-		937564,
+		937997,
 		103
 	},
 	vote_lable_daily_task_tip = {
-		937667,
+		938100,
 		124
 	},
 	vote_lable_task_title = {
-		937791,
+		938224,
 		97
 	},
 	vote_lable_task_list_is_empty = {
-		937888,
+		938321,
 		123
 	},
 	vote_lable_ship_votes = {
-		938011,
+		938444,
 		90
 	},
 	vote_help_2023 = {
-		938101,
+		938534,
 		4707
 	},
 	vote_tip_level_limit = {
-		942808,
+		943241,
 		160
 	},
 	vote_label_rank = {
-		942968,
+		943401,
 		85
 	},
 	vote_label_rank_fresh_time_tip = {
-		943053,
+		943486,
 		127
 	},
 	vote_tip_area_closed = {
-		943180,
+		943613,
 		117
 	},
 	commander_skill_ui_info = {
-		943297,
+		943730,
 		93
 	},
 	commander_skill_ui_confirm = {
-		943390,
+		943823,
 		96
 	},
 	commander_formation_prefab_fleet = {
-		943486,
+		943919,
 		111
 	},
 	rect_ship_card_tpl_add = {
-		943597,
+		944030,
 		98
 	},
 	newyear2024_backhill_help = {
-		943695,
+		944128,
 		455
 	},
 	last_times_sign = {
-		944150,
+		944583,
 		102
 	},
 	skin_page_sign = {
-		944252,
+		944685,
 		90
 	},
 	skin_page_desc = {
-		944342,
+		944775,
 		181
 	},
 	live2d_reset_desc = {
-		944523,
+		944956,
 		102
 	},
 	skin_exchange_usetip = {
-		944625,
+		945058,
 		144
 	},
 	blackfriday_pack_select_skinall_dialog = {
-		944769,
+		945202,
 		230
 	},
 	not_use_ticket_to_buy_skin = {
-		944999,
+		945432,
 		114
 	},
 	skin_purchase_over_price = {
-		945113,
+		945546,
 		277
 	},
 	help_chunjie2024 = {
-		945390,
+		945823,
 		980
 	},
 	child_random_polaroid_drop = {
-		946370,
+		946803,
 		96
 	},
 	child_random_ops_drop = {
-		946466,
+		946899,
 		97
 	},
 	child_refresh_sure_tip = {
-		946563,
+		946996,
 		119
 	},
 	child_target_set_sure_tip = {
-		946682,
+		947115,
 		231
 	},
 	child_polaroid_lock_tip = {
-		946913,
+		947346,
 		117
 	},
 	child_task_finish_all = {
-		947030,
+		947463,
 		118
 	},
 	child_unlock_new_secretary = {
-		947148,
+		947581,
 		172
 	},
 	child_no_resource = {
-		947320,
+		947753,
 		96
 	},
 	child_target_set_empty = {
-		947416,
+		947849,
 		104
 	},
 	child_target_set_skip = {
-		947520,
+		947953,
 		136
 	},
 	child_news_import_empty = {
-		947656,
+		948089,
 		111
 	},
 	child_news_other_empty = {
-		947767,
+		948200,
 		110
 	},
 	word_week_day1 = {
-		947877,
+		948310,
 		87
 	},
 	word_week_day2 = {
-		947964,
+		948397,
 		87
 	},
 	word_week_day3 = {
-		948051,
+		948484,
 		87
 	},
 	word_week_day4 = {
-		948138,
+		948571,
 		87
 	},
 	word_week_day5 = {
-		948225,
+		948658,
 		87
 	},
 	word_week_day6 = {
-		948312,
+		948745,
 		87
 	},
 	word_week_day7 = {
-		948399,
+		948832,
 		87
 	},
 	child_shop_price_title = {
-		948486,
+		948919,
 		95
 	},
 	child_callname_tip = {
-		948581,
+		949014,
 		94
 	},
 	child_plan_no_cost = {
-		948675,
+		949108,
 		95
 	},
 	word_emoji_unlock = {
-		948770,
+		949203,
 		96
 	},
 	word_get_emoji = {
-		948866,
+		949299,
 		86
 	},
 	word_show_extra_reward_at_fudai_dialog = {
-		948952,
+		949385,
 		141
 	},
 	skin_shop_buy_confirm = {
-		949093,
+		949526,
 		157
 	},
 	activity_victory = {
-		949250,
+		949683,
 		113
 	},
 	other_world_temple_toggle_1 = {
-		949363,
+		949796,
 		103
 	},
 	other_world_temple_toggle_2 = {
-		949466,
+		949899,
 		103
 	},
 	other_world_temple_toggle_3 = {
-		949569,
+		950002,
 		103
 	},
 	other_world_temple_char = {
-		949672,
+		950105,
 		102
 	},
 	other_world_temple_award = {
-		949774,
+		950207,
 		100
 	},
 	other_world_temple_got = {
-		949874,
+		950307,
 		95
 	},
 	other_world_temple_progress = {
-		949969,
+		950402,
 		119
 	},
 	other_world_temple_char_title = {
-		950088,
+		950521,
 		108
 	},
 	other_world_temple_award_last = {
-		950196,
+		950629,
 		104
 	},
 	other_world_temple_award_title_1 = {
-		950300,
+		950733,
 		117
 	},
 	other_world_temple_award_title_2 = {
-		950417,
+		950850,
 		117
 	},
 	other_world_temple_award_title_3 = {
-		950534,
+		950967,
 		117
 	},
 	other_world_temple_lottery_all = {
-		950651,
+		951084,
 		115
 	},
 	other_world_temple_award_desc = {
-		950766,
+		951199,
 		190
 	},
 	temple_consume_not_enough = {
-		950956,
+		951389,
 		101
 	},
 	other_world_temple_pay = {
-		951057,
+		951490,
 		97
 	},
 	other_world_task_type_daily = {
-		951154,
+		951587,
 		103
 	},
 	other_world_task_type_main = {
-		951257,
+		951690,
 		102
 	},
 	other_world_task_type_repeat = {
-		951359,
+		951792,
 		104
 	},
 	other_world_task_title = {
-		951463,
+		951896,
 		101
 	},
 	other_world_task_get_all = {
-		951564,
+		951997,
 		100
 	},
 	other_world_task_go = {
-		951664,
+		952097,
 		89
 	},
 	other_world_task_got = {
-		951753,
+		952186,
 		93
 	},
 	other_world_task_get = {
-		951846,
+		952279,
 		90
 	},
 	other_world_task_tag_main = {
-		951936,
+		952369,
 		95
 	},
 	other_world_task_tag_daily = {
-		952031,
+		952464,
 		96
 	},
 	other_world_task_tag_all = {
-		952127,
+		952560,
 		94
 	},
 	terminal_personal_title = {
-		952221,
+		952654,
 		99
 	},
 	terminal_adventure_title = {
-		952320,
+		952753,
 		100
 	},
 	terminal_guardian_title = {
-		952420,
+		952853,
 		96
 	},
 	personal_info_title = {
-		952516,
+		952949,
 		95
 	},
 	personal_property_title = {
-		952611,
+		953044,
 		93
 	},
 	personal_ability_title = {
-		952704,
+		953137,
 		92
 	},
 	adventure_award_title = {
-		952796,
+		953229,
 		103
 	},
 	adventure_progress_title = {
-		952899,
+		953332,
 		109
 	},
 	adventure_lv_title = {
-		953008,
+		953441,
 		97
 	},
 	adventure_record_title = {
-		953105,
+		953538,
 		98
 	},
 	adventure_record_grade_title = {
-		953203,
+		953636,
 		110
 	},
 	adventure_award_end_tip = {
-		953313,
+		953746,
 		121
 	},
 	guardian_select_title = {
-		953434,
+		953867,
 		100
 	},
 	guardian_sure_btn = {
-		953534,
+		953967,
 		87
 	},
 	guardian_cancel_btn = {
-		953621,
+		954054,
 		89
 	},
 	guardian_active_tip = {
-		953710,
+		954143,
 		92
 	},
 	personal_random = {
-		953802,
+		954235,
 		91
 	},
 	adventure_get_all = {
-		953893,
+		954326,
 		93
 	},
 	Announcements_Event_Notice = {
-		953986,
+		954419,
 		102
 	},
 	Announcements_System_Notice = {
-		954088,
+		954521,
 		103
 	},
 	Announcements_News = {
-		954191,
+		954624,
 		94
 	},
 	Announcements_Donotshow = {
-		954285,
+		954718,
 		105
 	},
 	adventure_unlock_tip = {
-		954390,
+		954823,
 		156
 	},
 	personal_random_tip = {
-		954546,
+		954979,
 		134
 	},
 	guardian_sure_limit_tip = {
-		954680,
+		955113,
 		120
 	},
 	other_world_temple_tip = {
-		954800,
+		955233,
 		533
 	},
 	otherworld_map_help = {
-		955333,
+		955766,
 		530
 	},
 	otherworld_backhill_help = {
-		955863,
+		956296,
 		535
 	},
 	otherworld_terminal_help = {
-		956398,
+		956831,
 		535
 	},
 	vote_2023_reward_word_1 = {
-		956933,
+		957366,
 		309
 	},
 	vote_2023_reward_word_2 = {
-		957242,
+		957675,
 		338
 	},
 	vote_2023_reward_word_3 = {
-		957580,
+		958013,
 		322
 	},
 	voting_page_reward = {
-		957902,
+		958335,
 		94
 	},
 	backyard_shipAddInimacy_ships_ok = {
-		957996,
+		958429,
 		170
 	},
 	backyard_shipAddMoney_ships_ok = {
-		958166,
+		958599,
 		189
 	},
 	idol3rd_houshan = {
-		958355,
+		958788,
 		1031
 	},
 	idol3rd_collection = {
-		959386,
+		959819,
 		675
 	},
 	idol3rd_practice = {
-		960061,
+		960494,
 		927
 	},
 	dorm3d_furniture_window_acesses = {
-		960988,
+		961421,
 		107
 	},
 	dorm3d_furniture_count = {
-		961095,
+		961528,
 		97
 	},
 	dorm3d_furniture_used = {
-		961192,
+		961625,
 		119
 	},
 	dorm3d_furniture_lack = {
-		961311,
+		961744,
 		96
 	},
 	dorm3d_furniture_unfit = {
-		961407,
+		961840,
 		98
 	},
 	dorm3d_waiting = {
-		961505,
+		961938,
 		90
 	},
 	dorm3d_daily_favor = {
-		961595,
+		962028,
 		103
 	},
 	dorm3d_favor_level = {
-		961698,
+		962131,
 		106
 	},
 	dorm3d_time_choose = {
-		961804,
+		962237,
 		94
 	},
 	dorm3d_now_time = {
-		961898,
+		962331,
 		91
 	},
 	dorm3d_is_auto_time = {
-		961989,
+		962422,
 		116
 	},
 	dorm3d_clothing_choose = {
-		962105,
+		962538,
 		98
 	},
 	dorm3d_now_clothing = {
-		962203,
+		962636,
 		89
 	},
 	dorm3d_talk = {
-		962292,
+		962725,
 		81
 	},
 	dorm3d_touch = {
-		962373,
+		962806,
 		82
 	},
 	dorm3d_gift = {
-		962455,
+		962888,
 		81
 	},
 	dorm3d_gift_owner_num = {
-		962536,
+		962969,
 		94
 	},
 	dorm3d_unlock_tips = {
-		962630,
+		963063,
 		108
 	},
 	dorm3d_daily_favor_tips = {
-		962738,
+		963171,
 		109
 	},
 	main_silent_tip_1 = {
-		962847,
+		963280,
 		102
 	},
 	main_silent_tip_2 = {
-		962949,
+		963382,
 		103
 	},
 	main_silent_tip_3 = {
-		963052,
+		963485,
 		103
 	},
 	main_silent_tip_4 = {
-		963155,
+		963588,
 		103
 	},
 	main_silent_tip_5 = {
-		963258,
+		963691,
 		99
 	},
 	main_silent_tip_6 = {
-		963357,
+		963790,
 		99
 	},
 	main_silent_tip_7 = {
-		963456,
+		963889,
 		102
 	},
 	commission_label_go = {
-		963558,
+		963991,
 		90
 	},
 	commission_label_finish = {
-		963648,
+		964081,
 		94
 	},
 	commission_label_go_mellow = {
-		963742,
+		964175,
 		96
 	},
 	commission_label_finish_mellow = {
-		963838,
+		964271,
 		100
 	},
 	commission_label_unlock_event_tip = {
-		963938,
+		964371,
 		133
 	},
 	commission_label_unlock_tech_tip = {
-		964071,
+		964504,
 		132
 	},
 	commission_label_unlock_auto_tip = {
-		964203,
+		964636,
 		120
 	},
 	specialshipyard_tip = {
-		964323,
+		964756,
 		143
 	},
 	specialshipyard_name = {
-		964466,
+		964899,
 		99
 	},
 	liner_sign_cnt_tip = {
-		964565,
+		964998,
 		106
 	},
 	liner_sign_unlock_tip = {
-		964671,
+		965104,
 		104
 	},
 	liner_target_type1 = {
-		964775,
+		965208,
 		94
 	},
 	liner_target_type2 = {
-		964869,
+		965302,
 		94
 	},
 	liner_target_type3 = {
-		964963,
+		965396,
 		100
 	},
 	liner_target_type4 = {
-		965063,
+		965496,
 		109
 	},
 	liner_target_type5 = {
-		965172,
+		965605,
 		103
 	},
 	liner_log_schedule_title = {
-		965275,
+		965708,
 		105
 	},
 	liner_log_room_title = {
-		965380,
+		965813,
 		104
 	},
 	liner_log_event_title = {
-		965484,
+		965917,
 		105
 	},
 	liner_schedule_award_tip1 = {
-		965589,
+		966022,
 		113
 	},
 	liner_schedule_award_tip2 = {
-		965702,
+		966135,
 		113
 	},
 	liner_room_award_tip = {
-		965815,
+		966248,
 		108
 	},
 	liner_event_award_tip1 = {
-		965923,
+		966356,
 		142
 	},
 	liner_log_event_group_title1 = {
-		966065,
+		966498,
 		103
 	},
 	liner_log_event_group_title2 = {
-		966168,
+		966601,
 		103
 	},
 	liner_log_event_group_title3 = {
-		966271,
+		966704,
 		103
 	},
 	liner_log_event_group_title4 = {
-		966374,
+		966807,
 		103
 	},
 	liner_event_award_tip2 = {
-		966477,
+		966910,
 		108
 	},
 	liner_event_reasoning_title = {
-		966585,
+		967018,
 		109
 	},
 	["7th_main_tip"] = {
-		966694,
+		967127,
 		667
 	},
 	pipe_minigame_help = {
-		967361,
+		967794,
 		294
 	},
 	pipe_minigame_rank = {
-		967655,
+		968088,
 		115
 	},
 	liner_event_award_tip3 = {
-		967770,
+		968203,
 		144
 	},
 	liner_room_get_tip = {
-		967914,
+		968347,
 		102
 	},
 	liner_event_get_tip = {
-		968016,
+		968449,
 		94
 	},
 	liner_event_lock = {
-		968110,
+		968543,
 		132
 	},
 	liner_event_title1 = {
-		968242,
+		968675,
 		91
 	},
 	liner_event_title2 = {
-		968333,
+		968766,
 		91
 	},
 	liner_event_title3 = {
-		968424,
+		968857,
 		91
 	},
 	liner_help = {
-		968515,
+		968948,
 		282
 	},
 	liner_activity_lock = {
-		968797,
+		969230,
 		141
 	},
 	liner_name_modify = {
-		968938,
+		969371,
 		105
 	},
 	UrExchange_Pt_NotEnough = {
-		969043,
+		969476,
 		116
 	},
 	UrExchange_Pt_charges = {
-		969159,
+		969592,
 		102
 	},
 	UrExchange_Pt_help = {
-		969261,
+		969694,
 		320
 	},
+	UrExchange_Pt_NPC_help = {
+		970014,
+		366
+	},
 	xiaodadi_npc = {
-		969581,
+		970380,
 		986
 	},
 	words_lock_ship_label = {
-		970567,
+		971366,
 		112
 	},
 	one_click_retire_subtitle = {
-		970679,
+		971478,
 		107
 	},
 	unique_ship_retire_protect = {
-		970786,
+		971585,
 		114
 	},
 	unique_ship_tip1 = {
-		970900,
+		971699,
 		137
 	},
 	unique_ship_retire_before_tip = {
-		971037,
+		971836,
 		105
 	},
 	unique_ship_tip2 = {
-		971142,
+		971941,
 		171
 	},
 	lock_new_ship = {
-		971313,
+		972112,
 		104
 	},
 	main_scene_settings = {
-		971417,
+		972216,
 		101
 	},
 	settings_enable_standby_mode = {
-		971518,
+		972317,
 		110
 	},
 	settings_time_system = {
-		971628,
+		972427,
 		105
 	},
 	settings_flagship_interaction = {
-		971733,
+		972532,
 		114
 	},
 	settings_enter_standby_mode_time = {
-		971847,
+		972646,
 		126
 	},
 	["202406_wenquan_unlock"] = {
-		971973,
+		972772,
 		166
 	},
 	["202406_wenquan_unlock_tip2"] = {
-		972139,
+		972938,
 		118
 	},
 	["202406_main_help"] = {
-		972257,
+		973056,
 		598
 	},
 	MonopolyCar2024Game_title1 = {
-		972855,
+		973654,
 		102
 	},
 	MonopolyCar2024Game_title2 = {
-		972957,
+		973756,
 		105
 	},
 	help_monopoly_car2024 = {
-		973062,
+		973861,
 		992
 	},
 	MonopolyCar2024Game_pick_tip = {
-		974054,
+		974853,
 		183
 	},
 	MonopolyCar2024Game_sel_label = {
-		974237,
+		975036,
 		99
 	},
 	MonopolyCar2024Game_total_award_title = {
-		974336,
+		975135,
 		119
 	},
 	MonopolyCar2024Game_lock_auto_tip = {
-		974455,
+		975254,
 		165
 	},
 	MonopolyCar2024Game_open_auto_tip = {
-		974620,
+		975419,
 		173
 	},
 	MonopolyCar2024Game_total_num_tip = {
-		974793,
+		975592,
 		124
 	},
 	sitelasibao_expup_name = {
-		974917,
+		975716,
 		98
 	},
 	sitelasibao_expup_desc = {
-		975015,
+		975814,
 		268
 	},
 	levelScene_tracking_error_pre_2 = {
-		975283,
+		976082,
 		118
 	},
 	town_lock_level = {
-		975401,
+		976200,
 		99
 	},
 	town_place_next_title = {
-		975500,
+		976299,
 		103
 	},
 	town_unlcok_new = {
-		975603,
+		976402,
 		97
 	},
 	town_unlcok_level = {
-		975700,
+		976499,
 		99
 	},
 	["0815_main_help"] = {
-		975799,
+		976598,
 		747
 	},
 	town_help = {
-		976546,
+		977345,
 		559
 	},
 	activity_0815_town_memory = {
-		977105,
+		977904,
 		159
 	},
 	town_gold_tip = {
-		977264,
+		978063,
 		192
 	},
 	award_max_warning_minigame = {
-		977456,
+		978255,
 		186
 	},
 	dorm3d_photo_len = {
-		977642,
+		978441,
 		86
 	},
 	dorm3d_photo_depthoffield = {
-		977728,
+		978527,
 		101
 	},
 	dorm3d_photo_focusdistance = {
-		977829,
+		978628,
 		102
 	},
 	dorm3d_photo_focusstrength = {
-		977931,
+		978730,
 		102
 	},
 	dorm3d_photo_paramaters = {
-		978033,
+		978832,
 		93
 	},
 	dorm3d_photo_postexposure = {
-		978126,
+		978925,
 		98
 	},
 	dorm3d_photo_saturation = {
-		978224,
+		979023,
 		96
 	},
 	dorm3d_photo_contrast = {
-		978320,
+		979119,
 		94
 	},
 	dorm3d_photo_Others = {
-		978414,
+		979213,
 		89
 	},
 	dorm3d_photo_hidecharacter = {
-		978503,
+		979302,
 		102
 	},
 	dorm3d_photo_facecamera = {
-		978605,
+		979404,
 		99
 	},
 	dorm3d_photo_lighting = {
-		978704,
+		979503,
 		91
 	},
 	dorm3d_photo_filter = {
-		978795,
+		979594,
 		89
 	},
 	dorm3d_photo_alpha = {
-		978884,
+		979683,
 		91
 	},
 	dorm3d_photo_strength = {
-		978975,
+		979774,
 		91
 	},
 	dorm3d_photo_regular_anim = {
-		979066,
+		979865,
 		95
 	},
 	dorm3d_photo_special_anim = {
-		979161,
+		979960,
 		95
 	},
 	dorm3d_photo_animspeed = {
-		979256,
+		980055,
 		95
 	},
 	dorm3d_photo_furniture_lock = {
-		979351,
+		980150,
 		118
 	},
 	dorm3d_shop_gift = {
-		979469,
+		980268,
 		153
 	},
 	dorm3d_shop_gift_tip = {
-		979622,
+		980421,
 		167
 	},
 	word_unlock = {
-		979789,
+		980588,
 		84
 	},
 	word_lock = {
-		979873,
+		980672,
 		82
 	},
 	dorm3d_collect_favor_plus = {
-		979955,
+		980754,
 		108
 	},
 	dorm3d_collect_nothing = {
-		980063,
+		980862,
 		111
 	},
 	dorm3d_collect_locked = {
-		980174,
+		980973,
 		105
 	},
 	dorm3d_collect_not_found = {
-		980279,
+		981078,
 		102
 	},
 	dorm3d_sirius_table = {
-		980381,
+		981180,
 		89
 	},
 	dorm3d_sirius_chair = {
-		980470,
+		981269,
 		89
 	},
 	dorm3d_sirius_bed = {
-		980559,
+		981358,
 		87
 	},
 	dorm3d_sirius_bath = {
-		980646,
+		981445,
 		91
 	},
 	dorm3d_collection_beach = {
-		980737,
+		981536,
 		93
 	},
 	dorm3d_reload_unlock = {
-		980830,
+		981629,
 		97
 	},
 	dorm3d_reload_unlock_name = {
-		980927,
+		981726,
 		94
 	},
 	dorm3d_reload_favor = {
-		981021,
+		981820,
 		98
 	},
 	dorm3d_reload_gift = {
-		981119,
+		981918,
 		100
 	},
 	dorm3d_collect_unlock = {
-		981219,
+		982018,
 		98
 	},
 	dorm3d_pledge_favor = {
-		981317,
+		982116,
 		128
 	},
 	dorm3d_own_favor = {
-		981445,
+		982244,
 		119
 	},
 	dorm3d_role_choose = {
-		981564,
+		982363,
 		94
 	},
 	dorm3d_beach_buy = {
-		981658,
+		982457,
 		151
 	},
 	dorm3d_beach_role = {
-		981809,
+		982608,
 		137
 	},
 	dorm3d_beach_download = {
-		981946,
+		982745,
 		108
 	},
 	dorm3d_role_check_in = {
-		982054,
+		982853,
 		134
 	},
 	dorm3d_data_choose = {
-		982188,
+		982987,
 		94
 	},
 	dorm3d_role_manage = {
-		982282,
+		983081,
 		94
 	},
 	dorm3d_role_manage_role = {
-		982376,
+		983175,
 		93
 	},
 	dorm3d_role_manage_public_area = {
-		982469,
+		983268,
 		106
 	},
 	dorm3d_data_go = {
-		982575,
+		983374,
 		134
 	},
 	dorm3d_role_assets_delete = {
-		982709,
+		983508,
 		167
 	},
 	dorm3d_role_assets_download = {
-		982876,
+		983675,
 		188
 	},
 	volleyball_end_tip = {
-		983064,
+		983863,
 		111
 	},
 	volleyball_end_award = {
-		983175,
+		983974,
 		109
 	},
 	sure_exit_volleyball = {
-		983284,
+		984083,
 		114
 	},
 	dorm3d_photo_active_zone = {
-		983398,
+		984197,
 		102
 	},
 	apartment_level_unenough = {
-		983500,
+		984299,
 		102
 	},
 	help_dorm3d_info = {
-		983602,
+		984401,
 		537
 	},
 	dorm3d_shop_gift_already_given = {
-		984139,
+		984938,
 		112
 	},
 	dorm3d_shop_gift_not_owned = {
-		984251,
+		985050,
 		115
 	},
 	dorm3d_select_tip = {
-		984366,
+		985165,
 		99
 	},
 	dorm3d_volleyball_title = {
-		984465,
+		985264,
 		93
 	},
 	dorm3d_minigame_again = {
-		984558,
+		985357,
 		97
 	},
 	dorm3d_minigame_close = {
-		984655,
+		985454,
 		91
 	},
 	dorm3d_data_Invite_lack = {
-		984746,
+		985545,
 		111
 	},
 	dorm3d_item_num = {
-		984857,
+		985656,
 		91
 	},
 	dorm3d_collect_not_owned = {
-		984948,
+		985747,
 		112
 	},
 	dorm3d_furniture_sure_save = {
-		985060,
+		985859,
 		114
 	},
 	dorm3d_furniture_save_success = {
-		985174,
+		985973,
 		111
 	},
 	dorm3d_removable = {
-		985285,
+		986084,
 		126
 	},
 	report_cannot_comment_level_1 = {
-		985411,
+		986210,
 		154
 	},
 	report_cannot_comment_level_2 = {
-		985565,
+		986364,
 		148
 	},
 	commander_exp_limit = {
-		985713,
+		986512,
 		138
 	},
 	dreamland_label_day = {
-		985851,
+		986650,
 		89
 	},
 	dreamland_label_dusk = {
-		985940,
+		986739,
 		90
 	},
 	dreamland_label_night = {
-		986030,
+		986829,
 		91
 	},
 	dreamland_label_area = {
-		986121,
+		986920,
 		90
 	},
 	dreamland_label_explore = {
-		986211,
+		987010,
 		93
 	},
 	dreamland_label_explore_award_tip = {
-		986304,
+		987103,
 		124
 	},
 	dreamland_area_lock_tip = {
-		986428,
+		987227,
 		135
 	},
 	dreamland_spring_lock_tip = {
-		986563,
+		987362,
 		113
 	},
 	dreamland_spring_tip = {
-		986676,
+		987475,
 		119
 	},
 	dream_land_tip = {
-		986795,
+		987594,
 		978
 	},
 	touch_cake_minigame_help = {
-		987773,
+		988572,
 		359
 	},
 	dreamland_main_desc = {
-		988132,
+		988931,
 		215
 	},
 	dreamland_main_tip = {
-		988347,
+		989146,
 		1196
 	},
 	no_share_skin_gametip = {
-		989543,
+		990342,
 		133
 	},
 	no_share_skin_tianchenghangmu = {
-		989676,
+		990475,
 		115
 	},
 	no_share_skin_tianchengzhanlie = {
-		989791,
+		990590,
 		116
 	},
 	no_share_skin_jiahezhanlie = {
-		989907,
+		990706,
 		111
 	},
 	no_share_skin_jiahehangmu = {
-		990018,
+		990817,
 		110
 	},
 	ui_pack_tip1 = {
-		990128,
+		990927,
 		143
 	},
 	ui_pack_tip2 = {
-		990271,
+		991070,
 		85
 	},
 	ui_pack_tip3 = {
-		990356,
+		991155,
 		85
 	},
 	battle_ui_unlock = {
-		990441,
+		991240,
 		92
 	},
 	compensate_ui_expiration_hour = {
-		990533,
+		991332,
 		107
 	},
 	compensate_ui_expiration_day = {
-		990640,
+		991439,
 		106
 	},
 	compensate_ui_title1 = {
-		990746,
+		991545,
 		90
 	},
 	compensate_ui_title2 = {
-		990836,
+		991635,
 		94
 	},
 	compensate_ui_nothing1 = {
-		990930,
+		991729,
 		110
 	},
 	compensate_ui_nothing2 = {
-		991040,
+		991839,
 		114
 	},
 	attire_combatui_preview = {
-		991154,
+		991953,
 		99
 	},
 	attire_combatui_confirm = {
-		991253,
+		992052,
 		93
 	},
 	grapihcs3d_setting_quality = {
-		991346,
+		992145,
 		102
 	},
 	grapihcs3d_setting_quality_option_low = {
-		991448,
+		992247,
 		110
 	},
 	grapihcs3d_setting_quality_option_medium = {
-		991558,
+		992357,
 		113
 	},
 	grapihcs3d_setting_quality_option_high = {
-		991671,
+		992470,
 		111
 	},
 	grapihcs3d_setting_quality_option_custom = {
-		991782,
+		992581,
 		113
 	},
 	grapihcs3d_setting_universal = {
-		991895,
+		992694,
 		106
 	},
 	grapihcs3d_setting_gpgpu_warning = {
-		992001,
+		992800,
 		148
 	},
 	dorm3d_shop_tag1 = {
-		992149,
+		992948,
 		104
 	},
 	dorm3d_shop_tag2 = {
-		992253,
+		993052,
 		104
 	},
 	dorm3d_shop_tag3 = {
-		992357,
+		993156,
 		107
 	},
 	dorm3d_shop_tag4 = {
-		992464,
+		993263,
 		98
 	},
 	dorm3d_shop_tag5 = {
-		992562,
+		993361,
 		104
 	},
 	dorm3d_shop_tag6 = {
-		992666,
+		993465,
 		98
 	},
 	dorm3d_system_switch = {
-		992764,
+		993563,
 		105
 	},
 	dorm3d_beach_switch = {
-		992869,
+		993668,
 		104
 	},
 	dorm3d_AR_switch = {
-		992973,
+		993772,
 		97
 	},
 	dorm3d_invite_confirm_original = {
-		993070,
+		993869,
 		176
 	},
 	dorm3d_invite_confirm_discount = {
-		993246,
+		994045,
 		186
 	},
 	dorm3d_invite_confirm_free = {
-		993432,
+		994231,
 		190
 	},
 	dorm3d_purchase_confirm_original = {
-		993622,
+		994421,
 		167
 	},
 	dorm3d_purchase_confirm_discount = {
-		993789,
+		994588,
 		177
 	},
 	dorm3d_purchase_confirm_free = {
-		993966,
+		994765,
 		181
 	},
 	dorm3d_purchase_confirm_tip = {
-		994147,
+		994946,
 		97
 	},
 	dorm3d_purchase_label_special = {
-		994244,
+		995043,
 		99
 	},
 	dorm3d_purchase_outtime = {
-		994343,
+		995142,
 		105
 	},
 	dorm3d_collect_block_by_furniture = {
-		994448,
+		995247,
 		151
 	},
 	cruise_phase_title = {
-		994599,
+		995398,
 		88
 	},
 	cruise_title_2410 = {
-		994687,
+		995486,
 		104
 	},
 	cruise_title_2412 = {
-		994791,
+		995590,
 		104
 	},
 	cruise_title_2502 = {
-		994895,
+		995694,
 		107
 	},
 	cruise_title_2504 = {
-		995002,
+		995801,
 		107
 	},
 	cruise_title_2506 = {
-		995109,
+		995908,
 		107
 	},
 	cruise_title_2508 = {
-		995216,
+		996015,
 		107
 	},
 	cruise_title_2510 = {
-		995323,
+		996122,
 		107
 	},
 	cruise_title_2406 = {
-		995430,
+		996229,
 		104
 	},
 	battlepass_main_time_title = {
-		995534,
+		996333,
 		111
 	},
 	cruise_shop_no_open = {
-		995645,
+		996444,
 		105
 	},
 	cruise_btn_pay = {
-		995750,
+		996549,
 		102
 	},
 	cruise_btn_pay_prev = {
-		995852,
+		996651,
 		113
 	},
 	cruise_btn_all = {
-		995965,
+		996764,
 		90
 	},
 	task_go = {
-		996055,
+		996854,
 		77
 	},
 	task_got = {
-		996132,
+		996931,
 		81
 	},
 	cruise_shop_title_skin = {
-		996213,
+		997012,
 		92
 	},
 	cruise_shop_title_equip_skin = {
-		996305,
+		997104,
 		98
 	},
 	cruise_shop_lock_tip = {
-		996403,
+		997202,
 		116
 	},
 	cruise_tip_skin = {
-		996519,
+		997318,
 		97
 	},
 	cruise_tip_base = {
-		996616,
+		997415,
 		99
 	},
 	cruise_tip_upgrade = {
-		996715,
+		997514,
 		102
 	},
 	cruise_shop_limit_tip = {
-		996817,
+		997616,
 		115
 	},
 	cruise_limit_count = {
-		996932,
+		997731,
 		115
 	},
 	cruise_title_2408 = {
-		997047,
+		997846,
 		104
 	},
 	cruise_shop_title = {
-		997151,
+		997950,
 		93
 	},
 	dorm3d_favor_level_story = {
-		997244,
+		998043,
 		103
 	},
 	dorm3d_already_gifted = {
-		997347,
+		998146,
 		94
 	},
 	dorm3d_story_unlock_tip = {
-		997441,
+		998240,
 		102
 	},
 	dorm3d_skin_locked = {
-		997543,
+		998342,
 		97
 	},
 	dorm3d_photo_no_role = {
-		997640,
+		998439,
 		99
 	},
 	dorm3d_furniture_locked = {
-		997739,
+		998538,
 		105
 	},
 	dorm3d_accompany_locked = {
-		997844,
+		998643,
 		96
 	},
 	dorm3d_role_locked = {
-		997940,
+		998739,
 		106
 	},
 	dorm3d_volleyball_button = {
-		998046,
+		998845,
 		100
 	},
 	dorm3d_minigame_button1 = {
-		998146,
+		998945,
 		93
 	},
 	dorm3d_collection_title_en = {
-		998239,
+		999038,
 		99
 	},
 	dorm3d_collection_cost_tip = {
-		998338,
+		999137,
 		173
 	},
 	dorm3d_gift_story_unlock = {
-		998511,
+		999310,
 		109
 	},
 	dorm3d_furniture_replace_tip = {
-		998620,
+		999419,
 		113
 	},
 	dorm3d_recall_locked = {
-		998733,
+		999532,
 		111
 	},
 	dorm3d_gift_maximum = {
-		998844,
+		999643,
 		110
 	},
 	dorm3d_need_construct_item = {
-		998954,
+		999753,
 		105
 	},
 	AR_plane_check = {
-		999059,
+		999858,
 		99
 	},
 	AR_plane_long_press_to_summon = {
-		999158,
+		999957,
 		117
 	},
 	AR_plane_distance_near = {
-		999275,
+		1000074,
 		116
 	},
 	AR_plane_summon_fail_by_near = {
-		999391,
+		1000190,
 		122
 	},
 	AR_plane_summon_success = {
-		999513,
+		1000312,
 		105
 	},
 	dorm3d_day_night_switching1 = {
-		999618,
+		1000417,
 		112
 	},
 	dorm3d_day_night_switching2 = {
-		999730,
+		1000529,
 		112
 	},
 	dorm3d_download_complete = {
-		999842,
+		1000641,
 		106
 	},
 	dorm3d_resource_downloading = {
-		999948,
+		1000747,
 		112
 	},
 	dorm3d_resource_delete = {
-		1000060,
+		1000859,
 		104
 	},
 	dorm3d_favor_maximize = {
-		1000164,
+		1000963,
 		124
 	},
 	dorm3d_purchase_weekly_limit = {
-		1000288,
+		1001087,
 		115
 	},
 	child2_cur_round = {
-		1000403,
+		1001202,
 		91
 	},
 	child2_assess_round = {
-		1000494,
+		1001293,
 		104
 	},
 	child2_assess_target = {
-		1000598,
+		1001397,
 		101
 	},
 	child2_ending_stage = {
-		1000699,
+		1001498,
 		95
 	},
 	child2_reset_stage = {
-		1000794,
+		1001593,
 		94
 	},
 	child2_main_help = {
-		1000888,
+		1001687,
 		588
 	},
 	child2_personality_title = {
-		1001476,
+		1002275,
 		94
 	},
 	child2_attr_title = {
-		1001570,
+		1002369,
 		87
 	},
 	child2_talent_title = {
-		1001657,
+		1002456,
 		89
 	},
 	child2_status_title = {
-		1001746,
+		1002545,
 		89
 	},
 	child2_talent_unlock_tip = {
-		1001835,
+		1002634,
 		105
 	},
 	child2_status_time1 = {
-		1001940,
+		1002739,
 		91
 	},
 	child2_status_time2 = {
-		1002031,
+		1002830,
 		89
 	},
 	child2_assess_tip = {
-		1002120,
+		1002919,
 		127
 	},
 	child2_assess_tip_target = {
-		1002247,
+		1003046,
 		128
 	},
 	child2_site_exit = {
-		1002375,
+		1003174,
 		86
 	},
 	child2_shop_limit_cnt = {
-		1002461,
+		1003260,
 		91
 	},
 	child2_unlock_site_round = {
-		1002552,
+		1003351,
 		126
 	},
 	child2_site_drop_add = {
-		1002678,
+		1003477,
 		115
 	},
 	child2_site_drop_reduce = {
-		1002793,
+		1003592,
 		118
 	},
 	child2_site_drop_item = {
-		1002911,
+		1003710,
 		105
 	},
 	child2_personal_tag1 = {
-		1003016,
+		1003815,
 		90
 	},
 	child2_personal_tag2 = {
-		1003106,
+		1003905,
 		90
 	},
 	child2_personal_id1_tag1 = {
-		1003196,
+		1003995,
 		94
 	},
 	child2_personal_id1_tag2 = {
-		1003290,
+		1004089,
 		94
 	},
 	child2_personal_change = {
-		1003384,
+		1004183,
 		98
 	},
 	child2_ship_upgrade_favor = {
-		1003482,
+		1004281,
 		123
 	},
 	child2_plan_title_front = {
-		1003605,
+		1004404,
 		90
 	},
 	child2_plan_title_back = {
-		1003695,
+		1004494,
 		92
 	},
 	child2_plan_upgrade_condition = {
-		1003787,
+		1004586,
 		107
 	},
 	child2_endings_toggle_on = {
-		1003894,
+		1004693,
 		106
 	},
 	child2_endings_toggle_off = {
-		1004000,
+		1004799,
 		107
 	},
 	child2_game_cnt = {
-		1004107,
+		1004906,
 		90
 	},
 	child2_enter = {
-		1004197,
+		1004996,
 		94
 	},
 	child2_select_help = {
-		1004291,
+		1005090,
 		529
 	},
 	child2_not_start = {
-		1004820,
+		1005619,
 		92
 	},
 	child2_schedule_sure_tip = {
-		1004912,
+		1005711,
 		149
 	},
 	child2_reset_sure_tip = {
-		1005061,
+		1005860,
 		143
 	},
 	child2_schedule_sure_tip2 = {
-		1005204,
+		1006003,
 		153
 	},
 	child2_schedule_sure_tip3 = {
-		1005357,
+		1006156,
 		174
 	},
 	child2_assess_start_tip = {
-		1005531,
+		1006330,
 		99
 	},
 	child2_site_again = {
-		1005630,
+		1006429,
 		93
 	},
 	child2_shop_benefit_sure = {
-		1005723,
+		1006522,
 		184
 	},
 	child2_shop_benefit_sure2 = {
-		1005907,
+		1006706,
 		165
 	},
 	world_file_tip = {
-		1006072,
+		1006871,
 		123
 	},
 	levelscene_mapselect_part1 = {
-		1006195,
+		1006994,
 		96
 	},
 	levelscene_mapselect_part2 = {
-		1006291,
+		1007090,
 		96
 	},
 	levelscene_mapselect_sp = {
-		1006387,
+		1007186,
 		89
 	},
 	levelscene_mapselect_tp = {
-		1006476,
+		1007275,
 		89
 	},
 	levelscene_mapselect_ex = {
-		1006565,
+		1007364,
 		89
 	},
 	levelscene_mapselect_normal = {
-		1006654,
+		1007453,
 		97
 	},
 	levelscene_mapselect_advanced = {
-		1006751,
+		1007550,
 		99
 	},
 	levelscene_mapselect_material = {
-		1006850,
+		1007649,
 		99
 	},
 	levelscene_title_story = {
-		1006949,
+		1007748,
 		94
 	},
 	juuschat_filter_title = {
-		1007043,
+		1007842,
 		91
 	},
 	juuschat_filter_tip1 = {
-		1007134,
+		1007933,
 		90
 	},
 	juuschat_filter_tip2 = {
-		1007224,
+		1008023,
 		93
 	},
 	juuschat_filter_tip3 = {
-		1007317,
+		1008116,
 		93
 	},
 	juuschat_filter_tip4 = {
-		1007410,
+		1008209,
 		96
 	},
 	juuschat_filter_tip5 = {
-		1007506,
+		1008305,
 		96
 	},
 	juuschat_label1 = {
-		1007602,
+		1008401,
 		88
 	},
 	juuschat_label2 = {
-		1007690,
+		1008489,
 		88
 	},
 	juuschat_chattip1 = {
-		1007778,
+		1008577,
 		95
 	},
 	juuschat_chattip2 = {
-		1007873,
+		1008672,
 		89
 	},
 	juuschat_chattip3 = {
-		1007962,
+		1008761,
 		95
 	},
 	juuschat_reddot_title = {
-		1008057,
+		1008856,
 		97
 	},
 	juuschat_filter_subtitle1 = {
-		1008154,
+		1008953,
 		95
 	},
 	juuschat_filter_subtitle2 = {
-		1008249,
+		1009048,
 		95
 	},
 	juuschat_filter_subtitle3 = {
-		1008344,
+		1009143,
 		95
 	},
 	juuschat_redpacket_show_detail = {
-		1008439,
+		1009238,
 		112
 	},
 	juuschat_redpacket_detail = {
-		1008551,
+		1009350,
 		101
 	},
 	juuschat_filter_empty = {
-		1008652,
+		1009451,
 		103
 	},
 	dorm3d_appellation_title = {
-		1008755,
+		1009554,
 		112
 	},
 	dorm3d_appellation_cd = {
-		1008867,
+		1009666,
 		120
 	},
 	dorm3d_appellation_interval = {
-		1008987,
+		1009786,
 		133
 	},
 	dorm3d_appellation_waring1 = {
-		1009120,
+		1009919,
 		117
 	},
 	dorm3d_appellation_waring2 = {
-		1009237,
+		1010036,
 		108
 	},
 	dorm3d_appellation_waring3 = {
-		1009345,
+		1010144,
 		108
 	},
 	dorm3d_appellation_waring4 = {
-		1009453,
+		1010252,
 		105
 	},
 	dorm3d_shop_gift_owned = {
-		1009558,
+		1010357,
 		110
 	},
 	dorm3d_accompany_not_download = {
-		1009668,
+		1010467,
 		119
 	},
 	dorm3d_nengdai_minigame_day1 = {
-		1009787,
+		1010586,
 		98
 	},
 	dorm3d_nengdai_minigame_day2 = {
-		1009885,
+		1010684,
 		98
 	},
 	dorm3d_nengdai_minigame_day3 = {
-		1009983,
+		1010782,
 		98
 	},
 	dorm3d_nengdai_minigame_day4 = {
-		1010081,
+		1010880,
 		98
 	},
 	dorm3d_nengdai_minigame_day5 = {
-		1010179,
+		1010978,
 		98
 	},
 	dorm3d_nengdai_minigame_day6 = {
-		1010277,
+		1011076,
 		98
 	},
 	dorm3d_nengdai_minigame_day7 = {
-		1010375,
+		1011174,
 		98
 	},
 	dorm3d_nengdai_minigame_remember = {
-		1010473,
+		1011272,
 		127
 	},
 	dorm3d_nengdai_minigame_choose = {
-		1010600,
+		1011399,
 		128
 	},
 	dorm3d_nengdai_minigame_behavior1 = {
-		1010728,
+		1011527,
 		103
 	},
 	dorm3d_nengdai_minigame_behavior2 = {
-		1010831,
+		1011630,
 		104
 	},
 	dorm3d_nengdai_minigame_behavior3 = {
-		1010935,
+		1011734,
 		104
 	},
 	dorm3d_nengdai_minigame_behavior4 = {
-		1011039,
+		1011838,
 		104
 	},
 	dorm3d_nengdai_minigame_behavior5 = {
-		1011143,
+		1011942,
 		104
 	},
 	dorm3d_nengdai_minigame_behavior6 = {
-		1011247,
+		1012046,
 		104
 	},
 	dorm3d_nengdai_minigame_behavior7 = {
-		1011351,
+		1012150,
 		103
 	},
 	dorm3d_nengdai_minigame_behavior8 = {
-		1011454,
+		1012253,
 		103
 	},
 	dorm3d_nengdai_minigame_behavior9 = {
-		1011557,
+		1012356,
 		107
 	},
 	dorm3d_nengdai_minigame_behavior10 = {
-		1011664,
+		1012463,
 		105
 	},
 	dorm3d_nengdai_minigame_behavior11 = {
-		1011769,
+		1012568,
 		105
 	},
 	dorm3d_nengdai_minigame_behavior12 = {
-		1011874,
+		1012673,
 		105
 	},
 	dorm3d_nengdai_minigame_evaluate1 = {
-		1011979,
+		1012778,
 		104
 	},
 	dorm3d_nengdai_minigame_evaluate2 = {
-		1012083,
+		1012882,
 		104
 	},
 	dorm3d_nengdai_minigame_evaluate3 = {
-		1012187,
+		1012986,
 		104
 	},
 	dorm3d_nengdai_minigame_evaluate4 = {
-		1012291,
+		1013090,
 		104
 	},
 	dorm3d_nengdai_minigame_evaluate5 = {
-		1012395,
+		1013194,
 		110
 	},
 	BoatAdGame_minigame_help = {
-		1012505,
+		1013304,
 		311
 	},
 	activity_1024_memory = {
-		1012816,
+		1013615,
 		154
 	},
 	activity_1024_memory_get = {
-		1012970,
+		1013769,
 		102
 	},
 	juuschat_background_tip1 = {
-		1013072,
+		1013871,
 		97
 	},
 	juuschat_background_tip2 = {
-		1013169,
+		1013968,
 		109
 	},
 	airforce_title_1 = {
-		1013278,
+		1014077,
 		92
 	},
 	airforce_title_2 = {
-		1013370,
+		1014169,
 		95
 	},
 	airforce_title_3 = {
-		1013465,
+		1014264,
 		95
 	},
 	airforce_title_4 = {
-		1013560,
+		1014359,
 		107
 	},
 	airforce_title_5 = {
-		1013667,
+		1014466,
 		98
 	},
 	airforce_desc_1 = {
-		1013765,
+		1014564,
 		324
 	},
 	airforce_desc_2 = {
-		1014089,
+		1014888,
 		300
 	},
 	airforce_desc_3 = {
-		1014389,
+		1015188,
 		197
 	},
 	airforce_desc_4 = {
-		1014586,
+		1015385,
 		318
 	},
 	airforce_desc_5 = {
-		1014904,
+		1015703,
 		279
 	},
 	fighterplane_J20_tip = {
-		1015183,
+		1015982,
 		571
 	},
 	drom3d_memory_limit_tip = {
-		1015754,
+		1016553,
 		154
 	},
 	drom3d_beach_memory_limit_tip = {
-		1015908,
+		1016707,
 		197
 	},
 	blackfriday_main_tip = {
-		1016105,
+		1016904,
 		405
 	},
 	blackfriday_shop_tip = {
-		1016510,
+		1017309,
 		100
 	},
 	tolovegame_buff_name_1 = {
-		1016610,
+		1017409,
 		97
 	},
 	tolovegame_buff_name_2 = {
-		1016707,
+		1017506,
 		97
 	},
 	tolovegame_buff_name_3 = {
-		1016804,
+		1017603,
 		99
 	},
 	tolovegame_buff_name_4 = {
-		1016903,
+		1017702,
 		105
 	},
 	tolovegame_buff_name_5 = {
-		1017008,
+		1017807,
 		105
 	},
 	tolovegame_buff_name_6 = {
-		1017113,
+		1017912,
 		105
 	},
 	tolovegame_buff_name_7 = {
-		1017218,
+		1018017,
 		99
 	},
 	tolovegame_buff_desc_1 = {
-		1017317,
+		1018116,
 		157
 	},
 	tolovegame_buff_desc_2 = {
-		1017474,
+		1018273,
 		123
 	},
 	tolovegame_buff_desc_3 = {
-		1017597,
+		1018396,
 		121
 	},
 	tolovegame_buff_desc_4 = {
-		1017718,
+		1018517,
 		233
 	},
 	tolovegame_buff_desc_5 = {
-		1017951,
+		1018750,
 		181
 	},
 	tolovegame_buff_desc_6 = {
-		1018132,
+		1018931,
 		175
 	},
 	tolovegame_buff_desc_7 = {
-		1018307,
+		1019106,
 		178
 	},
 	tolovegame_join_reward = {
-		1018485,
+		1019284,
 		98
 	},
 	tolovegame_score = {
-		1018583,
+		1019382,
 		86
 	},
 	tolovegame_rank_tip = {
-		1018669,
+		1019468,
 		117
 	},
 	tolovegame_lock_1 = {
-		1018786,
+		1019585,
 		104
 	},
 	tolovegame_lock_2 = {
-		1018890,
+		1019689,
 		99
 	},
 	tolovegame_buff_switch_1 = {
-		1018989,
+		1019788,
 		101
 	},
 	tolovegame_buff_switch_2 = {
-		1019090,
+		1019889,
 		100
 	},
 	tolovegame_proceed = {
-		1019190,
+		1019989,
 		88
 	},
 	tolovegame_collect = {
-		1019278,
+		1020077,
 		88
 	},
 	tolovegame_collected = {
-		1019366,
+		1020165,
 		93
 	},
 	tolovegame_tutorial = {
-		1019459,
+		1020258,
 		611
 	},
 	tolovegame_awards = {
-		1020070,
+		1020869,
 		93
 	},
 	tolovemainpage_skin_countdown = {
-		1020163,
+		1020962,
 		107
 	},
 	tolovemainpage_build_countdown = {
-		1020270,
+		1021069,
 		106
 	},
 	tolovegame_puzzle_title = {
-		1020376,
+		1021175,
 		105
 	},
 	tolovegame_puzzle_ship_need = {
-		1020481,
+		1021280,
 		102
 	},
 	tolovegame_puzzle_task_need = {
-		1020583,
+		1021382,
 		106
 	},
 	tolovegame_puzzle_detail_collect = {
-		1020689,
+		1021488,
 		108
 	},
 	tolovegame_puzzle_detail_puzzle = {
-		1020797,
+		1021596,
 		110
 	},
 	tolovegame_puzzle_detail_connection = {
-		1020907,
+		1021706,
 		111
 	},
 	tolovegame_puzzle_ship_unknown = {
-		1021018,
+		1021817,
 		97
 	},
 	tolovegame_puzzle_lock_by_front = {
-		1021115,
+		1021914,
 		119
 	},
 	tolovegame_puzzle_lock_by_time = {
-		1021234,
+		1022033,
 		116
 	},
 	tolovegame_puzzle_cheat = {
-		1021350,
+		1022149,
 		120
 	},
 	tolovegame_puzzle_open_detail = {
-		1021470,
+		1022269,
 		105
 	},
 	tolove_main_help = {
-		1021575,
+		1022374,
 		1283
 	},
 	tolovegame_puzzle_finished = {
-		1022858,
+		1023657,
 		99
 	},
 	tolovegame_puzzle_title_desc = {
-		1022957,
+		1023756,
 		110
 	},
 	tolovegame_puzzle_pop_next = {
-		1023067,
+		1023866,
 		101
 	},
 	tolovegame_puzzle_pop_finish = {
-		1023168,
+		1023967,
 		99
 	},
 	tolovegame_puzzle_pop_save = {
-		1023267,
+		1024066,
 		111
 	},
 	tolovegame_puzzle_unlock = {
-		1023378,
+		1024177,
 		101
 	},
 	tolovegame_puzzle_lock = {
-		1023479,
+		1024278,
 		98
 	},
 	tolovegame_puzzle_line_tip = {
-		1023577,
+		1024376,
 		139
 	},
 	tolovegame_puzzle_puzzle_tip = {
-		1023716,
+		1024515,
 		135
 	},
 	maintenance_message_text = {
-		1023851,
+		1024650,
 		187
 	},
 	maintenance_message_stop_text = {
-		1024038,
+		1024837,
 		117
 	},
 	task_get = {
-		1024155,
+		1024954,
 		78
 	},
 	notify_clock_tip = {
-		1024233,
+		1025032,
 		122
 	},
 	notify_clock_button = {
-		1024355,
+		1025154,
 		101
 	},
 	ship_task_lottery_title = {
-		1024456,
+		1025255,
 		204
 	},
 	blackfriday_gift = {
-		1024660,
+		1025459,
 		92
 	},
 	blackfriday_shop = {
-		1024752,
+		1025551,
 		92
 	},
 	blackfriday_task = {
-		1024844,
+		1025643,
 		92
 	},
 	blackfriday_coinshop = {
-		1024936,
+		1025735,
 		96
 	},
 	blackfriday_dailypack = {
-		1025032,
+		1025831,
 		97
 	},
 	blackfriday_gemshop = {
-		1025129,
+		1025928,
 		95
 	},
 	blackfriday_ptshop = {
-		1025224,
+		1026023,
 		90
 	},
 	blackfriday_specialpack = {
-		1025314,
+		1026113,
 		99
 	},
 	skin_discount_item_tran_tip = {
-		1025413,
+		1026212,
 		158
 	},
 	skin_discount_item_expired_tip = {
-		1025571,
+		1026370,
 		133
 	},
 	skin_discount_item_repeat_remind_label = {
-		1025704,
+		1026503,
 		120
 	},
 	skin_discount_item_return_tip = {
-		1025824,
+		1026623,
 		130
 	},
 	skin_discount_item_extra_bounds = {
-		1025954,
+		1026753,
 		110
 	},
 	recycle_btn_label = {
-		1026064,
+		1026863,
 		96
 	},
 	go_skinshop_btn_label = {
-		1026160,
+		1026959,
 		97
 	},
 	skin_shop_nonuse_label = {
-		1026257,
+		1027056,
 		101
 	},
 	skin_shop_use_label = {
-		1026358,
+		1027157,
 		95
 	},
 	skin_shop_discount_item_link = {
-		1026453,
+		1027252,
 		151
 	},
 	go_skinexperienceshop_btn_label = {
-		1026604,
+		1027403,
 		101
 	},
 	skin_discount_item_notice = {
-		1026705,
+		1027504,
 		514
 	},
 	skin_discount_item_recycle_tip = {
-		1027219,
+		1028018,
 		206
 	},
 	help_starLightAlbum = {
-		1027425,
+		1028224,
 		730
 	},
 	word_gain_date = {
-		1028155,
+		1028954,
 		93
 	},
 	word_limited_activity = {
-		1028248,
+		1029047,
 		97
 	},
 	word_show_expire_content = {
-		1028345,
+		1029144,
 		118
 	},
 	word_got_pt = {
-		1028463,
+		1029262,
 		84
 	},
 	word_activity_not_open = {
-		1028547,
+		1029346,
 		101
 	},
 	activity_shop_template_normaltext = {
-		1028648,
+		1029447,
 		122
 	},
 	activity_shop_template_extratext = {
-		1028770,
+		1029569,
 		121
 	},
 	dorm3d_now_is_downloading = {
-		1028891,
+		1029690,
 		104
 	},
 	dorm3d_resource_download_complete = {
-		1028995,
+		1029794,
 		109
 	},
 	dorm3d_delete_finish = {
-		1029104,
+		1029903,
 		96
 	},
 	dorm3d_guide_tip = {
-		1029200,
+		1029999,
 		113
 	},
 	dorm3d_guide_tip2 = {
-		1029313,
+		1030112,
 		102
 	},
 	dorm3d_noshiro_table = {
-		1029415,
+		1030214,
 		90
 	},
 	dorm3d_noshiro_chair = {
-		1029505,
+		1030304,
 		90
 	},
 	dorm3d_noshiro_bed = {
-		1029595,
+		1030394,
 		88
 	},
 	dorm3d_guide_beach_tip = {
-		1029683,
+		1030482,
 		117
 	},
 	dorm3d_Ankeleiqi_entertainmentarea = {
-		1029800,
+		1030599,
 		107
 	},
 	dorm3d_Ankeleiqi_chair = {
-		1029907,
+		1030706,
 		92
 	},
 	dorm3d_Ankeleiqi_bed = {
-		1029999,
+		1030798,
 		90
 	},
 	dorm3d_xinzexi_table = {
-		1030089,
+		1030888,
 		90
 	},
 	dorm3d_xinzexi_chair = {
-		1030179,
+		1030978,
 		90
 	},
 	dorm3d_xinzexi_bed = {
-		1030269,
+		1031068,
 		88
 	},
 	dorm3d_gift_favor_max = {
-		1030357,
+		1031156,
 		170
 	},
 	dorm3d_VIDEO_CHAT_LABEL = {
-		1030527,
+		1031326,
 		104
 	},
 	dorm3d_VIDEO_TELEPHONE_LABEL = {
-		1030631,
+		1031430,
 		109
 	},
 	dorm3d_privatechat_favor = {
-		1030740,
+		1031539,
 		97
 	},
 	dorm3d_privatechat_furniture = {
-		1030837,
+		1031636,
 		104
 	},
 	dorm3d_privatechat_visit = {
-		1030941,
+		1031740,
 		100
 	},
 	dorm3d_privatechat_visit_time = {
-		1031041,
+		1031840,
 		101
 	},
 	dorm3d_privatechat_no_visit_time = {
-		1031142,
+		1031941,
 		105
 	},
 	dorm3d_privatechat_gift = {
-		1031247,
+		1032046,
 		99
 	},
 	dorm3d_privatechat_chat = {
-		1031346,
+		1032145,
 		93
 	},
 	dorm3d_privatechat_nonew_messages = {
-		1031439,
+		1032238,
 		112
 	},
 	dorm3d_privatechat_new_messages = {
-		1031551,
+		1032350,
 		110
 	},
 	dorm3d_privatechat_phone = {
-		1031661,
+		1032460,
 		94
 	},
 	dorm3d_privatechat_new_calls = {
-		1031755,
+		1032554,
 		107
 	},
 	dorm3d_privatechat_nonew_calls = {
-		1031862,
+		1032661,
 		109
 	},
 	dorm3d_privatechat_topics = {
-		1031971,
+		1032770,
 		98
 	},
 	dorm3d_privatechat_ins = {
-		1032069,
+		1032868,
 		95
 	},
 	dorm3d_privatechat_new_topics = {
-		1032164,
+		1032963,
 		120
 	},
 	dorm3d_privatechat_nonew_topics = {
-		1032284,
+		1033083,
 		119
 	},
 	dorm3d_privatechat_room_beach = {
-		1032403,
+		1033202,
 		150
 	},
 	dorm3d_privatechat_room_character = {
-		1032553,
+		1033352,
 		112
 	},
 	dorm3d_privatechat_room_unlock = {
-		1032665,
+		1033464,
 		124
 	},
 	dorm3d_privatechat_screen_all = {
-		1032789,
+		1033588,
 		105
 	},
 	dorm3d_privatechat_screen_floor_1 = {
-		1032894,
+		1033693,
 		109
 	},
 	dorm3d_privatechat_screen_floor_2 = {
-		1033003,
+		1033802,
 		109
 	},
 	dorm3d_privatechat_screen_floor_3 = {
-		1033112,
+		1033911,
 		110
 	},
 	dorm3d_privatechat_visit_time_now = {
-		1033222,
+		1034021,
 		103
 	},
 	dorm3d_privatechat_room_guide = {
-		1033325,
+		1034124,
 		111
 	},
 	dorm3d_privatechat_room_download = {
-		1033436,
+		1034235,
 		122
 	},
 	dorm3d_privatechat_telephone = {
-		1033558,
+		1034357,
 		119
 	},
 	dorm3d_privatechat_welcome = {
-		1033677,
+		1034476,
 		102
 	},
 	dorm3d_gift_favor_exceed = {
-		1033779,
+		1034578,
 		142
 	},
 	dorm3d_privatechat_telephone_calllog = {
-		1033921,
+		1034720,
 		112
 	},
 	dorm3d_privatechat_telephone_call = {
-		1034033,
+		1034832,
 		109
 	},
 	dorm3d_privatechat_telephone_noviewed = {
-		1034142,
+		1034941,
 		110
 	},
 	dorm3d_privatechat_video_call = {
-		1034252,
+		1035051,
 		105
 	},
 	dorm3d_ins_no_msg = {
-		1034357,
+		1035156,
 		96
 	},
 	dorm3d_ins_no_topics = {
-		1034453,
+		1035252,
 		108
 	},
 	dorm3d_skin_confirm = {
-		1034561,
+		1035360,
 		95
 	},
 	dorm3d_skin_already = {
-		1034656,
+		1035455,
 		92
 	},
 	dorm3d_skin_equip = {
-		1034748,
+		1035547,
 		106
 	},
 	dorm3d_skin_unlock = {
-		1034854,
+		1035653,
 		112
 	},
 	dorm3d_room_floor_1 = {
-		1034966,
+		1035765,
 		95
 	},
 	dorm3d_room_floor_2 = {
-		1035061,
+		1035860,
 		95
 	},
 	dorm3d_room_floor_3 = {
-		1035156,
+		1035955,
 		95
 	},
 	please_input_1_99 = {
-		1035251,
+		1036050,
 		94
 	},
 	child2_empty_plan = {
-		1035345,
+		1036144,
 		93
 	},
 	child2_replay_tip = {
-		1035438,
+		1036237,
 		175
 	},
 	child2_replay_clear = {
-		1035613,
+		1036412,
 		89
 	},
 	child2_replay_continue = {
-		1035702,
+		1036501,
 		92
 	},
 	firework_2025_level = {
-		1035794,
+		1036593,
 		88
 	},
 	firework_2025_pt = {
-		1035882,
+		1036681,
 		92
 	},
 	firework_2025_get = {
-		1035974,
+		1036773,
 		90
 	},
 	firework_2025_got = {
-		1036064,
+		1036863,
 		90
 	},
 	firework_2025_tip1 = {
-		1036154,
+		1036953,
 		115
 	},
 	firework_2025_tip2 = {
-		1036269,
+		1037068,
 		107
 	},
 	firework_2025_unlock_tip1 = {
-		1036376,
+		1037175,
 		104
 	},
 	firework_2025_unlock_tip2 = {
-		1036480,
+		1037279,
 		94
 	},
 	firework_2025_tip = {
-		1036574,
+		1037373,
 		784
 	},
 	secretary_special_character_unlock = {
-		1037358,
+		1038157,
 		173
 	},
 	secretary_special_character_buy_unlock = {
-		1037531,
+		1038330,
 		201
 	},
 	child2_mood_desc1 = {
-		1037732,
+		1038531,
 		156
 	},
 	child2_mood_desc2 = {
-		1037888,
+		1038687,
 		156
 	},
 	child2_mood_desc3 = {
-		1038044,
+		1038843,
 		135
 	},
 	child2_mood_desc4 = {
-		1038179,
+		1038978,
 		156
 	},
 	child2_mood_desc5 = {
-		1038335,
+		1039134,
 		156
 	},
 	child2_schedule_target = {
-		1038491,
+		1039290,
 		104
 	},
 	child2_shop_point_sure = {
-		1038595,
+		1039394,
 		141
 	},
 	["2025Valentine_minigame_s"] = {
-		1038736,
+		1039535,
 		245
 	},
 	["2025Valentine_minigame_a"] = {
-		1038981,
+		1039780,
 		226
 	},
 	["2025Valentine_minigame_b"] = {
-		1039207,
+		1040006,
 		225
 	},
 	["2025Valentine_minigame_c"] = {
-		1039432,
+		1040231,
 		228
 	},
 	rps_game_take_card = {
-		1039660,
+		1040459,
 		94
 	},
 	SkinDiscountHelp_School = {
-		1039754,
+		1040553,
 		640
 	},
 	SkinDiscountHelp_Winter = {
-		1040394,
+		1041193,
 		613
 	},
 	SkinDiscount_Hint = {
-		1041007,
+		1041806,
 		142
 	},
 	SkinDiscount_Got = {
-		1041149,
+		1041948,
 		92
 	},
 	skin_original_price = {
-		1041241,
+		1042040,
 		89
 	},
 	SkinDiscount_Owned_Tips = {
-		1041330,
+		1042129,
 		257
 	},
 	SkinDiscount_Last_Coupon = {
-		1041587,
+		1042386,
 		223
 	},
 	clue_title_1 = {
-		1041810,
+		1042609,
 		88
 	},
 	clue_title_2 = {
-		1041898,
+		1042697,
 		88
 	},
 	clue_title_3 = {
-		1041986,
+		1042785,
 		88
 	},
 	clue_title_4 = {
-		1042074,
+		1042873,
 		88
 	},
 	clue_task_goto = {
-		1042162,
+		1042961,
 		90
 	},
 	clue_lock_tip1 = {
-		1042252,
+		1043051,
 		102
 	},
 	clue_lock_tip2 = {
-		1042354,
+		1043153,
 		86
 	},
 	clue_get = {
-		1042440,
+		1043239,
 		78
 	},
 	clue_got = {
-		1042518,
+		1043317,
 		81
 	},
 	clue_unselect_tip = {
-		1042599,
+		1043398,
 		117
 	},
 	clue_close_tip = {
-		1042716,
+		1043515,
 		99
 	},
 	clue_pt_tip = {
-		1042815,
+		1043614,
 		83
 	},
 	clue_buff_research = {
-		1042898,
+		1043697,
 		94
 	},
 	clue_buff_pt_boost = {
-		1042992,
+		1043791,
 		114
 	},
 	clue_buff_stage_loot = {
-		1043106,
+		1043905,
 		96
 	},
 	clue_task_tip = {
-		1043202,
+		1044001,
 		106
 	},
 	clue_buff_reach_max = {
-		1043308,
+		1044107,
 		119
 	},
 	clue_buff_unselect = {
-		1043427,
+		1044226,
 		108
 	},
 	ship_formationUI_fleetName_1 = {
-		1043535,
+		1044334,
 		115
 	},
 	ship_formationUI_fleetName_2 = {
-		1043650,
+		1044449,
 		115
 	},
 	ship_formationUI_fleetName_3 = {
-		1043765,
+		1044564,
 		115
 	},
 	ship_formationUI_fleetName_4 = {
-		1043880,
+		1044679,
 		115
 	},
 	ship_formationUI_fleetName_5 = {
-		1043995,
+		1044794,
 		115
 	},
 	ship_formationUI_fleetName_6 = {
-		1044110,
+		1044909,
 		115
 	},
 	ship_formationUI_fleetName_7 = {
-		1044225,
+		1045024,
 		115
 	},
 	ship_formationUI_fleetName_8 = {
-		1044340,
+		1045139,
 		115
 	},
 	ship_formationUI_fleetName_9 = {
-		1044455,
+		1045254,
 		115
 	},
 	ship_formationUI_fleetName_10 = {
-		1044570,
+		1045369,
 		116
 	},
 	ship_formationUI_fleetName_11 = {
-		1044686,
+		1045485,
 		116
 	},
 	ship_formationUI_fleetName_12 = {
-		1044802,
+		1045601,
 		116
 	},
 	ship_formationUI_fleetName_13 = {
-		1044918,
+		1045717,
 		109
 	},
 	clue_buff_ticket_tips = {
-		1045027,
+		1045826,
 		146
 	},
 	clue_buff_empty_ticket = {
-		1045173,
+		1045972,
 		132
 	},
 	SuperBulin2_tip1 = {
-		1045305,
+		1046104,
 		112
 	},
 	SuperBulin2_tip2 = {
-		1045417,
+		1046216,
 		112
 	},
 	SuperBulin2_tip3 = {
-		1045529,
+		1046328,
 		124
 	},
 	SuperBulin2_tip4 = {
-		1045653,
+		1046452,
 		112
 	},
 	SuperBulin2_tip5 = {
-		1045765,
+		1046564,
 		124
 	},
 	SuperBulin2_tip6 = {
-		1045889,
+		1046688,
 		112
 	},
 	SuperBulin2_tip7 = {
-		1046001,
+		1046800,
 		115
 	},
 	SuperBulin2_tip8 = {
-		1046116,
+		1046915,
 		112
 	},
 	SuperBulin2_tip9 = {
-		1046228,
+		1047027,
 		115
 	},
 	SuperBulin2_help = {
-		1046343,
+		1047142,
 		413
 	},
 	SuperBulin2_lock_tip = {
-		1046756,
+		1047555,
 		127
 	},
 	dorm3d_shop_buy_tips = {
-		1046883,
+		1047682,
 		195
 	},
 	dorm3d_shop_title = {
-		1047078,
+		1047877,
 		93
 	},
 	dorm3d_shop_limit = {
-		1047171,
+		1047970,
 		87
 	},
 	dorm3d_shop_sold_out = {
-		1047258,
+		1048057,
 		93
 	},
 	dorm3d_shop_all = {
-		1047351,
+		1048150,
 		85
 	},
 	dorm3d_shop_gift1 = {
-		1047436,
+		1048235,
 		87
 	},
 	dorm3d_shop_furniture = {
-		1047523,
+		1048322,
 		91
 	},
 	dorm3d_shop_others = {
-		1047614,
+		1048413,
 		88
 	},
 	dorm3d_shop_limit1 = {
-		1047702,
+		1048501,
 		94
 	},
 	dorm3d_cafe_minigame1 = {
-		1047796,
+		1048595,
 		102
 	},
 	dorm3d_cafe_minigame2 = {
-		1047898,
+		1048697,
 		114
 	},
 	dorm3d_cafe_minigame3 = {
-		1048012,
+		1048811,
 		97
 	},
 	dorm3d_cafe_minigame4 = {
-		1048109,
+		1048908,
 		97
 	},
 	dorm3d_cafe_minigame5 = {
-		1048206,
+		1049005,
 		97
 	},
 	dorm3d_cafe_minigame6 = {
-		1048303,
+		1049102,
 		99
 	},
 	xiaoankeleiqi_npc = {
-		1048402,
+		1049201,
 		995
 	},
 	island_name_too_long_or_too_short = {
-		1049397,
+		1050196,
 		140
 	},
 	island_name_exist_special_word = {
-		1049537,
+		1050336,
 		146
 	},
 	island_name_exist_ban_word = {
-		1049683,
+		1050482,
 		139
 	},
 	grapihcs3d_setting_enable_gup_driver = {
-		1049822,
+		1050621,
 		111
 	},
 	grapihcs3d_setting_resolution = {
-		1049933,
+		1050732,
 		108
 	},
 	grapihcs3d_setting_resolution_optionname0 = {
-		1050041,
+		1050840,
 		109
 	},
 	grapihcs3d_setting_resolution_optionname1 = {
-		1050150,
+		1050949,
 		110
 	},
 	grapihcs3d_setting_resolution_optionname2 = {
-		1050260,
+		1051059,
 		107
 	},
 	grapihcs3d_setting_rendering_quality = {
-		1050367,
+		1051166,
 		112
 	},
 	grapihcs3d_setting_rendering_quality_optionname0 = {
-		1050479,
+		1051278,
 		115
 	},
 	grapihcs3d_setting_rendering_quality_optionname1 = {
-		1050594,
+		1051393,
 		115
 	},
 	grapihcs3d_setting_shader_quality = {
-		1050709,
+		1051508,
 		109
 	},
 	grapihcs3d_setting_shader_quality_optionname0 = {
-		1050818,
+		1051617,
 		112
 	},
 	grapihcs3d_setting_shader_quality_optionname1 = {
-		1050930,
+		1051729,
 		112
 	},
 	grapihcs3d_setting_shadow_quality = {
-		1051042,
+		1051841,
 		109
 	},
 	grapihcs3d_setting_shadow_quality_optionname0 = {
-		1051151,
+		1051950,
 		112
 	},
 	grapihcs3d_setting_shadow_quality_optionname1 = {
-		1051263,
+		1052062,
 		112
 	},
 	grapihcs3d_setting_shadow_quality_optionname2 = {
-		1051375,
+		1052174,
 		112
 	},
 	grapihcs3d_setting_shadow_quality_optionname3 = {
-		1051487,
+		1052286,
 		112
 	},
 	grapihcs3d_setting_shadow_update_mode = {
-		1051599,
+		1052398,
 		119
 	},
 	grapihcs3d_setting_shadow_update_mode_optionname0 = {
-		1051718,
+		1052517,
 		128
 	},
 	grapihcs3d_setting_shadow_update_mode_optionname1 = {
-		1051846,
+		1052645,
 		128
 	},
 	grapihcs3d_setting_shadow_update_mode_optionname2 = {
-		1051974,
+		1052773,
 		128
 	},
 	grapihcs3d_setting_shadow_update_mode_optionname3 = {
-		1052102,
+		1052901,
 		125
 	},
 	grapihcs3d_setting_terrain_layer_quality = {
-		1052227,
+		1053026,
 		116
 	},
 	grapihcs3d_setting_terrain_layer_quality_optionname0 = {
-		1052343,
+		1053142,
 		119
 	},
 	grapihcs3d_setting_terrain_layer_quality_optionname1 = {
-		1052462,
+		1053261,
 		119
 	},
 	grapihcs3d_setting_terrain_layer_quality_optionname2 = {
-		1052581,
+		1053380,
 		119
 	},
 	grapihcs3d_setting_enable_additional_lights = {
-		1052700,
+		1053499,
 		116
 	},
 	grapihcs3d_setting_enable_reflection = {
-		1052816,
+		1053615,
 		106
 	},
 	grapihcs3d_setting_character_quality = {
-		1052922,
+		1053721,
 		112
 	},
 	grapihcs3d_setting_character_quality_optionname0 = {
-		1053034,
+		1053833,
 		115
 	},
 	grapihcs3d_setting_character_quality_optionname1 = {
-		1053149,
+		1053948,
 		115
 	},
 	grapihcs3d_setting_character_quality_optionname2 = {
-		1053264,
+		1054063,
 		115
 	},
 	grapihcs3d_setting_enable_post_process = {
-		1053379,
+		1054178,
 		111
 	},
 	grapihcs3d_setting_enable_post_antialiasing = {
-		1053490,
+		1054289,
 		116
 	},
 	grapihcs3d_setting_enable_hdr = {
-		1053606,
+		1054405,
 		96
 	},
 	grapihcs3d_setting_enable_distort = {
-		1053702,
+		1054501,
 		103
 	},
 	grapihcs3d_setting_enable_dof = {
-		1053805,
+		1054604,
 		99
 	},
 	grapihcs3d_setting_3Dquality = {
-		1053904,
+		1054703,
 		104
 	},
 	grapihcs3d_setting_control = {
-		1054008,
+		1054807,
 		102
 	},
 	grapihcs3d_setting_general = {
-		1054110,
+		1054909,
 		102
 	},
 	grapihcs3d_setting_card_title = {
-		1054212,
+		1055011,
 		117
 	},
 	grapihcs3d_setting_card_tag = {
-		1054329,
+		1055128,
 		115
 	},
 	grapihcs3d_setting_card_socialdata = {
-		1054444,
+		1055243,
 		122
 	},
 	grapihcs3d_setting_common_title = {
-		1054566,
+		1055365,
 		113
 	},
 	grapihcs3d_setting_common_use = {
-		1054679,
+		1055478,
 		99
 	},
 	grapihcs3d_setting_common_unstuck = {
-		1054778,
+		1055577,
 		109
 	},
 	grapihcs3d_setting_common_unstuck_msgbox = {
-		1054887,
+		1055686,
 		180
 	},
 	island_daily_gift_invite_success = {
-		1055067,
+		1055866,
 		130
 	},
 	island_build_save_conflict = {
-		1055197,
+		1055996,
 		111
 	},
 	island_build_save_success = {
-		1055308,
+		1056107,
 		101
 	},
 	island_build_capacity_tip = {
-		1055409,
+		1056208,
 		119
 	},
 	island_build_clean_tip = {
-		1055528,
+		1056327,
 		119
 	},
 	island_build_revert_tip = {
-		1055647,
+		1056446,
 		120
 	},
 	island_dress_exit = {
-		1055767,
+		1056566,
 		108
 	},
 	island_dress_exit2 = {
-		1055875,
+		1056674,
 		112
 	},
 	island_dress_mutually_exclusive = {
-		1055987,
+		1056786,
 		149
 	},
 	island_dress_skin_buy = {
-		1056136,
+		1056935,
 		110
 	},
 	island_dress_color_buy = {
-		1056246,
+		1057045,
 		118
 	},
 	island_dress_color_unlock = {
-		1056364,
+		1057163,
 		105
 	},
 	island_dress_save1 = {
-		1056469,
+		1057268,
 		94
 	},
 	island_dress_save2 = {
-		1056563,
+		1057362,
 		127
 	},
 	island_dress_mutually_exclusive1 = {
-		1056690,
+		1057489,
 		132
 	},
 	island_dress_send_tip = {
-		1056822,
+		1057621,
 		119
 	},
 	island_dress_send_tip_success = {
-		1056941,
+		1057740,
 		112
 	},
 	handbook_new_player_task_locked_by_section = {
-		1057053,
+		1057852,
 		146
 	},
 	handbook_new_player_guide_locked_by_level = {
-		1057199,
+		1057998,
 		138
 	},
 	handbook_task_locked_by_level = {
-		1057337,
+		1058136,
 		125
 	},
 	handbook_task_locked_by_other_task = {
-		1057462,
+		1058261,
 		121
 	},
 	handbook_task_locked_by_chapter = {
-		1057583,
+		1058382,
 		118
 	},
 	handbook_name = {
-		1057701,
+		1058500,
 		92
 	},
 	handbook_process = {
-		1057793,
+		1058592,
 		89
 	},
 	handbook_claim = {
-		1057882,
+		1058681,
 		84
 	},
 	handbook_finished = {
-		1057966,
+		1058765,
 		90
 	},
 	handbook_unfinished = {
-		1058056,
+		1058855,
 		112
 	},
 	handbook_gametip = {
-		1058168,
+		1058967,
 		1346
 	},
 	handbook_research_confirm = {
-		1059514,
+		1060313,
 		101
 	},
 	handbook_research_final_task_desc_locked = {
-		1059615,
+		1060414,
 		164
 	},
 	handbook_research_final_task_btn_locked = {
-		1059779,
+		1060578,
 		112
 	},
 	handbook_research_final_task_btn_claim = {
-		1059891,
+		1060690,
 		108
 	},
 	handbook_research_final_task_btn_finished = {
-		1059999,
+		1060798,
 		114
 	},
 	handbook_ur_double_check = {
-		1060113,
+		1060912,
 		222
 	},
 	NewMusic_1 = {
-		1060335,
+		1061134,
 		84
 	},
 	NewMusic_2 = {
-		1060419,
+		1061218,
 		83
 	},
 	NewMusic_help = {
-		1060502,
+		1061301,
 		286
 	},
 	NewMusic_3 = {
-		1060788,
+		1061587,
 		101
 	},
 	NewMusic_4 = {
-		1060889,
+		1061688,
 		101
 	},
 	NewMusic_5 = {
-		1060990,
+		1061789,
 		89
 	},
 	NewMusic_6 = {
-		1061079,
+		1061878,
 		86
 	},
 	NewMusic_7 = {
-		1061165,
+		1061964,
 		92
 	},
 	holiday_tip_minigame1 = {
-		1061257,
+		1062056,
 		102
 	},
 	holiday_tip_minigame2 = {
-		1061359,
+		1062158,
 		100
 	},
 	holiday_tip_bath = {
-		1061459,
+		1062258,
 		95
 	},
 	holiday_tip_collection = {
-		1061554,
+		1062353,
 		104
 	},
 	holiday_tip_task = {
-		1061658,
+		1062457,
 		92
 	},
 	holiday_tip_shop = {
-		1061750,
+		1062549,
 		95
 	},
 	holiday_tip_trans = {
-		1061845,
+		1062644,
 		93
 	},
 	holiday_tip_task_now = {
-		1061938,
+		1062737,
 		96
 	},
 	holiday_tip_finish = {
-		1062034,
+		1062833,
 		220
 	},
 	holiday_tip_trans_get = {
-		1062254,
+		1063053,
 		127
 	},
 	holiday_tip_rebuild_not = {
-		1062381,
+		1063180,
 		126
 	},
 	holiday_tip_trans_not = {
-		1062507,
+		1063306,
 		124
 	},
 	holiday_tip_task_finish = {
-		1062631,
+		1063430,
 		123
 	},
 	holiday_tip_trans_tip = {
-		1062754,
+		1063553,
 		97
 	},
 	holiday_tip_trans_desc1 = {
-		1062851,
+		1063650,
 		293
 	},
 	holiday_tip_trans_desc2 = {
-		1063144,
+		1063943,
 		293
 	},
 	holiday_tip_gametip = {
-		1063437,
+		1064236,
 		1000
 	},
 	holiday_tip_spring = {
-		1064437,
+		1065236,
 		304
 	},
 	activity_holiday_function_lock = {
-		1064741,
+		1065540,
 		124
 	},
 	storyline_chapter0 = {
-		1064865,
+		1065664,
 		88
 	},
 	storyline_chapter1 = {
-		1064953,
+		1065752,
 		91
 	},
 	storyline_chapter2 = {
-		1065044,
+		1065843,
 		91
 	},
 	storyline_chapter3 = {
-		1065135,
+		1065934,
 		91
 	},
 	storyline_chapter4 = {
-		1065226,
+		1066025,
 		91
 	},
 	storyline_chapter5 = {
-		1065317,
+		1066116,
 		88
 	},
 	storyline_memorysearch1 = {
-		1065405,
+		1066204,
 		102
 	},
 	storyline_memorysearch2 = {
-		1065507,
+		1066306,
 		96
 	},
 	use_amount_prefix = {
-		1065603,
+		1066402,
 		94
 	},
 	sure_exit_resolve_equip = {
-		1065697,
+		1066496,
 		178
 	},
 	resolve_equip_tip = {
-		1065875,
+		1066674,
 		145
 	},
 	resolve_equip_title = {
-		1066020,
+		1066819,
 		105
 	},
 	tec_catchup_0 = {
-		1066125,
+		1066924,
 		83
 	},
 	tec_catchup_confirm = {
-		1066208,
+		1067007,
 		221
 	},
 	watermelon_minigame_help = {
-		1066429,
+		1067228,
 		306
 	},
 	breakout_tip = {
-		1066735,
+		1067534,
 		110
 	},
 	collection_book_lock_place = {
-		1066845,
+		1067644,
 		108
 	},
 	collection_book_tag_1 = {
-		1066953,
+		1067752,
 		98
 	},
 	collection_book_tag_2 = {
-		1067051,
+		1067850,
 		98
 	},
 	collection_book_tag_3 = {
-		1067149,
+		1067948,
 		98
 	},
 	challenge_minigame_unlock = {
-		1067247,
+		1068046,
 		107
 	},
 	storyline_camp = {
-		1067354,
+		1068153,
 		90
 	},
 	storyline_goto = {
-		1067444,
+		1068243,
 		90
 	},
 	holiday_villa_locked = {
-		1067534,
+		1068333,
 		150
 	},
 	tech_shadow_change_button_1 = {
-		1067684,
+		1068483,
 		103
 	},
 	tech_shadow_change_button_2 = {
-		1067787,
+		1068586,
 		103
 	},
 	tech_shadow_limit_text = {
-		1067890,
+		1068689,
 		100
 	},
 	tech_shadow_commit_tip = {
-		1067990,
+		1068789,
 		148
 	},
 	shadow_scene_name = {
-		1068138,
+		1068937,
 		93
 	},
 	shadow_unlock_tip = {
-		1068231,
+		1069030,
 		123
 	},
 	shadow_skin_change_success = {
-		1068354,
+		1069153,
 		117
 	},
 	add_skin_secretary_ship = {
-		1068471,
+		1069270,
 		114
 	},
 	add_skin_random_secretary_ship_list = {
-		1068585,
+		1069384,
 		126
 	},
 	choose_secretary_change_to_this_ship = {
-		1068711,
+		1069510,
 		131
 	},
 	random_ship_custom_mode_add_shadow_complete = {
-		1068842,
+		1069641,
 		135
 	},
 	random_ship_custom_mode_remove_shadow_complete = {
-		1068977,
+		1069776,
 		138
 	},
 	choose_secretary_change_title = {
-		1069115,
+		1069914,
 		102
 	},
 	ship_random_secretary_tag = {
-		1069217,
+		1070016,
 		104
 	},
 	projection_help = {
-		1069321,
+		1070120,
 		280
 	},
 	littleaijier_npc = {
-		1069601,
+		1070400,
 		974
 	},
 	brs_main_tip = {
-		1070575,
+		1071374,
 		115
 	},
 	brs_expedition_tip = {
-		1070690,
+		1071489,
 		134
 	},
 	brs_dmact_tip = {
-		1070824,
+		1071623,
 		95
 	},
 	brs_reward_tip_1 = {
-		1070919,
+		1071718,
 		92
 	},
 	brs_reward_tip_2 = {
-		1071011,
+		1071810,
 		86
 	},
 	dorm3d_dance_button = {
-		1071097,
+		1071896,
 		90
 	},
 	dorm3d_collection_cafe = {
-		1071187,
+		1071986,
 		95
 	},
 	zengke_series_help = {
-		1071282,
+		1072081,
 		1327
 	},
 	zengke_series_pt = {
-		1072609,
+		1073408,
 		88
 	},
 	zengke_series_pt_small = {
-		1072697,
+		1073496,
 		96
 	},
 	zengke_series_rank = {
-		1072793,
+		1073592,
 		91
 	},
 	zengke_series_rank_small = {
-		1072884,
+		1073683,
 		95
 	},
 	zengke_series_task = {
-		1072979,
+		1073778,
 		94
 	},
 	zengke_series_task_small = {
-		1073073,
+		1073872,
 		92
 	},
 	zengke_series_confirm = {
-		1073165,
+		1073964,
 		97
 	},
 	zengke_story_reward_count = {
-		1073262,
+		1074061,
 		148
 	},
 	zengke_series_easy = {
-		1073410,
+		1074209,
 		88
 	},
 	zengke_series_normal = {
-		1073498,
+		1074297,
 		90
 	},
 	zengke_series_hard = {
-		1073588,
+		1074387,
 		88
 	},
 	zengke_series_sp = {
-		1073676,
+		1074475,
 		83
 	},
 	zengke_series_ex = {
-		1073759,
+		1074558,
 		83
 	},
 	zengke_series_ex_confirm = {
-		1073842,
+		1074641,
 		94
 	},
 	battleui_display1 = {
-		1073936,
+		1074735,
 		93
 	},
 	battleui_display2 = {
-		1074029,
+		1074828,
 		93
 	},
 	battleui_display3 = {
-		1074122,
+		1074921,
 		90
 	},
 	zengke_series_serverinfo = {
-		1074212,
+		1075011,
 		100
 	},
 	grapihcs3d_setting_bloom = {
-		1074312,
+		1075111,
 		100
 	},
 	grapihcs3d_setting_bloom_optionname0 = {
-		1074412,
+		1075211,
 		103
 	},
 	grapihcs3d_setting_bloom_optionname1 = {
-		1074515,
+		1075314,
 		103
 	},
 	SkinDiscountHelp_Carnival = {
-		1074618,
+		1075417,
 		642
 	},
 	open_today = {
-		1075260,
+		1076059,
 		89
 	},
 	daily_level_go = {
-		1075349,
+		1076148,
 		84
 	},
 	yumia_main_tip_1 = {
-		1075433,
+		1076232,
 		92
 	},
 	yumia_main_tip_2 = {
-		1075525,
+		1076324,
 		92
 	},
 	yumia_main_tip_3 = {
-		1075617,
+		1076416,
 		92
 	},
 	yumia_main_tip_4 = {
-		1075709,
+		1076508,
 		111
 	},
 	yumia_main_tip_5 = {
-		1075820,
+		1076619,
 		92
 	},
 	yumia_main_tip_6 = {
-		1075912,
+		1076711,
 		92
 	},
 	yumia_main_tip_7 = {
-		1076004,
+		1076803,
 		92
 	},
 	yumia_main_tip_8 = {
-		1076096,
+		1076895,
 		88
 	},
 	yumia_main_tip_9 = {
-		1076184,
+		1076983,
 		92
 	},
 	yumia_base_name_1 = {
-		1076276,
+		1077075,
 		96
 	},
 	yumia_base_name_2 = {
-		1076372,
+		1077171,
 		96
 	},
 	yumia_base_name_3 = {
-		1076468,
+		1077267,
 		93
 	},
 	yumia_stronghold_1 = {
-		1076561,
+		1077360,
 		94
 	},
 	yumia_stronghold_2 = {
-		1076655,
+		1077454,
 		121
 	},
 	yumia_stronghold_3 = {
-		1076776,
+		1077575,
 		91
 	},
 	yumia_stronghold_4 = {
-		1076867,
+		1077666,
 		91
 	},
 	yumia_stronghold_5 = {
-		1076958,
+		1077757,
 		97
 	},
 	yumia_stronghold_6 = {
-		1077055,
+		1077854,
 		91
 	},
 	yumia_stronghold_7 = {
-		1077146,
+		1077945,
 		94
 	},
 	yumia_stronghold_8 = {
-		1077240,
+		1078039,
 		94
 	},
 	yumia_stronghold_9 = {
-		1077334,
+		1078133,
 		94
 	},
 	yumia_stronghold_10 = {
-		1077428,
+		1078227,
 		95
 	},
 	yumia_award_1 = {
-		1077523,
+		1078322,
 		83
 	},
 	yumia_award_2 = {
-		1077606,
+		1078405,
 		83
 	},
 	yumia_award_3 = {
-		1077689,
+		1078488,
 		89
 	},
 	yumia_award_4 = {
-		1077778,
+		1078577,
 		89
 	},
 	yumia_pt_1 = {
-		1077867,
+		1078666,
 		167
 	},
 	yumia_pt_2 = {
-		1078034,
+		1078833,
 		86
 	},
 	yumia_pt_3 = {
-		1078120,
+		1078919,
 		86
 	},
 	yumia_mana_battle_tip = {
-		1078206,
+		1079005,
 		199
 	},
 	yumia_buff_name_1 = {
-		1078405,
+		1079204,
 		102
 	},
 	yumia_buff_name_2 = {
-		1078507,
+		1079306,
 		98
 	},
 	yumia_buff_name_3 = {
-		1078605,
+		1079404,
 		98
 	},
 	yumia_buff_name_4 = {
-		1078703,
+		1079502,
 		98
 	},
 	yumia_buff_name_5 = {
-		1078801,
+		1079600,
 		102
 	},
 	yumia_buff_desc_1 = {
-		1078903,
+		1079702,
 		172
 	},
 	yumia_buff_desc_2 = {
-		1079075,
+		1079874,
 		172
 	},
 	yumia_buff_desc_3 = {
-		1079247,
+		1080046,
 		172
 	},
 	yumia_buff_desc_4 = {
-		1079419,
+		1080218,
 		172
 	},
 	yumia_buff_desc_5 = {
-		1079591,
+		1080390,
 		172
 	},
 	yumia_buff_1 = {
-		1079763,
+		1080562,
 		88
 	},
 	yumia_buff_2 = {
-		1079851,
+		1080650,
 		82
 	},
 	yumia_buff_3 = {
-		1079933,
+		1080732,
 		85
 	},
 	yumia_buff_4 = {
-		1080018,
+		1080817,
 		124
 	},
 	yumia_atelier_tip1 = {
-		1080142,
+		1080941,
 		131
 	},
 	yumia_atelier_tip2 = {
-		1080273,
+		1081072,
 		88
 	},
 	yumia_atelier_tip3 = {
-		1080361,
+		1081160,
 		88
 	},
 	yumia_atelier_tip4 = {
-		1080449,
+		1081248,
 		94
 	},
 	yumia_atelier_tip5 = {
-		1080543,
+		1081342,
 		118
 	},
 	yumia_atelier_tip6 = {
-		1080661,
+		1081460,
 		94
 	},
 	yumia_atelier_tip7 = {
-		1080755,
+		1081554,
 		118
 	},
 	yumia_atelier_tip8 = {
-		1080873,
+		1081672,
 		103
 	},
 	yumia_atelier_tip9 = {
-		1080976,
+		1081775,
 		100
 	},
 	yumia_atelier_tip10 = {
-		1081076,
+		1081875,
 		101
 	},
 	yumia_atelier_tip11 = {
-		1081177,
+		1081976,
 		110
 	},
 	yumia_atelier_tip12 = {
-		1081287,
+		1082086,
 		110
 	},
 	yumia_atelier_tip13 = {
-		1081397,
+		1082196,
 		104
 	},
 	yumia_atelier_tip14 = {
-		1081501,
+		1082300,
 		89
 	},
 	yumia_atelier_tip15 = {
-		1081590,
+		1082389,
 		100
 	},
 	yumia_atelier_tip16 = {
-		1081690,
+		1082489,
 		89
 	},
 	yumia_atelier_tip17 = {
-		1081779,
+		1082578,
 		116
 	},
 	yumia_atelier_tip18 = {
-		1081895,
+		1082694,
 		95
 	},
 	yumia_atelier_tip19 = {
-		1081990,
+		1082789,
 		107
 	},
 	yumia_atelier_tip20 = {
-		1082097,
+		1082896,
 		112
 	},
 	yumia_atelier_tip21 = {
-		1082209,
+		1083008,
 		119
 	},
 	yumia_atelier_tip22 = {
-		1082328,
+		1083127,
 		635
 	},
 	yumia_atelier_tip23 = {
-		1082963,
+		1083762,
 		95
 	},
 	yumia_atelier_tip24 = {
-		1083058,
+		1083857,
 		89
 	},
 	yumia_storymode_tip1 = {
-		1083147,
+		1083946,
 		101
 	},
 	yumia_storymode_tip2 = {
-		1083248,
+		1084047,
 		108
 	},
 	yumia_pt_tip = {
-		1083356,
+		1084155,
 		85
 	},
 	yumia_pt_4 = {
-		1083441,
+		1084240,
 		83
 	},
 	masaina_main_title = {
-		1083524,
+		1084323,
 		94
 	},
 	masaina_main_title_en = {
-		1083618,
+		1084417,
 		105
 	},
 	masaina_main_sheet1 = {
-		1083723,
+		1084522,
 		95
 	},
 	masaina_main_sheet2 = {
-		1083818,
+		1084617,
 		98
 	},
 	masaina_main_sheet3 = {
-		1083916,
+		1084715,
 		101
 	},
 	masaina_main_sheet4 = {
-		1084017,
+		1084816,
 		98
 	},
 	masaina_main_skin_tag = {
-		1084115,
+		1084914,
 		99
 	},
 	masaina_main_other_tag = {
-		1084214,
+		1085013,
 		98
 	},
 	shop_title = {
-		1084312,
+		1085111,
 		80
 	},
 	shop_recommend = {
-		1084392,
+		1085191,
 		84
 	},
 	shop_recommend_en = {
-		1084476,
+		1085275,
 		90
 	},
 	shop_skin = {
-		1084566,
+		1085365,
 		85
 	},
 	shop_skin_en = {
-		1084651,
+		1085450,
 		86
 	},
 	shop_supply_prop = {
-		1084737,
+		1085536,
 		92
 	},
 	shop_supply_prop_en = {
-		1084829,
+		1085628,
 		88
 	},
 	shop_skin_new = {
-		1084917,
+		1085716,
 		89
 	},
 	shop_skin_permanent = {
-		1085006,
+		1085805,
 		95
 	},
 	shop_month = {
-		1085101,
+		1085900,
 		86
 	},
 	shop_supply = {
-		1085187,
+		1085986,
 		87
 	},
 	shop_activity = {
-		1085274,
+		1086073,
 		89
 	},
 	shop_package_sort_0 = {
-		1085363,
+		1086162,
 		89
 	},
 	shop_package_sort_en_0 = {
-		1085452,
+		1086251,
 		94
 	},
 	shop_package_sort_1 = {
-		1085546,
+		1086345,
 		107
 	},
 	shop_package_sort_en_1 = {
-		1085653,
+		1086452,
 		101
 	},
 	shop_package_sort_2 = {
-		1085754,
+		1086553,
 		95
 	},
 	shop_package_sort_en_2 = {
-		1085849,
+		1086648,
 		95
 	},
 	shop_package_sort_3 = {
-		1085944,
+		1086743,
 		95
 	},
 	shop_package_sort_en_3 = {
-		1086039,
+		1086838,
 		98
 	},
 	shop_goods_left_day = {
-		1086137,
+		1086936,
 		94
 	},
 	shop_goods_left_hour = {
-		1086231,
+		1087030,
 		98
 	},
 	shop_goods_left_minute = {
-		1086329,
+		1087128,
 		97
 	},
 	shop_refresh_time = {
-		1086426,
+		1087225,
 		92
 	},
 	shop_side_lable_en = {
-		1086518,
+		1087317,
 		95
 	},
 	street_shop_titleen = {
-		1086613,
+		1087412,
 		93
 	},
 	military_shop_titleen = {
-		1086706,
+		1087505,
 		97
 	},
 	guild_shop_titleen = {
-		1086803,
+		1087602,
 		91
 	},
 	meta_shop_titleen = {
-		1086894,
+		1087693,
 		89
 	},
 	mini_game_shop_titleen = {
-		1086983,
+		1087782,
 		94
 	},
 	shop_item_unlock = {
-		1087077,
+		1087876,
 		92
 	},
 	shop_item_unobtained = {
-		1087169,
+		1087968,
 		93
 	},
 	beat_game_rule = {
-		1087262,
+		1088061,
 		84
 	},
 	beat_game_rank = {
-		1087346,
+		1088145,
 		87
 	},
 	beat_game_go = {
-		1087433,
+		1088232,
 		88
 	},
 	beat_game_start = {
-		1087521,
+		1088320,
 		91
 	},
 	beat_game_high_score = {
-		1087612,
+		1088411,
 		96
 	},
 	beat_game_current_score = {
-		1087708,
+		1088507,
 		99
 	},
 	beat_game_exit_desc = {
-		1087807,
+		1088606,
 		113
 	},
 	musicbeat_minigame_help = {
-		1087920,
+		1088719,
 		844
 	},
 	masaina_pt_claimed = {
-		1088764,
+		1089563,
 		91
 	},
 	activity_shop_titleen = {
-		1088855,
+		1089654,
 		90
 	},
 	shop_diamond_title_en = {
-		1088945,
+		1089744,
 		92
 	},
 	shop_gift_title_en = {
-		1089037,
+		1089836,
 		86
 	},
 	shop_item_title_en = {
-		1089123,
+		1089922,
 		86
 	},
 	shop_pack_empty = {
-		1089209,
+		1090008,
 		97
 	},
 	shop_new_unfound = {
-		1089306,
+		1090105,
 		110
 	},
 	shop_new_shop = {
-		1089416,
+		1090215,
 		83
 	},
 	shop_new_during_day = {
-		1089499,
+		1090298,
 		94
 	},
 	shop_new_during_hour = {
-		1089593,
+		1090392,
 		98
 	},
 	shop_new_during_minite = {
-		1089691,
+		1090490,
 		100
 	},
 	shop_new_sort = {
-		1089791,
+		1090590,
 		83
 	},
 	shop_new_search = {
-		1089874,
+		1090673,
 		91
 	},
 	shop_new_purchased = {
-		1089965,
+		1090764,
 		91
 	},
 	shop_new_purchase = {
-		1090056,
+		1090855,
 		87
 	},
 	shop_new_claim = {
-		1090143,
+		1090942,
 		90
 	},
 	shop_new_furniture = {
-		1090233,
+		1091032,
 		94
 	},
 	shop_new_discount = {
-		1090327,
+		1091126,
 		93
 	},
 	shop_new_try = {
-		1090420,
+		1091219,
 		82
 	},
 	shop_new_gift = {
-		1090502,
+		1091301,
 		83
 	},
 	shop_new_lower_price = {
-		1090585,
+		1091384,
 		90
 	},
 	shop_new_cannot_use_coupon = {
-		1090675,
+		1091474,
 		151
 	},
 	shop_new_only_use_one_coupon = {
-		1090826,
+		1091625,
 		125
 	},
 	shop_new_coupon_tip1 = {
-		1090951,
+		1091750,
 		113
 	},
 	shop_new_coupon_tip2 = {
-		1091064,
+		1091863,
 		95
 	},
 	shop_new_coupon_tip3 = {
-		1091159,
+		1091958,
 		169
 	},
 	shop_new_gem_transform = {
-		1091328,
+		1092127,
 		141
 	},
 	shop_new_review = {
-		1091469,
+		1092268,
 		85
 	},
 	shop_new_all = {
-		1091554,
+		1092353,
 		82
 	},
 	shop_new_owned = {
-		1091636,
+		1092435,
 		87
 	},
 	shop_new_havent_own = {
-		1091723,
+		1092522,
 		92
 	},
 	shop_new_unused = {
-		1091815,
+		1092614,
 		88
 	},
 	shop_new_type = {
-		1091903,
+		1092702,
 		83
 	},
 	shop_new_static = {
-		1091986,
+		1092785,
 		85
 	},
 	shop_new_dynamic = {
-		1092071,
+		1092870,
 		86
 	},
 	shop_new_static_bg = {
-		1092157,
+		1092956,
 		94
 	},
 	shop_new_dynamic_bg = {
-		1092251,
+		1093050,
 		95
 	},
 	shop_new_bgm = {
-		1092346,
+		1093145,
 		82
 	},
 	shop_new_index = {
-		1092428,
+		1093227,
 		84
 	},
 	shop_new_ship_owned = {
-		1092512,
+		1093311,
 		98
 	},
 	shop_new_ship_havent_owned = {
-		1092610,
+		1093409,
 		105
 	},
 	shop_new_nation = {
-		1092715,
+		1093514,
 		85
 	},
 	shop_new_rarity = {
-		1092800,
+		1093599,
 		88
 	},
 	shop_new_category = {
-		1092888,
+		1093687,
 		87
 	},
 	shop_new_skin_theme = {
-		1092975,
+		1093774,
 		95
 	},
 	skin_shop_tag = {
-		1093070,
+		1093869,
 		83
 	},
 	skin_shop_tag_0 = {
-		1093153,
+		1093952,
 		85
 	},
 	skin_shop_tag_1 = {
-		1093238,
+		1094037,
 		85
 	},
 	skin_shop_tag_2 = {
-		1093323,
+		1094122,
 		85
 	},
 	skin_shop_tag_3 = {
-		1093408,
+		1094207,
 		85
 	},
 	skin_shop_tag_4 = {
-		1093493,
+		1094292,
 		85
 	},
 	skin_shop_tag_5 = {
-		1093578,
+		1094377,
 		85
 	},
 	skin_shop_tag_6 = {
-		1093663,
+		1094462,
 		85
 	},
 	shop_new_confirm = {
-		1093748,
+		1094547,
 		86
 	},
 	shop_new_during_time = {
-		1093834,
+		1094633,
 		96
 	},
 	shop_new_daily = {
-		1093930,
+		1094729,
 		84
 	},
 	shop_new_recommend = {
-		1094014,
+		1094813,
 		88
 	},
 	shop_new_skin_shop = {
-		1094102,
+		1094901,
 		94
 	},
 	shop_new_purchase_gem = {
-		1094196,
+		1094995,
 		97
 	},
 	shop_new_akashi_recommend = {
-		1094293,
+		1095092,
 		101
 	},
 	shop_new_packs = {
-		1094394,
+		1095193,
 		90
 	},
 	shop_new_props = {
-		1094484,
+		1095283,
 		90
 	},
 	shop_new_ptshop = {
-		1094574,
+		1095373,
 		91
 	},
 	shop_new_skin_new = {
-		1094665,
+		1095464,
 		93
 	},
 	shop_new_skin_permanent = {
-		1094758,
+		1095557,
 		99
 	},
 	shop_new_in_use = {
-		1094857,
+		1095656,
 		88
 	},
 	shop_new_unable_to_use = {
-		1094945,
+		1095744,
 		98
 	},
 	shop_new_owned_skin = {
-		1095043,
+		1095842,
 		95
 	},
 	shop_new_wear = {
-		1095138,
+		1095937,
 		83
 	},
 	shop_new_get_now = {
-		1095221,
+		1096020,
 		94
 	},
 	shop_new_remaining_time = {
-		1095315,
+		1096114,
 		110
 	},
 	shop_new_remove = {
-		1095425,
+		1096224,
 		90
 	},
 	shop_new_retro = {
-		1095515,
+		1096314,
 		84
 	},
 	shop_new_able_to_exchange = {
-		1095599,
+		1096398,
 		104
 	},
 	shop_new_able_to_exchange_1 = {
-		1095703,
+		1096502,
 		109
 	},
 	shop_countdown = {
-		1095812,
+		1096611,
 		105
 	},
 	quota_shop_title1en = {
-		1095917,
+		1096716,
 		92
 	},
 	sham_shop_titleen = {
-		1096009,
+		1096808,
 		92
 	},
 	medal_shop_titleen = {
-		1096101,
+		1096900,
 		91
 	},
 	fragment_shop_titleen = {
-		1096192,
+		1096991,
 		97
 	},
 	shop_fragment_resolve = {
-		1096289,
+		1097088,
 		97
 	},
 	beat_game_my_record = {
-		1096386,
+		1097185,
 		95
 	},
 	shop_filter_all = {
-		1096481,
+		1097280,
 		85
 	},
 	shop_filter_trial = {
-		1096566,
+		1097365,
 		87
 	},
 	shop_filter_retro = {
-		1096653,
+		1097452,
 		87
 	},
 	island_chara_invitename = {
-		1096740,
+		1097539,
 		110
 	},
 	island_chara_totalname = {
-		1096850,
+		1097649,
 		98
 	},
 	island_chara_totalname_en = {
-		1096948,
+		1097747,
 		97
 	},
 	island_chara_power = {
-		1097045,
+		1097844,
 		88
 	},
 	island_chara_attribute1 = {
-		1097133,
+		1097932,
 		93
 	},
 	island_chara_attribute2 = {
-		1097226,
+		1098025,
 		93
 	},
 	island_chara_attribute3 = {
-		1097319,
+		1098118,
 		93
 	},
 	island_chara_attribute4 = {
-		1097412,
+		1098211,
 		93
 	},
 	island_chara_attribute5 = {
-		1097505,
+		1098304,
 		93
 	},
 	island_chara_attribute6 = {
-		1097598,
+		1098397,
 		93
 	},
 	island_chara_skill_lock = {
-		1097691,
+		1098490,
 		103
 	},
 	island_chara_list = {
-		1097794,
+		1098593,
 		93
 	},
 	island_chara_list_filter = {
-		1097887,
+		1098686,
 		94
 	},
 	island_chara_list_sort = {
-		1097981,
+		1098780,
 		92
 	},
 	island_chara_list_level = {
-		1098073,
+		1098872,
 		99
 	},
 	island_chara_list_attribute = {
-		1098172,
+		1098971,
 		103
 	},
 	island_chara_list_workspeed = {
-		1098275,
+		1099074,
 		103
 	},
 	island_index_name = {
-		1098378,
+		1099177,
 		93
 	},
 	island_index_extra_all = {
-		1098471,
+		1099270,
 		95
 	},
 	island_index_potency = {
-		1098566,
+		1099365,
 		96
 	},
 	island_index_skill = {
-		1098662,
+		1099461,
 		97
 	},
 	island_index_status = {
-		1098759,
+		1099558,
 		98
 	},
 	island_confirm = {
-		1098857,
+		1099656,
 		84
 	},
 	island_cancel = {
-		1098941,
+		1099740,
 		83
 	},
 	island_chara_levelup = {
-		1099024,
+		1099823,
 		96
 	},
 	islland_chara_material_consum = {
-		1099120,
+		1099919,
 		105
 	},
 	island_chara_up_button = {
-		1099225,
+		1100024,
 		92
 	},
 	island_chara_now_rank = {
-		1099317,
+		1100116,
 		97
 	},
 	island_chara_breakout = {
-		1099414,
+		1100213,
 		91
 	},
 	island_chara_skill_tip = {
-		1099505,
+		1100304,
 		101
 	},
 	island_chara_consum = {
-		1099606,
+		1100405,
 		89
 	},
 	island_chara_breakout_button = {
-		1099695,
+		1100494,
 		98
 	},
 	island_chara_breakout_down = {
-		1099793,
+		1100592,
 		102
 	},
 	island_chara_level_limit = {
-		1099895,
+		1100694,
 		100
 	},
 	island_chara_power_limit = {
-		1099995,
+		1100794,
 		100
 	},
 	island_click_to_close = {
-		1100095,
+		1100894,
 		103
 	},
 	island_chara_skill_unlock = {
-		1100198,
+		1100997,
 		101
 	},
 	island_chara_attribute_develop = {
-		1100299,
+		1101098,
 		106
 	},
 	island_chara_choose_attribute = {
-		1100405,
+		1101204,
 		126
 	},
 	island_chara_rating_up = {
-		1100531,
+		1101330,
 		98
 	},
 	island_chara_limit_up = {
-		1100629,
+		1101428,
 		97
 	},
 	island_chara_ceiling_unlock = {
-		1100726,
+		1101525,
 		136
 	},
 	island_chara_choose_gift = {
-		1100862,
+		1101661,
 		115
 	},
 	island_chara_buff_better = {
-		1100977,
+		1101776,
 		146
 	},
 	island_chara_buff_nomal = {
-		1101123,
+		1101922,
 		145
 	},
 	island_chara_gift_power = {
-		1101268,
+		1102067,
 		104
 	},
 	island_visit_title = {
-		1101372,
+		1102171,
 		88
 	},
 	island_visit_friend = {
-		1101460,
+		1102259,
 		89
 	},
 	island_visit_teammate = {
-		1101549,
+		1102348,
 		94
 	},
 	island_visit_code = {
-		1101643,
+		1102442,
 		90
 	},
 	island_visit_search = {
-		1101733,
+		1102532,
 		89
 	},
 	island_visit_whitelist = {
-		1101822,
+		1102621,
 		95
 	},
 	island_visit_balcklist = {
-		1101917,
+		1102716,
 		95
 	},
 	island_visit_set = {
-		1102012,
+		1102811,
 		86
 	},
 	island_visit_delete = {
-		1102098,
+		1102897,
 		89
 	},
 	island_visit_more = {
-		1102187,
+		1102986,
 		87
 	},
 	island_visit_code_title = {
-		1102274,
+		1103073,
 		102
 	},
 	island_visit_code_input = {
-		1102376,
+		1103175,
 		102
 	},
 	island_visit_code_like = {
-		1102478,
+		1103277,
 		98
 	},
 	island_visit_code_likelist = {
-		1102576,
+		1103375,
 		105
 	},
 	island_visit_code_remove = {
-		1102681,
+		1103480,
 		94
 	},
 	island_visit_code_copy = {
-		1102775,
+		1103574,
 		92
 	},
 	island_visit_search_mineid = {
-		1102867,
+		1103666,
 		98
 	},
 	island_visit_search_input = {
-		1102965,
+		1103764,
 		103
 	},
 	island_visit_whitelist_tip = {
-		1103068,
+		1103867,
 		151
 	},
 	island_visit_balcklist_tip = {
-		1103219,
+		1104018,
 		151
 	},
 	island_visit_set_title = {
-		1103370,
+		1104169,
 		104
 	},
 	island_visit_set_tip = {
-		1103474,
+		1104273,
 		117
 	},
 	island_visit_set_refresh = {
-		1103591,
+		1104390,
 		94
 	},
 	island_visit_set_close = {
-		1103685,
+		1104484,
 		113
 	},
 	island_visit_set_help = {
-		1103798,
+		1104597,
 		380
 	},
 	island_visitor_button = {
-		1104178,
+		1104977,
 		91
 	},
 	island_visitor_status = {
-		1104269,
+		1105068,
 		97
 	},
 	island_visitor_record = {
-		1104366,
+		1105165,
 		97
 	},
 	island_visitor_num = {
-		1104463,
+		1105262,
 		97
 	},
 	island_visitor_kick = {
-		1104560,
+		1105359,
 		89
 	},
 	island_visitor_kickall = {
-		1104649,
+		1105448,
 		98
 	},
 	island_visitor_close = {
-		1104747,
+		1105546,
 		96
 	},
 	island_lineup_tip = {
-		1104843,
+		1105642,
 		142
 	},
 	island_lineup_button = {
-		1104985,
+		1105784,
 		96
 	},
 	island_visit_tip1 = {
-		1105081,
+		1105880,
 		102
 	},
 	island_visit_tip2 = {
-		1105183,
+		1105982,
 		111
 	},
 	island_visit_tip3 = {
-		1105294,
+		1106093,
 		96
 	},
 	island_visit_tip4 = {
-		1105390,
+		1106189,
 		96
 	},
 	island_visit_tip5 = {
-		1105486,
+		1106285,
 		101
 	},
 	island_visit_tip6 = {
-		1105587,
+		1106386,
 		93
 	},
 	island_visit_tip7 = {
-		1105680,
+		1106479,
 		102
 	},
 	island_season_help = {
-		1105782,
+		1106581,
 		884
 	},
 	island_season_title = {
-		1106666,
+		1107465,
 		92
 	},
 	island_season_pt_hold = {
-		1106758,
+		1107557,
 		94
 	},
 	island_season_pt_collectall = {
-		1106852,
+		1107651,
 		103
 	},
 	island_season_activity = {
-		1106955,
+		1107754,
 		98
 	},
 	island_season_pt = {
-		1107053,
+		1107852,
 		88
 	},
 	island_season_task = {
-		1107141,
+		1107940,
 		94
 	},
 	island_season_shop = {
-		1107235,
+		1108034,
 		94
 	},
 	island_season_charts = {
-		1107329,
+		1108128,
 		99
 	},
 	island_season_review = {
-		1107428,
+		1108227,
 		96
 	},
 	island_season_task_collect = {
-		1107524,
+		1108323,
 		96
 	},
 	island_season_task_collected = {
-		1107620,
+		1108419,
 		101
 	},
 	island_season_task_collectall = {
-		1107721,
+		1108520,
 		105
 	},
 	island_season_shop_stage1 = {
-		1107826,
+		1108625,
 		98
 	},
 	island_season_shop_stage2 = {
-		1107924,
+		1108723,
 		98
 	},
 	island_season_shop_stage3 = {
-		1108022,
+		1108821,
 		98
 	},
 	island_season_charts_ranking = {
-		1108120,
+		1108919,
 		104
 	},
 	island_season_charts_information = {
-		1108224,
+		1109023,
 		108
 	},
 	island_season_charts_pt = {
-		1108332,
+		1109131,
 		101
 	},
 	island_season_charts_award = {
-		1108433,
+		1109232,
 		102
 	},
 	island_season_charts_level = {
-		1108535,
+		1109334,
 		108
 	},
 	island_season_charts_refresh = {
-		1108643,
+		1109442,
 		130
 	},
 	island_season_charts_out = {
-		1108773,
+		1109572,
 		100
 	},
 	island_season_review_lv = {
-		1108873,
+		1109672,
 		105
 	},
 	island_season_review_charnum = {
-		1108978,
+		1109777,
 		104
 	},
 	island_season_review_projuctnum = {
-		1109082,
+		1109881,
 		113
 	},
 	island_season_review_titleone = {
-		1109195,
+		1109994,
 		102
 	},
 	island_season_review_ptnum = {
-		1109297,
+		1110096,
 		98
 	},
 	island_season_review_ptrank = {
-		1109395,
+		1110194,
 		103
 	},
 	island_season_review_produce = {
-		1109498,
+		1110297,
 		104
 	},
 	island_season_review_ordernum = {
-		1109602,
+		1110401,
 		105
 	},
 	island_season_review_formulanum = {
-		1109707,
+		1110506,
 		107
 	},
 	island_season_review_relax = {
-		1109814,
+		1110613,
 		96
 	},
 	island_season_review_fishnum = {
-		1109910,
+		1110709,
 		104
 	},
 	island_season_review_gamenum = {
-		1110014,
+		1110813,
 		104
 	},
 	island_season_review_achi = {
-		1110118,
+		1110917,
 		95
 	},
 	island_season_review_achinum = {
-		1110213,
+		1111012,
 		104
 	},
 	island_season_review_guidenum = {
-		1110317,
+		1111116,
 		105
 	},
 	island_season_review_blank = {
-		1110422,
+		1111221,
 		111
 	},
 	island_season_window_end = {
-		1110533,
+		1111332,
 		118
 	},
 	island_season_window_end2 = {
-		1110651,
+		1111450,
 		124
 	},
 	island_season_window_rule = {
-		1110775,
+		1111574,
 		696
 	},
 	island_season_window_transformtip = {
-		1111471,
+		1112270,
 		131
 	},
 	island_season_window_pt = {
-		1111602,
+		1112401,
 		107
 	},
 	island_season_window_ranking = {
-		1111709,
+		1112508,
 		104
 	},
 	island_season_window_award = {
-		1111813,
+		1112612,
 		102
 	},
 	island_season_window_out = {
-		1111915,
+		1112714,
 		97
 	},
 	island_season_review_miss = {
-		1112012,
+		1112811,
 		113
 	},
 	island_season_reset = {
-		1112125,
+		1112924,
 		107
 	},
 	island_help_ship_order = {
-		1112232,
+		1113031,
 		568
 	},
 	island_help_farm = {
-		1112800,
+		1113599,
 		295
 	},
 	island_help_commission = {
-		1113095,
+		1113894,
 		503
 	},
 	island_help_cafe_minigame = {
-		1113598,
+		1114397,
 		313
 	},
 	island_help_signin = {
-		1113911,
+		1114710,
 		361
 	},
 	island_help_ranch = {
-		1114272,
+		1115071,
 		358
 	},
 	island_help_manage = {
-		1114630,
+		1115429,
 		544
 	},
 	island_help_combo = {
-		1115174,
+		1115973,
 		358
 	},
 	island_help_friends = {
-		1115532,
+		1116331,
 		364
 	},
 	island_help_season = {
-		1115896,
+		1116695,
 		544
 	},
 	island_help_archive = {
-		1116440,
+		1117239,
 		302
 	},
 	island_help_renovation = {
-		1116742,
+		1117541,
 		373
 	},
 	island_help_photo = {
-		1117115,
+		1117914,
 		298
 	},
 	island_help_greet = {
-		1117413,
+		1118212,
 		358
 	},
 	island_help_character_info = {
-		1117771,
+		1118570,
 		454
 	},
 	island_help_fish = {
-		1118225,
+		1119024,
 		414
 	},
 	island_help_bar = {
-		1118639,
+		1119438,
 		468
 	},
 	island_skin_original_desc = {
-		1119107,
+		1119906,
 		95
 	},
 	island_dress_no_item = {
-		1119202,
+		1120001,
 		105
 	},
 	island_agora_deco_empty = {
-		1119307,
+		1120106,
 		105
 	},
 	island_agora_pos_unavailability = {
-		1119412,
+		1120211,
 		116
 	},
 	island_agora_max_capacity = {
-		1119528,
+		1120327,
 		107
 	},
 	island_agora_label_base = {
-		1119635,
+		1120434,
 		93
 	},
 	island_agora_label_building = {
-		1119728,
+		1120527,
 		100
 	},
 	island_agora_label_furniture = {
-		1119828,
+		1120627,
 		98
 	},
 	island_agora_label_dec = {
-		1119926,
+		1120725,
 		92
 	},
 	island_agora_label_floor = {
-		1120018,
+		1120817,
 		94
 	},
 	island_agora_label_tile = {
-		1120112,
+		1120911,
 		93
 	},
 	island_agora_label_collection = {
-		1120205,
+		1121004,
 		99
 	},
 	island_agora_label_default = {
-		1120304,
+		1121103,
 		102
 	},
 	island_agora_label_rarity = {
-		1120406,
+		1121205,
 		98
 	},
 	island_agora_label_gettime = {
-		1120504,
+		1121303,
 		102
 	},
 	island_agora_label_capacity = {
-		1120606,
+		1121405,
 		97
 	},
 	island_agora_capacity = {
-		1120703,
+		1121502,
 		97
 	},
 	island_agora_furniure_preview = {
-		1120800,
+		1121599,
 		105
 	},
 	island_agora_function_unuse = {
-		1120905,
+		1121704,
 		109
 	},
 	island_agora_signIn_tip = {
-		1121014,
+		1121813,
 		126
 	},
 	island_agora_working = {
-		1121140,
+		1121939,
 		108
 	},
 	island_agora_using = {
-		1121248,
+		1122047,
 		91
 	},
 	island_agora_save_theme = {
-		1121339,
+		1122138,
 		99
 	},
 	island_agora_btn_label_clear = {
-		1121438,
+		1122237,
 		98
 	},
 	island_agora_btn_label_revert = {
-		1121536,
+		1122335,
 		99
 	},
 	island_agora_btn_label_save = {
-		1121635,
+		1122434,
 		97
 	},
 	island_agora_title = {
-		1121732,
+		1122531,
 		91
 	},
 	island_agora_label_search = {
-		1121823,
+		1122622,
 		101
 	},
 	island_agora_label_theme = {
-		1121924,
+		1122723,
 		94
 	},
 	island_agora_label_empty_tip = {
-		1122018,
+		1122817,
 		113
 	},
 	island_agora_clear_tip = {
-		1122131,
+		1122930,
 		122
 	},
 	island_agora_revert_tip = {
-		1122253,
+		1123052,
 		120
 	},
 	island_agora_save_or_exit_tip = {
-		1122373,
+		1123172,
 		126
 	},
 	island_agora_exit_and_unsave = {
-		1122499,
+		1123298,
 		104
 	},
 	island_agora_exit_and_save = {
-		1122603,
+		1123402,
 		102
 	},
 	island_agora_no_pos_place = {
-		1122705,
+		1123504,
 		116
 	},
 	island_agora_pave_tip = {
-		1122821,
+		1123620,
 		137
 	},
 	island_enter_island_ban = {
-		1122958,
+		1123757,
 		99
 	},
 	island_order_not_get_award = {
-		1123057,
+		1123856,
 		102
 	},
 	island_order_cant_replace = {
-		1123159,
+		1123958,
 		107
 	},
 	island_rename_tip = {
-		1123266,
+		1124065,
 		143
 	},
 	island_rename_confirm = {
-		1123409,
+		1124208,
 		118
 	},
 	island_bag_max_level = {
-		1123527,
+		1124326,
 		102
 	},
 	island_bag_uprade_success = {
-		1123629,
+		1124428,
 		101
 	},
 	island_agora_save_success = {
-		1123730,
+		1124529,
 		101
 	},
 	island_agora_max_level = {
-		1123831,
+		1124630,
 		104
 	},
 	island_white_list_full = {
-		1123935,
+		1124734,
 		101
 	},
 	island_black_list_full = {
-		1124036,
+		1124835,
 		101
 	},
 	island_inviteCode_refresh = {
-		1124137,
+		1124936,
 		104
 	},
 	island_give_gift_success = {
-		1124241,
+		1125040,
 		100
 	},
 	island_get_git_tip = {
-		1124341,
+		1125140,
 		122
 	},
 	island_get_git_cnt_tip = {
-		1124463,
+		1125262,
 		122
 	},
 	island_share_gift_success = {
-		1124585,
+		1125384,
 		104
 	},
 	island_invitation_gift_success = {
-		1124689,
+		1125488,
 		131
 	},
 	island_dectect_mode3x3 = {
-		1124820,
+		1125619,
 		104
 	},
 	island_dectect_mode1x1 = {
-		1124924,
+		1125723,
 		107
 	},
 	island_ship_buff_cover = {
-		1125031,
+		1125830,
 		156
 	},
 	island_ship_buff_cover_1 = {
-		1125187,
+		1125986,
 		158
 	},
 	island_ship_buff_cover_2 = {
-		1125345,
+		1126144,
 		158
 	},
 	island_ship_buff_cover_3 = {
-		1125503,
+		1126302,
 		158
 	},
 	island_log_visit = {
-		1125661,
+		1126460,
 		102
 	},
 	island_log_exit = {
-		1125763,
+		1126562,
 		101
 	},
 	island_log_gift = {
-		1125864,
+		1126663,
 		101
 	},
 	island_log_trade = {
-		1125965,
+		1126764,
 		102
 	},
 	island_item_type_res = {
-		1126067,
+		1126866,
 		90
 	},
 	island_item_type_consume = {
-		1126157,
+		1126956,
 		97
 	},
 	island_item_type_spe = {
-		1126254,
+		1127053,
 		90
 	},
 	island_ship_attrName_1 = {
-		1126344,
+		1127143,
 		92
 	},
 	island_ship_attrName_2 = {
-		1126436,
+		1127235,
 		92
 	},
 	island_ship_attrName_3 = {
-		1126528,
+		1127327,
 		92
 	},
 	island_ship_attrName_4 = {
-		1126620,
+		1127419,
 		92
 	},
 	island_ship_attrName_5 = {
-		1126712,
+		1127511,
 		92
 	},
 	island_ship_attrName_6 = {
-		1126804,
+		1127603,
 		92
 	},
 	island_task_title = {
-		1126896,
+		1127695,
 		96
 	},
 	island_task_title_en = {
-		1126992,
+		1127791,
 		92
 	},
 	island_task_type_1 = {
-		1127084,
+		1127883,
 		88
 	},
 	island_task_type_2 = {
-		1127172,
+		1127971,
 		94
 	},
 	island_task_type_3 = {
-		1127266,
+		1128065,
 		94
 	},
 	island_task_type_4 = {
-		1127360,
+		1128159,
 		94
 	},
 	island_task_type_5 = {
-		1127454,
+		1128253,
 		94
 	},
 	island_task_type_6 = {
-		1127548,
+		1128347,
 		94
 	},
 	island_tech_type_1 = {
-		1127642,
+		1128441,
 		94
 	},
 	island_default_name = {
-		1127736,
+		1128535,
 		94
 	},
 	island_order_type_1 = {
-		1127830,
+		1128629,
 		95
 	},
 	island_order_type_2 = {
-		1127925,
+		1128724,
 		95
 	},
 	island_order_desc_1 = {
-		1128020,
+		1128819,
 		141
 	},
 	island_order_desc_2 = {
-		1128161,
+		1128960,
 		141
 	},
 	island_order_desc_3 = {
-		1128302,
+		1129101,
 		141
 	},
 	island_order_difficulty_1 = {
-		1128443,
+		1129242,
 		95
 	},
 	island_order_difficulty_2 = {
-		1128538,
+		1129337,
 		95
 	},
 	island_order_difficulty_3 = {
-		1128633,
+		1129432,
 		95
 	},
 	island_commander = {
-		1128728,
+		1129527,
 		89
 	},
 	island_task_lefttime = {
-		1128817,
+		1129616,
 		97
 	},
 	island_seek_game_tip = {
-		1128914,
+		1129713,
 		120
 	},
 	island_item_transfer = {
-		1129034,
+		1129833,
 		105
 	},
 	island_set_manifesto_success = {
-		1129139,
+		1129938,
 		104
 	},
 	island_prosperity_level = {
-		1129243,
+		1130042,
 		96
 	},
 	island_toast_status = {
-		1129339,
+		1130138,
 		108
 	},
 	island_toast_level = {
-		1129447,
+		1130246,
 		101
 	},
 	island_toast_ship = {
-		1129548,
+		1130347,
 		97
 	},
 	island_lock_map_tip = {
-		1129645,
+		1130444,
 		101
 	},
 	island_home_btn_cant_use = {
-		1129746,
+		1130545,
 		106
 	},
 	island_item_overflow = {
-		1129852,
+		1130651,
 		93
 	},
 	island_item_no_capacity = {
-		1129945,
+		1130744,
 		99
 	},
 	island_ship_no_energy = {
-		1130044,
+		1130843,
 		91
 	},
 	island_ship_working = {
-		1130135,
+		1130934,
 		95
 	},
 	island_ship_level_limit = {
-		1130230,
+		1131029,
 		99
 	},
 	island_ship_energy_limit = {
-		1130329,
+		1131128,
 		100
 	},
 	island_click_close = {
-		1130429,
+		1131228,
 		100
 	},
 	island_break_finish = {
-		1130529,
+		1131328,
 		122
 	},
 	island_unlock_skill = {
-		1130651,
+		1131450,
 		122
 	},
 	island_ship_title_info = {
-		1130773,
+		1131572,
 		98
 	},
 	island_building_title_info = {
-		1130871,
+		1131670,
 		102
 	},
 	island_word_effect = {
-		1130973,
+		1131772,
 		91
 	},
 	island_word_dispatch = {
-		1131064,
+		1131863,
 		96
 	},
 	island_word_working = {
-		1131160,
+		1131959,
 		92
 	},
 	island_word_stop_work = {
-		1131252,
+		1132051,
 		97
 	},
 	island_level_to_unlock = {
-		1131349,
+		1132148,
 		121
 	},
 	island_select_product = {
-		1131470,
+		1132269,
 		97
 	},
 	island_sub_product_cnt = {
-		1131567,
+		1132366,
 		101
 	},
 	island_make_unlock_tip = {
-		1131668,
+		1132467,
 		99
 	},
 	island_need_star = {
-		1131767,
+		1132566,
 		97
 	},
 	island_need_star_1 = {
-		1131864,
+		1132663,
 		96
 	},
 	island_select_ship = {
-		1131960,
+		1132759,
 		94
 	},
 	island_select_ship_label_1 = {
-		1132054,
+		1132853,
 		102
 	},
 	island_select_ship_overview = {
-		1132156,
+		1132955,
 		109
 	},
 	island_select_ship_tip = {
-		1132265,
+		1133064,
 		113
 	},
 	island_friend = {
-		1132378,
+		1133177,
 		83
 	},
 	island_guild = {
-		1132461,
+		1133260,
 		85
 	},
 	island_code = {
-		1132546,
+		1133345,
 		84
 	},
 	island_search = {
-		1132630,
+		1133429,
 		83
 	},
 	island_whiteList = {
-		1132713,
+		1133512,
 		89
 	},
 	island_add_friend = {
-		1132802,
+		1133601,
 		87
 	},
 	island_blackList = {
-		1132889,
+		1133688,
 		89
 	},
 	island_settings = {
-		1132978,
+		1133777,
 		85
 	},
 	island_settings_en = {
-		1133063,
+		1133862,
 		90
 	},
 	island_btn_label_visit = {
-		1133153,
+		1133952,
 		92
 	},
 	island_git_cnt_tip = {
-		1133245,
+		1134044,
 		106
 	},
 	island_public_invitation = {
-		1133351,
+		1134150,
 		100
 	},
 	island_onekey_invitation = {
-		1133451,
+		1134250,
 		100
 	},
 	island_public_invitation_1 = {
-		1133551,
+		1134350,
 		111
 	},
 	island_curr_visitor = {
-		1133662,
+		1134461,
 		95
 	},
 	island_visitor_log = {
-		1133757,
+		1134556,
 		94
 	},
 	island_kick_all = {
-		1133851,
+		1134650,
 		91
 	},
 	island_close_visit = {
-		1133942,
+		1134741,
 		94
 	},
 	island_curr_people_cnt = {
-		1134036,
+		1134835,
 		101
 	},
 	island_close_access_state = {
-		1134137,
+		1134936,
 		113
 	},
 	island_btn_label_remove = {
-		1134250,
+		1135049,
 		93
 	},
 	island_btn_label_del = {
-		1134343,
+		1135142,
 		90
 	},
 	island_btn_label_copy = {
-		1134433,
+		1135232,
 		91
 	},
 	island_btn_label_more = {
-		1134524,
+		1135323,
 		91
 	},
 	island_btn_label_invitation = {
-		1134615,
+		1135414,
 		97
 	},
 	island_btn_label_invitation_already = {
-		1134712,
+		1135511,
 		108
 	},
 	island_btn_label_online = {
-		1134820,
+		1135619,
 		93
 	},
 	island_btn_label_kick = {
-		1134913,
+		1135712,
 		91
 	},
 	island_btn_label_location = {
-		1135004,
+		1135803,
 		118
 	},
 	island_black_list_tip = {
-		1135122,
+		1135921,
 		146
 	},
 	island_white_list_tip = {
-		1135268,
+		1136067,
 		146
 	},
 	island_input_code_tip = {
-		1135414,
+		1136213,
 		100
 	},
 	island_input_code_tip_1 = {
-		1135514,
+		1136313,
 		102
 	},
 	island_set_like = {
-		1135616,
+		1136415,
 		91
 	},
 	island_input_code_erro = {
-		1135707,
+		1136506,
 		104
 	},
 	island_code_exist = {
-		1135811,
+		1136610,
 		108
 	},
 	island_like_title = {
-		1135919,
+		1136718,
 		96
 	},
 	island_my_id = {
-		1136015,
+		1136814,
 		84
 	},
 	island_input_my_id = {
-		1136099,
+		1136898,
 		96
 	},
 	island_open_settings = {
-		1136195,
+		1136994,
 		102
 	},
 	island_open_settings_tip1 = {
-		1136297,
+		1137096,
 		122
 	},
 	island_open_settings_tip2 = {
-		1136419,
+		1137218,
 		116
 	},
 	island_open_settings_tip3 = {
-		1136535,
+		1137334,
 		382
 	},
 	island_code_refresh_cnt = {
-		1136917,
+		1137716,
 		99
 	},
 	island_word_sort = {
-		1137016,
+		1137815,
 		86
 	},
 	island_word_reset = {
-		1137102,
+		1137901,
 		87
 	},
 	island_bag_title = {
-		1137189,
+		1137988,
 		86
 	},
 	island_batch_covert = {
-		1137275,
+		1138074,
 		95
 	},
 	island_total_price = {
-		1137370,
+		1138169,
 		95
 	},
 	island_word_temp = {
-		1137465,
+		1138264,
 		86
 	},
 	island_word_desc = {
-		1137551,
+		1138350,
 		86
 	},
 	island_open_ship_tip = {
-		1137637,
+		1138436,
 		124
 	},
 	island_bag_upgrade_tip = {
-		1137761,
+		1138560,
 		104
 	},
 	island_bag_upgrade_req = {
-		1137865,
+		1138664,
 		98
 	},
 	island_bag_upgrade_max_level = {
-		1137963,
+		1138762,
 		110
 	},
 	island_bag_upgrade_capacity = {
-		1138073,
+		1138872,
 		109
 	},
 	island_rename_title = {
-		1138182,
+		1138981,
 		101
 	},
 	island_rename_input_tip = {
-		1138283,
+		1139082,
 		105
 	},
 	island_rename_consutme_tip = {
-		1138388,
+		1139187,
 		115
 	},
 	island_upgrade_preview = {
-		1138503,
+		1139302,
 		98
 	},
 	island_upgrade_exp = {
-		1138601,
+		1139400,
 		100
 	},
 	island_upgrade_res = {
-		1138701,
+		1139500,
 		94
 	},
 	island_word_award = {
-		1138795,
+		1139594,
 		87
 	},
 	island_word_unlock = {
-		1138882,
+		1139681,
 		88
 	},
 	island_word_get = {
-		1138970,
+		1139769,
 		85
 	},
 	island_prosperity_level_display = {
-		1139055,
+		1139854,
 		121
 	},
 	island_prosperity_value_display = {
-		1139176,
+		1139975,
 		115
 	},
 	island_rename_subtitle = {
-		1139291,
+		1140090,
 		98
 	},
 	island_manage_title = {
-		1139389,
+		1140188,
 		95
 	},
 	island_manage_sp_event = {
-		1139484,
+		1140283,
 		98
 	},
 	island_manage_no_work = {
-		1139582,
+		1140381,
 		94
 	},
 	island_manage_end_work = {
-		1139676,
+		1140475,
 		98
 	},
 	island_manage_view = {
-		1139774,
+		1140573,
 		94
 	},
 	island_manage_result = {
-		1139868,
+		1140667,
 		96
 	},
 	island_manage_prepare = {
-		1139964,
+		1140763,
 		97
 	},
 	island_manage_daily_cnt_tip = {
-		1140061,
+		1140860,
 		100
 	},
 	island_manage_produce_tip = {
-		1140161,
+		1140960,
 		119
 	},
 	island_manage_sel_worker = {
-		1140280,
+		1141079,
 		100
 	},
 	island_manage_upgrade_worker_level = {
-		1140380,
+		1141179,
 		122
 	},
 	island_manage_saleroom = {
-		1140502,
+		1141301,
 		95
 	},
 	island_manage_capacity = {
-		1140597,
+		1141396,
 		101
 	},
 	island_manage_skill_cant_use = {
-		1140698,
+		1141497,
 		113
 	},
 	island_manage_predict_saleroom = {
-		1140811,
+		1141610,
 		106
 	},
 	island_manage_cnt = {
-		1140917,
+		1141716,
 		90
 	},
 	island_manage_addition = {
-		1141007,
+		1141806,
 		104
 	},
 	island_manage_no_addition = {
-		1141111,
+		1141910,
 		107
 	},
 	island_manage_auto_work = {
-		1141218,
+		1142017,
 		99
 	},
 	island_manage_start_work = {
-		1141317,
+		1142116,
 		100
 	},
 	island_manage_working = {
-		1141417,
+		1142216,
 		94
 	},
 	island_manage_end_daily_work = {
-		1141511,
+		1142310,
 		101
 	},
 	island_manage_attr_effect = {
-		1141612,
+		1142411,
 		104
 	},
 	island_manage_need_ext = {
-		1141716,
+		1142515,
 		98
 	},
 	island_manage_reach = {
-		1141814,
+		1142613,
 		92
 	},
 	island_manage_slot = {
-		1141906,
+		1142705,
 		97
 	},
 	island_manage_food_cnt = {
-		1142003,
+		1142802,
 		98
 	},
 	island_manage_sale_ratio = {
-		1142101,
+		1142900,
 		100
 	},
 	island_manage_worker_cnt = {
-		1142201,
+		1143000,
 		100
 	},
 	island_manage_sale_daily = {
-		1142301,
+		1143100,
 		100
 	},
 	island_manage_fake_price = {
-		1142401,
+		1143200,
 		100
 	},
 	island_manage_real_price = {
-		1142501,
+		1143300,
 		100
 	},
 	island_manage_result_1 = {
-		1142601,
+		1143400,
 		98
 	},
 	island_manage_result_3 = {
-		1142699,
+		1143498,
 		98
 	},
 	island_manage_word_cnt = {
-		1142797,
+		1143596,
 		92
 	},
 	island_manage_shop_exp = {
-		1142889,
+		1143688,
 		98
 	},
 	island_manage_help_tip = {
-		1142987,
+		1143786,
 		403
 	},
 	island_manage_buff_tip = {
-		1143390,
+		1144189,
 		163
 	},
 	island_word_go = {
-		1143553,
+		1144352,
 		84
 	},
 	island_map_title = {
-		1143637,
+		1144436,
 		92
 	},
 	island_label_furniture = {
-		1143729,
+		1144528,
 		92
 	},
 	island_label_furniture_cnt = {
-		1143821,
+		1144620,
 		96
 	},
 	island_label_furniture_capacity = {
-		1143917,
+		1144716,
 		107
 	},
 	island_label_furniture_tip = {
-		1144024,
+		1144823,
 		166
 	},
 	island_label_furniture_capacity_display = {
-		1144190,
+		1144989,
 		121
 	},
 	island_label_furniture_exit = {
-		1144311,
+		1145110,
 		103
 	},
 	island_label_furniture_save = {
-		1144414,
+		1145213,
 		103
 	},
 	island_label_furniture_save_tip = {
-		1144517,
+		1145316,
 		118
 	},
 	island_agora_extend = {
-		1144635,
+		1145434,
 		89
 	},
 	island_agora_extend_consume = {
-		1144724,
+		1145523,
 		103
 	},
 	island_agora_extend_capacity = {
-		1144827,
+		1145626,
 		104
 	},
 	island_msg_info = {
-		1144931,
+		1145730,
 		85
 	},
 	island_get_way = {
-		1145016,
+		1145815,
 		90
 	},
 	island_own_cnt = {
-		1145106,
+		1145905,
 		88
 	},
 	island_word_convert = {
-		1145194,
+		1145993,
 		89
 	},
 	island_no_remind_today = {
-		1145283,
+		1146082,
 		104
 	},
 	island_input_theme_name = {
-		1145387,
+		1146186,
 		108
 	},
 	island_custom_theme_name = {
-		1145495,
+		1146294,
 		105
 	},
 	island_custom_theme_name_tip = {
-		1145600,
+		1146399,
 		132
 	},
 	island_skill_desc = {
-		1145732,
+		1146531,
 		93
 	},
 	island_word_place = {
-		1145825,
+		1146624,
 		87
 	},
 	island_word_turndown = {
-		1145912,
+		1146711,
 		90
 	},
 	island_word_sbumit = {
-		1146002,
+		1146801,
 		88
 	},
 	island_word_speedup = {
-		1146090,
+		1146889,
 		89
 	},
 	island_order_cd_tip = {
-		1146179,
+		1146978,
 		139
 	},
 	island_order_leftcnt_dispaly = {
-		1146318,
+		1147117,
 		121
 	},
 	island_order_title = {
-		1146439,
+		1147238,
 		94
 	},
 	island_order_difficulty = {
-		1146533,
+		1147332,
 		99
 	},
 	island_order_leftCnt_tip = {
-		1146632,
+		1147431,
 		109
 	},
 	island_order_get_label = {
-		1146741,
+		1147540,
 		98
 	},
 	island_order_ship_working = {
-		1146839,
+		1147638,
 		101
 	},
 	island_order_ship_end_work = {
-		1146940,
+		1147739,
 		102
 	},
 	island_order_ship_worktime = {
-		1147042,
+		1147841,
 		119
 	},
 	island_order_ship_unlock_tip = {
-		1147161,
+		1147960,
 		128
 	},
 	island_order_ship_unlock_tip_2 = {
-		1147289,
+		1148088,
 		100
 	},
 	island_order_ship_loadup_award = {
-		1147389,
+		1148188,
 		106
 	},
 	island_order_ship_loadup = {
-		1147495,
+		1148294,
 		94
 	},
 	island_order_ship_loadup_nores = {
-		1147589,
+		1148388,
 		106
 	},
 	island_order_ship_page_req = {
-		1147695,
+		1148494,
 		108
 	},
 	island_order_ship_page_award = {
-		1147803,
+		1148602,
 		110
 	},
 	island_cancel_queue = {
-		1147913,
+		1148712,
 		95
 	},
 	island_queue_display = {
-		1148008,
+		1148807,
 		175
 	},
 	island_season_label = {
-		1148183,
+		1148982,
 		94
 	},
 	island_first_season = {
-		1148277,
+		1149076,
 		99
 	},
 	island_word_own = {
-		1148376,
+		1149175,
 		90
 	},
 	island_ship_title1 = {
-		1148466,
+		1149265,
 		94
 	},
 	island_ship_title2 = {
-		1148560,
+		1149359,
 		94
 	},
 	island_ship_title3 = {
-		1148654,
+		1149453,
 		94
 	},
 	island_ship_title4 = {
-		1148748,
+		1149547,
 		94
 	},
 	island_ship_lock_attr_tip = {
-		1148842,
+		1149641,
 		122
 	},
 	island_ship_unlock_limit_tip = {
-		1148964,
+		1149763,
 		141
 	},
 	island_ship_breakout = {
-		1149105,
+		1149904,
 		90
 	},
 	island_ship_breakout_consume = {
-		1149195,
+		1149994,
 		98
 	},
 	island_ship_newskill_unlock = {
-		1149293,
+		1150092,
 		106
 	},
 	island_word_give = {
-		1149399,
+		1150198,
 		89
 	},
 	island_unlock_ship_skill_color = {
-		1149488,
+		1150287,
 		118
 	},
 	island_dressup_tip = {
-		1149606,
+		1150405,
 		147
 	},
 	island_dressup_titile = {
-		1149753,
+		1150552,
 		91
 	},
 	island_dressup_tip_1 = {
-		1149844,
+		1150643,
 		136
 	},
 	island_ship_energy = {
-		1149980,
+		1150779,
 		89
 	},
 	island_ship_energy_full = {
-		1150069,
+		1150868,
 		99
 	},
 	island_ship_energy_recoverytips = {
-		1150168,
+		1150967,
 		113
 	},
 	island_word_ship_buff_desc = {
-		1150281,
+		1151080,
 		96
 	},
 	island_word_ship_desc = {
-		1150377,
+		1151176,
 		97
 	},
 	island_need_ship_level = {
-		1150474,
+		1151273,
 		112
 	},
 	island_skill_consume_title = {
-		1150586,
+		1151385,
 		102
 	},
 	island_select_ship_gift = {
-		1150688,
+		1151487,
 		117
 	},
 	island_word_ship_enengy_recover = {
-		1150805,
+		1151604,
 		107
 	},
 	island_word_ship_level_upgrade = {
-		1150912,
+		1151711,
 		106
 	},
 	island_word_ship_level_upgrade_1 = {
-		1151018,
+		1151817,
 		111
 	},
 	island_word_ship_rank = {
-		1151129,
+		1151928,
 		97
 	},
 	island_task_open = {
-		1151226,
+		1152025,
 		89
 	},
 	island_task_target = {
-		1151315,
+		1152114,
 		91
 	},
 	island_task_award = {
-		1151406,
+		1152205,
 		87
 	},
 	island_task_tracking = {
-		1151493,
+		1152292,
 		90
 	},
 	island_task_tracked = {
-		1151583,
+		1152382,
 		92
 	},
 	island_dev_level = {
-		1151675,
+		1152474,
 		98
 	},
 	island_dev_level_tip = {
-		1151773,
+		1152572,
 		190
 	},
 	island_invite_title = {
-		1151963,
+		1152762,
 		107
 	},
 	island_technology_title = {
-		1152070,
+		1152869,
 		99
 	},
 	island_tech_noauthority = {
-		1152169,
+		1152968,
 		102
 	},
 	island_tech_unlock_need = {
-		1152271,
+		1153070,
 		105
 	},
 	island_tech_unlock_dev = {
-		1152376,
+		1153175,
 		98
 	},
 	island_tech_dev_start = {
-		1152474,
+		1153273,
 		97
 	},
 	island_tech_dev_starting = {
-		1152571,
+		1153370,
 		97
 	},
 	island_tech_dev_success = {
-		1152668,
+		1153467,
 		99
 	},
 	island_tech_dev_finish = {
-		1152767,
+		1153566,
 		95
 	},
 	island_tech_dev_finish_1 = {
-		1152862,
+		1153661,
 		100
 	},
 	island_tech_dev_cost = {
-		1152962,
+		1153761,
 		96
 	},
 	island_tech_detail_desctitle = {
-		1153058,
+		1153857,
 		104
 	},
 	island_tech_detail_unlocktitle = {
-		1153162,
+		1153961,
 		106
 	},
 	island_tech_nodev = {
-		1153268,
+		1154067,
 		90
 	},
 	island_tech_can_get = {
-		1153358,
+		1154157,
 		92
 	},
 	island_get_item_tip = {
-		1153450,
+		1154249,
 		95
 	},
 	island_add_temp_bag = {
-		1153545,
+		1154344,
 		116
 	},
 	island_buff_lasttime = {
-		1153661,
+		1154460,
 		99
 	},
 	island_visit_off = {
-		1153760,
+		1154559,
 		86
 	},
 	island_visit_on = {
-		1153846,
+		1154645,
 		85
 	},
 	island_tech_unlock_tip = {
-		1153931,
+		1154730,
 		120
 	},
 	island_tech_unlock_tip0 = {
-		1154051,
+		1154850,
 		110
 	},
 	island_tech_unlock_tip1 = {
-		1154161,
+		1154960,
 		104
 	},
 	island_tech_unlock_tip2 = {
-		1154265,
+		1155064,
 		98
 	},
 	island_tech_unlock_tip3 = {
-		1154363,
+		1155162,
 		104
 	},
 	island_tech_no_slot = {
-		1154467,
+		1155266,
 		101
 	},
 	island_tech_lock = {
-		1154568,
+		1155367,
 		89
 	},
 	island_tech_empty = {
-		1154657,
+		1155456,
 		90
 	},
 	island_submit_order_cd_tip = {
-		1154747,
+		1155546,
 		107
 	},
 	island_friend_add = {
-		1154854,
+		1155653,
 		87
 	},
 	island_friend_agree = {
-		1154941,
+		1155740,
 		89
 	},
 	island_friend_refuse = {
-		1155030,
+		1155829,
 		90
 	},
 	island_friend_refuse_all = {
-		1155120,
+		1155919,
 		100
 	},
 	island_request = {
-		1155220,
+		1156019,
 		84
 	},
 	island_post_manage = {
-		1155304,
+		1156103,
 		94
 	},
 	island_post_produce = {
-		1155398,
+		1156197,
 		89
 	},
 	island_post_operate = {
-		1155487,
+		1156286,
 		89
 	},
 	island_post_acceptable = {
-		1155576,
+		1156375,
 		98
 	},
 	island_post_vacant = {
-		1155674,
+		1156473,
 		94
 	},
 	island_production_selected_character = {
-		1155768,
+		1156567,
 		106
 	},
 	island_production_collect = {
-		1155874,
+		1156673,
 		95
 	},
 	island_production_selected_item = {
-		1155969,
+		1156768,
 		107
 	},
 	island_production_byproduct = {
-		1156076,
+		1156875,
 		109
 	},
 	island_production_start = {
-		1156185,
+		1156984,
 		99
 	},
 	island_production_finish = {
-		1156284,
+		1157083,
 		109
 	},
 	island_production_additional = {
-		1156393,
+		1157192,
 		104
 	},
 	island_production_count = {
-		1156497,
+		1157296,
 		99
 	},
 	island_production_character_info = {
-		1156596,
+		1157395,
 		108
 	},
 	island_production_selected_tip1 = {
-		1156704,
+		1157503,
 		122
 	},
 	island_production_selected_tip2 = {
-		1156826,
+		1157625,
 		110
 	},
 	island_production_hold = {
-		1156936,
+		1157735,
 		97
 	},
 	island_production_log_recover = {
-		1157033,
+		1157832,
 		135
 	},
 	island_production_plantable = {
-		1157168,
+		1157967,
 		100
 	},
 	island_production_being_planted = {
-		1157268,
+		1158067,
 		144
 	},
 	island_production_cost_notenough = {
-		1157412,
+		1158211,
 		148
 	},
 	island_production_manually_cancel = {
-		1157560,
+		1158359,
 		170
 	},
 	island_production_harvestable = {
-		1157730,
+		1158529,
 		102
 	},
 	island_production_seeds_notenough = {
-		1157832,
+		1158631,
 		115
 	},
 	island_production_seeds_empty = {
-		1157947,
+		1158746,
 		133
 	},
 	island_production_tip = {
-		1158080,
+		1158879,
 		89
 	},
 	island_production_speed_addition1 = {
-		1158169,
+		1158968,
 		128
 	},
 	island_production_speed_addition2 = {
-		1158297,
+		1159096,
 		109
 	},
 	island_production_speed_addition3 = {
-		1158406,
+		1159205,
 		109
 	},
 	island_production_speed_tip1 = {
-		1158515,
+		1159314,
 		133
 	},
 	island_production_speed_tip2 = {
-		1158648,
+		1159447,
 		110
 	},
 	island_order_ship_page_onekey_loadup = {
-		1158758,
+		1159557,
 		112
 	},
 	agora_belong_theme = {
-		1158870,
+		1159669,
 		93
 	},
 	agora_belong_theme_none = {
-		1158963,
+		1159762,
 		92
 	},
 	island_achievement_title = {
-		1159055,
+		1159854,
 		100
 	},
 	island_achv_total = {
-		1159155,
+		1159954,
 		96
 	},
 	island_achv_finish_tip = {
-		1159251,
+		1160050,
 		112
 	},
 	island_card_edit_name = {
-		1159363,
+		1160162,
 		97
 	},
 	island_card_edit_word = {
-		1159460,
+		1160259,
 		97
 	},
 	island_card_default_word = {
-		1159557,
+		1160356,
 		116
 	},
 	island_card_view_detaills = {
-		1159673,
+		1160472,
 		113
 	},
 	island_card_close = {
-		1159786,
+		1160585,
 		114
 	},
 	island_card_choose_photo = {
-		1159900,
+		1160699,
 		106
 	},
 	island_card_word_title = {
-		1160006,
+		1160805,
 		98
 	},
 	island_card_label_list = {
-		1160104,
+		1160903,
 		104
 	},
 	island_card_choose_achievement = {
-		1160208,
+		1161007,
 		110
 	},
 	island_card_edit_label = {
-		1160318,
+		1161117,
 		104
 	},
 	island_card_choose_label = {
-		1160422,
+		1161221,
 		105
 	},
 	island_card_like_done = {
-		1160527,
+		1161326,
 		101
 	},
 	island_card_label_done = {
-		1160628,
+		1161427,
 		102
 	},
 	island_card_no_achv_self = {
-		1160730,
+		1161529,
 		106
 	},
 	island_card_no_achv_other = {
-		1160836,
+		1161635,
 		109
 	},
 	island_leave = {
-		1160945,
+		1161744,
 		82
 	},
 	island_repeat_vip = {
-		1161027,
+		1161826,
 		108
 	},
 	island_repeat_blacklist = {
-		1161135,
+		1161934,
 		114
 	},
 	island_chat_settings = {
-		1161249,
+		1162048,
 		96
 	},
 	island_card_no_label = {
-		1161345,
+		1162144,
 		96
 	},
 	ship_gift = {
-		1161441,
+		1162240,
 		85
 	},
 	ship_gift_cnt = {
-		1161526,
+		1162325,
 		86
 	},
 	ship_gift2 = {
-		1161612,
+		1162411,
 		80
 	},
 	shipyard_gift_exceed = {
-		1161692,
+		1162491,
 		139
 	},
 	shipyard_gift_non_existent = {
-		1161831,
+		1162630,
 		117
 	},
 	shipyard_favorability_exceed = {
-		1161948,
+		1162747,
 		132
 	},
 	shipyard_favorability_threshold = {
-		1162080,
+		1162879,
 		159
 	},
 	shipyard_favorability_max = {
-		1162239,
+		1163038,
 		119
 	},
 	island_activity_decorative_word = {
-		1162358,
+		1163157,
 		108
 	},
 	island_no_activity = {
-		1162466,
+		1163265,
 		94
 	},
 	island_spoperation_level_2509_1 = {
-		1162560,
+		1163359,
 		133
 	},
 	island_spoperation_tip_2509_1 = {
-		1162693,
+		1163492,
 		270
 	},
 	island_spoperation_tip_2509_2 = {
-		1162963,
+		1163762,
 		193
 	},
 	island_spoperation_tip_2509_3 = {
-		1163156,
+		1163955,
 		214
 	},
 	island_spoperation_btn_2509_1 = {
-		1163370,
+		1164169,
 		105
 	},
 	island_spoperation_btn_2509_2 = {
-		1163475,
+		1164274,
 		105
 	},
 	island_spoperation_btn_2509_3 = {
-		1163580,
+		1164379,
 		108
 	},
 	island_spoperation_item_2509_1 = {
-		1163688,
+		1164487,
 		100
 	},
 	island_spoperation_item_2509_2 = {
-		1163788,
+		1164587,
 		103
 	},
 	island_spoperation_item_2509_3 = {
-		1163891,
+		1164690,
 		100
 	},
 	island_spoperation_item_2509_4 = {
-		1163991,
+		1164790,
 		100
 	},
 	island_spoperation_tip_2602_1 = {
-		1164091,
+		1164890,
 		270
 	},
 	island_spoperation_tip_2602_2 = {
-		1164361,
+		1165160,
 		193
 	},
 	island_spoperation_tip_2602_3 = {
-		1164554,
+		1165353,
 		214
 	},
 	island_spoperation_btn_2602_1 = {
-		1164768,
+		1165567,
 		105
 	},
 	island_spoperation_btn_2602_2 = {
-		1164873,
+		1165672,
 		105
 	},
 	island_spoperation_btn_2602_3 = {
-		1164978,
+		1165777,
 		108
 	},
 	island_spoperation_item_2602_1 = {
-		1165086,
+		1165885,
 		100
 	},
 	island_spoperation_item_2602_2 = {
-		1165186,
+		1165985,
 		100
 	},
 	island_spoperation_item_2602_3 = {
-		1165286,
+		1166085,
 		103
 	},
 	island_spoperation_item_2602_4 = {
-		1165389,
+		1166188,
 		103
 	},
 	island_spoperation_tip_2605_1 = {
-		1165492,
+		1166291,
 		270
 	},
 	island_spoperation_tip_2605_2 = {
-		1165762,
+		1166561,
 		193
 	},
 	island_spoperation_tip_2605_3 = {
-		1165955,
+		1166754,
 		214
 	},
 	island_spoperation_btn_2605_1 = {
-		1166169,
+		1166968,
 		105
 	},
 	island_spoperation_btn_2605_2 = {
-		1166274,
+		1167073,
 		105
 	},
 	island_spoperation_btn_2605_3 = {
-		1166379,
+		1167178,
 		108
 	},
 	island_spoperation_item_2605_1 = {
-		1166487,
+		1167286,
 		103
 	},
 	island_spoperation_item_2605_2 = {
-		1166590,
+		1167389,
 		103
 	},
 	island_spoperation_item_2605_3 = {
-		1166693,
+		1167492,
 		100
 	},
 	island_spoperation_item_2605_4 = {
-		1166793,
+		1167592,
 		103
 	},
 	island_spoperation_tip_2611_1 = {
-		1166896,
+		1167695,
 		271
 	},
 	island_spoperation_btn_2611_1 = {
-		1167167,
+		1167966,
 		105
 	},
 	island_spoperation_btn_2611_2 = {
-		1167272,
+		1168071,
 		105
 	},
 	island_spoperation_btn_2611_3 = {
-		1167377,
+		1168176,
 		108
 	},
 	island_spoperation_tip_2611_3 = {
-		1167485,
+		1168284,
 		215
 	},
 	island_spoperation_item_2611_1 = {
-		1167700,
+		1168499,
 		100
 	},
 	island_spoperation_item_2611_2 = {
-		1167800,
+		1168599,
 		103
 	},
 	island_spoperation_item_2611_3 = {
-		1167903,
+		1168702,
 		100
 	},
 	island_spoperation_item_2611_4 = {
-		1168003,
+		1168802,
 		100
 	},
 	island_spoperation_tip_2611_2 = {
-		1168103,
+		1168902,
 		193
 	},
 	island_follow_success = {
-		1168296,
+		1169095,
 		97
 	},
 	island_cancel_follow_success = {
-		1168393,
+		1169192,
 		104
 	},
 	island_follower_cnt_max = {
-		1168497,
+		1169296,
 		111
 	},
 	island_cancel_follow_tip = {
-		1168608,
+		1169407,
 		140
 	},
 	island_follower_state_no_normal = {
-		1168748,
+		1169547,
 		119
 	},
 	island_follow_btn_State_usable = {
-		1168867,
+		1169666,
 		106
 	},
 	island_follow_btn_State_cancel = {
-		1168973,
+		1169772,
 		106
 	},
 	island_follow_btn_State_disable = {
-		1169079,
+		1169878,
 		104
 	},
 	island_draw_tab = {
-		1169183,
+		1169982,
 		88
 	},
 	island_draw_tab_en = {
-		1169271,
+		1170070,
 		100
 	},
 	island_draw_last = {
-		1169371,
+		1170170,
 		89
 	},
 	island_draw_null = {
-		1169460,
+		1170259,
 		92
 	},
 	island_draw_num = {
-		1169552,
+		1170351,
 		91
 	},
 	island_draw_lottery = {
-		1169643,
+		1170442,
 		89
 	},
 	island_draw_pick = {
-		1169732,
+		1170531,
 		92
 	},
 	island_draw_reward = {
-		1169824,
+		1170623,
 		94
 	},
 	island_draw_time = {
-		1169918,
+		1170717,
 		95
 	},
 	island_draw_time_1 = {
-		1170013,
+		1170812,
 		88
 	},
 	island_draw_S_order_title = {
-		1170101,
+		1170900,
 		99
 	},
 	island_draw_S_order = {
-		1170200,
+		1170999,
 		116
 	},
 	island_draw_S = {
-		1170316,
+		1171115,
 		81
 	},
 	island_draw_A = {
-		1170397,
+		1171196,
 		81
 	},
 	island_draw_B = {
-		1170478,
+		1171277,
 		81
 	},
 	island_draw_C = {
-		1170559,
+		1171358,
 		81
 	},
 	island_draw_get = {
-		1170640,
+		1171439,
 		88
 	},
 	island_draw_ready = {
-		1170728,
+		1171527,
 		105
 	},
 	island_draw_float = {
-		1170833,
+		1171632,
 		99
 	},
 	island_draw_choice_title = {
-		1170932,
+		1171731,
 		100
 	},
 	island_draw_choice = {
-		1171032,
+		1171831,
 		97
 	},
 	island_draw_sort = {
-		1171129,
+		1171928,
 		110
 	},
 	island_draw_tip1 = {
-		1171239,
+		1172038,
 		112
 	},
 	island_draw_tip2 = {
-		1171351,
+		1172150,
 		112
 	},
 	island_draw_tip3 = {
-		1171463,
+		1172262,
 		102
 	},
 	island_draw_tip4 = {
-		1171565,
+		1172364,
 		113
 	},
 	island_freight_btn_locked = {
-		1171678,
+		1172477,
 		98
 	},
 	island_freight_btn_receive = {
-		1171776,
+		1172575,
 		99
 	},
 	island_freight_btn_idle = {
-		1171875,
+		1172674,
 		96
 	},
 	island_ticket_shop = {
-		1171971,
+		1172770,
 		94
 	},
 	island_ticket_remain_time = {
-		1172065,
+		1172864,
 		101
 	},
 	island_ticket_auto_select = {
-		1172166,
+		1172965,
 		101
 	},
 	island_ticket_use = {
-		1172267,
+		1173066,
 		96
 	},
 	island_ticket_view = {
-		1172363,
+		1173162,
 		94
 	},
 	island_ticket_storage_title = {
-		1172457,
+		1173256,
 		100
 	},
 	island_ticket_sort_valid = {
-		1172557,
+		1173356,
 		100
 	},
 	island_ticket_sort_speedup = {
-		1172657,
+		1173456,
 		102
 	},
 	island_ticket_completed_quantity = {
-		1172759,
+		1173558,
 		113
 	},
 	island_ticket_nearing_expiration = {
-		1172872,
+		1173671,
 		116
 	},
 	island_ticket_expiration_tip1 = {
-		1172988,
+		1173787,
 		120
 	},
 	island_ticket_expiration_tip2 = {
-		1173108,
+		1173907,
 		117
 	},
 	island_ticket_finished = {
-		1173225,
+		1174024,
 		95
 	},
 	island_ticket_expired = {
-		1173320,
+		1174119,
 		94
 	},
 	island_use_ticket_success = {
-		1173414,
+		1174213,
 		101
 	},
 	island_sure_ticket_overflow = {
-		1173515,
+		1174314,
 		167
 	},
 	island_ticket_expired_day = {
-		1173682,
+		1174481,
 		109
 	},
 	island_dress_replace_tip = {
-		1173791,
+		1174590,
 		149
 	},
 	island_activity_expired = {
-		1173940,
+		1174739,
 		102
 	},
 	island_activity_pt_point = {
-		1174042,
+		1174841,
 		103
 	},
 	island_activity_pt_get_oneclick = {
-		1174145,
+		1174944,
 		107
 	},
 	island_activity_pt_jump_1 = {
-		1174252,
+		1175051,
 		95
 	},
 	island_activity_pt_task_reward_tip_1 = {
-		1174347,
+		1175146,
 		134
 	},
 	island_activity_pt_task_reward_tip_2 = {
-		1174481,
+		1175280,
 		133
 	},
 	island_activity_pt_task_reward_tip_3 = {
-		1174614,
+		1175413,
 		133
 	},
 	island_activity_pt_task_reward_tip_4 = {
-		1174747,
+		1175546,
 		131
 	},
 	island_activity_pt_got_all = {
-		1174878,
+		1175677,
 		111
 	},
 	island_guide = {
-		1174989,
+		1175788,
 		82
 	},
 	island_guide_help = {
-		1175071,
+		1175870,
 		640
 	},
 	island_guide_help_npc = {
-		1175711,
+		1176510,
 		211
 	},
 	island_guide_help_item = {
-		1175922,
+		1176721,
 		563
 	},
 	island_guide_help_fish = {
-		1176485,
+		1177284,
 		560
 	},
 	island_guide_character_help = {
-		1177045,
+		1177844,
 		97
 	},
 	island_guide_en = {
-		1177142,
+		1177941,
 		87
 	},
 	island_guide_character = {
-		1177229,
+		1178028,
 		92
 	},
 	island_guide_character_en = {
-		1177321,
+		1178120,
 		98
 	},
 	island_guide_npc = {
-		1177419,
+		1178218,
 		98
 	},
 	island_guide_npc_en = {
-		1177517,
+		1178316,
 		106
 	},
 	island_guide_item = {
-		1177623,
+		1178422,
 		87
 	},
 	island_guide_item_en = {
-		1177710,
+		1178509,
 		93
 	},
 	island_guide_collectionpoint = {
-		1177803,
+		1178602,
 		107
 	},
 	island_guide_fish_min_weight = {
-		1177910,
+		1178709,
 		104
 	},
 	island_guide_fish_max_weight = {
-		1178014,
+		1178813,
 		104
 	},
 	island_get_collect_point_success = {
-		1178118,
+		1178917,
 		113
 	},
 	island_guide_active = {
-		1178231,
+		1179030,
 		92
 	},
 	island_book_collection_award_title = {
-		1178323,
+		1179122,
 		121
 	},
 	island_book_award_title = {
-		1178444,
+		1179243,
 		99
 	},
 	island_guide_do_active = {
-		1178543,
+		1179342,
 		92
 	},
 	island_guide_lock_desc = {
-		1178635,
+		1179434,
 		95
 	},
 	island_gift_entrance = {
-		1178730,
+		1179529,
 		96
 	},
 	island_sign_text = {
-		1178826,
+		1179625,
 		102
 	},
 	island_3Dshop_chara_set = {
-		1178928,
+		1179727,
 		105
 	},
 	island_3Dshop_chara_choose = {
-		1179033,
+		1179832,
 		102
 	},
 	island_3Dshop_res_have = {
-		1179135,
+		1179934,
 		113
 	},
 	island_3Dshop_time_close = {
-		1179248,
+		1180047,
 		108
 	},
 	island_3Dshop_time_refresh = {
-		1179356,
+		1180155,
 		101
 	},
 	island_3Dshop_refresh_limit = {
-		1179457,
+		1180256,
 		115
 	},
 	island_3Dshop_have = {
-		1179572,
+		1180371,
 		89
 	},
 	island_3Dshop_time_unlock = {
-		1179661,
+		1180460,
 		103
 	},
 	island_3Dshop_buy_no = {
-		1179764,
+		1180563,
 		96
 	},
 	island_3Dshop_last = {
-		1179860,
+		1180659,
 		93
 	},
 	island_3Dshop_close = {
-		1179953,
+		1180752,
 		104
 	},
 	island_3Dshop_no_have = {
-		1180057,
+		1180856,
 		101
 	},
 	island_3Dshop_goods_time = {
-		1180158,
+		1180957,
 		99
 	},
 	island_3Dshop_clothes_jump = {
-		1180257,
+		1181056,
 		117
 	},
 	island_3Dshop_buy_confirm = {
-		1180374,
+		1181173,
 		95
 	},
 	island_3Dshop_buy = {
-		1180469,
+		1181268,
 		87
 	},
 	island_3Dshop_buy_tip0 = {
-		1180556,
+		1181355,
 		92
 	},
 	island_3Dshop_buy_return = {
-		1180648,
+		1181447,
 		94
 	},
 	island_3Dshop_buy_price = {
-		1180742,
+		1181541,
 		93
 	},
 	island_3Dshop_buy_have = {
-		1180835,
+		1181634,
 		92
 	},
 	island_3Dshop_bag_max = {
-		1180927,
+		1181726,
 		103
 	},
 	island_3Dshop_lack_gold = {
-		1181030,
+		1181829,
 		105
 	},
 	island_3Dshop_lack_gem = {
-		1181135,
+		1181934,
 		98
 	},
 	island_3Dshop_lack_res = {
-		1181233,
+		1182032,
 		104
 	},
 	island_photo_fur_lock = {
-		1181337,
+		1182136,
 		109
 	},
 	island_exchange_title = {
-		1181446,
+		1182245,
 		91
 	},
 	island_exchange_title_en = {
-		1181537,
+		1182336,
 		98
 	},
 	island_exchange_own_count = {
-		1181635,
+		1182434,
 		101
 	},
 	island_exchange_btn_text = {
-		1181736,
+		1182535,
 		94
 	},
 	island_exchange_sure_tip = {
-		1181830,
+		1182629,
 		115
 	},
 	island_bag_max_tip = {
-		1181945,
+		1182744,
 		100
 	},
 	graphi_api_switch_opengl = {
-		1182045,
+		1182844,
 		209
 	},
 	graphi_api_switch_vulkan = {
-		1182254,
+		1183053,
 		193
 	},
 	openGLerror_warning = {
-		1182447,
+		1183246,
 		201
 	},
 	["3ddorm_beach_slide_tip1"] = {
-		1182648,
+		1183447,
 		99
 	},
 	["3ddorm_beach_slide_tip2"] = {
-		1182747,
+		1183546,
 		102
 	},
 	["3ddorm_beach_slide_tip3"] = {
-		1182849,
+		1183648,
 		93
 	},
 	["3ddorm_beach_slide_tip4"] = {
-		1182942,
+		1183741,
 		99
 	},
 	["3ddorm_beach_slide_tip5"] = {
-		1183041,
+		1183840,
 		99
 	},
 	["3ddorm_beach_slide_tip6"] = {
-		1183140,
+		1183939,
 		105
 	},
 	["3ddorm_beach_slide_tip7"] = {
-		1183245,
+		1184044,
 		99
 	},
 	dorm3d_shop_tag7 = {
-		1183344,
+		1184143,
 		138
 	},
 	grapihcs3d_setting_global_illumination = {
-		1183482,
+		1184281,
 		114
 	},
 	grapihcs3d_setting_global_illumination_optionname0 = {
-		1183596,
+		1184395,
 		117
 	},
 	grapihcs3d_setting_global_illumination_optionname1 = {
-		1183713,
+		1184512,
 		117
 	},
 	grapihcs3d_setting_global_illumination_optionname2 = {
-		1183830,
+		1184629,
 		117
 	},
 	grapihcs3d_setting_global_illumination_optionname3 = {
-		1183947,
+		1184746,
 		120
 	},
 	grapihcs3d_setting_bloom_intensity = {
-		1184067,
+		1184866,
 		110
 	},
 	grapihcs3d_setting_bloom_intensity_0 = {
-		1184177,
+		1184976,
 		103
 	},
 	grapihcs3d_setting_bloom_intensity_1 = {
-		1184280,
+		1185079,
 		103
 	},
 	grapihcs3d_setting_bloom_intensity_2 = {
-		1184383,
+		1185182,
 		103
 	},
 	grapihcs3d_setting_bloom_intensity_3 = {
-		1184486,
+		1185285,
 		103
 	},
 	grapihcs3d_setting_flare = {
-		1184589,
+		1185388,
 		94
 	},
 	Outpost_20250904_Sidebar4 = {
-		1184683,
+		1185482,
 		101
 	},
 	Outpost_20250904_Sidebar5 = {
-		1184784,
+		1185583,
 		105
 	},
 	Outpost_20250904_Title1 = {
-		1184889,
+		1185688,
 		99
 	},
 	Outpost_20250904_Title2 = {
-		1184988,
+		1185787,
 		99
 	},
 	Outpost_20250904_Progress = {
-		1185087,
+		1185886,
 		101
 	},
 	outpost_20250904_Sidebar4 = {
-		1185188,
+		1185987,
 		101
 	},
 	outpost_20250904_Sidebar5 = {
-		1185289,
+		1186088,
 		105
 	},
 	outpost_20250904_Title1 = {
-		1185394,
+		1186193,
 		99
 	},
 	outpost_20250904_Title2 = {
-		1185493,
+		1186292,
 		95
 	},
 	ninja_buff_name1 = {
-		1185588,
+		1186387,
 		92
 	},
 	ninja_buff_name2 = {
-		1185680,
+		1186479,
 		92
 	},
 	ninja_buff_name3 = {
-		1185772,
+		1186571,
 		92
 	},
 	ninja_buff_name4 = {
-		1185864,
+		1186663,
 		92
 	},
 	ninja_buff_name5 = {
-		1185956,
+		1186755,
 		92
 	},
 	ninja_buff_name6 = {
-		1186048,
+		1186847,
 		92
 	},
 	ninja_buff_name7 = {
-		1186140,
+		1186939,
 		92
 	},
 	ninja_buff_name8 = {
-		1186232,
+		1187031,
 		92
 	},
 	ninja_buff_name9 = {
-		1186324,
+		1187123,
 		92
 	},
 	ninja_buff_name10 = {
-		1186416,
+		1187215,
 		93
 	},
 	ninja_buff_effect1 = {
-		1186509,
+		1187308,
 		105
 	},
 	ninja_buff_effect2 = {
-		1186614,
+		1187413,
 		104
 	},
 	ninja_buff_effect3 = {
-		1186718,
+		1187517,
 		99
 	},
 	ninja_buff_effect4 = {
-		1186817,
+		1187616,
 		105
 	},
 	ninja_buff_effect5 = {
-		1186922,
+		1187721,
 		132
 	},
 	ninja_buff_effect6 = {
-		1187054,
+		1187853,
 		117
 	},
 	ninja_buff_effect7 = {
-		1187171,
+		1187970,
 		110
 	},
 	ninja_buff_effect8 = {
-		1187281,
+		1188080,
 		105
 	},
 	ninja_buff_effect9 = {
-		1187386,
+		1188185,
 		105
 	},
 	ninja_buff_effect10 = {
-		1187491,
+		1188290,
 		133
 	},
 	activity_ninjia_main_title = {
-		1187624,
+		1188423,
 		102
 	},
 	activity_ninjia_main_title_en = {
-		1187726,
+		1188525,
 		101
 	},
 	activity_ninjia_main_sheet1 = {
-		1187827,
+		1188626,
 		115
 	},
 	activity_ninjia_main_sheet2 = {
-		1187942,
+		1188741,
 		109
 	},
 	activity_ninjia_main_sheet3 = {
-		1188051,
+		1188850,
 		103
 	},
 	activity_ninjia_main_sheet4 = {
-		1188154,
+		1188953,
 		103
 	},
 	activity_return_reward_pt = {
-		1188257,
+		1189056,
 		104
 	},
 	outpost_20250904_Sidebar1 = {
-		1188361,
+		1189160,
 		110
 	},
 	outpost_20250904_Sidebar2 = {
-		1188471,
+		1189270,
 		104
 	},
 	outpost_20250904_Sidebar3 = {
-		1188575,
+		1189374,
 		97
 	},
 	anniversary_eight_main_page_desc = {
-		1188672,
+		1189471,
 		295
 	},
 	eighth_tip_spring = {
-		1188967,
+		1189766,
 		297
 	},
 	eighth_spring_cost = {
-		1189264,
+		1190063,
 		169
 	},
 	eighth_spring_not_enough = {
-		1189433,
+		1190232,
 		107
 	},
 	ninja_game_helper = {
-		1189540,
+		1190339,
 		1510
 	},
 	ninja_game_citylevel = {
-		1191050,
+		1191849,
 		102
 	},
 	ninja_game_wave = {
-		1191152,
+		1191951,
 		97
 	},
 	ninja_game_current_section = {
-		1191249,
+		1192048,
 		108
 	},
 	ninja_game_buildcost = {
-		1191357,
+		1192156,
 		99
 	},
 	ninja_game_allycost = {
-		1191456,
+		1192255,
 		98
 	},
 	ninja_game_citydmg = {
-		1191554,
+		1192353,
 		97
 	},
 	ninja_game_allydmg = {
-		1191651,
+		1192450,
 		97
 	},
 	ninja_game_dps = {
-		1191748,
+		1192547,
 		93
 	},
 	ninja_game_time = {
-		1191841,
+		1192640,
 		94
 	},
 	ninja_game_income = {
-		1191935,
+		1192734,
 		96
 	},
 	ninja_game_buffeffect = {
-		1192031,
+		1192830,
 		97
 	},
 	ninja_game_buffcost = {
-		1192128,
+		1192927,
 		98
 	},
 	ninja_game_levelblock = {
-		1192226,
+		1193025,
 		112
 	},
 	ninja_game_storydialog = {
-		1192338,
+		1193137,
 		130
 	},
 	ninja_game_update_failed = {
-		1192468,
+		1193267,
 		155
 	},
 	ninja_game_ptcount = {
-		1192623,
+		1193422,
 		97
 	},
 	ninja_game_cant_pickup = {
-		1192720,
+		1193519,
 		110
 	},
 	ninja_game_booktip = {
-		1192830,
+		1193629,
 		165
 	},
 	island_no_position_to_reponse_action = {
-		1192995,
+		1193794,
 		149
 	},
 	island_position_cant_play_cp_action = {
-		1193144,
+		1193943,
 		157
 	},
 	island_position_cant_response_cp_action = {
-		1193301,
+		1194100,
 		161
 	},
 	island_card_no_achieve_tip = {
-		1193462,
+		1194261,
 		114
 	},
 	island_card_no_label_tip = {
-		1193576,
+		1194375,
 		118
 	},
 	gift_giving_prefer = {
-		1193694,
+		1194493,
 		115
 	},
 	gift_giving_dislike = {
-		1193809,
+		1194608,
 		116
 	},
 	dorm3d_publicroom_unlock = {
-		1193925,
+		1194724,
 		113
 	},
 	dorm3d_dafeng_table = {
-		1194038,
+		1194837,
 		89
 	},
 	dorm3d_dafeng_chair = {
-		1194127,
+		1194926,
 		89
 	},
 	dorm3d_dafeng_bed = {
-		1194216,
+		1195015,
 		87
 	},
 	island_draw_help = {
-		1194303,
+		1195102,
 		1209
 	},
 	island_dress_initial_makesure = {
-		1195512,
+		1196311,
 		99
 	},
 	island_shop_lock_tip = {
-		1195611,
+		1196410,
 		99
 	},
 	island_agora_no_size = {
-		1195710,
+		1196509,
 		102
 	},
 	island_combo_unlock = {
-		1195812,
+		1196611,
 		104
 	},
 	island_additional_production_tip1 = {
-		1195916,
+		1196715,
 		109
 	},
 	island_additional_production_tip2 = {
-		1196025,
+		1196824,
 		140
 	},
 	island_manage_stock_out = {
-		1196165,
+		1196964,
 		105
 	},
 	island_manage_item_select = {
-		1196270,
+		1197069,
 		104
 	},
 	island_combo_produced = {
-		1196374,
+		1197173,
 		91
 	},
 	island_combo_produced_times = {
-		1196465,
+		1197264,
 		96
 	},
 	island_agora_no_interact_point = {
-		1196561,
+		1197360,
 		135
 	},
 	island_reward_tip = {
-		1196696,
+		1197495,
 		87
 	},
 	island_commontips_close = {
-		1196783,
+		1197582,
 		108
 	},
 	world_inventory_tip = {
-		1196891,
+		1197690,
 		113
 	},
 	island_setmeal_title = {
-		1197004,
+		1197803,
 		96
 	},
 	island_setmeal_benifit_title = {
-		1197100,
+		1197899,
 		104
 	},
 	island_shipselect_confirm = {
-		1197204,
+		1198003,
 		95
 	},
 	island_dresscolorunlock_tips = {
-		1197299,
+		1198098,
 		104
 	},
 	island_dresscolorunlock = {
-		1197403,
+		1198202,
 		93
 	},
 	danmachi_main_sheet1 = {
-		1197496,
+		1198295,
 		102
 	},
 	danmachi_main_sheet2 = {
-		1197598,
+		1198397,
 		96
 	},
 	danmachi_main_sheet3 = {
-		1197694,
+		1198493,
 		96
 	},
 	danmachi_main_sheet4 = {
-		1197790,
+		1198589,
 		96
 	},
 	danmachi_main_sheet5 = {
-		1197886,
+		1198685,
 		96
 	},
 	danmachi_main_time = {
-		1197982,
+		1198781,
 		96
 	},
 	danmachi_award_1 = {
-		1198078,
+		1198877,
 		86
 	},
 	danmachi_award_2 = {
-		1198164,
+		1198963,
 		86
 	},
 	danmachi_award_3 = {
-		1198250,
+		1199049,
 		92
 	},
 	danmachi_award_4 = {
-		1198342,
+		1199141,
 		92
 	},
 	danmachi_award_name1 = {
-		1198434,
+		1199233,
 		96
 	},
 	danmachi_award_name2 = {
-		1198530,
+		1199329,
 		95
 	},
 	danmachi_award_get = {
-		1198625,
+		1199424,
 		91
 	},
 	danmachi_award_unget = {
-		1198716,
+		1199515,
 		93
 	},
 	dorm3d_touch2 = {
-		1198809,
+		1199608,
 		91
 	},
 	dorm3d_furnitrue_type_special = {
-		1198900,
+		1199699,
 		99
 	},
 	island_helpbtn_order = {
-		1198999,
+		1199798,
 		942
 	},
 	island_helpbtn_commission = {
-		1199941,
+		1200740,
 		758
 	},
 	island_helpbtn_speedup = {
-		1200699,
+		1201498,
 		509
 	},
 	island_helpbtn_card = {
-		1201208,
+		1202007,
 		797
 	},
 	island_helpbtn_technology = {
-		1202005,
+		1202804,
 		932
 	},
 	island_shiporder_refresh_tip1 = {
-		1202937,
+		1203736,
 		139
 	},
 	island_shiporder_refresh_tip2 = {
-		1203076,
+		1203875,
 		117
 	},
 	island_shiporder_refresh_preparing = {
-		1203193,
+		1203992,
 		119
 	},
 	island_information_tech = {
-		1203312,
+		1204111,
 		105
 	},
 	dorm3d_shop_tag8 = {
-		1203417,
+		1204216,
 		98
 	},
 	island_chara_attr_help = {
-		1203515,
+		1204314,
 		671
 	},
 	fengfanV3_20251023_Sidebar1 = {
-		1204186,
+		1204985,
 		112
 	},
 	fengfanV3_20251023_Sidebar2 = {
-		1204298,
+		1205097,
 		112
 	},
 	fengfanV3_20251023_Sidebar3 = {
-		1204410,
+		1205209,
 		109
 	},
 	fengfanV3_20251023_jinianshouce = {
-		1204519,
+		1205318,
 		107
 	},
 	island_selectall = {
-		1204626,
+		1205425,
 		86
 	},
 	island_quickselect_tip = {
-		1204712,
+		1205511,
 		126
 	},
 	search_equipment = {
-		1204838,
+		1205637,
 		95
 	},
 	search_sp_equipment = {
-		1204933,
+		1205732,
 		104
 	},
 	search_equipment_appearance = {
-		1205037,
+		1205836,
 		112
 	},
 	meta_reproduce_btn = {
-		1205149,
+		1205948,
 		209
 	},
 	meta_simulated_btn = {
-		1205358,
+		1206157,
 		202
 	},
 	equip_enhancement_tip = {
-		1205560,
+		1206359,
 		97
 	},
 	equip_enhancement_lv1 = {
-		1205657,
+		1206456,
 		103
 	},
 	equip_enhancement_lvx = {
-		1205760,
+		1206559,
 		99
 	},
 	equip_enhancement_finish = {
-		1205859,
+		1206658,
 		100
 	},
 	equip_enhancement_lv = {
-		1205959,
+		1206758,
 		87
 	},
 	equip_enhancement_title = {
-		1206046,
+		1206845,
 		93
 	},
 	equip_enhancement_required = {
-		1206139,
+		1206938,
 		105
 	},
 	shop_sell_ended = {
-		1206244,
+		1207043,
 		91
 	},
 	island_taskjump_systemnoopen_tips = {
-		1206335,
+		1207134,
 		127
 	},
 	island_taskjump_placenoopen_tips = {
-		1206462,
+		1207261,
 		126
 	},
 	island_ship_order_toggle_label_award = {
-		1206588,
+		1207387,
 		112
 	},
 	island_ship_order_toggle_label_request = {
-		1206700,
+		1207499,
 		114
 	},
 	island_ship_order_delegate_auto_refresh_label = {
-		1206814,
+		1207613,
 		143
 	},
 	island_ship_order_delegate_auto_refresh_time = {
-		1206957,
+		1207756,
 		142
 	},
 	island_order_ship_finish_cnt = {
-		1207099,
+		1207898,
 		109
 	},
 	island_order_ship_sel_delegate_label = {
-		1207208,
+		1208007,
 		128
 	},
 	island_order_ship_finish_cnt_not_enough = {
-		1207336,
+		1208135,
 		115
 	},
 	island_order_ship_reset_all = {
-		1207451,
+		1208250,
 		140
 	},
 	island_order_ship_exchange_tip = {
-		1207591,
+		1208390,
 		134
 	},
 	island_order_ship_btn_replace = {
-		1207725,
+		1208524,
 		105
 	},
 	island_fishing_tip_hooked = {
-		1207830,
+		1208629,
 		104
 	},
 	island_fishing_tip_escape = {
-		1207934,
+		1208733,
 		104
 	},
 	island_fishing_exit = {
-		1208038,
+		1208837,
 		104
 	},
 	island_fishing_lure_empty = {
-		1208142,
+		1208941,
 		107
 	},
 	island_order_ship_exchange_tip_2 = {
-		1208249,
+		1209048,
 		114
 	},
 	island_follower_exiting_tip = {
-		1208363,
+		1209162,
 		115
 	},
 	island_order_ship_exchange_tip_1 = {
-		1208478,
+		1209277,
 		230
 	},
 	island_urgent_notice = {
-		1208708,
+		1209507,
 		2865
 	},
 	general_activity_side_bar1 = {
-		1211573,
+		1212372,
 		108
 	},
 	general_activity_side_bar2 = {
-		1211681,
+		1212480,
 		108
 	},
 	general_activity_side_bar3 = {
-		1211789,
+		1212588,
 		108
 	},
 	general_activity_side_bar4 = {
-		1211897,
+		1212696,
 		111
 	},
 	black5_bundle_desc = {
-		1212008,
+		1212807,
 		130
 	},
 	black5_bundle_purchased = {
-		1212138,
+		1212937,
 		96
 	},
 	black5_bundle_tip = {
-		1212234,
+		1213033,
 		102
 	},
 	black5_bundle_buy_all = {
-		1212336,
+		1213135,
 		97
 	},
 	black5_bundle_popup = {
-		1212433,
+		1213232,
 		158
 	},
 	black5_bundle_receive = {
-		1212591,
+		1213390,
 		97
 	},
 	black5_bundle_button = {
-		1212688,
+		1213487,
 		96
 	},
 	skinshop_on_sale_tip = {
-		1212784,
+		1213583,
 		96
 	},
 	skinshop_on_sale_tip_2 = {
-		1212880,
+		1213679,
 		98
 	},
 	shop_tag_control_tip = {
-		1212978,
+		1213777,
 		126
 	},
 	black5_bundle_help = {
-		1213104,
+		1213903,
 		301
 	},
 	battlepass_main_tip_2512 = {
-		1213405,
+		1214204,
 		241
 	},
 	battlepass_main_help_2512 = {
-		1213646,
+		1214445,
 		2916
 	},
 	cruise_task_help_2512 = {
-		1216562,
+		1217361,
 		1216
 	},
 	cruise_title_2512 = {
-		1217778,
+		1218577,
 		110
 	},
 	DAL_stage_label_data = {
-		1217888,
+		1218687,
 		96
 	},
 	DAL_stage_label_support = {
-		1217984,
+		1218783,
 		99
 	},
 	DAL_stage_label_commander = {
-		1218083,
+		1218882,
 		101
 	},
 	DAL_stage_label_analysis_2 = {
-		1218184,
+		1218983,
 		102
 	},
 	DAL_stage_label_analysis_1 = {
-		1218286,
+		1219085,
 		99
 	},
 	DAL_stage_finish_at = {
-		1218385,
+		1219184,
 		95
 	},
 	activity_remain_time = {
-		1218480,
+		1219279,
 		102
 	},
 	dal_main_sheet1 = {
-		1218582,
+		1219381,
 		88
 	},
 	dal_main_sheet2 = {
-		1218670,
+		1219469,
 		87
 	},
 	dal_main_sheet3 = {
-		1218757,
+		1219556,
 		94
 	},
 	dal_main_sheet4 = {
-		1218851,
+		1219650,
 		88
 	},
 	dal_main_sheet5 = {
-		1218939,
+		1219738,
 		91
 	},
 	DAL_upgrade_ship = {
-		1219030,
+		1219829,
 		92
 	},
 	DAL_upgrade_active = {
-		1219122,
+		1219921,
 		91
 	},
 	dal_main_sheet1_en = {
-		1219213,
+		1220012,
 		91
 	},
 	dal_main_sheet2_en = {
-		1219304,
+		1220103,
 		91
 	},
 	dal_main_sheet3_en = {
-		1219395,
+		1220194,
 		94
 	},
 	dal_main_sheet4_en = {
-		1219489,
+		1220288,
 		94
 	},
 	dal_main_sheet5_en = {
-		1219583,
+		1220382,
 		93
 	},
 	DAL_story_tip = {
-		1219676,
+		1220475,
 		122
 	},
 	DAL_upgrade_program = {
-		1219798,
+		1220597,
 		95
 	},
 	dal_story_tip_name_en_1 = {
-		1219893,
+		1220692,
 		93
 	},
 	dal_story_tip_name_en_2 = {
-		1219986,
+		1220785,
 		93
 	},
 	dal_story_tip_name_en_3 = {
-		1220079,
+		1220878,
 		93
 	},
 	dal_story_tip_name_en_4 = {
-		1220172,
+		1220971,
 		93
 	},
 	dal_story_tip_name_en_5 = {
-		1220265,
+		1221064,
 		93
 	},
 	dal_story_tip_name_en_6 = {
-		1220358,
+		1221157,
 		93
 	},
 	dal_story_tip1 = {
-		1220451,
+		1221250,
 		118
 	},
 	dal_story_tip2 = {
-		1220569,
+		1221368,
 		99
 	},
 	dal_story_tip3 = {
-		1220668,
+		1221467,
 		87
 	},
 	dal_AwardPage_name_1 = {
-		1220755,
+		1221554,
 		88
 	},
 	dal_AwardPage_name_2 = {
-		1220843,
+		1221642,
 		90
 	},
 	dal_chapter_goto = {
-		1220933,
+		1221732,
 		92
 	},
 	DAL_upgrade_unlock = {
-		1221025,
+		1221824,
 		91
 	},
 	DAL_upgrade_not_enough = {
-		1221116,
+		1221915,
 		164
 	},
 	dal_chapter_tip = {
-		1221280,
+		1222079,
 		1563
 	},
 	dal_chapter_tip2 = {
-		1222843,
+		1223642,
 		113
 	},
 	scenario_unlock_pt_require = {
-		1222956,
+		1223755,
 		112
 	},
 	scenario_unlock = {
-		1223068,
+		1223867,
 		103
 	},
 	vote_help_2025 = {
-		1223171,
+		1223970,
 		4757
 	},
 	HelenaCoreActivity_title = {
-		1227928,
+		1228727,
 		100
 	},
 	HelenaCoreActivity_title2 = {
-		1228028,
+		1228827,
 		97
 	},
 	HelenaPTPage_title = {
-		1228125,
+		1228924,
 		94
 	},
 	HelenaPTPage_title2 = {
-		1228219,
+		1229018,
 		99
 	},
 	HelenaCoreActivity_subtitle_1 = {
-		1228318,
+		1229117,
 		105
 	},
 	HelenaCoreActivity_subtitle_2 = {
-		1228423,
+		1229222,
 		105
 	},
 	HelenaCoreActivity_subtitle_3 = {
-		1228528,
+		1229327,
 		108
 	},
 	battlepass_main_help_1211 = {
-		1228636,
+		1229435,
 		2113
 	},
 	cruise_title_1211 = {
-		1230749,
+		1231548,
 		107
 	},
 	HelenaCoreActivity_subtitle_4 = {
-		1230856,
+		1231655,
 		114
 	},
 	HelenaCoreActivity_subtitle_5 = {
-		1230970,
+		1231769,
 		108
 	},
 	HelenaCoreActivity_subtitle_6 = {
-		1231078,
+		1231877,
 		101
 	},
 	winter_battlepass_proceed = {
-		1231179,
+		1231978,
 		95
 	},
 	winter_battlepass_main_time_title = {
-		1231274,
+		1232073,
 		112
 	},
 	winter_cruise_title_1211 = {
-		1231386,
+		1232185,
 		113
 	},
 	winter_cruise_task_tips = {
-		1231499,
+		1232298,
 		96
 	},
 	winter_cruise_task_unlock = {
-		1231595,
+		1232394,
 		126
 	},
 	winter_cruise_task_day = {
-		1231721,
+		1232520,
 		94
 	},
 	winter_battlepass_pay_acquire = {
-		1231815,
+		1232614,
 		117
 	},
 	winter_battlepass_pay_tip = {
-		1231932,
+		1232731,
 		125
 	},
 	winter_battlepass_mission = {
-		1232057,
+		1232856,
 		95
 	},
 	winter_battlepass_rewards = {
-		1232152,
+		1232951,
 		95
 	},
 	winter_cruise_btn_pay = {
-		1232247,
+		1233046,
 		103
 	},
 	winter_cruise_pay_reward = {
-		1232350,
+		1233149,
 		100
 	},
 	winter_luckybag_9005 = {
-		1232450,
+		1233249,
 		320
 	},
 	winter_luckybag_9006 = {
-		1232770,
+		1233569,
 		309
 	},
 	winter_cruise_btn_all = {
-		1233079,
+		1233878,
 		97
 	},
 	winter__battlepass_rewards = {
-		1233176,
+		1233975,
 		96
 	},
 	fate_unlock_icon_desc = {
-		1233272,
+		1234071,
 		118
 	},
 	blueprint_exchange_fate_unlock = {
-		1233390,
+		1234189,
 		155
 	},
 	blueprint_exchange_fate_unlock_over = {
-		1233545,
+		1234344,
 		180
 	},
 	blueprint_lab_fate_lock = {
-		1233725,
+		1234524,
 		132
 	},
 	blueprint_lab_fate_unlock = {
-		1233857,
+		1234656,
 		134
 	},
 	blueprint_lab_exchange_fate_unlock = {
-		1233991,
+		1234790,
 		159
 	},
 	skinstory_20251218 = {
-		1234150,
+		1234949,
 		105
 	},
 	skinstory_20251225 = {
-		1234255,
+		1235054,
 		105
 	},
 	change_skin_asmr_desc_1 = {
-		1234360,
+		1235159,
 		115
 	},
 	change_skin_asmr_desc_2 = {
-		1234475,
+		1235274,
 		106
 	},
 	dorm3d_aijier_table = {
-		1234581,
+		1235380,
 		89
 	},
 	dorm3d_aijier_chair = {
-		1234670,
+		1235469,
 		89
 	},
 	dorm3d_aijier_bed = {
-		1234759,
+		1235558,
 		87
 	},
 	winterwish_20251225 = {
-		1234846,
+		1235645,
 		104
 	},
 	winterwish_20251225_tip1 = {
-		1234950,
+		1235749,
 		106
 	},
 	winterwish_20251225_tip2 = {
-		1235056,
+		1235855,
 		112
 	},
 	battlepass_main_tip_2602 = {
-		1235168,
+		1235967,
 		243
 	},
 	battlepass_main_help_2602 = {
-		1235411,
+		1236210,
 		2914
 	},
 	cruise_task_help_2602 = {
-		1238325,
+		1239124,
 		1215
 	},
 	cruise_title_2602 = {
-		1239540,
+		1240339,
 		107
 	},
 	battle_battleMediator_quest_exist_submarine_support = {
-		1239647,
+		1240446,
 		204
 	},
 	island_survey_ui_1 = {
-		1239851,
+		1240650,
 		177
 	},
 	island_survey_ui_2 = {
-		1240028,
+		1240827,
 		141
 	},
 	island_survey_ui_award = {
-		1240169,
+		1240968,
 		128
 	},
 	island_survey_ui_button = {
-		1240297,
+		1241096,
 		99
 	},
 	ANTTFFCoreActivity_subtitle_1 = {
-		1240396,
+		1241195,
 		117
 	},
 	ANTTFFCoreActivity_title = {
-		1240513,
+		1241312,
 		112
 	},
 	ANTTFFCoreActivity_title2 = {
-		1240625,
+		1241424,
 		97
 	},
 	ANTTFFCoreActivityPtpage_title = {
-		1240722,
+		1241521,
 		118
 	},
 	ANTTFFCoreActivityPtpage_title2 = {
-		1240840,
+		1241639,
 		103
 	},
 	submarine_support_oil_consume_tip = {
-		1240943,
+		1241742,
 		157
 	},
 	SardiniaSPCoreActivityUI_title = {
-		1241100,
+		1241899,
 		106
 	},
 	SardiniaSPCoreActivityUI_subtitle_1 = {
-		1241206,
+		1242005,
 		111
 	},
 	SardiniaSPCoreActivityUI_subtitle_2 = {
-		1241317,
+		1242116,
 		114
 	},
 	SardiniaSPCoreActivityUI_story_reward_count = {
-		1241431,
+		1242230,
 		289
 	},
 	SardiniaSPCoreActivityUI_unlock = {
-		1241720,
+		1242519,
 		104
 	},
 	SardiniaSPCoreActivityUI_fleetconfirm = {
-		1241824,
+		1242623,
 		153
 	},
 	SardiniaSPCoreActivityUI_help = {
-		1241977,
+		1242776,
 		1359
 	},
 	pac_game_high_score_tip = {
-		1243336,
+		1244135,
 		104
 	},
 	pac_game_rule_btn = {
-		1243440,
+		1244239,
 		93
 	},
 	pac_game_start_btn = {
-		1243533,
+		1244332,
 		94
 	},
 	pac_game_gaming_time_desc = {
-		1243627,
+		1244426,
 		98
 	},
 	pac_game_gaming_score = {
-		1243725,
+		1244524,
 		94
 	},
 	mini_game_continue = {
-		1243819,
+		1244618,
 		88
 	},
 	mini_game_over_game = {
-		1243907,
+		1244706,
 		95
 	},
 	pac_minigame_help = {
-		1244002,
+		1244801,
 		664
 	},
 	SpringFestival2026CoreActivity_subtitle_1 = {
-		1244666,
+		1245465,
 		127
 	},
 	SpringFestival2026CoreActivity_subtitle_2 = {
-		1244793,
+		1245592,
 		126
 	},
 	SpringFestival2026CoreActivity_subtitle_3 = {
-		1244919,
+		1245718,
 		120
 	},
 	SpringFestival2026CoreActivity_subtitle_4 = {
-		1245039,
+		1245838,
 		117
 	},
 	SpringFestival2026CoreActivity_subtitle_5 = {
-		1245156,
+		1245955,
 		120
 	},
 	SpringFestival2026CoreActivity_subtitle_6 = {
-		1245276,
+		1246075,
 		120
 	},
 	SpringFestival2026CoreActivity_subtitle_7 = {
-		1245396,
+		1246195,
 		123
 	},
 	island_post_event_label = {
-		1245519,
-		99
-	},
-	island_post_event_close_label = {
-		1245618,
-		99
-	},
-	island_post_event_open_label = {
-		1245717,
-		98
-	},
-	island_post_event_addition_label = {
-		1245815,
-		120
-	},
-	island_addition_influence = {
-		1245935,
-		98
-	},
-	island_addition_sale = {
-		1246033,
-		90
-	},
-	island_trade_title = {
-		1246123,
-		97
-	},
-	island_trade_title2 = {
-		1246220,
-		98
-	},
-	island_trade_sell_label = {
 		1246318,
 		99
 	},
-	island_trade_trend_label = {
+	island_post_event_close_label = {
 		1246417,
+		99
+	},
+	island_post_event_open_label = {
+		1246516,
+		98
+	},
+	island_post_event_addition_label = {
+		1246614,
+		120
+	},
+	island_addition_influence = {
+		1246734,
+		98
+	},
+	island_addition_sale = {
+		1246832,
+		90
+	},
+	island_trade_title = {
+		1246922,
+		97
+	},
+	island_trade_title2 = {
+		1247019,
+		98
+	},
+	island_trade_sell_label = {
+		1247117,
+		99
+	},
+	island_trade_trend_label = {
+		1247216,
 		100
 	},
 	island_trade_purchase_label = {
-		1246517,
+		1247316,
 		103
 	},
 	island_trade_rank_label = {
-		1246620,
+		1247419,
 		99
 	},
 	island_trade_purchase_sub_label = {
-		1246719,
+		1247518,
 		101
 	},
 	island_trade_sell_sub_label = {
-		1246820,
+		1247619,
 		97
 	},
 	island_trade_rank_num_label = {
-		1246917,
+		1247716,
 		103
 	},
 	island_trade_rank_info_label = {
-		1247020,
+		1247819,
 		104
 	},
 	island_trade_rank_price_label = {
-		1247124,
+		1247923,
 		105
 	},
 	island_trade_rank_level_label = {
-		1247229,
+		1248028,
 		105
 	},
 	island_trade_invite_label = {
-		1247334,
+		1248133,
 		101
 	},
 	island_trade_tip_label = {
-		1247435,
+		1248234,
 		117
 	},
 	island_trade_tip_label2 = {
-		1247552,
+		1248351,
 		118
 	},
 	island_trade_limit_label = {
-		1247670,
+		1248469,
 		111
 	},
 	island_trade_send_msg_label = {
-		1247781,
+		1248580,
 		177
 	},
 	island_trade_send_msg_match_label = {
-		1247958,
+		1248757,
 		109
 	},
 	island_trade_sell_tip_label = {
-		1248067,
+		1248866,
 		123
 	},
 	island_trade_purchase_failed_label = {
-		1248190,
+		1248989,
 		135
 	},
 	island_trade_sell_failed_label = {
-		1248325,
+		1249124,
 		131
 	},
 	island_trade_sell_failed_label2 = {
-		1248456,
+		1249255,
 		141
 	},
 	island_trade_bag_full_label = {
-		1248597,
+		1249396,
 		121
 	},
 	island_trade_reset_label = {
-		1248718,
+		1249517,
 		109
 	},
 	island_trade_help = {
-		1248827,
+		1249626,
 		96
 	},
 	island_trade_help_1 = {
-		1248923,
+		1249722,
 		300
 	},
 	island_trade_help_2 = {
-		1249223,
+		1250022,
 		420
 	},
 	island_trade_price_unrefresh = {
-		1249643,
+		1250442,
 		128
 	},
 	island_trade_msg_pop = {
-		1249771,
+		1250570,
 		146
 	},
 	island_trade_invite_success = {
-		1249917,
+		1250716,
 		103
 	},
 	island_trade_share_success = {
-		1250020,
+		1250819,
 		102
 	},
 	island_trade_activity_desc_1 = {
-		1250122,
+		1250921,
 		189
 	},
 	island_trade_activity_desc_2 = {
-		1250311,
+		1251110,
 		192
 	},
 	island_trade_activity_unlock = {
-		1250503,
+		1251302,
 		118
 	},
 	island_bar_quick_game = {
-		1250621,
+		1251420,
 		97
 	},
 	island_trade_cnt_inadequate = {
-		1250718,
+		1251517,
 		103
 	},
 	drawdiary_ui_2026 = {
-		1250821,
+		1251620,
 		93
 	},
 	loveactivity_ui_1 = {
-		1250914,
+		1251713,
 		108
 	},
 	loveactivity_ui_2 = {
-		1251022,
+		1251821,
 		93
 	},
 	loveactivity_ui_3 = {
-		1251115,
+		1251914,
 		93
 	},
 	loveactivity_ui_4 = {
-		1251208,
+		1252007,
 		161
 	},
 	loveactivity_ui_4_1 = {
-		1251369,
+		1252168,
 		254
 	},
 	loveactivity_ui_4_2 = {
-		1251623,
+		1252422,
 		254
 	},
 	loveactivity_ui_4_3 = {
-		1251877,
+		1252676,
 		255
 	},
 	loveactivity_ui_5 = {
-		1252132,
+		1252931,
 		94
 	},
 	loveactivity_ui_6 = {
-		1252226,
+		1253025,
 		88
 	},
 	loveactivity_ui_7 = {
-		1252314,
+		1253113,
 		130
 	},
 	loveactivity_ui_8 = {
-		1252444,
+		1253243,
 		88
 	},
 	loveactivity_ui_9 = {
-		1252532,
+		1253331,
 		101
 	},
 	loveactivity_ui_10 = {
-		1252633,
+		1253432,
 		112
 	},
 	loveactivity_ui_11 = {
-		1252745,
+		1253544,
 		123
 	},
 	loveactivity_ui_12 = {
-		1252868,
+		1253667,
 		172
 	},
 	loveactivity_ui_13 = {
-		1253040,
+		1253839,
 		112
 	},
 	child_cg_buy = {
-		1253152,
+		1253951,
 		140
 	},
 	child_polaroid_buy = {
-		1253292,
+		1254091,
 		146
 	},
 	child_could_buy = {
-		1253438,
+		1254237,
 		120
 	},
 	loveactivity_ui_14 = {
-		1253558,
+		1254357,
 		102
 	},
 	loveactivity_ui_15 = {
-		1253660,
+		1254459,
 		103
 	},
 	loveactivity_ui_16 = {
-		1253763,
+		1254562,
 		103
 	},
 	loveactivity_ui_17 = {
-		1253866,
+		1254665,
 		101
 	},
 	loveactivity_ui_18 = {
-		1253967,
+		1254766,
 		106
 	},
 	loveactivity_ui_19 = {
-		1254073,
+		1254872,
 		109
 	},
 	loveactivity_ui_20 = {
-		1254182,
+		1254981,
 		118
 	},
 	help_chunjie_jiulou_2026 = {
-		1254300,
+		1255099,
 		818
 	},
 	island_gift_tip_title = {
-		1255118,
+		1255917,
 		91
 	},
 	island_gift_tip = {
-		1255209,
+		1256008,
 		146
 	},
 	island_chara_gather_tip = {
-		1255355,
+		1256154,
 		93
 	},
 	island_chara_gather_power = {
-		1255448,
+		1256247,
 		101
 	},
 	island_chara_gather_money = {
-		1255549,
+		1256348,
 		101
 	},
 	island_chara_gather_range = {
-		1255650,
+		1256449,
 		107
 	},
 	island_chara_gather_start = {
-		1255757,
+		1256556,
 		95
 	},
 	island_chara_gather_tag_1 = {
-		1255852,
+		1256651,
 		104
 	},
 	island_chara_gather_tag_2 = {
-		1255956,
+		1256755,
 		104
 	},
 	island_chara_gather_skill_effect = {
-		1256060,
+		1256859,
 		108
 	},
 	island_chara_gather_done = {
-		1256168,
+		1256967,
 		100
 	},
 	island_chara_gather_no_target = {
-		1256268,
+		1257067,
 		117
 	},
 	island_quick_delegation = {
-		1256385,
+		1257184,
 		99
 	},
 	island_quick_delegation_notenough_encourage = {
-		1256484,
+		1257283,
 		137
 	},
 	island_quick_delegation_notenough_onduty = {
-		1256621,
+		1257420,
 		146
 	},
 	child_plan_skip_event = {
-		1256767,
+		1257566,
 		109
 	},
 	child_buy_memory_tip = {
-		1256876,
+		1257675,
 		130
 	},
 	child_buy_polaroid_tip = {
-		1257006,
+		1257805,
 		132
 	},
 	child_buy_ending_tip = {
-		1257138,
+		1257937,
 		130
 	},
 	child_buy_collect_success = {
-		1257268,
+		1258067,
 		104
 	},
 	loveletter2018_ui_4 = {
-		1257372,
+		1258171,
 		120
 	},
 	loveletter2018_ui_5 = {
-		1257492,
+		1258291,
 		155
 	},
 	LiquorFloor_title = {
-		1257647,
+		1258446,
 		99
 	},
 	LiquorFloor_title_en = {
-		1257746,
+		1258545,
 		94
 	},
 	LiquorFloor_level = {
-		1257840,
+		1258639,
 		93
 	},
 	LiquorFloor_story_title = {
-		1257933,
+		1258732,
 		99
 	},
 	LiquorFloor_story_title_1 = {
-		1258032,
+		1258831,
 		101
 	},
 	LiquorFloor_story_title_2 = {
-		1258133,
+		1258932,
 		101
 	},
 	LiquorFloor_story_title_3 = {
-		1258234,
+		1259033,
 		101
 	},
 	LiquorFloor_story_title_4 = {
-		1258335,
+		1259134,
 		104
 	},
 	LiquorFloor_story_go = {
-		1258439,
+		1259238,
 		90
 	},
 	LiquorFloor_story_get = {
-		1258529,
+		1259328,
 		91
 	},
 	LiquorFloor_story_got = {
-		1258620,
+		1259419,
 		94
 	},
 	LiquorFloor_character_num = {
-		1258714,
+		1259513,
 		101
 	},
 	LiquorFloor_character_unlock = {
-		1258815,
+		1259614,
 		115
 	},
 	LiquorFloor_character_tip = {
-		1258930,
+		1259729,
 		201
 	},
 	LiquorFloor_gold_num = {
-		1259131,
+		1259930,
 		96
 	},
 	LiquorFloor_gold = {
-		1259227,
+		1260026,
 		92
 	},
 	LiquorFloor_update = {
-		1259319,
+		1260118,
 		88
 	},
 	LiquorFloor_update_unlock = {
-		1259407,
+		1260206,
 		109
 	},
 	LiquorFloor_update_max = {
-		1259516,
+		1260315,
 		98
 	},
 	LiquorFloor_gold_max_tip = {
-		1259614,
+		1260413,
 		112
 	},
 	LiquorFloor_tip = {
-		1259726,
+		1260525,
 		1010
 	},
 	loveletter2018_ui_1 = {
-		1260736,
+		1261535,
 		219
 	},
 	loveletter2018_ui_2 = {
-		1260955,
+		1261754,
 		142
 	},
 	loveletter2018_ui_3 = {
-		1261097,
+		1261896,
 		138
 	},
 	loveletter2018_ui_tips = {
-		1261235,
+		1262034,
 		113
 	},
 	child2_choose_title = {
-		1261348,
+		1262147,
 		95
 	},
 	child2_choose_help = {
-		1261443,
+		1262242,
 		1750
 	},
 	child2_show_detail_desc = {
-		1263193,
+		1263992,
 		105
 	},
 	child2_tarot_empty = {
-		1263298,
+		1264097,
 		103
 	},
 	child2_refresh_title = {
-		1263401,
+		1264200,
 		105
 	},
 	child2_choose_hide = {
-		1263506,
+		1264305,
 		88
 	},
 	child2_choose_giveup = {
-		1263594,
+		1264393,
 		96
 	},
 	child2_tarot_tag_current = {
-		1263690,
+		1264489,
 		104
 	},
 	child2_all_entry_title = {
-		1263794,
+		1264593,
 		104
 	},
 	child2_benefit_moeny_effect = {
-		1263898,
+		1264697,
 		122
 	},
 	child2_benefit_mood_effect = {
-		1264020,
+		1264819,
 		121
 	},
 	child2_replace_sure_tip = {
-		1264141,
+		1264940,
 		117
 	},
 	child2_tarot_title = {
-		1264258,
+		1265057,
 		97
 	},
 	child2_entry_summary = {
-		1264355,
+		1265154,
 		108
 	},
 	child2_benefit_result = {
-		1264463,
+		1265262,
 		103
 	},
 	child2_mood_benefit = {
-		1264566,
+		1265365,
 		98
 	},
 	child2_mood_stage1 = {
-		1264664,
+		1265463,
 		115
 	},
 	child2_mood_stage2 = {
-		1264779,
+		1265578,
 		115
 	},
 	child2_mood_stage3 = {
-		1264894,
+		1265693,
 		115
 	},
 	child2_mood_stage4 = {
-		1265009,
+		1265808,
 		115
 	},
 	child2_mood_stage5 = {
-		1265124,
+		1265923,
 		115
 	},
 	child2_entry_activated = {
-		1265239,
+		1266038,
 		107
 	},
 	child2_collect_tarot_progress = {
-		1265346,
+		1266145,
 		123
 	},
 	child2_collect_tarot = {
-		1265469,
+		1266268,
 		99
 	},
 	child2_collect_entry = {
-		1265568,
+		1266367,
 		90
 	},
 	child2_collect_talent = {
-		1265658,
+		1266457,
 		91
 	},
 	child2_rank_toggle_attr = {
-		1265749,
+		1266548,
 		99
 	},
 	child2_rank_toggle_endless = {
-		1265848,
+		1266647,
 		102
 	},
 	child2_rank_not_on = {
-		1265950,
+		1266749,
 		94
 	},
 	child2_rank_refresh_tip = {
-		1266044,
+		1266843,
 		120
 	},
 	child2_rank_header_rank = {
-		1266164,
+		1266963,
 		93
 	},
 	child2_rank_header_info = {
-		1266257,
+		1267056,
 		93
 	},
 	child2_rank_header_attr = {
-		1266350,
+		1267149,
 		105
 	},
 	child2_replace_title = {
-		1266455,
+		1267254,
 		114
 	},
 	child2_replace_tip = {
-		1266569,
+		1267368,
 		223
 	},
 	child2_tarot_tag_replace = {
-		1266792,
+		1267591,
 		100
 	},
 	child2_replace_cancel = {
-		1266892,
+		1267691,
 		91
 	},
 	child2_replace_sure = {
-		1266983,
+		1267782,
 		95
 	},
 	child2_nailing_game_tip = {
-		1267078,
+		1267877,
 		151
 	},
 	child2_nailing_game_count = {
-		1267229,
+		1268028,
 		104
 	},
 	child2_nailing_game_score = {
-		1267333,
+		1268132,
 		104
 	},
 	child2_benefit_summary = {
-		1267437,
+		1268236,
 		110
 	},
 	child2_word_giveup = {
-		1267547,
+		1268346,
 		94
 	},
 	child2_rank_header_wave = {
-		1267641,
+		1268440,
 		105
 	},
 	child2_personal_id2_tag1 = {
-		1267746,
+		1268545,
 		94
 	},
 	child2_personal_id2_tag2 = {
-		1267840,
+		1268639,
 		94
 	},
 	child2_go_shop = {
-		1267934,
+		1268733,
 		93
 	},
 	child2_scratch_minigame_help = {
-		1268027,
+		1268826,
 		547
 	},
 	child2_endless_sure_tip = {
-		1268574,
+		1269373,
 		400
 	},
 	child2_endless_stage = {
-		1268974,
+		1269773,
 		96
 	},
 	child2_cur_wave = {
-		1269070,
+		1269869,
 		90
 	},
 	child2_endless_attrs_value = {
-		1269160,
+		1269959,
 		110
 	},
 	child2_endless_boss_value = {
-		1269270,
+		1270069,
 		106
 	},
 	child2_endless_assest_wave = {
-		1269376,
+		1270175,
 		114
 	},
 	child2_endless_history_wave = {
-		1269490,
+		1270289,
 		126
 	},
 	child2_endless_current_wave = {
-		1269616,
+		1270415,
 		126
 	},
 	child2_endless_reset_tip = {
-		1269742,
+		1270541,
 		143
 	},
 	child2_hard = {
-		1269885,
+		1270684,
 		87
 	},
 	child2_hard_enter = {
-		1269972,
+		1270771,
 		111
 	},
 	child2_switch_sure = {
-		1270083,
+		1270882,
 		303
 	},
 	child2_collect_entry_progress = {
-		1270386,
+		1271185,
 		114
 	},
 	child2_collect_talent_progress = {
-		1270500,
+		1271299,
 		115
 	},
 	child2_word_upgrade = {
-		1270615,
+		1271414,
 		89
 	},
 	child2_nailing_minigame_help = {
-		1270704,
+		1271503,
 		824
 	},
 	child2_nailing_game_result2 = {
-		1271528,
+		1272327,
 		100
 	},
 	child2_game_endless_cnt = {
-		1271628,
+		1272427,
 		104
 	},
 	cultivating_plant_task_title = {
-		1271732,
+		1272531,
 		110
 	},
 	cultivating_plant_island_task = {
-		1271842,
+		1272641,
 		117
 	},
 	cultivating_plant_part_1 = {
-		1271959,
+		1272758,
 		112
 	},
 	cultivating_plant_part_2 = {
-		1272071,
+		1272870,
 		112
 	},
 	cultivating_plant_part_3 = {
-		1272183,
+		1272982,
 		112
 	},
 	child2_priority_tip = {
-		1272295,
+		1273094,
 		113
 	},
 	child2_cur_round_temp = {
-		1272408,
+		1273207,
 		97
 	},
 	child2_nailing_game_result = {
-		1272505,
+		1273304,
 		99
 	},
 	child2_benefit_summary2 = {
-		1272604,
+		1273403,
 		111
 	},
 	child2_pool_exhausted = {
-		1272715,
+		1273514,
 		103
 	},
 	child2_secretary_skin_confirm = {
-		1272818,
+		1273617,
 		142
 	},
 	child2_secretary_skin_expire = {
-		1272960,
+		1273759,
 		128
 	},
 	child2_explorer_main_help = {
-		1273088,
+		1273887,
 		600
 	},
 	LiquorFloorTaskUI_title = {
-		1273688,
+		1274487,
 		99
 	},
 	LiquorFloorTaskUI_go = {
-		1273787,
+		1274586,
 		90
 	},
 	LiquorFloorTaskUI_get = {
-		1273877,
+		1274676,
 		91
 	},
 	LiquorFloorTaskUI_got = {
-		1273968,
+		1274767,
 		94
 	},
 	LiquorFloor_gold_get = {
-		1274062,
+		1274861,
 		96
 	},
 	MoscowURCoreActivity_subtitle_1 = {
-		1274158,
+		1274957,
 		113
 	},
 	MoscowURCoreActivity_subtitle_2 = {
-		1274271,
+		1275070,
 		110
 	},
 	YunLongSPCoreActivity_subtitle_1 = {
-		1274381,
+		1275180,
 		117
 	},
 	YunLongSPCoreActivity_subtitle_2 = {
-		1274498,
+		1275297,
 		114
 	},
 	loveactivity_help_tips = {
-		1274612,
+		1275411,
 		455
 	},
 	spring_present_tips_btn = {
-		1275067,
+		1275866,
 		99
 	},
 	spring_present_tips_time = {
-		1275166,
+		1275965,
 		121
 	},
 	spring_present_tips0 = {
-		1275287,
+		1276086,
 		157
 	},
 	spring_present_tips1 = {
-		1275444,
+		1276243,
 		179
 	},
 	spring_present_tips2 = {
-		1275623,
+		1276422,
 		181
 	},
 	spring_present_tips3 = {
-		1275804,
+		1276603,
 		172
 	},
 	aprilfool_2026_cd = {
-		1275976,
+		1276775,
 		93
 	},
 	purplebulin_help_2026 = {
-		1276069,
+		1276868,
 		418
 	},
 	battlepass_main_tip_2604 = {
-		1276487,
+		1277286,
 		246
 	},
 	battlepass_main_help_2604 = {
-		1276733,
+		1277532,
 		2917
 	},
 	cruise_task_help_2604 = {
-		1279650,
+		1280449,
 		1215
 	},
 	cruise_title_2604 = {
-		1280865,
+		1281664,
 		110
 	},
 	add_friend_fail_tip9 = {
-		1280975,
+		1281774,
 		139
 	},
 	juusoa_title = {
-		1281114,
+		1281913,
 		94
 	},
 	doa3_activityPageUI_1 = {
-		1281208,
+		1282007,
 		109
 	},
 	doa3_activityPageUI_2 = {
-		1281317,
+		1282116,
 		125
 	},
 	doa3_activityPageUI_3 = {
-		1281442,
+		1282241,
 		97
 	},
 	doa3_activityPageUI_4 = {
-		1281539,
+		1282338,
 		134
 	},
 	doa3_activityPageUI_5 = {
-		1281673,
+		1282472,
 		106
 	},
 	doa3_activityPageUI_6 = {
-		1281779,
+		1282578,
 		98
 	},
 	doa3_activityPageUI_7 = {
-		1281877,
+		1282676,
 		94
 	},
 	cut_fruit_minigame_help = {
-		1281971,
+		1282770,
 		443
 	},
 	story_recrewed = {
-		1282414,
+		1283213,
 		87
 	},
 	story_not_recrew = {
-		1282501,
+		1283300,
 		89
 	},
 	multiple_endings_tip = {
-		1282590,
+		1283389,
 		499
 	},
 	l2d_tip_on = {
-		1283089,
+		1283888,
 		101
 	},
 	l2d_tip_off = {
-		1283190,
+		1283989,
 		102
 	},
 	YidaliV5FramePage_go = {
-		1283292,
+		1284091,
 		90
 	},
 	YidaliV5FramePage_get = {
-		1283382,
+		1284181,
 		91
 	},
 	YidaliV5FramePage_got = {
-		1283473,
+		1284272,
 		94
 	},
 	["20260514_story_unlock_tip"] = {
-		1283567,
+		1284366,
 		113
 	},
 	OutPostCoreActivityUI_subtitle_1 = {
-		1283680,
+		1284479,
 		108
 	},
 	OutPostCoreActivityUI_subtitle_2 = {
-		1283788,
+		1284587,
 		108
 	},
 	OutPostOmenPage_task_tip1 = {
-		1283896,
+		1284695,
 		105
 	},
 	OutPostOmenPage_task_tip2 = {
-		1284001,
+		1284800,
 		125
 	},
 	play_room_season = {
-		1284126,
+		1284925,
 		86
 	},
 	play_room_season_en = {
-		1284212,
+		1285011,
 		89
 	},
 	play_room_viewer_tip = {
-		1284301,
+		1285100,
 		103
 	},
 	play_room_switch_viewer = {
-		1284404,
+		1285203,
 		99
 	},
 	play_room_switch_player = {
-		1284503,
+		1285302,
 		99
 	},
 	play_room_switch_tip = {
-		1284602,
+		1285401,
 		118
 	},
 	island_bar_quick_tip = {
-		1284720,
+		1285519,
 		142
 	},
 	island_bar_quick_addbot = {
-		1284862,
+		1285661,
 		130
 	},
 	match_exit = {
-		1284992,
+		1285791,
 		123
 	},
 	match_point_gap = {
-		1285115,
+		1285914,
 		118
 	},
 	match_room_num_full1 = {
-		1285233,
+		1286032,
 		130
 	},
 	match_room_full2 = {
-		1285363,
+		1286162,
 		107
 	},
 	match_no_search_room = {
-		1285470,
+		1286269,
 		111
 	},
 	match_ui_room_name = {
-		1285581,
+		1286380,
 		93
 	},
 	match_ui_room_create = {
-		1285674,
+		1286473,
 		96
 	},
 	match_ui_room_search = {
-		1285770,
+		1286569,
 		90
 	},
 	match_ui_room_type1 = {
-		1285860,
+		1286659,
 		95
 	},
 	match_ui_room_type2 = {
-		1285955,
+		1286754,
 		89
 	},
 	match_ui_room_type3 = {
-		1286044,
+		1286843,
 		92
 	},
 	match_ui_room_type4 = {
-		1286136,
+		1286935,
 		89
 	},
 	match_ui_room_filtertitle1 = {
-		1286225,
+		1287024,
 		96
 	},
 	match_ui_room_filtertitle2 = {
-		1286321,
+		1287120,
 		96
 	},
 	match_ui_room_filtertitle3 = {
-		1286417,
+		1287216,
 		96
 	},
 	match_ui_room_filter1 = {
-		1286513,
+		1287312,
 		97
 	},
 	match_ui_room_filter2 = {
-		1286610,
+		1287409,
 		97
 	},
 	match_ui_room_filter3 = {
-		1286707,
+		1287506,
 		97
 	},
 	match_ui_room_filter4 = {
-		1286804,
+		1287603,
 		97
 	},
 	match_ui_room_filter5 = {
-		1286901,
+		1287700,
 		97
 	},
 	match_ui_room_filter6 = {
-		1286998,
+		1287797,
 		97
 	},
 	match_ui_room_filter7 = {
-		1287095,
+		1287894,
 		97
 	},
 	match_ui_room_filter8 = {
-		1287192,
+		1287991,
 		94
 	},
 	match_ui_room_filter9 = {
-		1287286,
+		1288085,
 		94
 	},
 	match_ui_room_out = {
-		1287380,
+		1288179,
 		108
 	},
 	match_ui_room_homeowner = {
-		1287488,
+		1288287,
 		93
 	},
 	match_ui_room_send = {
-		1287581,
+		1288380,
 		88
 	},
 	match_ui_room_ready1 = {
-		1287669,
+		1288468,
 		90
 	},
 	match_ui_room_ready2 = {
-		1287759,
+		1288558,
 		93
 	},
 	match_ui_room_startgame = {
-		1287852,
+		1288651,
 		99
 	},
 	match_ui_matching_invitation = {
-		1287951,
+		1288750,
 		104
 	},
 	match_ui_matching_consent = {
-		1288055,
+		1288854,
 		95
 	},
 	match_ui_matching_waiting1 = {
-		1288150,
+		1288949,
 		110
 	},
 	match_ui_matching_waiting2 = {
-		1288260,
+		1289059,
 		99
 	},
 	match_ui_matching_loading = {
-		1288359,
+		1289158,
 		107
 	},
 	match_ui_ranking_list1 = {
-		1288466,
+		1289265,
 		92
 	},
 	match_ui_ranking_list2 = {
-		1288558,
+		1289357,
 		92
 	},
 	match_ui_ranking_list3 = {
-		1288650,
+		1289449,
 		92
 	},
 	match_ui_ranking_list4 = {
-		1288742,
+		1289541,
 		98
 	},
 	match_ui_punishment1 = {
-		1288840,
+		1289639,
 		227
 	},
 	match_ui_punishment2 = {
-		1289067,
+		1289866,
 		96
 	},
 	match_ui_chat = {
-		1289163,
+		1289962,
 		83
 	},
 	match_ui_point_match = {
-		1289246,
+		1290045,
 		96
 	},
 	match_ui_accept = {
-		1289342,
+		1290141,
 		85
 	},
 	match_ui_matching = {
-		1289427,
+		1290226,
 		90
 	},
 	match_ui_point = {
-		1289517,
+		1290316,
 		93
 	},
 	match_ui_room_list = {
-		1289610,
+		1290409,
 		94
 	},
 	match_ui_matching2 = {
-		1289704,
+		1290503,
 		103
 	},
 	match_ui_server_unkonw = {
-		1289807,
+		1290606,
 		92
 	},
 	match_ui_window_out = {
-		1289899,
+		1290698,
 		95
 	},
 	match_ui_matching_fail = {
-		1289994,
+		1290793,
 		105
 	},
 	bar_ui_start1 = {
-		1290099,
+		1290898,
 		89
 	},
 	bar_ui_start2 = {
-		1290188,
+		1290987,
 		89
 	},
 	bar_ui_check1 = {
-		1290277,
+		1291076,
 		89
 	},
 	bar_ui_check2 = {
-		1290366,
+		1291165,
 		92
 	},
 	bar_ui_game1 = {
-		1290458,
+		1291257,
 		85
 	},
 	bar_ui_game3 = {
-		1290543,
+		1291342,
 		82
 	},
 	bar_ui_game4 = {
-		1290625,
+		1291424,
 		109
 	},
 	bar_ui_end1 = {
-		1290734,
+		1291533,
 		81
 	},
 	bar_ui_end2 = {
-		1290815,
+		1291614,
 		87
 	},
 	bar_tips_game1 = {
-		1290902,
+		1291701,
 		92
 	},
 	bar_tips_game2 = {
-		1290994,
+		1291793,
 		92
 	},
 	bar_tips_game3 = {
-		1291086,
+		1291885,
 		104
 	},
 	bar_tips_game4 = {
-		1291190,
+		1291989,
 		108
 	},
 	bar_tips_game5 = {
-		1291298,
+		1292097,
 		92
 	},
 	bar_tips_game6 = {
-		1291390,
+		1292189,
 		188
 	},
 	bar_tips_game7 = {
-		1291578,
+		1292377,
 		123
 	},
 	exchange_code_tip = {
-		1291701,
+		1292500,
 		106
 	},
 	exchange_code_skin = {
-		1291807,
+		1292606,
 		172
 	},
 	exchange_code_error_16 = {
-		1291979,
+		1292778,
 		156
 	},
 	exchange_code_error_12 = {
-		1292135,
+		1292934,
 		130
 	},
 	exchange_code_error_9 = {
-		1292265,
+		1293064,
 		103
 	},
 	exchange_code_error_20 = {
-		1292368,
+		1293167,
 		101
 	},
 	exchange_code_error_6 = {
-		1292469,
+		1293268,
 		106
 	},
 	exchange_code_error_7 = {
-		1292575,
+		1293374,
 		109
 	},
 	exchange_code_before_time = {
-		1292684,
+		1293483,
 		159
 	},
 	exchange_code_after_time = {
-		1292843,
+		1293642,
 		106
 	},
 	exchange_code_skin_tip = {
-		1292949,
+		1293748,
 		92
 	},
+	exchange_code_outside_valid_period = {
+		1293840,
+		126
+	},
 	battlepass_main_tip_2606 = {
-		1293041,
+		1293966,
 		248
 	},
 	battlepass_main_help_2606 = {
-		1293289,
+		1294214,
 		2917
 	},
 	cruise_task_help_2606 = {
-		1296206,
+		1297131,
 		1215
 	},
 	cruise_title_2606 = {
-		1297421,
+		1298346,
 		110
 	},
 	littleyunxian_npc = {
-		1297531,
+		1298456,
 		966
 	},
 	littleMusashi_npc = {
-		1298497,
+		1299422,
 		936
 	},
 	["260514_story_title"] = {
-		1299433,
+		1300358,
 		94
 	},
 	["260514_story_title_en"] = {
-		1299527,
+		1300452,
 		102
 	},
 	mall_title = {
-		1299629,
+		1300554,
 		83
 	},
 	mall_title_en = {
-		1299712,
+		1300637,
 		82
 	},
 	mall_point_name_type1 = {
-		1299794,
+		1300719,
 		97
 	},
 	mall_point_name_type2 = {
-		1299891,
+		1300816,
 		97
 	},
 	mall_point_name_type3 = {
-		1299988,
+		1300913,
 		97
 	},
 	mall_point_name_type4 = {
-		1300085,
+		1301010,
 		97
 	},
 	mall_order_char_header = {
-		1300182,
+		1301107,
 		104
 	},
 	mall_order_need_attrs_header = {
-		1300286,
+		1301211,
 		113
 	},
 	mall_order_btn_staff = {
-		1300399,
+		1301324,
 		96
 	},
 	mall_right_title_upgrade = {
-		1300495,
+		1301420,
 		106
 	},
 	mall_round_header = {
-		1300601,
+		1301526,
 		93
 	},
 	mall_level_header = {
-		1300694,
+		1301619,
 		102
 	},
 	mall_input_header = {
-		1300796,
+		1301721,
 		105
 	},
 	mall_summary_btn = {
-		1300901,
+		1301826,
 		104
 	},
 	mall_evaluate_title = {
-		1301005,
+		1301930,
 		111
 	},
 	mall_summary_title = {
-		1301116,
+		1302041,
 		94
 	},
 	mall_floor_income_header = {
-		1301210,
+		1302135,
 		99
 	},
 	mall_total_income_header = {
-		1301309,
+		1302234,
 		97
 	},
 	mall_balance_header = {
-		1301406,
+		1302331,
 		101
 	},
 	mall_open_title = {
-		1301507,
+		1302432,
 		91
 	},
 	mall_help = {
-		1301598,
+		1302523,
 		1905
 	},
 	mall_floor_lock = {
-		1303503,
+		1304428,
 		94
 	},
 	mall_rank_close = {
-		1303597,
+		1304522,
 		85
 	},
 	mall_rank_s = {
-		1303682,
+		1304607,
 		76
 	},
 	mall_rank_a = {
-		1303758,
+		1304683,
 		76
 	},
 	mall_rank_b = {
-		1303834,
+		1304759,
 		76
 	},
 	mall_staff_in_floor = {
-		1303910,
+		1304835,
 		92
 	},
 	mall_staff_in_order = {
-		1304002,
+		1304927,
 		92
 	},
 	mall_remove_floor_sure = {
-		1304094,
+		1305019,
 		168
 	},
 	mall_order_btn_doing = {
-		1304262,
+		1305187,
 		93
 	},
 	mall_order_btn_complete = {
-		1304355,
+		1305280,
 		99
 	},
 	mall_input_btn = {
-		1304454,
+		1305379,
 		96
 	},
 	mall_order_btn_start = {
-		1304550,
+		1305475,
 		96
 	},
 	mall_upgrade_title = {
-		1304646,
+		1305571,
 		109
 	},
 	mall_right_title_summary = {
-		1304755,
+		1305680,
 		100
 	},
 	mall_change_floor_sure = {
-		1304855,
+		1305780,
 		162
 	},
 	mall_change_order_sure = {
-		1305017,
+		1305942,
 		153
 	},
 	mall_award_can_get = {
-		1305170,
+		1306095,
 		91
 	},
 	mall_award_get = {
-		1305261,
+		1306186,
 		87
 	},
 	mall_order_wait_tip = {
-		1305348,
+		1306273,
 		115
 	},
 	mall_order_unlock_lv_tip = {
-		1305463,
+		1306388,
 		127
 	},
 	mall_order_need_staff_header = {
-		1305590,
+		1306515,
 		113
 	},
 	mall_get_all_btn = {
-		1305703,
+		1306628,
 		92
 	},
 	mall_award_got = {
-		1305795,
+		1306720,
 		87
 	},
 	loading_picture_lack = {
-		1305882,
+		1306807,
 		111
 	},
 	loading_title = {
-		1305993,
+		1306918,
 		92
 	},
 	loading_start_set = {
-		1306085,
+		1307010,
 		102
 	},
 	loading_pic_chosen = {
-		1306187,
+		1307112,
 		97
 	},
 	loading_pic_tip = {
-		1306284,
+		1307209,
 		124
 	},
 	loading_pic_max = {
-		1306408,
+		1307333,
 		100
 	},
 	loading_pic_min = {
-		1306508,
+		1307433,
 		98
 	},
 	loading_quit_tip = {
-		1306606,
+		1307531,
 		165
 	},
 	loading_set_tip = {
-		1306771,
+		1307696,
 		137
 	},
 	loading_chosen_blank = {
-		1306908,
+		1307833,
 		111
 	},
 	sort_minigame_help = {
-		1307019,
+		1307944,
 		407
 	},
 	AnniversaryNineCoreActivity_subtitle_1 = {
-		1307426,
+		1308351,
 		133
 	},
 	AnniversaryNineCoreActivity_subtitle_2 = {
-		1307559,
+		1308484,
 		123
 	},
 	mall_unlock_date_tip = {
-		1307682,
+		1308607,
 		137
 	},
 	mall_finished_all_tip = {
-		1307819,
+		1308744,
 		106
 	},
 	memory_filter_option_1 = {
-		1307925,
+		1308850,
 		92
 	},
 	memory_filter_option_2 = {
-		1308017,
+		1308942,
 		92
 	},
 	memory_filter_option_3 = {
-		1308109,
+		1309034,
 		92
 	},
 	memory_filter_option_4 = {
-		1308201,
+		1309126,
 		95
 	},
 	memory_filter_option_5 = {
-		1308296,
+		1309221,
 		95
 	},
 	memory_filter_option_6 = {
-		1308391,
+		1309316,
 		101
 	},
 	memory_filter_title_1 = {
-		1308492,
+		1309417,
 		91
 	},
 	memory_filter_title_2 = {
-		1308583,
+		1309508,
 		91
 	},
 	memory_goto = {
-		1308674,
+		1309599,
 		81
 	},
 	memory_unlock = {
-		1308755,
+		1309680,
 		89
 	},
 	mall_char_lock = {
-		1308844,
+		1309769,
 		105
 	},
 	mall_title_lock = {
-		1308949,
+		1309874,
 		113
 	},
 	mall_continue_to_unlock = {
-		1309062,
+		1309987,
 		120
 	},
 	mall_pos_lock = {
-		1309182,
+		1310107,
 		110
 	},
 	GeZiURCoreActivityUI_subtitle_1 = {
-		1309292,
+		1310217,
 		113
 	},
 	GeZiURCoreActivityUI_subtitle_2 = {
-		1309405,
+		1310330,
 		110
 	},
 	GeZiURCoreActivityUI_subtitle_3 = {
-		1309515,
+		1310440,
 		103
 	},
 	AnniversaryNineCoreActivityUI_subtitle_1 = {
-		1309618,
+		1310543,
 		125
 	},
 	AnniversaryNineCoreActivityUI_subtitle_2 = {
-		1309743,
+		1310668,
 		116
 	},
 	AnniversaryNineCoreActivityUI_subtitle_3 = {
-		1309859,
+		1310784,
 		116
 	},
 	anniversary_nine_main_page = {
-		1309975,
+		1310900,
 		102
 	},
 	refux_cg_title = {
-		1310077,
+		1311002,
 		90
 	},
 	shop_skin_already_inuse = {
-		1310167,
+		1311092,
 		99
 	},
 	world_cruise_due_tips = {
-		1310266,
+		1311191,
 		153
 	},
 	AnniversaryNineCoreActivityUI_subtitle_6 = {
-		1310419,
+		1311344,
 		116
 	},
 	Outpost_20260514_Detail = {
-		1310535,
+		1311460,
 		99
 	},
 	mall_level_max = {
-		1310634,
+		1311559,
 		111
 	},
 	equipment_design_chapter = {
-		1310745,
+		1311670,
 		100
 	},
 	equipment_design_tech = {
-		1310845,
+		1311770,
 		121
 	},
 	equipment_design_shop = {
-		1310966,
+		1311891,
 		97
 	},
 	equipment_design_btn_expand = {
-		1311063,
+		1311988,
 		97
 	},
 	equipment_design_btn_fold = {
-		1311160,
+		1312085,
 		95
 	},
 	equipment_design_btn_skip = {
-		1311255,
+		1312180,
 		95
 	},
 	equipment_design_sub_title = {
-		1311350,
+		1312275,
 		130
 	},
 	mall_staff_position_full_tip = {
-		1311480,
+		1312405,
 		135
 	},
 	mall_gold_input_success_tip = {
-		1311615,
+		1312540,
 		106
 	},
 	mall_floor_all_empty_tip = {
-		1311721,
+		1312646,
 		127
 	},
 	mall_unlock_date_tip2 = {
-		1311848,
+		1312773,
 		101
 	},
 	mall_order_finished_all_tip = {
-		1311949,
+		1312874,
 		124
 	},
 	littleyunxian_tip1 = {
-		1312073,
+		1312998,
 		87
 	},
 	littleyunxian_tip2 = {
-		1312160,
+		1313085,
 		88
 	},
 	OutPostCoreActivityUI_subtitle_3 = {
-		1312248,
+		1313173,
 		108
 	},
 	OutPostCoreActivityUI_subtitle_4 = {
-		1312356,
+		1313281,
 		120
 	},
 	island_dress_tag_twins = {
-		1312476,
+		1313401,
 		101
 	},
 	island_dress_tag_sp_animator = {
-		1312577,
+		1313502,
 		104
 	},
 	island_mecha_task_preview = {
-		1312681,
+		1313606,
 		101
 	},
 	island_mecha_task_description = {
-		1312782,
+		1313707,
 		226
 	},
 	island_mecha_task_look_all = {
-		1313008,
+		1313933,
 		102
 	},
 	island_mecha_task_progress = {
-		1313110,
+		1314035,
 		112
 	},
 	island_mecha_task_lock_tip = {
-		1313222,
+		1314147,
 		106
 	},
 	bossrush_act_remaster_close_prev_one_tip = {
-		1313328,
+		1314253,
 		168
 	},
 	charge_title_getskin = {
-		1313496,
+		1314421,
 		114
 	},
 	yearly_sign_in = {
-		1313610,
+		1314535,
 		96
 	},
 	DreamTourCoreActivity_subtitle_1 = {
-		1313706,
+		1314631,
 		117
 	},
 	DreamTourCoreActivity_subtitle_2 = {
-		1313823,
+		1314748,
 		111
 	},
 	island_post_btn_set_meal = {
-		1313934,
+		1314859,
 		100
 	},
 	island_post_btn_sign = {
-		1314034,
+		1314959,
 		96
 	},
 	StarsCityCoreActivityUI_subtitle_1 = {
-		1314130,
+		1315055,
 		110
 	},
 	StarsCityCoreActivityUI_subtitle_2 = {
-		1314240,
+		1315165,
 		110
 	},
 	StarsCityCoreActivityUI_subtitle_3 = {
-		1314350,
+		1315275,
 		113
 	},
 	Outpost_20260806_rule = {
-		1314463,
+		1315388,
 		152
 	},
 	["260806_story_title"] = {
-		1314615,
+		1315540,
 		94
 	},
 	["260806_story_title_en"] = {
-		1314709,
+		1315634,
 		102
 	},
 	EscapeManorCoreActivity_subtitle_1 = {
-		1314811,
+		1315736,
 		116
 	},
 	EscapeManorCoreActivity_subtitle_2 = {
-		1314927,
+		1315852,
 		113
 	},
 	EscapeManorCoreActivity_subtitle_3 = {
-		1315040,
+		1315965,
 		110
 	},
 	escape_manor_series_help = {
-		1315150,
+		1316075,
 		1328
 	},
 	nier_a2_text_block_day1 = {
-		1316478,
+		1317403,
 		395
 	},
 	nier_a2_text_block_day2 = {
-		1316873,
+		1317798,
 		465
 	},
 	nier_a2_text_block_day3 = {
-		1317338,
+		1318263,
 		463
 	},
 	nier_a2_text_block_day4 = {
-		1317801,
+		1318726,
 		454
 	},
 	nier_a2_text_block_day5 = {
-		1318255,
+		1319180,
 		428
 	},
 	nier_a2_text_block_day6 = {
-		1318683,
+		1319608,
 		432
 	},
 	nier_a2_text_block_day7 = {
-		1319115,
+		1320040,
 		521
 	},
 	nier_a2_text_block_day_fin = {
-		1319636,
+		1320561,
 		146
 	},
 	nier_2b_text_block_day1 = {
-		1319782,
+		1320707,
 		441
 	},
 	nier_2b_text_block_day2 = {
-		1320223,
+		1321148,
 		413
 	},
 	nier_2b_text_block_day3 = {
-		1320636,
+		1321561,
 		521
 	},
 	nier_2b_text_block_day4 = {
-		1321157,
+		1322082,
 		462
 	},
 	nier_2b_text_block_day5 = {
-		1321619,
+		1322544,
 		443
 	},
 	nier_2b_text_block_day6 = {
-		1322062,
+		1322987,
 		407
 	},
 	nier_2b_text_block_day7 = {
-		1322469,
+		1323394,
 		470
 	},
 	nier_2b_text_block_day_fin = {
-		1322939,
+		1323864,
 		146
 	},
 	nier_core_countdown = {
-		1323085,
+		1324010,
 		117
 	},
 	nier_core_award_check = {
-		1323202,
+		1324127,
 		97
 	},
 	nier_core_task_desc = {
-		1323299,
+		1324224,
 		101
 	},
 	nier_a2_mission_day = {
-		1323400,
+		1324325,
 		88
 	},
 	nier_a2_mission_unlock_desc = {
-		1323488,
+		1324413,
 		107
 	},
 	nier_a2_mission_detail = {
-		1323595,
+		1324520,
 		98
 	},
 	nier_a2_mission_progress = {
-		1323693,
+		1324618,
 		100
 	},
 	nier_award_char = {
-		1323793,
+		1324718,
 		85
 	},
 	nier_award_furniture = {
-		1323878,
+		1324803,
 		90
 	},
 	nier_award_equip_skin = {
-		1323968,
+		1324893,
 		97
 	},
 	nier_award_sp_equip = {
-		1324065,
+		1324990,
 		95
 	},
 	NieRAutomataCoreActivityUI_subtitle_3 = {
-		1324160,
+		1325085,
 		112
 	},
 	NieRAutomataCoreActivityUI_subtitle_1 = {
-		1324272,
+		1325197,
 		125
 	},
 	NieRAutomataCoreActivityUI_subtitle_5 = {
-		1324397,
+		1325322,
 		113
 	},
 	NieRAutomataCoreActivityUI_subtitle_4 = {
-		1324510,
+		1325435,
 		110
 	},
 	NieRAutomataCoreActivityUI_subtitle_2 = {
-		1324620,
+		1325545,
 		112
 	},
 	dorm3d_carwash_button = {
-		1324732,
+		1325657,
 		97
 	},
 	dorm3d_carwash_tiiiiiip = {
-		1324829,
+		1325754,
 		636
 	},
 	dorm3d_carwash_mood = {
-		1325465,
+		1326390,
 		92
 	},
 	dorm3d_carwash_clean = {
-		1325557,
+		1326482,
 		94
 	},
 	dorm3d_carwash_retry = {
-		1325651,
+		1326576,
 		96
 	},
 	dorm3d_carwash_exit = {
-		1325747,
+		1326672,
 		89
 	},
 	dorm3d_carwash_title = {
-		1325836,
+		1326761,
 		96
 	},
 	dorm3d_collection_carwash = {
-		1325932,
+		1326857,
 		107
 	},
 	dorm3d_naximofu_table = {
-		1326039,
+		1326964,
 		91
 	},
 	dorm3d_naximofu_chair = {
-		1326130,
+		1327055,
 		91
 	},
 	dorm3d_naximofu_bed = {
-		1326221,
+		1327146,
 		89
 	},
 	dorm3d_gift_overtime = {
-		1326310,
+		1327235,
 		130
 	},
 	dorm3d_gift_overtime_title = {
-		1326440,
+		1327365,
 		102
 	},
 	monopoly2026_left_cnt = {
-		1326542,
+		1327467,
 		96
 	},
 	monopoly2026_story_award = {
-		1326638,
+		1327563,
 		113
 	},
 	battlepass_main_tip_2608 = {
-		1326751,
+		1327676,
 		240
 	},
 	battlepass_main_help_2608 = {
-		1326991,
+		1327916,
 		2914
 	},
 	cruise_task_help_2608 = {
-		1329905,
+		1330830,
 		1215
 	},
 	cruise_title_2608 = {
-		1331120,
+		1332045,
 		107
 	},
 	auction_help = {
-		1331227,
+		1332152,
 		681
 	},
 	auction_currency_noenough = {
-		1331908,
+		1332833,
 		105
 	},
 	auction_preorder_tips = {
-		1332013,
+		1332938,
 		128
 	},
 	auction_preorder_tips_1 = {
-		1332141,
+		1333066,
 		133
 	},
 	auction_game_rarity_0 = {
-		1332274,
+		1333199,
 		91
 	},
 	auction_game_rarity_1 = {
-		1332365,
+		1333290,
 		88
 	},
 	auction_game_rarity_2 = {
-		1332453,
+		1333378,
 		88
 	},
 	auction_game_rarity_3 = {
-		1332541,
+		1333466,
 		88
 	},
 	auction_game_rarity_4 = {
-		1332629,
+		1333554,
 		88
 	},
 	auction_game_rarity_5 = {
-		1332717,
+		1333642,
 		88
 	},
 	auction_game_punishment = {
-		1332805,
+		1333730,
 		212
 	},
 	auction_game_match_forbidden = {
-		1333017,
+		1333942,
 		104
 	},
 	auction_game_match_warning = {
-		1333121,
+		1334046,
 		158
 	},
 	auction_game_bid_phase = {
-		1333279,
+		1334204,
 		98
 	},
 	auction_game_kick = {
-		1333377,
+		1334302,
 		139
 	},
 	auction_game_nobid_tip = {
-		1333516,
+		1334441,
 		128
 	},
 	auction_game_cannot_forfeit = {
-		1333644,
+		1334569,
 		118
 	},
 	auction_game_forfeit_tip = {
-		1333762,
+		1334687,
 		159
 	},
 	auction_game_wait_bid_phase = {
-		1333921,
+		1334846,
 		109
 	},
 	auction_game_min_bid = {
-		1334030,
+		1334955,
 		101
 	},
 	auction_game_bid_confirm = {
-		1334131,
+		1335056,
 		131
 	},
 	auction_game_exceeds_max_value = {
-		1334262,
+		1335187,
 		121
 	},
 	auction_game_prepare = {
-		1334383,
+		1335308,
 		108
 	},
 	auction_main_handbook = {
-		1334491,
+		1335416,
 		97
 	},
 	auction_main_public_notice = {
-		1334588,
+		1335513,
 		99
 	},
 	auction_main_done = {
-		1334687,
+		1335612,
 		90
 	},
 	auction_main_doing = {
-		1334777,
+		1335702,
 		91
 	},
 	auction_main_personal_event = {
-		1334868,
+		1335793,
 		103
 	},
 	auction_main_public_event = {
-		1334971,
+		1335896,
 		101
 	},
 	auction_main_select_event = {
-		1335072,
+		1335997,
 		113
 	},
 	auction_main_pt = {
-		1335185,
+		1336110,
 		85
 	},
 	auction_main_bid_price = {
-		1335270,
+		1336195,
 		98
 	},
 	auction_main_win = {
-		1335368,
+		1336293,
 		86
 	},
 	auction_main_fail = {
-		1335454,
+		1336379,
 		87
 	},
 	auction_main_match_exit = {
-		1335541,
+		1336466,
 		111
 	},
 	auction_settlement_quick = {
-		1335652,
+		1336577,
 		100
 	},
 	auction_settlement_session = {
-		1335752,
+		1336677,
 		96
 	},
 	auction_settlement_name = {
-		1335848,
+		1336773,
 		96
 	},
 	auction_settlement_price = {
-		1335944,
+		1336869,
 		97
 	},
 	auction_settlement_value = {
-		1336041,
+		1336966,
 		103
 	},
 	auction_settlement_revenue = {
-		1336144,
+		1337069,
 		96
 	},
 	auction_settlement_dividend = {
-		1336240,
+		1337165,
 		97
 	},
 	auction_block_emoji = {
-		1336337,
+		1337262,
 		95
 	},
 	auction_ready = {
-		1336432,
+		1337357,
 		104
 	},
 	auction_cancel = {
-		1336536,
+		1337461,
 		85
 	},
 	auction_confirm = {
-		1336621,
+		1337546,
 		86
 	},
 	auction_signin_task = {
-		1336707,
+		1337632,
 		89
 	},
 	auction_signin_goto = {
-		1336796,
+		1337721,
 		95
 	},
 	auction_signin_collect = {
-		1336891,
+		1337816,
 		98
 	},
 	auction_pt_tip = {
-		1336989,
+		1337914,
 		90
 	},
 	auction_pt_collected = {
-		1337079,
+		1338004,
 		96
 	},
 	auction_pt_info = {
-		1337175,
+		1338100,
 		123
 	},
 	auction_not_enough_assets = {
-		1337298,
+		1338223,
 		109
 	},
 	auction_forbidden_tip = {
-		1337407,
+		1338332,
 		130
 	},
 	auction_value = {
-		1337537,
+		1338462,
 		89
 	},
 	auction_ticket = {
-		1337626,
+		1338551,
 		84
 	},
 	auction_matching = {
-		1337710,
+		1338635,
 		89
 	},
 	auction_assistant = {
-		1337799,
+		1338724,
 		93
 	},
 	auction_activity_closed = {
-		1337892,
+		1338817,
 		99
 	},
 	auction_activity_closed_tip = {
-		1337991,
+		1338916,
 		106
 	},
 	auction_collection_title = {
-		1338097,
+		1339022,
 		100
 	},
 	auction_tab_text_1 = {
-		1338197,
+		1339122,
 		94
 	},
 	auction_tab_text_2 = {
-		1338291,
+		1339216,
 		97
 	},
 	auction_matches_title = {
-		1338388,
+		1339313,
 		97
 	},
 	auction_success_cnt_title = {
-		1338485,
+		1339410,
 		101
 	},
 	auction_success_rate_title = {
-		1338586,
+		1339511,
 		99
 	},
 	auction_currency_title = {
-		1338685,
+		1339610,
 		101
 	},
 	auction_total_profit_title = {
-		1338786,
+		1339711,
 		99
 	},
 	auction_highest_profit_title = {
-		1338885,
+		1339810,
 		110
 	},
 	auction_collection_type_title = {
-		1338995,
+		1339920,
 		105
 	},
 	auction_collection_price_title = {
-		1339100,
+		1340025,
 		109
 	},
 	auction_task_daily = {
-		1339209,
+		1340134,
 		88
 	},
 	auction_task_challenge = {
-		1339297,
+		1340222,
 		92
 	},
 	auction_bid_keyboard_clear = {
-		1339389,
+		1340314,
 		96
 	},
 	auction_round_instant_buy = {
-		1339485,
+		1340410,
 		118
 	},
 	auction_collect_unlock = {
-		1339603,
+		1340528,
 		98
 	},
 	auction_show_common_event = {
-		1339701,
+		1340626,
 		107
 	},
 	auction_show_personal_event = {
-		1339808,
+		1340733,
 		109
 	},
 	auction_store_estimate = {
-		1339917,
+		1340842,
 		119
 	},
 	auction_relief_tip = {
-		1340036,
+		1340961,
 		138
 	},
 	auction_relief_tip_2 = {
-		1340174,
+		1341099,
 		183
 	},
 	donot_send_emoji_frequently = {
-		1340357,
+		1341282,
 		115
 	},
 	ConsumeGem_tip = {
-		1340472,
+		1341397,
 		354
 	},
 	nier_a2_item_got = {
-		1340826,
+		1341751,
 		89
 	},
 	escape_series_pt = {
-		1340915,
+		1341840,
 		91
 	},
 	escape_series_rank = {
-		1341006,
+		1341931,
 		91
 	},
 	escape_series_task = {
-		1341097,
+		1342022,
 		94
 	},
 	escape_story_reward_count = {
-		1341191,
+		1342116,
 		141
 	},
 	auction_network_timeout = {
-		1341332,
+		1342257,
 		123
 	},
 	StarsCityCoreActivityUI_subtitle_4 = {
-		1341455,
+		1342380,
 		119
 	},
 	StarsCityCoreActivityUI_subtitle_5 = {
-		1341574,
+		1342499,
 		116
 	},
 	StarsCityMainPage_res_day_time = {
-		1341690,
+		1342615,
 		105
 	},
 	StarsCityMainPage_no_time = {
-		1341795,
+		1342720,
 		101
 	},
 	RapidSeasideMonopolyPage_turn_cnt_tip = {
-		1341896,
+		1342821,
 		116
 	},
 	RapidSeasideMonopolyPage_progress_tip = {
-		1342012,
+		1342937,
 		119
 	},
 	RapidSeasideMonopolyPage_award_loop1 = {
-		1342131,
+		1343056,
 		104
 	},
 	RapidSeasideMonopolyPage_award_loop2 = {
-		1342235,
+		1343160,
 		104
 	},
 	RapidSeasideMonopolyPage_award_loop3 = {
-		1342339,
+		1343264,
 		104
 	},
 	mini_game_crossroad_cnt = {
-		1342443,
+		1343368,
 		105
 	},
 	mini_game_crossroad_score = {
-		1342548,
+		1343473,
 		98
 	},
 	mono_car_2026_toggle_main = {
-		1342646,
+		1343571,
 		101
 	},
 	mono_car_2026_toggle_story = {
-		1342747,
+		1343672,
 		102
 	},
 	crossroad_minigame_help = {
-		1342849,
+		1343774,
 		415
 	},
 	help_monopoly_car2026 = {
-		1343264,
+		1344189,
 		992
 	},
 	loading_pic_btn = {
-		1344256,
+		1345181,
 		88
 	},
 	LeMarsReSkinPage_reward_title = {
-		1344344,
+		1345269,
 		111
 	},
 	LeMarsReSkinPage_reward_target = {
-		1344455,
+		1345380,
 		115
 	},
 	event_worldboss_0827_title = {
-		1344570,
+		1345495,
 		102
 	},
 	event_worldboss_0827_title_en = {
-		1344672,
+		1345597,
 		108
 	},
 	ShadowCityCoreActivityUI_subtitle_1 = {
-		1344780,
+		1345705,
 		111
 	},
 	ShadowCityCoreActivityUI_subtitle_2 = {
-		1344891,
+		1345816,
 		120
 	},
 	shadowcitycollectpage_title_1 = {
-		1345011,
+		1345936,
 		102
 	},
 	shadowcitycollectpage_title_2 = {
-		1345113,
+		1346038,
 		105
 	},
 	shadowcitycollectpage_title_3 = {
-		1345218,
+		1346143,
 		108
 	},
 	shadowcitycollectpage_title_4 = {
-		1345326,
+		1346251,
 		117
 	},
 	shadowcitycollectpage_toggle_1 = {
-		1345443,
+		1346368,
 		100
 	},
 	shadowcitycollectpage_toggle_2 = {
-		1345543,
+		1346468,
 		100
 	},
 	shadowcitycollectpage_toggle_3 = {
-		1345643,
+		1346568,
 		106
 	},
 	ShiningMagicCoreActivityUI_subtitle_1 = {
-		1345749,
+		1346674,
 		122
 	},
 	shiningmagicsignpage_sign_remain = {
-		1345871,
+		1346796,
 		120
 	},
 	ShiningMagicCoreActivityUI_subtitle_3 = {
-		1345991,
+		1346916,
 		113
 	},
 	ShiningMagicCoreActivityUI_subtitle_4 = {
-		1346104,
+		1347029,
 		113
 	},
 	["20260908gameplay_main_window"] = {
-		1346217,
+		1347142,
 		1757
 	},
 	["20260908gameplay_hire"] = {
-		1347974,
+		1348899,
 		1460
 	},
 	reverse_pacman_archive = {
-		1349434,
+		1350359,
 		98
 	},
 	reverse_pacman_support = {
-		1349532,
+		1350457,
 		98
 	},
 	reverse_pacman_deploy = {
-		1349630,
+		1350555,
 		97
 	},
 	reverse_pacman_select_logistics_sys = {
-		1349727,
+		1350652,
 		117
 	},
 	reverse_pacman_remaining_gifts = {
-		1349844,
+		1350769,
 		117
 	},
 	reverse_pacman_favourite_increased = {
-		1349961,
+		1350886,
 		124
 	},
 	["reverse_pacman_ not_enough_gifts"] = {
-		1350085,
+		1351010,
 		117
 	},
 	reverse_pacman_send_gift = {
-		1350202,
+		1351127,
 		94
 	},
 	reverse_pacman_owned = {
-		1350296,
+		1351221,
 		90
 	},
 	reverse_pacman_count = {
-		1350386,
+		1351311,
 		89
 	},
 	reverse_pacman_buy = {
-		1350475,
+		1351400,
 		88
 	},
 	reverse_pacman_level_upgrade = {
-		1350563,
+		1351488,
 		98
 	},
 	reverse_pacman_sold_out = {
-		1350661,
+		1351586,
 		96
 	},
 	reverse_pacman_select_role = {
-		1350757,
+		1351682,
 		114
 	},
 	reverse_pacman_hired_role = {
-		1350871,
+		1351796,
 		98
 	},
 	reverse_pacman_hire_tip = {
-		1350969,
+		1351894,
 		117
 	},
 	reverse_pacman_unlock_role = {
-		1351086,
+		1352011,
 		175
 	},
 	reverse_pacman_unhire_role = {
-		1351261,
+		1352186,
 		133
 	},
 	reverse_pacman_resume_speed = {
-		1351394,
+		1352319,
 		103
 	},
 	reverse_pacman_resume_ai_type = {
-		1351497,
+		1352422,
 		105
 	},
 	reverse_pacman_resume_ai_desc = {
-		1351602,
+		1352527,
 		105
 	},
 	reverse_pacman_resume_close = {
-		1351707,
+		1352632,
 		125
 	},
 	reverse_pacman_resume_close_1 = {
-		1351832,
+		1352757,
 		105
 	},
 	reverse_pacman_type_chaser_1 = {
-		1351937,
+		1352862,
 		101
 	},
 	reverse_pacman_type_ambusher_1 = {
-		1352038,
+		1352963,
 		103
 	},
 	reverse_pacman_type_planner_1 = {
-		1352141,
+		1353066,
 		102
 	},
 	reverse_pacman_speed_level = {
-		1352243,
+		1353168,
 		113
 	},
 	reverse_pacman_select_ship_speed = {
-		1352356,
+		1353281,
 		107
 	},
 	reverse_pacman_deploy_tip = {
-		1352463,
+		1353388,
 		122
 	},
 	reverse_pacman_select_level_title = {
-		1352585,
+		1353510,
 		109
 	},
 	reverse_pacman_select_ship_title = {
-		1352694,
+		1353619,
 		114
 	},
 	reverse_pacman_level_type_1 = {
-		1352808,
+		1353733,
 		97
 	},
 	reverse_pacman_level_type_2 = {
-		1352905,
+		1353830,
 		97
 	},
 	reverse_pacman_select_level_lock_tip = {
-		1353002,
+		1353927,
 		164
 	},
 	reverse_pacman_ship_type_0 = {
-		1353166,
+		1354091,
 		96
 	},
 	reverse_pacman_ship_type_1 = {
-		1353262,
+		1354187,
 		96
 	},
 	reverse_pacman_ship_type_2 = {
-		1353358,
+		1354283,
 		96
 	},
 	reverse_pacman_ship_type_3 = {
-		1353454,
+		1354379,
 		96
 	},
 	reverse_pacman_deploy_empty = {
-		1353550,
+		1354475,
 		124
 	},
 	reverse_pacman_unlock_date_tip = {
-		1353674,
+		1354599,
 		110
 	},
 	reverse_pacman_game_speed_up_tip = {
-		1353784,
+		1354709,
 		144
 	},
 	reverse_pacman_cast_block = {
-		1353928,
+		1354853,
 		104
 	},
 	reverse_pacman_pick_speed = {
-		1354032,
+		1354957,
 		104
 	},
 	reverse_pacman_pick_giant = {
-		1354136,
+		1355061,
 		104
 	},
 	reverse_pacman_settle_award_title = {
-		1354240,
+		1355165,
 		115
 	},
 	reverse_pacman_settle_fail_tips = {
-		1354355,
+		1355280,
 		187
 	},
 	reverse_pacman_settle_statistics = {
-		1354542,
+		1355467,
 		108
 	},
 	reverse_pacman_settle_time = {
-		1354650,
+		1355575,
 		107
 	},
 	reverse_pacman_settle_arrest = {
-		1354757,
+		1355682,
 		152
 	},
 	reverse_pacman_settle_timeout = {
-		1354909,
+		1355834,
 		105
 	},
 	reverse_pacman_settle_escape = {
-		1355014,
+		1355939,
 		119
 	},
 	["260908activity_shop_title"] = {
-		1355133,
+		1356058,
 		101
 	},
 	reverse_pacman_char_talk1 = {
-		1355234,
+		1356159,
 		132
 	},
 	reverse_pacman_char_talk2 = {
-		1355366,
+		1356291,
 		122
 	},
 	reverse_pacman_char_talk3 = {
-		1355488,
+		1356413,
 		122
 	},
 	reverse_pacman_char_talk4 = {
-		1355610,
+		1356535,
 		107
 	},
 	reverse_pacman_char_talk5 = {
-		1355717,
+		1356642,
 		110
 	},
 	reverse_pacman_char_talk6 = {
-		1355827,
+		1356752,
 		119
 	},
 	reverse_pacman_char_talk7 = {
-		1355946,
+		1356871,
 		113
 	},
 	reverse_pacman_char_talk8 = {
-		1356059,
+		1356984,
 		116
 	},
 	reverse_pacman_char_talk9 = {
-		1356175,
+		1357100,
 		132
 	},
 	auto_battle_unlock_tip = {
-		1356307,
+		1357232,
 		110
 	},
 	auto_chapter_unlock_tip = {
-		1356417,
+		1357342,
 		148
 	},
 	auto_battle_headline = {
-		1356565,
+		1357490,
 		96
 	},
 	auto_battle_headline_en = {
-		1356661,
+		1357586,
 		107
 	},
 	auto_battle_book_day = {
-		1356768,
+		1357693,
 		89
 	},
 	auto_battle_book_hour = {
-		1356857,
+		1357782,
 		90
 	},
 	auto_battle_cnt = {
-		1356947,
+		1357872,
 		91
 	},
 	auto_battle_dec_en = {
-		1357038,
+		1357963,
 		91
 	},
 	auto_battle_time_limit_reached = {
-		1357129,
+		1358054,
 		118
 	},
 	auto_battle_cnt_book = {
-		1357247,
+		1358172,
 		99
 	},
 	auto_battle_book_max_reached = {
-		1357346,
+		1358271,
 		113
 	},
 	auto_battle_book_times_reached = {
-		1357459,
+		1358384,
 		118
 	},
 	auto_battle_time_left = {
-		1357577,
+		1358502,
 		103
 	},
 	auto_battle_cost_time = {
-		1357680,
+		1358605,
 		103
 	},
 	auto_battle_cost_extra = {
-		1357783,
+		1358708,
 		104
 	},
 	auto_battle_cost_oil = {
-		1357887,
+		1358812,
 		144
 	},
 	auto_battle_cost_book = {
-		1358031,
+		1358956,
 		163
 	},
 	auto_battle_add_time = {
-		1358194,
+		1359119,
 		102
 	},
 	auto_battle_base_loot = {
-		1358296,
+		1359221,
 		97
 	},
 	auto_battle_class_exp_head = {
-		1358393,
+		1359318,
 		108
 	},
 	auto_battle_extra_loot = {
-		1358501,
+		1359426,
 		107
 	},
 	auto_battle_extra_loot_lock = {
-		1358608,
+		1359533,
 		131
 	},
 	auto_battle_oil_store_tip = {
-		1358739,
+		1359664,
 		164
 	},
 	auto_battle_confirm_button = {
-		1358903,
+		1359828,
 		96
 	},
 	auto_battle_times_zero = {
-		1358999,
+		1359924,
 		107
 	},
 	auto_battle_start_tips = {
-		1359106,
+		1360031,
 		104
 	},
 	auto_battle_not_enough_resource = {
-		1359210,
+		1360135,
 		122
 	},
 	auto_battle_base_exp_warning = {
-		1359332,
+		1360257,
 		156
 	},
 	auto_battle_info_tips = {
-		1359488,
+		1360413,
 		334
 	},
 	auto_battle_time_add_headline = {
-		1359822,
+		1360747,
 		99
 	},
 	auto_battle_time_add_headline_en = {
-		1359921,
+		1360846,
 		102
 	},
 	auto_battle_time_add_info = {
-		1360023,
+		1360948,
 		168
 	},
 	auto_battle_time_add_item_lack = {
-		1360191,
+		1361116,
 		112
 	},
 	auto_battle_time_add_cancel = {
-		1360303,
+		1361228,
 		97
 	},
 	auto_battle_time_add_confirm = {
-		1360400,
+		1361325,
 		98
 	},
 	auto_battle_time_add_zero_item = {
-		1360498,
+		1361423,
 		115
 	},
 	auto_battle_time_add_success = {
-		1360613,
+		1361538,
 		116
 	},
 	auto_battle_ing_headline = {
-		1360729,
+		1361654,
 		103
 	},
 	auto_battle_ing_time = {
-		1360832,
+		1361757,
 		123
 	},
 	auto_battle_ing_cnt = {
-		1360955,
+		1361880,
 		125
 	},
 	auto_battle_ing_base_loot = {
-		1361080,
+		1362005,
 		101
 	},
 	auto_battle_ing_stop = {
-		1361181,
+		1362106,
 		96
 	},
 	auto_battle_ing_finish = {
-		1361277,
+		1362202,
 		98
 	},
 	auto_battle_ing_stop_tips = {
-		1361375,
+		1362300,
 		265
 	},
 	auto_battle_drop_book_expired = {
-		1361640,
+		1362565,
 		160
 	},
 	auto_battle_drop_classEXP_overflow = {
-		1361800,
+		1362725,
 		168
 	},
 	auto_battle_drop_bookEXP_overflow = {
-		1361968,
+		1362893,
 		177
 	},
 	auto_battle_stop = {
-		1362145,
+		1363070,
 		104
 	},
 	auto_battle_finish = {
-		1362249,
+		1363174,
 		106
 	},
 	auto_battle_end_exp = {
-		1362355,
+		1363280,
 		136
 	},
 	auto_battle_end_status = {
-		1362491,
+		1363416,
 		179
 	},
 	auto_battle_book_expire_warning = {
-		1362670,
+		1363595,
 		111
 	},
 	auto_drop_is_activation = {
-		1362781,
+		1363706,
 		176
 	},
 	auto_drop_is_activation_cancle = {
-		1362957,
+		1363882,
 		100
 	},
 	auto_drop_is_activation_go = {
-		1363057,
+		1363982,
 		102
 	},
 	auto_battle_help = {
-		1363159,
+		1364084,
 		2626
 	},
 	island_furniture_interaction_tip1 = {
-		1365785,
+		1366710,
 		149
 	},
 	auto_battle_in_world = {
-		1365934,
+		1366859,
 		148
 	},
 	world_auto_plan_award = {
-		1366082,
+		1367007,
 		97
 	},
 	world_auto_plan_level = {
-		1366179,
+		1367104,
 		112
 	},
 	world_auto_plan_quantity = {
-		1366291,
+		1367216,
 		106
 	},
 	world_auto_plan_progress = {
-		1366397,
+		1367322,
 		100
 	},
 	world_auto_plan_cancel_tip = {
-		1366497,
+		1367422,
 		114
 	},
 	world_auto_plan_in_progress = {
-		1366611,
+		1367536,
 		112
 	},
 	world_auto_plan_error_tip1 = {
-		1366723,
+		1367648,
 		120
 	},
 	world_auto_plan_error_tip2 = {
-		1366843,
+		1367768,
 		123
 	},
 	world_auto_plan_error_tip3 = {
-		1366966,
+		1367891,
 		130
 	},
 	world_auto_plan_error_tip4 = {
-		1367096,
+		1368021,
 		169
 	},
 	world_auto_plan_error_tip5 = {
-		1367265,
+		1368190,
 		186
 	},
 	world_auto_plan_error_tip6 = {
-		1367451,
+		1368376,
 		334
 	},
 	world_auto_buy_unlock = {
-		1367785,
+		1368710,
 		156
 	},
 	world_auto_level_less_3 = {
-		1367941,
+		1368866,
 		97
 	},
 	world_auto_level_all = {
-		1368038,
+		1368963,
 		90
 	},
 	reverse_pacman_no_char = {
-		1368128,
+		1369053,
 		221
 	},
 	battlepass_main_tip_2610 = {
-		1368349,
+		1369274,
 		242
 	},
 	battlepass_main_help_2610 = {
-		1368591,
+		1369516,
 		2919
 	},
 	cruise_task_help_2610 = {
-		1371510,
+		1372435,
 		1217
 	},
 	cruise_title_2610 = {
-		1372727,
+		1373652,
 		110
 	},
 	act_remaster_colllect_progress = {
-		1372837,
+		1373762,
 		106
 	},
 	act_remaster_title = {
-		1372943,
+		1373868,
 		97
 	},
 	act_remaster_open_tip = {
-		1373040,
+		1373965,
 		315
 	},
 	act_remaster_active_erro = {
-		1373355,
+		1374280,
 		118
 	},
 	act_remaster_tip_1 = {
-		1373473,
+		1374398,
 		191
 	},
 	act_remaster_tip_2 = {
-		1373664,
+		1374589,
 		91
 	},
 	act_remaster_extend_time = {
-		1373755,
+		1374680,
 		114
 	},
 	act_remaster_time_desc = {
-		1373869,
+		1374794,
 		114
 	},
 	act_remaster_time_desc_with_hours = {
-		1373983,
+		1374908,
 		124
 	},
 	act_remaster_time_desc_with_hours_without_ch = {
-		1374107,
+		1375032,
 		128
 	},
 	outpost_20250904_Sidebar6 = {
-		1374235,
+		1375160,
 		101
 	},
 	ActivityRemasterCore_re6_1 = {
-		1374336,
+		1375261,
 		108
 	},
 	ActivityRemasterCore_re6_2 = {
-		1374444,
+		1375369,
 		108
 	},
 	ActivityRemasterCore_re6_3 = {
-		1374552,
+		1375477,
 		102
 	},
 	ActivityRemasterCore_re6_4 = {
-		1374654,
+		1375579,
 		108
 	},
 	ActivityRemasterCore_re6_5 = {
-		1374762,
+		1375687,
 		102
 	},
 	ActivityRemasterCore_re6_6 = {
-		1374864,
+		1375789,
 		98
 	},
 	ActivityRemasterCore_re5_1 = {
-		1374962,
+		1375887,
 		108
 	},
 	ActivityRemasterCore_re5_2 = {
-		1375070,
+		1375995,
 		108
 	},
 	ActivityRemasterCore_re5_3 = {
-		1375178,
+		1376103,
 		102
 	},
 	ActivityRemasterCore_re5_4 = {
-		1375280,
+		1376205,
 		105
 	},
 	ActivityRemasterCore_re5_5 = {
-		1375385,
+		1376310,
 		102
 	},
 	ActivityRemasterCore_re4_1 = {
-		1375487,
+		1376412,
 		108
 	},
 	ActivityRemasterCore_re4_2 = {
-		1375595,
+		1376520,
 		108
 	},
 	ActivityRemasterCore_re4_3 = {
-		1375703,
+		1376628,
 		102
 	},
 	ActivityRemasterCore_re4_4 = {
-		1375805,
+		1376730,
 		108
 	},
 	ActivityRemasterCore_re4_5 = {
-		1375913,
+		1376838,
 		102
 	},
 	ActivityRemasterCore_re4_6 = {
-		1376015,
+		1376940,
 		98
 	},
 	ActivityRemasterCore_re3_1 = {
-		1376113,
+		1377038,
 		108
 	},
 	ActivityRemasterCore_re3_2 = {
-		1376221,
+		1377146,
 		108
 	},
 	ActivityRemasterCore_re3_3 = {
-		1376329,
+		1377254,
 		102
 	},
 	ActivityRemasterCore_re3_4 = {
-		1376431,
+		1377356,
 		111
 	},
 	ActivityRemasterCore_re3_5 = {
-		1376542,
+		1377467,
 		102
 	},
 	ActivityRemasterCore_re2_1 = {
-		1376644,
+		1377569,
 		102
 	},
 	ActivityRemasterCore_re2_2 = {
-		1376746,
+		1377671,
 		102
 	},
 	ActivityRemasterCore_re2_3 = {
-		1376848,
+		1377773,
 		102
 	},
 	ActivityRemasterCore_re2_4 = {
-		1376950,
+		1377875,
 		102
 	},
 	ActivityRemasterCore_re2_5 = {
-		1377052,
+		1377977,
 		102
 	},
 	ActivityRemasterCore_re7_1 = {
-		1377154,
+		1378079,
 		108
 	},
 	ActivityRemasterCore_re7_2 = {
-		1377262,
+		1378187,
 		103
 	},
 	ActivityRemasterCore_award_preview_btn = {
-		1377365,
+		1378290,
 		114
 	},
 	ActivityRemasterCore_award_preview_title = {
-		1377479,
+		1378404,
 		128
 	},
 	ActivityRemasterCore_award_preview_ship = {
-		1377607,
+		1378532,
 		113
 	},
 	ActivityRemasterCore_award_preview_es = {
-		1377720,
+		1378645,
 		117
 	},
 	ActivityRemasterCore_award_preview_other = {
-		1377837,
+		1378762,
 		114
 	},
 	ActivityRemasterCore_award_own_desc = {
-		1377951,
+		1378876,
 		137
 	},
 	dorm3d_yuanchou_table = {
-		1378088,
+		1379013,
 		91
 	},
 	dorm3d_yuanchou_chair = {
-		1378179,
+		1379104,
 		91
 	},
 	dorm3d_yuanchou_bed = {
-		1378270,
+		1379195,
 		89
 	},
 	auto_download_tip = {
-		1378359,
+		1379284,
 		196
 	},
 	auto_download_btn = {
-		1378555,
+		1379480,
 		93
 	},
 	setting_download_basic_assets = {
-		1378648,
+		1379573,
 		111
 	},
 	setting_restart_download_btn = {
-		1378759,
+		1379684,
 		104
 	},
 	loading_flow_tip = {
-		1378863,
+		1379788,
 		142
 	},
 	formation_suggestion = {
-		1379005,
+		1379930,
 		96
 	},
 	formation_suggestion_tip = {
-		1379101,
+		1380026,
 		225
 	},
 	formation_suggestion_tip_title = {
-		1379326,
+		1380251,
 		106
 	},
 	formation_suggestion_any_type_ship = {
-		1379432,
+		1380357,
 		106
 	},
 	formation_suggestion_info_title = {
-		1379538,
+		1380463,
 		107
 	},
 	formation_suggestion_info_level = {
-		1379645,
+		1380570,
 		109
 	},
 	formation_suggestion_info_not_get = {
-		1379754,
+		1380679,
 		106
 	},
 	formation_suggestion_info_got = {
-		1379860,
+		1380785,
 		102
 	},
 	formation_suggestion_info_go_dock = {
-		1379962,
+		1380887,
 		109
 	},
 	formation_suggestion_info_equip_recommend = {
-		1380071,
+		1380996,
 		117
 	},
 	formation_suggestion_info_equip_transitional = {
-		1380188,
+		1381113,
 		120
 	},
 	formation_suggestion_info_equip_copy = {
-		1380308,
+		1381233,
 		115
 	},
 	formation_suggestion_info_equip_tip = {
-		1380423,
+		1381348,
 		184
 	},
 	formation_suggestion_info_back = {
-		1380607,
+		1381532,
 		112
 	},
 	formation_suggestion_info_obtain = {
-		1380719,
+		1381644,
 		113
 	},
 	formation_suggestion_info_level_recommend = {
-		1380832,
+		1381757,
 		122
 	},
 	formation_suggestion_prev_chapter = {
-		1380954,
+		1381879,
 		106
 	},
 	formation_suggestion_next_chapter = {
-		1381060,
+		1381985,
 		106
 	},
 	ActivityRemasterCoreActivityAdaptUI_TITLE = {
-		1381166,
+		1382091,
 		117
 	},
 	ActivityRemasterCoreActivityAdaptUI_TITLE_EN = {
-		1381283,
+		1382208,
 		116
 	},
 	ActivityRemaster_NoticeJump_AlreadySelected = {
-		1381399,
+		1382324,
 		192
 	},
 	HurricaneTreasureCoreActivityUI_subtitle_1 = {
-		1381591,
+		1382516,
 		124
 	},
 	skin_double_coupon_confirm = {
-		1381715,
+		1382640,
 		270
 	},
 	skin_double_coupon_tip = {
-		1381985,
+		1382910,
 		120
 	},
 	display_ship_get_repeat = {
-		1382105,
+		1383030,
 		106
 	},
 	trun_on_display_ship_get_repeat = {
-		1382211,
+		1383136,
 		122
 	},
 	trun_off_display_ship_get_repeat = {
-		1382333,
+		1383258,
 		148
 	},
 	resource_repair_tips1 = {
-		1382481,
+		1383406,
 		143
 	},
 	resource_repair_tips2 = {
-		1382624,
+		1383549,
 		157
 	},
 	resource_repair_tips3 = {
-		1382781,
+		1383706,
 		127
 	},
 	resource_repair_op1 = {
-		1382908,
+		1383833,
 		95
 	},
 	resource_repair_op2 = {
-		1383003,
+		1383928,
 		92
 	},
 	resource_repair_op3 = {
-		1383095,
+		1384020,
 		95
 	},
 	resource_repair_op4 = {
-		1383190,
+		1384115,
 		95
 	},
 	resource_repair_op5 = {
-		1383285,
+		1384210,
 		95
 	},
 	resource_repair_check = {
-		1383380,
+		1384305,
 		126
 	},
 	resource_repairing = {
-		1383506,
+		1384431,
 		123
 	},
 	resource_repair_report1 = {
-		1383629,
+		1384554,
 		122
 	},
 	resource_repair_report2 = {
-		1383751,
+		1384676,
 		116
 	},
 	resource_repair_report3 = {
-		1383867,
+		1384792,
 		116
 	},
 	resource_repair_finish_tips = {
-		1383983,
+		1384908,
 		124
 	},
 	windfog_skin_stroy_finish = {
-		1384107,
+		1385032,
 		116
 	},
 	icon_frame_prefix = {
-		1384223,
+		1385148,
 		90
 	},
 	chat_frame_prefix = {
-		1384313,
+		1385238,
 		90
 	},
 	PopularityVoteAwardMainTaskPanel_pt_progress = {
-		1384403,
+		1385328,
 		115
 	},
 	PopularityVoteAwardMainPage_title = {
-		1384518,
+		1385443,
 		122
 	},
 	PopularityVoteAwardMainPage_desc = {
-		1384640,
+		1385565,
 		384
 	},
 	guide_daily_battle_title = {
-		1385024,
+		1385949,
 		100
 	},
 	guide_daily_battle_subtitle = {
-		1385124,
+		1386049,
 		103
 	},
 	guide_daily_battle_tips = {
-		1385227,
+		1386152,
 		151
 	},
 	guide_build_limit_title = {
-		1385378,
+		1386303,
 		99
 	},
 	guide_build_limit_tips = {
-		1385477,
+		1386402,
 		120
 	},
 	guide_build_title = {
-		1385597,
+		1386522,
 		87
 	},
 	guide_build_tips = {
-		1385684,
+		1386609,
 		128
 	},
 	guide_trade_title = {
-		1385812,
+		1386737,
 		96
 	},
 	guide_trade_tips = {
-		1385908,
+		1386833,
 		135
 	},
 	guide_skin_shop_title = {
-		1386043,
+		1386968,
 		97
 	},
 	guide_skin_shop_tips = {
-		1386140,
+		1387065,
 		102
 	},
 	guide_exercise_title = {
-		1386242,
+		1387167,
 		90
 	},
 	guide_exercise_tips = {
-		1386332,
+		1387257,
 		113
 	},
 	guide_minigame_title = {
-		1386445,
+		1387370,
 		93
 	},
 	guide_minigame_tips = {
-		1386538,
+		1387463,
 		119
 	},
 	guide_cruise_title = {
-		1386657,
+		1387582,
 		94
 	},
 	guide_cruise_tips = {
-		1386751,
+		1387676,
 		134
 	},
 	guide_technology_title = {
-		1386885,
+		1387810,
 		101
 	},
 	guide_technology_tips = {
-		1386986,
+		1387911,
 		137
 	},
 	guide_naval_academy_title = {
-		1387123,
+		1388048,
 		101
 	},
 	guide_naval_academy_tips = {
-		1387224,
+		1388149,
 		115
 	},
 	guide_equipment_title = {
-		1387339,
+		1388264,
 		97
 	},
 	guide_equipment_tips = {
-		1387436,
+		1388361,
 		111
 	},
 	guide_main_title = {
-		1387547,
+		1388472,
 		86
 	},
 	guide_main_tips = {
-		1387633,
+		1388558,
 		124
 	},
 	guide_world_title = {
-		1387757,
+		1388682,
 		93
 	},
 	guide_world_tips = {
-		1387850,
+		1388775,
 		125
 	},
 	manuals_dont_remind_today = {
-		1387975,
+		1388900,
 		107
 	},
 	guide_activity_title = {
-		1388082,
+		1389007,
 		96
 	},
 	guide_skin_activity_title = {
-		1388178,
+		1389103,
 		101
 	},
 	guide_limited_activity_title = {
-		1388279,
+		1389204,
 		104
 	},
 	guide_normal_activity_title = {
-		1388383,
+		1389308,
 		103
 	},
 	word_reward_preview = {
-		1388486,
+		1389411,
 		95
 	},
 	guide_activity_link = {
-		1388581,
+		1389506,
 		89
 	},
 	SkinDiscountHelp_BlackFriday2026 = {
-		1388670,
+		1389595,
 		599
 	},
 	blackfriday_cruise_title_1119 = {
-		1389269,
+		1390194,
 		121
 	},
 	blackfriday_battlepass_main_help_1119 = {
-		1389390,
+		1390315,
 		2348
 	},
 	blackfriday_cruise_task_help_1119 = {
-		1391738,
+		1392663,
 		647
 	},
 	blackfriday_luckybag_172 = {
-		1392385,
+		1393310,
 		217
 	},
 	blackfriday_luckybag_177 = {
-		1392602,
+		1393527,
 		228
 	},
 	exchange_op = {
-		1392830,
+		1393755,
 		90
 	},
 	exchange_op1 = {
-		1392920,
+		1393845,
 		111
 	},
 	twopointfive_role_name_1 = {
-		1393031,
+		1393956,
 		126
 	},
 	twopointfive_role_name_2 = {
-		1393157,
+		1394082,
 		126
 	},
 	combatUI_stick_set = {
-		1393283,
+		1394208,
 		118
 	},
 	battlepass_main_tip_2612 = {
-		1393401,
+		1394326,
 		244
 	},
 	battlepass_main_help_2612 = {
-		1393645,
+		1394570,
 		2932
 	},
 	cruise_task_help_2612 = {
-		1396577,
+		1397502,
 		1216
 	},
 	cruise_title_2612 = {
-		1397793,
+		1398718,
 		110
 	},
 	guaitan_story_reward_count = {
-		1397903,
+		1398828,
 		142
 	},
 	auto_chapter_unlock_tip_series = {
-		1398045,
+		1398970,
 		152
 	},
 	easter_egg_complate = {
-		1398197,
-		83
+		1399122,
+		95
 	},
 	easter_egg_tips = {
-		1398280,
-		79
+		1399217,
+		158
 	},
 	entrance_maintain = {
-		1398359,
+		1399375,
 		114
 	},
 	world_task_get = {
-		1398473,
+		1399489,
 		84
 	},
 	world_task_view = {
-		1398557,
+		1399573,
 		85
 	},
 	world_task_all = {
-		1398642,
+		1399658,
 		90
 	},
 	world_task_main = {
-		1398732,
+		1399748,
 		91
 	},
 	world_task_notask = {
-		1398823,
+		1399839,
 		123
 	},
 	zhenli_series_help = {
-		1398946,
+		1399962,
 		1308
 	},
 	auto_battle_series_tip = {
-		1400254,
+		1401270,
 		195
 	},
 	auto_battle_series_finish_tip = {
-		1400449,
+		1401465,
 		196
 	},
 	auto_chapter_unlock_tip_series_multi = {
-		1400645,
+		1401661,
 		134
 	},
 	blackfriday_battlepass_main_help_1210 = {
-		1400779,
+		1401795,
 		2099
 	},
 	monthsign_timer = {
-		1402878,
+		1403894,
 		158
 	},
 	world_shop_purchase_count = {
-		1403036,
+		1404052,
 		101
 	},
 	winter_luckybag_9025 = {
-		1403137,
+		1404153,
 		243
 	},
 	winter_luckybag_9026 = {
-		1403380,
+		1404396,
 		243
 	},
 	winter_luckybag_9027 = {
-		1403623,
+		1404639,
 		243
 	},
 	["261210_story_title"] = {
-		1403866,
+		1404882,
 		94
 	},
 	["261210_story_title_en"] = {
-		1403960,
+		1404976,
 		108
+	},
+	npc_time_tip = {
+		1405084,
+		134
+	},
+	npc_time_over = {
+		1405218,
+		141
+	},
+	npc_time_skip_btn_txt = {
+		1405359,
+		97
+	},
+	npc_time_over_and_replace = {
+		1405456,
+		143
+	},
+	cg_skin_shop_buy_time_out = {
+		1405599,
+		132
+	},
+	cg_skin_toggle_item = {
+		1405731,
+		89
+	},
+	cg_skin_title = {
+		1405820,
+		83
+	},
+	chapter_tip_change_special_on = {
+		1405903,
+		116
+	},
+	chapter_tip_change_special_off = {
+		1406019,
+		151
+	},
+	chapter_tip_change_special_ban = {
+		1406170,
+		127
+	},
+	kongxiang_activity_end_prompt = {
+		1406297,
+		130
+	},
+	CarRacingGame_Pause_Text = {
+		1406427,
+		100
+	},
+	CarRacingGame_Leave_Text = {
+		1406527,
+		152
+	},
+	CarRacingGame_Settlement_This_Text = {
+		1406679,
+		110
+	},
+	CarRacingGame_Settlement_best_Text = {
+		1406789,
+		110
+	},
+	CarRacingGame_Settlement_Time_Text = {
+		1406899,
+		116
+	},
+	carracing_minigame_ranktext = {
+		1407015,
+		103
+	},
+	carracing_minigame_timetext = {
+		1407118,
+		103
+	},
+	carracing_minigame_ranktip = {
+		1407221,
+		133
+	},
+	carracing_minigame_help = {
+		1407354,
+		574
+	},
+	carracing_minigame_own_rank = {
+		1407928,
+		103
+	},
+	BlackSunSkinMagazinePage_tip = {
+		1408031,
+		131
 	}
 }

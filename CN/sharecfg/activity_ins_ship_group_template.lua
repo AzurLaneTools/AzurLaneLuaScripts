@@ -728,7 +728,13 @@ pg.activity_ins_ship_group_template.all = {
 	118002,
 	70213,
 	70510,
-	70511
+	70511,
+	80205,
+	90115,
+	89905,
+	80110,
+	80504,
+	90116
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_ship_group_template = {}
@@ -7281,6 +7287,60 @@ end)()
 		background = "",
 		sculpture = "maliyahuanghou",
 		nationality = 7,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[80205] = {
+		ship_group = 80205,
+		name = "Georges Leygues",
+		background = "",
+		sculpture = "qiaozhilaige",
+		nationality = 8,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[90115] = {
+		ship_group = 90115,
+		name = "Cassard",
+		background = "",
+		sculpture = "kasaer",
+		nationality = 9,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[89905] = {
+		ship_group = 89905,
+		name = "Orage",
+		background = "",
+		sculpture = "baofengyu",
+		nationality = 8,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[80110] = {
+		ship_group = 80110,
+		name = "Le Fantasque",
+		background = "",
+		sculpture = "kongxiang",
+		nationality = 8,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[80504] = {
+		ship_group = 80504,
+		name = "Normandie",
+		background = "",
+		sculpture = "nuomandi",
+		nationality = 8,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[90116] = {
+		ship_group = 90116,
+		name = "Chevalier Paul",
+		background = "",
+		sculpture = "qishibaoluo",
+		nationality = 9,
 		type = 1,
 		sculpture_ii = ""
 	}

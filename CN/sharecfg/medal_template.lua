@@ -138,7 +138,8 @@ pg.medal_template.all = {
 	200221,
 	200231,
 	200241,
-	200251
+	200251,
+	200261
 }
 pg.base = pg.base or {}
 pg.base.medal_template = {}
@@ -3112,6 +3113,27 @@ end)()
 		rank = 1,
 		id = 200251,
 		explain1 = "「真理学院的转校生」",
+		explain2 = "活动纪念"
+	}
+	pg.base.medal_template[200261] = {
+		target_id = "51227",
+		name = "交汇点战役纪念勋章",
+		target_num = 8,
+		type = 0,
+		is_out_of_print = 0,
+		count_inherit = 0,
+		desc = "碧蓝航线指挥部颁发的纪念勋章，纪念那场拯救了实验场SQ-3770的伟大胜利。故事的最后，主角与同伴们胜利了。",
+		next = 0,
+		icon = "9261",
+		page = 2,
+		target_type = 131,
+		start = 0,
+		hide = 0,
+		label = "l_9261",
+		condition = "收集8个「致我的主角」纪念贴纸。",
+		rank = 1,
+		id = 200261,
+		explain1 = "「致我的主角」",
 		explain2 = "活动纪念"
 	}
 end)()

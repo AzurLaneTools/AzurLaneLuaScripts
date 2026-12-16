@@ -3027,6 +3027,41 @@ pg.activity_shop_template.all = {
 	4430,
 	4431,
 	4432,
+	4501,
+	4502,
+	4503,
+	4504,
+	4505,
+	4506,
+	4507,
+	4508,
+	4509,
+	4510,
+	4511,
+	4512,
+	4513,
+	4514,
+	4515,
+	4516,
+	4517,
+	4518,
+	4519,
+	4520,
+	4521,
+	4522,
+	4523,
+	4524,
+	4525,
+	4526,
+	4527,
+	4528,
+	4529,
+	4530,
+	4531,
+	4532,
+	4533,
+	4534,
+	4535,
 	10000,
 	10001,
 	10002,
@@ -3768,6 +3803,9 @@ pg.activity_shop_template.get_id_list_by_commodity_type = {
 		4225,
 		4430,
 		4431,
+		4503,
+		4533,
+		4534,
 		100025,
 		100026,
 		100060,
@@ -6069,6 +6107,29 @@ pg.activity_shop_template.get_id_list_by_commodity_type = {
 		4428,
 		4429,
 		4432,
+		4506,
+		4512,
+		4513,
+		4514,
+		4515,
+		4516,
+		4517,
+		4518,
+		4519,
+		4520,
+		4521,
+		4522,
+		4523,
+		4524,
+		4525,
+		4526,
+		4527,
+		4528,
+		4529,
+		4530,
+		4531,
+		4532,
+		4535,
 		10003,
 		10004,
 		10005,
@@ -6702,6 +6763,8 @@ pg.activity_shop_template.get_id_list_by_commodity_type = {
 		4172,
 		4175,
 		4401,
+		4502,
+		4505,
 		10027,
 		10032,
 		10033,
@@ -6914,6 +6977,8 @@ pg.activity_shop_template.get_id_list_by_commodity_type = {
 		4159,
 		4160,
 		4161,
+		4501,
+		4504,
 		100003,
 		100038,
 		100074,
@@ -6977,6 +7042,11 @@ pg.activity_shop_template.get_id_list_by_commodity_type = {
 		4009,
 		4010,
 		4011,
+		4507,
+		4508,
+		4509,
+		4510,
+		4511,
 		100033,
 		100034,
 		100035,
@@ -52734,6 +52804,554 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
+	pg.base.activity_shop_template[4501] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 200,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 66143,
+		commodity_type = 8,
+		resource_type = 66142,
+		id = 4501,
+		commodity_id_list_show = 0,
+		order = 0,
+		limit_args = {
+			{
+				"npc",
+				51228,
+				1
+			}
+		}
+	}
+	pg.base.activity_shop_template[4502] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 801101,
+		commodity_type = 4,
+		resource_type = 66142,
+		id = 4502,
+		commodity_id_list_show = 0,
+		order = 0,
+		limit_args = {
+			{
+				"npc",
+				51228,
+				0
+			}
+		}
+	}
+	pg.base.activity_shop_template[4503] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 1,
+		num_limit = 350,
+		activity = 51216,
+		num = 100,
+		commodity_id = 1,
+		limit_args = "",
+		commodity_type = 1,
+		resource_type = 66142,
+		id = 4503,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4504] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 150,
+		num_limit = 500,
+		activity = 51216,
+		num = 1,
+		commodity_id = 66142,
+		limit_args = "",
+		commodity_type = 8,
+		resource_type = 66141,
+		id = 4504,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4505] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 8000,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 9705111,
+		limit_args = "",
+		commodity_type = 4,
+		resource_type = 66141,
+		id = 4505,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4506] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 4,
+		activity = 51216,
+		num = 1,
+		commodity_id = 21069,
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4506,
+		commodity_id_list_show = 0,
+		order = 0,
+		limit_args = {
+			{
+				3,
+				970511,
+				1,
+				{
+					2,
+					21000,
+					10
+				}
+			}
+		}
+	}
+	pg.base.activity_shop_template[4507] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 3111,
+		limit_args = "",
+		commodity_type = 9,
+		resource_type = 66141,
+		id = 4507,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4508] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 3112,
+		limit_args = "",
+		commodity_type = 9,
+		resource_type = 66141,
+		id = 4508,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4509] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 3113,
+		limit_args = "",
+		commodity_type = 9,
+		resource_type = 66141,
+		id = 4509,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4510] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 3114,
+		limit_args = "",
+		commodity_type = 9,
+		resource_type = 66141,
+		id = 4510,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4511] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 1,
+		activity = 51216,
+		num = 1,
+		commodity_id = 3115,
+		limit_args = "",
+		commodity_type = 9,
+		resource_type = 66141,
+		id = 4511,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4512] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2000,
+		num_limit = 10,
+		activity = 51216,
+		num = 1,
+		commodity_id = 30391,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4512,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4513] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 10,
+		activity = 51216,
+		num = 100,
+		commodity_id = 15008,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4513,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4514] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 1000,
+		num_limit = 5,
+		activity = 51216,
+		num = 10,
+		commodity_id = 15012,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4514,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4515] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 500,
+		num_limit = 30,
+		activity = 51216,
+		num = 1,
+		commodity_id = 42080,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4515,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4516] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 1000,
+		num_limit = 10,
+		activity = 51216,
+		num = 1,
+		commodity_id = 42086,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4516,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4517] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 250,
+		num_limit = 10,
+		activity = 51216,
+		num = 1,
+		commodity_id = 20011,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4517,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4518] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 500,
+		num_limit = 5,
+		activity = 51216,
+		num = 1,
+		commodity_id = 20012,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4518,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4519] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 3000,
+		num_limit = 2,
+		activity = 51216,
+		num = 1,
+		commodity_id = 20013,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4519,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4520] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 5,
+		activity = 51216,
+		num = 1,
+		commodity_id = 15014,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4520,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4521] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 90,
+		num_limit = 50,
+		activity = 51216,
+		num = 1,
+		commodity_id = 15016,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4521,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4522] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 600,
+		num_limit = 10,
+		activity = 51216,
+		num = 1,
+		commodity_id = 15020,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4522,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4523] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 2500,
+		num_limit = 2,
+		activity = 51216,
+		num = 1,
+		commodity_id = 15021,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4523,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4524] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 4,
+		activity = 51216,
+		num = 1,
+		commodity_id = 30014,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4524,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4525] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 4,
+		activity = 51216,
+		num = 1,
+		commodity_id = 30024,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4525,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4526] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 4,
+		activity = 51216,
+		num = 1,
+		commodity_id = 30034,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4526,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4527] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 300,
+		num_limit = 4,
+		activity = 51216,
+		num = 1,
+		commodity_id = 30044,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4527,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4528] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 30,
+		num_limit = 30,
+		activity = 51216,
+		num = 1,
+		commodity_id = 17003,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4528,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4529] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 30,
+		num_limit = 30,
+		activity = 51216,
+		num = 1,
+		commodity_id = 17013,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4529,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4530] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 30,
+		num_limit = 30,
+		activity = 51216,
+		num = 1,
+		commodity_id = 17023,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4530,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4531] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 30,
+		num_limit = 30,
+		activity = 51216,
+		num = 1,
+		commodity_id = 17033,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4531,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4532] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 30,
+		num_limit = 30,
+		activity = 51216,
+		num = 1,
+		commodity_id = 17043,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4532,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4533] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 500,
+		num_limit = 5,
+		activity = 51216,
+		num = 2000,
+		commodity_id = 1,
+		limit_args = "",
+		commodity_type = 1,
+		resource_type = 66141,
+		id = 4533,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4534] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 450,
+		num_limit = 5,
+		activity = 51216,
+		num = 1000,
+		commodity_id = 2,
+		limit_args = "",
+		commodity_type = 1,
+		resource_type = 66141,
+		id = 4534,
+		commodity_id_list_show = 0,
+		order = 0
+	}
+	pg.base.activity_shop_template[4535] = {
+		commodity_id_list = "",
+		resource_category = 8,
+		resource_num = 15,
+		num_limit = 100,
+		activity = 51216,
+		num = 1,
+		commodity_id = 50001,
+		limit_args = "",
+		commodity_type = 2,
+		resource_type = 66141,
+		id = 4535,
+		commodity_id_list_show = 0,
+		order = 0
+	}
 	pg.base.activity_shop_template[10000] = {
 		commodity_id_list = "",
 		resource_category = 2,
@@ -53349,6 +53967,8 @@ end)()
 		commodity_id_list_show = 0,
 		order = 5
 	}
+end)()
+(function ()
 	pg.base.activity_shop_template[10041] = {
 		commodity_id_list = "",
 		resource_category = 2,
@@ -53874,8 +54494,6 @@ end)()
 		commodity_id_list_show = 0,
 		order = 4
 	}
-end)()
-(function ()
 	pg.base.activity_shop_template[10076] = {
 		commodity_id_list = "",
 		resource_category = 2,
@@ -55016,6 +55634,8 @@ end)()
 		commodity_id_list_show = 0,
 		order = 1
 	}
+end)()
+(function ()
 	pg.base.activity_shop_template[11007] = {
 		commodity_id_list = "",
 		resource_category = 2,
@@ -55562,8 +56182,6 @@ end)()
 		commodity_id_list_show = 0,
 		order = 6
 	}
-end)()
-(function ()
 	pg.base.activity_shop_template[12005] = {
 		commodity_id_list = "",
 		resource_category = 2,
@@ -57494,6 +58112,8 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
+end)()
+(function ()
 	pg.base.activity_shop_template[100016] = {
 		commodity_id_list = "",
 		resource_category = 8,
@@ -58030,8 +58650,6 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
-end)()
-(function ()
 	pg.base.activity_shop_template[100054] = {
 		commodity_id_list = "",
 		resource_category = 8,
@@ -59029,6 +59647,8 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
+end)()
+(function ()
 	pg.base.activity_shop_template[100131] = {
 		commodity_id_list = "",
 		resource_category = 8,
@@ -59565,8 +60185,6 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
-end)()
-(function ()
 	pg.base.activity_shop_template[100168] = {
 		commodity_id_list = "",
 		resource_category = 8,
@@ -60542,6 +61160,8 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
+end)()
+(function ()
 	pg.base.activity_shop_template[100251] = {
 		commodity_id_list = "",
 		resource_category = 8,
@@ -61078,8 +61698,6 @@ end)()
 		commodity_id_list_show = 0,
 		order = 0
 	}
-end)()
-(function ()
 	pg.base.activity_shop_template[100295] = {
 		commodity_id_list = "",
 		resource_category = 8,

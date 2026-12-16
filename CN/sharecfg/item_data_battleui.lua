@@ -32,7 +32,8 @@ pg.item_data_battleui.all = {
 	208,
 	209,
 	210,
-	211
+	211,
+	212
 }
 pg.base = pg.base or {}
 pg.base.item_data_battleui = {}
@@ -501,6 +502,23 @@ pg.base.item_data_battleui = {}
 		desc = "轻盈羽毛随光飘落，闪耀光环点亮舞台。幕后也好、台前也罢，请尽情捕捉天使降临的每一个瞬间！",
 		id = 211,
 		icon = "211",
+		scene = {},
+		rare_display = {
+			1,
+			2,
+			3
+		}
+	}
+	pg.base.item_data_battleui[212] = {
+		name = "巧遇心意",
+		key = "SkinElite_20261216",
+		display_icon = "ui_212",
+		unlock = "巧遇心意战斗主题礼包获取",
+		is_unlock = 1,
+		rare = 4,
+		desc = "浓郁巧香点亮画面，将温柔惊喜和甜蜜氛围缓缓展开。怦然心动，此刻正在融化。",
+		id = 212,
+		icon = "212",
 		scene = {},
 		rare_display = {
 			1,

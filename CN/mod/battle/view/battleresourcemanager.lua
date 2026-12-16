@@ -22,6 +22,7 @@ slot4.Init = function(slot0)
 	slot0._resCacheList = {}
 	slot0._allPool = {}
 	slot0._ob2Pool = {}
+	slot0._pendingFXLoads = {}
 	slot1 = GameObject()
 
 	slot1:SetActive(false)
@@ -51,6 +52,7 @@ slot4.Clear = function(slot0)
 	slot0._resCacheList = {}
 	slot0._ob2Pool = {}
 	slot0._allPool = {}
+	slot0._pendingFXLoads = {}
 
 	Object.Destroy(slot0._poolRoot)
 
@@ -281,42 +283,64 @@ slot4.InstBullet = function(slot0, slot1, slot2)
 end
 
 slot4.InstFX = function(slot0, slot1, slot2)
+	slot3 = slot0.GetFXPath(slot1)
 	slot4 = nil
+	slot6 = slot0._resCacheList[slot3]
 
-	if slot0._allPool[slot0.GetFXPath(slot1)] then
+	if slot0._allPool[slot3] then
 		slot4 = slot0:popPool(slot5, slot2)
-	elseif slot0._resCacheList[slot3] ~= nil then
-		slot0:InitPool(slot3, slot0._resCacheList[slot3])
+	elseif slot6 ~= nil and not IsNil(slot6) then
+		slot0:InitPool(slot3, slot6)
 
 		slot4 = slot0:popPool(slot0._allPool[slot3], slot2)
 	else
-		LoadAnyAsync(slot3, "", nil, function (slot0)
-			if not uv0._poolRoot then
-				PoolUtil.Destroy(slot0)
-
-				return
-			else
-				assert(slot0, "特效资源加载失败：" .. uv1)
-				uv0:InitPool(uv2, slot0)
-			end
-		end)
-
-		slot4 = GameObject(slot1 .. "临时假obj")
-
-		slot4:SetActive(false)
-
-		slot0._resCacheList[slot3] = slot4
-	end
-
-	if tf(slot4):Find("bullet") and slot6:GetComponent(typeof(SpineAnim)) then
-		slot7 = slot6:GetComponent(typeof(SpineAnim))
-		slot9 = "normal"
-
-		if slot6:GetComponent("SkeletonRenderer") then
-			slot9 = SpineAnimUtil.GetCharAnimDirect(slot8, math.sign(slot6.localScale.x), "normal")
+		if slot6 ~= nil then
+			slot0._resCacheList[slot3] = nil
 		end
 
-		slot7:SetAction(slot9, 0, false)
+		if not slot0._pendingFXLoads[slot3] then
+			slot8 = slot0._poolRoot
+			slot0._pendingFXLoads[slot3] = {}
+
+			LoadAnyAsync(slot3, "", nil, function (slot0)
+				if uv0._pendingFXLoads[uv1] ~= uv2 or uv0._poolRoot ~= uv3 then
+					PoolUtil.Destroy(slot0)
+
+					return
+				end
+
+				uv0._pendingFXLoads[uv1] = nil
+
+				if not uv3 then
+					PoolUtil.Destroy(slot0)
+
+					return
+				end
+
+				assert(slot0, "特效资源加载失败：" .. uv4)
+
+				if uv0._allPool[uv1] then
+					PoolUtil.Destroy(slot0)
+				else
+					uv0._resCacheList[uv1] = slot0
+
+					uv0:InitPool(uv1, slot0)
+				end
+			end)
+		end
+
+		GameObject(slot1 .. "临时假obj"):SetActive(false)
+	end
+
+	if tf(slot4):Find("bullet") and slot7:GetComponent(typeof(SpineAnim)) then
+		slot8 = slot7:GetComponent(typeof(SpineAnim))
+		slot10 = "normal"
+
+		if slot7:GetComponent("SkeletonRenderer") then
+			slot10 = SpineAnimUtil.GetCharAnimDirect(slot9, math.sign(slot7.localScale.x), "normal")
+		end
+
+		slot8:SetAction(slot10, 0, false)
 	end
 
 	return slot4
@@ -383,6 +407,21 @@ slot4.InstGridmanSkillUI = function(slot0)
 	slot0._ob2Pool[slot2] = slot1
 
 	return slot2
+end
+
+slot4.InstSkillFloatSpecialUI = function(slot0, slot1)
+	if not slot0._allPool[uv0.GetUIPath(slot1)] then
+		slot4 = slot0._resCacheList[slot2]
+
+		assert(slot4, "特殊技能弹条资源未预加载：" .. slot2)
+
+		slot0._allPool[slot2] = pg.Pool.New(slot0._poolRoot.transform, slot4, 1, 20, false, false):InitSize()
+	end
+
+	slot4 = slot3:GetObject()
+	slot0._ob2Pool[slot4] = slot3
+
+	return slot4
 end
 
 slot4.InstReisalinAPUI = function(slot0)
@@ -745,6 +784,8 @@ slot4.InitPool = function(slot0, slot1, slot2)
 		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 7, 20, false, false):InitSize()
 	elseif slot1 == "UI/combatgridmanskillfloat" then
 		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
+	elseif slot1 == "UI/CombatSkillFloatSpecial" then
+		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/combatreisalinapui" then
 		slot0._allPool[slot1] = pg.Pool.New(slot4, slot2, 1, 20, false, false):InitSize()
 	elseif slot1 == "UI/combatyumiamanaui" then
@@ -1007,54 +1048,54 @@ slot4.GetEnemyResource = function(slot0)
 	return slot1
 end
 
-slot4.GetWeaponResource = function(slot0, slot1)
-	slot2 = {}
+slot4.GetWeaponResource = function(slot0, slot1, slot2)
+	slot3 = {}
 
 	if slot0 == -1 then
-		return slot2
+		return slot3
 	end
 
-	if uv0.GetWeaponPropertyDataFromID(slot0).type == uv1.EquipmentType.MAIN_CANNON or slot3.type == uv1.EquipmentType.SUB_CANNON or slot3.type == uv1.EquipmentType.TORPEDO or slot3.type == uv1.EquipmentType.ANTI_AIR or slot3.type == uv1.EquipmentType.ANTI_SEA or slot3.type == uv1.EquipmentType.POINT_HIT_AND_LOCK or slot3.type == uv1.EquipmentType.MANUAL_METEOR or slot3.type == uv1.EquipmentType.BOMBER_PRE_CAST_ALERT or slot3.type == uv1.EquipmentType.DEPTH_CHARGE or slot3.type == uv1.EquipmentType.MANUAL_TORPEDO or slot3.type == uv1.EquipmentType.DISPOSABLE_TORPEDO or slot3.type == uv1.EquipmentType.MANUAL_AAMISSILE or slot3.type == uv1.EquipmentType.BEAM or slot3.type == uv1.EquipmentType.SPACE_LASER or slot3.type == uv1.EquipmentType.FLEET_RANGE_ANTI_AIR or slot3.type == uv1.EquipmentType.MANUAL_MISSILE or slot3.type == uv1.EquipmentType.AUTO_MISSILE or slot3.type == uv1.EquipmentType.MISSILE then
-		for slot7, slot8 in ipairs(slot3.bullet_ID) do
-			for slot13, slot14 in ipairs(uv2.GetBulletResource(slot8, slot1)) do
-				slot2[#slot2 + 1] = slot14
+	if uv0.GetWeaponPropertyDataFromID(slot0).type == uv1.EquipmentType.MAIN_CANNON or slot4.type == uv1.EquipmentType.SUB_CANNON or slot4.type == uv1.EquipmentType.TORPEDO or slot4.type == uv1.EquipmentType.ANTI_AIR or slot4.type == uv1.EquipmentType.ANTI_SEA or slot4.type == uv1.EquipmentType.POINT_HIT_AND_LOCK or slot4.type == uv1.EquipmentType.MANUAL_METEOR or slot4.type == uv1.EquipmentType.BOMBER_PRE_CAST_ALERT or slot4.type == uv1.EquipmentType.DEPTH_CHARGE or slot4.type == uv1.EquipmentType.MANUAL_TORPEDO or slot4.type == uv1.EquipmentType.DISPOSABLE_TORPEDO or slot4.type == uv1.EquipmentType.MANUAL_AAMISSILE or slot4.type == uv1.EquipmentType.BEAM or slot4.type == uv1.EquipmentType.SPACE_LASER or slot4.type == uv1.EquipmentType.FLEET_RANGE_ANTI_AIR or slot4.type == uv1.EquipmentType.MANUAL_MISSILE or slot4.type == uv1.EquipmentType.AUTO_MISSILE or slot4.type == uv1.EquipmentType.MISSILE then
+		for slot8, slot9 in ipairs(slot4.bullet_ID) do
+			for slot14, slot15 in ipairs(uv2.GetBulletResource(slot9, slot1, slot2)) do
+				slot3[#slot3 + 1] = slot15
 			end
 		end
-	elseif slot3.type == uv1.EquipmentType.INTERCEPT_AIRCRAFT or slot3.type == uv1.EquipmentType.STRIKE_AIRCRAFT then
-		slot2 = uv2.GetAircraftResource(slot0, nil, slot1)
-	elseif slot3.type == uv1.EquipmentType.PREVIEW_ARICRAFT then
-		for slot7, slot8 in ipairs(slot3.bullet_ID) do
-			slot2 = uv2.GetAircraftResource(slot8, nil, slot1)
+	elseif slot4.type == uv1.EquipmentType.INTERCEPT_AIRCRAFT or slot4.type == uv1.EquipmentType.STRIKE_AIRCRAFT then
+		slot3 = uv2.GetAircraftResource(slot0, nil, slot1)
+	elseif slot4.type == uv1.EquipmentType.PREVIEW_ARICRAFT then
+		for slot8, slot9 in ipairs(slot4.bullet_ID) do
+			slot3 = uv2.GetAircraftResource(slot9, nil, slot1)
 		end
 	end
 
-	if slot3.type == uv1.EquipmentType.FLEET_RANGE_ANTI_AIR then
-		for slot8, slot9 in ipairs(uv2.GetBulletResource(uv3.AntiAirConfig.RangeBulletID)) do
-			slot2[#slot2 + 1] = slot9
+	if slot4.type == uv1.EquipmentType.FLEET_RANGE_ANTI_AIR then
+		for slot9, slot10 in ipairs(uv2.GetBulletResource(uv3.AntiAirConfig.RangeBulletID)) do
+			slot3[#slot3 + 1] = slot10
 		end
 	end
 
-	slot4 = nil
+	slot5 = nil
 
 	if slot1 and slot1 ~= 0 then
-		slot4 = uv4.Battle.BattleDataFunction.GetEquipSkinDataFromID(slot1)
+		slot5 = uv4.Battle.BattleDataFunction.GetEquipSkinDataFromID(slot1)
 	end
 
-	if slot4 and slot4.fire_fx_name ~= "" then
-		slot2[#slot2 + 1] = uv2.GetFXPath(slot4.fire_fx_name)
+	if slot5 and slot5.fire_fx_name ~= "" then
+		slot3[#slot3 + 1] = uv2.GetFXPath(slot5.fire_fx_name)
 	else
-		slot2[#slot2 + 1] = uv2.GetFXPath(slot3.fire_fx)
+		slot3[#slot3 + 1] = uv2.GetFXPath(slot4.fire_fx)
 	end
 
-	if slot3.precast_param.fx then
-		slot2[#slot2 + 1] = uv2.GetFXPath(slot3.precast_param.fx)
+	if slot4.precast_param.fx then
+		slot3[#slot3 + 1] = uv2.GetFXPath(slot4.precast_param.fx)
 	end
 
-	if slot4 and slot4.orbit_combat ~= "" then
-		slot2[#slot2 + 1] = uv2.GetOrbitPath(slot5)
+	if slot5 and slot5.orbit_combat ~= "" then
+		slot3[#slot3 + 1] = uv2.GetOrbitPath(slot6)
 	end
 
-	return slot2
+	return slot3
 end
 
 slot4.GetEquipResource = function(slot0, slot1, slot2)
@@ -1088,67 +1129,79 @@ slot4.GetEquipResource = function(slot0, slot1, slot2)
 	return slot3
 end
 
-slot4.GetBulletResource = function(slot0, slot1)
-	slot2 = {}
-	slot3 = nil
+slot4.GetBulletResource = function(slot0, slot1, slot2)
+	slot3 = {}
+	slot2 = slot2 or {}
+	slot4 = nil
 
 	if slot1 ~= nil and slot1 ~= 0 then
-		slot3 = uv0.GetEquipSkinDataFromID(slot1)
+		slot4 = uv0.GetEquipSkinDataFromID(slot1)
 	end
 
-	slot4 = uv0.GetBulletTmpDataFromID(slot0)
-	slot5 = nil
-
-	if slot3 then
-		slot5 = slot3.bullet_name
-
-		if slot3.mirror == 1 then
-			slot2[#slot2 + 1] = uv1.GetBulletPath(slot5 .. uv2.Battle.BattleBulletUnit.MIRROR_RES)
-		end
-	else
-		slot5 = slot4.modle_ID
-	end
-
-	if slot4.type == uv3.BulletType.BEAM or slot4.type == uv3.BulletType.SPACE_LASER or slot4.type == uv3.BulletType.MISSILE or slot4.type == uv3.BulletType.ELECTRIC_ARC then
-		slot2[#slot2 + 1] = uv1.GetFXPath(slot4.modle_ID)
-	else
-		slot2[#slot2 + 1] = uv1.GetBulletPath(slot5)
-	end
-
-	if slot4.extra_param.mirror then
-		slot2[#slot2 + 1] = uv1.GetBulletPath(slot5 .. uv2.Battle.BattleBulletUnit.MIRROR_RES)
-	end
-
+	slot5 = uv0.GetBulletTmpDataFromID(slot0)
 	slot6 = nil
-	slot2[#slot2 + 1] = uv1.GetFXPath((not slot3 or slot3.hit_fx_name == "" or slot3.hit_fx_name) and slot4.hit_fx)
-	slot2[#slot2 + 1] = uv1.GetFXPath(slot4.miss_fx)
-	slot2[#slot2 + 1] = uv1.GetFXPath(slot4.alert_fx)
 
-	if slot4.extra_param.area_FX then
-		slot2[#slot2 + 1] = uv1.GetFXPath(slot4.extra_param.area_FX)
+	if slot4 then
+		slot6 = slot4.bullet_name
+
+		if slot4.mirror == 1 then
+			slot3[#slot3 + 1] = uv1.GetBulletPath(slot6 .. uv2.Battle.BattleBulletUnit.MIRROR_RES)
+		end
+	else
+		slot6 = slot5.modle_ID
 	end
 
-	if slot4.extra_param.shrapnel then
-		for slot10, slot11 in ipairs(slot4.extra_param.shrapnel) do
-			for slot16, slot17 in ipairs(uv1.GetBulletResource(slot11.bullet_ID)) do
-				slot2[#slot2 + 1] = slot17
+	if slot5.type == uv3.BulletType.BEAM or slot5.type == uv3.BulletType.SPACE_LASER or slot5.type == uv3.BulletType.MISSILE or slot5.type == uv3.BulletType.ELECTRIC_ARC then
+		slot3[#slot3 + 1] = uv1.GetFXPath(slot5.modle_ID)
+	else
+		slot3[#slot3 + 1] = uv1.GetBulletPath(slot6)
+	end
+
+	if slot5.extra_param.mirror then
+		slot3[#slot3 + 1] = uv1.GetBulletPath(slot6 .. uv2.Battle.BattleBulletUnit.MIRROR_RES)
+	end
+
+	slot7 = nil
+	slot3[#slot3 + 1] = uv1.GetFXPath((not slot4 or slot4.hit_fx_name == "" or slot4.hit_fx_name) and slot5.hit_fx)
+	slot3[#slot3 + 1] = uv1.GetFXPath(slot5.miss_fx)
+	slot3[#slot3 + 1] = uv1.GetFXPath(slot5.alert_fx)
+
+	if slot5.extra_param.area_FX then
+		slot3[#slot3 + 1] = uv1.GetFXPath(slot5.extra_param.area_FX)
+	end
+
+	if slot5.extra_param.shrapnel then
+		for slot11, slot12 in ipairs(slot5.extra_param.shrapnel) do
+			for slot17, slot18 in ipairs(uv1.GetBulletResource(slot12.bullet_ID, nil, slot2)) do
+				slot3[#slot3 + 1] = slot18
 			end
 		end
 	end
 
-	for slot10, slot11 in ipairs(slot4.attach_buff) do
-		if slot11.effect_id then
-			slot2[#slot2 + 1] = uv1.GetFXPath(slot11.effect_id)
+	for slot11, slot12 in ipairs(slot5.attach_buff) do
+		if slot12.effect_id then
+			slot3[#slot3 + 1] = uv1.GetFXPath(slot12.effect_id)
 		end
 
-		if slot11.buff_id then
-			for slot16, slot17 in ipairs(uv2.Battle.BattleDataFunction.GetResFromBuff(slot11.buff_id, 1, {})) do
-				slot2[#slot2 + 1] = slot17
+		if slot12.buff_id then
+			slot17 = slot1
+
+			for slot17, slot18 in ipairs(uv0.GetResFromBuff(slot12.buff_id, 1, slot2, slot17)) do
+				slot3[#slot3 + 1] = slot18
 			end
 		end
 	end
 
-	return slot2
+	if slot5.extra_param.buff_id then
+		slot9 = slot5.extra_param.buff_level or 1
+		slot14 = slot1
+
+		for slot14, slot15 in ipairs(uv0.GetResFromBuff(slot8, slot9, slot2, slot14)) do
+			slot3[#slot3 + 1] = slot15
+		end
+	end
+
+	return slot3
 end
 
 slot4.GetAircraftResource = function(slot0, slot1, slot2, slot3)

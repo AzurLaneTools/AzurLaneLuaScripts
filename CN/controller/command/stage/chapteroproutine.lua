@@ -238,7 +238,24 @@ slot0.doStrategy = function(slot0)
 		end
 
 		PlayerPrefs.SetInt("team_formation_" .. slot5.id, slot4.id)
+
+		if slot5:getStoredSpecialFormStg() ~= 0 then
+			slot5:setStoredSpecialFormStg(0)
+		end
+
+		if slot5:getSpecialFormFrozen() then
+			slot5:setSpecialFormFrozen(false)
+		end
+
 		pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change", slot4.name))
+	elseif slot4.type == ChapterConst.StgTypeSpecialForm then
+		if (slot3:getFleetById(slot2.id) or slot3.fleet):canActivateSpecialForm(slot4.id) then
+			slot5:setStoredSpecialFormStg(slot4.id)
+			slot5:setSpecialFormFrozen(false)
+			pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_on", slot4.name))
+		else
+			pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_ban"))
+		end
 	elseif slot4.type == ChapterConst.StgTypeConsume then
 		slot3.fleet:consumeOneStrategy(slot4.id)
 

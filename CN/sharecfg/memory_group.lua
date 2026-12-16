@@ -296,6 +296,8 @@ pg.memory_group.all = {
 	385,
 	386,
 	387,
+	388,
+	389,
 	501,
 	502,
 	503,
@@ -7909,6 +7911,75 @@ end)()
 			5697
 		}
 	}
+	pg.base.memory_group[388] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51211,
+		title = "致我的主角",
+		auto_unlock = "",
+		subtype = 1,
+		id = 388,
+		group_id = "",
+		memories = {
+			5701,
+			5702,
+			5703,
+			5704,
+			5705,
+			5706,
+			5707,
+			5708,
+			5709,
+			5710,
+			5711,
+			5712,
+			5713,
+			5714,
+			5715,
+			5716,
+			5717,
+			5718,
+			5719,
+			5720,
+			5721,
+			5722,
+			5723,
+			5724,
+			5725,
+			5726,
+			5727,
+			5728,
+			5729,
+			5730,
+			5731,
+			5732,
+			5733,
+			5734,
+			5735,
+			5736
+		}
+	}
+	pg.base.memory_group[389] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51225,
+		title = "今天请坠入这场浪漫",
+		auto_unlock = "",
+		subtype = 2,
+		id = 389,
+		group_id = "",
+		memories = {
+			5741,
+			5742,
+			5745,
+			5746,
+			5747,
+			5748,
+			5749
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		icon = "title_chara_mingshi",
@@ -8052,6 +8123,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[507] = {
 		ship_group = 30701,
 		icon = "title_chara_chicheng",
@@ -8096,8 +8169,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[509] = {
 		ship_group = 30502,
 		icon = "title_chara_shancheng2",
@@ -10254,6 +10325,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[609] = {
 		ship_group = 70203,
 		icon = "title_chara_qiabayefu",
@@ -10298,8 +10371,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[611] = {
 		ship_group = 49906,
 		icon = "title_chara_aogusite",

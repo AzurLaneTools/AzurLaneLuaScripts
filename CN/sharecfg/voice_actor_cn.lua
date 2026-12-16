@@ -2148,4 +2148,16 @@ end)()
 		actor_name = "厚地彩花",
 		code = 533
 	}
+	pg.base.voice_actor_CN[534] = {
+		actor_name = "相坂优歌",
+		code = 534
+	}
+	pg.base.voice_actor_CN[535] = {
+		actor_name = "宫下早纪",
+		code = 535
+	}
+	pg.base.voice_actor_CN[536] = {
+		actor_name = "野田朋花",
+		code = 536
+	}
 end)()

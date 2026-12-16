@@ -336,7 +336,7 @@ slot0.createEntranceData = function()
 				banner = slot6.banner,
 				isShow = function ()
 					for slot3, slot4 in ipairs(uv0.act_ids) do
-						if getProxy(ActivityProxy):getActivityById(slot4) and not slot5:isEnd() then
+						if getProxy(ActivityProxy):getActivityById(slot4) and not slot5:isHide() then
 							return true
 						end
 					end

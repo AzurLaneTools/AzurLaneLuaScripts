@@ -1241,6 +1241,19 @@ pg.expedition_activity_template.all = {
 	2079503,
 	2079504,
 	2079505,
+	2080013,
+	2080113,
+	2080213,
+	2081013,
+	2081113,
+	2081213,
+	2082013,
+	2082113,
+	2082213,
+	2083013,
+	2083113,
+	2083213,
+	2084013,
 	3000013,
 	3000113,
 	3000213,
@@ -12107,6 +12120,181 @@ end)()
 		bonus_rate = 0,
 		pt_drop_display = "",
 		bonus_time = 0
+	}
+	pg.base.expedition_activity_template[2080013] = {
+		id = 2080013,
+		bonus_rate = 3,
+		bonus_time = 1,
+		pt_drop_display = {
+			{
+				51211,
+				8,
+				66141,
+				30
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2080113] = {
+		id = 2080113,
+		bonus_rate = 3,
+		bonus_time = 1,
+		pt_drop_display = {
+			{
+				51211,
+				8,
+				66141,
+				40
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2080213] = {
+		id = 2080213,
+		bonus_rate = 3,
+		bonus_time = 1,
+		pt_drop_display = {
+			{
+				51211,
+				8,
+				66141,
+				50
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2081013] = {
+		id = 2081013,
+		bonus_rate = 3,
+		bonus_time = 1,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66141,
+				60
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2081113] = {
+		id = 2081113,
+		bonus_rate = 3,
+		bonus_time = 1,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66141,
+				70
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2081213] = {
+		id = 2081213,
+		bonus_rate = 3,
+		bonus_time = 1,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66141,
+				80
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2082013] = {
+		id = 2082013,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51211,
+				8,
+				66141,
+				90
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2082113] = {
+		id = 2082113,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51211,
+				8,
+				66141,
+				100
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2082213] = {
+		id = 2082213,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51211,
+				8,
+				66141,
+				110
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2083013] = {
+		id = 2083013,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66141,
+				120
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2083113] = {
+		id = 2083113,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66141,
+				150
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2083213] = {
+		id = 2083213,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66141,
+				180
+			}
+		}
+	}
+	pg.base.expedition_activity_template[2084013] = {
+		id = 2084013,
+		bonus_rate = 0,
+		bonus_time = 0,
+		pt_drop_display = {
+			{
+				51212,
+				8,
+				66142,
+				5
+			},
+			{
+				51212,
+				8,
+				66141,
+				800
+			}
+		}
 	}
 	pg.base.expedition_activity_template[3000013] = {
 		id = 3000013,

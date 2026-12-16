@@ -30042,6 +30042,11 @@ _G.pg.base.gametip.battle_text_benningdun_2 = {
 }
 
 
+_G.pg.base.gametip.battle_text_kongxiang_1 = {
+	tip = "战术模拟-主力舰队装填加速"
+}
+
+
 _G.pg.base.gametip.series_enemy_mood = {
 	tip = "心情不足"
 }
@@ -32415,6 +32420,21 @@ _G.pg.base.gametip.flagship_display_mode_2 = {
 
 
 _G.pg.base.gametip.flagship_display_mode_3 = {
+	tip = "均显示"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_1 = {
+	tip = "不显示映像"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_2 = {
+	tip = "仅显示映像"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_3 = {
 	tip = "均显示"
 }
 
@@ -35355,6 +35375,15 @@ _G.pg.base.gametip.UrExchange_Pt_help = {
 	tip = {
 		{
 			info = "该页面兑换规则与活动PT商店完全相同，兑换同时生效。\n即可兑换UR角色，在活动中累计只能被兑换2次。\n第一次兑需要200点高级PT、第二次兑换需要300点高级PT。"
+		}
+	}
+}
+
+
+_G.pg.base.gametip.UrExchange_Pt_NPC_help = {
+	tip = {
+		{
+			info = "该页面兑换规则与活动商店完全相同，兑换同时生效。\n在活动中至多可兑换2次，第一次兑换可使用200点「灵感」将空想（NPC）转换为正式角色，第二次兑换可使用300点「灵感」获得角色空想。"
 		}
 	}
 }
@@ -49023,6 +49052,11 @@ _G.pg.base.gametip.exchange_code_skin_tip = {
 }
 
 
+_G.pg.base.gametip.exchange_code_outside_valid_period = {
+	tip = "兑换开放时间为$1至$2"
+}
+
+
 _G.pg.base.gametip.battlepass_main_tip_2606 = {
 	tip = "2026/6/1-2026/7/31期间，完成巡游任务累计<icon name=pt w=0.5 h=0.5/>可获取<color=#854747>「阿尔伯缇娜·META」</color>在内的丰富奖励"
 }
@@ -52874,12 +52908,12 @@ _G.pg.base.gametip.auto_chapter_unlock_tip_series = {
 
 
 _G.pg.base.gametip.easter_egg_complate = {
-	tip = ""
+	tip = "收集进度"
 }
 
 
 _G.pg.base.gametip.easter_egg_tips = {
-	tip = ""
+	tip = "收集空想留下的浪漫印迹，即可兑换「守护之心」装备奖励"
 }
 
 
@@ -53022,4 +53056,160 @@ _G.pg.base.gametip["261210_story_title"] = {
 
 _G.pg.base.gametip["261210_story_title_en"] = {
 	tip = "Prelude of the Entombed"
+}
+
+
+_G.pg.base.gametip.npc_time_tip = {
+	tip = "当前设置换装角色为NPC角色\n将于$1天后过期"
+}
+
+
+_G.pg.base.gametip.npc_time_over = {
+	tip = "秘书组中设置$1（npc）已过期\n已自动移出秘书组"
+}
+
+
+_G.pg.base.gametip.npc_time_skip_btn_txt = {
+	tip = "前往活动"
+}
+
+
+_G.pg.base.gametip.npc_time_over_and_replace = {
+	tip = "当前设置$1（npc）已过期\n已自动替换为$2"
+}
+
+
+_G.pg.base.gametip.cg_skin_shop_buy_time_out = {
+	tip = "未在映像上架时间内，敬请期待"
+}
+
+
+_G.pg.base.gametip.cg_skin_toggle_item = {
+	tip = "映像"
+}
+
+
+_G.pg.base.gametip.cg_skin_title = {
+	tip = "映像"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_on = {
+	tip = "切换特殊阵型：$1"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_off = {
+	tip = "当前不满足特殊阵型条件，已自动切换至$1"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_ban = {
+	tip = "当前不满足特殊阵型条件"
+}
+
+
+_G.pg.base.gametip.kongxiang_activity_end_prompt = {
+	tip = "已拥有换装「怦然心动！」"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Pause_Text = {
+	tip = "继续游戏"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Leave_Text = {
+	tip = "退出游戏会丢失本次游戏进度，确定要退出吗？"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_This_Text = {
+	tip = "当前记录"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_best_Text = {
+	tip = "最好记录"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_Time_Text = {
+	tip = "自动视角跟随"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_ranktext = {
+	tip = "当前排名"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_timetext = {
+	tip = "完成时间"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_ranktip = {
+	tip = "排行榜仅显示好友与大舰队成员"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_help = {
+	tip = {
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help1"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help2"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help3"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help4"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help5"
+			}
+		},
+		disableScroll = true,
+		pageMode = true,
+		defaultpage = 1,
+		ImageMode = true,
+		windowSize = {
+			x = 1263,
+			y = 873
+		},
+		windowPos = {
+			y = -70
+		},
+		helpSize = {
+			x = 1176,
+			y = 1024
+		}
+	}
+}
+
+
+_G.pg.base.gametip.carracing_minigame_own_rank = {
+	tip = "我的排名"
+}
+
+
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
+	tip = "后续内容将于24日维护后解锁"
 }

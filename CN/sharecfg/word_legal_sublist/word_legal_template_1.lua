@@ -158,6 +158,9 @@ temp = function()
 						this = true
 					}
 				}
+			},
+			["尔"] = {
+				this = true
 			}
 		},
 		["莉"] = {
@@ -400,6 +403,17 @@ temp = function()
 							["排"] = {
 								["）"] = {
 									this = true
+								}
+							}
+						}
+					},
+					["·"] = {
+						M = {
+							E = {
+								T = {
+									A = {
+										this = true
+									}
 								}
 							}
 						}

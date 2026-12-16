@@ -178,6 +178,7 @@ pg.strategy_data_template.all = {
 	10031,
 	10032,
 	10033,
+	80110,
 	200000,
 	200003,
 	200006,
@@ -390,6 +391,11 @@ pg.strategy_data_template.all = {
 	201928,
 	201935,
 	201940,
+	201983,
+	201985,
+	201986,
+	201987,
+	201988,
 	205001,
 	205002,
 	205003,
@@ -425,7 +431,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[1] = {
 		buff_id = 100,
 		name = "单纵阵突入",
-		desc = "下一场战斗，舰队全员炮击、雷击提高15%，机动降低10%",
+		desc = "下一场战斗，先锋舰队炮击、雷击提高15%，机动降低10%",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -436,7 +442,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[2] = {
 		buff_id = 110,
 		name = "复纵阵前进",
-		desc = "下一场战斗，舰队全员机动提高30%，炮击、雷击降低5%",
+		desc = "下一场战斗，先锋舰队机动提高30%，炮击、雷击降低5%",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -2381,6 +2387,19 @@ end)()
 		icon = "10033",
 		arg = {}
 	}
+	pg.base.strategy_data_template[80110] = {
+		buff_id = 153219,
+		name = "空想故事会",
+		desc = "下一场战斗，先锋舰队机动属性提高40%，炮击属性降低8%",
+		type = 11,
+		iconSize = "",
+		buff_type = 0,
+		id = 80110,
+		icon = "80110",
+		arg = {
+			80110
+		}
+	}
 	pg.base.strategy_data_template[200000] = {
 		buff_id = 200000,
 		name = "飞空战舰支援",
@@ -2656,6 +2675,8 @@ end)()
 		icon = "200081",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[200082] = {
 		buff_id = 0,
 		name = "失落之都",
@@ -2667,8 +2688,6 @@ end)()
 		icon = "200082",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[200083] = {
 		buff_id = 0,
 		name = "核心之所",
@@ -3829,6 +3848,8 @@ META角色只会根据侵蚀等级提升自身造成的伤害，不受负面效�
 		icon = "201193",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[201194] = {
 		buff_id = 201194,
 		name = "ID-50-飞剑龙",
@@ -3840,8 +3861,6 @@ META角色只会根据侵蚀等级提升自身造成的伤害，不受负面效�
 		icon = "201194",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[201197] = {
 		buff_id = 201197,
 		name = "永恒之星",
@@ -4955,6 +4974,70 @@ META单位受到的效果有所不同，每有一层【污染】，其<color=#92
 		icon = "200908",
 		arg = {}
 	}
+	pg.base.strategy_data_template[201983] = {
+		buff_id = 201983,
+		name = "交汇点支援",
+		desc = "「交汇点」已展开，支援体系已建立。我方角色战斗中全属性提升3%，皇家与鸢尾阵营角色额外提升2%，并在进入战斗时恢复1%的耐久。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201983,
+		icon = "201983",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201985] = {
+		buff_id = 0,
+		name = "ÄâĚŹÎďR",
+		desc = "/*ÄâĚŹÎďR*/被击破时，会释放出/*ÄâĚŹÎďR*/，为周围的/*ÄâĚŹÎďR*/提供更多/*ÄâĚŹÎďR*/.\n\n——你注意到/ÄâĚŹÎďR*/的存在了，/*ÄâĚŹÎďR*/可爱么？",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201985,
+		icon = "201985",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201986] = {
+		buff_id = 201986,
+		name = "潘多拉的赠礼",
+		desc = "战场中受到未知冲击影响，我方所有META单位全属性降低3%，敌方所有META单位造成与受到的伤害同时提升3%，所有R型拟态物全属性提升3%。\n——收下吧，来自潘多拉的赠礼。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201986,
+		icon = "201986",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201987] = {
+		buff_id = 0,
+		name = "挑战说明",
+		desc = "诺曼底在战斗中会使用长枪进行两种特殊攻击，第一种为直接发射，长枪在<color=#92fc63>离开视野后会调头并重新锁定攻击</color>一次。第二种长枪会从天而降造成<color=#92fc63>坠落打击并生成特殊伤害区域</color>，被二者攻击命中均会陷入【秩序重塑】状态，在<color=#92fc63>8秒内航速降低30%并额外受到40%伤害</color>。\n二次锁定攻击与特殊伤害区域的效果均<color=#ffff00>不分敌我</color>。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201987,
+		icon = "200908",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201988] = {
+		buff_id = 0,
+		name = "挑战说明",
+		desc = [[
+诺曼底在战斗中会使用长枪进行两种特殊攻击，第一种为直接发射，长枪在<color=#92fc63>离开视野后会调头并重新锁定攻击</color>一次。第二种长枪会从天而降造成<color=#92fc63>坠落打击并生成特殊伤害区域</color>，被二者攻击命中均会陷入【秩序重塑】状态，在<color=#92fc63>8秒内航速降低30%并额外受到40%伤害</color>。
+二次锁定攻击与特殊伤害区域的效果均<color=#ffff00>不分敌我</color>。
+
+困难模式特性：
+我方先锋舰队角色<color=#92fc63>受击判定大幅度缩小，且同一时间只有处于领舰位置的角色拥有受击判定</color>，其余角色为无敌状态，同时角色获得受击判定时也会附带短暂无敌效果。
+敌方伤害<color=#ffc038>极大幅度提高</color>，且子弹无法被主动消除，不过相应的，我方发动空袭时会额外为先锋领舰添加<color=#92fc63>持续3秒的伤害免疫护盾</color>。
+
+以下装备或技能中的<color=#92fc63>减伤/回避及其派生效果</color>无法在本挑战中生效：
+【背水之战】、【彩虹计划】、【绝体绝命】、【不屈意志】]],
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201988,
+		icon = "200908",
+		arg = {}
+	}
 	pg.base.strategy_data_template[205001] = {
 		buff_id = 205001,
 		name = "活动关卡标志A",
@@ -5043,6 +5126,8 @@ META单位受到的效果有所不同，每有一层【污染】，其<color=#92
 		icon = "buff_yumia_1",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[300002] = {
 		buff_id = 0,
 		name = "核心等级LV2",
@@ -5109,8 +5194,6 @@ META单位受到的效果有所不同，每有一层【污染】，其<color=#92
 		icon = "buff_yumia_3",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[300008] = {
 		buff_id = 0,
 		name = "核心等级LV4",

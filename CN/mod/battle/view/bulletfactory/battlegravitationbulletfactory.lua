@@ -37,10 +37,12 @@ slot1.onBulletHitFunc = function(slot0, slot1, slot2)
 						uv6:HandleDamage(uv0, slot6)
 					end
 
-					if pg.Tool.FilterY(uv7 - slot6:GetPosition()).magnitude < (uv5.force or 0.1) then
-						slot6:SetUncontrollableSpeed(slot9, 0.001, 1e-06)
-					else
-						slot6:SetUncontrollableSpeed(slot9, slot8, 1e-07)
+					if (uv5.force or 0.1) ~= 0 then
+						if pg.Tool.FilterY(uv7 - slot6:GetPosition()).magnitude < slot8 then
+							slot6:SetUncontrollableSpeed(slot9, 0.001, 1e-06)
+						else
+							slot6:SetUncontrollableSpeed(slot9, slot8, 1e-07)
+						end
 					end
 				end
 			end

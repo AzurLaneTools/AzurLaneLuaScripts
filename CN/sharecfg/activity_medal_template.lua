@@ -206,7 +206,15 @@ pg.activity_medal_template.all = {
 	5140905,
 	5140906,
 	5140907,
-	5140908
+	5140908,
+	5122701,
+	5122702,
+	5122703,
+	5122704,
+	5122705,
+	5122706,
+	5122707,
+	5122708
 }
 pg.activity_medal_template.get_id_list_by_group = {
 	[5711] = {
@@ -444,6 +452,16 @@ pg.activity_medal_template.get_id_list_by_group = {
 		5115405,
 		5115406,
 		5115407
+	},
+	[51227] = {
+		5122701,
+		5122702,
+		5122703,
+		5122704,
+		5122705,
+		5122706,
+		5122707,
+		5122708
 	},
 	[51409] = {
 		5140901,
@@ -2921,5 +2939,101 @@ end)()
 		activity_medal_name = "纪念贴：罗曼蒂克圣杯",
 		id = 5140908,
 		medal_asset = "ActivityMedal/5140908"
+	}
+	pg.base.activity_medal_template[5122701] = {
+		activity_medal_desc = "「META是一种趋势，也是一种必然。聆听内心的声音，接受真正的自己吧」",
+		next_medal = 0,
+		item = 66145,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "1",
+		task_id = 25758,
+		activity_medal_name = "纪念贴：猩红悸动",
+		id = 5122701,
+		medal_asset = "ActivityMedal/5122701"
+	}
+	pg.base.activity_medal_template[5122702] = {
+		activity_medal_desc = "征服之路，自此而始",
+		next_medal = 0,
+		item = 66146,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "2",
+		task_id = 25759,
+		activity_medal_name = "纪念贴：征服者",
+		id = 5122702,
+		medal_asset = "ActivityMedal/5122702"
+	}
+	pg.base.activity_medal_template[5122703] = {
+		activity_medal_desc = "这个世界，需要更多浪漫与美梦~",
+		next_medal = 0,
+		item = 66147,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "3",
+		task_id = 25760,
+		activity_medal_name = "纪念贴：绘梦者",
+		id = 5122703,
+		medal_asset = "ActivityMedal/5122703"
+	}
+	pg.base.activity_medal_template[5122704] = {
+		activity_medal_desc = "以永日之名，愿皇家荣光长明",
+		next_medal = 0,
+		item = 66148,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "4",
+		task_id = 25761,
+		activity_medal_name = "纪念贴：永日联结",
+		id = 5122704,
+		medal_asset = "ActivityMedal/5122704"
+	}
+	pg.base.activity_medal_template[5122705] = {
+		activity_medal_desc = "以心念为最锋利的矛，以心念为最坚固的盾",
+		next_medal = 0,
+		item = 66149,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "5",
+		task_id = 25762,
+		activity_medal_name = "纪念贴：鸢尾神光",
+		id = 5122705,
+		medal_asset = "ActivityMedal/5122705"
+	}
+	pg.base.activity_medal_template[5122706] = {
+		activity_medal_desc = "黑日凌空，魍魉退散",
+		next_medal = 0,
+		item = 66150,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "6",
+		task_id = 25763,
+		activity_medal_name = "纪念贴：黑日教廷",
+		id = 5122706,
+		medal_asset = "ActivityMedal/5122706"
+	}
+	pg.base.activity_medal_template[5122707] = {
+		activity_medal_desc = "理查德小姐做了什么？她是怎么做到的？",
+		next_medal = 0,
+		item = 66151,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "7",
+		task_id = 25764,
+		activity_medal_name = "纪念贴：R型拟态物",
+		id = 5122707,
+		medal_asset = "ActivityMedal/5122707"
+	}
+	pg.base.activity_medal_template[5122708] = {
+		activity_medal_desc = "终会再次相逢",
+		next_medal = 0,
+		item = 66152,
+		remake_task_id = 0,
+		group = 51227,
+		prefab_node = "8",
+		task_id = 25765,
+		activity_medal_name = "纪念贴：失散的朋友",
+		id = 5122708,
+		medal_asset = "ActivityMedal/5122708"
 	}
 end)()

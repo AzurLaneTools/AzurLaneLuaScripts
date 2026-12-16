@@ -4,6 +4,39 @@ slot0.word_legal_template_15 = {}
 slot1 = slot0.word_legal_template_15
 
 temp = function()
+	uv0["霞"] = {
+		["飞"] = {
+			this = true
+		},
+		this = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["峦"] = {
+		this = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["虒"] = {
+		this = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["滨"] = {
 		["江"] = {
 			this = true
@@ -415,47 +448,6 @@ temp = function()
 					this = true
 				}
 			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["群"] = {
-		["白"] = {
-			["之"] = {
-				["心"] = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["翡"] = {
-		["绿"] = {
-			["之"] = {
-				["心"] = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["2"] = {
-		["2"] = {
-			this = true
-		},
-		B = {
-			this = true
 		}
 	}
 end

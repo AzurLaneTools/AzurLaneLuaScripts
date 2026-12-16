@@ -4517,6 +4517,49 @@ pg.memory_template.all = {
 	5695,
 	5696,
 	5697,
+	5701,
+	5702,
+	5703,
+	5704,
+	5705,
+	5706,
+	5707,
+	5708,
+	5709,
+	5710,
+	5711,
+	5712,
+	5713,
+	5714,
+	5715,
+	5716,
+	5717,
+	5718,
+	5719,
+	5720,
+	5721,
+	5722,
+	5723,
+	5724,
+	5725,
+	5726,
+	5727,
+	5728,
+	5729,
+	5730,
+	5731,
+	5732,
+	5733,
+	5734,
+	5735,
+	5736,
+	5741,
+	5742,
+	5745,
+	5746,
+	5747,
+	5748,
+	5749,
 	10011,
 	10012,
 	10013,
@@ -86123,6 +86166,780 @@ end)()
 			"XIAZHONGXUMU7"
 		}
 	}
+	pg.base.memory_template[5701] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "第一幕",
+		condition = "进入 EPS-1",
+		story = "ZHIWODEZHUJUE1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5701,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE1"
+		}
+	}
+	pg.base.memory_template[5702] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "圣鸢神光",
+		condition = "进入 EP1-1",
+		story = "ZHIWODEZHUJUE2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5702,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE2"
+		}
+	}
+	pg.base.memory_template[5703] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "辉翼起航",
+		condition = "进入 EP2-1",
+		story = "ZHIWODEZHUJUE3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5703,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE3"
+		}
+	}
+	pg.base.memory_template[5704] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "异状频出",
+		condition = "进入 EP1-2",
+		story = "2086001",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5704,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086001"
+		}
+	}
+	pg.base.memory_template[5705] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "怪异组合",
+		condition = "进入 EP2-2",
+		story = "2086002",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5705,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086002"
+		}
+	}
+	pg.base.memory_template[5706] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "黑日辐射",
+		condition = "进入 EPS-2",
+		story = "ZHIWODEZHUJUE6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5706,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE6"
+		}
+	}
+	pg.base.memory_template[5707] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "校园捷径",
+		condition = "进入 EPS-3",
+		story = "ZHIWODEZHUJUE7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5707,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE7"
+		}
+	}
+	pg.base.memory_template[5708] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "第一根缆绳",
+		condition = "进入 EPS-4",
+		story = "ZHIWODEZHUJUE8",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5708,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE8"
+		}
+	}
+	pg.base.memory_template[5709] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "永日联结",
+		condition = "进入 EPS-5",
+		story = "ZHIWODEZHUJUE9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5709,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE9"
+		}
+	}
+	pg.base.memory_template[5710] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "先征服再调查",
+		condition = "进入 EP3-1",
+		story = "ZHIWODEZHUJUE10",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5710,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE10"
+		}
+	}
+	pg.base.memory_template[5711] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "多层映射",
+		condition = "进入 EP4-1",
+		story = "ZHIWODEZHUJUE11",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5711,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE11"
+		}
+	}
+	pg.base.memory_template[5712] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "箱庭彼端",
+		condition = "进入 EP3-2",
+		story = "2086003",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5712,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086003"
+		}
+	}
+	pg.base.memory_template[5713] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "战书",
+		condition = "进入 EP4-2",
+		story = "ZHIWODEZHUJUE13",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5713,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE13"
+		}
+	}
+	pg.base.memory_template[5714] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "蓄势重整",
+		condition = "进入 EP5-1",
+		story = "ZHIWODEZHUJUE14",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5714,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE14"
+		}
+	}
+	pg.base.memory_template[5715] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "交汇点",
+		condition = "进入 EP5-2",
+		story = "ZHIWODEZHUJUE15",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5715,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE15"
+		}
+	}
+	pg.base.memory_template[5716] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "抵抗军的强援",
+		condition = "进入 EP5-3",
+		story = "ZHIWODEZHUJUE16",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5716,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE16"
+		}
+	}
+	pg.base.memory_template[5717] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "游鱼与飞鸟",
+		condition = "进入 EP6-1",
+		story = "ZHIWODEZHUJUE17",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5717,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE17"
+		}
+	}
+	pg.base.memory_template[5718] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "地狱领主",
+		condition = "进入 EP6-2",
+		story = "2086004",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5718,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"2086004"
+		}
+	}
+	pg.base.memory_template[5719] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "噬罪修女",
+		condition = "进入 EP6-3",
+		story = "2086005",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5719,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"2086005"
+		}
+	}
+	pg.base.memory_template[5720] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "命运悬丝",
+		condition = "进入 EP6-4",
+		story = "ZHIWODEZHUJUE20",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5720,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE20"
+		}
+	}
+	pg.base.memory_template[5721] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "微光化薪火",
+		condition = "进入 EPS-6",
+		story = "ZHIWODEZHUJUE21",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5721,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE21"
+		}
+	}
+	pg.base.memory_template[5722] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "各有进展",
+		condition = "进入 EP7-1",
+		story = "ZHIWODEZHUJUE22",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5722,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE22"
+		}
+	}
+	pg.base.memory_template[5723] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "安蒂克丝式战术",
+		condition = "进入 EP7-2",
+		story = "ZHIWODEZHUJUE23",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5723,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE23"
+		}
+	}
+	pg.base.memory_template[5724] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "R型拟态物",
+		condition = "进入 EP7-3",
+		story = "2086006",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5724,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"2086006"
+		}
+	}
+	pg.base.memory_template[5725] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "赴约",
+		condition = "进入 EP8-1",
+		story = "ZHIWODEZHUJUE25",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5725,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE25"
+		}
+	}
+	pg.base.memory_template[5726] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "名字所包含的",
+		condition = "进入 EP8-2",
+		story = "2086007",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5726,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"2086007"
+		}
+	}
+	pg.base.memory_template[5727] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "三度相遇",
+		condition = "进入 EPS-7",
+		story = "ZHIWODEZHUJUE27",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5727,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE27"
+		}
+	}
+	pg.base.memory_template[5728] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "问名证心",
+		condition = "进入 EP8-3",
+		story = "ZHIWODEZHUJUE28",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5728,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE28"
+		}
+	}
+	pg.base.memory_template[5729] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "空庭绘梦",
+		condition = "进入 EP9-1",
+		story = "ZHIWODEZHUJUE29",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5729,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE29"
+		}
+	}
+	pg.base.memory_template[5730] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "归正",
+		condition = "进入 EP9-2",
+		story = "ZHIWODEZHUJUE30",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5730,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE30"
+		}
+	}
+	pg.base.memory_template[5731] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "花烬",
+		condition = "进入 EP9-3",
+		story = "ZHIWODEZHUJUE31",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5731,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE31"
+		}
+	}
+	pg.base.memory_template[5732] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "余波",
+		condition = "进入 EP9-4",
+		story = "ZHIWODEZHUJUE32",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5732,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE32"
+		}
+	}
+	pg.base.memory_template[5733] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "尾声",
+		condition = "进入 EP9-5",
+		story = "ZHIWODEZHUJUE33",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5733,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE33"
+		}
+	}
+	pg.base.memory_template[5734] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "第二幕·黑行",
+		condition = "进入 EX-1",
+		story = "ZHIWODEZHUJUE34",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5734,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE34"
+		}
+	}
+	pg.base.memory_template[5735] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "第二幕·白行",
+		condition = "进入 EX-2",
+		story = "ZHIWODEZHUJUE35",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5735,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE35"
+		}
+	}
+	pg.base.memory_template[5736] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "预兆",
+		condition = "进入 EX-3",
+		story = "ZHIWODEZHUJUE36",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5736,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE36"
+		}
+	}
+	pg.base.memory_template[5741] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "有点浪漫邀请函",
+		condition = "进入「今天请坠入这场浪漫」上篇活动页",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5741,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN1"
+		}
+	}
+	pg.base.memory_template[5742] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "心动每一天",
+		condition = "阅读完「今天请坠入这场浪漫」上篇所有剧情",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5742,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN2"
+		}
+	}
+	pg.base.memory_template[5745] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "兔兔演出进行中！",
+		condition = "完成「今天请坠入这场浪漫」圣女贞德的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN5",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5745,
+		icon = "memory_jintianqingzhuiruzhechanglangman2",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN5"
+		}
+	}
+	pg.base.memory_template[5746] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "生涩的游戏时光",
+		condition = "完成「今天请坠入这场浪漫」阿尔比恩的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5746,
+		icon = "memory_jintianqingzhuiruzhechanglangman3",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN6"
+		}
+	}
+	pg.base.memory_template[5747] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "怦然心动！",
+		condition = "完成「今天请坠入这场浪漫」空想的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5747,
+		icon = "memory_jintianqingzhuiruzhechanglangman4",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN7"
+		}
+	}
+	pg.base.memory_template[5748] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "失控边缘",
+		condition = "完成「今天请坠入这场浪漫」乔治·莱格的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN8",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5748,
+		icon = "memory_jintianqingzhuiruzhechanglangman5",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN8"
+		}
+	}
+	pg.base.memory_template[5749] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "主动权回收作战",
+		condition = "完成「今天请坠入这场浪漫」诺曼底的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5749,
+		icon = "memory_jintianqingzhuiruzhechanglangman6",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+		}
+	}
 	pg.base.memory_template[10011] = {
 		ship_group = 0,
 		subtitle = "",
@@ -86915,6 +87732,8 @@ end)()
 			"YINGHUA14"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10072] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87689,8 +88508,6 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA30"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20030] = {
 		ship_group = 0,
 		subtitle = "",
@@ -88717,6 +89534,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA5"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20087] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89491,8 +90310,6 @@ end)()
 			"LINGYANGZHEXINZHIXUYU2"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20130] = {
 		ship_group = 0,
 		subtitle = "",
@@ -90519,6 +91336,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA38"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20188] = {
 		ship_group = 0,
 		subtitle = "",

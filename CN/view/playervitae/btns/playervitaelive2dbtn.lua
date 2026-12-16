@@ -26,7 +26,11 @@ slot0.Update = function(slot0, slot1, slot2, slot3)
 end
 
 slot0.RequesetLive2dRes = function(slot0)
-	slot0:StartCheckUpdate(HXSet.autoHxShiftPath("live2d/" .. string.lower(slot0.ship:getPainting()), nil, true))
+	if slot0.ship and not isa(slot1, VirtualCgCharShip) then
+		slot0:StartCheckUpdate(HXSet.autoHxShiftPath("live2d/" .. string.lower(slot1:getPainting()), nil, true))
+	else
+		slot0:ShowOrHide(false)
+	end
 end
 
 slot0.StartCheckUpdate = function(slot0, slot1)

@@ -94,6 +94,7 @@ pg.equip_skin_theme_template.all = {
 	90,
 	91,
 	92,
+	93,
 	101,
 	102,
 	103,
@@ -2179,6 +2180,30 @@ pg.base.equip_skin_theme_template = {}
 			4492
 		}
 	}
+	pg.base.equip_skin_theme_template[93] = {
+		id = 93,
+		name = "浪漫心意",
+		ids = {
+			4493,
+			4494,
+			4495,
+			4496,
+			4497,
+			4498,
+			4499,
+			4500,
+			4501,
+			4502,
+			4503,
+			4504,
+			4505,
+			4506,
+			4507,
+			4508,
+			4509,
+			4510
+		}
+	}
 	pg.base.equip_skin_theme_template[101] = {
 		id = 101,
 		name = "星辰无垠",
@@ -2335,6 +2360,8 @@ pg.base.equip_skin_theme_template = {}
 			2112
 		}
 	}
+end)()
+(function ()
 	pg.base.equip_skin_theme_template[109] = {
 		id = 109,
 		name = "失落遗迹",
@@ -2353,8 +2380,6 @@ pg.base.equip_skin_theme_template = {}
 			2124
 		}
 	}
-end)()
-(function ()
 	pg.base.equip_skin_theme_template[110] = {
 		id = 110,
 		name = "时代剪影",
@@ -2483,7 +2508,12 @@ end)()
 			3098,
 			3099,
 			3102,
-			3103
+			3103,
+			3111,
+			3112,
+			3113,
+			3114,
+			3115
 		}
 	}
 end)()

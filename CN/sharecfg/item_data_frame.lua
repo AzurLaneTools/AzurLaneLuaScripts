@@ -711,7 +711,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 345,
 		time_limit_type = 0,
-		desc = "通过后续活动获得",
+		desc = "「踏上征服之路，亲手书写传奇与功业吧！」\n<color=#A7A7AA>「致我的主角」活动获取</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[401] = {

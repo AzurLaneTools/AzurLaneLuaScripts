@@ -12,8 +12,6 @@ pg.activity_guidepage.all = {
 	7,
 	8,
 	9,
-	11,
-	12,
 	14,
 	15
 }
@@ -22,6 +20,7 @@ pg.base.activity_guidepage = {}
 
 (function ()
 	pg.base.activity_guidepage[1] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 2,
 		type = 1,
@@ -30,6 +29,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000003
 	}
 	pg.base.activity_guidepage[2] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 3,
 		type = 1,
@@ -38,6 +38,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000023
 	}
 	pg.base.activity_guidepage[3] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 4,
 		type = 1,
@@ -46,6 +47,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000043
 	}
 	pg.base.activity_guidepage[4] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 5,
 		type = 1,
@@ -54,6 +56,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000063
 	}
 	pg.base.activity_guidepage[5] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 6,
 		type = 1,
@@ -62,6 +65,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000083
 	}
 	pg.base.activity_guidepage[6] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 7,
 		type = 1,
@@ -70,6 +74,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000103
 	}
 	pg.base.activity_guidepage[7] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 8,
 		type = 1,
@@ -78,6 +83,7 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000123
 	}
 	pg.base.activity_guidepage[8] = {
+		task_reward = "",
 		extra_reward = "",
 		re_activity_id = 9,
 		type = 1,
@@ -86,20 +92,18 @@ pg.base.activity_guidepage = {}
 		active_teamplate_id = 1000143
 	}
 	pg.base.activity_guidepage[9] = {
-		extra_reward = "",
+		task_reward = "",
 		re_activity_id = 0,
 		type = 1,
 		id = 9,
 		banner = 4,
-		active_teamplate_id = 51410
-	}
-	pg.base.activity_guidepage[11] = {
-		re_activity_id = 0,
-		type = 1,
-		id = 11,
-		banner = 4,
-		active_teamplate_id = 51695,
+		active_teamplate_id = 51225,
 		extra_reward = {
+			{
+				5,
+				356,
+				1
+			},
 			{
 				9,
 				3101,
@@ -107,25 +111,12 @@ pg.base.activity_guidepage = {}
 			}
 		}
 	}
-	pg.base.activity_guidepage[12] = {
-		re_activity_id = 0,
-		type = 1,
-		id = 12,
-		banner = 5,
-		active_teamplate_id = 51698,
-		extra_reward = {
-			{
-				14,
-				345,
-				1
-			}
-		}
-	}
 	pg.base.activity_guidepage[14] = {
+		task_reward = "",
 		re_activity_id = 0,
 		type = 1,
 		id = 14,
-		banner = 3,
+		banner = 302,
 		active_teamplate_id = 7307,
 		extra_reward = {
 			{
@@ -156,17 +147,15 @@ pg.base.activity_guidepage = {}
 		}
 	}
 	pg.base.activity_guidepage[15] = {
+		extra_reward = "",
 		re_activity_id = 0,
 		type = 1,
 		id = 15,
 		banner = 301,
 		active_teamplate_id = 50680,
-		extra_reward = {
-			{
-				2,
-				80403,
-				1
-			}
+		task_reward = {
+			29080,
+			29087
 		}
 	}
 end)()

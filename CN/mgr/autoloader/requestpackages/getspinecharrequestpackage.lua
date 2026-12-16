@@ -31,18 +31,18 @@ slot0.OnLoaded = function(slot0)
 end
 
 slot0.OnReturn = function(slot0)
-	slot1 = go(slot0.target)
-	slot2 = slot1:GetComponent("SkeletonGraphic")
-	slot1.transform.localPosition = Vector3.New(0, 0, 0)
-	slot1.transform.localScale = Vector3.New(0.5, 0.5, 1)
-	slot1.transform.localRotation = Quaternion.identity
+	slot1 = slot0.data or slot0.target
 
-	PoolUtil.Destroy(slot1)
+	if slot0.data and not IsNil(slot0.target) then
+		slot2 = go(slot0.target)
+		slot2.transform.localPosition = Vector3.New(0, 0, 0)
+		slot2.transform.localScale = Vector3.New(0.5, 0.5, 1)
+		slot2.transform.localRotation = Quaternion.identity
 
-	slot4, slot5 = HXSet.autoHxShiftPath("char/" .. slot0.name, slot0.name)
-	slot5 = slot5 .. "_SkeletonData"
+		PoolUtil.Destroy(slot2)
+	end
 
-	pg.PoolMgr.GetInstance():ReturnPoolAsset(slot4, "", slot0.data)
+	pg.PoolMgr.GetInstance():ReturnPoolAsset(HXSet.autoHxShiftPath("char/" .. slot0.name, slot0.name), "", slot1)
 end
 
 return slot0

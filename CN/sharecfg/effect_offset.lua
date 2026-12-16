@@ -996,6 +996,17 @@ pg.base.effect_offset = {}
 			0
 		}
 	}
+	pg.base.effect_offset.dianliu_nuomandi = {
+		mirror = false,
+		y_scale = false,
+		container_index = 1,
+		top_cover_offset = false,
+		offset = {
+			0,
+			2,
+			0
+		}
+	}
 	pg.base.effect_offset.bullet_elf = {
 		mirror = false,
 		y_scale = false,
@@ -1095,6 +1106,8 @@ pg.base.effect_offset = {}
 			0
 		}
 	}
+end)()
+(function ()
 	pg.base.effect_offset.weixi_qianghua = {
 		mirror = false,
 		y_scale = false,
@@ -1106,8 +1119,6 @@ pg.base.effect_offset = {}
 			-0.6
 		}
 	}
-end)()
-(function ()
 	pg.base.effect_offset.weixi_heihuaSTG = {
 		mirror = false,
 		y_scale = false,
@@ -2197,6 +2208,8 @@ end)()
 			0
 		}
 	}
+end)()
+(function ()
 	pg.base.effect_offset.lafeier_tiaosepan_02 = {
 		mirror = false,
 		y_scale = false,
@@ -2208,8 +2221,6 @@ end)()
 			0
 		}
 	}
-end)()
-(function ()
 	pg.base.effect_offset.lafeier_tiaosepan_03 = {
 		mirror = false,
 		y_scale = false,
@@ -2343,6 +2354,17 @@ end)()
 		}
 	}
 	pg.base.effect_offset.hu_xingxing = {
+		mirror = false,
+		y_scale = false,
+		container_index = 2,
+		top_cover_offset = false,
+		offset = {
+			0,
+			3,
+			0
+		}
+	}
+	pg.base.effect_offset.kelaimengsuo_darkness = {
 		mirror = false,
 		y_scale = false,
 		container_index = 2,

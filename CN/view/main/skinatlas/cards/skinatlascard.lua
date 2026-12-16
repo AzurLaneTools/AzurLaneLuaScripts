@@ -10,6 +10,7 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.name = findTF(slot0._tf, "name/Text"):GetComponent(typeof(Text))
 	slot0.enName = findTF(slot0._tf, "name/en"):GetComponent(typeof(Text))
 	slot0.tags = findTF(slot0._tf, "tags")
+	slot0.npcFlag = findTF(slot0._tf, "npc")
 	slot0.changeSkinUI = findTF(slot0._tf, "changeSkin")
 	slot0.changeSkinToggle = nil
 
@@ -62,6 +63,7 @@ slot0.Update = function(slot0, slot1, slot2, slot3)
 	end
 
 	slot0:FlushTags(slot1:getConfig("tag"))
+	setActive(slot0.npcFlag, slot1:AvailableForNpc())
 end
 
 slot0.changeSkinNext = function(slot0)

@@ -314,6 +314,16 @@ end
 temp()
 
 temp = function()
+	uv0["空"] = {
+		["想"] = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["吉"] = {
 		["尚"] = {
 			this = true
@@ -363,6 +373,22 @@ temp = function()
 								}
 							}
 						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["乔"] = {
+		["治"] = {
+			["·"] = {
+				["莱"] = {
+					["格"] = {
+						this = true
 					}
 				}
 			}
@@ -477,6 +503,20 @@ end
 temp()
 
 temp = function()
+	uv0["骑"] = {
+		["士"] = {
+			["保"] = {
+				["罗"] = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["敦"] = {
 		["刻"] = {
 			["尔"] = {
@@ -514,39 +554,6 @@ temp = function()
 					}
 				}
 			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["霞"] = {
-		["飞"] = {
-			this = true
-		},
-		this = {
-			this = true
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["峦"] = {
-		this = {
-			this = true
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["虒"] = {
-		this = {
-			this = true
 		}
 	}
 end

@@ -453,6 +453,7 @@ pg.name_code.all = {
 	567,
 	570,
 	571,
+	572,
 	10000,
 	10001,
 	10002,
@@ -3622,6 +3623,13 @@ end)()
 		type = 1,
 		id = 571,
 		code = "伊梅拉 ",
+		nation = 0
+	}
+	pg.base.name_code[572] = {
+		name = "Z46·META",
+		type = 1,
+		id = 572,
+		code = "希露·META",
 		nation = 0
 	}
 	pg.base.name_code[10000] = {

@@ -897,7 +897,8 @@ pg.map_event_template.all = {
 	932,
 	933,
 	934,
-	935
+	935,
+	936
 }
 pg.base = pg.base or {}
 pg.base.map_event_template = {}
@@ -22369,6 +22370,55 @@ end)()
 						{
 							0,
 							7
+						}
+					}
+				}
+			}
+		}
+	}
+	pg.base.map_event_template[936] = {
+		grid_color = "",
+		memory = 0,
+		ship_prefab = "",
+		type = 3,
+		gametip = "",
+		c_type = 0,
+		round_gametip = "",
+		preinstall = 3,
+		animation = "",
+		id = 936,
+		icon = "",
+		address = {},
+		effect = {
+			{
+				"enemy",
+				{
+					{
+						2084301,
+						{
+							6,
+							3
+						}
+					},
+					{
+						2084302,
+						{
+							6,
+							5
+						}
+					},
+					{
+						2084303,
+						{
+							5,
+							2
+						}
+					},
+					{
+						2084304,
+						{
+							5,
+							6
 						}
 					}
 				}

@@ -544,7 +544,43 @@ pg.activity_sp_story.all = {
 	594,
 	595,
 	596,
-	597
+	597,
+	601,
+	602,
+	603,
+	604,
+	605,
+	606,
+	607,
+	608,
+	609,
+	610,
+	611,
+	612,
+	613,
+	614,
+	615,
+	616,
+	617,
+	618,
+	619,
+	620,
+	621,
+	622,
+	623,
+	624,
+	625,
+	626,
+	627,
+	628,
+	629,
+	630,
+	631,
+	632,
+	633,
+	634,
+	635,
+	636
 }
 pg.base = pg.base or {}
 pg.base.activity_sp_story = {}
@@ -11801,6 +11837,724 @@ end)()
 			"完成EP-6",
 			"完成DAY7任务",
 			"完成DAY7任务"
+		}
+	}
+	pg.base.activity_sp_story[601] = {
+		story_type = 1,
+		pre_event = "",
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "",
+		change_background = "bg_zhuiluo_2",
+		name = "EPS-1 第一幕",
+		story = "ZHIWODEZHUJUE1",
+		change_bgm = "story-darkplan",
+		id = 601,
+		lock = ""
+	}
+	pg.base.activity_sp_story[602] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-1",
+		change_background = "bg_story_shengmixieer_2",
+		name = "EP1-1 圣鸢神光",
+		story = "ZHIWODEZHUJUE2",
+		change_bgm = "theme-normandy",
+		id = 602,
+		pre_event = {
+			601
+		},
+		lock = {
+			{
+				4,
+				601
+			}
+		}
+	}
+	pg.base.activity_sp_story[603] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP1-1",
+		change_background = "star_level_bg_504",
+		name = "EP2-1 辉翼起航",
+		story = "ZHIWODEZHUJUE3",
+		change_bgm = "theme-lion",
+		id = 603,
+		pre_event = {
+			601
+		},
+		lock = {
+			{
+				4,
+				602
+			}
+		}
+	}
+	pg.base.activity_sp_story[604] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP2-1",
+		change_background = "star_level_bg_538",
+		name = "EP1-2 异状频出",
+		story = "2086001",
+		change_bgm = "battle-holyiris",
+		id = 604,
+		pre_event = {
+			602
+		},
+		lock = {
+			{
+				4,
+				603
+			}
+		}
+	}
+	pg.base.activity_sp_story[605] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP1-2",
+		change_background = "star_level_bg_538",
+		name = "EP2-2 怪异组合",
+		story = "2086002",
+		change_bgm = "theme-lion",
+		id = 605,
+		pre_event = {
+			603
+		},
+		lock = {
+			{
+				4,
+				604
+			}
+		}
+	}
+	pg.base.activity_sp_story[606] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP2-2",
+		change_background = "bg_firedust_5",
+		name = "EPS-2 黑日辐射",
+		story = "ZHIWODEZHUJUE6",
+		change_bgm = "theme-vichy-church",
+		id = 606,
+		pre_event = {
+			604,
+			605
+		},
+		lock = {
+			{
+				4,
+				605
+			}
+		}
+	}
+	pg.base.activity_sp_story[607] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-2",
+		change_background = "star_level_bg_706",
+		name = "EPS-3 校园捷径",
+		story = "ZHIWODEZHUJUE7",
+		change_bgm = "theme-themagicianI",
+		id = 607,
+		pre_event = {
+			606
+		},
+		lock = {
+			{
+				4,
+				606
+			}
+		}
+	}
+	pg.base.activity_sp_story[608] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-3",
+		change_background = "bg_yuhui_2",
+		name = "EPS-4 第一根缆绳",
+		story = "ZHIWODEZHUJUE8",
+		change_bgm = "story-ironblood-strong",
+		id = 608,
+		pre_event = {
+			607
+		},
+		lock = {
+			{
+				4,
+				607
+			}
+		}
+	}
+	pg.base.activity_sp_story[609] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-4",
+		change_background = "bg_camelot_3",
+		name = "EPS-5 永日联结",
+		story = "ZHIWODEZHUJUE9",
+		change_bgm = "battle-camelot",
+		id = 609,
+		pre_event = {
+			608
+		},
+		lock = {
+			{
+				4,
+				608
+			}
+		}
+	}
+	pg.base.activity_sp_story[610] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-5",
+		change_background = "bg_holyiris_1",
+		name = "EP3-1 先征服再调查",
+		story = "ZHIWODEZHUJUE10",
+		change_bgm = "theme-normandy",
+		id = 610,
+		pre_event = {
+			609
+		},
+		lock = {
+			{
+				4,
+				609
+			}
+		}
+	}
+	pg.base.activity_sp_story[611] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP3-1",
+		change_background = "bg_holyiris_1",
+		name = "EP4-1 多层映射",
+		story = "ZHIWODEZHUJUE11",
+		change_bgm = "story-royalnavy-serious",
+		id = 611,
+		pre_event = {
+			609
+		},
+		lock = {
+			{
+				4,
+				610
+			}
+		}
+	}
+	pg.base.activity_sp_story[612] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP4-1",
+		change_background = "star_level_bg_538",
+		name = "EP3-2 箱庭彼端",
+		story = "2086003",
+		change_bgm = "theme-arbitrator-tower",
+		id = 612,
+		pre_event = {
+			610
+		},
+		lock = {
+			{
+				4,
+				611
+			}
+		}
+	}
+	pg.base.activity_sp_story[613] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP3-2",
+		change_background = "bg_port_chongdong",
+		name = "EP4-2 战书",
+		story = "ZHIWODEZHUJUE13",
+		change_bgm = "story-commander-up",
+		id = 613,
+		pre_event = {
+			611
+		},
+		lock = {
+			{
+				4,
+				612
+			}
+		}
+	}
+	pg.base.activity_sp_story[614] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP4-2",
+		change_background = "bg_holyiris_1",
+		name = "EP5-1 蓄势重整",
+		story = "ZHIWODEZHUJUE14",
+		change_bgm = "theme-normandy",
+		id = 614,
+		pre_event = {
+			612,
+			613
+		},
+		lock = {
+			{
+				4,
+				613
+			}
+		}
+	}
+	pg.base.activity_sp_story[615] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP5-1",
+		change_background = "bg_holyiris_2",
+		name = "EP5-2 交汇点",
+		story = "ZHIWODEZHUJUE15",
+		change_bgm = "theme-elizabeth-andmeta",
+		id = 615,
+		pre_event = {
+			614
+		},
+		lock = {
+			{
+				4,
+				614
+			}
+		}
+	}
+	pg.base.activity_sp_story[616] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP5-2",
+		change_background = "bg_yuhui_2",
+		name = "EP5-3 抵抗军的强援",
+		story = "ZHIWODEZHUJUE16",
+		change_bgm = "story-richang-partynight",
+		id = 616,
+		pre_event = {
+			615
+		},
+		lock = {
+			{
+				4,
+				615
+			}
+		}
+	}
+	pg.base.activity_sp_story[617] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP5-3",
+		change_background = "star_level_bg_504",
+		name = "EP6-1 游鱼与飞鸟",
+		story = "ZHIWODEZHUJUE17",
+		change_bgm = "theme-lefantasque-dream",
+		id = 617,
+		pre_event = {
+			616
+		},
+		lock = {
+			{
+				4,
+				616
+			}
+		}
+	}
+	pg.base.activity_sp_story[618] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP6-1",
+		change_background = "bg_holyiris_cg_1",
+		name = "EP6-2 地狱领主",
+		story = "2086004",
+		change_bgm = "battle-shenguang-holy",
+		id = 618,
+		pre_event = {
+			616
+		},
+		lock = {
+			{
+				4,
+				617
+			}
+		}
+	}
+	pg.base.activity_sp_story[619] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP6-2",
+		change_background = "bg_zhuiluo_2",
+		name = "EP6-3 噬罪修女",
+		story = "2086005",
+		change_bgm = "story-shenguang-holy",
+		id = 619,
+		pre_event = {
+			617
+		},
+		lock = {
+			{
+				4,
+				618
+			}
+		}
+	}
+	pg.base.activity_sp_story[620] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP6-3",
+		change_background = "star_level_bg_538",
+		name = "EP6-4 命运悬丝",
+		story = "ZHIWODEZHUJUE20",
+		change_bgm = "battle-shenguang-holy",
+		id = 620,
+		pre_event = {
+			618
+		},
+		lock = {
+			{
+				4,
+				619
+			}
+		}
+	}
+	pg.base.activity_sp_story[621] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP6-4",
+		change_background = "bg_port_chongdong",
+		name = "EPS-6 微光化薪火",
+		story = "ZHIWODEZHUJUE21",
+		change_bgm = "battle-eagleunion",
+		id = 621,
+		pre_event = {
+			619,
+			620
+		},
+		lock = {
+			{
+				4,
+				620
+			}
+		}
+	}
+	pg.base.activity_sp_story[622] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-6",
+		change_background = "star_level_bg_504",
+		name = "EP7-1 各有进展",
+		story = "ZHIWODEZHUJUE22",
+		change_bgm = "theme-normandy",
+		id = 622,
+		pre_event = {
+			621
+		},
+		lock = {
+			{
+				4,
+				621
+			}
+		}
+	}
+	pg.base.activity_sp_story[623] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP7-1",
+		change_background = "star_level_bg_595",
+		name = "EP7-2 安蒂克丝式战术",
+		story = "ZHIWODEZHUJUE23",
+		change_bgm = "theme-shallowoftheworld",
+		id = 623,
+		pre_event = {
+			622
+		},
+		lock = {
+			{
+				4,
+				622
+			}
+		}
+	}
+	pg.base.activity_sp_story[624] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP7-2",
+		change_background = "bg_holyiris_4",
+		name = "EP7-3 R型拟态物",
+		story = "2086006",
+		change_bgm = "story-antix-past",
+		id = 624,
+		pre_event = {
+			623
+		},
+		lock = {
+			{
+				4,
+				623
+			}
+		}
+	}
+	pg.base.activity_sp_story[625] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP7-3",
+		change_background = "star_level_bg_555",
+		name = "EP8-1 赴约",
+		story = "ZHIWODEZHUJUE25",
+		change_bgm = "story-whiterichard-chasing",
+		id = 625,
+		pre_event = {
+			624
+		},
+		lock = {
+			{
+				4,
+				624
+			}
+		}
+	}
+	pg.base.activity_sp_story[626] = {
+		story_type = 2,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP8-1",
+		change_background = "bg_holyiris_4",
+		name = "EP8-2 名字所包含的",
+		story = "2086007",
+		change_bgm = "theme-maxiImmelmann-ironbloodmeta",
+		id = 626,
+		pre_event = {
+			625
+		},
+		lock = {
+			{
+				4,
+				625
+			}
+		}
+	}
+	pg.base.activity_sp_story[627] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP8-2",
+		change_background = "star_level_bg_521",
+		name = "EPS-7 三度相遇",
+		story = "ZHIWODEZHUJUE27",
+		change_bgm = "battle-eagleunion",
+		id = 627,
+		pre_event = {
+			625
+		},
+		lock = {
+			{
+				4,
+				626
+			}
+		}
+	}
+	pg.base.activity_sp_story[628] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EPS-7",
+		change_background = "bg_holyiris_cg_3",
+		name = "EP8-3 问名证心",
+		story = "ZHIWODEZHUJUE28",
+		change_bgm = "battle-shenguang-freely",
+		id = 628,
+		pre_event = {
+			626,
+			627
+		},
+		lock = {
+			{
+				4,
+				627
+			}
+		}
+	}
+	pg.base.activity_sp_story[629] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP8-3",
+		change_background = "star_level_bg_108",
+		name = "EP9-1 空庭绘梦",
+		story = "ZHIWODEZHUJUE29",
+		change_bgm = "theme-lefantasque-dream",
+		id = 629,
+		pre_event = {
+			628
+		},
+		lock = {
+			{
+				4,
+				628
+			}
+		}
+	}
+	pg.base.activity_sp_story[630] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP9-1",
+		change_background = "bg_holyiris_5",
+		name = "EP9-2 归正",
+		story = "ZHIWODEZHUJUE30",
+		change_bgm = "battle-eagleunion",
+		id = 630,
+		pre_event = {
+			628
+		},
+		lock = {
+			{
+				4,
+				629
+			}
+		}
+	}
+	pg.base.activity_sp_story[631] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP9-2",
+		change_background = "bg_holyiris_4",
+		name = "EP9-3 花烬",
+		story = "ZHIWODEZHUJUE31",
+		change_bgm = "battle-holyiris-union",
+		id = 631,
+		pre_event = {
+			629
+		},
+		lock = {
+			{
+				4,
+				630
+			}
+		}
+	}
+	pg.base.activity_sp_story[632] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP9-3",
+		change_background = "bg_holyiris_6",
+		name = "EP9-4 余波",
+		story = "ZHIWODEZHUJUE32",
+		change_bgm = "story-commander-up",
+		id = 632,
+		pre_event = {
+			630
+		},
+		lock = {
+			{
+				4,
+				631
+			}
+		}
+	}
+	pg.base.activity_sp_story[633] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP9-4",
+		change_background = "star_level_bg_306",
+		name = "EP9-5 尾声",
+		story = "ZHIWODEZHUJUE33",
+		change_bgm = "battle-starcity-rhythm",
+		id = 633,
+		pre_event = {
+			631,
+			632
+		},
+		lock = {
+			{
+				4,
+				632
+			}
+		}
+	}
+	pg.base.activity_sp_story[634] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EP9-5",
+		change_background = "star_level_bg_581",
+		name = "EX-1 第二幕·黑行",
+		story = "ZHIWODEZHUJUE34",
+		change_bgm = "theme-dawnproject",
+		id = 634,
+		pre_event = {
+			633
+		},
+		lock = {
+			{
+				4,
+				633
+			}
+		}
+	}
+	pg.base.activity_sp_story[635] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EX-1",
+		change_background = "star_level_bg_492",
+		name = "EX-2 第二幕·白行",
+		story = "ZHIWODEZHUJUE35",
+		change_bgm = "story-amahara-stage1",
+		id = 635,
+		pre_event = {
+			634
+		},
+		lock = {
+			{
+				4,
+				634
+			}
+		}
+	}
+	pg.base.activity_sp_story[636] = {
+		story_type = 1,
+		label_key = "",
+		change_prefab = "",
+		unlock_conditions = "完成EX-2",
+		change_background = "bg_holyiris_3",
+		name = "EX-3 预兆",
+		story = "ZHIWODEZHUJUE36",
+		change_bgm = "theme-normandy",
+		id = 636,
+		pre_event = {
+			635
+		},
+		lock = {
+			{
+				4,
+				635
+			}
 		}
 	}
 end)()

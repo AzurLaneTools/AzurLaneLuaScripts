@@ -45,4 +45,12 @@ slot0.getPainting = function(slot0)
 	return pg.ship_skin_template[slot0.skinId].painting
 end
 
+slot0.GetCharacters = function(slot0)
+	return slot0.characters
+end
+
+slot0.UpdateCharacters = function(slot0, slot1)
+	slot0.characters = slot1
+end
+
 return slot0

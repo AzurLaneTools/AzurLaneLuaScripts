@@ -336,6 +336,22 @@ slot0.isTip = function(slot0)
 	end
 end
 
+slot0.GetCgSkinList = function(slot0)
+	if #slot0:getConfig("display") == 0 then
+		slot1 = slot0:getConfig("extra_service_item")
+	end
+
+	slot2 = {}
+
+	for slot6, slot7 in ipairs(slot1) do
+		if slot7[1] == DROP_TYPE_CG then
+			table.insert(slot2, slot7[2])
+		end
+	end
+
+	return slot2
+end
+
 slot0.isTip = function(slot0)
 	slot2 = slot0:getConfig("akashi_pick") > 0 and "payshop_pack_red_dot" or "gemshop_pack_red_dot"
 	slot3, slot4 = unpack(getGameset(slot2))

@@ -42,7 +42,7 @@ slot0.Flush = function(slot0)
 	slot1 = slot0.ship
 
 	flushShipCard(slot0._tf, slot1)
-	setActive(slot0.npcTr, slot1:isActivityNpc())
+	UpdateNpcTag(slot0.npcTr, slot1)
 	setText(slot0.nameTF, slot1:GetColorName(shortenString(slot1:getName(), PLATFORM_CODE == PLATFORM_US and 6 or 7)))
 	slot0.lockTr.gameObject:SetActive(slot1:GetLockState() == Ship.LOCK_STATE_LOCK)
 end
