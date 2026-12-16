@@ -35826,7 +35826,7 @@ _G.pg.base.gametip.UrExchange_Pt_help = {
 _G.pg.base.gametip.UrExchange_Pt_NPC_help = {
 	tip = {
 		{
-			info = "Tap the \"\"Invite Character\"\" button to spend your UR Vouchers and have Le Fantasque formally join your fleet.\n200 UR Vouchers are needed to use the \"\"Invite Character\"\" feature. Additionally, if you already own a copy of Le Fantasque, you can tap \"\"Invite Character\"\" to obtain another copy of Le Fantasque for 300 UR Vouchers.\nObtaining Le Fantasque from this page will be treated as the same as obtaining her from the event exchange."
+			info = "Tap the \"Invite Character\" button to spend your UR Vouchers and have Le Fantasque formally join your fleet.\n200 UR Vouchers are needed to use the \"Invite Character\" feature. Additionally, if you already own a copy of Le Fantasque, you can tap \"Invite Character\" to obtain another copy of Le Fantasque for 300 UR Vouchers.\nObtaining Le Fantasque from this page will be treated as the same as obtaining her from the event exchange."
 		}
 	}
 }
@@ -53121,6 +53121,16 @@ _G.pg.base.gametip.monthsign_timer = {
 
 _G.pg.base.gametip.world_shop_purchase_count = {
 	tip = "Stock"
+}
+
+
+_G.pg.base.gametip["261210_story_title"] = {
+	tip = "Prelude of the Entombed"
+}
+
+
+_G.pg.base.gametip["261210_story_title_en"] = {
+	tip = ""
 }
 
 
