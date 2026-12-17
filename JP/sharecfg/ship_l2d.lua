@@ -4112,6 +4112,10 @@ pg.ship_l2d.all = {
 	20607474,
 	20607475,
 	20607476,
+	20607477,
+	20607478,
+	20607479,
+	20607480,
 	80110101,
 	80110102,
 	80110103,
@@ -234795,6 +234799,162 @@ end)()
 			type = 7
 		}
 	}
+	pg.base.ship_l2d[20607477] = {
+		listener_data = "",
+		offset_x = 0,
+		gyro_y = 0,
+		action_trigger_active = "",
+		drag_direct = 0,
+		react_condition = "",
+		revert_action_index = 0,
+		draw_able_name = "",
+		ship_skin_id = 206074,
+		mode = 2,
+		react_pos_y = 0,
+		action_trigger = "",
+		revert = -1,
+		react_pos_x = 10,
+		shop_action = 0,
+		id = 20607477,
+		offset_y = 0,
+		revert_smooth = 0,
+		limit_time = 0,
+		parts_data = "",
+		relation_parameter = "",
+		ignore_react = 0,
+		gyro = 0,
+		gyro_x = 0,
+		ignore_action = 0,
+		parameter = "Param500",
+		save_parameter = 0,
+		revert_idle_index = "",
+		gyro_z = 0,
+		smooth = 250,
+		start_value = 0,
+		range_abs = 0,
+		offset_circle = "",
+		range = {
+			-30,
+			30
+		}
+	}
+	pg.base.ship_l2d[20607478] = {
+		listener_data = "",
+		offset_x = 0,
+		gyro_y = 0,
+		action_trigger_active = "",
+		drag_direct = 0,
+		react_condition = "",
+		revert_action_index = 0,
+		draw_able_name = "",
+		ship_skin_id = 206074,
+		mode = 2,
+		react_pos_y = 10,
+		action_trigger = "",
+		revert = -1,
+		react_pos_x = 0,
+		shop_action = 0,
+		id = 20607478,
+		offset_y = 0,
+		revert_smooth = 0,
+		limit_time = 0,
+		parts_data = "",
+		relation_parameter = "",
+		ignore_react = 0,
+		gyro = 0,
+		gyro_x = 0,
+		ignore_action = 0,
+		parameter = "Param501",
+		save_parameter = 0,
+		revert_idle_index = "",
+		gyro_z = 0,
+		smooth = 250,
+		start_value = 0,
+		range_abs = 0,
+		offset_circle = "",
+		range = {
+			-30,
+			30
+		}
+	}
+	pg.base.ship_l2d[20607479] = {
+		listener_data = "",
+		offset_x = 0,
+		gyro_y = 0,
+		action_trigger_active = "",
+		drag_direct = 0,
+		react_condition = "",
+		revert_action_index = 0,
+		draw_able_name = "",
+		ship_skin_id = 206074,
+		mode = 2,
+		react_pos_y = 0,
+		action_trigger = "",
+		revert = -1,
+		react_pos_x = 10,
+		shop_action = 0,
+		id = 20607479,
+		offset_y = 0,
+		revert_smooth = 0,
+		limit_time = 0,
+		parts_data = "",
+		relation_parameter = "",
+		ignore_react = 0,
+		gyro = 0,
+		gyro_x = 0,
+		ignore_action = 0,
+		parameter = "Param504",
+		save_parameter = 0,
+		revert_idle_index = "",
+		gyro_z = 0,
+		smooth = 250,
+		start_value = 0,
+		range_abs = 0,
+		offset_circle = "",
+		range = {
+			-30,
+			30
+		}
+	}
+	pg.base.ship_l2d[20607480] = {
+		listener_data = "",
+		offset_x = 0,
+		gyro_y = 0,
+		action_trigger_active = "",
+		drag_direct = 0,
+		react_condition = "",
+		revert_action_index = 0,
+		draw_able_name = "",
+		ship_skin_id = 206074,
+		mode = 2,
+		react_pos_y = 10,
+		action_trigger = "",
+		revert = -1,
+		react_pos_x = 0,
+		shop_action = 0,
+		id = 20607480,
+		offset_y = 0,
+		revert_smooth = 0,
+		limit_time = 0,
+		parts_data = "",
+		relation_parameter = "",
+		ignore_react = 0,
+		gyro = 0,
+		gyro_x = 0,
+		ignore_action = 0,
+		parameter = "Param505",
+		save_parameter = 0,
+		revert_idle_index = "",
+		gyro_z = 0,
+		smooth = 250,
+		start_value = 0,
+		range_abs = 0,
+		offset_circle = "",
+		range = {
+			-30,
+			30
+		}
+	}
 	pg.base.ship_l2d[80110101] = {
 		listener_data = "",
 		offset_x = 0,
@@ -239452,6 +239612,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.ship_l2d[8050426] = {
 		listener_data = "",
 		offset_x = 0,
@@ -239688,8 +239850,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.ship_l2d[8050430] = {
 		listener_data = "",
 		offset_x = 0,

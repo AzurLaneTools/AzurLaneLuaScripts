@@ -102940,7 +102940,6 @@ _G.pg.base.ship_skin_template[206074] = {
 	id = 206074,
 	voice_actor_2 = -1,
 	gyro = 0,
-	l2d_drag_rate = "",
 	prefab = "aerbien_5",
 	l2d_se = "",
 	part_scale = "",
@@ -103162,6 +103161,11 @@ _G.pg.base.ship_skin_template[206074] = {
 		20607478,
 		20607479,
 		20607480
+	},
+	l2d_drag_rate = {
+		0.2,
+		0.2,
+		0.2
 	},
 	get_showing = {
 		show = 1,

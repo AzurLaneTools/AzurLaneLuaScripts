@@ -337,19 +337,21 @@ slot0.isTip = function(slot0)
 end
 
 slot0.GetCgSkinList = function(slot0)
+	slot1 = {}
+
 	if #slot0:getConfig("display") == 0 then
-		slot1 = slot0:getConfig("extra_service_item")
+		slot2 = slot0:getConfig("extra_service_item")
 	end
 
-	slot2 = {}
-
-	for slot6, slot7 in ipairs(slot1) do
-		if slot7[1] == DROP_TYPE_CG then
-			table.insert(slot2, slot7[2])
+	if slot2 and #slot2 > 0 and type(slot2) == "table" then
+		for slot6, slot7 in ipairs(slot2) do
+			if slot7 and #slot7 >= 2 and slot7[1] == DROP_TYPE_CG then
+				table.insert(slot1, slot7[2])
+			end
 		end
 	end
 
-	return slot2
+	return slot1
 end
 
 slot0.isTip = function(slot0)
