@@ -882,7 +882,7 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actorName = "To You, My Hero\n\n<size=45>3 The Mesektet Sallies Forth</size>",
+			actorName = "Cleopatra",
 			dir = 1,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,

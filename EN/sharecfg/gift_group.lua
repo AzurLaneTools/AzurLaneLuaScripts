@@ -253,12 +253,37 @@ pg.base.gift_group = {}
 	}
 	pg.base.gift_group.GA87 = {
 		id = "GA87",
-		active_time = "",
 		drop_list = {
 			{
 				7,
 				107104,
 				1
+			}
+		},
+		active_time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					12,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					12,
+					15
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		}
 	}

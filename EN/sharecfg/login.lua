@@ -4019,8 +4019,7 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[108] = {
-		op_play = 0,
-		op_time = "stop",
+		op_play = 1,
 		effective_channel = 0,
 		id = 108,
 		login_static = "login_261216",
@@ -4042,14 +4041,41 @@ pg.base.login = {}
 			},
 			{
 				{
-					2026,
-					12,
-					24
+					2027,
+					1,
+					6
 				},
 				{
-					16,
+					23,
+					59,
+					59
+				}
+			}
+		},
+		op_time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
 					0,
 					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
 				}
 			}
 		}
