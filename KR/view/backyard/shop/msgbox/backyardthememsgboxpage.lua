@@ -52,7 +52,7 @@ slot0.UpdateMainInfo = function(slot0)
 	slot0.themeTxt.text = ""
 	slot0.descTxt.text = slot0.themeVO:getConfig("desc")
 	slot0.maxCnt.text = ""
-	slot0.icon.sprite = GetSpriteFromAtlas("BackYardTheme/" .. slot0.themeVO.id, "")
+	slot0.icon.sprite = LoadSprite("BackYardTheme/" .. slot0.themeVO.id, "")
 	tf(slot0.icon.gameObject).sizeDelta = Vector2(336, 336)
 	slot0.maxBtnTxt.text = "+" .. slot0.maxCount
 end

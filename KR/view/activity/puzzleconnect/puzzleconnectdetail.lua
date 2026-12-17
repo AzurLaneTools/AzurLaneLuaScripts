@@ -122,8 +122,8 @@ slot0.setActivity = function(slot0, slot1)
 end
 
 slot0.updateUI = function(slot0)
-	LoadImageSpriteAsync("SquareIcon/" .. slot0._configData.portrait_up, slot0._leftIcon1)
-	LoadImageSpriteAsync("SquareIcon/" .. slot0._configData.portrait_down, slot0._leftIcon2)
+	LoadImageSpriteAsync("SquareIcon/" .. slot0._configData.portrait_up, "", slot0._leftIcon1)
+	LoadImageSpriteAsync("SquareIcon/" .. slot0._configData.portrait_down, "", slot0._leftIcon2)
 	setText(findTF(slot0._tf, "ad/player"), i18n("tolovegame_puzzle_ship_need", pg.ship_data_statistics[slot0._configData.ship_id].name))
 	setText(slot0._playerDesc, slot0._configData.desc_demand)
 	setText(slot0._progressTitle, i18n("tolovegame_puzzle_task_need"))

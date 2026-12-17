@@ -154,7 +154,7 @@ slot0.addListener = function(slot0)
 		slot6 = slot4 <= slot0.sortContain.childCount and slot0.sortContain:GetChild(slot4 - 1) or cloneTplTo(slot0.sortTpl, slot0.sortContain)
 
 		setActive(slot6, true)
-		setImageSprite(findTF(slot6, "Image"), GetSpriteFromAtlas("ui/equipmentui_atlas", slot5.spr), true)
+		setImageSprite(findTF(slot6, "Image"), LoadSprite("ui/equipmentui_atlas", slot5.spr), true)
 		onToggle(slot0, slot6, function (slot0)
 			if slot0 then
 				uv0.contextData.sortData = uv1
@@ -525,7 +525,33 @@ slot0.PlayOpenBox = function(slot0, slot1, slot2)
 		return
 	end
 
-	slot3 = function()
+	slot3 = {}
+
+	if slot0._tf:Find(slot1 .. "(Clone)") then
+		slot0[slot1] = go(slot4)
+	end
+
+	if not slot0[slot1] then
+		table.insert(slot3, function (slot0)
+			slot1 = nil
+			slot2 = uv0._loader
+			slot1 = slot2:GetPrefab("ui/" .. string.lower(uv1), "", true, function (slot0)
+				if uv0[uv1] then
+					uv0._loader:CancelRequest(uv2)
+
+					return
+				end
+
+				slot0:SetActive(true)
+
+				uv0[uv1] = slot0
+
+				uv3()
+			end)
+		end)
+	end
+
+	seriesAsync(slot3, function ()
 		if uv0.playing or not uv0[uv1] then
 			return
 		end
@@ -552,25 +578,7 @@ slot0.PlayOpenBox = function(slot0, slot1, slot2)
 			end
 		end)
 		pg.CriMgr.GetInstance():PlaySoundEffect_V3(SFX_UI_EQUIPMENT_OPEN)
-	end
-
-	if slot0._tf:Find(slot1 .. "(Clone)") then
-		slot0[slot1] = go(slot4)
-	end
-
-	if not slot0[slot1] then
-		slot5 = PoolMgr.GetInstance()
-
-		slot5:GetPrefab("ui/" .. string.lower(slot1), "", true, function (slot0)
-			slot0:SetActive(true)
-
-			uv0[uv1] = slot0
-
-			uv2()
-		end)
-	else
-		slot3()
-	end
+	end)
 end
 
 slot0.setEquipments = function(slot0, slot1)
@@ -696,7 +704,7 @@ slot0.filterEquipment = function(slot0)
 	end
 
 	slot0:updateEquipmentCount()
-	setImageSprite(slot0.sortBtn:Find("Image"), GetSpriteFromAtlas("ui/equipmentui_atlas", slot1.spr), true)
+	setImageSprite(slot0.sortBtn:Find("Image"), LoadSprite("ui/equipmentui_atlas", slot1.spr), true)
 	setActive(slot0.downOrderTF, not slot0.contextData.asc)
 	setActive(slot0.upOrderTF, slot0.contextData.asc)
 end

@@ -234,9 +234,13 @@ slot0.loadShowPaint = function(slot0, slot1, slot2, slot3)
 			slot0.paintingFitter.localScale = Vector3(1.1, 1.1, 1.1)
 		end
 
-		slot8 = slot4:getPainting()
+		slot9 = slot0._loader
 
-		LoadPaintingPrefabAsync(slot0.paintTf, slot8, slot8, "mainNormal", function (slot0)
+		slot9:GetPaintingPrefab({
+			slot0.paintTf,
+			slot4:getPainting(),
+			"mainNormal"
+		}, true, function (slot0)
 			uv0.loading = false
 
 			if not IsNil(findTF(slot0, "shop_hx")) and uv0.isShop then
@@ -273,9 +277,13 @@ slot0.loadShowPaint = function(slot0, slot1, slot2, slot3)
 			slot0.paintingFitter.localScale = Vector3(1.1, 1.1, 1.1)
 		end
 
-		slot8 = slot4:getPainting()
+		slot9 = slot0._loader
 
-		LoadPaintingPrefabAsync(slot0.paintTf, slot8, slot8, "mainNormal", function ()
+		slot9:GetPaintingPrefab({
+			slot0.paintTf,
+			slot4:getPainting(),
+			"mainNormal"
+		}, true, function ()
 			uv0.loading = false
 		end)
 	end

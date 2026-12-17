@@ -50,7 +50,7 @@ slot0.Flush = function(slot0)
 	slot4 = slot0._tf
 
 	setText(slot4:Find("gallery/prints/intro/text"), slot2.support_tip_consume)
-	setImageSprite(slot0.bg, GetSpriteFromAtlas(slot2.bg, ""))
+	setImageSprite(slot0.bg, LoadSprite(slot2.bg, ""))
 
 	slot4 = slot0.tipSTxt
 
@@ -103,7 +103,14 @@ slot0.UpdateBuildPoolPaiting = function(slot0)
 		slot2 = pg.UIMgr.GetInstance()
 
 		slot2:LoadingOn()
-		setPaintingPrefabAsync(slot0.patingTF, slot1, "build", function ()
+
+		slot2 = slot0._loader
+
+		slot2:GetPaintingPrefab({
+			slot0.patingTF,
+			slot1,
+			"build"
+		}, true, function ()
 			uv0.painting = uv1
 
 			pg.UIMgr.GetInstance():LoadingOff()

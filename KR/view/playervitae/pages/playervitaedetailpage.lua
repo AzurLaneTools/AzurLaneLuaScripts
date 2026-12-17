@@ -142,14 +142,14 @@ slot0.UpdateMedals = function(slot0)
 			setActive(slot2:Find("now"), slot7)
 
 			if slot7 then
-				setLoveLetterMedal(slot6:Find("medal"), slot4, {
+				uv1._loader:GetLoveLetterMedal(slot6:Find("medal"), slot4, {
 					hideMark = true
 				})
 			else
-				LoadImageSpriteAsync("medal/s_" .. slot4:getConfig("icon"), slot5, true)
+				uv1._loader:GetImageSprite("medal/s_" .. slot4:getConfig("icon"), "", slot5, true)
 			end
 
-			slot2.anchoredPosition = Vector2(uv1 - (slot1 - 1) * (uv2 + slot2.sizeDelta.x), slot2.anchoredPosition.y)
+			slot2.anchoredPosition = Vector2(uv2 - (slot1 - 1) * (uv3 + slot2.sizeDelta.x), slot2.anchoredPosition.y)
 		end
 	end)
 end
@@ -158,12 +158,12 @@ slot0.UpdatePower = function(slot0)
 	slot1 = getProxy(MilitaryExerciseProxy):RawGetSeasonInfo()
 	slot2 = SeasonInfo.getEmblem(slot1.score, slot1.rank)
 
-	LoadSpriteAsync("emblem/" .. slot2, function (slot0)
+	LoadSpriteAsync("emblem/" .. slot2, "", function (slot0)
 		uv0.emblemIcon.sprite = slot0
 
 		uv0.emblemIcon:SetNativeSize()
 	end)
-	LoadSpriteAsync("emblem/n_" .. slot2, function (slot0)
+	LoadSpriteAsync("emblem/n_" .. slot2, "", function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -252,12 +252,6 @@ slot0.OnDestroy = function(slot0)
 			LeanTween.cancel(slot5.gameObject)
 		end
 	end
-
-	eachChild(slot0.medalTpl.parent, function (slot0, slot1)
-		if slot0:Find("now/medal").childCount > 0 then
-			returnLoveLetterMedal(slot0:Find("now/medal"):GetChild(0))
-		end
-	end)
 
 	slot0.exited = true
 end

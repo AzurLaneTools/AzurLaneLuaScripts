@@ -366,36 +366,6 @@ end
 temp()
 
 temp = function()
-	uv0["萤"] = {
-		["火"] = {
-			["虫"] = {
-				["."] = {
-					["改"] = {
-						this = true
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["勇"] = {
-		["敢"] = {
-			["."] = {
-				["改"] = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
 	uv0["셰"] = {
 		["필"] = {
 			["드"] = {
@@ -791,6 +761,40 @@ temp = function()
 		["데"] = {
 			["슈"] = {
 				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["킹"] = {
+		[" "] = {
+			["조"] = {
+				["지"] = {
+					[" "] = {
+						["5"] = {
+							["세"] = {
+								this = true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["밸"] = {
+		["리"] = {
+			["언"] = {
+				["트"] = {
+					this = true
+				}
 			}
 		}
 	}

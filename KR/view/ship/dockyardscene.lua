@@ -1052,7 +1052,7 @@ slot0.repairWorldShip = function(slot0, slot1)
 end
 
 slot0.filter = function(slot0)
-	LoadImageSpriteAtlasAsync("ui/dockyardui_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", slot0.indexBtn, true)
+	LoadImageSpriteAsync("ui/dockyardui_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", slot0.indexBtn, true)
 
 	if slot0.isRemouldOrUpgradeMode then
 		slot0:filterForRemouldAndUpgrade()

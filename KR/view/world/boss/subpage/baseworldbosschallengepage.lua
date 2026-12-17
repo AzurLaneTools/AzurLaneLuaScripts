@@ -171,7 +171,7 @@ end
 
 slot0.UpdateEmptyCard = function(slot0)
 	slot3 = slot0._tf:Find("list_panel/mask/tpl"):Find("empty"):GetComponent(typeof(Image))
-	slot3.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. WorldBossConst.GetCurrBossGroup(), "item_04")
+	slot3.sprite = LoadSprite("MetaWorldboss/" .. WorldBossConst.GetCurrBossGroup(), "item_04")
 
 	slot3:SetNativeSize()
 end
@@ -193,10 +193,16 @@ slot0.UpdatePainting = function(slot0, slot1)
 	if slot0.groupId ~= slot1 then
 		slot0.groupId = slot1
 		slot2 = slot0._tf:Find("main/label"):GetComponent(typeof(Image))
-		slot2.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot1, "title" .. slot0:GetResSuffix())
+		slot2.sprite = LoadSprite("MetaWorldboss/" .. slot1, "title" .. slot0:GetResSuffix())
 
 		slot2:SetNativeSize()
-		setMetaPaintingPrefabAsync(slot0.painting, slot0.groupId, "lihuisha")
+		slot0._loader:GetPaintingPrefab({
+			slot0.painting,
+			slot0.groupId,
+			"lihuisha",
+			nil,
+			"metapainting/"
+		}, true, nil)
 
 		if pg.world_joint_boss_template[WorldBossConst.MetaId2BossId(slot0.groupId)].p_offset_other or uv0[slot0.groupId] then
 			setAnchoredPosition(slot0.painting, {
@@ -339,13 +345,13 @@ slot0.OnInitCard = function(slot0, slot1, slot2)
 end
 
 slot0.UpdateCardStyle = function(slot0, slot1, slot2)
-	slot1:Find("raiding"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot2, "item_03")
+	slot1:Find("raiding"):GetComponent(typeof(Image)).sprite = LoadSprite("MetaWorldboss/" .. slot2, "item_03")
 	slot3 = slot1:Find("empty"):GetComponent(typeof(Image))
-	slot3.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot2, "item_04")
+	slot3.sprite = LoadSprite("MetaWorldboss/" .. slot2, "item_04")
 
 	slot3:SetNativeSize()
 
-	slot1:Find("selected/challenging"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot2, "item_01" .. slot0:GetResSuffix())
+	slot1:Find("selected/challenging"):GetComponent(typeof(Image)).sprite = LoadSprite("MetaWorldboss/" .. slot2, "item_01" .. slot0:GetResSuffix())
 end
 
 slot0.OnPreviewCard = function(slot0, slot1, slot2)
@@ -456,7 +462,6 @@ slot0.removeBattleTimer = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	retMetaPaintingPrefab(slot0.painting, slot0.groupId)
 	slot0:RemoveListeners(slot0.proxy)
 	slot0:removeBattleTimer()
 	slot0.scrollRect:Dispose()

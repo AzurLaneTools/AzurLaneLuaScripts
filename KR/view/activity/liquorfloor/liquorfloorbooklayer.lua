@@ -191,7 +191,7 @@ slot0.updatePage1 = function(slot0, slot1, slot2)
 
 			setParent(slot10, slot4)
 			setActive(slot10, true)
-			LoadImageSpriteAsync("bg/" .. slot9.icon, slot10:Find("icon"))
+			LoadImageSpriteAsync("bg/" .. slot9.icon, "", slot10:Find("icon"))
 
 			slot12 = slot10:Find("desc_bg/desc")
 
@@ -239,10 +239,12 @@ slot0.updatePage3 = function(slot0, slot1, slot2)
 
 			if pg.ship_skin_template[tonumber(slot0:getCollectDataBySiteId(slot2[slot8]).icon)] then
 				slot14 = HXSet.hxLan(slot9.name)
-				slot15 = slot13.painting
 
-				LoadPaintingPrefabAsync(slot11, slot15, uv0.StaticGetPaintingName(slot15), "biandui", function ()
-				end)
+				slot0._loader:GetPaintingPrefab({
+					slot11,
+					uv0.StaticGetPaintingName(slot13.painting),
+					"biandui"
+				}, true, nil)
 			else
 				print("skin_id no exist" .. slot12)
 			end

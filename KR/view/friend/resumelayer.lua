@@ -92,13 +92,13 @@ slot0.display = function(slot0, slot1)
 	slot2 = SeasonInfo.getMilitaryRank(slot1.score, slot1.rank)
 	slot3 = SeasonInfo.getEmblem(slot1.score, slot1.rank)
 
-	LoadImageSpriteAsync("emblem/" .. slot3, slot0.resumeEmblem)
-	LoadImageSpriteAsync("emblem/n_" .. slot3, slot0.resumeEmblemLabel)
+	LoadImageSpriteAsync("emblem/" .. slot3, "", slot0.resumeEmblem)
+	LoadImageSpriteAsync("emblem/n_" .. slot3, "", slot0.resumeEmblemLabel)
 
 	slot0.resumeName.text = slot1.name
 	slot0.resumeLv.text = "Lv." .. slot1.level
 
-	LoadSpriteAsync("qicon/" .. slot1:getPainting(), function (slot0)
+	LoadSpriteAsync("qicon/" .. slot1:getPainting(), "", function (slot0)
 		if not IsNil(uv0.resumeIcon) then
 			uv0.resumeIcon:GetComponent(typeof(Image)).color = Color.white
 			slot1.sprite = slot0 or LoadSprite("heroicon/unknown")
@@ -107,19 +107,11 @@ slot0.display = function(slot0, slot1)
 
 	slot4 = AttireFrame.attireFrameRes(slot1, slot1.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot1.propose)
 
-	PoolMgr.GetInstance():GetPrefab("IconFrame/" .. slot4, slot4, true, function (slot0)
-		if IsNil(uv0._tf) then
-			return
-		end
+	slot0._loader:GetPrefab("IconFrame/" .. slot4, slot4, true, function (slot0)
+		slot0.name = uv0
+		findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
 
-		if uv0.circle then
-			slot0.name = uv1
-			findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
-
-			setParent(slot0, uv0.circle, false)
-		else
-			PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. uv1, uv1, slot0)
-		end
+		setParent(slot0, uv1.circle, false)
 	end)
 
 	for slot12 = slot0.resumeStars.childCount, Ship.New({
@@ -141,13 +133,13 @@ slot0.display = function(slot0, slot1)
 			setActive(slot13:Find("icon"), true)
 
 			if Trophy.IsLoveLetterID(slot1.displayTrophyList[slot12]) then
-				setLoveLetterMedal(slot13, LoveLetterTrophy.New({
+				slot0._loader:GetLoveLetterMedal(slot13, LoveLetterTrophy.New({
 					id = slot14
 				}), {
 					hideMark = true
 				})
 			else
-				LoadImageSpriteAsync("medal/" .. pg.medal_template[slot1.displayTrophyList[slot12]].icon, slot13:Find("icon"), true)
+				slot0._loader:GetImageSprite("medal/" .. pg.medal_template[slot1.displayTrophyList[slot12]].icon, slot13:Find("icon"), true)
 			end
 		end
 	end
@@ -172,12 +164,6 @@ end
 slot0.willExit = function(slot0)
 	if not slot0.contextData.parent then
 		pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
-	end
-
-	if slot0.circle.childCount > 0 then
-		slot1 = slot0.circle:GetChild(0).gameObject
-
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot1.name, slot1.name, slot1)
 	end
 end
 

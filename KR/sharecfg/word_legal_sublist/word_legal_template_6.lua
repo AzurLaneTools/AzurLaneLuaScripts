@@ -4,40 +4,6 @@ slot0.word_legal_template_6 = {}
 slot1 = slot0.word_legal_template_6
 
 temp = function()
-	uv0["킹"] = {
-		[" "] = {
-			["조"] = {
-				["지"] = {
-					[" "] = {
-						["5"] = {
-							["세"] = {
-								this = true
-							}
-						}
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["밸"] = {
-		["리"] = {
-			["언"] = {
-				["트"] = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
 	uv0["유"] = {
 		["니"] = {
 			["콘"] = {
@@ -1095,6 +1061,56 @@ temp = function()
 		},
 		["켄"] = {
 			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["론"] = {
+		["("] = {
+			["μ"] = {
+				["장"] = {
+					["비"] = {
+						[")"] = {
+							this = true
+						}
+					}
+				}
+			}
+		},
+		this = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["샤"] = {
+		["른"] = {
+			["호"] = {
+				["르"] = {
+					["스"] = {
+						["트"] = {
+							this = true,
+							["·"] = {
+								M = {
+									E = {
+										T = {
+											A = {
+												this = true
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 end

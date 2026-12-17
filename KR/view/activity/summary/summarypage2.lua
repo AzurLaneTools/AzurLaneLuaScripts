@@ -14,9 +14,13 @@ slot0.OnInit = function(slot0)
 	end
 
 	setText(findTF(slot0._go, "name/date"), slot0.summaryInfoVO.firstLadyTime)
-	setPaintingPrefabAsync(findTF(slot0._go, "painting"):Find("mask/painting"), Ship.New({
-		configId = slot0.summaryInfoVO.firstLadyId
-	}):getPainting(), "chuanwu")
+	slot0:GetLoader():GetPaintingPrefab({
+		findTF(slot0._go, "painting"):Find("mask/painting"),
+		Ship.New({
+			configId = slot0.summaryInfoVO.firstLadyId
+		}):getPainting(),
+		"chuanwu"
+	}, true, nil)
 	setActive(slot0._go, false)
 end
 

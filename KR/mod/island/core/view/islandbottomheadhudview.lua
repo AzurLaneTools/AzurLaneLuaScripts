@@ -50,7 +50,7 @@ slot0.ShowAnimationOp = function(slot0, slot1, slot2)
 	slot6 = pg.island_action[slot2]
 
 	assert(slot6, "island_action>>>>" .. slot2)
-	LoadImageSpriteAsync("island/IslandActionIcon/" .. slot6.resource, slot5.transform:Find("Image"), false)
+	LoadImageSpriteAsync("island/IslandActionIcon/" .. slot6.resource, "", slot5.transform:Find("Image"), false)
 
 	slot0.animationOpTpls[slot3.key] = slot5
 

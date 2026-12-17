@@ -83,6 +83,10 @@ slot1.ExitManualMode = function(slot0)
 end
 
 slot1.IsPermissionGranted = function(slot0)
+	if IsUnityEditor or PLATFORM == PLATFORM_OPENHARMONY then
+		return false
+	end
+
 	return uv0.CanWriteSetting()
 end
 

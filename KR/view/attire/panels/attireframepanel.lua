@@ -2,6 +2,9 @@ slot0 = class("AttireFramePanel", import("...base.BaseSubView"))
 
 slot0.Card = function(slot0)
 	slot1 = {
+		GetLoader = function (slot0)
+			return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+		end,
 		isEmpty = function (slot0)
 			return not slot0.attireFrame or slot0.attireFrame.id == -1
 		end,
@@ -21,44 +24,21 @@ slot0.Card = function(slot0)
 		end,
 		LoadPrefab = function (slot0, slot1, slot2)
 			slot3 = slot1:getType()
-			slot6 = PoolMgr.GetInstance()
+			slot6 = slot0:GetLoader()
+			slot9 = slot0:GetLoader()
 
-			slot6:GetPrefab(slot1:getIcon(), slot1:getPrefabName(), true, function (slot0)
-				if not uv0.icon then
-					slot1 = nil
+			slot6:RegisterInst(slot0.icon, slot9:GetPrefab(slot1:getIcon(), slot1:getPrefabName(), true, function (slot0)
+				slot0.name = uv0
 
-					if uv1 == AttireConst.TYPE_ICON_FRAME then
-						slot1 = IconFrame.GetIcon(uv2)
-					elseif uv1 == AttireConst.TYPE_CHAT_FRAME then
-						slot1 = ChatFrame.GetIcon(uv2)
-					end
+				setParent(slot0, uv1.icon, false)
 
-					PoolMgr.GetInstance():ReturnPrefab(slot1, uv2, slot0)
-				else
-					slot0.name = uv2
+				slot2 = uv2:getState() == AttireFrame.STATE_LOCK
 
-					setParent(slot0, uv0.icon, false)
-
-					slot2 = uv3:getState() == AttireFrame.STATE_LOCK
-
-					uv4(slot0)
-				end
-			end)
+				uv3(slot0)
+			end))
 		end,
 		ReturnIconFrame = function (slot0, slot1)
-			eachChild(slot0.icon, function (slot0)
-				slot1 = slot0.gameObject.name
-				slot2 = nil
-
-				if uv0 == AttireConst.TYPE_ICON_FRAME then
-					slot2 = IconFrame.GetIcon(slot1)
-				elseif uv0 == AttireConst.TYPE_CHAT_FRAME then
-					slot2 = ChatFrame.GetIcon(slot1)
-				end
-
-				assert(slot2)
-				PoolMgr.GetInstance():ReturnPrefab(slot2, slot1, slot0.gameObject)
-			end)
+			slot0:GetLoader():RemoveInst(slot0.icon)
 		end,
 		UpdateSelected = function (slot0, slot1)
 			setActive(slot0.mark, slot1)

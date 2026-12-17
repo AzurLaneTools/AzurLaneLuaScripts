@@ -79,7 +79,7 @@ slot0.ShowBundle = function(slot0)
 	slot6 = shipType2print
 	slot7 = slot1[1]
 
-	setImageSprite(slot0.uiAnyTypeImage, GetSpriteFromAtlas("shiptype", slot6(slot7)))
+	setImageSprite(slot0.uiAnyTypeImage, LoadSprite("shiptype", slot6(slot7)))
 
 	slot2 = ""
 
@@ -98,7 +98,7 @@ slot0.ShowAnyType = function(slot0)
 	setActive(slot0.uiAnyGo, true)
 	setActive(slot0.uiEmptyGo, true)
 	setActive(slot0.uiContentGo, false)
-	setImageSprite(slot0.uiAnyTypeImage, GetSpriteFromAtlas("shiptype", shipType2print(slot0.id)))
+	setImageSprite(slot0.uiAnyTypeImage, LoadSprite("shiptype", shipType2print(slot0.id)))
 	setScrollText(slot0.uiAnyText, i18n("formation_suggestion_any_type_ship", pg.ship_data_by_type[slot0.id].type_name))
 end
 

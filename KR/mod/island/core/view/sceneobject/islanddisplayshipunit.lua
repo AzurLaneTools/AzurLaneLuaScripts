@@ -51,7 +51,7 @@ slot0.LoadInteractiveTool = function(slot0, slot1)
 	end
 
 	slot3 = pg.island_animation_attachments[slot0.currentToolId]
-	slot0.objTfList[slot0.currentToolId] = Object.Instantiate(LoadAny(slot3.model, nil)).transform
+	slot0.objTfList[slot0.currentToolId] = LoadAny(slot3.model, nil).transform
 	GetOrAddComponent(slot0.objTfList[slot0.currentToolId], typeof(Animator)).runtimeAnimatorController = LoadAny(slot3.animator, nil, typeof(RuntimeAnimatorController))
 
 	setParent(slot0.objTfList[slot0.currentToolId], slot0._tf)

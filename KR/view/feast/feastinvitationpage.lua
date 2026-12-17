@@ -96,7 +96,7 @@ slot0.UpdateFeastShips = function(slot0, slot1)
 		if slot0 == UIItemList.EventUpdate then
 			slot3 = uv0[slot1 + 1]
 
-			LoadSpriteAsync("FeastIcon/" .. slot3:GetPrefab(), function (slot0)
+			LoadSpriteAsync("FeastIcon/" .. slot3:GetPrefab(), "", function (slot0)
 				slot1 = uv0:Find("icon"):GetComponent(typeof(Image))
 				slot1.sprite = slot0
 
@@ -126,12 +126,12 @@ slot0.UpdateMain = function(slot0, slot1)
 	slot0.ticketTxt.text = uv0[slot1:GetInvitationState()]
 	slot2 = slot1:GetPrefab()
 
-	LoadSpriteAsync("FeastPainting/" .. slot2, function (slot0)
+	LoadSpriteAsync("FeastPainting/" .. slot2, "", function (slot0)
 		uv0.painting.sprite = slot0
 
 		uv0.painting:SetNativeSize()
 	end)
-	LoadSpriteAsync("FeastCharGift/" .. slot2, function (slot0)
+	LoadSpriteAsync("FeastCharGift/" .. slot2, "", function (slot0)
 		uv0.giftImg.sprite = slot0
 
 		uv0.giftImg:SetNativeSize()

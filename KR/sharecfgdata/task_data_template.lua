@@ -48257,6 +48257,296 @@ _G.pg.base.task_data_template[12024] = {
 }
 
 
+_G.pg.base.task_data_template[12025] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94085,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "한정 특수 장비 임무 1",
+	desc = "데일리 챌린지 「장비 훈련(이벤트)」 1회 클리어",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12025,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			1
+		},
+		{
+			2,
+			15016,
+			10
+		},
+		{
+			2,
+			15021,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12026] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94085,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "한정 특수 장비 임무 2",
+	desc = "데일리 챌린지 「장비 훈련(이벤트)」 2회 클리어",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12026,
+	target_num = 2,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			1
+		},
+		{
+			2,
+			15016,
+			10
+		},
+		{
+			2,
+			15021,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12027] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94086,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "한정 특수 장비 임무 3",
+	desc = "데일리 챌린지 「장비 훈련(이벤트)」 3회 클리어",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12027,
+	target_num = 3,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			1
+		},
+		{
+			2,
+			15016,
+			25
+		},
+		{
+			2,
+			15021,
+			1
+		},
+		{
+			2,
+			15020,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12028] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94087,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "한정 특수 장비 임무 4",
+	desc = "데일리 챌린지 「장비 훈련(이벤트)」 4회 클리어",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12028,
+	target_num = 4,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			2
+		},
+		{
+			2,
+			15016,
+			25
+		},
+		{
+			2,
+			15021,
+			1
+		},
+		{
+			2,
+			15020,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[12029] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 94088,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "한정 특수 장비 임무 5",
+	desc = "데일리 챌린지 「장비 훈련(이벤트)」 5회 클리어",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 12029,
+	target_num = 5,
+	fix_task = 0,
+	target_id = {
+		7010,
+		7011
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15014,
+			3
+		},
+		{
+			2,
+			15017,
+			5
+		},
+		{
+			2,
+			15021,
+			1
+		},
+		{
+			2,
+			15020,
+			4
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[13641] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -305844,6 +306134,90 @@ _G.pg.base.task_data_template[29006] = {
 }
 
 
+_G.pg.base.task_data_template[29007] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911007,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『风帆四期』港区假日鬼怪故事集III-任务-登录7",
+	desc = "월간 출석 보상 7회 획득",
+	sub_type = 106,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29007,
+	target_num = 7,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66112,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[29008] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911008,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『风帆四期』港区假日鬼怪故事集III-任务-登录8",
+	desc = "월간 출석 보상 8회 획득",
+	sub_type = 106,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29008,
+	target_num = 8,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66112,
+			1
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[29009] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -306083,6 +306457,90 @@ _G.pg.base.task_data_template[29014] = {
 	activity_client_config = "",
 	id = 29014,
 	target_num = 90,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66112,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[29015] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911015,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『风帆四期』港区假日鬼怪故事集III-任务-出击胜利7",
+	desc = "함대를 출격시켜 105회 승리",
+	sub_type = 20,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29015,
+	target_num = 105,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			66112,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[29016] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911016,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『风帆四期』港区假日鬼怪故事集III-任务-出击胜利8",
+	desc = "함대를 출격시켜 120회 승리",
+	sub_type = 20,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29016,
+	target_num = 120,
 	fix_task = 0,
 	target_id = "0",
 	open_need = {},
@@ -307290,6 +307748,48 @@ _G.pg.base.task_data_template[29040] = {
 		"SHOP",
 		{
 			warp = "shopstreet"
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[29214] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 88555,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261203』登录送皮肤体验券活动",
+	desc = "게임에 로그인하라!",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29214,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			786,
+			3
 		}
 	}
 }
@@ -454547,6 +455047,353 @@ _G.pg.base.task_data_template[500287] = {
 }
 
 
+_G.pg.base.task_data_template[500311] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500311,
+	type = 5,
+	is_head = 1,
+	count_inherit = 0,
+	name = "꿈나라로 떠나는 검사자",
+	desc = "어뢰 튀김 3개 준비 (소비)",
+	sub_type = 1000,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500312",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN1",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500311,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "50003",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	},
+	scene = {
+		"BACKYARD"
+	}
+}
+
+
+_G.pg.base.task_data_template[500312] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500312,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "휴식 중인 부아 벨루",
+	desc = "임의의 함선을 10회 강화",
+	sub_type = 34,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500313",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN2",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500312,
+	target_num = 10,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500313] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500313,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "이른 아침의 건강식",
+	desc = "부아 벨루를 포함한 함대로 출격하여 20회 승리",
+	sub_type = 18,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500314",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN3",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500313,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500314] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500314,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "보살핌 받으며 먹는 쁘띠 데쥬네",
+	desc = "연료 총 500 소비",
+	sub_type = 121,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500315",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN4",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500314,
+	target_num = 500,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500315] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500315,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "무단 야근 금지",
+	desc = "부아 벨루 호감도 100 달성",
+	sub_type = 1012,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500316",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN5",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500315,
+	target_num = 10000,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		},
+		{
+			1,
+			6,
+			5
+		},
+		{
+			2,
+			16012,
+			1
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500316] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500316,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "눈을 감은 이유",
+	desc = "부아 벨루 3회 한계돌파",
+	sub_type = 33,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "500317",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN6",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500316,
+	target_num = 6,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		},
+		{
+			1,
+			6,
+			10
+		},
+		{
+			2,
+			18032,
+			1
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
+_G.pg.base.task_data_template[500317] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 500317,
+	type = 5,
+	is_head = 0,
+	count_inherit = 0,
+	name = "늘 함께하는 돌봄",
+	desc = "부아 벨루 레벨 100 달성",
+	sub_type = 1013,
+	task_fold = 0,
+	story_icon = "beilaosenlin",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 1,
+	next_task = "0",
+	visibility = 1,
+	ryza_type = 0,
+	story_id = "BEILAOSENLIN7",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 500317,
+	target_num = 100,
+	fix_task = 0,
+	target_id = "80601",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		},
+		{
+			1,
+			6,
+			10
+		},
+		{
+			2,
+			18033,
+			1
+		}
+	},
+	story_icon_shift = {
+		0,
+		125
+	}
+}
+
+
 _G.pg.base.task_data_template[500301] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -478294,6 +479141,3342 @@ _G.pg.base.task_data_template[10000449] = {
 			8,
 			65548,
 			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000451] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908277,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念任务1",
+	desc = "「창공에 울리는 소리」의 스티커 모두 수집",
+	sub_type = 131,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 1,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000451,
+	target_num = 8,
+	fix_task = 0,
+	target_id = "50295",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65785,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000452] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908278,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取1",
+	desc = "「창공에 울리는 소리」의 스티커 7개 수집",
+	sub_type = 131,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000452,
+	target_num = 7,
+	fix_task = 0,
+	target_id = "50295",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65786,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000453] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908279,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取2",
+	desc = "「창공에 울리는 소리」의 스토리 모두 감상",
+	sub_type = 1005,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000453,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		900031
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65787,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000454] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908280,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取3",
+	desc = "「창공에 울리는 소리」 스테이지 A3/C3 1회 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000454,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990003,
+		1990023
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65788,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000455] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908281,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取4",
+	desc = "「창공에 울리는 소리」 이벤트 스테이지에서 적 300개체 격퇴",
+	sub_type = 12,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000455,
+	target_num = 300,
+	fix_task = 0,
+	target_id = {
+		16800001,
+		16800002,
+		16800003,
+		16800004,
+		16800005,
+		16800006,
+		16800007,
+		16800201,
+		16800202,
+		16800203,
+		16800301,
+		16800302,
+		16800303,
+		16801001,
+		16801002,
+		16801003,
+		16801004,
+		16801005,
+		16801006,
+		16801007,
+		16801101,
+		16801102,
+		16801103,
+		16801104,
+		16801105,
+		16801106,
+		16801107,
+		16801201,
+		16801202,
+		16801203,
+		16801204,
+		16801205,
+		16801206,
+		16801301,
+		16801302,
+		16801303,
+		16802001,
+		16802002,
+		16802003,
+		16802004,
+		16802005,
+		16802006,
+		16802007,
+		16802201,
+		16802202,
+		16802203,
+		16802301,
+		16802302,
+		16802303,
+		16803001,
+		16803002,
+		16803003,
+		16803004,
+		16803005,
+		16803006,
+		16803007,
+		16803101,
+		16803102,
+		16803103,
+		16803104,
+		16803105,
+		16803106,
+		16803107,
+		16803201,
+		16803202,
+		16803203,
+		16803204,
+		16803205,
+		16803206,
+		16803301,
+		16803302,
+		16803303,
+		16804001,
+		16804002,
+		16804003,
+		16804004,
+		16804005,
+		16804006,
+		16804007,
+		16804101,
+		16804102,
+		16804103,
+		16804104,
+		16804105,
+		16804106,
+		16804107,
+		16804201,
+		16804202,
+		16804203,
+		16804301,
+		16804302,
+		16804303,
+		16804304,
+		16805001,
+		16805002,
+		16805003,
+		16805004,
+		16805101,
+		16805102,
+		16805103,
+		16805104,
+		16806001,
+		16806002,
+		16806003,
+		16806004,
+		16806101,
+		16806102,
+		16806103,
+		16806104,
+		16806201,
+		16806202,
+		16806203,
+		16806204
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65789,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000456] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908282,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取5",
+	desc = "「창공에 울리는 소리」 스테이지 총 50회 클리어",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000456,
+	target_num = 50,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990002,
+		1990003,
+		1990004,
+		1990005,
+		1990006,
+		1990021,
+		1990022,
+		1990023,
+		1990024,
+		1990025,
+		1990026,
+		1990041,
+		1990051,
+		1990052
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65790,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000457] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908283,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取6",
+	desc = "「창공에 울리는 소리」 스테이지 B3/D3 1회 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000457,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990006,
+		1990026
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65791,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000458] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908284,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取7",
+	desc = "「창공에 울리는 소리」 SP 스테이지 1회 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000458,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "1990041",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65792,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000459] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908285,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』纪念贴纸获取8",
+	desc = "「이사회 PT」 총 10,000개 수집",
+	sub_type = 1032,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000459,
+	target_num = 10000,
+	fix_task = 0,
+	target_id = "1000141",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			65793,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000460] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 908286,
+	type = 26,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』大佬章获取任务",
+	desc = "「창공에 울리는 소리」 스테이지 D3 1회 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000460,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "1990026",
+	open_need = {},
+	award_display = {
+		{
+			5,
+			323,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000501] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000901,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务1",
+	desc = "함대를 출격시켜 S평가로 10회 승리하라!",
+	sub_type = 24,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000501,
+	target_num = 10,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[10000502] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000902,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务2",
+	desc = "게임에 로그인하라!",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000502,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54049,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000503] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000904,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务3",
+	desc = "「군사 의뢰」 2회 수행",
+	sub_type = 80,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000503,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000504] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000903,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务4",
+	desc = "연습전 2회 실시",
+	sub_type = 27,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000504,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54049,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000505] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000906,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务5",
+	desc = "데일리 챌린지를 3회 실시하라!",
+	sub_type = 26,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000505,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000506] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000905,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务6",
+	desc = "함선을 2척 「퇴역」시켜서 함대를 재편하라!",
+	sub_type = 31,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000506,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54015,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000507] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000908,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务7",
+	desc = "전술학원에서 전술 훈련을 2회 수행하라!",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000507,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000508] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000907,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务8",
+	desc = "함선 5회 강화",
+	sub_type = 34,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000508,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54033,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000509] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000909,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务9",
+	desc = "임의의 적함 20척 격퇴",
+	sub_type = 11,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000509,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000510] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000910,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务10",
+	desc = "숙소에서 식량 5회 보충",
+	sub_type = 61,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000510,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			17003,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000511] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000912,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务11",
+	desc = "장비 상자 1회 개봉",
+	sub_type = 50,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000511,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000512] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000911,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务12",
+	desc = "함선을 2척 「건조」하라!",
+	sub_type = 30,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000512,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			54006,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000513] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000913,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务13",
+	desc = "전술학원에서 전술 훈련을 2회 수행하라!",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000513,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			1,
+			100
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000514] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000914,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』七日任务14",
+	desc = "함대를 출격시켜 보스 함대를 3회 격퇴하라!",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000514,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			3,
+			150940,
+			1
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[10000515] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000915,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』-日常建造",
+	desc = "함선을 3척 「건조」하라!",
+	sub_type = 30,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000515,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221017,
+			300
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000516] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000916,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』-日常出击",
+	desc = "함대를 출격시켜 15회 승리하라!",
+	sub_type = 20,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000516,
+	target_num = 15,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221017,
+			300
+		},
+		{
+			2,
+			220008,
+			1
+		}
+	},
+	scene = {
+		"LEVEL"
+	}
+}
+
+
+_G.pg.base.task_data_template[10000517] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000917,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』-日常困难本",
+	desc = "임의의 하드 모드 해역 1회 클리어",
+	sub_type = 182,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000517,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "10101",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221017,
+			150
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000518] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000918,
+	type = 36,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』-日常活动关卡",
+	desc = "임의의 이벤트 해역 스테이지 1회 클리어",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000518,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990002,
+		1990003,
+		1990004,
+		1990005,
+		1990006,
+		1990021,
+		1990022,
+		1990023,
+		1990024,
+		1990025,
+		1990026,
+		1990041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221017,
+			300
+		},
+		{
+			2,
+			54006,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000519] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000919,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关A1/C1",
+	desc = "이벤트 스테이지 A1 혹은 C1 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000520",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000519,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990021
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			2,
+			220008,
+			1
+		},
+		{
+			8,
+			221017,
+			200
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000520] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000920,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关A2/C2",
+	desc = "이벤트 스테이지 A2 혹은 C2 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000521",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000520,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990002,
+		1990022
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			2,
+			220008,
+			1
+		},
+		{
+			8,
+			221017,
+			400
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000521] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000921,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关A3/C3",
+	desc = "이벤트 스테이지 A3 혹은 C3 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000522",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000521,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990003,
+		1990023
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			2
+		},
+		{
+			2,
+			220008,
+			2
+		},
+		{
+			8,
+			221017,
+			600
+		},
+		{
+			1,
+			1,
+			1500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000522] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000922,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关B1/D1",
+	desc = "이벤트 스테이지 B1 혹은 D1 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000523",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000522,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990004,
+		1990024
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			2,
+			220008,
+			1
+		},
+		{
+			8,
+			221017,
+			400
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000523] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000923,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关B2/D2",
+	desc = "이벤트 스테이지 B2 혹은 D2 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000524",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000523,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990005,
+		1990025
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			1
+		},
+		{
+			2,
+			220008,
+			1
+		},
+		{
+			8,
+			221017,
+			600
+		},
+		{
+			1,
+			1,
+			600
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000524] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000924,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关B3/D3",
+	desc = "이벤트 스테이지 B3 혹은 D3 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000525",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000524,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990006,
+		1990026
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			2
+		},
+		{
+			2,
+			220008,
+			2
+		},
+		{
+			8,
+			221017,
+			800
+		},
+		{
+			1,
+			1,
+			1500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000525] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000925,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关SP",
+	desc = "이벤트 스테이지 SP 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000525,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "1990041",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			2
+		},
+		{
+			2,
+			220008,
+			5
+		},
+		{
+			1,
+			1,
+			1500
+		},
+		{
+			8,
+			221018,
+			50
+		}
+	},
+	scene = {
+		"LEVEL",
+		{
+			mapIdx = 1990025,
+			chapterId = 1990041
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000526] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000926,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关EX",
+	desc = "EX 스테이지 클리어",
+	sub_type = 1020,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000526,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990051,
+		1990052
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			15008,
+			500
+		}
+	},
+	scene = {
+		"LEVEL",
+		{
+			mapIdx = 1990026,
+			chapterId = 1990051
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000527] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000927,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』A1/C1的3星",
+	desc = "A1이나 C1의 작전 목표(별 3개) 모두 달성!",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000528",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000527,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990021
+	},
+	open_need = {},
+	award_display = {
+		{
+			1,
+			2,
+			500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000528] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000928,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』A2/C2的3星",
+	desc = "A2나 C2의 작전 목표(별 3개) 모두 달성!",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000529",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000528,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990002,
+		1990022
+	},
+	open_need = {},
+	award_display = {
+		{
+			4,
+			100001,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000529] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000929,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』A3/C3的3星",
+	desc = "A3나 C3의 작전 목표(별 3개) 모두 달성!",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000530",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000529,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990003,
+		1990023
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			18033,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000530] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000930,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』B1/D1的3星",
+	desc = "B1이나 D1의 작전 목표(별 3개) 모두 달성!",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000531",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000530,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990004,
+		1990024
+	},
+	open_need = {},
+	award_display = {
+		{
+			1,
+			2,
+			500
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000531] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000931,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』B2/D2的3星",
+	desc = "B2나 D2의 작전 목표(별 3개) 모두 달성!",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "10000532",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000531,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990005,
+		1990025
+	},
+	open_need = {},
+	award_display = {
+		{
+			4,
+			100011,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000532] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000932,
+	type = 6,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』B3/D3的3星",
+	desc = "B3나 D3의 작전 목표(별 3개) 모두 달성!",
+	sub_type = 1021,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000532,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1990006,
+		1990026
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			18033,
+			1
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000144
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000533] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000933,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』外观装备箱保底",
+	desc = "이벤트 상점 혹은 보급 상점에서 장비 스킨 상자(메이드 하우스) 20개 구매",
+	sub_type = 52,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000533,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "30378",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			30562,
+			1
+		}
+	},
+	scene = {
+		"SHOP",
+		{
+			warp = "shopstreet"
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000534] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000934,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』剧情模式",
+	desc = "스토리 모드에서 모든 스토리 감상",
+	sub_type = 1005,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000534,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		900031
+	},
+	open_need = {},
+	award_display = {
+		{
+			2,
+			20001,
+			5
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000535] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000935,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关任务3次",
+	desc = "「창공에 울리는 소리」 이벤트 스테이지 3회 클리어",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000535,
+	target_num = 3,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990002,
+		1990003,
+		1990004,
+		1990005,
+		1990006,
+		1990021,
+		1990022,
+		1990023,
+		1990024,
+		1990025,
+		1990026,
+		1990041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			30
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000536] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000936,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关任务6次",
+	desc = "「창공에 울리는 소리」 이벤트 스테이지 6회 클리어",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000536,
+	target_num = 6,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990002,
+		1990003,
+		1990004,
+		1990005,
+		1990006,
+		1990021,
+		1990022,
+		1990023,
+		1990024,
+		1990025,
+		1990026,
+		1990041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			30
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000537] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000937,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』通关任务10次",
+	desc = "「창공에 울리는 소리」 이벤트 스테이지 10회 클리어",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000537,
+	target_num = 10,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990002,
+		1990003,
+		1990004,
+		1990005,
+		1990006,
+		1990021,
+		1990022,
+		1990023,
+		1990024,
+		1990025,
+		1990026,
+		1990041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			45
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000538] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "임의의 이벤트 스테이지 3회 클리어",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000538,
+	target_num = 3,
+	fix_task = 0,
+	target_id = {
+		1990001,
+		1990002,
+		1990003,
+		1990004,
+		1990005,
+		1990006,
+		1990021,
+		1990022,
+		1990023,
+		1990024,
+		1990025,
+		1990026,
+		1990041
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000539] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "장비 강화 2회 실시",
+	sub_type = 40,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000539,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000540] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "「군사 의뢰」 2회 수행",
+	sub_type = 80,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000540,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000541] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "연습전 2회 실시",
+	sub_type = 27,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000541,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000542] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "함선을 2척 「퇴역」시켜서 함대를 재편하라!",
+	sub_type = 31,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000542,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000543] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "건조 1회 실시",
+	sub_type = 30,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000543,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000544] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "전술학원에서 전술 훈련을 2회 수행하라!",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000544,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000545] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "임의의 적함 20척 격퇴",
+	sub_type = 11,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000545,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000546] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "숙소에서 식량 5회 보충",
+	sub_type = 61,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000546,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000547] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "연료 총 300 소비",
+	sub_type = 121,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000547,
+	target_num = 300,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000548] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "함선 5회 강화",
+	sub_type = 34,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000548,
+	target_num = 5,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000549] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "장비 상자 1회 개봉",
+	sub_type = 50,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000549,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000550] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "과학 연구 1회 실시",
+	sub_type = 110,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000550,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000551] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "숙소에서 함선 1회 터치",
+	sub_type = 2010,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000551,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000552] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT每日随机任务",
+	desc = "비서함 1회 터치",
+	sub_type = 2011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000552,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000553] = {
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT挑战任务-列克星敦II",
+	desc = "렉싱턴Ⅱ가 전투 가능한 상태의 함대로 B3/D3 해역 보스 함대 격퇴",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000553,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1991213,
+		1993213
+	},
+	target_id_2 = {
+		107161,
+		107162,
+		107163,
+		107164
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000554] = {
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT挑战任务-科本斯",
+	desc = "카우펜스가 전투 가능한 상태의 함대로 B3/D3 해역 보스 함대 격퇴",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000554,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1991213,
+		1993213
+	},
+	target_id_2 = {
+		107251,
+		107252,
+		107253,
+		107254
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000555] = {
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT挑战任务-克拉伦斯·K·布朗森",
+	desc = "클래런스 K 브론슨이 전투 가능한 상태의 함대로 B3/D3 해역 보스 함대 격퇴",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000555,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1991213,
+		1993213
+	},
+	target_id_2 = {
+		101551,
+		101552,
+		101553,
+		101554
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000556] = {
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT挑战任务-帕萨迪纳",
+	desc = "패서디나가 전투 가능한 상태의 함대로 B3/D3 해역 보스 함대 격퇴",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000556,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1991213,
+		1993213
+	},
+	target_id_2 = {
+		102351,
+		102352,
+		102353,
+		102354
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[10000557] = {
+	guild_coin_award = 0,
+	award = 10000978,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『列克星敦II轻量化复刻』进阶PT挑战任务-克利夫兰·META",
+	desc = "클리블랜드·META가 전투 가능한 상태의 함대로 B3/D3 해역 보스 함대 격퇴",
+	sub_type = 16,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 10000557,
+	target_num = 1,
+	fix_task = 0,
+	target_id = {
+		1991213,
+		1993213
+	},
+	target_id_2 = {
+		9702091,
+		9702092,
+		9702093,
+		9702094
+	},
+	open_need = {},
+	award_display = {
+		{
+			8,
+			221018,
+			10
+		}
+	},
+	scene = {
+		"ACTIVITY_MAP",
+		{
+			1000143
 		}
 	}
 }

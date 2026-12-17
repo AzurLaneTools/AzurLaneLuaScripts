@@ -145,9 +145,9 @@ end
 slot0.Ctor = function(slot0, ...)
 	uv0.super.Ctor(slot0, ...)
 
-	slot0.loader = AutoLoader.New()
-	slot0.hxHelper = Dorm3dHxHelper.New(slot0.loader)
+	slot0.hxHelper = Dorm3dHxHelper.New()
 	slot0.scene = slot0
+	slot0.requestDic = {}
 end
 
 slot0.SetRoom = function(slot0, slot1)
@@ -633,7 +633,7 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 		configId = slot7
 	}):GetModelName())
 	table.insert(slot3, function (slot0)
-		uv0.hxHelper:LoadMaterials(uv1, slot0)
+		uv0.hxHelper:LoadMaterials(uv0._loader, uv1, slot0)
 	end)
 
 	slot4.skinId = slot7
@@ -642,7 +642,7 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 	}
 
 	table.insert(slot3, function (slot0)
-		uv2.loader:GetPrefab(string.format("dorm3d/character/%s/prefabs/%s", uv0, uv1), "", function (slot0)
+		uv2._loader:GetPrefab(string.format("dorm3d/character/%s/prefabs/%s", uv0, uv1), "", true, function (slot0)
 			uv0:MoveObjectToBaseScene(slot0)
 
 			uv1.ladyGameObject = slot0
@@ -662,9 +662,9 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 				if checkABExist(string.format("dorm3d/character/%s/prefabs/%s", slot6, slot8:GetModelName())) then
 					table.insert(slot4.skinIdList, slot14)
 					table.insert(slot3, function (slot0)
-						slot1 = uv0.loader
+						slot1 = uv0._loader
 
-						slot1:GetPrefab(uv1, "", function (slot0)
+						slot1:GetPrefab(uv1, "", true, function (slot0)
 							uv0:MoveObjectToBaseScene(slot0)
 
 							uv0.skinDict[uv1] = {
@@ -684,9 +684,9 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 	if slot0.contextData.pendingDic[slot1] then
 		if pg.dorm3d_welcome[slot0.contextData.pendingDic[slot1]].item_prefab ~= "" then
 			table.insert(slot3, function (slot0)
-				slot2 = uv1.loader
+				slot2 = uv1._loader
 
-				slot2:GetPrefab(string.lower("dorm3d/furniture/item/" .. uv0.item_prefab), "", function (slot0)
+				slot2:GetPrefab(string.lower("dorm3d/furniture/item/" .. uv0.item_prefab), "", true, function (slot0)
 					uv0:MoveObjectToBaseScene(slot0)
 
 					uv1.tfPendintItem = slot0.transform
@@ -2202,37 +2202,48 @@ slot0.LoadCharacterExtraItem = function(slot0, slot1, slot2, slot3, slot4, slot5
 	end
 
 	if slot0.extraItems[slot2] then
-		if slot11.handler == slot10 then
+		if slot0.extraItems[slot2].handler == slot10 then
 			slot9(slot11.trans)
 
 			return
+		else
+			slot0._loader:RemoveInst(slot11.trans.gameObject)
+
+			slot0.extraItems[slot2] = nil
+			slot0.requestDic[slot2] = nil
 		end
+	elseif slot0.requestDic[slot2] then
+		if slot0.requestDic[slot2].handler ~= slot10 then
+			slot0._loader:CancelRequest(slot0.requestDic[slot2].request)
 
-		slot0.loader:ReturnPrefab(slot11.trans.gameObject)
-
-		slot0.extraItems[slot2] = nil
+			slot0.requestDic[slot2] = nil
+		end
 	end
 
-	slot12 = slot0.loader
+	slot11 = slot0._loader
+	slot0.requestDic[slot2] = {
+		request = slot11:GetPrefab(string.lower("dorm3d/" .. slot2), "", true, function (slot0, slot1)
+			setParent(slot0, uv0)
 
-	slot12:GetPrefab(string.lower("dorm3d/" .. slot2), "", function (slot0)
-		setParent(slot0, uv0)
+			if uv1 then
+				setLocalPosition(slot0, uv1)
+			end
 
-		if uv1 then
-			setLocalPosition(slot0, uv1)
-		end
+			if uv2 then
+				setLocalRotation(slot0, uv2)
+			end
 
-		if uv2 then
-			setLocalRotation(slot0, uv2)
-		end
+			uv3(slot0)
 
-		uv3(slot0)
+			uv4.extraItems[uv5] = {
+				trans = slot0.transform,
+				handler = uv0
+			}
 
-		uv4.extraItems[uv5] = {
-			trans = slot0.transform,
-			handler = uv0
-		}
-	end)
+			uv4._loader:RegisterInst(slot0, slot1)
+		end),
+		handler = slot10
+	}
 end
 
 slot0.ResetCharacterExtraItem = function(slot0, slot1)
@@ -2245,9 +2256,10 @@ slot0.ResetCharacterExtraItem = function(slot0, slot1)
 			return
 		end
 
-		uv1.loader:ReturnPrefab(slot1.trans.gameObject)
+		uv1._loader:RemoveInst(slot1.trans.gameObject)
 
 		uv1.extraItems[slot0] = nil
+		uv1.requestDic[slot0] = nil
 	end)
 end
 
@@ -2292,16 +2304,22 @@ slot0.PlayExpression = function(slot0, slot1)
 		return
 	end
 
-	slot5 = {
+	slot0.expressionDict[slot2] = {
 		name = slot2,
 		timer = Timer.New(function ()
 			uv0:RemoveExpression(uv1)
 		end, slot4, 1, true)
 	}
-	slot0.expressionDict[slot2] = slot5
-	slot6 = slot0.loader
+	slot0.expressionRequestDict = slot0.expressionRequestDict or {}
 
-	slot6:GetPrefab("dorm3D/effect/prefab/expression/" .. slot2, slot2, function (slot0)
+	if slot0.expressionRequestDict[slot2] then
+		slot0._loader:CancelRequest(slot0.expressionRequestDict[slot2])
+
+		slot0.expressionRequestDict[slot2] = nil
+	end
+
+	slot7 = slot0._loader
+	slot0.expressionRequestDict[slot2] = slot7:GetPrefab("dorm3D/effect/prefab/expression/" .. slot2, "", true, function (slot0)
 		uv0.instance = slot0
 
 		onNextTick(function ()
@@ -2310,7 +2328,7 @@ slot0.PlayExpression = function(slot0, slot1)
 		setLocalPosition(slot0, Vector3(0, 0, -0.2))
 		setActive(slot0, false)
 		setActive(slot0, true)
-	end, slot5)
+	end)
 end
 
 slot0.RemoveExpression = function(slot0, slot1)
@@ -2318,10 +2336,10 @@ slot0.RemoveExpression = function(slot0, slot1)
 		return
 	end
 
-	slot0.loader:ClearRequest(slot2)
+	if slot0.expressionRequestDict[slot1] then
+		slot0._loader:CancelRequest(slot0.expressionRequestDict[slot1])
 
-	if slot2.instance then
-		slot0.loader:ReturnPrefab(slot2.instance)
+		slot0.expressionRequestDict[slot1] = nil
 	end
 
 	slot0.expressionDict[slot1] = nil
@@ -2392,7 +2410,6 @@ slot0.ChangeArtScene = function(slot0, slot1, slot2)
 		setActive(uv0.slotRoot, false)
 		slot0()
 	end)
-	warning(">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>", slot1, slot0.dormSceneMgr.sceneInfo, Dorm3dSceneMgr.IsSameSceneInfo(slot1, slot0.dormSceneMgr.sceneInfo))
 
 	if Dorm3dSceneMgr.IsSameSceneInfo(slot1, slot0.dormSceneMgr.sceneInfo) then
 		table.insert(slot4, function (slot0)
@@ -2561,7 +2578,6 @@ slot0.willExit = function(slot0)
 	table.Foreach(slot0.expressionDict, function (slot0)
 		uv0:RemoveExpression(slot0)
 	end)
-	slot0.loader:Clear()
 
 	slot0.hxHelper = nil
 

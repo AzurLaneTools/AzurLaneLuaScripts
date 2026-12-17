@@ -72,7 +72,7 @@ slot0.setItemData = function(slot0, slot1, slot2)
 		setActive(findTF(slot1, "icon/mask/img"), slot6)
 	end
 
-	LoadImageSpriteAsync("shipyardicon/" .. slot3.guardian_painting, findTF(slot1, "icon/mask/img"), true)
+	LoadImageSpriteAsync("shipyardicon/" .. slot3.guardian_painting, "", findTF(slot1, "icon/mask/img"), true)
 	setText(findTF(slot1, "tip/text"), slot5)
 	setActive(findTF(slot1, "icon/lock"), not slot6)
 	setActive(findTF(slot1, "got"), slot6)

@@ -139,9 +139,12 @@ slot0.OnInit = function(slot0)
 
 				uv2.loadingDic[uv6] = true
 
-				table.insert(uv2.loadingIdList or {}, IslandAssetLoadDispatcher.Instance:Enqueue("ui/" .. uv5.frameTfName, "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+				table.insert(uv2.loadingIdList or {}, IslandAssetLoadDispatcher.Instance:Enqueue("ui/" .. uv5.frameTfName, "", typeof(GameObject), function (slot0)
 					uv0.loadingDic[uv1] = false
-					uv0.frameDic[uv2] = Object.Instantiate(slot0, uv0.frameAdapter).transform
+
+					setParent(slot0, uv0.frameAdapter)
+
+					uv0.frameDic[uv2] = slot0.transform
 					slot2 = {
 						"mask/realImage"
 					}
@@ -234,7 +237,7 @@ slot0.OnInit = function(slot0)
 					else
 						setActive(slot1, false)
 					end
-				end), true, true))
+				end))
 			end)
 
 			if slot4 == uv0.originIndex then

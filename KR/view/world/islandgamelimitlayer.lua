@@ -23,7 +23,7 @@ end
 
 slot0.showWindow = function(slot0, slot1)
 	if not slot0.allWindows[slot1] then
-		slot2 = LoadAndInstantiateSync("ui", slot1)
+		slot2 = LoadAny("ui/" .. slot1, "", typeof(GameObject))
 
 		slot0:prepareWindow(slot2)
 		setParent(slot2, findTF(slot0._tf, "ad"))

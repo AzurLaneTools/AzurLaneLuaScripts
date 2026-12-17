@@ -44,7 +44,7 @@ slot0.LoadRawTex = function(slot0, slot1)
 end
 
 slot0.LoadImage = function(slot0, slot1)
-	LoadSpriteAsync("island/IslandThemeIcon/" .. slot1, function (slot0)
+	LoadSpriteAsync("island/IslandThemeIcon/" .. slot1, "", function (slot0)
 		uv0.icon.sprite = slot0
 
 		uv0.icon:SetNativeSize()

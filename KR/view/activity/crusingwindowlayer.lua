@@ -7,7 +7,7 @@ end
 slot0.preload = function(slot0, slot1)
 	slot2 = getProxy(ActivityProxy)
 
-	GetSpriteFromAtlasAsync("crusingwindow/map_20" .. pg.battlepass_event_pt[slot2:getAliveActivityByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING).id].map_name, "", function (slot0)
+	LoadSpriteAsync("crusingwindow/map_20" .. pg.battlepass_event_pt[slot2:getAliveActivityByType(ActivityConst.ACTIVITY_TYPE_PT_CRUSING).id].map_name, "", function (slot0)
 		uv0.windowSprite = slot0
 
 		uv1()

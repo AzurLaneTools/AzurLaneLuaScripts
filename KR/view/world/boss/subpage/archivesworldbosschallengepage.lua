@@ -49,9 +49,9 @@ slot0.UpdateEmptyCard = function(slot0)
 	slot2 = slot0._tf:Find("list_panel/mask/tpl"):Find("empty"):GetComponent(typeof(Image))
 
 	if WorldBossConst.GetAchieveState() == WorldBossConst.ACHIEVE_STATE_STARTING then
-		slot2.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. WorldBossConst.BossId2MetaId(WorldBossConst.GetArchivesId()), "item_04")
+		slot2.sprite = LoadSprite("MetaWorldboss/" .. WorldBossConst.BossId2MetaId(WorldBossConst.GetArchivesId()), "item_04")
 	else
-		slot2.sprite = GetSpriteFromAtlas("MetaWorldboss/extra_empty", "")
+		slot2.sprite = LoadSprite("MetaWorldboss/extra_empty", "")
 	end
 
 	slot2:SetNativeSize()

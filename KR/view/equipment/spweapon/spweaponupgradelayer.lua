@@ -38,7 +38,6 @@ slot0.init = function(slot0)
 
 	slot0.consumeSpweapons = {}
 	slot0.consumeItems = {}
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.InitUI = function(slot0)
@@ -565,7 +564,7 @@ slot0.UpdateAll = function(slot0, slot1)
 		assert(slot5 and slot5 > 0)
 
 		if slot5 and slot5 > 0 then
-			slot0.loader:GetSprite("qicon/" .. Ship.New({
+			slot0._loader:GetImageSprite("qicon/" .. Ship.New({
 				configId = slot5
 			}):getPainting(), nil, slot0.equipmentPanel:Find("Ship/Icon/Image"))
 
@@ -588,7 +587,7 @@ slot0.UpdateAll = function(slot0, slot1)
 		CustomIndexLayer.Clone2Full(slot0.equipmentPanel:Find(slot8), #slot4)
 
 		for slot8, slot9 in ipairs(slot4) do
-			slot0.loader:GetSprite("shiptype", ShipType.Type2CNLabel(slot9), slot0.equipmentPanel:Find("ShipType/List"):GetChild(slot8 - 1))
+			slot0._loader:GetImageSprite("shiptype", ShipType.Type2CNLabel(slot9), slot0.equipmentPanel:Find("ShipType/List"):GetChild(slot8 - 1))
 		end
 	end
 
@@ -969,7 +968,6 @@ end
 slot0.willExit = function(slot0)
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf)
 	ClearLScrollrect(slot0.leftPanelEquipScrollComp)
-	slot0.loader:Clear()
 end
 
 return slot0

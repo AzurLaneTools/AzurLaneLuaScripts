@@ -1,5 +1,9 @@
 slot0 = class("ChatBubbleWorldBoss")
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.tf = tf(slot1)
 	slot0.interactable = defaultValue(slot2, true)
@@ -48,12 +52,12 @@ slot0.update = function(slot0, slot1)
 	end
 
 	if slot0.channel then
-		setImageSprite(slot0.channel, GetSpriteFromAtlas("channel", ChatConst.GetChannelSprite(slot1.type) .. "_1920"), true)
+		setImageSprite(slot0.channel, LoadSprite("channel", ChatConst.GetChannelSprite(slot1.type) .. "_1920"), true)
 	end
 
 	slot0.headTF.color = Color.New(1, 1, 1, 0)
 
-	LoadSpriteAsync("qicon/" .. slot3:getPainting(), function (slot0)
+	LoadSpriteAsync("qicon/" .. slot3:getPainting(), "", function (slot0)
 		if not IsNil(uv0.headTF) then
 			uv0.headTF.color = Color.white
 			uv0.headTF.sprite = slot0 or LoadSprite("heroicon/unknown")
@@ -64,27 +68,19 @@ slot0.update = function(slot0, slot1)
 		setActive(slot0.dutyTF, slot3.duty)
 
 		if slot3.duty then
-			setImageSprite(slot0.dutyTF, GetSpriteFromAtlas("dutyicon", slot3.duty), true)
+			setImageSprite(slot0.dutyTF, LoadSprite("dutyicon", slot3.duty), true)
 		end
 	end
 
-	slot11 = AttireFrame.attireFrameRes(slot3, slot2, AttireConst.TYPE_ICON_FRAME, slot4)
-	slot12 = PoolMgr.GetInstance()
+	slot12 = slot0:GetLoader()
+	slot15 = slot0:GetLoader()
 
-	slot12:GetPrefab("IconFrame/" .. slot11, slot11, true, function (slot0)
-		if IsNil(uv0.tf) then
-			return
-		end
+	slot12:RegisterInst(slot0.circle, slot15:GetPrefab("IconFrame/" .. AttireFrame.attireFrameRes(slot3, slot2, AttireConst.TYPE_ICON_FRAME, slot4), "", true, function (slot0)
+		slot0.name = uv0
+		findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
 
-		if uv0.circle and uv0.data then
-			slot0.name = uv1
-			findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
-
-			setParent(slot0, uv0.circle, false)
-		else
-			PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. uv1, uv1, slot0)
-		end
-	end)
+		setParent(slot0, uv1.circle, false)
+	end))
 
 	slot12 = slot1.args.wordBossId
 
@@ -123,12 +119,7 @@ end
 
 slot0.dispose = function(slot0)
 	removeOnButton(slot0.chatframe)
-
-	if slot0.circle.childCount > 0 then
-		slot1 = slot0.circle:GetChild(0).gameObject
-
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot1.name, slot1.name, slot1)
-	end
+	slot0:GetLoader():RemoveInst(slot0.circle)
 end
 
 return slot0

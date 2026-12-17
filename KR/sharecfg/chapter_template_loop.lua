@@ -1415,7 +1415,10 @@ pg.chapter_template_loop.all = {
 	2200193,
 	2200194,
 	2200195,
-	2200196
+	2200196,
+	2200201,
+	2200202,
+	2200203
 }
 pg.base = pg.base or {}
 pg.base.chapter_template_loop = pg.base.chapter_template_loop or {}
@@ -7068,5 +7071,17 @@ cs.chapter_template_loop = {
 	[2200196] = {
 		4193672,
 		3142
+	},
+	[2200201] = {
+		4196814,
+		2687
+	},
+	[2200202] = {
+		4199501,
+		2931
+	},
+	[2200203] = {
+		4202432,
+		3311
 	}
 }

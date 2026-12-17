@@ -257,7 +257,9 @@ slot0.LoadCounsellor = function(slot0, slot1, slot2)
 				return
 			end
 
-			uv0.counsellors[uv1] = Object.Instantiate(slot0, uv0.charContainer).transform
+			SetParent(slot0, uv0.charContainer)
+
+			uv0.counsellors[uv1] = slot0.transform
 
 			uv2()
 		end)
@@ -272,7 +274,9 @@ slot0.LoadDialogueWindow = function(slot0, slot1, slot2)
 			return
 		end
 
-		uv0.dialogueWindows[uv1] = Object.Instantiate(slot0, uv0.windowContainer).transform
+		setParent(slot0, uv0.windowContainer)
+
+		uv0.dialogueWindows[uv1] = slot0.transform
 
 		if uv2 then
 			uv2()

@@ -304,7 +304,7 @@ slot0.folderBundle = {
 
 slot0.needShift = function(slot0)
 	for slot4, slot5 in ipairs(uv0.hxPathList) do
-		if string.find(slot0, slot5) then
+		if string.find(slot0, string.lower(slot5)) then
 			return true
 		end
 	end
@@ -314,7 +314,7 @@ end
 
 slot0.isFolderBundle = function(slot0)
 	for slot4, slot5 in ipairs(uv0.folderBundle) do
-		if string.find(slot0, slot5) then
+		if string.find(slot0, string.lower(slot5)) then
 			return true
 		end
 	end
@@ -322,25 +322,9 @@ slot0.isFolderBundle = function(slot0)
 	return false
 end
 
-slot0.autoHxShift = function(slot0, slot1)
-	if uv0.isHx() then
-		if string.find(slot0, "live2d") then
-			if checkABExist(slot0 .. slot1 .. "_hx") then
-				return slot0, slot1 .. "_hx"
-			elseif pg.l2dhx[slot1] then
-				return slot0, slot1 .. "_hx"
-			end
-		end
-
-		if uv0.needShift(slot0) and checkABExist(slot0 .. slot1 .. "_hx") then
-			return slot0, slot1 .. "_hx"
-		end
-	end
-
-	return slot0, slot1
-end
-
 slot0.autoHxShiftPath = function(slot0, slot1, slot2)
+	slot0 = string.lower(slot0)
+
 	if uv0.isHx() then
 		if string.find(slot0, "live2d") then
 			if slot2 then

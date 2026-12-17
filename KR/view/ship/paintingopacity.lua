@@ -50,6 +50,8 @@ slot0.ResizeRenderTexture = function(slot0, slot1, slot2)
 	slot0._rt = UnityEngine.RenderTexture.New(slot1, slot2, 0)
 	slot0._camera.targetTexture = slot0._rt
 
+	slot0:ClearRenderTextureContent()
+
 	if slot0._rawImage then
 		slot0._rawImage.texture = slot0._rt
 	end
@@ -200,6 +202,17 @@ slot0.SetLive2DPainting = function(slot0, slot1, slot2)
 	end
 
 	slot0:SetRawImageAlpha(1)
+end
+
+slot0.ClearRenderTextureContent = function(slot0)
+	if not slot0._rt or IsNil(slot0._camera) then
+		return
+	end
+
+	slot0._camera.clearFlags = CameraClearFlags.SolidColor
+	slot0._camera.backgroundColor = Color.New(0, 0, 0, 0)
+
+	slot0._camera:Render()
 end
 
 slot0.ClearRendererTexture = function(slot0)

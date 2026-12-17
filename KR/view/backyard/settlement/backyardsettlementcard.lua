@@ -21,7 +21,7 @@ slot0.UpdateInfo = function(slot0, slot1)
 	slot2 = slot0.nameTxt
 
 	slot2:SetText(slot1:getName())
-	LoadSpriteAtlasAsync("HeroHrzIcon/" .. slot1:getPainting(), "", function (slot0)
+	LoadSpriteAsync("HeroHrzIcon/" .. slot1:getPainting(), "", function (slot0)
 		if uv0.exited then
 			return
 		end

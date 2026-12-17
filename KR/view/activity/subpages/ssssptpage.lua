@@ -258,12 +258,6 @@ slot0.OnDestroy = function(slot0)
 
 		slot0.monsterTimer = nil
 	end
-
-	if slot0.model then
-		PoolMgr.GetInstance():ReturnSpineChar(uv0, slot0.model)
-
-		slot0.model = nil
-	end
 end
 
 return slot0

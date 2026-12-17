@@ -557,7 +557,7 @@ slot0.register = function(slot0)
 		slot10 = nowWorld().isAutoFight
 	end
 
-	slot11 = PlayerPrefs.GetInt(AUTO_BATTLE_LABEL, 0) > 0
+	slot11 = SettingsConst.GetConfigSettingsActivate(SettingsConst.VibrateOnAutoBattle)
 
 	if ys.Battle.BattleState.IsAutoBotActive() and slot11 and not slot10 then
 		pg.CriMgr.GetInstance():PlaySoundEffect_V3(SFX_AUTO_BATTLE)

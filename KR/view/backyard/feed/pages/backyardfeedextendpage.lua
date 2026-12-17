@@ -36,7 +36,7 @@ slot0.Show = function(slot0, slot1, slot2)
 
 	slot3 = ShopConst.GetShopConfig(slot1)
 
-	LoadSpriteAtlasAsync("props/" .. id2res(slot3.resource_type), "", function (slot0)
+	LoadSpriteAsync("props/" .. id2res(slot3.resource_type), "", function (slot0)
 		uv0.icon.sprite = slot0
 		tf(uv0.icon.gameObject).sizeDelta = Vector2(50, 50)
 	end)

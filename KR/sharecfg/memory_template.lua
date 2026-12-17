@@ -4457,6 +4457,13 @@ pg.memory_template.all = {
 	5671,
 	5672,
 	5673,
+	5681,
+	5682,
+	5683,
+	5684,
+	5685,
+	5686,
+	5687,
 	10000,
 	10001,
 	10002,
@@ -84995,6 +85002,132 @@ end)()
 			"SHISHANGTEKANMEILISHUISHIJIE3"
 		}
 	}
+	pg.base.memory_template[5681] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "꿈나라로 떠나는 검사자",
+		condition = "「돌보는 자의 휴일」 임무1 오픈",
+		story = "BEILAOSENLIN1",
+		mask = "bg/bg_memory",
+		task = 500311,
+		year = 0,
+		id = 5681,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN1"
+		}
+	}
+	pg.base.memory_template[5682] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "휴식 중인 부아 벨루",
+		condition = "「돌보는 자의 휴일」 임무2 오픈",
+		story = "BEILAOSENLIN2",
+		mask = "bg/bg_memory",
+		task = 500312,
+		year = 0,
+		id = 5682,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN2"
+		}
+	}
+	pg.base.memory_template[5683] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "이른 아침의 건강식",
+		condition = "「돌보는 자의 휴일」 임무3 오픈",
+		story = "BEILAOSENLIN3",
+		mask = "bg/bg_memory",
+		task = 500313,
+		year = 0,
+		id = 5683,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN3"
+		}
+	}
+	pg.base.memory_template[5684] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "보살핌 받으며 먹는 쁘띠 데쥬네",
+		condition = "「돌보는 자의 휴일」 임무4 오픈",
+		story = "BEILAOSENLIN4",
+		mask = "bg/bg_memory",
+		task = 500314,
+		year = 0,
+		id = 5684,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN4"
+		}
+	}
+	pg.base.memory_template[5685] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "무단 야근 금지",
+		condition = "「돌보는 자의 휴일」 임무5 오픈",
+		story = "BEILAOSENLIN5",
+		mask = "bg/bg_memory",
+		task = 500315,
+		year = 0,
+		id = 5685,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN5"
+		}
+	}
+	pg.base.memory_template[5686] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "눈을 감은 이유",
+		condition = "「돌보는 자의 휴일」 임무6 오픈",
+		story = "BEILAOSENLIN6",
+		mask = "bg/bg_memory",
+		task = 500316,
+		year = 0,
+		id = 5686,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN6"
+		}
+	}
+	pg.base.memory_template[5687] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "늘 함께하는 돌봄",
+		condition = "「돌보는 자의 휴일」 임무7 오픈",
+		story = "BEILAOSENLIN7",
+		mask = "bg/bg_memory",
+		task = 500317,
+		year = 0,
+		id = 5687,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"BEILAOSENLIN7"
+		}
+	}
 	pg.base.memory_template[10000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85715,6 +85848,8 @@ end)()
 			"NEPU_STAGE202"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10047] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85841,8 +85976,6 @@ end)()
 			"YINGHUA3"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10054] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87517,6 +87650,8 @@ end)()
 			"LINGHANGYUANTANXIN18"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20070] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87643,8 +87778,6 @@ end)()
 			"LINGHANGYUANTANXIN25"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20077] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89319,6 +89452,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA21"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20171] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89445,8 +89580,6 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA28"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20178] = {
 		ship_group = 0,
 		subtitle = "",

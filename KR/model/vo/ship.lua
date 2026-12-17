@@ -290,7 +290,7 @@ slot0.getPaintingName = function(slot0)
 end
 
 slot0.getName = function(slot0)
-	if slot0.propose and pg.PushNotificationMgr.GetInstance():isEnableShipName() then
+	if slot0.propose and SettingsConst.GetConfigSettingsActivate(SettingsConst.DisplayCustomShipName) then
 		return slot0.name
 	end
 
@@ -2478,7 +2478,7 @@ end
 slot0.GetColorName = function(slot0, slot1)
 	slot1 = slot1 or slot0:getName()
 
-	if PlayerPrefs.GetInt("SHIP_NAME_COLOR", PLATFORM_CODE == PLATFORM_CH and 1 or 0) == 1 and slot0.propose then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowProposeNameColor) and slot0.propose then
 		return setColorStr(slot1, "#FFAACEFF")
 	else
 		return slot1

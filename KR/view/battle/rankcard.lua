@@ -59,10 +59,10 @@ slot0.update = function(slot0, slot1, slot2)
 	setActive(slot0.NumImgTF, math.min(slot3 > 0 and slot3 or 4, 4) < 4)
 
 	if slot4 < 4 then
-		setImageSprite(slot0.NumImgTF, GetSpriteFromAtlas("billboardframe", "bgn" .. slot4), true)
+		setImageSprite(slot0.NumImgTF, LoadSprite("billboardframe", "bgn" .. slot4), true)
 	end
 
-	setImageSprite(slot0.frameTF, GetSpriteFromAtlas("billboardframe", "bg" .. slot4))
+	setImageSprite(slot0.frameTF, LoadSprite("billboardframe", "bg" .. slot4))
 
 	slot5 = uv0[slot4]
 	slot0.frameBgTF.color = Color.New(slot5[1], slot5[2], slot5[3])
@@ -88,11 +88,11 @@ slot0.update = function(slot0, slot1, slot2)
 				setImageSprite(slot0.scoreIconTF, LoadSprite(getProxy(ActivityProxy):getActivityById(slot2):GetPTDrop():getIcon()))
 			end
 		else
-			setImageSprite(slot0.scoreIconTF, GetSpriteFromAtlas(slot6[1], slot6[2]), true)
+			setImageSprite(slot0.scoreIconTF, LoadSprite(slot6[1], slot6[2]), true)
 		end
 	end
 
-	LoadImageSpriteAsync("emblem/" .. slot1.arenaRank, slot0.emblemTF)
+	LoadImageSpriteAsync("emblem/" .. slot1.arenaRank, "", slot0.emblemTF)
 
 	if not go(slot0.emblemTF).activeSelf then
 		setActive(slot0.emblemTF, true)

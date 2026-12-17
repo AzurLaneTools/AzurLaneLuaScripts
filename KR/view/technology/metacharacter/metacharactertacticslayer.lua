@@ -256,8 +256,6 @@ end
 
 slot0.recycleChar = function(slot0)
 	if slot0.shipPrefab and slot0.shipModel then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.shipPrefab, slot0.shipModel)
-
 		slot0.shipPrefab = nil
 		slot0.shipModel = nil
 	end

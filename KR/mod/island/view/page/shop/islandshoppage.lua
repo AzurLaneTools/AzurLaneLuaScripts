@@ -168,7 +168,7 @@ slot0.SetThirdShopTpl = function(slot0, slot1, slot2)
 	setActive(slot1:Find("icon"), slot2.tag_icon[3])
 
 	if slot2.tag_icon[3] then
-		LoadImageSpriteAsync(slot2.tag_icon[3], slot1:Find("icon"), false)
+		LoadImageSpriteAsync(slot2.tag_icon[3], "", slot1:Find("icon"), false)
 	end
 
 	slot3 = slot0.shopAgency:GetShopById(slot2.id):IsInTime()
@@ -1481,8 +1481,8 @@ slot0.LoadFurniture = function(slot0, slot1, slot2)
 
 	slot0.isLoadingModel = true
 
-	table.insert(slot0.loadingIdList or {}, IslandAssetLoadDispatcher.Instance:Enqueue(slot1, "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		uv0.role = Object.Instantiate(slot0)
+	table.insert(slot0.loadingIdList or {}, IslandAssetLoadDispatcher.Instance:Enqueue(slot1, "", typeof(GameObject), function (slot0)
+		uv0.role = slot0
 		slot2 = GameObject.New(uv0.role.name)
 
 		setParent(uv0.role, slot2.transform, false)
@@ -1501,7 +1501,7 @@ slot0.LoadFurniture = function(slot0, slot1, slot2)
 		slot4:SetUp(uv0.role.transform)
 
 		slot4.rotationSpeed = pg.island_set.character_detail_camera_speed.key_value_int
-	end), true, true))
+	end))
 end
 
 slot0.LoadCharacter = function(slot0, slot1, slot2)

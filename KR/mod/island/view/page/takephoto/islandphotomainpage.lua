@@ -93,7 +93,7 @@ slot0.OnInit = function(slot0)
 			setActive(uv0.centerPanel, slot0)
 			setActive(uv0._tf:Find("RightTop"), slot0)
 
-			if PlayerPrefs.GetInt(SHOW_TOUCH_EFFECT, 1) > 0 then
+			if SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowTouchEffect) then
 				setActive(pg.UIMgr.GetInstance().OverlayEffect, slot0)
 			end
 		end

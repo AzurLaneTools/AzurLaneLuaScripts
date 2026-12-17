@@ -19,7 +19,9 @@ slot0.OnFirstFlush = function(slot0)
 	slot1 = slot0.bg
 	slot0.sdContainer = slot1:Find("sdcontainer")
 	slot0.spine = nil
-	slot1 = GetSpineRequestPackage.New("mingshi_5", function (slot0)
+	slot1 = slot0._loader
+
+	slot1:GetSpine("mingshi_5", function (slot0)
 		SetParent(slot0, uv0.sdContainer)
 
 		uv0.spine = slot0
@@ -28,10 +30,8 @@ slot0.OnFirstFlush = function(slot0)
 		if uv0.spine:GetComponent("SpineAnimUI") then
 			slot1:SetAction("stand", 0)
 		end
-
-		uv0.spineLRQ = nil
 	end)
-	slot0.spineLRQ = slot1:Start()
+
 	slot3 = slot0.bg
 
 	onButton(slot0, slot3:Find("sdBtn"), function ()
@@ -107,17 +107,8 @@ slot0.OnUpdateFlush = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	if slot0.spineLRQ then
-		slot0.spineLRQ:Stop()
-
-		slot0.spineLRQ = nil
-	end
-
 	if slot0.spine then
 		slot0.spine.transform.localScale = Vector3.one
-
-		pg.PoolMgr.GetInstance():ReturnSpineChar("mingshi_5", slot0.spine)
-
 		slot0.spine = nil
 	end
 end

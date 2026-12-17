@@ -6,8 +6,6 @@ end
 
 slot0.init = function(slot0)
 	slot0:FindUI()
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.FindUI = function(slot0)
@@ -150,7 +148,6 @@ slot0.UpdateInfo = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
 end
 
 return slot0

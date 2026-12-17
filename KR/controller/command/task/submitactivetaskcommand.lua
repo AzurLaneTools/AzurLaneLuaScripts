@@ -102,7 +102,8 @@ slot0.submitActivity = function(slot0, slot1, slot2, slot3, slot4)
 					})
 				else
 					uv2:sendNotification(uv2:GetSubmitActivityTaskDone(), {
-						awards = PlayerConst.addTranDrop(slot0.award_list, {})
+						awards = PlayerConst.addTranDrop(slot0.award_list, {}),
+						callback = uv1.awardCallback
 					}, uv1.task_ids)
 				end
 			elseif table.contains(TotalTaskProxy.normal_task_type, uv0) then
@@ -119,7 +120,8 @@ slot0.submitActivity = function(slot0, slot1, slot2, slot3, slot4)
 				end
 
 				uv2:sendNotification(uv2:GetSubmitActivityTaskDone(), {
-					awards = slot1
+					awards = slot1,
+					callback = uv1.awardCallback
 				}, uv1.task_ids)
 			end
 

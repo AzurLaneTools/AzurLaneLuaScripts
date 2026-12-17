@@ -206,30 +206,24 @@ slot0.TerrainPoisonRes = {
 
 slot0.GetTerrainEffectRes = function(slot0, slot1, slot2)
 	if slot0 == WorldMapCell.TerrainStream then
-		slot3 = uv0.TerrainStreamRes[slot1]
-
-		return "world/object/" .. slot3, slot3
+		return "world/object/" .. uv0.TerrainStreamRes[slot1], ""
 	elseif slot0 == WorldMapCell.TerrainWind then
-		slot3 = uv0.TerrainWindRes[slot1]
-
-		return "world/object/" .. slot3, slot3
+		return "world/object/" .. uv0.TerrainWindRes[slot1], ""
 	elseif slot0 == WorldMapCell.TerrainIce then
-		return "world/object/ice", "ice"
+		return "world/object/ice", ""
 	elseif slot0 == WorldMapCell.TerrainPoison then
-		slot3 = uv0.TerrainPoisonRes[slot2]
-
-		return "world/object/" .. slot3, slot3
+		return "world/object/" .. uv0.TerrainPoisonRes[slot2], ""
 	end
 
 	assert(false)
 end
 
 slot0.GetWindEffect = function()
-	return "world/object/longjuanfeng", "longjuanfeng"
+	return "world/object/longjuanfeng", ""
 end
 
 slot0.GetBuffEffect = function(slot0)
-	return "ui/" .. slot0, slot0
+	return "ui/" .. slot0, ""
 end
 
 slot0.PoisonEffect = "san_low"

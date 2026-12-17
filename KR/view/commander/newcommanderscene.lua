@@ -86,9 +86,9 @@ slot0.onUIAnimEnd = function(slot0, slot1)
 end
 
 slot0.playerEffect = function(slot0)
-	slot1 = PoolMgr.GetInstance()
+	slot1 = slot0._loader
 
-	slot1:GetUI("AL_zhihuimiao_zhipian", true, function (slot0)
+	slot1:GetPrefab("ui/AL_zhihuimiao_zhipian", "", true, function (slot0)
 		uv0.effect = slot0
 
 		SetParent(slot0, uv0._tf)
@@ -183,8 +183,14 @@ slot0.updateInfo = function(slot0, slot1)
 	slot0.nationTF.text = Nation.Nation2Name(slot2:getConfig("nationality"))
 	slot0.skillTF.text = slot2:getSkills()[1]:getConfig("name")
 
-	LoadImageSpriteAsync("CommanderRarity/" .. Commander.rarity2Print(slot2:getRarity()), slot0.rarityTF, true)
-	setCommanderPaintingPrefab(slot0.paintTF, slot2:getPainting(), "get")
+	LoadImageSpriteAsync("CommanderRarity/" .. Commander.rarity2Print(slot2:getRarity()), "", slot0.rarityTF, true)
+	slot0._loader:GetPaintingPrefab({
+		slot0.paintTF,
+		slot2:getPainting(),
+		"get",
+		nil,
+		"commanderpainting/"
+	}, false, nil)
 
 	slot0.painting = slot2
 
@@ -244,11 +250,6 @@ slot0.willExit = function(slot0)
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf, pg.UIMgr.GetInstance().UIMain)
 	slot0.treePanel:Destroy()
 	slot0.msgbox:Destroy()
-	retCommanderPaintingPrefab(slot0.paintTF, slot0.painting:getPainting())
-
-	if slot0.effect then
-		PoolMgr.GetInstance():ReturnUI("AL_zhihuimiao_zhipian", slot0.effect)
-	end
 
 	if slot0.contextData.onExit then
 		slot0.contextData.onExit()

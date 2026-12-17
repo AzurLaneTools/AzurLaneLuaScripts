@@ -14,22 +14,12 @@ slot0.GetOrder = function(slot0)
 	return ChapterConst.CellPriorityNone
 end
 
-slot0.SetLoader = function(slot0, slot1)
-	assert(not slot0.loader, "repeatly Set loader")
-
-	slot0.loader = slot1
-end
-
 slot0.GetLoader = function(slot0)
-	slot0.loader = slot0.loader or AutoLoader.New()
-
-	return slot0.loader
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("level", AutoLoader)
 end
 
 slot0.ClearLoader = function(slot0)
-	if slot0.loader then
-		slot0.loader:Clear()
-	end
+	slot0:GetLoader():RemoveInst(slot0.tf)
 end
 
 slot0.GetLine = function(slot0)

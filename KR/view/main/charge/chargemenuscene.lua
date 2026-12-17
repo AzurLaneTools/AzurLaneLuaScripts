@@ -156,7 +156,7 @@ slot1 = function(slot0, slot1, slot2)
 	setText(slot1:Find("price/Text"), slot7)
 	setActive(slot1:Find("price/Text/icon"), slot6 ~= RecommendCommodity.PRICE_TYPE_RMB)
 	setText(slot1:Find("price/Text/label"), slot6 == RecommendCommodity.PRICE_TYPE_RMB and GetMoneySymbol() or "")
-	GetSpriteFromAtlasAsync(slot2:GetIcon(), "", function (slot0)
+	LoadSpriteAsync(slot2:GetIcon(), "", function (slot0)
 		setImageSprite(uv0, slot0)
 	end)
 
@@ -224,11 +224,11 @@ end
 
 slot0.updatePanel = function(slot0)
 	if getProxy(ActivityProxy):getActiveBannerByType(GAMEUI_BANNER_9) ~= nil then
-		LoadImageSpriteAsync("activitybanner/" .. slot2.pic, slot0.skinShopBtn)
+		LoadImageSpriteAsync("activitybanner/" .. slot2.pic, "", slot0.skinShopBtn)
 	end
 
 	if slot1:getActiveBannerByType(GAMEUI_BANNER_11) ~= nil then
-		LoadImageSpriteAsync("activitybanner/" .. slot3.pic, slot0.giftShopBtn:Find("BG"))
+		LoadImageSpriteAsync("activitybanner/" .. slot3.pic, "", slot0.giftShopBtn:Find("BG"))
 	end
 
 	setActive(slot0.monthCardTag, MonthCardOutDateTipPanel.GetShowMonthCardTag())

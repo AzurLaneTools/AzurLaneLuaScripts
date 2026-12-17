@@ -330,7 +330,7 @@ slot0.FlushName = function(slot0)
 end
 
 slot0.FlushRank = function(slot0)
-	LoadImageSpriteAsync("island/islandrestaurant/" .. slot0.rest:GetRankIcon(), slot0.rankIcon)
+	LoadImageSpriteAsync("island/islandrestaurant/" .. slot0.rest:GetRankIcon(), "", slot0.rankIcon)
 
 	slot2 = slot0.rest:GetCanUpgradeExp()
 
@@ -534,7 +534,7 @@ slot0.UpdateShipItem = function(slot0, slot1, slot2)
 			if slot7:IsUnlock() then
 				setActive(slot9:Find("effects"), true)
 				setActive(slot9:Find("invalid"), false)
-				LoadImageSpriteAsync("island/islandskillicon/" .. slot7:GetIcon(), slot9:Find("skill_icon"))
+				LoadImageSpriteAsync("island/islandskillicon/" .. slot7:GetIcon(), "", slot9:Find("skill_icon"))
 				setText(slot9:Find("skill_name"), slot7:GetName())
 				UIItemList.StaticAlign(slot9:Find("effects"), slot9:Find("effects/tpl"), #IslandBuffHelper.GetAllShipManageBuffs(slot5, slot0.restId), function (slot0, slot1, slot2)
 					if slot0 == UIItemList.EventUpdate then
@@ -562,7 +562,7 @@ slot0.UpdateShipItem = function(slot0, slot1, slot2)
 			slot10 = slot5:GetSkill()
 
 			setActive(slot6:Find("skill"), true)
-			LoadImageSpriteAsync("island/islandskillicon/" .. slot10:GetIcon(), slot9:Find("skill_icon"))
+			LoadImageSpriteAsync("island/islandskillicon/" .. slot10:GetIcon(), "", slot9:Find("skill_icon"))
 			setText(slot9:Find("skill_name"), slot10:GetName())
 			setActive(slot9:Find("effects"), false)
 			setActive(slot9:Find("invalid"), true)
@@ -683,7 +683,7 @@ slot0.UpdateShelfItem = function(slot0, slot1, slot2)
 	setActive(slot2:Find("commodity"), slot4 and slot5)
 
 	if slot5 then
-		LoadImageSpriteAsync("island/" .. uv0[slot5.id].icon, slot2:Find("commodity"):Find("bg/icon"))
+		LoadImageSpriteAsync("island/" .. uv0[slot5.id].icon, "", slot2:Find("commodity"):Find("bg/icon"))
 
 		slot7 = slot0.baseCapacity + slot0.extraCapacity
 

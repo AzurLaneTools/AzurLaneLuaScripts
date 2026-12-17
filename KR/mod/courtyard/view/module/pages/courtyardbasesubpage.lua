@@ -7,6 +7,10 @@ slot0.STATES = {
 	NONE = 1
 }
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.contextData = slot2
 	slot0.parent = slot1
@@ -27,12 +31,12 @@ slot0.Load = function(slot0)
 
 	slot1:LoadingOn()
 
-	slot1 = PoolMgr.GetInstance()
-
-	slot1:GetUI(slot0:getUIName(), true, function (slot0)
+	slot1 = slot0:GetLoader()
+	slot0.requestUI = slot1:GetPrefab("ui/" .. slot0:getUIName(), "", true, function (slot0)
 		if uv0._state == uv1.STATES.DESTROY then
 			pg.UIMgr.GetInstance():LoadingOff()
-			uv2:ReturnUI(uv0:getUIName(), slot0)
+
+			return
 		else
 			uv0:Loaded(slot0)
 			uv0:Init()
@@ -72,26 +76,40 @@ slot0.Destroy = function(slot0)
 		return
 	end
 
-	if not slot0:GetLoaded() then
-		slot0._state = uv0.STATES.DESTROY
-
-		return
+	if slot0._state == uv0.STATES.LOADING then
+		pg.UIMgr.GetInstance():LoadingOff()
 	end
 
 	slot0._state = uv0.STATES.DESTROY
+
+	if not slot0:GetLoaded() then
+		return
+	end
 
 	pg.DelegateInfo.Dispose(slot0)
 	slot0:OnDestroy()
 
 	slot0._tf = nil
-	slot1 = PoolMgr.GetInstance()
-	slot2 = slot0:getUIName()
 
-	if slot0._go ~= nil and slot2 then
-		slot1:ReturnUI(slot2, slot0._go)
+	if slot0.requestUI then
+		slot0:GetLoader():CancelRequest(slot0.requestUI)
 
-		slot0._go = nil
+		slot0.requestUI = nil
 	end
+end
+
+slot0.setAutoLoaderRegister = function(slot0, slot1)
+	slot2, slot3 = slot0:loaderInfo()
+
+	if slot1 then
+		slot0._loader = slot0._loader or pg.AutoLoaderMgr.GetInstance():GetAutoLoader(slot2, slot3)
+	else
+		pg.AutoLoaderMgr.GetInstance():ReleaseAutoLoader(slot2 or tostring(slot0._loader))
+	end
+end
+
+slot0.loaderInfo = function(slot0)
+	return nil, AutoLoader
 end
 
 slot0.HandleFuncQueue = function(slot0)

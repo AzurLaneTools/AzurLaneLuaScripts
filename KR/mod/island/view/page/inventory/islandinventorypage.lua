@@ -49,7 +49,7 @@ slot0.OnLoaded = function(slot0)
 	slot0.sellAllFlagTF = slot0.sellAllBtn:Find("flag")
 	slot0.sellPriceTxt = slot0._tf:Find("window/sell_panel/price/Text"):GetComponent(typeof(Text))
 
-	LoadImageSpriteAsync("island/" .. getIslandSeasonPtInfo().icon, slot0._tf:Find("window/sell_panel/price/Text/icon"))
+	LoadImageSpriteAsync("island/" .. getIslandSeasonPtInfo().icon, "", slot0._tf:Find("window/sell_panel/price/Text/icon"))
 
 	slot0.oneKeyPanel = slot0._tf:Find("window/one_key_panel")
 	slot0.onekeyBtn = slot0._tf:Find("window/one_key_panel/fetch_btn")

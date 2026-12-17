@@ -54,8 +54,6 @@ slot0.OnInit = function(slot0)
 			setActive(slot3, slot1 == uv0.curShowDay)
 		end
 	end)
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.OnDataSetting = function(slot0)
@@ -76,16 +74,13 @@ slot0.OnUpdateFlush = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	slot0.loader:Clear()
 end
 
 slot0.updateAwardInfo = function(slot0, slot1)
 	slot1 = math.max(slot1, 1)
 
-	slot0.loader:GetOffSpriteRequest(slot0.dayProgressImg)
-	slot0.loader:GetOffSpriteRequest(slot0.awardImg)
-	slot0.loader:GetSprite("ui/activityuipage/animelogin_atlas", "tianshu_" .. slot1, slot0.dayProgressImg, true)
-	slot0.loader:GetSprite("ui/activityuipage/animemidtermloginpage_atlas", "icon_" .. slot1, slot0.awardImg, true)
+	slot0._loader:GetImageSprite("ui/activityuipage/animelogin_atlas", "tianshu_" .. slot1, slot0.dayProgressImg, true)
+	slot0._loader:GetImageSprite("ui/activityuipage/animemidtermloginpage_atlas", "icon_" .. slot1, slot0.awardImg, true)
 	setActive(slot0.maskImg, slot1 <= slot0.nday)
 	setActive(slot0.arrowLeft, slot1 ~= 1)
 	setActive(slot0.arrowRight, slot1 ~= slot0.allDaycount)

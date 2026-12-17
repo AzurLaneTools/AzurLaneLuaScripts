@@ -1,13 +1,11 @@
 slot0 = class("BaseSubPanel", import("view.base.BaseSubView"))
 slot1 = import("view.util.FuncBuffer")
-slot2 = import("view.util.AutoLoader")
 
 slot0.Ctor = function(slot0, slot1)
 	assert(slot1, "NIL Parent View")
 	uv0.super.Ctor(slot0, slot1 and slot1._tf, slot1 and isa(slot1, BaseEventLogic) and slot1.event or nil, {})
 
 	slot0.buffer = uv1.New()
-	slot0.loader = uv2.New()
 	slot0.viewParent = slot1
 end
 
@@ -31,32 +29,27 @@ slot0.Destroy = function(slot0)
 		return
 	end
 
-	if not slot0:GetLoaded() then
-		slot0._state = uv0.STATES.DESTROY
-
-		return
+	if slot0._state == uv0.STATES.LOADING then
+		pg.UIMgr.GetInstance():LoadingOff()
 	end
 
 	slot0._state = uv0.STATES.DESTROY
 
+	if not slot0:GetLoaded() then
+		return
+	end
+
 	pg.DelegateInfo.Dispose(slot0)
 	slot0:Hide()
 	slot0:OnDestroy()
-	slot0.loader:Clear()
 	slot0.buffer:Clear()
 	bindComponent(slot0, slot0._go, true)
 	slot0:disposeEvent()
 	slot0:cleanManagedTween()
 
 	slot0._tf = nil
-	slot1 = PoolMgr.GetInstance()
-	slot2 = slot0:getUIName()
 
-	if slot0._go ~= nil and slot2 then
-		slot1:ReturnUI(slot2, slot0._go)
-
-		slot0._go = nil
-	end
+	slot0:setAutoLoaderRegister(false)
 end
 
 slot0.Hide = function(slot0)

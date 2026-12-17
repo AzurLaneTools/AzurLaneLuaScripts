@@ -107,7 +107,7 @@ slot0.UpdataBuffTpl = function(slot0, slot1, slot2)
 	slot3 = pg.activity_chasing_skill[slot1]
 
 	setText(slot2:Find("name"), slot3.name)
-	LoadImageSpriteAsync(slot3.icon, slot2:Find("icon"))
+	LoadImageSpriteAsync(slot3.icon, "", slot2:Find("icon"))
 	setText(slot2:Find("icon/corner/Text"), slot0.buffCntDic[slot1])
 	setTextColor(slot2:Find("icon/corner/Text"), slot0.buffCntDic[slot1] > 0 and Color.NewHex("#FFFFFF") or Color.NewHex("#FF6D6D"))
 	setTextColor(slot2:Find("name"), slot4 > 0 and Color.NewHex("#FFFFFF") or Color.NewHex("#7C7E81"))

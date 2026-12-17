@@ -73,7 +73,7 @@ slot0.didEnter = function(slot0)
 	for slot6 = 1, slot0.stgAmount do
 		slot7 = tf(instantiate(slot0.tplStgTag))
 
-		setImageSprite(findTF(slot7, "open/desc"), GetSpriteFromAtlas("ui/" .. slot0.uiAtlasName .. "_atlas", "stg" .. slot6), true)
+		setImageSprite(findTF(slot7, "open/desc"), LoadSprite("ui/" .. slot0.uiAtlasName .. "_atlas", "stg" .. slot6), true)
 		setParent(slot7, slot0.posStgTag)
 		setActive(slot7, true)
 		table.insert(slot0.stgTags, slot7)
@@ -436,9 +436,9 @@ end
 slot0.updateMap = function(slot0)
 	slot1 = slot0.chequerConfig.difficult
 
-	setImageSprite(slot0.mapCloseBg, GetSpriteFromAtlas("ui/" .. slot0.uiAtlasName .. "_atlas", "map_close_" .. slot1), true)
-	setImageSprite(slot0.mapOpenBg, GetSpriteFromAtlas("ui/" .. slot0.uiAtlasName .. "_atlas", "map_open_" .. slot1), true)
-	setImageSprite(slot0.mapClearBg, GetSpriteFromAtlas("ui/" .. slot0.uiAtlasName .. "_atlas", "map_open_" .. slot1), true)
+	setImageSprite(slot0.mapCloseBg, LoadSprite("ui/" .. slot0.uiAtlasName .. "_atlas", "map_close_" .. slot1), true)
+	setImageSprite(slot0.mapOpenBg, LoadSprite("ui/" .. slot0.uiAtlasName .. "_atlas", "map_open_" .. slot1), true)
+	setImageSprite(slot0.mapClearBg, LoadSprite("ui/" .. slot0.uiAtlasName .. "_atlas", "map_open_" .. slot1), true)
 
 	slot3 = slot0.chequerMap[2]
 	slot0.mapDic = {}

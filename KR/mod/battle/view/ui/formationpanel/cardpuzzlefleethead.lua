@@ -14,7 +14,7 @@ slot3.Ctor = function(slot0, slot1)
 	slot0._testAttrContainer = slot0._tf:Find("test_attr_list")
 	slot0._testAttrTpl = slot0._tf:Find("test_attr_tpl")
 	slot0._testAttrList = {}
-	slot0._loader = AutoLoader.New()
+	slot0._loader = pg.AutoLoaderMgr.GetInstance():GetAutoLoader("CardPuzzleFleetHead", AutoLoader)
 end
 
 slot3.SetCardPuzzleComponent = function(slot0, slot1)
@@ -42,7 +42,7 @@ slot3.UpdateShipIcon = function(slot0, slot1)
 		slot3 = slot0._scoutIcon
 	end
 
-	slot0._loader:GetSprite("cardtowerselectships/" .. CardPuzzleShip.getPaintingName(slot2:GetTemplate().id) .. "_select", "", slot3)
+	slot0._loader:GetImageSprite("cardtowerselectships/" .. CardPuzzleShip.getPaintingName(slot2:GetTemplate().id) .. "_select", "", slot3)
 end
 
 slot3.UpdateShipBuff = function(slot0)
@@ -71,5 +71,9 @@ slot3.Dispose = function(slot0)
 	slot0._testAttrTpl = nil
 	slot0._testAttrList = nil
 
-	slot0._loader:Clear()
+	if slot0._loader then
+		pg.AutoLoaderMgr.GetInstance():ReleaseAutoLoader("CardPuzzleFleetHead")
+
+		slot0._loader = nil
+	end
 end

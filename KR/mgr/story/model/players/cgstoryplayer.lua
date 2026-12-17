@@ -35,7 +35,10 @@ slot0.LoadCGUI = function(slot0, slot1)
 		return
 	end
 
-	LoadAndInstantiateAsync("ui", "StoryCGPlayerUI", function (slot0)
+	slot2 = slot0:GetLoader()
+	slot5 = slot0:GetLoader()
+
+	slot2:RegisterInst(slot0._tf, slot5:GetPrefab("ui/" .. "StoryCGPlayerUI", "", true, function (slot0)
 		uv0.cgUI = slot0
 		uv0.cgTF = slot0.transform
 
@@ -44,7 +47,7 @@ slot0.LoadCGUI = function(slot0, slot1)
 		uv0.cgPlayer = ReFluxCGPlayer.New(slot0)
 
 		uv1()
-	end, true, true)
+	end))
 end
 
 slot0.PlayCGAnimation = function(slot0, slot1, slot2)
@@ -57,25 +60,25 @@ slot0.RegisetEvent = function(slot0, slot1, slot2)
 end
 
 slot0.ClearCGUI = function(slot0)
-	if slot0.cgUI == nil then
-		return
-	end
-
-	if slot0.cgUI and not IsNil(slot0.cgUI) then
-		Object.Destroy(slot0.cgUI)
-	end
-
 	if slot0.cgPlayer then
 		slot0.cgPlayer:Dispose()
 
 		slot0.cgPlayer = nil
+
+		gcAll()
 	end
 
-	slot0.cgUI = nil
-	slot0.cgTF = nil
-	slot0.mainImg.color = slot0.color
+	if slot0.cgUI then
+		slot0.cgUI = nil
+		slot0.cgTF = nil
+	end
 
-	gcAll()
+	if slot0.color then
+		slot0.mainImg.color = slot0.color
+		slot0.color = nil
+	end
+
+	slot0:GetLoader():RemoveInst(slot0._tf)
 end
 
 slot0.OnClear = function(slot0)

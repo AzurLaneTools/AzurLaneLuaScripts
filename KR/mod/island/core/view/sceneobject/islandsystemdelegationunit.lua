@@ -22,20 +22,16 @@ slot0.OnLaterAttach = function(slot0, slot1)
 	if pg.island_unit_character[slot0.modelId].CollisionParam ~= "" then
 		slot0._characterController.enabled = false
 		slot3 = GetOrAddComponent(slot0._go, typeof("UnityEngine.CapsuleCollider"))
-
-		ReflectionHelp.RefSetProperty(typeof("UnityEngine.CapsuleCollider"), "center", slot3, Vector3(0, slot2.CollisionParam[1], 0))
-		ReflectionHelp.RefSetProperty(typeof("UnityEngine.CapsuleCollider"), "radius", slot3, slot2.CollisionParam[2])
-		ReflectionHelp.RefSetProperty(typeof("UnityEngine.CapsuleCollider"), "height", slot3, slot2.CollisionParam[3])
-
+		slot3.center = Vector3(0, slot2.CollisionParam[1], 0)
+		slot3.radius = slot2.CollisionParam[2]
+		slot3.height = slot2.CollisionParam[3]
 		slot0.agent.radius = slot2.CollisionParam[2]
 	else
 		slot0._characterController.enabled = false
 		slot3 = GetOrAddComponent(slot0._go, typeof("UnityEngine.CapsuleCollider"))
-
-		ReflectionHelp.RefSetProperty(typeof("UnityEngine.CapsuleCollider"), "center", slot3, Vector3(0, 0.96, 0))
-		ReflectionHelp.RefSetProperty(typeof("UnityEngine.CapsuleCollider"), "radius", slot3, 0.5)
-		ReflectionHelp.RefSetProperty(typeof("UnityEngine.CapsuleCollider"), "height", slot3, 1.76)
-
+		slot3.center = Vector3(0, 0.96, 0)
+		slot3.radius = 0.5
+		slot3.height = 1.76
 		slot0.agent.radius = 0.5
 	end
 

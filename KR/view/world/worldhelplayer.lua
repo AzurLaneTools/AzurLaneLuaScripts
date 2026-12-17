@@ -137,7 +137,7 @@ slot0.setCurPage = function(slot0, slot1)
 	slot2 = slot2:Find("Card")
 
 	setImageAlpha(slot2:Find("Image"), 0)
-	GetSpriteFromAtlasAsync(slot0.pageList[slot1].path, "", function (slot0)
+	LoadSpriteAsync(slot0.pageList[slot1].path, "", function (slot0)
 		if uv0.curPageIndex == uv1 then
 			setImageSprite(uv2:Find("Image"), slot0)
 			setImageAlpha(uv2:Find("Image"), 1)

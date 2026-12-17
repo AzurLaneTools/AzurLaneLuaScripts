@@ -18,6 +18,10 @@ slot0.filterExistGalleryPicIDList = function(slot0)
 	return slot1
 end
 
+slot0.filterUnlockedGalleryPicIDList = function(slot0)
+	return GalleryConst.filterUnlockedPicIDList(slot0)
+end
+
 slot0.filterExistMangaPicIDList = function(slot0)
 	slot1 = {}
 
@@ -96,12 +100,17 @@ slot0.getRandomLoadingPic = function()
 		}
 	end
 
-	if #AppreciatePicConst.filterExistGalleryPicIDList(slot0:getGalleryPicIDList()) + #AppreciatePicConst.filterExistMangaPicIDList(slot0:getMangaPicIDList()) == 0 then
-		slot3 = uv0.getDefaultGalleryPicIDList()
+	if #AppreciatePicConst.filterExistGalleryPicIDList(uv0.filterUnlockedGalleryPicIDList(slot0:getGalleryPicIDList())) + #AppreciatePicConst.filterExistMangaPicIDList(slot0:getMangaPicIDList()) == 0 then
+		slot3 = uv0.filterUnlockedGalleryPicIDList(uv0.getDefaultGalleryPicIDList())
 		slot4 = {}
 	end
 
-	assert(#slot3 + #slot4 > 0, "loading pic count should be greater than 0")
+	if #slot3 + #slot4 == 0 then
+		return {
+			type = uv0.TYPE_GALLERY,
+			path = "loadingbg/bg_" .. math.random(1, uv0.MAX_COUNT)
+		}
+	end
 
 	slot6 = nil
 
@@ -114,8 +123,8 @@ slot0.checkDownloadMissingPic = function(slot0)
 	slot3 = {}
 
 	if getProxy(LoadingPicProxy) then
-		slot2 = getProxy(LoadingPicProxy):getGalleryPicIDList()
-		slot3 = getProxy(LoadingPicProxy):getMangaPicIDList()
+		slot2 = uv0.filterUnlockedGalleryPicIDList(slot4:getGalleryPicIDList())
+		slot3 = slot4:getMangaPicIDList()
 	end
 
 	slot5 = {}
@@ -173,7 +182,9 @@ slot0.isNewPicInfo = function(slot0)
 	slot2 = uv0.getMangaConfigNewIDList()
 
 	if slot0.type == uv0.TYPE_GALLERY then
-		if not table.contains(slot1, slot0.id) then
+		slot4 = getProxy(LoadingPicProxy):isGalleryDropNew(slot0.id)
+
+		if not table.contains(slot1, slot0.id) and not slot4 then
 			return false
 		end
 	elseif slot0.type == uv0.TYPE_MANGA and not table.contains(slot2, slot0.id) then

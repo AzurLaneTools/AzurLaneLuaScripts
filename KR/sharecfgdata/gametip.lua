@@ -12615,7 +12615,7 @@ _G.pg.base.gametip.buildship_light_tip = {
 
 
 _G.pg.base.gametip.buildship_special_tip = {
-	tip = "「운젠」 상시 건조 추가!"
+	tip = "「즈이호」 상시 건조 추가!"
 }
 
 
@@ -24269,6 +24269,11 @@ _G.pg.base.gametip.word_shipskin = {
 }
 
 
+_G.pg.base.gametip.word_medal = {
+	tip = "기념장"
+}
+
+
 _G.pg.base.gametip.settings_sound_title_bgm = {
 	tip = "배경음악"
 }
@@ -30818,7 +30823,7 @@ _G.pg.base.gametip.ship_formationUI_fleetName_challenge_sub = {
 
 
 _G.pg.base.gametip.word_status_activity = {
-	tip = "이벤트 출격 중입니다."
+	tip = "이벤트 출격 중"
 }
 
 
@@ -39583,17 +39588,17 @@ _G.pg.base.gametip.daily_level_go = {
 
 
 _G.pg.base.gametip.yumia_main_tip_1 = {
-	tip = ""
+	tip = "한정 건조"
 }
 
 
 _G.pg.base.gametip.yumia_main_tip_2 = {
-	tip = ""
+	tip = "한정 해역"
 }
 
 
 _G.pg.base.gametip.yumia_main_tip_3 = {
-	tip = ""
+	tip = "스킨"
 }
 
 
@@ -52165,6 +52170,191 @@ _G.pg.base.gametip.windfog_skin_stroy_finish = {
 }
 
 
+_G.pg.base.gametip.icon_frame_prefix = {
+	tip = "아이콘 테두리"
+}
+
+
+_G.pg.base.gametip.chat_frame_prefix = {
+	tip = "채팅 테두리"
+}
+
+
+_G.pg.base.gametip.PopularityVoteAwardMainTaskPanel_pt_progress = {
+	tip = "当前:"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_title = {
+	tip = "데일리 챌린지"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_subtitle = {
+	tip = "매일 번갈아 가며 오픈"
+}
+
+
+_G.pg.base.gametip.guide_daily_battle_tips = {
+	tip = "물자, 교본, 장비 상자 등 다양한 육성 재료 획득 가능"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_title = {
+	tip = "한정 건조"
+}
+
+
+_G.pg.base.gametip.guide_build_limit_tips = {
+	tip = "$1, $2의 한정 건조 확률 UP!"
+}
+
+
+_G.pg.base.gametip.guide_build_title = {
+	tip = "건조"
+}
+
+
+_G.pg.base.gametip.guide_build_tips = {
+	tip = "큐브와 물자로 함대를 확충하자"
+}
+
+
+_G.pg.base.gametip.guide_trade_title = {
+	tip = "무역허가증"
+}
+
+
+_G.pg.base.gametip.guide_trade_tips = {
+	tip = "구매 후 바로 다이아×500, 또한 30일간 매일 자원 획득"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_title = {
+	tip = "스킨 상점"
+}
+
+
+_G.pg.base.gametip.guide_skin_shop_tips = {
+	tip = "기간 한정 스킨 구매"
+}
+
+
+_G.pg.base.gametip.guide_exercise_title = {
+	tip = "연습"
+}
+
+
+_G.pg.base.gametip.guide_exercise_tips = {
+	tip = "이벤트 캐릭터와 물자 획득 가능"
+}
+
+
+_G.pg.base.gametip.guide_minigame_title = {
+	tip = "게임 로비"
+}
+
+
+_G.pg.base.gametip.guide_minigame_tips = {
+	tip = "스킨 및 장비 스킨 획득 가능"
+}
+
+
+_G.pg.base.gametip.guide_cruise_title = {
+	tip = "월드 투어"
+}
+
+
+_G.pg.base.gametip.guide_cruise_tips = {
+	tip = "다양한 육성 재료 및 「META」 함선, 큐브 등 획득 가능"
+}
+
+
+_G.pg.base.gametip.guide_technology_title = {
+	tip = "군부 연구실"
+}
+
+
+_G.pg.base.gametip.guide_technology_tips = {
+	tip = "강화 유닛, 장비 설계도, 물자 등 획득 가능"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_title = {
+	tip = "전술 학원"
+}
+
+
+_G.pg.base.gametip.guide_naval_academy_tips = {
+	tip = "캐릭터 스킬 레벨업 가능"
+}
+
+
+_G.pg.base.gametip.guide_equipment_title = {
+	tip = "장비 개발"
+}
+
+
+_G.pg.base.gametip.guide_equipment_tips = {
+	tip = "높은 레어도의 장비 개발 가능"
+}
+
+
+_G.pg.base.gametip.guide_main_title = {
+	tip = "메인 해역"
+}
+
+
+_G.pg.base.gametip.guide_main_tips = {
+	tip = "캐릭터 및 물자, 다양한 육성 재료 획득 가능"
+}
+
+
+_G.pg.base.gametip.guide_world_title = {
+	tip = "대형 작전"
+}
+
+
+_G.pg.base.gametip.guide_world_tips = {
+	tip = "큐브 및 설계도, 다양한 육성 재료 획득 가능"
+}
+
+
+_G.pg.base.gametip.manuals_dont_remind_today = {
+	tip = "오늘은 더 이상 표시하지 않음"
+}
+
+
+_G.pg.base.gametip.guide_activity_title = {
+	tip = "이벤트 일람"
+}
+
+
+_G.pg.base.gametip.guide_skin_activity_title = {
+	tip = "스킨 로그인 보너스"
+}
+
+
+_G.pg.base.gametip.guide_limited_activity_title = {
+	tip = "한정 이벤트"
+}
+
+
+_G.pg.base.gametip.guide_normal_activity_title = {
+	tip = "상시 이벤트"
+}
+
+
+_G.pg.base.gametip.word_reward_preview = {
+	tip = "보상 일람"
+}
+
+
+_G.pg.base.gametip.guide_activity_link = {
+	tip = "확인"
+}
+
+
 _G.pg.base.gametip.SkinDiscountHelp_BlackFriday2026 = {
 	tip = {
 		{
@@ -52368,4 +52558,14 @@ _G.pg.base.gametip.auto_battle_series_finish_tip = {
 
 _G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
 	tip = "협동 출격으로 클리어 시 오픈"
+}
+
+
+_G.pg.base.gametip.monthsign_timer = {
+	tip = "<color=#A9F548>매일 0시 이후 출석 보상 화면으로 이동할 때 일수가 가산됩니다</color>"
+}
+
+
+_G.pg.base.gametip.world_shop_purchase_count = {
+	tip = "교환 수"
 }

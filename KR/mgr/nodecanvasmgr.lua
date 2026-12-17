@@ -94,6 +94,9 @@ slot1.Clear = function(slot0)
 end
 
 LuaActionTaskCall = function(slot0, ...)
-	assert(uv0.NodeCanvasMgr.GetInstance() and slot1.functionDic)
+	if not uv0.NodeCanvasMgr.GetInstance() or not slot1.functionDic then
+		return
+	end
+
 	slot1:CallFunc(slot0, ...)
 end

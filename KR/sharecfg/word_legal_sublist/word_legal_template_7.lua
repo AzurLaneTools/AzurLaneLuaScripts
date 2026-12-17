@@ -4,56 +4,6 @@ slot0.word_legal_template_7 = {}
 slot1 = slot0.word_legal_template_7
 
 temp = function()
-	uv0["론"] = {
-		["("] = {
-			["μ"] = {
-				["장"] = {
-					["비"] = {
-						[")"] = {
-							this = true
-						}
-					}
-				}
-			}
-		},
-		this = {
-			this = true
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["샤"] = {
-		["른"] = {
-			["호"] = {
-				["르"] = {
-					["스"] = {
-						["트"] = {
-							this = true,
-							["·"] = {
-								M = {
-									E = {
-										T = {
-											A = {
-												this = true
-											}
-										}
-									}
-								}
-							}
-						}
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
 	uv0["뤼"] = {
 		["초"] = {
 			this = true
@@ -684,6 +634,28 @@ temp = function()
 					this = true
 				}
 			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["올"] = {
+		["레"] = {
+			["그"] = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["탈"] = {
+		["린"] = {
+			this = true
 		}
 	}
 end

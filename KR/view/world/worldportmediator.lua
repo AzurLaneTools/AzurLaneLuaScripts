@@ -6,6 +6,8 @@ slot0.OnSubmitTask = "WorldPortMediator.OnSubmitTask"
 slot0.OnReqPort = "WorldPortMediator.OnReqPort"
 slot0.OnBuyGoods = "WorldPortMediator.OnBuyGoods"
 slot0.OnBuyNShopGoods = "WorldPortMediator.OnBuyNShopGoods"
+slot0.RefreshItemList = "WorldPortMediator:RefreshItemList"
+slot0.OnBulkPurchaseGoods = "WorldPortMediator:OnBulkPurchaseGoods"
 
 slot0.register = function(slot0)
 	slot0:bind(uv0.OnOpenBay, function ()
@@ -40,14 +42,21 @@ slot0.register = function(slot0)
 	end)
 	slot0:bind(uv0.OnBuyGoods, function (slot0, slot1)
 		uv0:sendNotification(GAME.WORLD_PORT_SHOPPING, {
-			goods = slot1
+			goodsList = {
+				[slot1.id] = {
+					buyCount = 1,
+					vo = slot1
+				}
+			}
 		})
 	end)
-	slot0:bind(uv0.OnBuyNShopGoods, function (slot0, slot1, slot2)
+	slot0:bind(uv0.OnBuyNShopGoods, function (slot0, slot1)
 		uv0:sendNotification(GAME.WORLD_PORT_NEW_SHOPPING, {
-			goods = slot1,
-			count = slot2
+			goodsList = slot1
 		})
+	end)
+	slot0:bind(uv0.RefreshItemList, function (slot0)
+		uv0.viewComponent:updateShopGoodList()
 	end)
 	slot0.viewComponent:SetPlayer(getProxy(PlayerProxy):getRawData())
 

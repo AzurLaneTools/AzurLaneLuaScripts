@@ -315,7 +315,7 @@ slot0.didEnter = function(slot0)
 			cloneTplTo(uv0._starTpl, slot5)
 		end
 
-		if not GetSpriteFromAtlas("shiptype", shipType2print(slot1:getShipType())) then
+		if not LoadSprite("shiptype", shipType2print(slot1:getShipType())) then
 			warning("找不到船形, shipConfigId: " .. slot1.configId)
 		end
 
@@ -323,7 +323,7 @@ slot0.didEnter = function(slot0)
 		setText(findTF(slot4, "frame/lv_contain/lv"), slot1.level)
 
 		if slot1.energy <= Ship.ENERGY_MID then
-			setImageSprite(slot6, GetSpriteFromAtlas("energy", slot1:getEnergyPrint()))
+			setImageSprite(slot6, LoadSprite("energy", slot1:getEnergyPrint()))
 			setActive(slot6, true)
 		end
 

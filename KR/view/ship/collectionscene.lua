@@ -505,7 +505,7 @@ slot0.calFavoriteRate = function(slot0)
 end
 
 slot0.initCardPanel = function(slot0)
-	GetSpriteFromAtlasAsync("ui/share/index_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", function (slot0)
+	LoadSpriteAsync("ui/share/index_atlas", slot0:isDefaultStatus() and "shaixuan_off" or "shaixuan_on", function (slot0)
 		setImageSprite(uv0.indexBtn, slot0, true)
 	end)
 

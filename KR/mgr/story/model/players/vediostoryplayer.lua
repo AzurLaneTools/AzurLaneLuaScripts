@@ -28,19 +28,20 @@ slot0.PlayVedio = function(slot0, slot1, slot2, slot3)
 			return
 		end
 
-		slot1 = Object.Instantiate(slot0, uv0.frontTr)
-		slot3 = slot1.transform:Find("skip_button")
+		setParent(slot0, uv0.frontTr)
 
-		onButton(uv0, slot3, function ()
+		slot2 = slot0.transform:Find("skip_button")
+
+		onButton(uv0, slot2, function ()
 			uv0:ClearVedio()
 			uv1()
 		end, SFX_PANEL)
-		slot1.transform:Find("cpk"):GetComponent(typeof(CriManaCpkUI)):SetPlayEndHandler(System.Action(function ()
+		slot0.transform:Find("cpk"):GetComponent(typeof(CriManaCpkUI)):SetPlayEndHandler(System.Action(function ()
 			triggerButton(uv0)
 		end))
-		setActive(slot3, uv2:GetSkipFlag())
+		setActive(slot2, uv2:GetSkipFlag())
 
-		uv0._vedioGo = slot1
+		uv0._vedioGo = slot0
 	end)
 end
 

@@ -13,7 +13,7 @@ slot0.Init = function(slot0, slot1)
 	slot0.isInit = true
 	slot0.list = {}
 
-	PoolMgr.GetInstance():GetUI("WorldBossTipUI", true, function (slot0)
+	LoadAnyAsync("ui/WorldBossTipUI", "", typeof(GameObject), function (slot0)
 		uv0._go = slot0
 		uv0._tf = tf(slot0)
 

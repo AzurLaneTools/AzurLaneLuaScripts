@@ -35,7 +35,7 @@ slot0.Update = function(slot0, slot1, slot2)
 	slot0.simpleDescText.text = slot0.config.simple_desc
 	slot0.detailDescText.text = slot0.config.desc
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot0.config.item_icon, slot0.iconTF)
+	LoadImageSpriteAsync("neweducateicon/" .. slot0.config.item_icon, "", slot0.iconTF)
 	setActive(slot0.blueBgTF, slot0.type == uv0.TYPE.CURRENT)
 	setActive(slot0.whiteBgTF, slot0.type == uv0.TYPE.CHOICE or slot0.type == uv0.TYPE.REPLACE)
 	setActive(slot0.tagTF, slot0.type ~= uv0.TYPE.CHOICE)
@@ -58,7 +58,7 @@ slot0.StaticShow = function(slot0, slot1)
 	setText(slot0:Find("detail/name"), slot2.name)
 	setText(slot0:Find("simple/desc/Text"), slot2.simple_desc)
 	setText(slot0:Find("detail/desc/Text"), slot2.desc)
-	LoadImageSpriteAsync("neweducateicon/" .. slot2.item_icon, slot0:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot2.item_icon, "", slot0:Find("icon"))
 end
 
 return slot0

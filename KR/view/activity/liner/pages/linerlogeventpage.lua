@@ -114,7 +114,7 @@ slot0.FlushPage = function(slot0)
 	slot7 = slot0.curIdx
 	slot6 = slot0.groups[slot7].id
 
-	setImageSprite(slot0.eventIconTF, GetSpriteFromAtlas("ui/linermainui_atlas", "event_title" .. slot6), true)
+	setImageSprite(slot0.eventIconTF, LoadSprite("ui/linermainui_atlas", "event_title" .. slot6), true)
 
 	slot1 = false
 
@@ -131,7 +131,7 @@ slot0.FlushPage = function(slot0)
 			slot1 = true
 		end
 
-		setImageSprite(slot8:Find("icon"), GetSpriteFromAtlas("ui/linermainui_atlas", slot12 and "clue" .. slot7 or "empty" .. slot6), true)
+		setImageSprite(slot8:Find("icon"), LoadSprite("ui/linermainui_atlas", slot12 and "clue" .. slot7 or "empty" .. slot6), true)
 		setText(slot10, slot12 and slot11:GetLogDesc() or "")
 		setActive(slot8:Find("empty"), not slot12)
 	end

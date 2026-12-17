@@ -28,7 +28,6 @@ slot0.OnInit = function(slot0)
 	slot0:MemoryFilter()
 
 	slot0.memoryItems = {}
-	slot0.loader = AutoLoader.New()
 
 	setText(slot0.AD:Find("progress/Text"), i18n("memory_filter_option_2"))
 end
@@ -107,7 +106,7 @@ slot0.onUpdateMemoryGroup = function(slot0, slot1, slot2)
 		end
 
 		setText(slot8:Find("BG/lock/Text"), slot12)
-		LoadImageSpriteAsync("MemoryIcon/" .. slot13, slot8:Find("BG/bg/bg/icon"), true)
+		LoadImageSpriteAsync("MemoryIcon/" .. slot13, "", slot8:Find("BG/bg/bg/icon"), true)
 	end
 end
 

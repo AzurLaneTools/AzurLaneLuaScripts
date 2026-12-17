@@ -737,7 +737,7 @@ slot0.updateTechnologyTF = function(slot0, slot1, slot2, slot3)
 		end,
 		desc = function ()
 			uv0.descTxt.text = uv1:getConfig("desc")
-			uv0.descBG.sprite = GetSpriteFromAtlas("ui/TechnologyUI_atlas", uv1:getConfig("rarity"))
+			uv0.descBG.sprite = LoadSprite("ui/TechnologyUI_atlas", uv1:getConfig("rarity"))
 			slot0 = uv1:getConfig("consume")
 			slot1 = UIItemList.New(uv0.itemContainer, uv0.itemTpl)
 
@@ -913,11 +913,11 @@ slot1 = {
 }
 
 slot0.updateInfo = function(slot0, slot1, slot2, slot3)
-	setImageSprite(slot1:Find("frame"), GetSpriteFromAtlas("technologycard", slot2:getConfig("bg") .. (slot3 == "desc" and "_l" or "")))
-	setImageSprite(slot1:Find("frame/icon_mask/icon"), GetSpriteFromAtlas("technologyshipicon/" .. slot2:getConfig("bg_icon"), slot2:getConfig("bg_icon")), true)
-	setImageSprite(slot1:Find("frame/top/label"), GetSpriteFromAtlas("technologycard", slot2:getConfig("label")))
-	setImageSprite(slot1:Find("frame/top/label/text"), GetSpriteFromAtlas("technologycard", slot2:getConfig("label_color")), true)
-	setImageSprite(slot1:Find("frame/top/label/version"), GetSpriteFromAtlas("technologycard", "version_" .. slot2:getConfig("blueprint_version")), true)
+	setImageSprite(slot1:Find("frame"), LoadSprite("technologycard", slot2:getConfig("bg") .. (slot3 == "desc" and "_l" or "")))
+	setImageSprite(slot1:Find("frame/icon_mask/icon"), LoadSprite("technologyshipicon/" .. slot2:getConfig("bg_icon"), slot2:getConfig("bg_icon")), true)
+	setImageSprite(slot1:Find("frame/top/label"), LoadSprite("technologycard", slot2:getConfig("label")))
+	setImageSprite(slot1:Find("frame/top/label/text"), LoadSprite("technologycard", slot2:getConfig("label_color")), true)
+	setImageSprite(slot1:Find("frame/top/label/version"), LoadSprite("technologycard", "version_" .. slot2:getConfig("blueprint_version")), true)
 	setImageColor(slot1:Find("frame/top/pick_up"), Color.NewHex(uv0[slot2:getConfig("label")]))
 	setText(slot1:Find("frame/name_bg/Text"), slot2:getConfig("name"))
 	setText(slot1:Find("frame/sub_name"), slot2:getConfig("sub_name") or "")

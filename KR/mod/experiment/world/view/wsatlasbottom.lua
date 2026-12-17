@@ -33,7 +33,7 @@ slot0.Init = function(slot0)
 	slot0.btnOverview = slot0.rtButton:Find("btn_overview")
 	slot0.btnCollection = slot0.rtButton:Find("btn_collection")
 	slot0.btnDailyTask = slot0.rtButton:Find("btn_daily")
-	slot0.comSilder = slot1:Find("scale/Slider"):GetComponent("Slider")
+	slot0.comSilder = slot1:Find("scale/Slider"):GetComponent(typeof(Slider))
 	slot0.comSilder.interactable = CAMERA_MOVE_OPEN
 
 	if CAMERA_MOVE_OPEN then

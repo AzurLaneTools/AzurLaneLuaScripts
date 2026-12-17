@@ -183670,7 +183670,7 @@ _G.pg.base.item_virtual_data_statistics[65785] = {
 ——당신은 베일을 걷고 하늘을 넘어섰다.
 ——과거와 미래는 이 순간, 하나로 이어졌다.
 ——새로운 시대가 찾아왔다.]],
-	type = 98,
+	type = 0,
 	is_world = 0,
 	shop_id = -1,
 	replace_item = 0,
@@ -192120,6 +192120,33 @@ _G.pg.base.item_virtual_data_statistics[67005] = {
 	drop_oil_max = 0,
 	virtual_type = 0,
 	id = 67005,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67006] = {
+	drop_gold_max = 0,
+	name = "스킨 체험권",
+	display = "「스킨 체험」 대상의 스킨을 일정 시간 동안 사용할 수 있는 티켓.",
+	type = 98,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skinTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67006,
 	display_icon = {},
 	price = {},
 	index = {},
@@ -276926,6 +276953,33 @@ _G.pg.base.item_virtual_data_statistics[220007] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[220008] = {
+	drop_gold_max = 0,
+	name = "1회 건조권",
+	display = "「창공에 울리는 소리」의 기간 한정 복각에서 획득 가능. 「창공에 울리는 소리」 한정 건조를 무료로 1회 실시할 수 있다(이벤트 종료 시 제거됨).",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000152,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/buildTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 22,
+	id = 220008,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[221001] = {
 	drop_gold_max = 0,
 	name = "이상한 사건 조사",
@@ -277350,6 +277404,87 @@ _G.pg.base.item_virtual_data_statistics[221016] = {
 	drop_oil_max = 0,
 	virtual_type = 103,
 	id = 221016,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221017] = {
+	drop_gold_max = 0,
+	name = "이사회 PT",
+	display = "「창공에 울리는 소리」 경량화 복각의 일반 교환에 사용하는 아이템. 이벤트 종료 후에 제거됩니다.",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000141,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65781",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 221017,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221018] = {
+	drop_gold_max = 0,
+	name = "UR 티켓",
+	display = "「창공에 울리는 소리」 경량화 복각의 UR 함선 교환에 사용하는 아이템. 이벤트 종료 후에 제거됩니다.",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 1000157,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65782",
+	order = 0,
+	rarity = 3,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 103,
+	id = 221018,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[221019] = {
+	drop_gold_max = 0,
+	name = "훈련 PT",
+	display = "아이콘 테두리 이벤트 교환에 사용하는 아이템. 이벤트 종료 후에 제거됩니다.",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65761",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 221019,
 	display_icon = {},
 	price = {},
 	index = {},

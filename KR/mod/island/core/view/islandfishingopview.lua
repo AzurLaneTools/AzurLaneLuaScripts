@@ -268,11 +268,11 @@ slot0.LoadQteUI = function(slot0, slot1)
 			slot1 = IslandAssetLoadDispatcher.Instance
 			slot2 = uv0
 
-			slot2:AddLoadingID(slot1:Enqueue("island/FishRod/" .. uv0.rodProfile, "", typeof(FishRodProfile), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			slot2:AddLoadingID(slot1:Enqueue("island/FishRod/" .. uv0.rodProfile, "", typeof(FishRodProfile), function (slot0)
 				uv0 = slot0
 
 				uv1()
-			end), true, true))
+			end))
 		end,
 		function (slot0)
 			onNextTick(slot0)
@@ -281,20 +281,20 @@ slot0.LoadQteUI = function(slot0, slot1)
 			slot1 = IslandAssetLoadDispatcher.Instance
 			slot2 = uv0
 
-			slot2:AddLoadingID(slot1:Enqueue("island/fishingcurve/" .. uv0.fishPrifile, "", typeof(FishMotionProfile), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			slot2:AddLoadingID(slot1:Enqueue("island/fishingcurve/" .. uv0.fishPrifile, "", typeof(FishMotionProfile), function (slot0)
 				uv0 = slot0
 
 				uv1()
-			end), true, true))
+			end))
 		end,
 		function (slot0)
 			slot1 = IslandAssetLoadDispatcher.Instance
 			slot2 = uv0
 
-			slot2:AddLoadingID(slot1:Enqueue("UI/IslandFishingQteUI", "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			slot2:AddLoadingID(slot1:Enqueue("UI/IslandFishingQteUI", "", typeof(GameObject), function (slot0)
 				uv0:OnLoadQTE(slot0, uv1, uv2)
 				uv3()
-			end), true, true))
+			end))
 		end,
 		function (slot0)
 			onNextTick(slot0)

@@ -1,6 +1,5 @@
 slot0 = class("EquipmentTransformTreeScene", import("view.base.BaseUI"))
-slot1 = require("Mgr/Pool/PoolPlural")
-slot2 = "ui/EquipmentTransformTreeUI_atlas"
+slot1 = "ui/EquipmentTransformTreeUI_atlas"
 
 slot0.getUIName = function(slot0)
 	return "EquipmentTransformTreeUI"
@@ -67,12 +66,11 @@ slot0.init = function(slot0)
 	slot0.nodes = {}
 	slot0.links = {}
 	slot0.plurals = {
-		EquipNode = uv0.New(slot0.rightPanel:Find("EquipNode").gameObject, 5),
-		Link = uv0.New(slot0.rightPanel:Find("Link").gameObject, 8)
+		EquipNode = PoolUtil.New(slot0.rightPanel:Find("EquipNode").gameObject, 5),
+		Link = PoolUtil.New(slot0.rightPanel:Find("Link").gameObject, 8)
 	}
 	slot0.pluralRoot = pg.PoolMgr.GetInstance().root
 	slot0.top = slot0._tf:Find("blur_panel")
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.GetEnv = function(slot0)
@@ -195,9 +193,9 @@ slot0.UpdateNations = function(slot0)
 
 	for slot5 = 1, #slot0.nationToggles do
 		slot6 = slot0.nationToggles[slot5]
-		slot8 = slot0.loader
+		slot8 = slot0._loader
 
-		slot8:GetSprite(uv1, "nation" .. slot1[slot5] .. "_disable", slot6:Find("selectedIcon"))
+		slot8:GetImageSprite(uv1, "nation" .. slot1[slot5] .. "_disable", slot6:Find("selectedIcon"))
 		setActive(slot6:Find("selectedCursor"), false)
 		onButton(slot0, slot6, function ()
 			if uv0.contextData.nation ~= uv1 then
@@ -207,13 +205,13 @@ slot0.UpdateNations = function(slot0)
 					return
 				end
 
-				uv0.loader:GetSprite(uv2, "nation" .. uv1, uv3:Find("selectedIcon"))
+				uv0._loader:GetImageSprite(uv2, "nation" .. uv1, uv3:Find("selectedIcon"))
 
 				if uv0.contextData.nation then
 					slot0 = table.indexof(uv4, uv0.contextData.nation)
 
 					setActive(uv0.nationToggles[slot0]:Find("selectedCursor"), false)
-					uv0.loader:GetSprite(uv2, "nation" .. uv0.contextData.nation .. "_disable", uv0.nationToggles[slot0]:Find("selectedIcon"))
+					uv0._loader:GetImageSprite(uv2, "nation" .. uv0.contextData.nation .. "_disable", uv0.nationToggles[slot0]:Find("selectedIcon"))
 				end
 
 				uv0.contextData.nation = uv1
@@ -240,9 +238,9 @@ slot0.UpdateEquipmentTypes = function(slot0)
 	for slot5 = 1, #slot0.equipmentTypeToggles do
 		slot6 = slot0.equipmentTypeToggles[slot5]
 		slot6:GetComponent(typeof(Toggle)).isOn = false
-		slot8 = slot0.loader
+		slot8 = slot0._loader
 
-		slot8:GetSprite(uv1, "equipmentType" .. slot1[slot5], slot6:Find("itemName"), true)
+		slot8:GetImageSprite(uv1, "equipmentType" .. slot1[slot5], slot6:Find("itemName"), true)
 		setActive(slot6:Find("selectedframe"), false)
 		onToggle(slot0, slot6, function (slot0)
 			slot1 = uv0.GetSortTypes(uv1.env.nationsTree[uv1.contextData.nation])
@@ -261,7 +259,7 @@ slot0.UpdateEquipmentTypes = function(slot0)
 	slot0.leftPanel:Find("EquipmentTypes"):GetComponent(typeof(ScrollRect)).velocity = Vector2.zero
 end
 
-slot3 = {
+slot2 = {
 	15,
 	-4,
 	15,
@@ -322,7 +320,7 @@ slot0.ResetCanvas = function(slot0)
 				table.insert(slot0.links, go(slot19))
 				setActive(slot19, true)
 				setParent(slot19, slot0.TreeCanvas)
-				slot0.loader:GetSprite(uv0, slot14[2] == 0 and "wirehead" or "wireline", slot19)
+				slot0._loader:GetImageSprite(uv0, slot14[2] == 0 and "wirehead" or "wireline", slot19)
 
 				tf(slot19).sizeDelta = Vector2(28, 26)
 				tf(slot19).pivot = Vector2(0.5, 0.5)
@@ -334,7 +332,7 @@ slot0.ResetCanvas = function(slot0)
 				table.insert(slot0.links, go(slot19))
 				setActive(slot19, true)
 				setParent(slot19, slot0.TreeCanvas)
-				slot0.loader:GetSprite(uv0, "wiretail", slot19)
+				slot0._loader:GetImageSprite(uv0, "wiretail", slot19)
 
 				tf(slot19).sizeDelta = Vector2(28, 26)
 				tf(slot19).pivot = Vector2(0.5, 0.5)
@@ -346,7 +344,7 @@ slot0.ResetCanvas = function(slot0)
 				table.insert(slot0.links, go(slot19))
 				setActive(slot19, true)
 				setParent(slot19, slot0.TreeCanvas)
-				slot0.loader:GetSprite(uv0, "wireline", slot19)
+				slot0._loader:GetImageSprite(uv0, "wireline", slot19)
 
 				tf(slot19).sizeDelta = Vector2(math.max(0, slot16 - uv1[(slot17 - 1) % 4 + 1] - uv1[(slot17 + 1) % 4 + 1] - 28), 16)
 				tf(slot19).pivot = Vector2(0, 0.5)
@@ -365,7 +363,7 @@ slot0.ResetCanvas = function(slot0)
 			slot20 = 1
 
 			if slot11 == 1 then
-				slot0.loader:GetSprite(uv0, slot14[2] == 0 and "wirehead" or "wireline", slot19)
+				slot0._loader:GetImageSprite(uv0, slot14[2] == 0 and "wirehead" or "wireline", slot19)
 
 				slot21 = slot16 + 14 + slot20 - uv1[(slot17 - 1) % 4 + 1]
 				tf(slot19).sizeDelta = Vector2(slot21, 26)
@@ -373,14 +371,14 @@ slot0.ResetCanvas = function(slot0)
 				tf(slot19).localRotation = Quaternion.Euler(0, 0, slot17 * 90)
 				tf(slot19).anchoredPosition = Vector2(slot13[1], -slot13[2])
 			elseif slot11 + 1 == #slot7 then
-				slot0.loader:GetSprite(uv0, "wiretail", slot19)
+				slot0._loader:GetImageSprite(uv0, "wiretail", slot19)
 
 				tf(slot19).sizeDelta = Vector2(slot16 + 14 + slot20 - uv1[(slot17 + 1) % 4 + 1], 26)
 				tf(slot19).pivot = Vector2(slot20 / (slot16 + 14 + slot20 - uv1[(slot17 + 1) % 4 + 1]), 0.5)
 				tf(slot19).localRotation = Quaternion.Euler(0, 0, slot17 * 90)
 				tf(slot19).anchoredPosition = Vector2(slot12[1], -slot12[2])
 			else
-				slot0.loader:GetSprite(uv0, "wireline", slot19)
+				slot0._loader:GetImageSprite(uv0, "wireline", slot19)
 
 				tf(slot19).sizeDelta = Vector2(slot16 + slot20 * 2, 16)
 				tf(slot19).pivot = Vector2(slot20 / (slot16 + slot20 * 2), 0.5)
@@ -473,8 +471,6 @@ slot0.willExit = function(slot0)
 	for slot4, slot5 in pairs(slot0.plurals) do
 		slot5:Clear()
 	end
-
-	slot0.loader:Clear()
 end
 
 return slot0

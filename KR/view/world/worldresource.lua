@@ -1,4 +1,4 @@
-slot0 = class("WorldResource", import("..base.BaseUI"))
+slot0 = class("WorldResource", import("view.base.BaseSubView"))
 slot0.Listeners = {
 	onUpdateInventory = "OnUpdateInventory",
 	onUpdateActivate = "OnUpdateActivate",
@@ -6,18 +6,11 @@ slot0.Listeners = {
 	onBossProgressUpdate = "OnBossProgressUpdate"
 }
 
-slot0.Ctor = function(slot0)
-	uv0.super.Ctor(slot0)
-
-	slot1 = PoolMgr.GetInstance()
-
-	slot1:GetUI("WorldResPanel", false, function (slot0)
-		slot0.transform:SetParent(pg.UIMgr.GetInstance().UIMain.transform, false)
-		uv0:onUILoaded(slot0)
-	end)
+slot0.getUIName = function(slot0)
+	return "WorldResPanel"
 end
 
-slot0.init = function(slot0)
+slot0.OnInit = function(slot0)
 	for slot4, slot5 in pairs(uv0.Listeners) do
 		slot0[slot4] = function (...)
 			uv0[uv1](uv2, ...)
@@ -127,10 +120,6 @@ slot0.init = function(slot0)
 	slot0:SetWorldBossRes(slot1:GetBossProxy())
 end
 
-slot0.setParent = function(slot0, slot1, slot2)
-	setParent(slot0._go, slot1, slot2)
-end
-
 slot0.setPlayer = function(slot0, slot1)
 	assert(isa(slot1, Player), "should be an instance of Player")
 
@@ -188,7 +177,7 @@ slot0.OnBossProgressUpdate = function(slot0)
 	setActive(slot0.bossProgress, nowWorld():IsSystemOpen(WorldConst.SystemWorldBoss))
 end
 
-slot0.willExit = function(slot0)
+slot0.OnDestroy = function(slot0)
 	if slot0.staminaMgr then
 		slot0.staminaMgr:RemoveListener(WorldStaminaManager.EventUpdateStamina, slot0.onUpdateStamina)
 	else
@@ -197,7 +186,12 @@ slot0.willExit = function(slot0)
 
 	slot0.inventoryProxy:RemoveListener(WorldInventoryProxy.EventUpdateItem, slot0.onUpdateInventory)
 	slot0.worldBossProxy:RemoveListener(WorldBossProxy.EventUnlockProgressUpdated, slot0.onBossProgressUpdate)
-	PoolMgr.GetInstance():ReturnUI("WorldResPanel", slot0._go)
+
+	if slot0.requestUI then
+		slot0._loader:Cancel(slot0.requestUI)
+
+		slot0.requestUI = nil
+	end
 end
 
 return slot0

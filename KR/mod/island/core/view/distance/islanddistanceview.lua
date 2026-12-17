@@ -31,11 +31,11 @@ end
 
 slot0.UpdateTrackerStyle = function(slot0, slot1)
 	slot2 = IslandTaskType.GetTrackingIconName(slot1 or IslandTaskType.MAIN)
-	slot0.iconImg.sprite = GetSpriteFromAtlas("ui/IslandUI_atlas", slot2)
+	slot0.iconImg.sprite = LoadSprite("ui/IslandUI_atlas", slot2)
 
 	slot0.iconImg:SetNativeSize()
 
-	slot0.arrImg.sprite = GetSpriteFromAtlas("ui/IslandUI_atlas", slot2 .. "_1")
+	slot0.arrImg.sprite = LoadSprite("ui/IslandUI_atlas", slot2 .. "_1")
 
 	slot0.arrImg:SetNativeSize()
 end

@@ -22,7 +22,7 @@ slot0.OnLoaded = function(slot0)
 	slot0.pastProgressTxt = slot0._tf:Find("past_progress/value"):GetComponent(typeof(Text))
 	slot0.backBtn = slot0._tf:Find("blur_panel/adapt/top/back")
 	slot2 = slot0._tf:Find("current"):GetComponent(typeof(Image))
-	slot2.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. WorldBossConst.GetCurrBossGroup(), "cur")
+	slot2.sprite = LoadSprite("MetaWorldboss/" .. WorldBossConst.GetCurrBossGroup(), "cur")
 
 	slot2:SetNativeSize()
 	setText(slot0._tf:Find("tip/Text"), i18n("world_boss_item_usage_tip"))
@@ -115,7 +115,7 @@ slot0.UpdatePast = function(slot0)
 	if WorldBossConst.ACHIEVE_STATE_STARTING == WorldBossConst.GetAchieveState() then
 		slot0.pastAccTxt.text = "<color=#ffdf5d>" .. slot5 .. "</color>/" .. slot2
 		slot0.pastConsumeTxt.text = slot1
-		slot7.sprite = GetSpriteFromAtlas("MetaWorldboss" .. ("/" .. WorldBossConst.BossId2MetaId(WorldBossConst.GetArchivesId())), "useitem_archives")
+		slot7.sprite = LoadSprite("MetaWorldboss" .. ("/" .. WorldBossConst.BossId2MetaId(WorldBossConst.GetArchivesId())), "useitem_archives")
 
 		slot7:SetNativeSize()
 	else

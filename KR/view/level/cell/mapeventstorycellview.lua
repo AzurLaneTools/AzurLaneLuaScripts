@@ -24,8 +24,9 @@ slot0.Update = function(slot0)
 		slot8 = slot8:setEase(LeanTweenType.easeInOutSine)
 		slot0.attachTw = slot8:setLoopPingPong()
 		slot8 = slot0:GetLoader()
+		slot11 = slot0:GetLoader()
 
-		slot8:GetPrefab("leveluiview/tpl_box", "tpl_box", function (slot0)
+		slot8:RegisterInst(slot0.tf, slot11:GetPrefab("leveluiview/tpl_box", "", true, function (slot0)
 			slot0.name = uv0
 
 			setParent(slot0, uv1.tf)
@@ -33,11 +34,13 @@ slot0.Update = function(slot0)
 
 			slot1 = uv1
 			slot1 = slot1:GetLoader()
+			slot4 = uv1
+			slot4 = slot4:GetLoader()
 
-			slot1:GetPrefab("boxprefab/" .. uv0, uv0, function (slot0)
+			slot1:RegisterInst(uv1.tf, slot4:GetPrefab("boxprefab/" .. uv0, uv0, true, function (slot0)
 				setParent(slot0, tf(uv0):Find("icon"))
-			end)
-		end)
+			end))
+		end))
 	end
 
 	setActive(slot0.tf, slot1.flag == ChapterConst.CellFlagActive)

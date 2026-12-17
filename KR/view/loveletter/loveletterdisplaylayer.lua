@@ -5,7 +5,7 @@ slot0.getUIName = function(slot0)
 end
 
 slot0.preload = function(slot0, slot1)
-	slot2 = pg.PoolMgr.GetInstance()
+	slot2 = slot0._loader
 
 	slot2:GetPrefab("LoveLetterStyle/" .. slot0.contextData.prefab, "", true, function (slot0)
 		uv0.rtStyle = slot0.transform
@@ -129,7 +129,7 @@ slot0.DoOpenLetter = function(slot0)
 
 		parallelAsync({
 			function (slot0)
-				slot1 = pg.PoolMgr.GetInstance()
+				slot1 = uv0._loader
 
 				slot1:GetPrefab("loveletteranim/loveletteranim", "", true, function (slot0)
 					uv0.rtAnimation = slot0.transform
@@ -138,28 +138,28 @@ slot0.DoOpenLetter = function(slot0)
 				end)
 			end,
 			function (slot0)
-				LoadSpriteAtlasAsync("bg/" .. uv0.contextData.bg, "", function (slot0)
+				LoadSpriteAsync("bg/" .. uv0.contextData.bg, "", function (slot0)
 					uv0.spriteBg = slot0
 
 					uv1()
 				end)
 			end,
 			function (slot0)
-				LoadSpriteAtlasAsync("loveletterstyleatlas/mail_" .. uv0.contextData.prefab, "", function (slot0)
+				LoadSpriteAsync("loveletterstyleatlas/mail_" .. uv0.contextData.prefab, "", function (slot0)
 					uv0.spriteMail = slot0
 
 					uv1()
 				end)
 			end,
 			function (slot0)
-				LoadSpriteAtlasAsync("loveletterstyleatlas/" .. uv0.hand, "", function (slot0)
+				LoadSpriteAsync("loveletterstyleatlas/" .. uv0.hand, "", function (slot0)
 					uv0.spriteHand = slot0
 
 					uv1()
 				end)
 			end,
 			function (slot0)
-				LoadSpriteAtlasAsync("loveletterstyleatlas/" .. uv0.kiss, "", function (slot0)
+				LoadSpriteAsync("loveletterstyleatlas/" .. uv0.kiss, "", function (slot0)
 					uv0.spriteKiss = slot0
 
 					uv1()
@@ -209,7 +209,11 @@ slot0.DoOpenLetter = function(slot0)
 		end)
 	end)
 	table.insert(slot1, function (slot0)
-		setPaintingPrefab(uv0.rtAnimation:Find("painting_root/paint"), uv0.ll:GetPainting(), "mainNormal", nil, , slot0)
+		uv0._loader:GetPaintingPrefab({
+			uv0.rtAnimation:Find("painting_root/paint"),
+			uv0.ll:GetPainting(),
+			"mainNormal"
+		}, false, slot0)
 	end)
 	table.insert(slot1, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
@@ -259,7 +263,7 @@ slot0.UpdateLetterDisplay = function(slot0, slot1)
 	setButtonEnabled(slot0.rtStyle:Find("before"), not slot1)
 
 	if not slot1 then
-		setLoveLetterMedal(slot0.rtStyle:Find("before/medal"), setmetatable({
+		slot0._loader:GetLoveLetterMedal(slot0.rtStyle:Find("before/medal"), setmetatable({
 			level = table.indexof(pg.lover_letter_content.get_id_list_by_ship_group[slot0.ll.groupId], slot0.contextData.letterId)
 		}, {
 			__index = slot0.ll
@@ -300,21 +304,6 @@ slot0.addRingDragListenter = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	if slot0.rtStyle then
-		eachChild(slot0.rtStyle:Find("before/medal"), function (slot0, slot1)
-			returnLoveLetterMedal(slot0)
-		end)
-		pg.PoolMgr.GetInstance():ReturnPrefab("LoveLetterStyle/" .. slot0.contextData.prefab, "", slot0.rtStyle.gameObject)
-
-		slot0.rtStyle = nil
-	end
-
-	if slot0.rtAnimation then
-		retPaintingPrefab(slot0.rtAnimation:Find("painting_root/paint"), slot0.ll:GetPainting(), "mainNormal")
-		pg.PoolMgr.GetInstance():ReturnPrefab("loveletteranim/loveletteranim", "", slot0.rtAnimation.gameObject)
-
-		slot0.rtAnimation = nil
-	end
 end
 
 return slot0

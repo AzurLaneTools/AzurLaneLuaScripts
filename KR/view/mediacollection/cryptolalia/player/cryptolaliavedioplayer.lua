@@ -263,23 +263,22 @@ slot11 = function(slot0)
 end
 
 slot0.LoadVedioPlayer = function(slot0, slot1, slot2)
-	slot3 = ResourceMgr.Inst
+	LoadAnyAsync("Cryptolalia/" .. slot1, "", nil, function (slot0)
+		setParent(slot0, uv0.root)
 
-	slot3:getAssetAsync("Cryptolalia/" .. slot1, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		slot1 = Object.Instantiate(slot0, uv0.root)
-		uv0.text = slot1.transform:Find("Text"):GetComponent(typeof(Text))
+		uv0.text = slot0.transform:Find("Text"):GetComponent(typeof(Text))
 		uv0.subtileBackUp = uv1(uv2)
-		uv0.player = slot1.transform:Find("cpk"):GetComponent(typeof(CriManaCpkUI))
-		uv0.playBtn = slot1.transform:Find("play")
-		uv0.backBtn = slot1.transform:Find("back")
-		uv0.bottom = slot1.transform:Find("bottom")
-		uv0.nowTime = slot1.transform:Find("bottom/nowTime")
-		uv0.endTime = slot1.transform:Find("bottom/endTime")
-		uv0.progress = slot1.transform:Find("bottom/progress")
-		uv0.loop = slot1.transform:Find("bottom/loop")
-		uv0.loopOff = slot1.transform:Find("bottom/loop/off")
-		uv0.loopOn = slot1.transform:Find("bottom/loop/on")
-		uv0._go = slot1
+		uv0.player = slot0.transform:Find("cpk"):GetComponent(typeof(CriManaCpkUI))
+		uv0.playBtn = slot0.transform:Find("play")
+		uv0.backBtn = slot0.transform:Find("back")
+		uv0.bottom = slot0.transform:Find("bottom")
+		uv0.nowTime = slot0.transform:Find("bottom/nowTime")
+		uv0.endTime = slot0.transform:Find("bottom/endTime")
+		uv0.progress = slot0.transform:Find("bottom/progress")
+		uv0.loop = slot0.transform:Find("bottom/loop")
+		uv0.loopOff = slot0.transform:Find("bottom/loop/off")
+		uv0.loopOn = slot0.transform:Find("bottom/loop/on")
+		uv0._go = slot0
 
 		uv0.player:SetCpkTotalTimeCallback(function (slot0)
 			uv0.totalTime = math.ceil(slot0)
@@ -288,7 +287,7 @@ slot0.LoadVedioPlayer = function(slot0, slot1, slot2)
 		end)
 		uv0:_Play()
 		uv3()
-	end), true, true)
+	end)
 end
 
 slot0.OnPlayEnd = function(slot0)

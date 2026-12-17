@@ -68,7 +68,7 @@ slot0.flush = function(slot0)
 		end
 
 		if slot1.energy <= Ship.ENERGY_MID then
-			if not GetSpriteFromAtlas("energy", slot1:getEnergyPrint()) then
+			if not LoadSprite("energy", slot1:getEnergyPrint()) then
 				warning("找不到疲劳")
 			end
 
@@ -81,7 +81,7 @@ slot0.flush = function(slot0)
 		if ShipStatus.ShipStatusToTag(slot1, slot0.tagFlags) then
 			slot0.iconStatusTxt.text = slot6[3]
 
-			GetSpriteFromAtlasAsync(slot6[1], slot6[2], function (slot0)
+			LoadSpriteAsync(slot6[1], slot6[2], function (slot0)
 				setImageSprite(uv0.iconStatus, slot0, true)
 				setActive(uv0.iconStatus, true)
 

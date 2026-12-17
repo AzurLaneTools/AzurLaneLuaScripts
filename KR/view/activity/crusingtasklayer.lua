@@ -137,7 +137,7 @@ slot0.didEnter = function(slot0)
 	end
 
 	slot0:updatePhaseInfo()
-	LoadImageSpriteAtlasAsync(Drop.New({
+	LoadImageSpriteAsync(Drop.New({
 		type = DROP_TYPE_VITEM,
 		id = slot0.ptId
 	}):getIcon(), "", slot0.sliderPt:Find("icon"), true)
@@ -148,7 +148,7 @@ slot0.didEnter = function(slot0)
 			id = Item.QUICK_TASK_PASS_TICKET_ID
 		})
 	end, SFX_PANEL)
-	LoadImageSpriteAtlasAsync(Drop.New({
+	LoadImageSpriteAsync(Drop.New({
 		type = DROP_TYPE_ITEM,
 		id = Item.QUICK_TASK_PASS_TICKET_ID
 	}):getIcon(), "", slot0.itemQuick:Find("icon"), true)
@@ -222,7 +222,7 @@ slot0.updateTaskGroup = function(slot0, slot1, slot2)
 	slot9 = "week"
 	slot8 = true
 
-	LoadImageSpriteAtlasAsync("ui/crusingtaskui_atlas", tostring(slot0.weekToggle), slot1:Find("info"):Find(slot9), slot8)
+	LoadImageSpriteAsync("ui/crusingtaskui_atlas", tostring(slot0.weekToggle), slot1:Find("info"):Find(slot9), slot8)
 
 	slot4 = {}
 

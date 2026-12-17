@@ -39,7 +39,7 @@ slot0.UpdateMapItems = function(slot0)
 			slot8 = slot0.sceneParent.cloudRTFs[slot6]
 			slot8:GetComponent(typeof(Image)).enabled = false
 
-			GetSpriteFromAtlasAsync("clouds/cloud_" .. slot6 .. "_" .. slot2, "", function (slot0)
+			LoadSpriteAsync("clouds/cloud_" .. slot6 .. "_" .. slot2, "", function (slot0)
 				if uv0:CheckState(uv1.STATES.DESTROY) then
 					return
 				end

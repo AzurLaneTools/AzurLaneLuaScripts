@@ -749,14 +749,20 @@ slot0.PlayOpenBox = function(slot0, slot1, slot2)
 
 	if not slot0[slot1] then
 		table.insert(slot3, function (slot0)
-			slot1 = PoolMgr.GetInstance()
+			slot1 = nil
+			slot2 = uv0._loader
+			slot1 = slot2:GetPrefab("ui/" .. string.lower(uv1), "", true, function (slot0)
+				if uv0[uv1] then
+					uv0._loader:CancelRequest(uv2)
 
-			slot1:GetPrefab("ui/" .. string.lower(uv0), "", true, function (slot0)
+					return
+				end
+
 				slot0:SetActive(true)
 
 				uv0[uv1] = slot0
 
-				uv2()
+				uv3()
 			end)
 		end)
 	end

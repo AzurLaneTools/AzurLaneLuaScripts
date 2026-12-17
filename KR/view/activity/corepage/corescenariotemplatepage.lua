@@ -1,5 +1,4 @@
 slot0 = class("CoreScenarioTemplatePage", import("view.base.BaseSubView"))
-slot1 = import("Mgr/Pool/PoolPlural")
 slot0.LINE_COLOR = {
 	"43536c",
 	"dbe7ea",
@@ -51,17 +50,17 @@ slot0.OnInit = function(slot0)
 	setActive(slot0.unreleasedNodeTpl, false)
 
 	slot0.pools = {
-		[slot0.storyNodeTpl] = uv0.New(go(slot0.storyNodeTpl), 0),
-		[slot0.oneLineTpl] = uv0.New(go(slot0.oneLineTpl), 0),
-		[slot0.branchHeadTpl] = uv0.New(go(slot0.branchHeadTpl), 0),
-		[slot0.branchCenterTpl] = uv0.New(go(slot0.branchCenterTpl), 0),
-		[slot0.branchUpTpl] = uv0.New(go(slot0.branchUpTpl), 0),
-		[slot0.branchDownTpl] = uv0.New(go(slot0.branchDownTpl), 0),
-		[slot0.unionTailTpl] = uv0.New(go(slot0.unionTailTpl), 0),
-		[slot0.unionCenterTpl] = uv0.New(go(slot0.unionCenterTpl), 0),
-		[slot0.unionUpTpl] = uv0.New(go(slot0.unionUpTpl), 0),
-		[slot0.unionDownTpl] = uv0.New(go(slot0.unionDownTpl), 0),
-		[slot0.unreleasedNodeTpl] = uv0.New(go(slot0.unreleasedNodeTpl), 0)
+		[slot0.storyNodeTpl] = PoolUtil.New(go(slot0.storyNodeTpl), 0),
+		[slot0.oneLineTpl] = PoolUtil.New(go(slot0.oneLineTpl), 0),
+		[slot0.branchHeadTpl] = PoolUtil.New(go(slot0.branchHeadTpl), 0),
+		[slot0.branchCenterTpl] = PoolUtil.New(go(slot0.branchCenterTpl), 0),
+		[slot0.branchUpTpl] = PoolUtil.New(go(slot0.branchUpTpl), 0),
+		[slot0.branchDownTpl] = PoolUtil.New(go(slot0.branchDownTpl), 0),
+		[slot0.unionTailTpl] = PoolUtil.New(go(slot0.unionTailTpl), 0),
+		[slot0.unionCenterTpl] = PoolUtil.New(go(slot0.unionCenterTpl), 0),
+		[slot0.unionUpTpl] = PoolUtil.New(go(slot0.unionUpTpl), 0),
+		[slot0.unionDownTpl] = PoolUtil.New(go(slot0.unionDownTpl), 0),
+		[slot0.unreleasedNodeTpl] = PoolUtil.New(go(slot0.unreleasedNodeTpl), 0)
 	}
 	slot0.nodeTplWidth = slot0.storyNodeTpl.rect.width
 	slot0.oneLineWidth = slot0.oneLineTpl.rect.width
@@ -86,9 +85,7 @@ slot0.OnInit = function(slot0)
 	end, SFX_PANEL)
 	setText(slot0._tf:Find("TopPage/Desc/Desc"), i18n("series_enemy_storyreward"))
 
-	slot0.mapGroup = {}
 	slot0.currentBG = nil
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.SetCoreStoryPage = function(slot0, slot1)
@@ -179,9 +176,9 @@ slot0.RecyclePools = function(slot0)
 	slot0.storyNodeTFsById = {}
 end
 
-slot2 = 1
-slot3 = 2
-slot4 = 3
+slot1 = 1
+slot2 = 2
+slot3 = 3
 
 slot0.UpdateStoryNodeStatus = function(slot0)
 	slot1 = 0
@@ -668,15 +665,13 @@ slot0.UpdateStory = function(slot0, slot1)
 			slot18 = slot0.spStoryUnlockNode:GetCleanAnimator()
 		end
 
-		slot19 = ResourceMgr.Inst
-
-		slot19:getAssetAsync("ui/" .. slot18, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync("ui/" .. slot18, "", nil, function (slot0)
 			slot1 = Instantiate(slot0)
 			tf(slot1).localPosition = Vector3.New(-525, 0, 0)
 
 			setParent(slot1, uv0)
 			WorldConst.ArrayEffectOrder(uv0, 200)
-		end), true, true)
+		end)
 	end
 
 	slot0.spStoryUnreleasedNode = nil
@@ -894,18 +889,8 @@ slot0.SwitchBG = function(slot0, slot1, slot2, slot3)
 
 	slot0.currentBG = slot1
 
-	for slot7, slot8 in ipairs(slot0.mapGroup) do
-		slot0.loader:ClearRequest(slot8)
-	end
-
-	table.clear(slot0.mapGroup)
-
-	slot4 = slot0.loader
-
-	table.insert(slot0.mapGroup, slot4:GetSpriteDirect("bg/" .. slot1[1].BG, "", function (slot0)
-		setImageSprite(uv0.bg, slot0)
-		SetActive(uv0.bg, true)
-	end))
+	SetActive(slot0.bg, true)
+	slot0._loader:GetImageSprite("bg/" .. slot1[1].BG, "", slot0.bg, false)
 end
 
 slot0.TrySubmitTask = function(slot0)

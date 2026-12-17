@@ -135,7 +135,7 @@ slot0.initSort = function(slot0)
 	for slot4, slot5 in ipairs(uv0) do
 		slot6 = cloneTplTo(slot0.sortBtnTpl, slot0.sortBtnContainer)
 
-		setImageSprite(slot6:Find("Image"), GetSpriteFromAtlas("ui/joinguildui_atlas", slot5[1]), true)
+		setImageSprite(slot6:Find("Image"), LoadSprite("ui/joinguildui_atlas", slot5[1]), true)
 		onToggle(slot0, slot6, function (slot0)
 			if slot0 then
 				uv0:filter(uv1)
@@ -208,7 +208,7 @@ slot0.filter = function(slot0, slot1)
 	if not slot1 and not slot0.contextData.filterData or #slot2 < 2 then
 		slot0.sortVOs = slot0.guildVOs or {}
 
-		setImageSprite(slot0.sortBtn:Find("Image"), GetSpriteFromAtlas("ui/joinguildui_atlas", "index_all"), true)
+		setImageSprite(slot0.sortBtn:Find("Image"), LoadSprite("ui/joinguildui_atlas", "index_all"), true)
 	else
 		for slot6, slot7 in ipairs(slot0.guildVOs) do
 			if slot7[slot2[2][1]] == slot2[2][2] then
@@ -216,7 +216,7 @@ slot0.filter = function(slot0, slot1)
 			end
 		end
 
-		setImageSprite(slot0.sortBtn:Find("Image"), GetSpriteFromAtlas("ui/joinguildui_atlas", slot2[1]), true)
+		setImageSprite(slot0.sortBtn:Find("Image"), LoadSprite("ui/joinguildui_atlas", slot2[1]), true)
 	end
 
 	slot3 = _.all(slot0.sortVOs, function (slot0)
@@ -261,7 +261,6 @@ end
 slot0.willExit = function(slot0)
 	slot0.applyBluePage:Destroy()
 	slot0.applyRedPage:Destroy()
-	PoolMgr.GetInstance():DestroySprite("ui/JoinGuildUI_atlas")
 end
 
 return slot0

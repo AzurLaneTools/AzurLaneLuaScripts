@@ -71,8 +71,8 @@ slot0.Flush = function(slot0)
 	for slot6 = 1, #slot0.contextData.cucoloris do
 		slot7 = slot0.resultCucoloris:GetChild(slot6 - 1)
 
-		LoadImageSpriteAtlasAsync(slot0.contextData.cucoloris[slot6]:GetIcon(), "", slot7:Find("Image"), true)
-		LoadImageSpriteAtlasAsync(slot0.contextData.cucoloris[slot6]:GetOutline(), "", slot7:Find("outline"), true)
+		LoadImageSpriteAsync(slot0.contextData.cucoloris[slot6]:GetIcon(), "", slot7:Find("Image"), true)
+		LoadImageSpriteAsync(slot0.contextData.cucoloris[slot6]:GetOutline(), "", slot7:Find("outline"), true)
 		setText(slot7:Find("match"), i18n("dorm3d_cafe_minigame6", slot2[slot6].match))
 		setActive(slot7:Find("match"), false)
 		setImageAlpha(slot7:Find("Image"), 1)

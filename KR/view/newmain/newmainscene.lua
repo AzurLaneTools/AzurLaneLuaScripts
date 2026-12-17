@@ -144,10 +144,6 @@ slot0.needCache = function(slot0)
 	return true
 end
 
-slot0.forceGC = function(slot0)
-	return true
-end
-
 slot0.GetThemeStyle = function(slot0)
 	return getProxy(SettingsProxy):GetMainSceneThemeStyle()
 end
@@ -298,14 +294,14 @@ slot0.didEnter = function(slot0)
 	slot0:bind(NewMainScene.L2D_BOUND_CHANGE, function (slot0)
 		uv0.paintingView:OnBoundChange()
 	end)
-	slot0:SetUp(false, true)
+	slot0:SetUp(false)
 end
 
-slot0.SetUp = function(slot0, slot1, slot2)
+slot0.SetUp = function(slot0, slot1)
 	slot0.mainCG.blocksRaycasts = false
 	slot0.isInit = false
 	slot0.resAnimFlag = false
-	slot3 = nil
+	slot2 = nil
 
 	seriesAsync({
 		function (slot0)
@@ -355,10 +351,6 @@ slot0.SetUp = function(slot0, slot1, slot2)
 		uv0:emit(NewMainScene.ON_ENTER_DONE)
 
 		uv0.mainCG.blocksRaycasts = true
-
-		if uv1 then
-			gcAll()
-		end
 	end)
 end
 

@@ -1,5 +1,9 @@
 slot0 = class("BasePanel")
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	assert(slot1)
 

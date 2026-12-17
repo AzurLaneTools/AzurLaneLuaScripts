@@ -35,7 +35,6 @@ slot0.OnInit = function(slot0)
 	slot2 = tf(slot0.albumGroupList)
 	slot2 = slot2:Find("Viewport/Content")
 	slot0.albumGroupsGrid = slot2:GetComponent(typeof(GridLayoutGroup))
-	slot0.loader = AutoLoader.New()
 	slot3 = slot0._tf
 
 	setText(slot3:Find("top/expireCheckBox/text"), i18n("word_show_expire_content"))
@@ -142,7 +141,7 @@ slot0.onUpdateAlbumGroup = function(slot0, slot1, slot2)
 	slot3 = slot0.albumGroups[slot1]
 	slot0.albumGroupInfos[slot2] = slot3
 
-	slot0.loader:GetSpriteQuiet(slot3.entrance_picture, "", tf(slot2):Find("BG"))
+	slot0._loader:GetImageSprite(slot3.entrance_picture, "", tf(slot2):Find("BG"))
 	setActive(tf(slot2):Find("expireMask"), ActivityMedalGroup.IsMedalGroupCollectionGrey(slot3.id) and ActivityMedalGroup.GetMedalGroupStateByID(slot3.id) < ActivityMedalGroup.STATE_ACTIVE)
 end
 

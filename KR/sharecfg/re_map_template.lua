@@ -56,7 +56,8 @@ pg.re_map_template.all = {
 	52,
 	53,
 	54,
-	55
+	55,
+	56
 }
 pg.base = pg.base or {}
 pg.base.re_map_template = {}
@@ -1313,7 +1314,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[23] = {
-		name = "穹顶下的圣咏曲常驻复刻",
+		name = "穹顶下的圣咏曲",
 		memory_group = 186,
 		bg = "temp_zhende",
 		activity_id = 0,
@@ -1385,7 +1386,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[24] = {
-		name = "夜幕下的归途常驻复刻",
+		name = "夜幕下的归途",
 		memory_group = 185,
 		bg = "temp_taertu",
 		activity_id = 0,
@@ -1488,7 +1489,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[26] = {
-		name = "永夜幻光常驻复刻",
+		name = "永夜幻光",
 		memory_group = 188,
 		bg = "temp_hemin",
 		activity_id = 0,
@@ -1560,7 +1561,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[27] = {
-		name = "峡湾间的反击常驻复刻",
+		name = "峡湾间的反击",
 		memory_group = 187,
 		bg = "temp_aisijimoren",
 		activity_id = 0,
@@ -1918,7 +1919,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[33] = {
-		name = "杰诺瓦的焰火常驻复刻",
+		name = "杰诺瓦的焰火",
 		memory_group = 203,
 		bg = "temp_fuxv",
 		activity_id = 0,
@@ -2021,7 +2022,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[35] = {
-		name = "复兴的赞美诗常驻复刻",
+		name = "复兴的赞美诗",
 		memory_group = 196,
 		bg = "temp_weineituo",
 		activity_id = 0,
@@ -2093,7 +2094,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[36] = {
-		name = "逆转彩虹之塔常驻复刻",
+		name = "逆转彩虹之塔",
 		memory_group = 207,
 		bg = "temp_huteng",
 		activity_id = 0,
@@ -2169,7 +2170,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[37] = {
-		name = "深度回音常驻复刻",
+		name = "深度回音",
 		memory_group = 211,
 		bg = "temp_kalangshitade",
 		activity_id = 0,
@@ -2241,7 +2242,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[38] = {
-		name = "虚像构筑之塔常驻复刻",
+		name = "虚像构筑之塔·序章",
 		memory_group = 212,
 		bg = "temp_diguo",
 		activity_id = 0,
@@ -2290,7 +2291,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[39] = {
-		name = "泠誓光庭常驻复刻",
+		name = "泠誓光庭",
 		memory_group = 218,
 		bg = "temp_qianwei",
 		activity_id = 0,
@@ -2434,7 +2435,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[41] = {
-		name = "虹彩的终幕曲常驻复刻",
+		name = "虹彩的终幕曲",
 		memory_group = 215,
 		bg = "temp_aimudeng",
 		activity_id = 0,
@@ -2506,7 +2507,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[42] = {
-		name = "飓风与青春之泉常驻复刻",
+		name = "飓风与青春之泉",
 		memory_group = 263,
 		bg = "temp_fengfanv1",
 		activity_id = 0,
@@ -2559,7 +2560,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[43] = {
-		name = "紫绛槿岚常驻复刻",
+		name = "紫绛槿岚",
 		memory_group = 226,
 		bg = "temp_wuzang",
 		activity_id = 0,
@@ -2631,7 +2632,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[44] = {
-		name = "定向折叠常驻复刻",
+		name = "定向折叠",
 		memory_group = 235,
 		bg = "temp_yuekechengII",
 		activity_id = 0,
@@ -2703,7 +2704,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[45] = {
-		name = "湮烬尘墟常驻复刻",
+		name = "湮烬尘墟",
 		memory_group = 240,
 		bg = "temp_yuanchou",
 		activity_id = 0,
@@ -2775,7 +2776,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[46] = {
-		name = "远汇点作战常驻复刻",
+		name = "远汇点作战",
 		memory_group = 224,
 		bg = "temp_bulunxierde",
 		activity_id = 0,
@@ -2824,7 +2825,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[47] = {
-		name = "奏响鸢尾之歌常驻复刻",
+		name = "奏响鸢尾之歌",
 		memory_group = 251,
 		bg = "temp_masaiqu",
 		activity_id = 0,
@@ -2855,7 +2856,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[48] = {
-		name = "空相交汇点常驻复刻",
+		name = "空相交汇点",
 		memory_group = 245,
 		bg = "temp_bisimaiz",
 		activity_id = 0,
@@ -2935,7 +2936,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[49] = {
-		name = "幻梦间奏曲常驻复刻",
+		name = "幻梦间奏曲",
 		memory_group = 293,
 		bg = "temp_sitelasibao",
 		activity_id = 0,
@@ -2988,7 +2989,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[50] = {
-		name = "极地风暴常驻复刻",
+		name = "极地风暴",
 		memory_group = 241,
 		bg = "temp_kuersike",
 		activity_id = 50521,
@@ -3058,7 +3059,7 @@ pg.base.re_map_template = {}
 		}
 	}
 	pg.base.re_map_template[52] = {
-		name = "飓风与沉眠之海常驻复刻",
+		name = "飓风与沉眠之海",
 		memory_group = 306,
 		bg = "temp_fengfanv2",
 		activity_id = 0,
@@ -3111,7 +3112,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[53] = {
-		name = "飓风与自由群岛常驻复刻",
+		name = "飓风与自由群岛",
 		memory_group = 344,
 		bg = "temp_fengfanv3",
 		activity_id = 0,
@@ -3228,7 +3229,7 @@ pg.base.re_map_template = {}
 			{
 				{
 					2,
-					11038
+					11046
 				},
 				"D2"
 			}
@@ -3236,7 +3237,7 @@ pg.base.re_map_template = {}
 		tickets = {}
 	}
 	pg.base.re_map_template[55] = {
-		name = "须臾望月抄常驻复刻",
+		name = "须臾望月抄",
 		memory_group = 257,
 		bg = "temp_yunxian",
 		activity_id = 0,
@@ -3303,6 +3304,37 @@ pg.base.re_map_template = {}
 					13002
 				},
 				"D1"
+			}
+		},
+		tickets = {}
+	}
+	pg.base.re_map_template[56] = {
+		name = "저편에 묻혀진 꽃",
+		memory_group = 298,
+		bg = "temp_ruifeng",
+		activity_id = 0,
+		id = 56,
+		activity_type = 2,
+		order = 56,
+		config_data = {
+			2200201,
+			2200202,
+			2200203
+		},
+		chapter_progress = {
+			33,
+			66,
+			100
+		},
+		drop_gain = {},
+		drop_display_sp = {},
+		drop_display = {
+			{
+				{
+					2,
+					11024
+				},
+				"T3"
 			}
 		},
 		tickets = {}

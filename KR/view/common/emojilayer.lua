@@ -188,36 +188,32 @@ slot0.filter = function(slot0, slot1)
 			slot3 = uv0[slot1 + 1]
 
 			if slot0 == UIItemList.EventUpdate then
-				PoolMgr.GetInstance():GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
-					if not IsNil(uv0) then
-						slot0.name = uv1.pic
+				uv1._loader:RegisterInst(slot2, uv1._loader:GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
+					slot0.name = uv0.pic
 
-						if slot0:GetComponent(typeof(Image)) then
-							slot1.preserveAspect = true
-						end
-
-						tf(slot0).sizeDelta = Vector2(uv2.cellSize.x, uv2.cellSize.y)
-						tf(slot0).anchoredPosition = Vector2.zero
-
-						if slot0:GetComponent("Animator") then
-							slot2.enabled = false
-						end
-
-						if slot0:GetComponent("CriManaEffectUI") then
-							slot2:Pause(true)
-						end
-
-						setParent(slot0, uv0, false)
-
-						if table.contains(uv3, uv1.id) then
-							cloneTplTo(uv4.newTag, uv0, "newtag")
-							uv4.emojiProxy:removeNewEmojiID(uv1.id)
-						end
-					else
-						PoolMgr.GetInstance():ReturnPrefab("emoji/" .. uv1.pic, uv1.pic, slot0)
+					if slot0:GetComponent(typeof(Image)) then
+						slot1.preserveAspect = true
 					end
-				end)
-				onButton(uv3, slot2, function ()
+
+					tf(slot0).sizeDelta = Vector2(uv1.cellSize.x, uv1.cellSize.y)
+					tf(slot0).anchoredPosition = Vector2.zero
+
+					if slot0:GetComponent("Animator") then
+						slot2.enabled = false
+					end
+
+					if slot0:GetComponent("CriManaEffectUI") then
+						slot2:Pause(true)
+					end
+
+					setParent(slot0, uv2, false)
+
+					if table.contains(uv3, uv0.id) then
+						cloneTplTo(uv4.newTag, uv2, "newtag")
+						uv4.emojiProxy:removeNewEmojiID(uv0.id)
+					end
+				end))
+				onButton(uv1, slot2, function ()
 					getProxy(ChatProxy):addUsedEmoji(uv0.id)
 					uv1.contextData.callback(uv0.id)
 					triggerButton(uv1._tf)
@@ -256,19 +252,17 @@ slot0.emojiIconFliter = function(slot0)
 				slot3 = uv0[slot1 + 1]
 
 				if slot0 == UIItemList.EventUpdate then
-					PoolMgr.GetInstance():GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
-						if not IsNil(uv0) then
-							slot0.name = uv1.pic
+					uv1._loader:RegisterInst(slot2, uv1._loader:GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
+						slot0.name = uv0.pic
 
-							setParent(slot0, uv0, false)
-							onButton(uv2, slot0, function ()
-								if uv0.contextData.emojiIconCallback then
-									getProxy(ChatProxy):addUsedEmojiIcon(uv1.id)
-									uv0.contextData.emojiIconCallback(uv1.id)
-								end
-							end, SFX_PANEL)
-						end
-					end)
+						setParent(slot0, uv1, false)
+						onButton(uv2, slot0, function ()
+							if uv0.contextData.emojiIconCallback then
+								getProxy(ChatProxy):addUsedEmojiIcon(uv1.id)
+								uv0.contextData.emojiIconCallback(uv1.id)
+							end
+						end, SFX_PANEL)
+					end))
 				end
 			end)
 			slot19:align(#slot2)
@@ -280,19 +274,17 @@ slot0.emojiIconFliter = function(slot0)
 				slot3 = uv0[slot1 + 1]
 
 				if slot0 == UIItemList.EventUpdate then
-					PoolMgr.GetInstance():GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
-						if not IsNil(uv0) then
-							slot0.name = uv1.pic
+					uv1._loader:RegisterInst(slot2, uv1._loader:GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
+						slot0.name = uv0.pic
 
-							setParent(slot0, uv0, false)
-							onButton(uv2, slot0, function ()
-								if uv0.contextData.emojiIconCallback then
-									getProxy(ChatProxy):addUsedEmojiIcon(uv1.id)
-									uv0.contextData.emojiIconCallback(uv1.id)
-								end
-							end, SFX_PANEL)
-						end
-					end)
+						setParent(slot0, uv1, false)
+						onButton(uv2, slot0, function ()
+							if uv0.contextData.emojiIconCallback then
+								getProxy(ChatProxy):addUsedEmojiIcon(uv1.id)
+								uv0.contextData.emojiIconCallback(uv1.id)
+							end
+						end, SFX_PANEL)
+					end))
 				end
 			end)
 			slot21:align(slot5)
@@ -305,19 +297,17 @@ slot0.emojiIconFliter = function(slot0)
 				slot3 = uv0[slot1 + 1]
 
 				if slot0 == UIItemList.EventUpdate then
-					PoolMgr.GetInstance():GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
-						if not IsNil(uv0) then
-							slot0.name = uv1.pic
+					uv1._loader:RegisterInst(slot2, uv1._loader:GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
+						slot0.name = uv0.pic
 
-							setParent(slot0, uv0, false)
-							onButton(uv2, slot0, function ()
-								if uv0.contextData.emojiIconCallback then
-									getProxy(ChatProxy):addUsedEmojiIcon(uv1.id)
-									uv0.contextData.emojiIconCallback(uv1.id)
-								end
-							end, SFX_PANEL)
-						end
-					end)
+						setParent(slot0, uv1, false)
+						onButton(uv2, slot0, function ()
+							if uv0.contextData.emojiIconCallback then
+								getProxy(ChatProxy):addUsedEmojiIcon(uv1.id)
+								uv0.contextData.emojiIconCallback(uv1.id)
+							end
+						end, SFX_PANEL)
+					end))
 				end
 			end)
 			slot21:align(#_.slice(slot1, (slot10 - 2) * uv0.True_Emoji_Num_Of_Page + slot5 + 1, uv0.True_Emoji_Num_Of_Page))
@@ -338,15 +328,7 @@ end
 
 slot0.clearItem = function(slot0, slot1)
 	eachChild(slot1, function (slot0)
-		if slot0.childCount > 0 then
-			if slot0:Find("newtag") then
-				Destroy(slot1)
-			end
-
-			slot2 = slot0:GetChild(0).gameObject
-
-			PoolMgr.GetInstance():ReturnPrefab("emoji/" .. slot2.name, slot2.name, slot2)
-		end
+		uv0._loader:RemoveInst(slot0)
 	end)
 end
 

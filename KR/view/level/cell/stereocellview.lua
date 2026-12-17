@@ -12,21 +12,27 @@ slot0.Ctor = function(slot0, slot1, slot2)
 end
 
 slot0.UpdateGO = function(slot0, slot1, slot2)
-	if slot0:GetLoader():GetRequestPackage("main") and slot3.name == slot0.assetName then
+	if slot0.request and slot0.requestName == slot0.assetName then
 		return
 	end
 
-	slot4 = slot0.buffer
+	if slot0.request then
+		slot0:GetLoader():CancelRequest(slot0.request)
 
-	slot4:Clear()
+		slot0.request = nil
+	end
 
-	slot4 = slot0.buffer
+	slot3 = slot0.buffer
 
-	slot4:SetNotifier(nil)
+	slot3:Clear()
 
-	slot4 = slot0:GetLoader()
+	slot3 = slot0.buffer
 
-	slot4:GetPrefab(slot1, slot2, function (slot0)
+	slot3:SetNotifier(nil)
+
+	slot0.requestName = slot0.assetName
+	slot3 = slot0:GetLoader()
+	slot0.request = slot3:GetPrefab(slot1, slot2, true, function (slot0)
 		uv0.go = slot0
 		uv0.tf = uv0.go.transform
 
@@ -35,7 +41,7 @@ slot0.UpdateGO = function(slot0, slot1, slot2)
 		uv0.buffer:ExcuteAll()
 		uv0:OverrideCanvas()
 		uv0:ResetCanvasOrder()
-	end, "main")
+	end)
 end
 
 slot0.OnLoaded = function(slot0, slot1)

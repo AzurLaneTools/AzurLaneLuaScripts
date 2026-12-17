@@ -6,7 +6,6 @@ slot4 = 1080
 slot0.TakeScale = 0.86
 slot0.HideGos = {}
 slot0.ScaleGos = {}
-slot0.loader = {}
 slot5 = 7
 slot0.caches = {}
 
@@ -257,8 +256,6 @@ slot0.ClearAllCacheAsyn = function()
 end
 
 slot0.ClearAllCache = function()
-	uv0.loader = {}
-
 	uv0.ClearAllCacheAsyn()
 end
 

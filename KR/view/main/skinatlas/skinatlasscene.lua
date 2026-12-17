@@ -82,13 +82,13 @@ slot1 = function(slot0)
 	slot1 = pg.skin_page_template
 	slot3 = slot0:GetID() == uv0.PAGE_ALL and "text_all" or "text_" .. slot1[slot2].res
 
-	LoadSpriteAtlasAsync("SkinClassified", slot3 .. "01", function (slot0)
+	LoadSpriteAsync("SkinClassified", slot3 .. "01", function (slot0)
 		slot1 = uv0._tr:Find("name"):GetComponent(typeof(Image))
 		slot1.sprite = slot0
 
 		slot1:SetNativeSize()
 	end)
-	LoadSpriteAtlasAsync("SkinClassified", slot3, function (slot0)
+	LoadSpriteAsync("SkinClassified", slot3, function (slot0)
 		slot1 = uv0._tr:Find("selected/Image"):GetComponent(typeof(Image))
 		slot1.sprite = slot0
 

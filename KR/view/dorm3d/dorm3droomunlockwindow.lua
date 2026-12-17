@@ -114,7 +114,7 @@ end
 
 slot0.InitBanner = function(slot0)
 	for slot4 = 1, #slot0.bannerConfig do
-		LoadImageSpriteAsync("dorm3dbanner/" .. slot0.bannerConfig[slot4], slot0.scrollSnap:AddChild())
+		LoadImageSpriteAsync("dorm3dbanner/" .. slot0.bannerConfig[slot4], "", slot0.scrollSnap:AddChild())
 	end
 
 	slot0.scrollSnap:SetUp()
@@ -125,7 +125,7 @@ slot0.InitUIList = function(slot0)
 		if slot0 == UIItemList.EventInit then
 			slot4 = uv0.markConfig[slot1 + 1]
 
-			LoadImageSpriteAtlasAsync("ui/shoptip_atlas", "icon_" .. slot4, slot2:Find("icon/icon"), true)
+			LoadImageSpriteAsync("ui/shoptip_atlas", "icon_" .. slot4, slot2:Find("icon/icon"), true)
 			setText(slot2:Find("bubble/Text"), i18n("dorm3d_shop_tag" .. slot4))
 			setActive(slot2:Find("bubble"), false)
 			onToggle(uv0, slot2, function (slot0)

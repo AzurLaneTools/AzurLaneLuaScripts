@@ -19,8 +19,7 @@ slot0.execute = function(slot0, slot1)
 		if slot0.result == 0 then
 			print("created new player: " .. slot0.user_id)
 			pg.TrackerMgr.GetInstance():Tracking(TRACKING_ROLE_CREATE, nil, slot0.user_id)
-			getProxy(SettingsProxy):SetSelectedShipId(uv0)
-			uv1:sendNotification(GAME.CREATE_NEW_PLAYER_DONE, slot0.user_id)
+			uv0:sendNotification(GAME.CREATE_NEW_PLAYER_DONE, slot0.user_id)
 			pg.TipsMgr.GetInstance():ShowTips(i18n("create_player_success"))
 		elseif slot0.result == 6 then
 			pg.TipsMgr.GetInstance():ShowTips(i18n("login_createNewPlayer_full"))

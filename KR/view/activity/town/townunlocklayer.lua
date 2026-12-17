@@ -16,7 +16,7 @@ slot0.init = function(slot0)
 
 	slot1:make(function (slot0, slot1, slot2)
 		if slot0 == UIItemList.EventUpdate then
-			setImageSprite(slot2:Find("icon"), GetSpriteFromAtlas("ui/townui_atlas", pg.activity_town_work_level[uv0.unlockInfos[slot1 + 1].id].pic), true)
+			setImageSprite(slot2:Find("icon"), LoadSprite("ui/townui_atlas", pg.activity_town_work_level[uv0.unlockInfos[slot1 + 1].id].pic), true)
 			setActive(slot2:Find("new"), uv0.unlockInfos[slot1 + 1].type == uv1.TYPE.NEW)
 			setText(slot2:Find("tip/Text"), slot3 == uv1.TYPE.NEW and i18n("town_unlcok_new") or i18n("town_unlcok_level"))
 		end

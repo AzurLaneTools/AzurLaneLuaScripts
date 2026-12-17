@@ -17,7 +17,7 @@ slot0.Update = function(slot0, slot1, slot2, slot3)
 	slot0.cryptolalia = slot1
 	slot4 = slot1:ShipIcon()
 
-	PoolMgr.GetInstance():GetSprite("SquareIcon/" .. slot4, slot4, true, function (slot0)
+	LoadSpriteAsync("SquareIcon/" .. slot4, slot4, function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -50,7 +50,7 @@ slot0.Update = function(slot0, slot1, slot2, slot3)
 		slot9 = slot0:_GetColor(slot3)
 		slot0.stateBtn.color = slot9
 		slot0.stateIcon.color = slot9
-		slot0.stateIcon.sprite = GetSpriteFromAtlas("ui/CryptolaliaUI_atlas", slot7 and "list_panel_lock" or "list_panel_download")
+		slot0.stateIcon.sprite = LoadSprite("ui/CryptolaliaUI_atlas", slot7 and "list_panel_lock" or "list_panel_download")
 	end
 end
 

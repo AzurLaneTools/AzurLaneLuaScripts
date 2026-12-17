@@ -162,7 +162,7 @@ slot0.UpdateNodes = function(slot0)
 			if slot0 == UIItemList.EventUpdate then
 				slot3 = uv0[slot1 + 1]
 				slot4 = slot3:GetPosition()
-				slot2:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/GuildMissionInfoUI_atlas", slot4)
+				slot2:GetComponent(typeof(Image)).sprite = LoadSprite("ui/GuildMissionInfoUI_atlas", slot4)
 
 				setAnchoredPosition(slot2, {
 					x = uv1.nodeLength * slot4 / 100

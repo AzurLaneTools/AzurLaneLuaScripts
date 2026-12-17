@@ -52,7 +52,13 @@ slot0.LoadCommander = function(slot0, slot1)
 
 	slot0.painting = slot1:getPainting()
 
-	setCommanderPaintingPrefab(slot0.char, slot0.painting, "result1")
+	slot0:GetLoader():GetPaintingPrefab({
+		slot0.char,
+		slot0.painting,
+		"result1",
+		nil,
+		"commanderpainting/"
+	}, false, nil)
 end
 
 slot0.AdditionAnim = function(slot0, slot1, slot2)

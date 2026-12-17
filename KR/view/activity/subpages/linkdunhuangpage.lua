@@ -85,7 +85,7 @@ end
 
 slot0.ReplaceBg = function(slot0)
 	slot0.isReplaceBG = true
-	slot0.bgImg.sprite = GetSpriteFromAtlas("ui/activityuipage/LinkDunhuangPage_atlas", "bg_finish")
+	slot0.bgImg.sprite = LoadSprite("ui/activityuipage/LinkDunhuangPage_atlas", "bg_finish")
 end
 
 return slot0

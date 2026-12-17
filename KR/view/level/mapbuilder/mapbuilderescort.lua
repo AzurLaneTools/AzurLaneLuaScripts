@@ -27,7 +27,7 @@ slot0.UpdateView = function(slot0)
 	slot0.scaleRatio = slot3
 
 	setText(slot0.sceneParent.chapterName, string.split(slot0.contextData.map:getConfig("name"), "||")[1])
-	slot0.sceneParent.loader:GetSprite("chapterno", "chapterex", slot0.sceneParent.chapterNoTitle, true)
+	slot0._loader:GetImageSprite("chapterno", "chapterex", slot0.sceneParent.chapterNoTitle, true)
 	uv0.super.UpdateView(slot0)
 end
 

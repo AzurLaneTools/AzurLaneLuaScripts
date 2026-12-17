@@ -77,7 +77,7 @@ slot0.UpdateSlotTpl = function(slot0, slot1, slot2)
 	setActive(slot2:Find("Text"), false)
 
 	if not slot5 then
-		LoadImageSpriteAsync(pg.activity_chasing_skill[slot4].icon, slot2:Find("icon"))
+		LoadImageSpriteAsync(pg.activity_chasing_skill[slot4].icon, "", slot2:Find("icon"))
 	end
 end
 
@@ -89,7 +89,7 @@ slot0.InitBuffTpl = function(slot0, slot1, slot2)
 	setText(slot2:Find("content/name"), slot5.name)
 	setText(slot2:Find("content/desc"), string.gsub(slot5.desc, "$1", slot5.param))
 	setText(slot2:Find("content/count"), slot0.owndBuffCnts[slot1 + 1])
-	LoadImageSpriteAsync(slot5.icon, slot2:Find("icon"))
+	LoadImageSpriteAsync(slot5.icon, "", slot2:Find("icon"))
 end
 
 slot0.UpdateBuffTpl = function(slot0, slot1, slot2)

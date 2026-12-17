@@ -257,29 +257,20 @@ end
 slot0.loadPainting = function(slot0, slot1)
 	slot2 = checkABExist("painting/" .. slot1.paintingName .. "_n")
 
-	setPaintingPrefabAsync(slot1.painting, slot1.paintingName, "pifu", nil, {
-		rotateZ = 0,
-		skinID = slot1.skinID
-	})
-end
-
-slot0.clearPainting = function(slot0, slot1)
-	if slot1.paintingName then
-		retPaintingPrefab(slot1.painting, slot1.paintingName)
-
-		slot1.paintingName = nil
-	end
+	slot0._loader:GetPaintingPrefab({
+		slot1.painting,
+		slot1.paintingName,
+		"pifu",
+		[6] = {
+			rotateZ = 0,
+			skinID = slot1.skinID
+		}
+	}, true, nil)
 end
 
 slot0.OnDestroy = function(slot0)
 	if slot0:isShowing() then
 		slot0:Hide()
-	end
-
-	if slot0.paintingInfo then
-		for slot4, slot5 in pairs(slot0.paintingInfo) do
-			slot0:clearPainting(slot5)
-		end
 	end
 
 	slot0.shipCards = nil

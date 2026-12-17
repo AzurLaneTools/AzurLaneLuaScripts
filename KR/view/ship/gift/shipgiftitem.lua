@@ -82,7 +82,7 @@ slot0.didEnter = function(slot0, slot1, slot2, slot3, slot4, slot5)
 
 	slot6 = ShipGiftTools.GetItemFavoriteState(slot1, slot2)
 
-	setImageSprite(slot0.favoriteTF, GetSpriteFromAtlas("energy", ShipGiftTools.GetItemIntimacySpriteName(slot1, slot2)))
+	setImageSprite(slot0.favoriteTF, LoadSprite("energy", ShipGiftTools.GetItemIntimacySpriteName(slot1, slot2)))
 	slot0:RefreshSelect(slot5, slot4)
 end
 

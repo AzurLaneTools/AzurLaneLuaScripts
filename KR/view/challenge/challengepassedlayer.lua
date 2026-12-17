@@ -124,7 +124,11 @@ slot0.updatePainting = function(slot0, slot1, slot2, slot3, slot4)
 		end))
 	end
 
-	setPaintingPrefab(slot2, slot1, "chuanwu")
+	slot0._loader:GetPaintingPrefab({
+		slot2,
+		slot1,
+		"chuanwu"
+	}, false, nil)
 
 	if slot2:Find("fitter"):GetChild(0) then
 		slot7 = GetComponent(slot6, "MeshImage")
@@ -137,7 +141,11 @@ slot0.updatePainting = function(slot0, slot1, slot2, slot3, slot4)
 		end
 	end
 
-	setPaintingPrefabAsync(slot3, slot1, "chuanwu")
+	slot0._loader:GetPaintingPrefab({
+		slot3,
+		slot1,
+		"chuanwu"
+	}, true, nil)
 
 	if slot3:Find("fitter"):GetChild(0) then
 		slot7:GetComponent("Image").color = Color.New(1, 1, 1, 0.15)

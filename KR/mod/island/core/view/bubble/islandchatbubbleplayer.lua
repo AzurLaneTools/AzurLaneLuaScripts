@@ -111,9 +111,11 @@ end
 
 slot0.UpdateChatTypeEmoji = function(slot0, slot1, slot2)
 	slot3 = pg.emoji_template[slot1]
-	slot4 = PoolMgr.GetInstance()
 
-	slot4:GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
+	assert(not slot0.emojiRequest)
+
+	slot4 = slot0:GetLoader()
+	slot0.emojiRequest = slot4:GetPrefab("emoji/" .. slot3.pic, slot3.pic, true, function (slot0)
 		if slot0:GetComponent("Animator") then
 			slot1.enabled = true
 		end
@@ -150,18 +152,14 @@ slot0.ClearExpressionEmoji = function(slot0)
 end
 
 slot0.UpdateExpressionTypeEmoji = function(slot0, slot1, slot2)
-	slot3 = ResourceMgr.Inst
+	LoadAnyAsync("Island/emoji/" .. slot1, "", nil, function (slot0)
+		setParent(slot0, uv0.expressionContainer, false)
+		setAnchoredPosition3D(slot0, Vector3(0, 9, 0))
 
-	slot3:getAssetAsync("Island/emoji/" .. slot1, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		slot1 = Object.Instantiate(slot0)
-
-		setParent(slot1, uv0.expressionContainer, false)
-		setAnchoredPosition3D(slot1, Vector3(0, 9, 0))
-
-		uv0.expressionTr = slot1
+		uv0.expressionTr = slot0
 
 		uv1()
-	end), true, true)
+	end)
 end
 
 slot0.ClearEmoji = function(slot0)
@@ -172,12 +170,16 @@ slot0.ClearEmoji = function(slot0)
 		if GetOrAddComponent(slot0.emojiGo, typeof(Outline)) then
 			Object.Destroy(slot1)
 		end
-
-		PoolMgr.GetInstance():ReturnPrefab("emoji/" .. slot0.template.pic, slot0.template.pic, slot0.emojiGo)
 	end
 
 	slot0.emojiGo = nil
 	slot0.template = nil
+
+	if slot0.emojiRequest then
+		slot0:GetLoader():CancelRequest(slot0.emojiRequest)
+
+		slot0.emojiRequest = nil
+	end
 end
 
 slot0.WaitForNextOne = function(slot0, slot1, slot2)

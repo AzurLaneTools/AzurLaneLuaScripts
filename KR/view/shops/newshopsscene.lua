@@ -241,27 +241,27 @@ slot3 = function(slot0, slot1)
 	slot4 = slot0:Find("label")
 	slot5 = slot0:Find("selected/selected")
 	slot6 = slot0:Find("lock"):GetComponent(typeof(Image))
-	slot6.sprite = GetSpriteFromAtlas("ui/ShopsUI_atlas", slot2 .. "_lock")
+	slot6.sprite = LoadSprite("ui/ShopsUI_atlas", slot2 .. "_lock")
 
 	slot6:SetNativeSize()
 
 	slot7 = slot4:GetComponent(typeof(Image))
-	slot7.sprite = GetSpriteFromAtlas("ui/ShopsUI_atlas", slot2)
+	slot7.sprite = LoadSprite("ui/ShopsUI_atlas", slot2)
 
 	slot7:SetNativeSize()
 
 	slot8 = slot4:Find("en"):GetComponent(typeof(Image))
-	slot8.sprite = GetSpriteFromAtlas("ui/ShopsUI_atlas", slot2 .. "_label")
+	slot8.sprite = LoadSprite("ui/ShopsUI_atlas", slot2 .. "_label")
 
 	slot8:SetNativeSize()
 
 	slot9 = slot5:GetComponent(typeof(Image))
-	slot9.sprite = GetSpriteFromAtlas("ui/ShopsUI_atlas", slot2 .. "_selected")
+	slot9.sprite = LoadSprite("ui/ShopsUI_atlas", slot2 .. "_selected")
 
 	slot9:SetNativeSize()
 
 	slot10 = slot5.parent:Find("en"):GetComponent(typeof(Image))
-	slot10.sprite = GetSpriteFromAtlas("ui/ShopsUI_atlas", slot2 .. "_label_selected")
+	slot10.sprite = LoadSprite("ui/ShopsUI_atlas", slot2 .. "_label_selected")
 
 	slot10:SetNativeSize()
 end

@@ -10,7 +10,6 @@ slot0.init = function(slot0)
 	slot0.priceText = slot0._tf:Find("BG/bottom/btn_buy/Price")
 	slot0.line = slot0._tf:Find("BG/bottom/Line")
 	slot0.desc = slot0._tf:Find("BG/bottom/desc")
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.SetApartment = function(slot0, slot1)
@@ -145,7 +144,7 @@ slot0.FlushSkinList = function(slot0)
 				setText(slot2:Find("Lock/Bar/Text"), uv1.skinDic[slot3]:GetUnlockText())
 			end
 
-			uv1.loader:GetSpriteQuiet(string.format("dorm3dselect/apartment_skin_%d", slot3), "", slot2:Find("Icon"))
+			GetImageSpriteFromAtlasAsync(string.format("dorm3dselect/apartment_skin_%d", slot3), "", slot2:Find("Icon"))
 			onButton(uv1, slot2, function ()
 				uv0:OnclickSkin(uv1, uv2)
 			end, SFX_PANEL)
@@ -230,13 +229,13 @@ slot0.FlushSkinPartOptions = function(slot0)
 		slot3 = uv0[slot1 + 1]
 
 		if slot0 == UIItemList.EventInit then
-			slot4 = uv1.loader
+			slot4 = uv1._loader
 
-			slot4:GetSpriteQuiet("dorm3dskinpart/" .. slot3[2], "", slot2:Find("open"))
+			slot4:GetImageSprite("dorm3dskinpart/" .. slot3[2], "", slot2:Find("open"))
 
-			slot4 = uv1.loader
+			slot4 = uv1._loader
 
-			slot4:GetSpriteQuiet("dorm3dskinpart/" .. slot3[2] .. "_close", "", slot2:Find("close"))
+			slot4:GetImageSprite("dorm3dskinpart/" .. slot3[2] .. "_close", "", slot2:Find("close"))
 
 			slot4 = table.contains(uv1.hiddenList, slot3[1])
 
@@ -279,8 +278,6 @@ slot0.CancelCurrentSkin = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0.loader:Clear()
-
 	if slot0.contextData.isPublicRoom then
 		return
 	end

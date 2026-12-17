@@ -546,9 +546,9 @@ slot0.ShowSiteDescPage = function(slot0, slot1, slot2, slot3)
 
 	setText(slot5:Find("panel/desc"), slot1.jumpto[2][1])
 
-	slot6 = slot0.siteDescPage
+	slot7 = slot0.siteDescPage
 
-	LoadImageSpriteAsync(slot1.jumpto[3][1], slot6:Find("panel/picBg/mask/picture"))
+	LoadImageSpriteAsync(slot1.jumpto[3][1], "", slot7:Find("panel/picBg/mask/picture"))
 
 	slot6 = slot0.siteDescPage
 

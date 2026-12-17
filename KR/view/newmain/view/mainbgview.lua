@@ -140,9 +140,7 @@ slot0.SetMapBg = function(slot0, slot1, slot2)
 
 	parallelAsync({
 		function (slot0)
-			slot1 = PoolMgr.GetInstance()
-
-			slot1:GetSprite("levelmap/" .. uv0, "", true, function (slot0)
+			LoadSpriteAsync("levelmap/" .. uv0, "", function (slot0)
 				setImageSprite(uv0._tf, slot0)
 				uv1()
 			end)
@@ -154,9 +152,11 @@ slot0.SetMapBg = function(slot0, slot1, slot2)
 				return
 			end
 
-			slot1 = PoolMgr.GetInstance()
+			assert(not uv1.request)
 
-			slot1:GetPrefab("ui/" .. uv0, "", true, function (slot0)
+			slot2 = uv1
+			slot2 = slot2:GetLoader()
+			uv1.request = slot2:GetPrefab("ui/" .. uv0, "", true, function (slot0)
 				setParent(slot0, uv0._tf)
 				uv0:AdjustMapEffect(slot0)
 
@@ -172,9 +172,13 @@ end
 
 slot0.ClearMapBg = function(slot0)
 	if not IsNil(slot0.effectGo) then
-		Object.Destroy(slot0.effectGo)
-
 		slot0.effectGo = nil
+	end
+
+	if slot0.request then
+		slot0:GetLoader():CancelRequest(slot0.request)
+
+		slot0.request = nil
 	end
 
 	for slot4, slot5 in ipairs(slot0.paintingCanvases) do
@@ -209,11 +213,10 @@ end
 slot0.SetCommonBg = function(slot0, slot1)
 	setActive(slot0._tf, false)
 	setActive(slot0._tf, true)
-	setImageSprite(slot0._tf, LoadSprite("commonbg/" .. slot1, ""))
 
-	if slot0._tf:GetComponent(typeof(Image)).sprite then
-		Resources.UnloadAsset(slot3.texture)
-	end
+	slot2 = slot0._tf:GetComponent(typeof(Image))
+
+	setImageSprite(slot0._tf, LoadSprite("commonbg/" .. slot1, ""))
 end
 
 slot0.ClearSpecailBg = function(slot0)

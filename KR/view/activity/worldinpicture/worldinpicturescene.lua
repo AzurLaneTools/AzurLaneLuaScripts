@@ -542,7 +542,7 @@ slot0.CreateCell = function(slot0, slot1, slot2, slot3)
 	slot5 = slot0.startPos.x + (slot2 - 1) * (slot0.width + slot0.offset.x)
 	slot6 = slot0.startPos.y - (slot1 - 1) * (slot0.height + slot0.offset.y)
 
-	LoadSpriteAtlasAsync("ui/WorldInPicture_atlas", "view_" .. slot3 - 1, function (slot0)
+	LoadSpriteAsync("ui/WorldInPicture_atlas", "view_" .. slot3 - 1, function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -685,7 +685,7 @@ slot0.CreateAnimal = function(slot0, slot1, slot2, slot3, slot4)
 	slot6 = table.getCount(slot0.animals) == 0 and slot0.animalTpl or Object.Instantiate(slot0.animalTpl, slot0.animalTpl.parent).transform
 	slot7 = slot0.data:GetDrawAnimData(slot1, slot2)
 
-	LoadSpriteAtlasAsync("ui/WorldInPicture_atlas", slot7[1], function (slot0)
+	LoadSpriteAsync("ui/WorldInPicture_atlas", slot7[1], function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -770,15 +770,14 @@ slot0.GetRedPacket = function(slot0)
 end
 
 slot0.LoadEffect = function(slot0, slot1, slot2)
-	slot3 = ResourceMgr.Inst
-
-	slot3:getAssetAsync("UI/" .. slot1, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("UI/" .. slot1, "", nil, function (slot0)
 		if uv0.exited then
 			return
 		end
 
-		uv1(Object.Instantiate(slot0, uv0._tf).transform)
-	end), true, true)
+		setParent(slot0, uv0._tf)
+		uv1(slot0.transform)
+	end)
 end
 
 slot0.willExit = function(slot0)

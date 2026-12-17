@@ -7,6 +7,10 @@ slot0.Ctor = function(slot0, slot1)
 	pg.DelegateInfo.New(slot0)
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("summary", AutoLoader)
+end
+
 slot0.Init = function(slot0, slot1)
 	slot0.summaryInfoVO = slot1
 

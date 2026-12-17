@@ -114,7 +114,7 @@ slot0.PlayCpkMovie = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, s
 	end
 
 	if IsNil(slot0._mainTF) then
-		LoadAndInstantiateAsync(slot3, slot4, function (slot0)
+		LoadAnyAsync(slot3 .. "/" .. slot4, "", typeof(GameObject), function (slot0)
 			pg.UIMgr.GetInstance():LoadingOff()
 
 			uv0._closeLimit = Time.realtimeSinceStartup + 1

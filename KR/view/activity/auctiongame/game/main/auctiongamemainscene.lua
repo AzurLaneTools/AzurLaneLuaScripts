@@ -152,7 +152,7 @@ end
 slot0.RefreshRoundText = function(slot0, slot1)
 	slot2 = pg.auction_round[slot1]
 
-	LoadSpriteAtlasAsync("ui/auctiongameui_atlas", string.format("main_round_%s", slot1), function (slot0)
+	LoadSpriteAsync("ui/auctiongameui_atlas", string.format("main_round_%s", slot1), function (slot0)
 		if not IsNil(uv0.uiRoundImage) then
 			uv0.uiRoundImage.sprite = slot0
 		end

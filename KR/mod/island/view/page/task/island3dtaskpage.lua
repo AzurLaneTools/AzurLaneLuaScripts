@@ -133,7 +133,7 @@ slot0.InitToggleItem = function(slot0, slot1, slot2)
 	setText(slot2:Find("sel/content/Text"), slot4)
 
 	if slot3 ~= IslandTaskType.SHOW_ALL then
-		LoadImageSpriteAtlasAsync("island/islandtasktype", IslandTaskType.ShowTypeFields[slot3], slot2:Find("sel/content/Image"), false)
+		LoadImageSpriteAsync("island/islandtasktype", IslandTaskType.ShowTypeFields[slot3], slot2:Find("sel/content/Image"), false)
 	end
 
 	onToggle(slot0, slot2, function (slot0)
@@ -152,7 +152,7 @@ slot0.UpdateTypeItem = function(slot0, slot1, slot2)
 
 	setText(slot2:Find("title/Text"), IslandTaskType.ShowTypeNames[slot3])
 	setImageColor(slot2:Find("title"), Color.NewHex(IslandTaskType.ShowTypeColors[slot3]))
-	LoadImageSpriteAtlasAsync("island/islandtasktype", IslandTaskType.ShowTypeFields[slot3], slot2:Find("title/Image"))
+	LoadImageSpriteAsync("island/islandtasktype", IslandTaskType.ShowTypeFields[slot3], slot2:Find("title/Image"))
 	setActive(slot2:Find("line"), slot1 + 1 ~= #slot0.showTypeList)
 
 	slot5 = UIItemList.New(slot2:Find("list"), slot2:Find("list"):GetChild(0))
@@ -174,7 +174,7 @@ slot0.UpdateTaskItem = function(slot0, slot1, slot2)
 	setActive(slot1:Find("main/location"), not slot4)
 
 	if slot4 then
-		LoadImageSpriteAtlasAsync("ui/island3dtaskui_atlas", "color_" .. IslandTaskType.ShowTypeFields[slot3], slot1:Find("sub/bg"))
+		LoadImageSpriteAsync("ui/island3dtaskui_atlas", "color_" .. IslandTaskType.ShowTypeFields[slot3], slot1:Find("sub/bg"))
 		setText(slot1:Find("sub/name"), slot2:GetName())
 		slot0:UpdateLocation(slot1:Find("sub/location"), slot2)
 	else
@@ -394,8 +394,8 @@ slot0.FlushDetail = function(slot0)
 		slot1 = slot0.showVO:GetShowType()
 		slot2 = IslandTaskType.ShowTypeFields[slot1]
 
-		LoadImageSpriteAtlasAsync("ui/island3dtaskui_atlas", "title_bg_" .. slot2, slot0.titleBg)
-		LoadImageSpriteAtlasAsync("ui/island3dtaskui_atlas", "title_icon_" .. slot2, slot0.typeIcon)
+		LoadImageSpriteAsync("ui/island3dtaskui_atlas", "title_bg_" .. slot2, slot0.titleBg)
+		LoadImageSpriteAsync("ui/island3dtaskui_atlas", "title_icon_" .. slot2, slot0.typeIcon)
 		setText(slot0.nameTF, slot0.showVO:GetName())
 
 		slot3 = slot1 == IslandTaskType.SHOW_ACTIVITY and slot0.showVO.endTime ~= 0

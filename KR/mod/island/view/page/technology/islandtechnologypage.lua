@@ -146,7 +146,7 @@ slot0.InitTypeItem = function(slot0, slot1, slot2)
 
 	setText(slot2:Find("unsel"), slot4)
 	setText(slot2:Find("sel/content/Text"), slot4)
-	LoadImageSpriteAsync("island/islandtechnology/tech_type_" .. IslandTechBelong.Fields[slot3], slot2:Find("sel/content/Image"), true)
+	LoadImageSpriteAsync("island/islandtechnology/tech_type_" .. IslandTechBelong.Fields[slot3], "", slot2:Find("sel/content/Image"), true)
 	onToggle(slot0, slot2, function (slot0)
 		if slot0 and uv0.curPage ~= uv1 then
 			uv0.curPage = uv1

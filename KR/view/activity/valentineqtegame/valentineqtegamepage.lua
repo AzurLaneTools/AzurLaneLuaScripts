@@ -36,10 +36,10 @@ slot0.Init = function(slot0)
 	slot0.gearTr = slot1:GetComponent(typeof(Image))
 	slot0.gearTrPos = slot0.gearTr.transform.localPosition.y
 	slot0.gearSps = {
-		[ValentineQteGameConst.OP_SCORE_GEAR_PERFECT] = GetSpriteFromAtlas("ui/minigameui/valentineqtegame_atlas", "Perfect"),
-		[ValentineQteGameConst.OP_SCORE_GEAR_GREAT] = GetSpriteFromAtlas("ui/minigameui/valentineqtegame_atlas", "Great"),
-		[ValentineQteGameConst.OP_SCORE_GEAR_GOOD] = GetSpriteFromAtlas("ui/minigameui/valentineqtegame_atlas", "Good"),
-		[ValentineQteGameConst.OP_SCORE_GEAR_MISS] = GetSpriteFromAtlas("ui/minigameui/valentineqtegame_atlas", "Miss")
+		[ValentineQteGameConst.OP_SCORE_GEAR_PERFECT] = LoadSprite("ui/minigameui/valentineqtegame_atlas", "Perfect"),
+		[ValentineQteGameConst.OP_SCORE_GEAR_GREAT] = LoadSprite("ui/minigameui/valentineqtegame_atlas", "Great"),
+		[ValentineQteGameConst.OP_SCORE_GEAR_GOOD] = LoadSprite("ui/minigameui/valentineqtegame_atlas", "Good"),
+		[ValentineQteGameConst.OP_SCORE_GEAR_MISS] = LoadSprite("ui/minigameui/valentineqtegame_atlas", "Miss")
 	}
 	slot0.msgBox = ValentineQteGameMsgBox.New(slot0._tf:Find("msgbox"))
 	slot0.itemPoolMgr = ValentineQteGamePoolMgr.New(slot0._tf:Find("root/item"), 2, 4)
@@ -109,7 +109,7 @@ end
 slot0.LoadEffects = function(slot0, slot1)
 	parallelAsync({
 		function (slot0)
-			LoadAndInstantiateAsync("ui", "chufang_Prefect", function (slot0)
+			LoadAnyAsync("ui/chufang_Prefect", "", typeof(GameObject), function (slot0)
 				SetParent(slot0, uv0.root)
 
 				uv0.effectPools[ValentineQteGameConst.OP_SCORE_GEAR_PERFECT] = ValentineQteGamePoolMgr.New(slot0, 1, 2)
@@ -118,7 +118,7 @@ slot0.LoadEffects = function(slot0, slot1)
 			end)
 		end,
 		function (slot0)
-			LoadAndInstantiateAsync("ui", "chufang_Great", function (slot0)
+			LoadAnyAsync("ui/chufang_Great", "", typeof(GameObject), function (slot0)
 				SetParent(slot0, uv0.root)
 
 				uv0.effectPools[ValentineQteGameConst.OP_SCORE_GEAR_GREAT] = ValentineQteGamePoolMgr.New(slot0, 1, 2)
@@ -127,7 +127,7 @@ slot0.LoadEffects = function(slot0, slot1)
 			end)
 		end,
 		function (slot0)
-			LoadAndInstantiateAsync("ui", "chufang_Good", function (slot0)
+			LoadAnyAsync("ui/chufang_Good", "", typeof(GameObject), function (slot0)
 				SetParent(slot0, uv0.root)
 
 				uv0.effectPools[ValentineQteGameConst.OP_SCORE_GEAR_GOOD] = ValentineQteGamePoolMgr.New(slot0, 1, 2)
@@ -136,7 +136,7 @@ slot0.LoadEffects = function(slot0, slot1)
 			end)
 		end,
 		function (slot0)
-			LoadAndInstantiateAsync("ui", "chufang_Miss", function (slot0)
+			LoadAnyAsync("ui/chufang_Miss", "", typeof(GameObject), function (slot0)
 				SetParent(slot0, uv0.root)
 
 				uv0.effectPools[ValentineQteGameConst.OP_SCORE_GEAR_MISS] = ValentineQteGamePoolMgr.New(slot0, 1, 2)
@@ -145,7 +145,7 @@ slot0.LoadEffects = function(slot0, slot1)
 			end)
 		end,
 		function (slot0)
-			LoadAndInstantiateAsync("ui", "chufang_shiqu", function (slot0)
+			LoadAnyAsync("ui/chufang_shiqu", "", typeof(GameObject), function (slot0)
 				SetParent(slot0, uv0.root)
 
 				uv0.pickPool = ValentineQteGamePoolMgr.New(slot0, 1, 2)

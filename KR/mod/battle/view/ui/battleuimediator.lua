@@ -529,7 +529,7 @@ end
 slot8.onAddFleet = function(slot0, slot1)
 	slot2 = slot1.Data.fleetVO
 
-	if PlayerPrefs.GetInt(BATTLE_EXPOSE_LINE, 1) == 1 then
+	if SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowBattleExposeLine) then
 		slot0:SetFleetCloakLine(slot2)
 	end
 end

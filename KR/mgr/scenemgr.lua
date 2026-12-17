@@ -5,7 +5,7 @@ slot1 = slot0.SceneMgr
 
 slot1.Ctor = function(slot0)
 	slot0._cacheUI = {}
-	slot0._gcLimit = 7
+	slot0._gcLimit = 15
 	slot0._gcCounter = 0
 end
 
@@ -25,16 +25,8 @@ slot3 = function(slot0, slot1)
 	print(string.format("进入界面: %s", uv0(slot0, slot1)))
 
 	slot3, slot4 = pcall(function ()
-		ReflectionHelp.RefCallMethod(typeof(ResourceMgr), "WriteMarkedShortPathLog", ResourceMgr.Inst, {
-			typeof("System.String")
-		}, {
-			uv0
-		})
-		ReflectionHelp.RefCallMethod(typeof(ResourceMgr), "WriteExtraShortPathFilterLog", ResourceMgr.Inst, {
-			typeof("System.String")
-		}, {
-			uv0
-		})
+		ResourceMgr.Inst:WriteMarkedShortPathLog(uv0)
+		ResourceMgr.Inst:WriteExtraShortPathFilterLog(uv0)
 	end)
 
 	if not slot3 then
@@ -219,7 +211,7 @@ slot1.removeLayerMediator = function(slot0, slot1, slot2, slot3)
 	for slot11 = #slot6, 1, -1 do
 		if slot1:removeMediator(slot6[slot11].mediator.__cname) then
 			if slot13:getViewComponent():CheckTempCache() then
-				PoolMgr.GetInstance():KeepUICache(slot14:getUIName(), false)
+				uv0.PoolMgr.GetInstance():KeepAssetCache(string.lower("ui/" .. slot14:getUIName()), "", false)
 			end
 
 			table.insert(slot7, {

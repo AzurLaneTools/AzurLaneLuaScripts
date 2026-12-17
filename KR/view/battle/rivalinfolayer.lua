@@ -35,7 +35,7 @@ slot0.didEnter = function(slot0)
 
 		uv0:UpdateNames()
 	end, SFX_PANEL)
-	setActive(slot0.realNameToggle, pg.PushNotificationMgr.GetInstance():isEnableShipName())
+	setActive(slot0.realNameToggle, SettingsConst.GetConfigSettingsActivate(SettingsConst.DisplayCustomShipName))
 end
 
 slot0.UpdateNames = function(slot0)
@@ -63,12 +63,12 @@ slot0.initRivalInfo = function(slot0)
 		slot3 = slot3:GetComponent(typeof(Image))
 		slot4 = SeasonInfo.getEmblem(slot0.rivalVO.score, slot0.rivalVO.rank)
 
-		LoadSpriteAsync("emblem/" .. slot4, function (slot0)
+		LoadSpriteAsync("emblem/" .. slot4, "", function (slot0)
 			uv0.sprite = slot0
 
 			uv1:SetNativeSize()
 		end)
-		LoadSpriteAsync("emblem/n_" .. slot4, function (slot0)
+		LoadSpriteAsync("emblem/n_" .. slot4, "", function (slot0)
 			uv0.sprite = slot0
 
 			uv0:SetNativeSize()

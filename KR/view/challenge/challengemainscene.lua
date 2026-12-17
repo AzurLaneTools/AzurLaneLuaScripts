@@ -353,7 +353,13 @@ slot0.updatePaintingList = function(slot0, slot1, slot2)
 		end))
 	end
 
-	setPaintingPrefabAsync(slot0.painting, slot3[slot4], "chuanwu", function ()
+	slot7 = slot0._loader
+
+	slot7:GetPaintingPrefab({
+		slot0.painting,
+		slot3[slot4],
+		"chuanwu"
+	}, true, function ()
 		if uv0.painting:Find("fitter"):GetChild(0) then
 			slot1 = GetComponent(slot0, "MeshImage")
 			slot2 = uv1 - 1 - uv2 >= 0
@@ -373,17 +379,31 @@ slot0.updatePaintingList = function(slot0, slot1, slot2)
 			end
 		end
 	end)
-	setPaintingPrefabAsync(slot0.paintingShadow1, slot3[slot4], "chuanwu", function ()
+
+	slot7 = slot0._loader
+
+	slot7:GetPaintingPrefab({
+		slot0.paintingShadow1,
+		slot3[slot4],
+		"chuanwu"
+	}, true, function ()
 		if uv0.paintingShadow1:Find("fitter"):GetChild(0) then
 			slot0:GetComponent("Image").color = Color.New(0, 0, 0, 0.44)
 		end
 	end)
-	setPaintingPrefabAsync(slot0.paintingShadow2, slot3[slot4], "chuanwu", function ()
+
+	slot7 = slot0._loader
+
+	slot7:GetPaintingPrefab({
+		slot0.paintingShadow2,
+		slot3[slot4],
+		"chuanwu"
+	}, true, function ()
 		if uv0.paintingShadow2:Find("fitter"):GetChild(0) then
 			slot0:GetComponent("Image").color = Color.New(1, 1, 1, 0.15)
 		end
 	end)
-	LoadSpriteAsync("ChallengeBossInfo/" .. slot0.infoNameList[slot4], function (slot0)
+	LoadSpriteAsync("ChallengeBossInfo/" .. slot0.infoNameList[slot4], "", function (slot0)
 		setImageSprite(uv0.bossInfoImg, slot0, true)
 	end)
 
@@ -392,10 +412,10 @@ slot0.updatePaintingList = function(slot0, slot1, slot2)
 		setActive(slot0.roundTF_2, true)
 		setActive(slot0.mask_1, true)
 		setActive(slot0.mask_2, true)
-		LoadSpriteAsync("shipYardIcon/" .. slot3[slot4 + 1], function (slot0)
+		LoadSpriteAsync("shipYardIcon/" .. slot3[slot4 + 1], "", function (slot0)
 			setImageSprite(uv0.shipPaintImg_1, slot0)
 		end)
-		LoadSpriteAsync("shipYardIcon/" .. slot3[slot4 + 2], function (slot0)
+		LoadSpriteAsync("shipYardIcon/" .. slot3[slot4 + 2], "", function (slot0)
 			setImageSprite(uv0.shipPaintImg_2, slot0)
 		end)
 	elseif uv0.BOSS_NUM - slot4 == 1 then
@@ -403,12 +423,12 @@ slot0.updatePaintingList = function(slot0, slot1, slot2)
 		setActive(slot0.roundTF_2, false)
 		setActive(slot0.mask_1, true)
 		setActive(slot0.mask_2, false)
-		LoadSpriteAsync("shipYardIcon/" .. slot3[slot4 + 1], function (slot0)
+		LoadSpriteAsync("shipYardIcon/" .. slot3[slot4 + 1], "", function (slot0)
 			setImageSprite(uv0.shipPaintImg_1, slot0)
 		end)
 
 		if slot0.curMode == ChallengeProxy.MODE_INFINITE then
-			LoadSpriteAsync("shipYardIcon/" .. slot0.nextNameList[slot4 + 2], function (slot0)
+			LoadSpriteAsync("shipYardIcon/" .. slot0.nextNameList[slot4 + 2], "", function (slot0)
 				setImageSprite(uv0.shipPaintImg_2, slot0)
 				setActive(uv0.mask_2, true)
 				setActive(uv0.roundTF_2, true)
@@ -421,12 +441,12 @@ slot0.updatePaintingList = function(slot0, slot1, slot2)
 		setActive(slot0.mask_2, false)
 
 		if slot0.curMode == ChallengeProxy.MODE_INFINITE then
-			LoadSpriteAsync("shipYardIcon/" .. slot0.nextNameList[slot4 + 1], function (slot0)
+			LoadSpriteAsync("shipYardIcon/" .. slot0.nextNameList[slot4 + 1], "", function (slot0)
 				setImageSprite(uv0.shipPaintImg_1, slot0)
 				setActive(uv0.mask_1, true)
 				setActive(uv0.roundTF_1, true)
 			end)
-			LoadSpriteAsync("shipYardIcon/" .. slot0.nextNameList[slot4 + 2], function (slot0)
+			LoadSpriteAsync("shipYardIcon/" .. slot0.nextNameList[slot4 + 2], "", function (slot0)
 				setImageSprite(uv0.shipPaintImg_2, slot0)
 				setActive(uv0.mask_2, true)
 				setActive(uv0.roundTF_2, true)

@@ -85,7 +85,6 @@ slot0.OnInit = function(slot0)
 	slot0:InitUI()
 	slot0:AddListener()
 
-	slot0.loader = AutoLoader.New()
 	slot0.cgComp = GetOrAddComponent(slot0._go, typeof(CanvasGroup))
 	slot0.cgComp.blocksRaycasts = not slot0.isFrozen
 
@@ -103,7 +102,6 @@ slot0.OnDestroy = function(slot0)
 	slot0:DestroyAutoFightPanel()
 	slot0:DestroyWinConditionPanel()
 	slot0:DestroyToast()
-	slot0.loader:Clear()
 	slot0:Hide()
 end
 
@@ -511,8 +509,7 @@ slot0.SwitchToMap = function(slot0)
 end
 
 slot0.UpdateSkipPreCombatMark = function(slot0)
-	slot0.loader:GetOffSpriteRequest(slot0.autoBattleBtn)
-	slot0.loader:GetSprite("ui/levelstageview_atlas", getProxy(ChapterProxy):GetSkipPrecombat() and "auto_battle_on" or "auto_battle_off", slot0.autoBattleBtn, true)
+	slot0._loader:GetImageSprite("ui/levelstageview_atlas", getProxy(ChapterProxy):GetSkipPrecombat() and "auto_battle_on" or "auto_battle_off", slot0.autoBattleBtn, true)
 end
 
 slot0.updateStageInfo = function(slot0)

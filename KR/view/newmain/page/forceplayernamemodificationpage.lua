@@ -29,7 +29,7 @@ slot0.OnLoaded = function(slot0)
 	slot1.alignment = TextAnchor.MiddleCenter
 	slot1.fontSize = 27
 	slot1.lineSpacing = 0.8
-	slot1.verticalOverflow = ReflectionHelp.RefGetField(typeof("UnityEngine.VerticalWrapMode"), "Overflow")
+	slot1.verticalOverflow = UnityEngine.VerticalWrapMode.Overflow
 end
 
 slot0.OnInit = function(slot0)

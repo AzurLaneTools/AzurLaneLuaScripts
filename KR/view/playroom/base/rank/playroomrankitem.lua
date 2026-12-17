@@ -67,7 +67,7 @@ slot0.didEnter = function(slot0, slot1)
 
 	LoadSpriteAsync("qicon/" .. ((slot2 ~= 0 or getProxy(PlayerProxy):getData():GetFlagShip()) and Ship.New({
 		configId = slot3.display.icon
-	})):getPrefab(), function (slot0)
+	})):getPrefab(), "", function (slot0)
 		uv0.uiIcon.sprite = slot0
 	end)
 	GetImageSpriteFromAtlasAsync("Island/IslandCheaterTavernIcon/" .. PlayRoomTools.GetPtScoreIcon(PlayRoomTools.GetGameTypeID()), "", slot0.uiPtIcon)

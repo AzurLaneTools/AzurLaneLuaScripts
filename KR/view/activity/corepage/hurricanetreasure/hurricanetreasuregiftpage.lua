@@ -106,7 +106,7 @@ slot0.UpdateGiftItem = function(slot0, slot1, slot2)
 	end)
 	setText(slot2:Find("limit/text"), slot4.count)
 	GetImageSpriteFromAtlasAsync("ui/hurricanetreasuregiftpage_atlas", string.format("tpl_title_%s_%d", slot6 and "free" or "day", slot5), slot2:Find("title"))
-	LoadSpriteAsync(slot6 and "chargeicon/fengfanv4_free" or "chargeicon/" .. slot3:getConfig("picture"), function (slot0)
+	LoadSpriteAsync(slot6 and "chargeicon/fengfanv4_free" or "chargeicon/" .. slot3:getConfig("picture"), "", function (slot0)
 		slot1 = uv0:Find("icon")
 
 		if slot0 and not IsNil(slot1) then

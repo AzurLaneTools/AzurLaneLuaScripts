@@ -625,9 +625,13 @@ slot0.LoadMingshi = function(slot0)
 		slot1 = Ship.New({
 			configId = 312011
 		})
-		slot2 = slot1:getPainting()
+		slot3 = slot0._loader
 
-		LoadPaintingPrefabAsync(slot0.painting, slot2, slot2, "mainNormal", function ()
+		slot3:GetPaintingPrefab({
+			slot0.painting,
+			slot1:getPainting(),
+			"mainNormal"
+		}, true, function ()
 			uv0.loading = false
 		end)
 	else
@@ -670,7 +674,7 @@ slot0.ShowChargeWarp = function(slot0, slot1)
 
 			slot0.curSubViewNum = 0
 		else
-			slot2:ShowPanel(slot1)
+			slot2:ExecuteAction("ShowPanel", slot1)
 		end
 	end
 end
@@ -830,7 +834,7 @@ slot0.switchSubView = function(slot0, slot1)
 	end
 
 	if slot0.subViewList[slot0.curSubViewNum] then
-		slot2:Destroy()
+		slot2:ExecuteAction("Destroy")
 	end
 
 	slot0.curSubViewNum = slot1

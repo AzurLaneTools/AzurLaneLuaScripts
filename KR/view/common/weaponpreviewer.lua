@@ -75,6 +75,9 @@ slot0.load = function(slot0, slot1, slot2, slot3, slot4)
 		end
 	end
 
+	slot7 = pg.UIMgr.GetInstance()
+
+	slot7:LoadingOn()
 	slot5:StartPreload(function ()
 		uv0.seaView = ys.Battle.BattleMap.New(uv1)
 
@@ -91,7 +94,7 @@ slot0.load = function(slot0, slot1, slot2, slot3, slot4)
 			slot2.localPosition = uv2
 			slot2.localEulerAngles = uv3
 			uv0.seaAnimator = slot2:GetComponent("SpineAnim")
-			uv0.skeletonAnimation = slot2:GetComponent("SkeletonAnimation")
+			uv0.skeletonRenderer = slot2:GetComponent("SkeletonRenderer")
 			uv0.characterAction = ys.Battle.BattleConst.ActionName.MOVE
 
 			uv0:setSeaAction(uv0.characterAction, 0, true)
@@ -151,43 +154,42 @@ slot0.load = function(slot0, slot1, slot2, slot3, slot4)
 			uv5()
 		end
 
-		uv7:InstCharacter(uv2:getPrefab(), function (slot0)
+		slot1 = uv7
+		slot3 = uv2
+
+		slot1:InstCharacter(slot3:getPrefab(), function (slot0)
 			uv0(slot0)
 		end)
 	end, nil)
-	pg.UIMgr.GetInstance():LoadingOn()
 end
 
 slot0.attachOrbit = function(slot0)
 	if pg.equip_skin_template[slot0.equipSkinId].orbit_combat ~= "" then
 		slot0.orbitList = {}
-		slot3 = ResourceMgr.Inst
 
-		slot3:getAssetAsync(ys.Battle.BattleResourceManager.GetOrbitPath(slot1.orbit_combat), "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync(ys.Battle.BattleResourceManager.GetOrbitPath(slot1.orbit_combat), "", nil, function (slot0)
 			if uv0.seaCharacter then
-				slot1 = Object.Instantiate(slot0)
+				table.insert(uv0.orbitList, slot0)
 
-				table.insert(uv0.orbitList, slot1)
-
-				slot3 = uv1.orbit_combat_bound[2]
-				slot1.transform.localPosition = Vector3(slot3[1], slot3[2], slot3[3])
-				slot4 = SpineAnim.AddFollower(uv1.orbit_combat_bound[1], uv0.seaCharacter.transform, slot1.transform):GetComponent("Spine.Unity.BoneFollower")
+				slot2 = uv1.orbit_combat_bound[2]
+				slot0.transform.localPosition = Vector3(slot2[1], slot2[2], slot2[3])
+				slot3 = SpineAnim.AddFollower(uv1.orbit_combat_bound[1], uv0.seaCharacter.transform, slot0.transform):GetComponent("Spine.Unity.BoneFollower")
 
 				if uv1.orbit_rotate then
-					slot4.followBoneRotation = true
-					slot5 = slot1.transform.localEulerAngles
-					slot1.transform.localEulerAngles = Vector3(slot5.x, slot5.y, slot5.z - 90)
+					slot3.followBoneRotation = true
+					slot4 = slot0.transform.localEulerAngles
+					slot0.transform.localEulerAngles = Vector3(slot4.x, slot4.y, slot4.z - 90)
 				else
-					slot4.followBoneRotation = false
+					slot3.followBoneRotation = false
 				end
 			end
-		end), true, true)
+		end)
 	end
 end
 
 slot0.setSeaAction = function(slot0, slot1, slot2, slot3)
 	if slot0.seaAnimator then
-		slot0.seaAnimator:SetAction(SpineAnimUtil.GetCharAnimDirect(slot0.skeletonAnimation, 1, slot1), 0, slot3)
+		slot0.seaAnimator:SetAction(SpineAnimUtil.GetCharAnimDirect(slot0.skeletonRenderer, 1, slot1), 0, slot3)
 	end
 end
 

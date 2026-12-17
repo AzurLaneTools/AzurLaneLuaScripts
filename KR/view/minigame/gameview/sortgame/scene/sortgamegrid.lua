@@ -349,7 +349,7 @@ end
 
 slot0.SetItemIcon = function(slot0, slot1, slot2, slot3)
 	setActive(findTF(slot0._itemsTF[slot1], slot3 .. "/icon"), false)
-	GetSpriteFromAtlasAsync(SortGameConst.ui_atlas, "item_" .. slot2, function (slot0)
+	LoadSpriteAsync(SortGameConst.ui_atlas, "item_" .. slot2, function (slot0)
 		if uv0 then
 			setImageSprite(uv0, slot0, true)
 			setActive(uv0, true)

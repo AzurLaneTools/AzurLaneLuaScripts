@@ -65,7 +65,7 @@ slot0.initSkills = function(slot0)
 
 		slot3 = slot3 + 1
 
-		LoadImageSpriteAsync("skillicon/" .. slot9.icon, findTF(slot11, "icon"))
+		LoadImageSpriteAsync("skillicon/" .. slot9.icon, "", findTF(slot11, "icon"))
 	end
 
 	for slot7 = slot3, 3 do

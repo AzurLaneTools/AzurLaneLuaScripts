@@ -25,7 +25,7 @@ end
 
 slot0.OnInitItem = function(slot0, slot1, slot2)
 	setActive(slot2:Find("line"), slot1 + 1 ~= #slot0.resIds)
-	LoadImageSpriteAsync("neweducateicon/" .. pg.child2_resource[slot0.resIds[slot1 + 1]].icon, slot2:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. pg.child2_resource[slot0.resIds[slot1 + 1]].icon, "", slot2:Find("icon"))
 	onButton(slot0.event, slot2, function ()
 		uv0.event:emit(NewEducateBaseUI.ON_ITEM, {
 			drop = {

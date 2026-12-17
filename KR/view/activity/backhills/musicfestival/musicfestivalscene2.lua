@@ -36,7 +36,6 @@ slot0.init = function(slot0)
 	}
 	slot0.graphPath = GraphPath.New(import("GameCfg.BackHillGraphs.MusicFestivalGraph2"))
 	slot0._map:GetComponent(typeof(UnityEngine.Canvas)).sortingOrder = (slot0._tf:GetComponentInParent(typeof(UnityEngine.Canvas)) and slot1.sortingOrder) - 2
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.didEnter = function(slot0)
@@ -128,16 +127,21 @@ slot0.updateStageShip = function(slot0)
 		return
 	end
 
-	slot3 = slot0.loader
+	slot3 = slot0._loader
 
-	slot3:GetSpine(slot1, function (slot0)
+	slot3:RemoveInst(slot0._stageShip)
+
+	slot3 = slot0._loader
+	slot6 = slot0._loader
+
+	slot3:RegisterInst(slot0._stageShip, slot6:GetSpine(slot1, function (slot0)
 		slot0:SetLocalScale(Vector3(0.63, 0.63, 1))
 		slot0:SetLocalPosition(Vector3.zero)
 		slot0:SetParent(uv0._stageShip)
 		slot0:SetSiblingIndex(1)
 		setActive(uv0._stageShip, true)
 		slot0:SetAction(uv1, 0)
-	end, slot0._stageShip)
+	end))
 end
 
 slot0.getStudents = function(slot0, slot1, slot2)

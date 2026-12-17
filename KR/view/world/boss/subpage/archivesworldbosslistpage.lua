@@ -213,7 +213,13 @@ slot0.ClickCard = function(slot0, slot1)
 end
 
 slot0.UpdateMain = function(slot0, slot1)
-	setMetaPaintingPrefabAsync(slot0.paintingTr, slot1.progress.id, "archives")
+	slot0._loader:GetPaintingPrefab({
+		slot0.paintingTr,
+		slot1.progress.id,
+		"archives",
+		nil,
+		"metapainting/"
+	}, true, nil)
 
 	slot5 = slot1.id == WorldBossConst.GetArchivesId() or slot1.progress.metaPtData:IsMaxPt()
 

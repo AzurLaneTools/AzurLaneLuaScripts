@@ -6,6 +6,10 @@ slot0.getUIName = function(slot0)
 	return "IslandUI"
 end
 
+slot0.loaderInfo = function(slot0)
+	return "island", AutoLoader
+end
+
 slot0.preload = function(slot0, slot1)
 	seriesAsync({
 		function (slot0)

@@ -198,7 +198,7 @@ slot0.updateDetail = function(slot0)
 	setText(slot0.detailName, slot3.name)
 	setText(slot0.detailDesc, slot3.desc)
 	setText(slot0.countValueTF, slot0.countValue)
-	LoadImageSpriteAsync("educateprops/" .. slot3.icon, slot0.detailIcon)
+	LoadImageSpriteAsync("educateprops/" .. slot3.icon, "", slot0.detailIcon)
 	slot0:updateDetailAttrs(EducateHelper.GetItemAddDrops(slot2))
 	slot0:updateDetailPrice()
 end

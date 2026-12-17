@@ -73,7 +73,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3)
 		slot11.name = "battleItem_" .. slot9
 
 		setParent(slot11, findTF(slot0.menuUI, "battList/Viewport/Content"))
-		GetSpriteFromAtlasAsync(WatermelonGameConst.ui_atlas, "DAY" .. slot9, function (slot0)
+		LoadSpriteAsync(WatermelonGameConst.ui_atlas, "DAY" .. slot9, function (slot0)
 			if slot0 then
 				setImageSprite(findTF(uv0, "state_open/desc"), slot0, true)
 				setImageSprite(findTF(uv0, "state_clear/desc"), slot0, true)

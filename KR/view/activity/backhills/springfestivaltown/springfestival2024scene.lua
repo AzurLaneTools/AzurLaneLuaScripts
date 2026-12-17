@@ -258,9 +258,9 @@ slot0.PlayerOneFirework = function(slot0)
 		table.removebyvalue(slot0.firePools[slot1], slot3)
 		table.insert(slot0.firePools[slot1], slot3)
 	else
-		slot3 = slot0.loader
+		slot3 = slot0._loader
 
-		slot3:GetPrefab("ui/" .. uv0.Id2EffectName[slot1], "", function (slot0)
+		slot3:GetPrefab("ui/" .. uv0.Id2EffectName[slot1], "", true, function (slot0)
 			pg.ViewUtils.SetSortingOrder(slot0, 1)
 			setParent(slot0, uv0.fireworksTF)
 			setLocalPosition(slot0, uv0:GetFireworkPos())

@@ -43,8 +43,8 @@ slot0.updateInfoView = function(slot0, slot1)
 		setActive(slot0._trophyCount, false)
 	end
 
-	LoadImageSpriteAsync("medal/" .. slot1:getConfig("icon"), slot0._trophyIcon, true)
-	LoadImageSpriteAsync("medal/" .. slot1:getConfig("label"), slot0._trophyNamePic, true)
+	LoadImageSpriteAsync("medal/" .. slot1:getConfig("icon"), "", slot0._trophyIcon, true)
+	LoadImageSpriteAsync("medal/" .. slot1:getConfig("label"), "", slot0._trophyNamePic, true)
 	slot0:setGray(slot0._trophyIcon, not slot1:isClaimed())
 	slot0:setGray(slot0._trophyNamePic, not slot1:isClaimed())
 	slot0:setGray(slot0._trophyNameBG, not slot1:isClaimed())

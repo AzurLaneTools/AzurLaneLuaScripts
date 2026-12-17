@@ -14,7 +14,7 @@ end
 
 slot0.Update = function(slot0, slot1)
 	slot0.task = slot1
-	slot0.icon.sprite = GetSpriteFromAtlas("ui/GuildMainUI_atlas", "frame_" .. slot1:GetScale())
+	slot0.icon.sprite = LoadSprite("ui/GuildMainUI_atlas", "frame_" .. slot1:GetScale())
 	slot0.descTxt.text = slot1:GetDesc()
 	slot0.publicResTxt.text = slot1:GetCaptailAward()
 	slot0.privateResTxt.text = slot1:GetPrivateAward()

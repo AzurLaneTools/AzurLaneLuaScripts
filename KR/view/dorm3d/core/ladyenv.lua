@@ -178,7 +178,7 @@ end
 
 slot0.InitCharacterEffects = function(slot0)
 	slot1 = function(slot0, slot1, slot2)
-		uv0:Get("loader"):GetPrefab(slot0, slot1, function (slot0)
+		uv0:Get("_loader"):GetPrefab(slot0, slot1, true, function (slot0)
 			slot0.name = uv0
 			uv1[uv0] = tf(slot0)
 
@@ -349,7 +349,15 @@ slot0.PlaySingleAction = function(slot0, slot1, slot2, slot3)
 				return
 			end
 
-			uv1:Get("loader"):GetPrefab(string.lower("dorm3d/furniture/item/" .. uv0.item_prefab), "", function (slot0)
+			slot1 = string.lower("dorm3d/furniture/item/" .. uv0.item_prefab)
+
+			if uv1.requestAnimExtraItem then
+				uv1:Get("_loader"):CancelRequest(uv1.requestAnimExtraItem)
+
+				uv1.requestAnimExtraItem = nil
+			end
+
+			uv1.requestAnimExtraItem = uv1:Get("_loader"):GetPrefab(slot1, "", true, function (slot0)
 				setParent(slot0, uv0.lady)
 
 				if uv1.item_shield ~= "" then
@@ -367,7 +375,11 @@ slot0.PlaySingleAction = function(slot0, slot1, slot2, slot3)
 				end
 
 				uv0.animExtraItemCallback = function()
-					uv0:Get("loader"):ClearRequest("AnimExtraItem")
+					if uv0.requestAnimExtraItem then
+						uv0:Get("_loader"):CancelRequest(uv0.requestAnimExtraItem)
+
+						uv0.requestAnimExtraItem = nil
+					end
 
 					if uv1 then
 						for slot3, slot4 in pairs(uv1) do
@@ -377,7 +389,7 @@ slot0.PlaySingleAction = function(slot0, slot1, slot2, slot3)
 				end
 
 				uv3()
-			end, "AnimExtraItem")
+			end)
 		end,
 		function (slot0)
 			uv0.nowState = uv1

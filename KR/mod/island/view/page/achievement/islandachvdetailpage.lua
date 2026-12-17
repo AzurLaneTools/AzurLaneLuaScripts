@@ -69,7 +69,7 @@ slot0.InitToggle = function(slot0, slot1, slot2)
 	slot2.name = slot3
 	slot4 = pg.island_achievement_group[slot3]
 
-	LoadImageSpriteAtlasAsync("islandachievement", slot4.icon, slot2:Find("icon"), true)
+	LoadImageSpriteAsync("islandachievement", slot4.icon, slot2:Find("icon"), true)
 	setText(slot2:Find("name"), slot4.name)
 	onToggle(slot0, slot2, function (slot0)
 		if slot0 then

@@ -20,15 +20,9 @@ slot0.ResUISettings = function(slot0)
 	return true
 end
 
-slot0.Ctor = function(slot0)
-	uv0.super.Ctor(slot0)
-
-	slot0.loader = AutoLoader.New()
-end
-
 slot0.preload = function(slot0, slot1)
 	existCall(slot1)
-	slot0.loader:LoadBundle(slot0:getAtalsName())
+	slot0._loader:StoreBundle(slot0:getAtalsName())
 end
 
 slot0.OverlayComponent = function(slot0, slot1)
@@ -210,11 +204,11 @@ end
 
 slot0.PlayMapShiftAnima = function(slot0, slot1, slot2, slot3)
 	for slot7, slot8 in pairs(slot0.maps) do
-		setImageSprite(slot8, GetSpriteFromAtlas("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. slot2), true)
+		setImageSprite(slot8, LoadSprite("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. slot2), true)
 	end
 
 	for slot7, slot8 in pairs(slot0.shiftMapList) do
-		setImageSprite(slot8, GetSpriteFromAtlas("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. slot1), true)
+		setImageSprite(slot8, LoadSprite("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. slot1), true)
 	end
 
 	setActive(slot0.shiftMap, true)
@@ -244,7 +238,7 @@ slot0.UpdateMap = function(slot0)
 			end
 
 			setActive(slot8, true)
-			setImageSprite(slot8, GetSpriteFromAtlas("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7), true)
+			setImageSprite(slot8, LoadSprite("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7), true)
 		end
 	elseif slot3:IsPlayerUnlock(slot1) and (not slot3:IsPass() or not slot3:GetDefeated(slot0.activity)) then
 		slot7 = "state_4"
@@ -267,9 +261,9 @@ slot0.UpdateMap = function(slot0)
 					slot9 = "_2"
 				end
 
-				setImageSprite(slot8, GetSpriteFromAtlas("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. slot9), true)
+				setImageSprite(slot8, LoadSprite("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. slot9), true)
 			else
-				setImageSprite(slot8, GetSpriteFromAtlas("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. "_3"), true)
+				setImageSprite(slot8, LoadSprite("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. "_3"), true)
 			end
 		end
 	else
@@ -288,7 +282,7 @@ slot0.UpdateMap = function(slot0)
 
 				slot11 = nil
 
-				setImageSprite(slot8, GetSpriteFromAtlas("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. (not slot2[slot7]:GetDefeated(slot0.activity) and "_1" or slot9:GetBossTimeStamp() ~= 0 and "" or slot9:GetBossHpRate() > 0.5 and "_1" or "_2")), true)
+				setImageSprite(slot8, LoadSprite("ui/dalcollabbossrushsceneui_atlas", "map_" .. slot7 .. (not slot2[slot7]:GetDefeated(slot0.activity) and "_1" or slot9:GetBossTimeStamp() ~= 0 and "" or slot9:GetBossHpRate() > 0.5 and "_1" or "_2")), true)
 
 				if slot7 ~= 1 then
 					if slot11 == "" then
@@ -599,7 +593,6 @@ slot0.willExit = function(slot0)
 	slot0:OverlayComponent(false)
 	slot0.stageView:Destroy()
 	slot0.upgradeView:Destroy()
-	slot0.loader:Clear()
 	uv0.super.willExit(slot0)
 end
 

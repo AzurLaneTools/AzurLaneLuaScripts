@@ -1004,6 +1004,10 @@ pg.base.world_chapter_colormask = {}
 			{
 				10085,
 				20021
+			},
+			{
+				10095,
+				20021
 			}
 		},
 		stage_chapter = {},
@@ -1216,6 +1220,10 @@ pg.base.world_chapter_colormask = {}
 			},
 			{
 				10084,
+				20020
+			},
+			{
+				10094,
 				20020
 			}
 		},
@@ -1451,6 +1459,10 @@ pg.base.world_chapter_colormask = {}
 			},
 			{
 				10083,
+				20020
+			},
+			{
+				10093,
 				20020
 			}
 		},
@@ -2185,6 +2197,10 @@ pg.base.world_chapter_colormask = {}
 			{
 				10082,
 				20020
+			},
+			{
+				10092,
+				20020
 			}
 		},
 		stage_chapter = {},
@@ -2410,6 +2426,10 @@ pg.base.world_chapter_colormask = {}
 			{
 				10081,
 				20020
+			},
+			{
+				10091,
+				20020
 			}
 		},
 		stage_chapter = {},
@@ -2524,6 +2544,10 @@ pg.base.world_chapter_colormask = {}
 			},
 			{
 				10080,
+				20020
+			},
+			{
+				10090,
 				20020
 			}
 		},
@@ -3678,6 +3702,10 @@ pg.base.world_chapter_colormask = {}
 			{
 				10088,
 				20021
+			},
+			{
+				10098,
+				20021
 			}
 		},
 		stage_chapter = {},
@@ -3789,6 +3817,10 @@ pg.base.world_chapter_colormask = {}
 			},
 			{
 				10086,
+				20021
+			},
+			{
+				10096,
 				20021
 			}
 		},
@@ -4013,6 +4045,10 @@ pg.base.world_chapter_colormask = {}
 			{
 				10087,
 				20021
+			},
+			{
+				10097,
+				20021
 			}
 		},
 		stage_chapter = {},
@@ -4131,6 +4167,10 @@ pg.base.world_chapter_colormask = {}
 			},
 			{
 				10089,
+				20022
+			},
+			{
+				10099,
 				20022
 			}
 		},

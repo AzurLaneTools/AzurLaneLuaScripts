@@ -38,7 +38,6 @@ slot0.init = function(slot0)
 	pg.ViewUtils.SetSortingOrder(slot0._map:Find("DOAhoushan_hailang"), slot2 - 2)
 
 	slot0.mgProxy = getProxy(MiniGameProxy)
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.didEnter = function(slot0)
@@ -117,7 +116,7 @@ slot0.UpdateView = function(slot0)
 	slot4 = getProxy(MiniGameProxy):GetHubByHubId(slot3:getConfig("config_id"))
 
 	assert(slot4)
-	slot0.loader:GetSpriteQuiet("ui/DOALinkIslandUI_atlas", tostring(slot4.usedtime or 0), slot0.map_shatanpaiqiu:Find("Digit"), true)
+	slot0._loader:GetImageSprite("ui/DOALinkIslandUI_atlas", tostring(slot4.usedtime or 0), slot0.map_shatanpaiqiu:Find("Digit"), true)
 
 	slot5 = slot1:getActivityById(ActivityConst.DOA_PT_ID)
 

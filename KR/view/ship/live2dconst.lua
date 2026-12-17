@@ -2,13 +2,60 @@ slot0 = class("Live2dConst")
 slot0.l2d_bound_open = false
 slot0.l2d_arm_32 = false
 slot0.PAINTING_BGM_VOLUME = "painting_bgm_volume"
+slot1 = {}
+
+slot2 = function(slot0)
+	if slot0 == 0 or slot0 ~= slot0 or slot0 == math.huge or slot0 == -math.huge then
+		return slot0
+	end
+
+	slot1, slot2 = math.frexp(slot0)
+
+	return math.ldexp(math.floor(slot1 * 16777216 + 0.5) / 16777216, slot2)
+end
+
+slot3 = function(slot0)
+	return slot0 >= 0 and math.floor(slot0) or math.ceil(slot0)
+end
+
+slot4 = function(slot0)
+	if uv0[slot0] == nil then
+		uv0[slot0] = PlayerPrefs.GetFloat(slot0)
+	end
+
+	return slot1
+end
+
+slot5 = function(slot0)
+	if uv0[slot0] == nil then
+		uv0[slot0] = PlayerPrefs.GetInt(slot0)
+	end
+
+	return slot1
+end
+
+slot6 = function(slot0, slot1)
+	PlayerPrefs.SetFloat(slot0, slot1)
+
+	uv0[slot0] = uv1(slot1)
+end
+
+slot7 = function(slot0, slot1)
+	PlayerPrefs.SetInt(slot0, slot1)
+
+	uv0[slot0] = uv1(slot1)
+end
+
+slot0.ClearPrefsCache = function()
+	uv0 = {}
+end
 
 slot0.SaveL2dIdle = function(slot0, slot1, slot2)
-	PlayerPrefs.SetInt(uv0.GetL2dIdleSaveName(slot0, slot1), slot2)
+	uv1(uv0.GetL2dIdleSaveName(slot0, slot1), slot2)
 end
 
 slot0.SaveL2dAction = function(slot0, slot1, slot2)
-	PlayerPrefs.SetInt(uv0.GetL2dActionSaveName(slot0, slot1), slot2)
+	uv1(uv0.GetL2dActionSaveName(slot0, slot1), slot2)
 end
 
 slot0.GetL2dIdleSaveName = function(slot0, slot1)
@@ -20,15 +67,15 @@ slot0.GetL2dActionSaveName = function(slot0, slot1)
 end
 
 slot0.GetL2dSaveData = function(slot0, slot1)
-	return PlayerPrefs.GetInt(uv0.GetL2dIdleSaveName(slot0, slot1)), PlayerPrefs.GetInt(uv0.GetL2dActionSaveName(slot0, slot1))
+	return uv1(uv0.GetL2dIdleSaveName(slot0, slot1)), uv1(uv0.GetL2dActionSaveName(slot0, slot1))
 end
 
 slot0.SaveDragData = function(slot0, slot1, slot2, slot3)
-	PlayerPrefs.SetFloat(uv0.GetDragSaveName(slot0, slot1, slot2), slot3)
+	uv1(uv0.GetDragSaveName(slot0, slot1, slot2), slot3)
 end
 
 slot0.GetDragData = function(slot0, slot1, slot2)
-	return PlayerPrefs.GetFloat(uv0.GetDragSaveName(slot0, slot1, slot2))
+	return uv1(uv0.GetDragSaveName(slot0, slot1, slot2))
 end
 
 slot0.GetDragSaveName = function(slot0, slot1, slot2)
@@ -36,11 +83,11 @@ slot0.GetDragSaveName = function(slot0, slot1, slot2)
 end
 
 slot0.SetDragActionIndex = function(slot0, slot1, slot2, slot3)
-	PlayerPrefs.SetInt(uv0.GetDragActionIndexName(slot0, slot1, slot2), slot3)
+	uv1(uv0.GetDragActionIndexName(slot0, slot1, slot2), slot3)
 end
 
 slot0.GetDragActionIndex = function(slot0, slot1, slot2)
-	if not PlayerPrefs.GetInt(uv0.GetDragActionIndexName(slot0, slot1, slot2)) or slot4 <= 0 then
+	if not uv1(uv0.GetDragActionIndexName(slot0, slot1, slot2)) or slot4 <= 0 then
 		slot4 = 1
 	end
 
@@ -65,7 +112,7 @@ slot0.SetRelationData = function(slot0, slot1, slot2, slot3)
 	for slot8 = 1, #uv0.RELATION_DRAG_NAME_LIST do
 		slot9 = uv0.RELATION_DRAG_NAME_LIST[slot8]
 
-		PlayerPrefs.SetFloat(slot4 .. slot9, slot3[slot9])
+		uv1(slot4 .. slot9, slot3[slot9])
 	end
 end
 
@@ -74,7 +121,8 @@ slot0.GetRelationData = function(slot0, slot1, slot2)
 	slot4 = {}
 
 	for slot8 = 1, #uv0.RELATION_DRAG_NAME_LIST do
-		slot4[slot9] = PlayerPrefs.GetFloat(slot3 .. uv0.RELATION_DRAG_NAME_LIST[slot8]) ~= nil and PlayerPrefs.GetFloat(slot10) or 0
+		slot9 = uv0.RELATION_DRAG_NAME_LIST[slot8]
+		slot4[slot9] = uv1(slot3 .. slot9)
 	end
 
 	return slot4
@@ -118,7 +166,7 @@ slot0.ClearLive2dSave = function(slot0, slot1)
 					slot10 = string.gsub(string.gsub(string.gsub(uv0.GetRelationName(), "%$1", slot7), "%$2", slot0), "%$3", slot14)
 
 					for slot14 = 1, #uv0.RELATION_DRAG_NAME_LIST do
-						PlayerPrefs.SetFloat(slot10 .. uv0.RELATION_DRAG_NAME_LIST[slot14], 0)
+						uv1(slot10 .. uv0.RELATION_DRAG_NAME_LIST[slot14], 0)
 					end
 				end
 			else
@@ -177,17 +225,17 @@ slot0.SaveL2dBgmVolume = function(slot0, slot1)
 		end
 
 		if ShipSkin.IsChangeSkin(slot0) and ShipSkin.GetChangeSkinNextId(slot0) or nil then
-			PlayerPrefs.SetFloat(Live2dConst.PAINTING_BGM_VOLUME .. "_" .. slot3, slot1)
+			uv0(Live2dConst.PAINTING_BGM_VOLUME .. "_" .. slot3, slot1)
 		end
 
-		PlayerPrefs.SetFloat(Live2dConst.PAINTING_BGM_VOLUME .. "_" .. slot0, slot1)
+		uv0(Live2dConst.PAINTING_BGM_VOLUME .. "_" .. slot0, slot1)
 	end
 end
 
 slot0.GetPaintingBgmVolume = function(slot0)
 	slot1 = 1
 
-	if PlayerPrefs.GetFloat(Live2dConst.PAINTING_BGM_VOLUME .. "_" .. slot0) ~= nil then
+	if uv0(Live2dConst.PAINTING_BGM_VOLUME .. "_" .. slot0) ~= nil then
 		slot1 = slot2
 	end
 

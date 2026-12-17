@@ -137,11 +137,17 @@ end
 
 slot0.UpdatePainting = function(slot0)
 	if slot0.bossMission:GetPainting() and slot2 ~= "" then
-		setGuildPaintingPrefab(slot0.paintingTF, slot2, "chuanwu", nil)
+		slot0._loader:GetPaintingPrefab({
+			slot0.paintingTF,
+			slot2,
+			"chuanwu",
+			nil,
+			"guildpainting/"
+		}, true, nil)
 	else
 		slot4 = slot1:GetEmenyId()
 
-		LoadSpriteAsync("guildboss/" .. slot4, function (slot0)
+		LoadSpriteAsync("guildboss/" .. slot4, "", function (slot0)
 			if uv0:CheckState(BaseSubView.STATES.DESTROY) then
 				return
 			end
@@ -155,7 +161,7 @@ slot0.UpdatePainting = function(slot0)
 		end)
 
 		slot5 = slot0.prefabTF:Find("name/Image"):GetComponent(typeof(Image))
-		slot5.sprite = GetSpriteFromAtlas("guildboss/name_" .. slot4, "")
+		slot5.sprite = LoadSprite("guildboss/name_" .. slot4, "")
 
 		slot5:SetNativeSize()
 	end

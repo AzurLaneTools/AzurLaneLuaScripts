@@ -297,8 +297,6 @@ slot2.ExitBattle = function(slot0)
 
 	slot0._timeScale = nil
 	slot0._timescalerCache = nil
-
-	gcAll(true)
 end
 
 slot2.Stop = function(slot0, slot1)

@@ -43,7 +43,7 @@ slot1 = function(slot0)
 				end
 
 				if uv3.resIcon then
-					LoadImageSpriteAsync(uv3.resIcon, slot2:Find("target/icon"), false)
+					LoadImageSpriteAsync(uv3.resIcon, "", slot2:Find("target/icon"), false)
 				end
 
 				setActive(slot2:Find("target/icon"), uv3.resIcon)

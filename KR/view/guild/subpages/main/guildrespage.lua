@@ -11,8 +11,9 @@ slot0.Load = function(slot0)
 
 	slot0._state = uv0.STATES.LOADING
 
+	slot0:setAutoLoaderRegister(true)
 	pg.UIMgr.GetInstance():LoadingOn()
-	slot0:Loaded(LoadAndInstantiateSync("UI", slot0:getUIName(), true, false))
+	slot0:Loaded(LoadAny("UI/" .. slot0:getUIName(), "", typeof(GameObject)))
 	slot0:Init()
 end
 
@@ -38,8 +39,8 @@ slot0.Update = function(slot0, slot1, slot2)
 
 	if slot0.faction ~= slot2:getFaction() then
 		slot4 = slot3 == GuildConst.FACTION_TYPE_BLHX and "blue" or "red"
-		slot0.contributionBg.sprite = GetSpriteFromAtlas("ui/GuildMainUI_atlas", "res_" .. slot4)
-		slot0.captailBg.sprite = GetSpriteFromAtlas("ui/GuildMainUI_atlas", "res_" .. slot4)
+		slot0.contributionBg.sprite = LoadSprite("ui/GuildMainUI_atlas", "res_" .. slot4)
+		slot0.captailBg.sprite = LoadSprite("ui/GuildMainUI_atlas", "res_" .. slot4)
 		slot0.faction = slot3
 	end
 end

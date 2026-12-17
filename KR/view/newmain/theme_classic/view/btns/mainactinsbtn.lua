@@ -30,7 +30,7 @@ slot0.OnInit = function(slot0)
 	slot0._tf.localScale = slot0.isScale and Vector3(0.85, 0.85, 1) or Vector3(1, 1, 1)
 
 	setAnchoredPosition(slot0._tf, {
-		x = slot0.isOverflow and slot0.initX - 200 or slot0.initX,
+		x = slot0.initX - 200 * slot0.isOverflow,
 		y = slot0.isScale and -950 or -752.5
 	})
 end

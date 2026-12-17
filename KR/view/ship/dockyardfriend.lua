@@ -59,7 +59,7 @@ end
 
 slot0.flush = function(slot0)
 	if slot0.shipVO then
-		LoadSpriteAsync("qicon/" .. slot0.shipVO:getPainting(), function (slot0)
+		LoadSpriteAsync("qicon/" .. slot0.shipVO:getPainting(), "", function (slot0)
 			uv0.iconTF.sprite = slot0
 		end)
 		setActive(slot0.propose, slot0.shipVO:ShowPropose())

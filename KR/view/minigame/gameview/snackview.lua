@@ -78,13 +78,6 @@ slot0.willExit = function(slot0)
 	if slot0.timer then
 		slot0.timer:Stop()
 	end
-
-	if slot0.prefab and slot0.model then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab, slot0.model)
-
-		slot0.prefab = nil
-		slot0.model = nil
-	end
 end
 
 slot0.findUI = function(slot0)
@@ -211,7 +204,7 @@ slot0.updateSDModel = function(slot0)
 
 	slot6:LoadingOn()
 
-	slot6 = PoolMgr.GetInstance()
+	slot6 = slot0._loader
 
 	slot6:GetSpineChar(slot4:getPrefab(), true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
@@ -239,7 +232,7 @@ slot0.updateSelectedList = function(slot0, slot1)
 		setActive(slot6:Find("Empty"), not slot10)
 
 		if slot10 then
-			setImageSprite(slot9, GetSpriteFromAtlas("ui/snackui_atlas", "snack_" .. slot10))
+			setImageSprite(slot9, LoadSprite("ui/snackui_atlas", "snack_" .. slot10))
 		end
 	end
 end
@@ -248,7 +241,7 @@ slot0.updateSnackList = function(slot0, slot1)
 	for slot5 = 1, uv0.Snack_Num do
 		slot6 = slot0.snackContainer:GetChild(slot5 - 1)
 
-		setImageSprite(slot6:Find("SnackImg"), GetSpriteFromAtlas("ui/snackui_atlas", "snack_" .. slot1[slot5]))
+		setImageSprite(slot6:Find("SnackImg"), LoadSprite("ui/snackui_atlas", "snack_" .. slot1[slot5]))
 		setActive(slot6:Find("SelectedTag"), false)
 
 		slot0.snackTFList[slot5] = slot6
@@ -267,7 +260,7 @@ slot0.updateSelectedOrderTag = function(slot0, slot1)
 		if slot1 then
 			setActive(slot7, false)
 		else
-			setImageSprite(slot7, GetSpriteFromAtlas("ui/snackui_atlas", "order_" .. table.indexof(slot0.selectedIDList, slot5, 1)))
+			setImageSprite(slot7, LoadSprite("ui/snackui_atlas", "order_" .. table.indexof(slot0.selectedIDList, slot5, 1)))
 		end
 	end
 end

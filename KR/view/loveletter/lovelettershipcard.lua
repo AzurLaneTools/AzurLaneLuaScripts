@@ -42,15 +42,15 @@ slot0.flush = function(slot0)
 
 		GetImageSpriteFromAtlasAsync("bg/star_level_card_" .. slot2, "", slot0.imageBg)
 
-		slot0.iconShip.sprite = GetSpriteFromAtlas("shipYardIcon/unknown", "")
+		slot0.iconShip.sprite = LoadSprite("shipYardIcon/unknown", "")
 
-		LoadSpriteAsync("shipYardIcon/" .. slot1:getPainting(slot0.showTrans), function (slot0)
+		LoadSpriteAsync("shipYardIcon/" .. slot1:getPainting(slot0.showTrans), "", function (slot0)
 			if uv0.iconShip then
 				uv0.iconShip.sprite = slot0
 			end
 		end)
 
-		slot0.iconType.sprite = GetSpriteFromAtlas("shiptype", shipType2print(slot1:getShipType(slot0.showTrans)))
+		slot0.iconType.sprite = LoadSprite("shiptype", shipType2print(slot1:getShipType(slot0.showTrans)))
 
 		setScrollText(slot0.labelName, slot1:getName(slot0.showTrans))
 		setShipCardFrame(slot0.shipFrameImg, slot2)

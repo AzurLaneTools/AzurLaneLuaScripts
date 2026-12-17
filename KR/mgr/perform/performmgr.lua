@@ -33,35 +33,40 @@ slot0.Init = function(slot0, slot1)
 end
 
 slot0.CheckLoad = function(slot0, slot1)
-	seriesAsync({
-		function (slot0)
-			if not uv0._go then
-				PoolMgr.GetInstance():GetUI("PerformUI", true, function (slot0)
-					uv0._go = slot0
-					uv0._tf = tf(uv0._go)
-					uv0.UIOverlay = GameObject.Find("Overlay/UIOverlay")
+	slot2 = {}
+	slot0.callbacks = slot0.callbacks or {}
 
-					uv0._go.transform:SetParent(uv0.UIOverlay.transform, false)
+	table.insert(slot0.callbacks, slot1)
 
-					uv0.cpkPlayer = CpkPerformPlayer.New(findTF(uv0._tf, "window_cpk"))
-					uv0.dialoguePlayer = DialoguePerformPlayer.New(findTF(uv0._tf, "window_dialogue"))
-					uv0.picturePlayer = PictruePerformPlayer.New(findTF(uv0._tf, "window_picture"))
-					uv0.storyPlayer = StoryPerformPlayer.New(findTF(uv0._tf, "window_story"))
+	if not slot0.request then
+		table.insert(slot2, function (slot0)
+			uv0.request = pg.AutoLoaderMgr.GetInstance():GetBaseLoader():GetPrefab("ui/PerformUI", "", true, function (slot0)
+				uv0._go = slot0
+				uv0._tf = tf(uv0._go)
+				uv0.UIOverlay = GameObject.Find("Overlay/UIOverlay")
 
-					setActive(uv0._go, false)
+				uv0._go.transform:SetParent(uv0.UIOverlay.transform, false)
 
-					uv0.status = uv1
+				uv0.cpkPlayer = CpkPerformPlayer.New(findTF(uv0._tf, "window_cpk"))
+				uv0.dialoguePlayer = DialoguePerformPlayer.New(findTF(uv0._tf, "window_dialogue"))
+				uv0.picturePlayer = PictruePerformPlayer.New(findTF(uv0._tf, "window_picture"))
+				uv0.storyPlayer = StoryPerformPlayer.New(findTF(uv0._tf, "window_story"))
 
-					uv2()
-				end)
-			else
-				slot0()
-			end
+				setActive(uv0._go, false)
+
+				uv0.status = uv1
+
+				uv2()
+			end)
+		end)
+	end
+
+	seriesAsync(slot2, function ()
+		for slot3, slot4 in ipairs(uv0.callbacks) do
+			existCall(slot4)
 		end
-	}, function ()
-		if uv0 then
-			uv0()
-		end
+
+		uv0.callbacks = {}
 	end)
 end
 
@@ -263,8 +268,16 @@ slot0.Hide = function(slot0)
 	slot0.status = uv0
 end
 
+slot0.ClearRequest = function(slot0)
+	if slot0.request then
+		pg.AutoLoaderMgr.GetInstance():GetBaseLoader():CancelRequest(slot0.request)
+
+		slot0.request = nil
+	end
+end
+
 slot0.Quit = function(slot0)
-	Object.Destroy(slot0._go)
+	slot0:ClearRequest()
 
 	slot0._go = nil
 	slot0._tf = nil

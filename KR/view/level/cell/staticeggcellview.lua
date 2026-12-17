@@ -31,9 +31,14 @@ slot2.Update = function(slot0)
 	end
 
 	if IsNil(slot0.go) then
-		slot4 = slot0:GetLoader()
+		if slot0.requestMain then
+			slot0:GetLoader():CancelRequest(slot0.requestMain)
 
-		slot4:GetPrefab("leveluiview/Tpl_Enemy", "Tpl_Enemy", function (slot0)
+			slot0.requestMain = nil
+		end
+
+		slot4 = slot0:GetLoader()
+		slot0.requestMain = slot4:GetPrefab("leveluiview/Tpl_Enemy", "Tpl_Enemy", true, function (slot0)
 			slot0.name = "enemy_" .. uv0.attachmentId
 			uv1.go = slot0
 			uv1.tf = tf(slot0)
@@ -47,7 +52,7 @@ slot2.Update = function(slot0)
 			uv1.buffer:SetNotifier(uv1)
 			uv1.buffer:ExcuteAll()
 			uv1:Update()
-		end, "Main")
+		end)
 
 		return
 	end
@@ -124,6 +129,12 @@ slot2.StopTween = function(slot0)
 end
 
 slot2.Clear = function(slot0)
+	if slot0.requestMain then
+		slot0:GetLoader():CancelRequest(slot0.requestMain)
+
+		slot0.requestMain = nil
+	end
+
 	slot0:StopTween()
 	slot0.buffer:Clear()
 

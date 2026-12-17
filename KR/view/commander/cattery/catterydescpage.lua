@@ -165,25 +165,31 @@ slot0.UpdateCatteryStyle = function(slot0)
 	slot2 = slot1:_GetStyle_()
 
 	if slot1:ExistCommander() then
-		slot0.styleIcon.sprite = GetSpriteFromAtlas("CatteryStyle/" .. slot2:GetName(slot1:IsDirty()), "")
+		slot0.styleIcon.sprite = LoadSprite("CatteryStyle/" .. slot2:GetName(slot1:IsDirty()), "")
 	else
-		slot0.styleIcon.sprite = GetSpriteFromAtlas("CatteryStyle/" .. slot2:GetName(false), "")
+		slot0.styleIcon.sprite = LoadSprite("CatteryStyle/" .. slot2:GetName(false), "")
 	end
 end
 
 slot0.PreviewCatteryStyle = function(slot0, slot1)
-	slot0.styleIcon.sprite = GetSpriteFromAtlas("CatteryStyle/" .. pg.commander_home_style[slot1].name, "")
+	slot0.styleIcon.sprite = LoadSprite("CatteryStyle/" .. pg.commander_home_style[slot1].name, "")
 end
 
 slot0.LoadChar = function(slot0, slot1)
 	slot0.painting = slot1:getPainting()
 
-	setCommanderPaintingPrefab(slot0.char, slot0.painting, "info")
+	slot0._loader:GetPaintingPrefab({
+		slot0.char,
+		slot0.painting,
+		"info",
+		nil,
+		"commanderpainting/"
+	}, false, nil)
 end
 
 slot0.ReturnChar = function(slot0)
 	if slot0.painting then
-		retCommanderPaintingPrefab(slot0.char, slot0.painting)
+		slot0._loader:RemoveInst(slot0.char)
 
 		slot0.painting = nil
 	end

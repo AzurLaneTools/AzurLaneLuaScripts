@@ -119,7 +119,7 @@ slot0.RegisterDataResponse = function(slot0)
 				return
 			end
 
-			slot0.loader:GetSpriteQuiet("ui/NewyearFestival2022UI_atlas", uv0 .. slot1, slot0["map_" .. uv0], true)
+			slot0._loader:GetImageSprite("ui/NewyearFestival2022UI_atlas", uv0 .. slot1, slot0["map_" .. uv0], true)
 
 			if not slot0["upper_" .. uv0] or IsNil(slot2:Find("level")) then
 				return
@@ -193,7 +193,7 @@ slot0.UpdateView = function(slot0)
 	slot0.Respones.yanhuaTip = uv0.IsMiniActNeedTip(ActivityConst.MINIGAME_FIREWORK_2022)
 	slot0.Respones.qiyuanwuTip = Shrine2022View.IsNeedShowTipWithoutActivityFinalReward()
 
-	setActive(slot0.btnPlayFirework, getProxy(MiniGameProxy):GetMiniGameData(36):GetRuntimeData("elements") and #slot7 >= 4 and slot7[4] == SummerFeastScene.GetCurrentDay() and not tobool(slot0.loader:GetRequestPackage("Firework")))
+	setActive(slot0.btnPlayFirework, getProxy(MiniGameProxy):GetMiniGameData(36):GetRuntimeData("elements") and #slot7 >= 4 and slot7[4] == SummerFeastScene.GetCurrentDay() and not tobool(slot0.requestFirework))
 	slot0:TryPlayStory()
 end
 
@@ -234,7 +234,13 @@ slot0.PlayFirework = function(slot0, slot1)
 	}
 	slot2 = UnityEngine.ParticleSystem.MinMaxGradient.New
 
-	slot0.loader:GetPrefab("ui/firework", "", function (slot0)
+	if slot0.requestFirework then
+		slot0._loader:CancelRequest(slot0.requestFirework)
+
+		slot0.requestFirework = nil
+	end
+
+	slot0.requestFirework = slot0._loader:GetPrefab("ui/firework", "", true, function (slot0)
 		slot1 = SummerFeastScene.Elements
 		tf(slot0):Find("Fire"):GetComponent("ParticleSystem").main.startColor = uv0(SummerFeastScene.TransformColor(slot1[uv1[1]].color))
 		tf(slot0):Find("Fire/par_small"):GetComponent("ParticleSystem").main.startColor = uv0(SummerFeastScene.TransformColor(slot1[uv1[2]].color))
@@ -247,10 +253,15 @@ slot0.PlayFirework = function(slot0, slot1)
 
 		pg.ViewUtils.SetSortingOrder(slot0, -1)
 		uv2:PlaySE()
-	end, "Firework")
-
+	end)
 	slot0.fireworkTimer = Timer.New(function ()
-		uv0.loader:GetPrefab("ui/firework", "", function (slot0)
+		if uv0.requestFirework2 then
+			uv0._loader:CancelRequest(uv0.requestFirework2)
+
+			uv0.requestFirework2 = nil
+		end
+
+		uv0.requestFirework2 = uv0._loader:GetPrefab("ui/firework", "", true, function (slot0)
 			slot1 = SummerFeastScene.Elements
 			tf(slot0):Find("Fire"):GetComponent("ParticleSystem").main.startColor = uv0(SummerFeastScene.TransformColor(slot1[uv1[1]].color))
 			tf(slot0):Find("Fire/par_small"):GetComponent("ParticleSystem").main.startColor = uv0(SummerFeastScene.TransformColor(slot1[uv1[2]].color))
@@ -260,13 +271,19 @@ slot0.PlayFirework = function(slot0, slot1)
 
 			slot0.transform.localPosition = Vector2(123, 110)
 			slot0.transform.localScale = Vector3(1.2, 1.2, 1.2)
-		end, "Firework2")
+		end)
 	end, 2)
 
 	slot0.fireworkTimer:Start()
 
 	slot0.fireworkTimer2 = Timer.New(function ()
-		uv0.loader:GetPrefab("ui/firework", "", function (slot0)
+		if uv0.requestFirework3 then
+			uv0._loader:CancelRequest(uv0.requestFirework3)
+
+			uv0.requestFirework3 = nil
+		end
+
+		uv0.requestFirework3 = uv0._loader:GetPrefab("ui/firework", "", true, function (slot0)
 			slot1 = SummerFeastScene.Elements
 			tf(slot0):Find("Fire"):GetComponent("ParticleSystem").main.startColor = uv0(SummerFeastScene.TransformColor(slot1[uv1[1]].color))
 			tf(slot0):Find("Fire/par_small"):GetComponent("ParticleSystem").main.startColor = uv0(SummerFeastScene.TransformColor(slot1[uv1[2]].color))
@@ -275,7 +292,7 @@ slot0.PlayFirework = function(slot0, slot1)
 			setParent(slot0, uv2._map)
 
 			slot0.transform.localPosition = Vector2(-465, -90)
-		end, "Firework3")
+		end)
 	end, 3)
 
 	slot0.fireworkTimer2:Start()
@@ -283,9 +300,24 @@ end
 
 slot0.ClearEffectFirework = function(slot0)
 	slot0:StopSE()
-	slot0.loader:ClearRequest("Firework")
-	slot0.loader:ClearRequest("Firework2")
-	slot0.loader:ClearRequest("Firework3")
+
+	if slot0.requestFirework then
+		slot0._loader:CancelRequest(slot0.requestFirework)
+
+		slot0.requestFirework = nil
+	end
+
+	if slot0.requestFirework2 then
+		slot0._loader:CancelRequest(slot0.requestFirework2)
+
+		slot0.requestFirework2 = nil
+	end
+
+	if slot0.requestFirework3 then
+		slot0._loader:CancelRequest(slot0.requestFirework3)
+
+		slot0.requestFirework3 = nil
+	end
 
 	if slot0.fireworkTimer then
 		slot0.fireworkTimer:Stop()

@@ -6,12 +6,17 @@ slot0.FADE_OUT_TIME = 0.5
 slot0.OnInit = function(slot0)
 	uv0.super.OnInit(slot0)
 
-	slot0.finishContainer = slot0.bg:Find("FinishContainer")
-	slot0.bubbleTF = slot0.bg:Find("Bubble")
-	slot0.bubbleText = slot0.bubbleTF:Find("Text")
+	slot1 = slot0.bg
+	slot0.finishContainer = slot1:Find("FinishContainer")
+	slot1 = slot0.bg
+	slot0.bubbleTF = slot1:Find("Bubble")
+	slot1 = slot0.bubbleTF
+	slot0.bubbleText = slot1:Find("Text")
 	slot0.bubbleCG = GetComponent(slot0.bubbleTF, "CanvasGroup")
-	slot0.sdContainer = slot0.bg:Find("SDcontainer")
-	slot0.sdBtn = slot0.bg:Find("SDBtn")
+	slot1 = slot0.bg
+	slot0.sdContainer = slot1:Find("SDcontainer")
+	slot1 = slot0.bg
+	slot0.sdBtn = slot1:Find("SDBtn")
 
 	onButton(slot0, slot0.sdBtn, function ()
 		if type({
@@ -44,13 +49,17 @@ slot0.OnInit = function(slot0)
 		end
 	end, SFX_PANEL)
 
-	slot0.boxTF = slot0._tf:Find("Box")
-	slot0.boxBG = slot0.boxTF:Find("BG")
-	slot0.boxText = slot0.boxTF:Find("Content/Text")
+	slot1 = slot0._tf
+	slot0.boxTF = slot1:Find("Box")
+	slot1 = slot0.boxTF
+	slot0.boxBG = slot1:Find("BG")
+	slot1 = slot0.boxTF
+	slot0.boxText = slot1:Find("Content/Text")
 
 	setText(slot0.boxText, i18n("valentinesday__shop_tip"))
 
-	slot0.confirmBtn = slot0.boxTF:Find("Content/Confirm")
+	slot1 = slot0.boxTF
+	slot0.confirmBtn = slot1:Find("Content/Confirm")
 	slot1 = slot0.boxTF
 	slot0.cancelBtn = slot1:Find("Content/Cancel")
 
@@ -81,17 +90,19 @@ slot0.OnInit = function(slot0)
 			"valentinesday__txt6_tip"
 		}
 	}
-	slot0.aniContainerTF = slot0.bg:Find("AniContainer")
+	slot1 = slot0.bg
+	slot0.aniContainerTF = slot1:Find("AniContainer")
 	slot0.sdName = slot0.sdNameList[math.random(#slot0.sdNameList)]
 	slot0.animChar = nil
+	slot1 = slot0._loader
 
-	GetSpineRequestPackage.New(slot0.sdName, function (slot0)
+	slot1:GetSpine(slot0.sdName, function (slot0)
 		uv0.animChar = slot0
 
 		uv0.animChar:SetParent(uv0.sdContainer)
 		uv0.animChar:SetLocalScale(Vector3.one)
 		uv0.animChar:SetAction("stand2", 0)
-	end):Start()
+	end)
 end
 
 slot0.OnFirstFlush = function(slot0)

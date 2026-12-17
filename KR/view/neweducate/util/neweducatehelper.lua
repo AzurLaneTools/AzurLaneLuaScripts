@@ -96,7 +96,7 @@ slot0.UpdateVectorItem = function(slot0, slot1, slot2)
 
 	slot4 = uv0.GetDropConfig(slot1)
 
-	LoadImageSpriteAsync("neweducateicon/" .. slot4.icon, slot0:Find("icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. slot4.icon, "", slot0:Find("icon"))
 	setText(slot0:Find("name"), slot4.name)
 	setText(slot0:Find("value"), (slot2 or "") .. slot1.number)
 
@@ -108,7 +108,7 @@ slot0.UpdateVectorItem = function(slot0, slot1, slot2)
 end
 
 slot0.UpdateItem = function(slot0, slot1)
-	LoadImageSpriteAsync("neweducateicon/" .. uv0.GetDropIcon(slot1), slot0:Find("frame/icon"))
+	LoadImageSpriteAsync("neweducateicon/" .. uv0.GetDropIcon(slot1), "", slot0:Find("frame/icon"))
 	setText(slot0:Find("frame/count_bg/count"), slot1.number)
 	setText(slot0:Find("name_bg/name"), shortenString(uv0.GetDropConfig(slot1).name, 5))
 

@@ -1,5 +1,4 @@
 slot0 = class("HelenaScenarioPage", import("view.activity.CorePage.CoreScenarioTemplatePage"))
-slot1 = import("Mgr/Pool/PoolPlural")
 slot0.LINE_COLOR = {
 	"75828c",
 	"23343f",

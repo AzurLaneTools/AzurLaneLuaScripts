@@ -8,7 +8,6 @@ slot0.OnInit = function(slot0)
 	slot0.scenario:SetCoreStoryPage(slot0)
 	slot0.scenario:RegisterView(slot0.coreActivityUI)
 
-	slot0.loader = AutoLoader.New()
 	slot0.mapGroup = {}
 	slot0.currentBG = nil
 end

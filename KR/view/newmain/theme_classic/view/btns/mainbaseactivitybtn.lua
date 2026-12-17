@@ -106,7 +106,7 @@ slot0.InitImage = function(slot0, slot1)
 
 	slot0.imgName = slot2
 
-	LoadSpriteAtlasAsync(slot0:ResPath() .. "/" .. slot2, "", function (slot0)
+	LoadSpriteAsync(slot0:ResPath() .. "/" .. slot2, "", function (slot0)
 		if IsNil(uv0.image) then
 			return
 		end
@@ -151,7 +151,8 @@ slot0.InitTipImage = function(slot0)
 end
 
 slot0.UpdatePosition = function(slot0, slot1)
-	slot0._tf.anchoredPosition = Vector2(slot0._tf.anchoredPosition.x, -150 - (slot1 - 1) * (slot0._tf.sizeDelta.y + -20), 0)
+	slot2 = math.max(slot1 - 5, 0)
+	slot0._tf.anchoredPosition = Vector2(-6 - 200 * slot2, -150 - (slot1 - slot2 - 1) * (slot0._tf.sizeDelta.y + -20), 0)
 end
 
 slot0.Clear = function(slot0)

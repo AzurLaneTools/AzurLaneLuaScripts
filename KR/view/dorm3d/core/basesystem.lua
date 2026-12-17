@@ -32,7 +32,7 @@ slot0.WrapContext = function(slot0, slot1)
 			return uv0:GetIKPointByName(slot0)
 		end,
 		GetLoader = function ()
-			return uv0.loader
+			return uv0._loader
 		end,
 		GetRoom = function ()
 			return uv0.room

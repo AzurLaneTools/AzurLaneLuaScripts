@@ -1,7 +1,7 @@
 slot0 = class("NewWorldBossResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
 
 slot0.UpdateGrade = function(slot0)
-	LoadImageSpriteAsync("battlescore/grade_label_clear", slot0.gradeTxt, false)
+	LoadImageSpriteAsync("battlescore/grade_label_clear", "", slot0.gradeTxt, false)
 	setActive(slot0.gradeIcon, false)
 	setActive(slot0.topPanel:Find("grade/label"), false)
 end
@@ -16,11 +16,10 @@ slot0.LoadBG = function(slot0, slot1)
 			return
 		end
 
-		slot1 = Object.Instantiate(slot0, uv0._tf)
+		setParent(slot0, uv0._tf)
+		slot0.transform:SetAsFirstSibling()
 
-		slot1.transform:SetAsFirstSibling()
-
-		uv0.effectTr = slot1.transform
+		uv0.effectTr = slot0.transform
 
 		if uv1 then
 			uv1()
@@ -40,7 +39,8 @@ slot0.UpdateCommanders = function(slot0, slot1)
 			return
 		end
 
-		uv0:UpdateOutput(Object.Instantiate(slot0, uv0.topPanel).transform)
+		setParent(slot0, uv0.topPanel)
+		uv0:UpdateOutput(slot0.transform)
 		uv1()
 	end)
 end

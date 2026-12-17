@@ -4,7 +4,7 @@ slot0.LoadProgressUI = function(slot0, slot1, slot2)
 	seriesAsync({
 		function (slot0)
 			slot2 = IslandAssetLoadDispatcher.Instance
-			uv0.progressLoadingId = slot2:Enqueue("ui/IslandSceneLoader", "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			uv0.progressLoadingId = slot2:Enqueue("ui/IslandSceneLoader", "", typeof(GameObject), function (slot0)
 				slot2 = FrameAsyncInstantiateManager.Instance
 				uv0.loadingInstID = slot2:EnqueueInstantiate(slot0, function (slot0)
 					setParent(slot0, pg.UIMgr.GetInstance().UIMain)
@@ -15,7 +15,7 @@ slot0.LoadProgressUI = function(slot0, slot1, slot2)
 					setActive(uv0.progressUI, true)
 					uv1()
 				end)
-			end), true, true)
+			end)
 		end,
 		function (slot0)
 			uv0:PlayFadeIn(slot0)

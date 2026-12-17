@@ -117,7 +117,7 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 			setActive(slot2:Find("icon"), slot4 and slot4 ~= 0)
 
 			if slot4 and slot4 ~= 0 then
-				LoadImageSpriteAsync("squareicon/" .. IslandShip.StaticGetPrefab(slot4), slot2:Find("icon"))
+				LoadImageSpriteAsync("squareicon/" .. IslandShip.StaticGetPrefab(slot4), "", slot2:Find("icon"))
 			end
 		end
 	end)
@@ -148,7 +148,7 @@ slot0.UpdateItem = function(slot0, slot1, slot2)
 
 		setText(slot2:Find("btns/prepare/Text"), string.format("%s(%d/%d)", i18n("island_manage_prepare"), slot10, slot9))
 		setText(slot2:Find("btns/end/Text"), string.format("%s(%d/%d)", i18n("island_manage_daily_cnt_tip"), slot10, slot9))
-		LoadImageSpriteAsync("island/islandrestaurant/" .. slot5:GetRankIcon(), slot2:Find("rank"), true)
+		LoadImageSpriteAsync("island/islandrestaurant/" .. slot5:GetRankIcon(), "", slot2:Find("rank"), true)
 		slot0:UpdataStatusInfo(slot2, slot5)
 	end
 end

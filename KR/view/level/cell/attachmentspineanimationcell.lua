@@ -10,6 +10,7 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.AnimIndex = nil
 	slot0.group = {}
 	slot0.timer = nil
+	slot0.requestDic = {}
 end
 
 slot0.GetOrder = function(slot0)
@@ -32,9 +33,16 @@ slot0.Set = function(slot0, slot1)
 		slot0:ResetCanvasOrder()
 	end
 
-	slot2 = slot0:GetLoader()
+	slot2 = nil
+	slot3 = slot0:GetLoader()
+	slot2 = slot3:GetSpine(slot1, function (slot0)
+		if uv0.requestDic.SD then
+			uv0:GetLoader():CancelRequest(uv0.requestDic.SD)
 
-	slot2:GetSpine(slot1, function (slot0)
+			uv0.requestDic.SD = nil
+		end
+
+		uv0.requestDic.SD = uv1
 		uv0.spineChar = slot0
 		uv0.model = slot0:GetModel()
 
@@ -42,7 +50,7 @@ slot0.Set = function(slot0, slot1)
 		slot0:SetAnchoredPosition(uv0.SDPosition)
 		slot0:SetLocalScale(uv0.SDScale)
 		uv0:PlayAction(uv0.AnimIndex)
-	end, "SD")
+	end)
 end
 
 slot0.SetRoutine = function(slot0, slot1)
@@ -73,7 +81,7 @@ slot0.PlayAction = function(slot0, slot1)
 
 	slot0.AnimIndex = slot1
 
-	if not slot0.loader or slot0.loader:GetLoadingRP("SD") or not slot0.spineChar then
+	if not slot0.spineChar then
 		return
 	end
 

@@ -119,9 +119,9 @@ end
 
 slot0.updateBottomTaskGroup = function(slot0, slot1)
 	slot2 = slot0.bottomTaskGroupTFs[slot1]
-	slot2:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/anniversaryui_atlas", "part" .. slot1)
+	slot2:GetComponent(typeof(Image)).sprite = LoadSprite("ui/anniversaryui_atlas", "part" .. slot1)
 	slot5 = slot2:Find("Image")
-	slot5:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/anniversaryui_atlas", "h_part" .. slot1)
+	slot5:GetComponent(typeof(Image)).sprite = LoadSprite("ui/anniversaryui_atlas", "h_part" .. slot1)
 
 	triggerToggle(slot2, _.all(slot0.configData[slot1], function (slot0)
 		return uv0:getTaskById(slot0) and slot1:isReceive()
@@ -139,7 +139,7 @@ end
 slot0.updateTaskGroup = function(slot0, slot1, slot2, slot3)
 	slot4 = slot1:Find("mask_lock")
 	slot5 = slot1:Find("mask_prev_unfinish")
-	slot1:Find("icon"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/anniversaryui_atlas", "lihui" .. slot2)
+	slot1:Find("icon"):GetComponent(typeof(Image)).sprite = LoadSprite("ui/anniversaryui_atlas", "lihui" .. slot2)
 	slot8 = false
 	slot9 = false
 
@@ -160,7 +160,7 @@ end
 
 slot0.updateTaskGroupDesc = function(slot0, slot1)
 	slot5 = nil
-	slot0.taskGroupDesc:Find("main/desc"):Find("Image"):GetComponent(typeof(Image)).sprite = (not slot0.titles[slot1] or slot0.titles[slot1]) and GetSpriteFromAtlas("ui/anniversaryui_atlas", "title" .. slot1)
+	slot0.taskGroupDesc:Find("main/desc"):Find("Image"):GetComponent(typeof(Image)).sprite = (not slot0.titles[slot1] or slot0.titles[slot1]) and LoadSprite("ui/anniversaryui_atlas", "title" .. slot1)
 	slot6 = slot0.taskGroupDesc:Find("main/task_list")
 
 	setText(slot3, i18n("anniversary_task_title_" .. slot1))

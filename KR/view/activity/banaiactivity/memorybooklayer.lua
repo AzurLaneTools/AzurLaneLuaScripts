@@ -373,7 +373,7 @@ slot0.GetMemorySprite = function(slot0, slot1, slot2)
 	if slot0.sprites[slot1 .. "_" .. slot2] then
 		return slot0.sprites[slot3]
 	else
-		slot4 = GetSpriteFromAtlas("puzzla/bg_2", slot3)
+		slot4 = LoadSprite("puzzla/bg_2", slot3)
 		slot0.sprites[slot3] = slot4
 
 		return slot4
@@ -400,7 +400,7 @@ slot0.updateAward = function(slot0, slot1)
 				id = slot3
 			})
 
-			GetSpriteFromAtlasAsync("furniture/" .. slot4:getConfig("picture"), "", function (slot0)
+			LoadSpriteAsync("furniture/" .. slot4:getConfig("picture"), "", function (slot0)
 				if uv0.exited then
 					return
 				end

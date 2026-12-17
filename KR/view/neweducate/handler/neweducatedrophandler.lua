@@ -9,7 +9,7 @@ slot0.Ctor = function(slot0, slot1)
 
 	slot0.dropUIList:make(function (slot0, slot1, slot2)
 		if slot0 == UIItemList.EventUpdate then
-			LoadImageSpriteAsync("neweducateicon/" .. (NewEducateHelper.GetDropConfig(uv0.drops[slot1 + 1]).icon or slot4.item_icon), slot2:Find("icon"))
+			LoadImageSpriteAsync("neweducateicon/" .. (NewEducateHelper.GetDropConfig(uv0.drops[slot1 + 1]).icon or slot4.item_icon), "", slot2:Find("icon"))
 			setText(slot2:Find("name"), slot4.name)
 
 			if slot3.number > 0 then
@@ -58,9 +58,9 @@ slot0.PlayPolaroid = function(slot0, slot1, slot2)
 	seriesAsync({
 		function (slot0)
 			slot1 = pg.child2_polaroid[uv0.id]
-			slot4 = uv1.polaroidTF
+			slot5 = uv1.polaroidTF
 
-			LoadImageSpriteAsync("neweducateicon/" .. slot1.pic, slot4:Find("content/mask/icon"), true)
+			LoadImageSpriteAsync("neweducateicon/" .. slot1.pic, "", slot5:Find("content/mask/icon"), true)
 
 			slot3 = uv1.polaroidTF
 

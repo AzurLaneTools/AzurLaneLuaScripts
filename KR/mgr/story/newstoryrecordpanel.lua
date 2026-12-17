@@ -18,17 +18,16 @@ end
 slot0.Load = function(slot0)
 	slot0.state = uv0
 	slot0.parentTF = slot0:GetParent()
-	slot1 = ResourceMgr.Inst
 
-	slot1:getAssetAsync("ui/" .. slot0:GetUIName(), "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		slot1 = Object.Instantiate(slot0, uv0.parentTF)
+	LoadAnyAsync("ui/" .. slot0:GetUIName(), "", nil, function (slot0)
+		setParent(slot0, uv0.parentTF)
 
 		if uv0:IsLoading() then
 			uv0.state = uv1
 
-			uv0:Init(slot1)
+			uv0:Init(slot0)
 		end
-	end), true, true)
+	end)
 end
 
 slot0.GetParent = function(slot0)

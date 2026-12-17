@@ -173,7 +173,7 @@ slot0.RefreshScroll = function(slot0)
 end
 
 slot0.RefreshUI = function(slot0)
-	setImageSprite(slot0.intimacyIcon, GetSpriteFromAtlas("energy", slot0.shipVO:getIntimacyIcon()), true)
+	setImageSprite(slot0.intimacyIcon, LoadSprite("energy", slot0.shipVO:getIntimacyIcon()), true)
 
 	slot1, slot2 = slot0.shipVO:getIntimacyDetail()
 
@@ -195,7 +195,7 @@ slot0.updatePreference = function(slot0)
 		setActive(slot11:Find("empty_star_tpl"), true)
 	end
 
-	setImageSprite(slot0.shipType, GetSpriteFromAtlas("shiptype", slot1:getShipType()), true)
+	setImageSprite(slot0.shipType, LoadSprite("shiptype", slot1:getShipType()), true)
 end
 
 slot0.OnGiftSuccess = function(slot0, slot1)

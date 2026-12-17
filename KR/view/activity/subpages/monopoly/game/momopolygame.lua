@@ -352,7 +352,7 @@ slot13 = function(slot0, slot1)
 			return Vector3(slot0.startPos.x + slot1 * slot0.offset.x + slot2 * slot0.offset.x, slot0.startPos.y + slot1 * slot0.offset.y + slot2 * -slot0.offset.y, 0)
 		end,
 		UpdateStyle = function (slot0)
-			slot0._img.sprite = GetSpriteFromAtlas("ui/activityuipage/monopolycar_atlas", slot0.cell.config.icon)
+			slot0._img.sprite = LoadSprite("ui/activityuipage/monopolycar_atlas", slot0.cell.config.icon)
 
 			slot0._img:SetNativeSize()
 		end,
@@ -491,6 +491,14 @@ slot0.SetUp = function(slot0, slot1, slot2)
 	slot0._tf = slot3
 	slot0._go = go(slot3)
 	slot0.models = {}
+	slot4 = ipairs
+	slot5 = slot0.requestList or {}
+
+	for slot7, slot8 in slot4(slot5) do
+		slot0._loader:CancelRequest(slot8)
+	end
+
+	slot0.requestList = {}
 
 	parallelAsync({
 		function (slot0)
@@ -498,13 +506,13 @@ slot0.SetUp = function(slot0, slot1, slot2)
 				configId = uv0,
 				skin_id = uv1
 			})
-			slot3 = PoolMgr.GetInstance()
+			slot5 = uv2._loader
 
-			slot3:GetSpineChar(slot1:getPrefab(), true, function (slot0)
+			table.insert(uv2.requestList, slot5:GetSpineChar(slot1:getPrefab(), true, function (slot0)
 				uv0.models[uv1.configId] = slot0
 
 				uv2()
-			end)
+			end))
 		end,
 		function (slot0)
 			onNextTick(slot0)
@@ -568,6 +576,7 @@ slot0.init = function(slot0)
 	slot0.advancecLabel = slot0._tf:Find("AD/rp_text/label")
 	slot0.advanceImage = slot0._tf:Find("AD/rp_text/sp_img")
 	slot0.advanceTxt = slot0._tf:Find("AD/rp_text/sp_img/Text"):GetComponent(typeof(Text))
+	slot0._loader = pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
 end
 
 slot0.updateNextRedPacketStep = function(slot0)
@@ -584,7 +593,7 @@ end
 
 slot0.updateValue = function(slot0, slot1)
 	if slot1 ~= 0 then
-		slot0.valueImg.sprite = GetSpriteFromAtlas("ui/activityuipage/monopoly_atlas", slot1)
+		slot0.valueImg.sprite = LoadSprite("ui/activityuipage/monopoly_atlas", slot1)
 
 		slot0.valueImg:SetNativeSize()
 	end
@@ -871,6 +880,17 @@ slot0.getTpl = function(slot0, slot1, slot2)
 end
 
 slot0.Destroy = function(slot0)
+	if slot0.requestList then
+		slot1 = ipairs
+		slot2 = slot0.requestList or {}
+
+		for slot4, slot5 in slot1(slot2) do
+			slot0._loader:CancelRequest(slot5)
+		end
+
+		slot0.requestList = nil
+	end
+
 	for slot4, slot5 in pairs(slot0.cellTFs) do
 		slot5:Dispose()
 	end

@@ -14,11 +14,9 @@ slot0.GetCardGameObjectById = function(slot0, slot1, slot2, slot3)
 		slot5 = pg.island_unit_item[pg.bar_card[slot1].unit_res].model
 
 		if slot3 then
-			slot2(Object.Instantiate(LoadAny(slot5, nil)))
+			slot2(LoadAny(slot5, nil))
 		else
-			LoadAnyAsync(slot5, "", nil, function (slot0)
-				uv0(Object.Instantiate(slot0))
-			end)
+			LoadAnyAsync(slot5, "", nil, slot2)
 		end
 	elseif IsNil(slot0.poolDic[slot1][1]) then
 		table.remove(slot0.poolDic[slot1], 1)

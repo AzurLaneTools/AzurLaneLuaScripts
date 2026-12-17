@@ -349,7 +349,7 @@ slot0.initDailyLevel = function(slot0, slot1)
 	end
 
 	slot5 = findTF(slot3, "icon")
-	slot6 = PoolMgr.GetInstance()
+	slot6 = slot0._loader
 
 	slot6:GetPrefab("dailyui/" .. slot2.pic, "", true, function (slot0)
 		slot0 = tf(slot0)

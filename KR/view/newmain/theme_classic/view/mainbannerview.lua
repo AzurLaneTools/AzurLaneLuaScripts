@@ -6,7 +6,6 @@ slot0.Ctor = function(slot0, slot1, slot2)
 	slot0.scrollSnap = BannerScrollRect.New(findTF(slot1, "mask/content"), findTF(slot1, "dots"))
 	slot0.downloadmgr = BulletinBoardMgr.Inst
 	slot0.rawImages = {}
-	slot0.prefabCaches = {}
 	slot0.imageTrs = {}
 end
 
@@ -88,9 +87,10 @@ slot0.UpdateItemImage = function(slot0, slot1, slot2)
 			slot5 = slot5 .. "_hx"
 		end
 
-		slot7 = pg.PoolMgr.GetInstance()
+		slot7 = slot0:GetLoader()
+		slot10 = slot0:GetLoader()
 
-		slot7:GetPrefab("MainUIBanner/" .. slot5, "", true, function (slot0)
+		slot7:RegisterInst(slot4, slot10:GetPrefab("MainUIBanner/" .. slot5, "", true, function (slot0)
 			setParent(slot0.transform, uv0)
 			onNextTick(function ()
 				uv0:LayoutBannerItem(uv1)
@@ -99,9 +99,7 @@ slot0.UpdateItemImage = function(slot0, slot1, slot2)
 			slot1 = slot0.transform:Find("Text")
 
 			setText(slot1, uv1:GetBannerShowTimeStr(uv2, uv1:IsImpactFont(slot1)))
-
-			uv1.prefabCaches[slot0] = uv3
-		end)
+		end))
 	end
 
 	slot0.imageTrs[slot4] = true
@@ -123,20 +121,10 @@ slot0.WhenRecycleBanner = function(slot0, slot1)
 end
 
 slot0.ReturnItemPrefabCache = function(slot0, slot1)
-	if IsNil(slot1) then
-		return
-	end
-
 	eachChild(slot1, function (slot0)
-		if uv0.prefabCaches[slot0.gameObject] then
-			uv0:WhenRecycleBanner(slot0.gameObject)
-			pg.PoolMgr.GetInstance():ReturnPrefab("MainUIBanner/" .. slot1, "", slot0.gameObject)
-
-			uv0.prefabCaches[slot0.gameObject] = nil
-		else
-			Destroy(slot0.gameObject)
-		end
+		uv0:WhenRecycleBanner(slot0.gameObject)
 	end)
+	slot0:GetLoader():RemoveInst(slot1)
 end
 
 slot1 = function(slot0)

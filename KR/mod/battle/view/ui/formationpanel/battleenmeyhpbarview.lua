@@ -74,7 +74,7 @@ slot1.SwitchTarget = function(slot0, slot1, slot2)
 	slot0:UpdateHpText(slot1)
 	slot0:SetIconType(slot1:GetTemplate().icon_type ~= 0)
 
-	slot0._typeIcon.sprite = GetSpriteFromAtlas("shiptype", shipType2Battleprint(uv0.Battle.BattleDataFunction.GetEnemyTypeDataByType(slot1:GetTemplate().type).type))
+	slot0._typeIcon.sprite = LoadSprite("shiptype", shipType2Battleprint(uv0.Battle.BattleDataFunction.GetEnemyTypeDataByType(slot1:GetTemplate().type).type))
 
 	slot0._typeIcon:SetNativeSize()
 	changeToScrollText(slot0._nameTF, slot1._tmpData.name)

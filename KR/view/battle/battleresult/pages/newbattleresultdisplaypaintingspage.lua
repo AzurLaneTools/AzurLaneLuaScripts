@@ -106,7 +106,6 @@ slot0.InitSubFleetShips = function(slot0, slot1)
 	for slot7 = 1, #slot2 - uv0 do
 		if slot0.slots[slot7] then
 			slot0:RevertPainting(slot0.slots[slot7])
-			retPaintingPrefab(slot0.slots[slot7]:Find("mask/painting"), slot2[slot7]:getPainting())
 		end
 	end
 
@@ -122,8 +121,12 @@ slot0.InitSubFleetShips = function(slot0, slot1)
 		slot9.localPosition = slot0:GetExpandPosition(#slot2, slot8)
 
 		table.insert(slot4, function (slot0)
-			setPaintingPrefabAsync(uv0:Find("mask/painting"), uv1:getPainting(), "biandui", slot0)
-			uv2:AdjustPainting(uv0, uv1)
+			uv0._loader:GetPaintingPrefab({
+				uv1:Find("mask/painting"),
+				uv2:getPainting(),
+				"biandui"
+			}, true, slot0)
+			uv0:AdjustPainting(uv1, uv2)
 		end)
 	end
 
@@ -313,7 +316,11 @@ slot0.InitMainFleetShips = function(slot0, slot1)
 				return
 			end
 
-			setPaintingPrefabAsync(uv1:Find("mask/painting"), uv2:getPainting(), "biandui", slot0)
+			uv0._loader:GetPaintingPrefab({
+				uv1:Find("mask/painting"),
+				uv2:getPainting(),
+				"biandui"
+			}, true, slot0)
 			uv0:AdjustPainting(uv1, uv2)
 		end)
 	end
@@ -356,7 +363,6 @@ slot0.OnDestroy = function(slot0)
 	for slot5, slot6 in slot2(slot3) do
 		if slot6 and slot6:Find("mask/painting") and slot1[slot5] and slot7:Find("fitter").childCount > 0 then
 			slot0:RevertPainting(slot6)
-			retPaintingPrefab(slot7, slot1[slot5]:getPainting())
 		end
 
 		if slot6 and LeanTween.isTweening(slot6.gameObject) then

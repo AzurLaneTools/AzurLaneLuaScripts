@@ -17,8 +17,6 @@ slot0.OnInit = function(slot0)
 	slot0.scenario:SetCoreStoryPage(slot0)
 	slot0.scenario:RegisterView(slot0.coreActivityUI)
 
-	slot0.loader = AutoLoader.New()
-	slot0.mapGroup = {}
 	slot0.currentBG = nil
 
 	setText(slot0.task_bg:Find("Text"), i18n("Outpost_20250904_Progress"))
@@ -88,18 +86,8 @@ slot0.SwitchBG = function(slot0, slot1, slot2, slot3)
 
 	slot0.currentBG = slot1
 
-	for slot7, slot8 in ipairs(slot0.mapGroup) do
-		slot0.loader:ClearRequest(slot8)
-	end
-
-	table.clear(slot0.mapGroup)
-
-	slot4 = slot0.loader
-
-	table.insert(slot0.mapGroup, slot4:GetSpriteDirect("bg/" .. slot1[1].BG, "", function (slot0)
-		setImageSprite(uv0.bg, slot0)
-		SetActive(uv0.bg, true)
-	end))
+	SetActive(slot0.bg, true)
+	slot0._loader:GetImageSprite("bg/" .. slot1[1].BG, "", slot0.bg, false)
 end
 
 slot0.ShowScenarioLayer = function(slot0, slot1)

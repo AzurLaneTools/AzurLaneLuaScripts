@@ -61,15 +61,20 @@ end
 
 slot0.didEnter = function(slot0)
 	slot0:OverlayPanel(slot0._tf, {})
-	setPaintingPrefabAsync(slot0.uiPaintingTf, pg.ship_skin_template[900284].painting, "chuanwu", nil, {
-		skinID = 900284
-	})
+	slot0._loader:GetPaintingPrefab({
+		slot0.uiPaintingTf,
+		pg.ship_skin_template[900284].painting,
+		"chuanwu",
+		[6] = {
+			skinID = 900284
+		}
+	}, true, nil)
 	slot0:OnSwitchBtn(uv0.TASK_TYPE.DAILY)
 end
 
 slot0.willExit = function(slot0)
 	slot0:UnOverlayPanel(slot0._tf)
-	retPaintingPrefab(slot0.uiPaintingTf, pg.ship_skin_template[900284].painting)
+	slot0._loader:RemoveInst(slot0.uiPaintingTf)
 
 	slot0.uiLScroll.onInitItem = nil
 	slot0.uiLScroll.onUpdateItem = nil

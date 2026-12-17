@@ -35,7 +35,7 @@ slot0.OPTION_LIST = {
 }
 
 slot0.Init = function(slot0, slot1)
-	LoadAndInstantiateAsync("ui", "RepairNewUI", function (slot0)
+	LoadAnyAsync("ui/RepairNewUI", "", typeof(GameObject), function (slot0)
 		uv0:InitUI(slot0)
 		uv1()
 	end, true, true)

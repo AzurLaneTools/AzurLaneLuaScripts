@@ -287,7 +287,7 @@ slot0.InitStoryNodes = function(slot0)
 				x = slot6,
 				y = slot7
 			})
-			setImageSprite(slot2:Find("type"), GetSpriteFromAtlas("ui/otherworldmapui_atlas", slot5:GetIconName()))
+			setImageSprite(slot2:Find("type"), LoadSprite("ui/otherworldmapui_atlas", slot5:GetIconName()))
 			setText(slot2:Find("title"), slot5:GetName())
 			onButton(uv0, slot2, function ()
 				if uv0.eventAct:CheckTrigger(uv1) then
@@ -310,7 +310,7 @@ slot0.InitStoryNodes = function(slot0)
 			slot4 = slot4:GetEventById(slot3)
 			slot2.name = slot3
 
-			setImageSprite(slot2:Find("type"), GetSpriteFromAtlas("ui/otherworldmapui_atlas", slot4:GetIconName()))
+			setImageSprite(slot2:Find("type"), LoadSprite("ui/otherworldmapui_atlas", slot4:GetIconName()))
 			onButton(uv0, slot2, function ()
 				uv0:FocusNode(uv0.eventIds[uv1])
 			end, SFX_PANEL)
@@ -818,9 +818,9 @@ slot0.PlaySwithAnim = function(slot0, slot1)
 	seriesAsync({
 		function (slot0)
 			if not uv0.swithAnimTF then
-				slot1 = PoolMgr.GetInstance()
+				slot1 = uv0._loader
 
-				slot1:GetUI("OtherworldCoverUI", true, function (slot0)
+				slot1:GetPrefab("ui/OtherworldCoverUI", "", true, function (slot0)
 					uv0.swithAnimTF = slot0.transform
 
 					setParent(uv0.swithAnimTF, uv0._tf, false)

@@ -179,18 +179,11 @@ slot0.FlushChar = function(slot0, slot1, slot2)
 	slot0:ReturnChar()
 
 	slot0.prefabName = slot1
-	slot3 = PoolMgr.GetInstance()
-
-	slot3:GetSpineChar(slot1, true, function (slot0)
-		if uv0.prefabName ~= uv1 then
-			PoolMgr.GetInstance():ReturnSpineChar(uv1, slot0)
-
-			return
-		end
-
+	slot3 = slot0._loader
+	slot0.requestChar = slot3:GetSpineChar(slot1, true, function (slot0)
 		uv0.spineChar = tf(slot0)
 
-		if pg.skinshop_spine_scale[uv2] then
+		if pg.skinshop_spine_scale[uv1] then
 			uv0.spineChar.localScale = Vector3(slot1.skinshop_scale, slot1.skinshop_scale, 1)
 		else
 			uv0.spineChar.localScale = Vector3(0.9, 0.9, 1)
@@ -237,8 +230,8 @@ slot0.FlushPaintingToggle = function(slot0)
 			slot3 = 9
 		end
 
-		LoadImageSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot3) .. "_off", slot0.dynamicToggle)
-		LoadImageSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot3), slot0.dynamicToggle:Find("select"))
+		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot3) .. "_off", slot0.dynamicToggle)
+		LoadImageSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(slot3), slot0.dynamicToggle:Find("select"))
 	end
 
 	if slot0.isToggleDynamic and not slot2 then
@@ -458,10 +451,10 @@ slot0.LoadMeshPainting = function(slot0, slot1)
 	slot6 = pg.UIMgr.GetInstance()
 
 	slot6:LoadingOn()
+	assert(not slot0.requestPaint)
 
-	slot6 = PoolMgr.GetInstance()
-
-	slot6:GetPainting(slot4, true, function (slot0)
+	slot6 = slot0._loader
+	slot0.requestPaint = slot6:GetPainting(slot4, true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 		setParent(slot0, uv0, false)
 		ShipExpressionHelper.SetExpression(uv0:GetChild(0), uv1)
@@ -478,10 +471,16 @@ slot0.ClearMeshPainting = function(slot0)
 	slot1 = slot0.paintingTF:Find("fitter")
 
 	if slot0.paintingName and slot1.childCount > 0 then
-		PoolMgr.GetInstance():ReturnPainting(slot0.paintingName, slot1:GetChild(0).gameObject)
+		slot2 = slot1:GetChild(0).gameObject
 	end
 
 	slot0.paintingName = nil
+
+	if slot0.requestPaint then
+		slot0._loader:CancelRequest(slot0.requestPaint)
+
+		slot0.requestPaint = nil
+	end
 end
 
 slot0.LoadL2dPainting = function(slot0)
@@ -667,10 +666,15 @@ end
 slot0.ReturnChar = function(slot0)
 	if not IsNil(slot0.spineChar) then
 		slot0.spineChar.gameObject:GetComponent("SpineAnimUI"):SetActionCallBack(nil)
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefabName, slot0.spineChar.gameObject)
 
 		slot0.spineChar = nil
 		slot0.prefabName = nil
+	end
+
+	if slot0.requestChar then
+		slot0._loader:CancelRequest(slot0.requestChar)
+
+		slot0.requestChar = nil
 	end
 end
 
@@ -691,7 +695,7 @@ slot0.FlushTag = function(slot0)
 		if slot0 == UIItemList.EventUpdate then
 			slot3 = uv0[slot1 + 1]
 
-			LoadSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(uv0[slot1 + 1]), function (slot0)
+			LoadSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(uv0[slot1 + 1]), function (slot0)
 				if uv0.exited then
 					return
 				end

@@ -200,8 +200,8 @@ slot0.updateSiteItem = function(slot0, slot1, slot2)
 	slot3 = slot0.config[slot0.siteIdList[slot1 + 1]]
 	slot2.name = slot3.id
 
-	LoadImageSpriteAsync("educatesite/" .. slot3.icon, slot2:Find("icon"), true)
-	LoadImageSpriteAsync("educatesite/" .. slot3.name_pic, slot2:Find("name"), true)
+	LoadImageSpriteAsync("educatesite/" .. slot3.icon, "", slot2:Find("icon"), true)
+	LoadImageSpriteAsync("educatesite/" .. slot3.name_pic, "", slot2:Find("name"), true)
 
 	slot4 = getProxy(EducateProxy)
 

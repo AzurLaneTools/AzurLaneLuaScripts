@@ -158,11 +158,13 @@ slot0.LoadFrame = function(slot0, slot1, slot2, slot3)
 	end
 
 	slot9 = slot0.selectFrameId
-	slot10 = ResourceMgr.Inst
 
-	slot10:getAssetAsync("ui/" .. slot4.frameTfName, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("ui/" .. slot4.frameTfName, "", nil, function (slot0)
 		uv0.loadingDic[uv1] = false
-		uv0.frameDic[uv1] = Object.Instantiate(slot0, uv0.photoAdapter).transform
+
+		setParent(slot0, uv0.photoAdapter)
+
+		uv0.frameDic[uv1] = slot0.transform
 
 		if uv0.selectFrameId == uv1 then
 			uv2(slot1)
@@ -183,7 +185,7 @@ slot0.LoadFrame = function(slot0, slot1, slot2, slot3)
 		end
 
 		uv2(slot1)
-	end), true, true)
+	end)
 end
 
 slot0.TakePhoto = function(slot0, slot1, slot2, slot3, slot4)

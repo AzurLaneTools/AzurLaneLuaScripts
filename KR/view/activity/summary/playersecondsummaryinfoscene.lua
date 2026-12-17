@@ -4,6 +4,10 @@ slot0.getUIName = function(slot0)
 	return "PlayerSecondSummaryUI"
 end
 
+slot0.loaderInfo = function(slot0)
+	return "summary", AutoLoader
+end
+
 slot0.setActivity = function(slot0, slot1)
 	slot0.activityVO = slot1
 end

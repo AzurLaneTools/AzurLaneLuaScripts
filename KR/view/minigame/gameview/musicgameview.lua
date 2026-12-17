@@ -68,6 +68,7 @@ slot0.init = function(slot0)
 	slot0.piece_nowl_aloneflag = false
 	slot0.piece_nowr_aloneflag = false
 	slot0.SDmodel = {}
+	slot0.requestSD = {}
 	slot0.SDmodel_idolflag = false
 	slot0.musicgame_nowtime = 0
 	slot0.musicgame_lasttime = 0
@@ -101,7 +102,7 @@ slot0.init = function(slot0)
 	slot0.selectview = slot0._tf:Find("Selectview")
 	slot1 = findTF(slot0.selectview, "bg")
 
-	LoadSpriteAtlasAsync("ui/minigameui/musicgameother_atlas", "selectbg", function (slot0)
+	LoadSpriteAsync("ui/minigameui/musicgameother_atlas", "selectbg", function (slot0)
 		GetComponent(uv0, typeof(Image)).sprite = slot0
 
 		setActive(uv0, true)
@@ -194,7 +195,7 @@ slot0.didEnter = function(slot0)
 		uv0.game_playingflag = false
 
 		uv0:effect_play("nothing")
-		LoadSpriteAtlasAsync("ui/minigameui/musicgameother_atlas", "pause_" .. uv0.musicData.picture, function (slot0)
+		LoadSpriteAsync("ui/minigameui/musicgameother_atlas", "pause_" .. uv0.musicData.picture, function (slot0)
 			setImageSprite(uv0.pauseview:Find("bottom/song"), slot0, true)
 		end)
 		GetComponent(uv0.pauseview:Find("bottom/img"), typeof(Image)):SetNativeSize()
@@ -330,25 +331,23 @@ slot0.updateBg = function(slot0)
 
 	if slot0.bgGo and slot0.bgName then
 		slot0:dynamicBgHandler(slot0.bgGo)
-		PoolMgr.GetInstance():ReturnUI(slot0.bgName, slot0.bgGo)
+
+		if slot0.requestBg then
+			slot0._loader:CancelRequest(slot0.requestBg)
+
+			slot0.requestBg = nil
+		end
 	end
 
 	slot0.bgName = "musicgamebg" .. slot0.musicBg
 	slot0.isLoading = true
-	slot2 = PoolMgr.GetInstance()
-
-	slot2:GetUI("" .. slot0.bgName, true, function (slot0)
+	slot2 = slot0._loader
+	slot0.requestBg = slot2:GetPrefab("ui/" .. slot0.bgName, "", true, function (slot0)
 		uv0.bgGo = slot0
+		uv0.isLoading = false
 
-		if uv0.isLoading == false then
-			uv0:dynamicBgHandler(uv0.bgGo)
-			PoolMgr.GetInstance():ReturnUI(uv1, uv0.bgGo)
-		else
-			uv0.isLoading = false
-
-			setParent(uv0.bgGo, uv0.bg)
-			setActive(uv0.bgGo, true)
-		end
+		setParent(uv0.bgGo, uv0.bg)
+		setActive(uv0.bgGo, true)
 	end)
 end
 
@@ -382,11 +381,6 @@ end
 
 slot0.willExit = function(slot0)
 	slot0.isLoading = false
-
-	if slot0.bgGo and slot0.bgName then
-		slot0:dynamicBgHandler(slot0.bgGo)
-		PoolMgr.GetInstance():ReturnUI(slot0.bgName, slot0.bgGo)
-	end
 
 	if slot0.timer then
 		if slot0.timer.running then
@@ -456,7 +450,7 @@ slot0.willExit = function(slot0)
 	slot0.piece_nowr = {}
 
 	if slot0.painting then
-		retPaintingPrefab(slot0.scoreview:Find("paint"), slot0.painting)
+		slot0._loader:RemoveInst(slot0.scoreview:Find("paint"))
 
 		slot0.painting = nil
 	end
@@ -489,14 +483,14 @@ slot0.willExit = function(slot0)
 end
 
 slot0.clearSDModel = function(slot0)
-	if not slot0.SDmodel or not slot0.SDname or slot0.SDname == "" or slot0.SDname == "none" then
-		return
+	for slot4, slot5 in pairs(slot0.requestSD) do
+		slot0._loader:CancelRequest(slot5)
 	end
 
-	for slot4 = 1, #slot0.SDmodel do
-		if slot0.SDmodel[slot4] then
-			PoolMgr.GetInstance():ReturnSpineChar(slot0.SDname[slot4], slot0.SDmodel[slot4])
-		end
+	slot0.requestSD = {}
+
+	if not slot0.SDmodel or not slot0.SDname or slot0.SDname == "" or slot0.SDname == "none" then
+		return
 	end
 
 	slot0.SDmodel = {}
@@ -715,7 +709,7 @@ slot0.loadSDModel = function(slot0, slot1)
 			slot9 = slot8
 
 			if slot0.musicData.ships[slot8] and slot0.musicData.ships[slot8] ~= "" and slot0.musicData.ships[slot8] ~= "none" then
-				LoadSpriteAtlasAsync("ui/minigameui/musicgameother_atlas", "light" .. slot0.musicLight, function (slot0)
+				LoadSpriteAsync("ui/minigameui/musicgameother_atlas", "light" .. slot0.musicLight, function (slot0)
 					setActive(findTF(uv0._tf, "Spinelist/" .. uv1 .. "/light"), true)
 					setImageSprite(findTF(uv0._tf, "Spinelist/" .. uv1 .. "/light"), slot0, true)
 				end)
@@ -729,9 +723,8 @@ slot0.loadSDModel = function(slot0, slot1)
 
 	slot5:LoadingOff()
 
-	slot5 = PoolMgr.GetInstance()
-
-	slot5:GetSpineChar(slot0.SDname[slot1], true, function (slot0)
+	slot6 = slot0._loader
+	slot0.requestSD[slot1] = slot6:GetSpineChar(slot0.SDname[slot1], true, function (slot0)
 		uv0.SDmodel[uv1] = slot0
 		tf(slot0).localScale = Vector3(1, 1, 1)
 
@@ -1412,7 +1405,7 @@ slot0.Firstshow = function(slot0, slot1, slot2, slot3)
 	slot0.count = 0
 
 	setActive(slot1, true)
-	LoadSpriteAtlasAsync("ui/minigameui/musicgameother_atlas", "help1", function (slot0)
+	LoadSpriteAsync("ui/minigameui/musicgameother_atlas", "help1", function (slot0)
 		GetComponent(findTF(uv0.firstview, "num/img1"), typeof(Image)).sprite = slot0
 	end)
 
@@ -1420,7 +1413,7 @@ slot0.Firstshow = function(slot0, slot1, slot2, slot3)
 		GetComponent(findTF(uv0.firstview, "num/img2"), typeof(Image)).sprite = slot0
 	end
 
-	LoadSpriteAtlasAsync("ui/minigameui/musicgameother_atlas", "help2", slot7)
+	LoadSpriteAsync("ui/minigameui/musicgameother_atlas", "help2", slot7)
 
 	for slot7 = 1, 2 do
 		setActive(findTF(slot1, "num/img" .. slot7), slot7 == slot3 and true or false)
@@ -1536,7 +1529,7 @@ slot0.locadScoreView = function(slot0)
 	slot6 = 0
 
 	setImageColor(findTF(slot0.scoreview, "bg"), Color(0, slot6, 0))
-	LoadSpriteAtlasAsync("ui/minigameui/musicgameother_atlas", "scoreBg" .. slot0.musicBg, function (slot0)
+	LoadSpriteAsync("ui/minigameui/musicgameother_atlas", "scoreBg" .. slot0.musicBg, function (slot0)
 		if uv0 then
 			GetComponent(uv0, typeof(Image)).sprite = slot0
 
@@ -1563,7 +1556,7 @@ slot0.locadScoreView = function(slot0)
 	slot5 = slot0.game_music
 
 	if slot0.painting then
-		retPaintingPrefab(slot0.scoreview:Find("paint"), slot0.painting)
+		slot0._loader:RemoveInst(slot0.scoreview:Find("paint"))
 	end
 
 	slot6 = {}
@@ -1584,11 +1577,19 @@ slot0.locadScoreView = function(slot0)
 			isShowBox = false,
 			paintingNameList = slot8,
 			finishFunc = function ()
-				setPaintingPrefabAsync(uv0.scoreview:Find("paint"), uv0.painting, "mainNormal")
+				uv0._loader:GetPaintingPrefab({
+					uv0.scoreview:Find("paint"),
+					uv0.painting,
+					"mainNormal"
+				}, true, nil)
 			end
 		})
 	else
-		setPaintingPrefabAsync(slot0.scoreview:Find("paint"), slot0.painting, "mainNormal")
+		slot0._loader:GetPaintingPrefab({
+			slot0.scoreview:Find("paint"),
+			slot0.painting,
+			"mainNormal"
+		}, true, nil)
 	end
 
 	setActive(slot0.scoreUIContent:Find("scoreImg/square/easy"), slot4 == 1)
@@ -1688,7 +1689,7 @@ slot0.locadScoreView = function(slot0)
 		uv0:setScoceview_pj("e")
 
 		if uv0.painting then
-			retPaintingPrefab(uv0.scoreview:Find("paint"), uv0.painting)
+			uv0._loader:RemoveInst(uv0.scoreview:Find("paint"))
 
 			uv0.painting = nil
 		end
@@ -1713,7 +1714,7 @@ slot0.locadScoreView = function(slot0)
 		uv0:setScoceview_pj("e")
 
 		if uv0.painting then
-			retPaintingPrefab(uv0.scoreview:Find("paint"), uv0.painting)
+			uv0._loader:RemoveInst(uv0.scoreview:Find("paint"))
 
 			uv0.painting = nil
 		end

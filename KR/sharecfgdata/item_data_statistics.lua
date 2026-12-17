@@ -55267,7 +55267,7 @@ _G.pg.base.item_data_statistics[40145] = {
 
 _G.pg.base.item_data_statistics[40146] = {
 	open_directly = 1,
-	name = "설레는 진료 특별 패키지",
+	name = "너서리 팩",
 	type = 17,
 	display = "한정 스킨과 서약의 반지 획득 가능",
 	other_resource_cost = "[]",
@@ -117380,6 +117380,80 @@ _G.pg.base.item_data_statistics[81452] = {
 			1,
 			14,
 			60
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81463] = {
+	open_directly = 1,
+	name = "러브 엔젤 콜",
+	type = 17,
+	display = "지휘관공, 기다렸어요. 이곳은 사랑의 천사가 만든 비밀스러운 공간이자 연인들만을 위한 특별한 영역…… 여기에 들어오셨다는 건, 즉…… 지휘관공의 마음은 이제 시마카제의 것이라는 거죠♪ 에헤헤♡",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daofeng_8",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908112",
+	id = 81463,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			301296,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81464] = {
+	open_directly = 1,
+	name = "하얀 날개의 기도",
+	type = 17,
+	display = "주인님께서 깊은 숲을 헤쳐 나가더라도 별일없이 무사하게 다이도의 곁에 도착하시기를…… 아, 주인님? 방금 주인님을 위해 기도를 올리고 있었는데, 설마 정말로 주인님께서 나타나실 줄은……",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "SquareIcon/daiduo_3",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "908113",
+	id = 81464,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			7,
+			202042,
+			1
 		}
 	},
 	price = {},

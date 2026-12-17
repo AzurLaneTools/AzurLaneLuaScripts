@@ -139,7 +139,7 @@ slot0.init = function(slot0)
 			setActive(slot2:Find("icon"), not slot4)
 
 			if not slot4 then
-				LoadImageSpriteAsync(pg.activity_chasing_skill[slot3].icon, slot2:Find("icon"))
+				LoadImageSpriteAsync(pg.activity_chasing_skill[slot3].icon, "", slot2:Find("icon"))
 			end
 
 			setActive(slot2:Find("Text"), false)
@@ -460,7 +460,7 @@ slot0.UpdateShipTpl = function(slot0, slot1, slot2)
 	setActive(slot2:Find("recommend"), table.contains(slot0.recommendIds, slot3))
 	setActive(slot2:Find("sel"), slot3 == slot0.slotShipIds[slot0.selSlot])
 	setActive(slot2:Find("occupy"), table.contains(slot0.slotShipIds, slot3))
-	LoadImageSpriteAsync(slot4.sd_avatar, slot2:Find("icon"))
+	LoadImageSpriteAsync(slot4.sd_avatar, "", slot2:Find("icon"))
 
 	slot6 = slot2:Find("speed/Text")
 
@@ -523,7 +523,7 @@ slot0.UpdateShipViewWithShipOrSlot = function(slot0)
 		setActive(slot5:Find("ship"), slot0.slotShipIds[slot4] ~= 0)
 
 		if slot0.slotShipIds[slot4] ~= 0 then
-			LoadImageSpriteAsync(uv0[slot0.slotShipIds[slot4]].sd_avatar, slot5:Find("ship/Image"))
+			LoadImageSpriteAsync(uv0[slot0.slotShipIds[slot4]].sd_avatar, "", slot5:Find("ship/Image"))
 		end
 	end
 end

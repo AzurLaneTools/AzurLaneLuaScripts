@@ -118,8 +118,6 @@ slot0.init = function(slot0)
 	slot0.cardList.onReturnItem = function(slot0, slot1)
 		uv0:onReturnCard(slot0, slot1)
 	end
-
-	slot0._loader = AutoLoader.New()
 end
 
 slot0.checkTrophyVisible = function(slot0, slot1, slot2, slot3)
@@ -202,11 +200,10 @@ slot0.updateTrophyReminderMaterial = function(slot0, slot1)
 	if checkABExist("artresource/effect/xunzhang/materials/" .. slot2) then
 		slot5 = slot0._loader
 
-		slot5:LoadBundle(slot4, function (slot0)
-			slot1 = slot0:LoadAssetSync(uv0, typeof(Material), false, false)
-			uv1._trophyMatCache[uv0] = slot1
+		slot5:GetAsset(slot4, tostring(slot2), typeof(Material), true, function (slot0)
+			uv0._trophyMatCache[uv1] = slot0
 
-			uv2:SetTrophyReminderMaterial(slot1)
+			uv2:SetTrophyReminderMaterial(slot0)
 		end)
 	end
 end
@@ -491,7 +488,6 @@ slot0.onBackPressed = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	slot0._loader:Clear()
 	pg.EasyRedDotMgr.GetInstance():UnRegisterRedDot(slot0.toggleLoveLetter:Find("tip"))
 
 	slot3 = slot0.rtCountLevelPanel

@@ -43,7 +43,7 @@ slot0.Show = function(slot0, slot1)
 
 	SetParent(slot0._tf, pg.UIMgr.GetInstance().OverlayMain)
 
-	slot0.btnImg.sprite = GetSpriteFromAtlas("ui/SculptureUI_atlas", slot1.yes_text or "btn_confrim")
+	slot0.btnImg.sprite = LoadSprite("ui/SculptureUI_atlas", slot1.yes_text or "btn_confrim")
 
 	if slot1.effect then
 		slot0:LoadEffect()
@@ -66,16 +66,16 @@ slot0.LoadEffect = function(slot0)
 	slot1 = "liwucaijian_caidai"
 
 	if not slot0.effectGo then
-		slot2 = ResourceMgr.Inst
-
-		slot2:getAssetAsync("ui/" .. slot1, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+		LoadAnyAsync("ui/" .. slot1, "", nil, function (slot0)
 			if uv0.exited then
 				return
 			end
 
-			uv0.effectGo = Object.Instantiate(slot0, uv0._tf)
+			setParent(slot0, uv0.frame)
+
+			uv0.effectGo = slot0
 			uv0.effectGo.name = uv1
-		end), true, true)
+		end)
 	else
 		setActive(slot0.effectGo, false)
 		setActive(slot0.effectGo, true)

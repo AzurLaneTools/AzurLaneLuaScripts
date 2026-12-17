@@ -10,6 +10,10 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.view = slot1
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("island", AutoLoader)
+end
+
 slot0.IsSelfIsland = function(slot0)
 	return slot0.view:IsSelfIsland()
 end

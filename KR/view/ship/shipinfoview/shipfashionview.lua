@@ -271,29 +271,21 @@ slot0.UpdateFashionDetail = function(slot0, slot1)
 	end
 
 	if slot2.prefab ~= slot1.prefab then
-		if not IsNil(slot2.character:Find(slot2.prefab)) then
-			PoolMgr.GetInstance():ReturnSpineChar(slot2.prefab, slot4.gameObject)
-		end
-
 		slot2.prefab = slot1.prefab
-		slot0.spineChar = SpineAnimChar.New()
-		slot6 = slot0.spineChar
+		slot5 = slot0._loader
 
-		slot6:SetPaint(slot2.prefab)
+		slot5:RemoveInst(slot2.character)
 
-		slot6 = slot0.spineChar
+		slot5 = slot0._loader
+		slot8 = slot0._loader
 
-		slot6:Load(true, function (slot0)
-			if uv0.prefab ~= uv1 then
-				slot0:Dispose()
-			else
-				slot0:SetName(uv1)
-				slot0:SetLocalPosition(Vector3.zero)
-				slot0:SetLocalScale(Vector3(0.5, 0.5, 1))
-				slot0:SetParent(uv0.character)
-				slot0:SetAction(uv2.show_skin or "stand", 0)
-			end
-		end)
+		slot5:RegisterInst(slot2.character, slot8:GetSpine(slot2.prefab, function (slot0)
+			slot0:SetName(uv0)
+			slot0:SetLocalPosition(Vector3.zero)
+			slot0:SetLocalScale(Vector3(0.5, 0.5, 1))
+			slot0:SetParent(uv1.character)
+			slot0:SetAction(uv2.show_skin or "stand", 0)
+		end))
 	end
 
 	slot6 = slot1.shop_id > 0 and ShopConst.GetShopConfig(slot1.shop_id) or nil
@@ -402,13 +394,7 @@ slot0.OnDestroy = function(slot0)
 	setParent(slot0.phantomBtn, slot0._tf)
 
 	if slot0.fashionDetailWrapper then
-		slot1 = slot0.fashionDetailWrapper
-
-		if slot1.character:Find(slot1.prefab) and slot0.spineChar then
-			slot0.spineChar:Dispose()
-
-			slot0.spineChar = nil
-		end
+		slot0._loader:RemoveInst(slot0.fashionDetailWrapper.character)
 	end
 
 	slot0.fashionDetailWrapper = nil

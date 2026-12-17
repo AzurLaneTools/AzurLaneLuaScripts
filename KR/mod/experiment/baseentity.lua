@@ -35,6 +35,10 @@ slot1 = {
 	end
 }
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetAutoLoader("world", AutoLoader)
+end
+
 slot0.Ctor = function(slot0, ...)
 	uv0.super.Ctor(slot0)
 	rawset(slot0, "fields", {})

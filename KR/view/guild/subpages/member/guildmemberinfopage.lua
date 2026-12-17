@@ -90,32 +90,24 @@ slot0.Flush = function(slot0, slot1)
 	slot2 = slot0.guildVO
 	slot3 = slot0.memberVO
 	slot0.infonameTF.text = slot3.name
-	slot4 = AttireFrame.attireFrameRes(slot3, slot3.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot3.propose)
+	slot5 = slot3
 
-	PoolMgr.GetInstance():GetPrefab("IconFrame/" .. slot4, slot4, true, function (slot0)
-		if IsNil(uv0._tf) then
-			return
-		end
+	slot0._loader:RegisterInst(slot0.circle, slot0._loader:GetPrefab("IconFrame/" .. AttireFrame.attireFrameRes(slot5, slot3.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot3.propose), "", true, function (slot0)
+		slot0.name = uv0
+		findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
 
-		if uv0.circle then
-			slot0.name = uv1
-			findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
-
-			setParent(slot0, uv0.circle, false)
-		else
-			PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. uv1, uv1, slot0)
-		end
-	end)
+		setParent(slot0, uv1.circle, false)
+	end))
 	LoadSpriteAsync("qicon/" .. Ship.New({
 		configId = slot3.icon,
 		skin_id = slot3.skinId
-	}):getPainting(), function (slot0)
+	}):getPainting(), "", function (slot0)
 		if not IsNil(uv0.infoiconTF) then
 			uv0.infoiconTF.sprite = slot0
 		end
 	end)
 
-	slot0.infoduty.sprite = GetSpriteFromAtlas("dutyicon", "icon_" .. slot3.duty)
+	slot0.infoduty.sprite = LoadSprite("dutyicon", "icon_" .. slot3.duty)
 
 	for slot12 = slot0.infostarsTF.childCount, pg.ship_data_statistics[slot3.icon].star - 1 do
 		cloneTplTo(slot0.infostarTF, slot0.infostarsTF)

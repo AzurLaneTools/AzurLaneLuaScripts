@@ -139,7 +139,7 @@ slot0.LoadTransitionAsset = function(slot0, slot1, slot2)
 
 	slot5 = slot0:GetLoader()
 
-	slot5:LoadReference(slot4, "", typeof(UnityEngine.Playables.PlayableAsset), function (slot0)
+	slot5:GetAsset(slot4, "", typeof(UnityEngine.Playables.PlayableAsset), true, function (slot0)
 		assert(slot0, "CarWash transition asset load failed: " .. tostring(uv0))
 
 		uv1.transitionAssets[uv2] = slot0

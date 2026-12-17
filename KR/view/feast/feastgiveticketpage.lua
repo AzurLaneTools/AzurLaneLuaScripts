@@ -35,7 +35,7 @@ slot0.ClearBindEvents = function(slot0)
 end
 
 slot0.LoadItem = function(slot0, slot1, slot2)
-	GetSpriteFromAtlasAsync("ui/FeastInvitation_atlas", "res_icon", function (slot0)
+	LoadSpriteAsync("ui/FeastInvitation_atlas", "res_icon", function (slot0)
 		slot1 = uv0.giftTr:GetComponent(typeof(Image))
 		slot1.sprite = slot0
 

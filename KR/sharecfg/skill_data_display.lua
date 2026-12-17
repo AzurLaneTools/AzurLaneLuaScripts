@@ -4199,6 +4199,15 @@ pg.skill_data_display.all = {
 	1013072,
 	1019170,
 	1019171,
+	1011331,
+	1011332,
+	1011333,
+	1011810,
+	1011811,
+	1011812,
+	1011813,
+	1013101,
+	1013102,
 	1012311,
 	1012312,
 	1012500,
@@ -4296,7 +4305,11 @@ pg.skill_data_display.all = {
 	1090493,
 	1090494,
 	1090495,
-	1090511
+	1090511,
+	1090520,
+	1090522,
+	1090523,
+	1090530
 }
 pg.base = pg.base or {}
 pg.base.skill_data_display = {}
@@ -21164,6 +21177,44 @@ end)()
 		id = 1019171,
 		name = "키타카제류·일절참+"
 	}
+	pg.base.skill_data_display[1011331] = {
+		id = 1011331,
+		name = "영광 드높은 1번함+"
+	}
+	pg.base.skill_data_display[1011332] = {
+		id = 1011332,
+		name = "영광 드높은 1번함+"
+	}
+	pg.base.skill_data_display[1011333] = {
+		id = 1011333,
+		name = "영광 드높은 1번함+"
+	}
+	pg.base.skill_data_display[1011810] = {
+		id = 1011810,
+		name = "임전필승 +"
+	}
+	pg.base.skill_data_display[1011811] = {
+		id = 1011811,
+		name = "임전필승 +"
+	}
+end)()
+(function ()
+	pg.base.skill_data_display[1011812] = {
+		id = 1011812,
+		name = "임전필승 +"
+	}
+	pg.base.skill_data_display[1011813] = {
+		id = 1011813,
+		name = "임전필승 +"
+	}
+	pg.base.skill_data_display[1013101] = {
+		id = 1013101,
+		name = "Flame-HEAT-Wing+"
+	}
+	pg.base.skill_data_display[1013102] = {
+		id = 1013102,
+		name = "Flame-HEAT-Wing+"
+	}
 	pg.base.skill_data_display[1012311] = {
 		id = 1012311,
 		name = "파이어 컨트롤 시스템+"
@@ -21184,8 +21235,6 @@ end)()
 		id = 1012502,
 		name = "도전자의 포효+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090020] = {
 		id = 1090020,
 		name = "화력전개·카를스루에"
@@ -21550,6 +21599,8 @@ end)()
 		id = 1090494,
 		name = "장전 지령·펜사콜라"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090495] = {
 		id = 1090495,
 		name = "장전 지령·펜사콜라"
@@ -21557,5 +21608,21 @@ end)()
 	pg.base.skill_data_display[1090511] = {
 		id = 1090511,
 		name = "울프팩 - U-73"
+	}
+	pg.base.skill_data_display[1090520] = {
+		id = 1090520,
+		name = "울프팩 - U-522"
+	}
+	pg.base.skill_data_display[1090522] = {
+		id = 1090522,
+		name = "울프팩 - U-522"
+	}
+	pg.base.skill_data_display[1090523] = {
+		id = 1090523,
+		name = "울프팩 - U-522"
+	}
+	pg.base.skill_data_display[1090530] = {
+		id = 1090530,
+		name = "포술 지휘·선봉·런던"
 	}
 end)()

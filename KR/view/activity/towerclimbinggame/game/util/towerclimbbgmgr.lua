@@ -153,6 +153,10 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.tr = slot1
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Init = function(slot0, slot1, slot2)
 	uv0.bgMaps = uv1[slot1]
 
@@ -271,7 +275,7 @@ slot0.GetBg = function(slot0, slot1)
 end
 
 slot0.LoadImage = function(slot0, slot1, slot2)
-	LoadSpriteAtlasAsync("clutter/towerclimbing_bg" .. slot1, nil, function (slot0)
+	LoadSpriteAsync("clutter/towerclimbing_bg" .. slot1, nil, function (slot0)
 		uv0(slot0)
 	end)
 end
@@ -280,33 +284,28 @@ slot0.LoadEffect = function(slot0, slot1, slot2)
 	if uv0.effects[tonumber(slot1)] then
 		for slot7, slot8 in ipairs(slot3) do
 			slot10 = slot8[2]
-			slot11 = PoolMgr.GetInstance()
+			slot11 = slot0:GetLoader()
 
-			slot11:GetUI(slot8[1], true, function (slot0)
-				if not uv0.list then
-					PoolMgr.GetInstance():ReturnUI(uv1, slot0)
-				else
-					slot0.name = uv1
+			slot11:RemoveInst(slot2)
 
-					SetParent(slot0, uv2)
+			slot11 = slot0:GetLoader()
+			slot14 = slot0:GetLoader()
 
-					slot0.transform.anchoredPosition3D = Vector3(uv3[1], uv3[2], -200)
+			slot11:RegisterInst(slot2, slot14:GetPrefab("ui/" .. slot8[1], "", true, function (slot0)
+				slot0.name = uv0
 
-					setActive(slot0, true)
-				end
-			end)
+				SetParent(slot0, uv1)
+
+				slot0.transform.anchoredPosition3D = Vector3(uv2[1], uv2[2], -200)
+
+				setActive(slot0, true)
+			end))
 		end
 	end
 end
 
 slot0.ReturnEffect = function(slot0, slot1)
-	if slot1.childCount > 0 then
-		for slot6 = 1, slot2 do
-			slot7 = slot1:GetChild(slot6 - 1)
-
-			PoolMgr.GetInstance():ReturnUI(slot7.name, slot7.gameObject)
-		end
-	end
+	slot0:GetLoader():RemoveInst(slot1)
 end
 
 slot0.Clear = function(slot0)

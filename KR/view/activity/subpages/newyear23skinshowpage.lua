@@ -35,7 +35,7 @@ slot0.OnFirstFlush = function(slot0)
 
 	slot0.index = 1
 
-	GetSpriteFromAtlasAsync("clutter/newyear23skinshowpage_" .. slot0.showList[slot0.index], "", function (slot0)
+	LoadSpriteAsync("clutter/newyear23skinshowpage_" .. slot0.showList[slot0.index], "", function (slot0)
 		if uv0._state == uv1.STATES.DESTROY then
 			return
 		end
@@ -56,7 +56,7 @@ slot0.DelayCall = function(slot0)
 	table.insert(slot1, function (slot0)
 		uv0.index = uv0.index % #uv0.showList + 1
 
-		GetSpriteFromAtlasAsync("clutter/newyear23skinshowpage_" .. uv0.showList[uv0.index], "", function (slot0)
+		LoadSpriteAsync("clutter/newyear23skinshowpage_" .. uv0.showList[uv0.index], "", function (slot0)
 			if uv0._state == uv1.STATES.DESTROY then
 				return
 			end

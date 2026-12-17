@@ -57,7 +57,7 @@ slot0.OnUpdate = function(slot0)
 	end
 
 	if slot2 then
-		GetSpriteFromAtlasAsync("ui/WorldBossUI_atlas", slot2, function (slot0)
+		LoadSpriteAsync("ui/WorldBossUI_atlas", slot2, function (slot0)
 			uv0.sprite = slot0
 		end)
 		slot0.noItem:GetComponent(typeof(Image)):SetNativeSize()

@@ -56,7 +56,8 @@ slot0.OnFirstFlush = function(slot0)
 	slot0.sdContainer = slot0.bg:Find("sdcontainer")
 	slot0.sdSpine = nil
 	slot0.sdName = slot0.GetRandomName()
-	slot0.sdSpineLRQ = GetSpineRequestPackage.New(slot0.sdName, function (slot0)
+
+	slot0._loader:GetSpine(slot0.sdName, function (slot0)
 		SetParent(slot0, uv0.sdContainer)
 
 		uv0.sdSpine = slot0
@@ -65,9 +66,8 @@ slot0.OnFirstFlush = function(slot0)
 		if uv0.sdSpine:GetComponent("SpineAnimUI") then
 			slot1:SetAction(uv1.SpineCharActionName, 0)
 		end
+	end)
 
-		uv0.sdSpineLRQ = nil
-	end):Start()
 	slot0.shopSpine = slot0.bg:Find("shop/shop")
 	slot0.shopAnim = slot0.shopSpine:GetComponent("SpineAnimUI")
 	slot0.shopGraphic = slot0.shopSpine:GetComponent("SkeletonGraphic")
@@ -119,17 +119,8 @@ slot0.GetRandomName = function()
 end
 
 slot0.OnDestroy = function(slot0)
-	if slot0.sdSpineLRQ then
-		slot0.sdSpineLRQ:Stop()
-
-		slot0.sdSpineLRQ = nil
-	end
-
 	if slot0.sdSpine then
 		slot0.sdSpine.transform.localScale = Vector3.one
-
-		pg.PoolMgr.GetInstance():ReturnSpineChar(slot0.sdName, slot0.sdSpine)
-
 		slot0.sdSpine = nil
 		slot0.sdName = nil
 	end

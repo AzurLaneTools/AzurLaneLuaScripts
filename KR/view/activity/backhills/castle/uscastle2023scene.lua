@@ -165,9 +165,9 @@ slot0.PlayerOneFirework = function(slot0)
 			end
 		end, uv0.EffectRecycleTime, 1):Start()
 	else
-		slot5 = slot0.loader
+		slot5 = slot0._loader
 
-		slot5:GetPrefab("ui/" .. slot2, "", function (slot0)
+		slot5:GetPrefab("ui/" .. slot2, "", true, function (slot0)
 			pg.ViewUtils.SetSortingOrder(slot0, 1)
 
 			slot0.name = uv0

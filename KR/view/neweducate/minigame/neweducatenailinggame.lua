@@ -151,9 +151,8 @@ end
 slot0.LoadCharSD = function(slot0)
 	slot1 = getProxy(NewEducateProxy)
 	slot1 = slot1:GetCurChar()
-	slot2 = PoolMgr.GetInstance()
-
-	slot2:GetSpineChar(slot1:getConfig("spine_char").minigame_face, true, function (slot0)
+	slot2 = slot0._loader
+	slot0.requestChar = slot2:GetSpineChar(slot1:getConfig("spine_char").minigame_face, true, function (slot0)
 		uv0.charName = uv1
 		uv0.charModel = slot0
 		tf(slot0).localScale = Vector3(1, 1, 1)
@@ -361,9 +360,13 @@ slot0._Hide = function(slot0)
 
 	slot0.downTweenId = nil
 
-	if slot0.charName and slot0.charModel then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.charName, slot0.charModel)
+	if slot0.requestChar then
+		slot0._loader:CancelRequest(slot0.requestChar)
 
+		slot0.requestChar = nil
+	end
+
+	if slot0.charName and slot0.charModel then
 		slot0.charName = nil
 		slot0.charModel = nil
 	end

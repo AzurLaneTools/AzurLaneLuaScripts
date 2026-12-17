@@ -27,6 +27,10 @@ slot0.getUIName = function(slot0)
 	return "WorldUI"
 end
 
+slot0.loaderInfo = function(slot0)
+	return "world", AutoLoader
+end
+
 slot0.getBGM = function(slot0)
 	slot1 = {}
 
@@ -464,14 +468,6 @@ slot0.init = function(slot0)
 	end)
 	setActive(slot0.rtClickStop, false)
 
-	slot0.resAtlas = WorldResource.New()
-
-	slot0.resAtlas:setParent(slot0.rtTopAtlas:Find("resources"), false)
-
-	slot0.resMap = WorldResource.New()
-
-	slot0.resMap:setParent(slot0.rtTopMap:Find("resources"), false)
-
 	slot0.wsPool = WSPool.New()
 	slot3 = slot0._tf
 
@@ -525,6 +521,14 @@ slot0.init = function(slot0)
 end
 
 slot0.InitSubView = function(slot0)
+	slot0.resAtlas = WorldResource.New(slot0.rtTopAtlas:Find("resources"), slot0.event)
+
+	slot0.resAtlas:ExecuteAction("Show")
+
+	slot0.resMap = WorldResource.New(slot0.rtTopMap:Find("resources"), slot0.event)
+
+	slot0.resMap:ExecuteAction("Show")
+
 	slot0.rtPanelList = slot0._tf:Find("panel_list")
 	slot0.svOrderPanel = SVOrderPanel.New(slot0.rtPanelList, slot0.event, {
 		wsPool = slot0.wsPool
@@ -740,6 +744,14 @@ slot0.willExit = function(slot0)
 	slot0.svBossProgress:Destroy()
 	slot0.svDelegatePanel:Destroy()
 	slot0.svSingleDelegatePanel:Destroy()
+	slot0.resAtlas:Destroy()
+
+	slot0.resAtlas = nil
+
+	slot0.resMap:Destroy()
+
+	slot0.resMap = nil
+
 	slot0:DisposeAtlas()
 	slot0:DisposeAtlasUI()
 	slot0:DisposeMap()
@@ -764,14 +776,6 @@ slot0.willExit = function(slot0)
 
 	slot0.wsMapCamera = nil
 
-	slot0.resAtlas:exit()
-
-	slot0.resAtlas = nil
-
-	slot0.resMap:exit()
-
-	slot0.resMap = nil
-
 	slot0:VerifyMapOp()
 	slot0:OpDispose()
 	WSCommand.Unbind(slot0)
@@ -781,8 +785,8 @@ end
 slot0.SetPlayer = function(slot0, slot1)
 	slot0.player = slot1
 
-	slot0.resAtlas:setPlayer(slot0.player)
-	slot0.resMap:setPlayer(slot0.player)
+	slot0.resAtlas:ActionInvoke("setPlayer", slot0.player)
+	slot0.resMap:ActionInvoke("setPlayer", slot0.player)
 end
 
 slot0.AddWorldListener = function(slot0)
@@ -2301,7 +2305,7 @@ slot0.DisplayEnv = function(slot0, slot1)
 			}, slot0)
 		end)
 		table.insert(slot3, function (slot0)
-			GetSpriteFromAtlasAsync("world/map/" .. uv0, uv0, function (slot0)
+			LoadSpriteAsync("world/map/" .. uv0, uv0, function (slot0)
 				setImageSprite(uv0.rtEnvBG, slot0)
 
 				return uv1()
@@ -2335,9 +2339,7 @@ slot0.BuildCutInAnim = function(slot0, slot1, slot2)
 			}, slot0)
 		end)
 		table.insert(slot3, function (slot0)
-			slot1 = PoolMgr.GetInstance()
-
-			slot1:GetUI(uv0, true, function (slot0)
+			LoadAnyAsync("ui/" .. uv0, "", typeof(GameObject), function (slot0)
 				slot0:SetActive(false)
 
 				uv0.tfAnim = tf(slot0)

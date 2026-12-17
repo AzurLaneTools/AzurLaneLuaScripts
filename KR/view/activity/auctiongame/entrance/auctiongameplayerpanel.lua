@@ -38,7 +38,7 @@ slot0.Init = function(slot0)
 		id = slot6:getConfig("config_client").itemID
 	})
 
-	LoadSpriteAsync(slot9:getIcon(), function (slot0)
+	LoadSpriteAsync(slot9:getIcon(), "", function (slot0)
 		if not IsNil(uv0.uiCurrencyIcon) then
 			uv0.uiCurrencyIcon.sprite = slot0
 		end

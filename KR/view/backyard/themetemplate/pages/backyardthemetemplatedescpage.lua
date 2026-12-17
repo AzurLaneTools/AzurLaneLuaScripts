@@ -168,7 +168,7 @@ slot0.UpdatePlayer = function(slot0)
 		slot4 = slot0.template
 		slot0.timeTxt.text = i18n("backyard_theme_upload_time") .. slot4:GetUploadTime()
 
-		LoadSpriteAsync("qicon/" .. slot1:getPainting(), function (slot0)
+		LoadSpriteAsync("qicon/" .. slot1:getPainting(), "", function (slot0)
 			if IsNil(uv0.icon) then
 				return
 			end
@@ -176,15 +176,14 @@ slot0.UpdatePlayer = function(slot0)
 			uv0.icon.sprite = slot0
 		end)
 
-		if slot0.preLoadIcon then
-			slot2 = slot0.preLoadIcon.name
+		if slot0.request then
+			slot0._loader:CancelRequest(slot0.request)
 
-			PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot2, slot2, slot0.preLoadIcon)
+			slot0.request = nil
 		end
 
-		slot2 = AttireFrame.attireFrameRes(slot1, slot1.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot1.propose)
-
-		PoolMgr.GetInstance():GetPrefab("IconFrame/" .. slot2, slot2, true, function (slot0)
+		slot3 = slot1
+		slot0.request = slot0._loader:GetPrefab("IconFrame/" .. AttireFrame.attireFrameRes(slot3, slot1.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot1.propose), "", true, function (slot0)
 			if uv0.icon then
 				slot0.name = uv1
 				findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
@@ -194,6 +193,7 @@ slot0.UpdatePlayer = function(slot0)
 				uv0.preLoadIcon = slot0
 			end
 		end)
+
 		onButton(slot0, slot0.icon, function ()
 			if uv0.id == getProxy(PlayerProxy):getRawData().id then
 				return
@@ -285,10 +285,10 @@ slot0.OnDestroy = function(slot0)
 		slot0:Hide()
 	end
 
-	if slot0.preLoadIcon then
-		slot1 = slot0.preLoadIcon.name
+	if slot0.request then
+		slot0._loader:CancelRequest(slot0.request)
 
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot1, slot1, slot0.preLoadIcon)
+		slot0.request = nil
 	end
 end
 

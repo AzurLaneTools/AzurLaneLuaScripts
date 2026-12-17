@@ -3,8 +3,13 @@ slot0 = class("DreamlandSpinePlayer")
 slot0.Ctor = function(slot0)
 	slot0.holdSpinePlayRecorder = {}
 	slot0.effects = {}
+	slot0.requestDic = {}
 	slot0.timers = {}
 	slot0.isPlayEffect = {}
+end
+
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
 end
 
 slot0.Play = function(slot0, slot1, slot2, slot3, slot4)
@@ -71,9 +76,8 @@ slot0.PlayerEffect = function(slot0, slot1, slot2)
 	slot3:LoadingOn()
 	slot0:RemoveEffect(slot2)
 
-	slot3 = PoolMgr.GetInstance()
-
-	slot3:GetUI(slot2, true, function (slot0)
+	slot4 = slot0:GetLoader()
+	slot0.requestDic[slot2] = slot4:GetPrefab("ui/" .. slot2, "", true, function (slot0)
 		uv0.effects[uv1] = slot0
 
 		setParent(slot0, uv0.root)
@@ -109,12 +113,15 @@ slot0.RemoveEffect = function(slot0, slot1)
 	slot0:RemoveTimer()
 
 	if slot0.effects[slot1] then
-		slot2 = slot0.effects[slot1]
-
-		setActive(slot2, false)
-		PoolMgr.GetInstance():ReturnUI(slot1, slot2)
+		setActive(slot0.effects[slot1], false)
 
 		slot0.effects[slot1] = nil
+	end
+
+	if slot0.requestDic[slot1] then
+		slot0:GetLoader():CancelRequest(slot0.requestDic[slot1])
+
+		slot0.requestDic[slot1] = nil
 	end
 end
 
@@ -148,8 +155,8 @@ slot0.Clear = function(slot0)
 
 	slot0.timers = {}
 
-	for slot4, slot5 in pairs(slot0.effects) do
-		PoolMgr.GetInstance():ReturnUI(slot4, slot5)
+	for slot4, slot5 in pairs(slot0.requestDic) do
+		slot0:GetLoader():CancelRequest(slot5)
 	end
 
 	slot0.effects = {}

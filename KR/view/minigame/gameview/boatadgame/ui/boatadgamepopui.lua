@@ -146,10 +146,7 @@ slot0.loadMv = function(slot0)
 	setActive(slot0.btnPlay, false)
 	setActive(slot0.btnStop, false)
 	setActive(slot0.btnRepeat, false)
-
-	slot2 = PoolMgr.GetInstance()
-
-	slot2:GetUI("BoatAdMvUI", true, function (slot0)
+	LoadAnyAsync("ui/" .. "BoatAdMvUI", "", typeof(GameObject), function (slot0)
 		uv0.mvGo = slot0
 		uv0.mvName = uv1
 		uv0.mvManaCpkUI = GetComponent(findTF(uv0.mvGo, "video/cpk"), typeof(CriManaCpkUI))

@@ -301,7 +301,7 @@ slot0.displayBBAnim = function(slot0, slot1)
 		slot6 = getProxy(PlayerProxy)
 		slot8 = getProxy(BayProxy)
 		slot9 = slot8:getShipById(slot6:getRawData().character)
-		slot10 = PoolMgr.GetInstance()
+		slot10 = slot0._loader
 
 		slot10:GetSpineChar(slot9:getPrefab(), false, function (slot0)
 			uv0.model = slot0

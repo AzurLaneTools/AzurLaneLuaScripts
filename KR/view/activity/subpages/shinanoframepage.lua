@@ -47,7 +47,7 @@ slot0.OnFirstFlush = function(slot0)
 		setActive(uv0.phaseTF_1, not isActive(uv0.phaseTF_1))
 		setActive(uv0.phaseTF_2, not isActive(uv0.phaseTF_2))
 	end, SFX_PANEL)
-	setParent(LoadAndInstantiateSync("IconFrame", tostring(slot0.ptData.dropList[1][2])), slot0.frameTF, false)
+	setParent(LoadAny("IconFrame/" .. tostring(slot0.ptData.dropList[1][2]), "", typeof(GameObject)), slot0.frameTF, false)
 end
 
 slot0.OnUpdateFlush = function(slot0)

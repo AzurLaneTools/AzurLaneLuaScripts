@@ -401,7 +401,7 @@ slot0.UpdateTicket = function(slot0)
 		})
 
 		setActive(slot0.freeCount:Find("tip"), slot2.stopTime - pg.TimeMgr.GetInstance():GetServerTime() < 259200 and slot3.count > 0)
-		LoadImageSpriteAtlasAsync(slot3:getConfig("icon"), "", slot0.freeCount:Find("icon"))
+		LoadImageSpriteAsync(slot3:getConfig("icon"), "", slot0.freeCount:Find("icon"))
 		setText(slot0.ticketTF, slot2.data1)
 		onButton(slot0, slot0.freeCount, function ()
 			uv0:emit(BaseUI.ON_DROP, uv1)
@@ -409,7 +409,7 @@ slot0.UpdateTicket = function(slot0)
 
 		slot5 = slot0._tf:Find("gallery/item_bg/ticket")
 
-		LoadImageSpriteAtlasAsync(slot3:getConfig("icon"), "", slot5:Find("icon"))
+		LoadImageSpriteAsync(slot3:getConfig("icon"), "", slot5:Find("icon"))
 		setText(slot5:Find("name"), slot3:getConfig("name"))
 		setText(slot5:Find("tip"), i18n("build_ticket_description"))
 	end
@@ -449,7 +449,7 @@ slot0.SwitchPool = function(slot0, slot1)
 		setText(slot0.tipTime, slot4:STimeDescC(slot3:getStartTime(), "%Y.%m.%d") .. " - " .. slot4:STimeDescC(slot3.stopTime, "%m.%d %H:%M"))
 	end
 
-	slot0._tf:Find("gallery/bg/type"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/BuildShipUI_atlas", "sub_title_" .. slot1:GetMark())
+	slot0._tf:Find("gallery/bg/type"):GetComponent(typeof(Image)).sprite = LoadSprite("ui/BuildShipUI_atlas", "sub_title_" .. slot1:GetMark())
 	slot6 = slot1:getConfigTable()
 	slot7, slot8 = nil
 	slot7 = (not slot1:IsActivity() or slot2:getBuildActivityCfgByID(slot6.id)) and slot2:getNoneActBuildActivityCfgByID(slot6.id)
@@ -582,9 +582,19 @@ slot0.UpdateBuildPoolPaiting = function(slot0, slot1)
 		slot0:RevertHxChannel()
 
 		if slot0.buildPainting then
-			setBuildPaintingPrefabAsync(slot0.patingTF, slot2, "build", slot3)
+			slot0._loader:GetPaintingPrefab({
+				slot0.patingTF,
+				slot2,
+				"build",
+				nil,
+				"buildpainting/"
+			}, true, slot3)
 		else
-			setPaintingPrefabAsync(slot0.patingTF, slot2, "build", slot3)
+			slot0._loader:GetPaintingPrefab({
+				slot0.patingTF,
+				slot2,
+				"build"
+			}, true, slot3)
 		end
 	end
 end

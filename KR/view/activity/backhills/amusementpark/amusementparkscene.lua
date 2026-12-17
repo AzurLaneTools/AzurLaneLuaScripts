@@ -40,8 +40,6 @@ slot0.init = function(slot0)
 	setActive(slot0.map_huiyichengbao, PLATFORM_CODE == PLATFORM_CH)
 	setActive(slot0.upper_huiyichengbao, PLATFORM_CODE == PLATFORM_CH)
 	slot0:RegisterDataResponse()
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.RegisterDataResponse = function(slot0)
@@ -65,7 +63,7 @@ slot0.RegisterDataResponse = function(slot0)
 				return
 			end
 
-			slot0.loader:GetSpriteQuiet("ui/AmusementParkUI_atlas", "entrance_" .. uv0 .. slot1, slot0["map_" .. uv0])
+			slot0._loader:GetImageSprite("ui/AmusementParkUI_atlas", "entrance_" .. uv0 .. slot1, slot0["map_" .. uv0])
 
 			if not slot0["upper_" .. uv0] or IsNil(slot2:Find("Level")) then
 				return
@@ -190,7 +188,7 @@ slot0.didEnter = function(slot0)
 	end)
 	slot0:InitStudents(getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_MINIGAME) and slot1.id, 2, 3)
 	slot0:UpdateView()
-	slot0.loader:LoadPrefab("ui/houshan_caidai", "", function (slot0)
+	slot0._loader:GetPrefab("ui/houshan_caidai", "", true, function (slot0)
 		setParent(slot0, uv0._map)
 	end)
 end

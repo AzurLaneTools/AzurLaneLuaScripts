@@ -1,10 +1,11 @@
 slot0 = class("WSEntranceTpl", import("...BaseEntity"))
 slot0.Fields = {
-	markSigns = "table",
-	markTFs = "table",
+	portCamp = "number",
+	markRequests = "table",
 	world = "table",
 	transform = "userdata",
-	portCamp = "number",
+	markTFs = "table",
+	markSigns = "table",
 	entrance = "table",
 	tfMap = "userdata",
 	tfArea = "userdata"
@@ -76,12 +77,12 @@ slot0.Dispose = function(slot0)
 	pg.DelegateInfo.Dispose(slot0)
 	slot0:RemoveEntranceListener()
 
-	slot1 = PoolMgr.GetInstance()
+	for slot4, slot5 in pairs(slot0.markTFs) do
+		slot5.localPosition = Vector3.zero
+	end
 
-	for slot5, slot6 in pairs(slot0.markTFs) do
-		slot6.localPosition = Vector3.zero
-
-		slot1:ReturnPrefab("world/mark/" .. uv0.prefabName[slot5], uv0.prefabName[slot5], go(slot6), true)
+	for slot4, slot5 in pairs(slot0.markRequests) do
+		slot0:GetLoader():CancelRequest(slot5)
 	end
 
 	Destroy(slot0.transform)
@@ -90,6 +91,7 @@ end
 
 slot0.Init = function(slot0)
 	slot0.markTFs = {}
+	slot0.markRequests = {}
 end
 
 slot0.UpdateEntrance = function(slot0, slot1, slot2)
@@ -132,24 +134,25 @@ slot0.RemoveEntranceListener = function(slot0)
 end
 
 slot0.LoadPrefab = function(slot0, slot1, slot2)
-	slot3 = PoolMgr.GetInstance()
+	if slot0.markRequests[slot1] then
+		slot0:GetLoader():CancelRequest(slot0.markRequests[slot1])
 
-	slot3:GetPrefab("world/mark/" .. uv0.prefabName[slot1], uv0.prefabName[slot1], true, function (slot0)
-		if uv0.markTFs and not uv0.markTFs[uv1] then
-			uv0.markTFs[uv1] = tf(slot0)
+		slot0.markRequests[slot1] = nil
+	end
 
-			SetParent(uv0.markTFs[uv1], uv0.transform, false)
+	slot4 = slot0:GetLoader()
+	slot0.markRequests[slot1] = slot4:GetPrefab("world/mark/" .. uv0.prefabName[slot1], uv0.prefabName[slot1], true, function (slot0)
+		uv0.markTFs[uv1] = tf(slot0)
 
-			uv0.markTFs[uv1].localPosition = uv0:GetPrefabOffset(uv1)
-
-			if uv2 then
-				SetParent(uv0.markTFs[uv1], uv2, true)
-			end
-
-			setActive(uv0.markTFs[uv1], true)
+		if uv2 then
+			SetParent(uv0.markTFs[uv1], uv2, true)
 		else
-			uv3:ReturnPrefab("world/mark/" .. uv4.prefabName[uv1], uv4.prefabName[uv1], slot0, true)
+			SetParent(uv0.markTFs[uv1], uv0.transform, false)
 		end
+
+		uv0.markTFs[uv1].localPosition = uv0:GetPrefabOffset(uv1)
+
+		setActive(uv0.markTFs[uv1], true)
 	end)
 end
 

@@ -49,7 +49,7 @@ end
 slot0.LoadOtherPart = function(slot0, slot1, slot2, slot3, slot4)
 	slot5 = IslandAssetLoadDispatcher.Instance
 
-	slot0:AddLoadingID(slot5:Enqueue("Island/Effect/Prefab/game/bar/vfx_bar_heidong", "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	slot0:AddLoadingID(slot5:Enqueue("Island/Effect/Prefab/game/bar/vfx_bar_heidong", "", typeof(GameObject), function (slot0)
 		slot1 = FrameAsyncInstantiateManager.Instance
 
 		table.insert(uv3.insIdList, slot1:EnqueueInstantiate(slot0, function (slot0)
@@ -61,7 +61,7 @@ slot0.LoadOtherPart = function(slot0, slot1, slot2, slot3, slot4)
 			uv1:SetEffect(slot0)
 			uv2(slot0)
 		end))
-	end), true, true))
+	end))
 end
 
 return slot0

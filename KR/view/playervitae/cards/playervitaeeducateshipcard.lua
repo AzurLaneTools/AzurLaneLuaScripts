@@ -15,7 +15,11 @@ slot0.Flush = function(slot0)
 
 	slot2 = VirtualEducateCharShip.New(getProxy(PlayerProxy):getRawData():GetEducateCharacter())
 
-	setPaintingPrefabAsync(slot0.paintingTr, slot2:getPainting(), "biandui")
+	slot0:GetLoader():GetPaintingPrefab({
+		slot0.paintingTr,
+		slot2:getPainting(),
+		"biandui"
+	}, true, nil)
 	slot0.nameTxt:SetText(slot2.name)
 
 	slot0.ship = slot2
@@ -23,7 +27,7 @@ end
 
 slot0.Clear = function(slot0)
 	if slot0.ship then
-		retPaintingPrefab(slot0.paintingTr, slot0.ship:getPainting())
+		slot0:GetLoader():RemoveInst(slot0.paintingTr)
 	end
 
 	removeOnButton(slot0._tf)

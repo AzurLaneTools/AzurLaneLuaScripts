@@ -37,7 +37,7 @@ slot0.Play = function(slot0, slot1)
 	if slot2.icon then
 		slot7 = slot2.iconScale or 1
 
-		LoadImageSpriteAtlasAsync("ui/ryzaicon_atlas", slot2.icon, slot0._tf:Find("Image"))
+		LoadImageSpriteAsync("ui/ryzaicon_atlas", slot2.icon, slot0._tf:Find("Image"))
 		setLocalScale(slot0._tf:Find("Image"), {
 			x = slot7,
 			y = slot7

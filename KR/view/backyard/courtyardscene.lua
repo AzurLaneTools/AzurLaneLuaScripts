@@ -225,7 +225,9 @@ slot0.AddVisitorShip = function(slot0)
 		return
 	end
 
-	if not getProxy(PlayerProxy):getRawData():GetCommonFlag(SHOW_FIREND_BACKYARD_SHIP_FLAG) then
+	slot1 = getProxy(PlayerProxy):getRawData()
+
+	if not SettingsConst.GetConfigSettingsActivate(SettingsConst.ShowFriendBackyardVisit) then
 		return
 	end
 

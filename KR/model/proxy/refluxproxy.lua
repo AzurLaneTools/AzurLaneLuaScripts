@@ -1,4 +1,5 @@
 slot0 = class("RefluxProxy", import(".NetProxy"))
+slot0.LOCAL_KEY_STOP_REMIND = "RefluxProxy.LOCAL_KEY_STOP_REMIND"
 
 slot0.register = function(slot0)
 	slot0:initData()
@@ -25,6 +26,7 @@ slot0.initData = function(slot0)
 	slot0.signCount = 0
 	slot0.signLastTimestamp = 0
 	slot0.autoActionForbidden = false
+	slot0.autoPopFlag = false
 end
 
 slot0.setData = function(slot0, slot1)
@@ -140,6 +142,42 @@ slot0.GetRefluxBgs = function(slot0)
 	end
 
 	return slot3
+end
+
+slot0.SetAutoPopFlag = function(slot0)
+	slot0.autoPopFlag = true
+end
+
+slot0.NeedAutoOpen = function(slot0)
+	slot1 = true
+
+	if PlayerPrefs.HasKey(uv0.LOCAL_KEY_STOP_REMIND) then
+		slot3 = pg.TimeMgr.GetInstance()
+
+		if slot3:IsSameDay(PlayerPrefs.GetInt(uv0.LOCAL_KEY_STOP_REMIND), slot3:GetServerTime()) then
+			slot1 = false
+		end
+	elseif slot0.autoPopFlag then
+		slot1 = false
+	end
+
+	return slot1
+end
+
+slot0.SetStopRemind = function(slot0, slot1)
+	slot0:SetAutoPopFlag()
+
+	if slot1 then
+		PlayerPrefs.SetInt(uv0.LOCAL_KEY_STOP_REMIND, pg.TimeMgr.GetInstance():GetServerTime())
+	else
+		PlayerPrefs.DeleteKey(uv0.LOCAL_KEY_STOP_REMIND)
+	end
+
+	PlayerPrefs.Save()
+end
+
+slot0.GetStopRemind = function(slot0)
+	return PlayerPrefs.HasKey(uv0.LOCAL_KEY_STOP_REMIND)
 end
 
 return slot0

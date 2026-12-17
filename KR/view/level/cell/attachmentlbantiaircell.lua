@@ -12,19 +12,21 @@ slot0.Update = function(slot0)
 		assert(pg.land_based_template[slot1.attachmentId], "land_based_template not exist: " .. slot1.attachmentId)
 
 		slot3 = slot0:GetLoader()
+		slot6 = slot0:GetLoader()
 
-		slot3:GetPrefab("leveluiview/Tpl_AntiAirGun", "Tpl_AntiAirGun", function (slot0)
+		slot3:RegisterInst(slot0.tf, slot6:GetPrefab("leveluiview/Tpl_AntiAirGun", "Tpl_AntiAirGun", true, function (slot0)
 			setParent(slot0, uv0.tf)
 
 			tf(slot0).anchoredPosition3D = Vector3(0, 10, 0)
 			uv0.antiAirGun = slot0
 
 			uv0:Update()
-		end)
+		end))
 
 		slot3 = slot0:GetLoader()
+		slot6 = slot0:GetLoader()
 
-		slot3:GetPrefab("leveluiview/Tpl_AntiAirGunArea", "Tpl_AntiAirGunArea", function (slot0)
+		slot3:RegisterInst(slot0.tf, slot6:GetPrefab("leveluiview/Tpl_AntiAirGunArea", "Tpl_AntiAirGunArea", true, function (slot0)
 			setParent(slot0, uv0.grid.restrictMap)
 
 			slot0.name = "chapter_cell_mark_" .. uv1.row .. "_" .. uv1.column .. "#AntiAirGunArea"
@@ -34,7 +36,7 @@ slot0.Update = function(slot0)
 			tf(slot0).anchoredPosition = Vector2(slot2.x - slot3.x, slot2.y - slot3.y)
 			slot4 = uv2.function_args[1]
 			tf(slot0).sizeDelta = Vector2((slot4 * 2 + 1) * slot1.cellSize.x + slot4 * 2 * slot1.cellSpace.x, (slot4 * 2 + 1) * slot1.cellSize.y + slot4 * 2 * slot1.cellSpace.y)
-		end)
+		end))
 	end
 
 	if slot0.antiAirGun and slot1.flag ~= ChapterConst.CellFlagDisabled then

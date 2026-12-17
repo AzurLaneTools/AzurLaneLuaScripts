@@ -13,7 +13,6 @@ slot1.PUSH_TYPE_BLUEPRINT = 8
 slot1.PUSH_TYPE_COMMANDER = 9
 slot1.PUSH_TYPE_GUILD_MISSION_FORMATION = 10
 slot2 = {}
-slot3 = false
 
 slot1.Init = function(slot0)
 	uv0 = {}
@@ -22,8 +21,6 @@ slot1.Init = function(slot0)
 		slot6 = uv1.push_data_template[slot5]
 		uv0[slot6.id] = PlayerPrefs.GetInt("push_setting_" .. slot6.id) == 0
 	end
-
-	uv2 = PlayerPrefs.GetInt("setting_ship_name") == 1
 end
 
 slot1.Reset = function(slot0)
@@ -36,10 +33,6 @@ slot1.Reset = function(slot0)
 
 		uv0[slot6.id] = true
 	end
-
-	PlayerPrefs.SetInt("setting_ship_name", 0)
-
-	uv2 = false
 end
 
 slot1.setSwitch = function(slot0, slot1, slot2)
@@ -52,21 +45,11 @@ slot1.setSwitch = function(slot0, slot1, slot2)
 	PlayerPrefs.SetInt("push_setting_" .. slot1, slot2 and 0 or 1)
 end
 
-slot1.setSwitchShipName = function(slot0, slot1)
-	uv0 = slot1
-
-	PlayerPrefs.SetInt("setting_ship_name", slot1 and 1 or 0)
-end
-
 slot1.isEnabled = function(slot0, slot1)
 	return uv0[slot1]
 end
 
-slot1.isEnableShipName = function(slot0)
-	return uv0
-end
-
-slot4 = {}
+slot3 = {}
 
 slot1.Push = function(slot0, slot1, slot2, slot3)
 	slot4 = slot3 - uv0.TimeMgr.GetInstance():GetServerTime()

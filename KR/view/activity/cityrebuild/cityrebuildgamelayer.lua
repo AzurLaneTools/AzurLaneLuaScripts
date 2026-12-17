@@ -126,47 +126,47 @@ slot0.SetSpine = function(slot0)
 	slot4 = Vector3(0, -328, 0)
 	slot5 = Vector3(-600, -328, 0)
 	slot0.aliveEnemy = 1
-	slot6 = PoolMgr.GetInstance()
 
-	slot6:GetSpineChar(slot1, true, function (slot0)
-		if uv0 ~= uv1.prefab or uv0 == uv1.loadedPrefab then
-			PoolMgr.GetInstance():ReturnSpineChar(uv0, slot0)
+	if slot0.requestModel then
+		slot0._loader:CancelRequest(slot0.requestModel)
 
-			return
-		end
+		slot0.requestModel = nil
+	end
 
-		uv1.loadedPrefab = uv0
-		uv1.model = slot0
-		uv1.model.transform.localScale = Vector3.one
-		uv1.model.transform.localPosition = Vector3.zero
+	slot6 = slot0._loader
+	slot0.requestModel = slot6:GetSpineChar(slot1, true, function (slot0)
+		uv0.loadedPrefab = uv1
+		uv0.model = slot0
+		uv0.model.transform.localScale = Vector3.one
+		uv0.model.transform.localPosition = Vector3.zero
 
-		uv1.model.transform:SetParent(uv1._ship, false)
+		uv0.model.transform:SetParent(uv0._ship, false)
 
-		uv1._ship.localScale = uv2
-		uv1.anim = uv1.model:GetComponent(typeof(SpineAnimUI))
+		uv0._ship.localScale = uv2
+		uv0.anim = uv0.model:GetComponent(typeof(SpineAnimUI))
 
-		uv1:WalkSpine(uv1.model, uv1.anim, uv1._ship)
+		uv0:WalkSpine(uv0.model, uv0.anim, uv0._ship)
 	end)
 
-	slot6 = PoolMgr.GetInstance()
+	if slot0.requestModel2 then
+		slot0._loader:CancelRequest(slot0.requestModel2)
 
-	slot6:GetSpineChar(slot1, true, function (slot0)
-		if uv0 ~= uv1.prefab or uv0 == uv1.loadedPrefab2 then
-			PoolMgr.GetInstance():ReturnSpineChar(uv0, slot0)
+		slot0.requestModel2 = nil
+	end
 
-			return
-		end
+	slot6 = slot0._loader
+	slot0.requestModel2 = slot6:GetSpineChar(slot1, true, function (slot0)
+		uv0.loadedPrefab2 = uv1
+		uv0.model2 = slot0
+		uv0.model2.transform.localScale = Vector3.one
+		uv0.model2.transform.localPosition = Vector3.zero
 
-		uv1.loadedPrefab2 = uv0
-		uv1.model2 = slot0
-		uv1.model2.transform.localScale = Vector3.one
-		uv1.model2.transform.localPosition = Vector3.zero
+		uv0.model2.transform:SetParent(uv0._ship2, false)
 
-		uv1.model2.transform:SetParent(uv1._ship2, false)
-
-		uv1._ship2.localScale = uv2
-		uv1.anim2 = uv1.model2:GetComponent(typeof(SpineAnimUI))
+		uv0._ship2.localScale = uv2
+		uv0.anim2 = uv0.model2:GetComponent(typeof(SpineAnimUI))
 	end)
+
 	setActive(slot0._ship, true)
 	setActive(slot0._ship2, false)
 end
@@ -208,16 +208,16 @@ slot0.DeadSpine = function(slot0, slot1, slot2, slot3)
 end
 
 slot0.ClearSpine = function(slot0)
-	if not IsNil(slot0.model) then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab, slot0.model)
+	if slot0.requestModel then
+		slot0._loader:CancelRequest(slot0.requestModel)
 
-		slot0.loadedPrefab = nil
+		slot0.requestModel = nil
 	end
 
-	if not IsNil(slot0.model2) then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab, slot0.model2)
+	if slot0.requestModel2 then
+		slot0._loader:CancelRequest(slot0.requestModel2)
 
-		slot0.loadedPrefab2 = nil
+		slot0.requestModel2 = nil
 	end
 end
 

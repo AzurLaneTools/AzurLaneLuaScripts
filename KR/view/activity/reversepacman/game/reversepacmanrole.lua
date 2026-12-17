@@ -25,7 +25,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3)
 	slot0.staticTF = slot0._tf:Find("static")
 
 	if slot0.type == ReversePacmanConst.ROLE.SHIP then
-		LoadImageSpriteAsync(slot0:GetConfig("sd_avatar"), slot0.iconTF)
+		LoadImageSpriteAsync(slot0:GetConfig("sd_avatar"), "", slot0.iconTF)
 	end
 
 	setText(slot0._tf:Find("Text"), slot0.id)

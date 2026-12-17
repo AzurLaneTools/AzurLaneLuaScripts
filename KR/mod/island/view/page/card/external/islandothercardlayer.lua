@@ -225,7 +225,7 @@ slot0.FlushLikeTFs = function(slot0)
 end
 
 slot0.UpdateGrayLabel = function(slot0, slot1)
-	LoadImageSpriteAtlasAsync("ui/islandcardui_atlas", "bg_label_gray", slot1, true)
+	LoadImageSpriteAsync("ui/islandcardui_atlas", "bg_label_gray", slot1, true)
 	setTextColor(slot1:Find("name"), Color.NewHex("#F7F7F7"))
 	setText(slot1:Find("name"), i18n("island_card_edit_label"))
 	setText(slot1:Find("value"), "")

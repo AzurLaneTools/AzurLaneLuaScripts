@@ -5,7 +5,6 @@ slot0.getUIName = function(slot0)
 end
 
 slot0.init = function(slot0)
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.didEnter = function(slot0)
@@ -28,9 +27,9 @@ slot0.didEnter = function(slot0)
 
 	slot5:BlurPanel(slot0._tf)
 
-	slot5 = slot0.loader
+	slot5 = slot0._loader
 
-	slot5:GetPrefab("ui/equipupgradeAni", "", function (slot0)
+	slot5:GetPrefab("ui/equipupgradeAni", "", true, function (slot0)
 		setParent(slot0, uv0._tf)
 		setActive(slot0, true)
 
@@ -61,8 +60,6 @@ slot0.willExit = function(slot0)
 	if slot0.unloadEffect then
 		slot0.unloadEffect()
 	end
-
-	slot0.loader:Clear()
 end
 
 return slot0

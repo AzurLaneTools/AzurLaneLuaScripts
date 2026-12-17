@@ -155,7 +155,7 @@ slot0.UpdateTaskGroup = function(slot0, slot1, slot2)
 	slot9 = "week"
 	slot8 = true
 
-	LoadImageSpriteAtlasAsync("ui/worldcruiseui_atlas", tostring(slot0.weekToggle), slot1:Find("info"):Find(slot9), slot8)
+	LoadImageSpriteAsync("ui/worldcruiseui_atlas", tostring(slot0.weekToggle), slot1:Find("info"):Find(slot9), slot8)
 
 	slot4 = {}
 

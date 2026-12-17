@@ -121,7 +121,7 @@ slot0.OnShow = function(slot0, slot1, slot2)
 end
 
 slot0.UpdateCommonItem = function(slot0, slot1, slot2)
-	LoadImageSpriteAsync("island/" .. pg.island_item_data_template[slot2.id].icon, slot1:Find("bg/icon"))
+	LoadImageSpriteAsync("island/" .. pg.island_item_data_template[slot2.id].icon, "", slot1:Find("bg/icon"))
 	setText(slot1:Find("count/Text"), slot2.num)
 	setFillAmount(slot1:Find("bg/silder/bar"), slot0:GetAttrsFactorsRatio(slot2.id))
 end

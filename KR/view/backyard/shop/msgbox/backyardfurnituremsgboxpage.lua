@@ -176,7 +176,7 @@ slot0.UpdateMainInfo = function(slot0)
 end
 
 slot0.UpdateEnergy = function(slot0, slot1)
-	LoadSpriteAtlasAsync("ui/CourtyardUI_atlas", "express_" .. slot0.dorm:_GetComfortableLevel(), function (slot0)
+	LoadSpriteAsync("ui/CourtyardUI_atlas", "express_" .. slot0.dorm:_GetComfortableLevel(), function (slot0)
 		if uv0.exited then
 			return
 		end
@@ -208,7 +208,7 @@ slot0.UpdatePrice = function(slot0)
 end
 
 slot0.UpdateIcon = function(slot0)
-	slot0.icon.sprite = GetSpriteFromAtlas("furnitureicon/" .. slot0.furniture:getConfig("icon"), "")
+	slot0.icon.sprite = LoadSprite("furnitureicon/" .. slot0.furniture:getConfig("icon"), "")
 
 	slot0.icon:SetNativeSize()
 	setActive(slot0.icon.gameObject, true)

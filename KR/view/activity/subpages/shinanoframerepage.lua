@@ -29,7 +29,7 @@ slot0.OnFirstFlush = function(slot0)
 			activity_id = uv0.activity.id
 		})
 	end, SFX_PANEL)
-	setParent(LoadAndInstantiateSync("IconFrame", pg.activity_event_avatarframe[slot0.activity:getConfig("config_id")].icon_frame), findTF(slot0.bg, "icon"), false)
+	setParent(LoadAny("IconFrame/" .. pg.activity_event_avatarframe[slot0.activity:getConfig("config_id")].icon_frame, "", typeof(GameObject)), findTF(slot0.bg, "icon"), false)
 end
 
 slot0.OnUpdateFlush = function(slot0)

@@ -6,11 +6,11 @@ end
 
 slot0.OnShow = function(slot0)
 	uv0.super.OnShow(slot0)
-	setImageSprite(slot0.sceneParent.actEliteBtn, GetSpriteFromAtlas("ui/levelmainscene_atlas", "btn_lianjin"), true)
+	setImageSprite(slot0.sceneParent.actEliteBtn, LoadSprite("ui/levelmainscene_atlas", "btn_lianjin"), true)
 end
 
 slot0.OnHide = function(slot0)
-	setImageSprite(slot0.sceneParent.actEliteBtn, GetSpriteFromAtlas("ui/levelmainscene_atlas", "btn_elite"), true)
+	setImageSprite(slot0.sceneParent.actEliteBtn, LoadSprite("ui/levelmainscene_atlas", "btn_elite"), true)
 	uv0.super.OnHide(slot0)
 end
 

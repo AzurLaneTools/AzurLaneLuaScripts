@@ -234,15 +234,24 @@ slot0.UpdateMainView = function(slot0, slot1, slot2)
 		slot0.paintingName = slot3
 
 		slot0:ReturnCommanderPainting()
-		setCommanderPaintingPrefab(slot0.paintingTF, slot3, "info")
 
-		if slot0.paintingTF:Find("fitter"):GetChild(0) then
-			slot4:GetComponent(typeof(Image)).raycastTarget = false
-		end
+		slot4 = slot0._loader
+
+		slot4:GetPaintingPrefab({
+			slot0.paintingTF,
+			slot0.paintingName,
+			"info",
+			nil,
+			"commanderpainting/"
+		}, false, function ()
+			if uv0.paintingTF:Find("fitter"):GetChild(0) then
+				slot0:GetComponent(typeof(Image)).raycastTarget = false
+			end
+		end)
 	end
 
 	if slot0.bgName ~= slot1:getConfig("bg") then
-		LoadSpriteAsync("bg/commander_bg_" .. slot4, function (slot0)
+		LoadSpriteAsync("bg/commander_bg_" .. slot4, "", function (slot0)
 			if uv0.exited then
 				return
 			end
@@ -266,7 +275,7 @@ end
 
 slot0.ReturnCommanderPainting = function(slot0)
 	if slot0.selectedCommander then
-		retCommanderPaintingPrefab(slot0.paintingTF, slot0.selectedCommander:getPainting())
+		slot0._loader:RemoveInst(slot0.paintingTF)
 
 		slot0.selectedCommander = nil
 	end

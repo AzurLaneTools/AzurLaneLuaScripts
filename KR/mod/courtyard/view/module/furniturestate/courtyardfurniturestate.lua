@@ -16,10 +16,7 @@ slot0.Init = function(slot0, slot1, slot2)
 
 	slot3:LoadingOn(false)
 	setActive(slot0._tf, false)
-
-	slot3 = ResourceMgr.Inst
-
-	slot3:getAssetAsync("furnitrues/" .. slot2:GetPicture(), "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+	LoadAnyAsync("furnitrues/" .. slot2:GetPicture(), "", typeof(GameObject), function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 
 		if uv0.exited then
@@ -34,7 +31,7 @@ slot0.Init = function(slot0, slot1, slot2)
 
 		uv0:OnUpdateScale(uv1)
 		uv0:OnReset()
-	end), true, true)
+	end)
 end
 
 slot0.OnInit = function(slot0, slot1, slot2)

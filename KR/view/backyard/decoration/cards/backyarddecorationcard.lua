@@ -16,7 +16,7 @@ end
 slot0.Update = function(slot0, slot1, slot2, slot3, slot4)
 	slot0.furniture = slot1
 
-	LoadSpriteAtlasAsync("furnitureicon/" .. slot1:getConfig("icon"), "", function (slot0)
+	LoadSpriteAsync("furnitureicon/" .. slot1:getConfig("icon"), "", function (slot0)
 		if IsNil(uv0.iconImg) then
 			return
 		end

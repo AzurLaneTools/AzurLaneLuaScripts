@@ -5,6 +5,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3, slot4, slot5)
 	slot0.rectTF = slot2
 	slot0.rootTF = slot0._tf.parent
 	slot0.furnitureSpineStateSkeletonGraphic = slot0._tf:GetComponent("Spine.Unity.SkeletonGraphic")
+	slot0.furnitureSpineStateSkeletonAnimation = slot0._tf:GetComponent("Spine.Unity.SkeletonAnimation")
 	slot0.furnitureSpineStateAnim = slot0._tf:GetComponent(typeof(Animation))
 	slot0.selectedMat = slot3
 	slot0.canPlaceMat = slot4
@@ -17,29 +18,30 @@ slot0.Init = function(slot0, slot1, slot2)
 	slot3:LoadingOn(false)
 	setActive(slot0._tf, false)
 
-	slot3 = ResourceMgr.Inst
-	slot6 = slot2:GetFirstSlot()
+	slot5 = slot2:GetFirstSlot()
 
-	slot3:getAssetAsync("sfurniture/" .. slot6:GetName(), "", typeof(GameObject), UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		pg.UIMgr.GetInstance():LoadingOff()
+	LoadAnyAsync("sfurniture/" .. slot5:GetName(), "", typeof(GameObject), function (slot0)
+		onNextTick(function ()
+			pg.UIMgr.GetInstance():LoadingOff()
 
-		if uv0.exited then
-			return
-		end
+			if uv0.exited then
+				return
+			end
 
-		uv0._tf.pivot = slot0.transform.pivot
-		uv0._tf.sizeDelta = slot0.transform.sizeDelta
-		uv0._tf.localPosition = uv1:GetSpinePoint()
-		uv0.furnitureSpineStateSkeletonGraphic.skeletonDataAsset = slot0.transform:Find("spine"):GetComponent("Spine.Unity.SkeletonGraphic").skeletonDataAsset
+			uv0._tf.pivot = uv1.transform.pivot
+			uv0._tf.sizeDelta = uv1.transform.sizeDelta
+			uv0._tf.localPosition = uv2:GetSpinePoint()
+			uv0.furnitureSpineStateSkeletonGraphic.skeletonDataAsset = uv1.transform:Find("spine"):GetComponent("Spine.Unity.SkeletonGraphic").skeletonDataAsset
 
-		uv0.furnitureSpineStateSkeletonGraphic:Initialize(true)
-		setActive(uv0._tf, true)
+			uv0.furnitureSpineStateSkeletonGraphic:Initialize(true)
+			setActive(uv0._tf, true)
 
-		uv0.furnitureSpineStateAnimUI = GetOrAddComponent(uv0._tf, typeof(SpineAnimUI))
+			uv0.furnitureSpineStateAnimUI = GetOrAddComponent(uv0._tf, typeof(SpineAnimUI))
 
-		uv0:OnUpdateScale(uv1)
-		uv0:OnReset(uv1)
-	end), true, true)
+			uv0:OnUpdateScale(uv2)
+			uv0:OnReset(uv2)
+		end)
+	end)
 end
 
 slot0.OnInit = function(slot0, slot1, slot2)

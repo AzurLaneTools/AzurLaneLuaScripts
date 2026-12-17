@@ -20,7 +20,6 @@ end
 
 slot0.willExit = function(slot0)
 	slot0.paintingView:Dispose()
-	slot0:RecyclePainting()
 end
 
 slot0.initData = function(slot0)
@@ -38,11 +37,13 @@ slot0.findUI = function(slot0)
 end
 
 slot0.SetPainting = function(slot0, slot1, slot2)
-	slot0:RecyclePainting()
-
 	slot3 = pg.ship_skin_template[slot1].painting
 
-	setPaintingPrefabAsync(slot0.painting, slot3, "chuanwu")
+	slot0._loader:GetPaintingPrefab({
+		slot0.painting,
+		slot3,
+		"chuanwu"
+	}, true, nil)
 
 	slot0.paintingName = slot3
 	slot4 = slot0.painting.localEulerAngles
@@ -52,12 +53,6 @@ slot0.SetPainting = function(slot0, slot1, slot2)
 		x = slot4.x,
 		y = slot4.y
 	})
-end
-
-slot0.RecyclePainting = function(slot0)
-	if slot0.paintingName then
-		retPaintingPrefab(slot0.painting, slot0.paintingName)
-	end
 end
 
 return slot0

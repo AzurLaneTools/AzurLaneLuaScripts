@@ -131,7 +131,7 @@ end
 
 	uv0.ShowWebView = function(slot0, slot1)
 		if uv0.GetIsPlatform() then
-			uv1:ShowWebView(slot0, slot1)
+			uv1:ShowWebView(0, slot0, slot1)
 		end
 	end
 
@@ -186,6 +186,18 @@ end
 	uv0.DeleteLocalNotification = function(slot0)
 		if uv0.GetIsPlatform() then
 			uv1:DeleteLocalNotification(slot0)
+		end
+	end
+
+	uv0.QueryEmailBindState = function()
+		if uv0.GetIsPlatform() then
+			uv1:QueryEmailBindState()
+		end
+	end
+
+	uv0.ShowBindEmail = function()
+		if uv0.GetIsPlatform() then
+			uv1:ShowBindEmail()
 		end
 	end
 end)()
@@ -306,6 +318,12 @@ end)()
 		end
 	end
 
+	onQuerySkuDetailsWithDiscount_YoStar = function(slot0)
+		if uv0.YoStarRetCodeHandler(slot0) then
+			-- Nothing
+		end
+	end
+
 	onUserSurvey_YoStar = function(slot0)
 		if uv0.YoStarRetCodeHandler(slot0) then
 			-- Nothing
@@ -346,6 +364,18 @@ end)()
 	end
 
 	onSetBirthday_YoStar = function(slot0)
+		if uv0.YoStarRetCodeHandler(slot0) then
+			-- Nothing
+		end
+	end
+
+	onQueryEmailBindState_YoStar = function(slot0)
+		if uv0.YoStarRetCodeHandler(slot0) then
+			-- Nothing
+		end
+	end
+
+	onBindEmail_YoStar = function(slot0)
 		if uv0.YoStarRetCodeHandler(slot0) then
 			-- Nothing
 		end

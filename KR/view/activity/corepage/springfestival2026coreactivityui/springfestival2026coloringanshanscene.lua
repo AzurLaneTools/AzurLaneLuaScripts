@@ -53,7 +53,7 @@ slot0.DidMediatorRegisterDone = function(slot0)
 	slot0.colorPlates = CustomIndexLayer.Clone2Full(slot0.scrollColor:Find("content"), #slot0.colorGroups[1]:getConfig("color_id_list"))
 	slot0.coloringUIGroupName = "ColoringUIGroupSize" .. #slot0.colorGroups
 
-	PoolMgr.GetInstance():GetUI(slot0.coloringUIGroupName, false, function (slot0)
+	slot0._loader:GetPrefab("ui/" .. slot0.coloringUIGroupName, "", false, function (slot0)
 		slot3 = uv0.rtAdapt
 		slot4 = slot3
 
@@ -541,7 +541,6 @@ slot0.onBackPressed = function(slot0)
 end
 
 slot0.willExit = function(slot0)
-	PoolMgr.GetInstance():ReturnUI(slot0.coloringUIGroupName, slot0.colorgroupbehind)
 end
 
 return slot0

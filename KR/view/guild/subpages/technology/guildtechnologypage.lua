@@ -150,7 +150,7 @@ end
 
 slot0.InitDevingItem = function(slot0)
 	slot1 = slot0.activityGroup
-	slot0.inDevelopmentIcon.sprite = GetSpriteFromAtlas("GuildTechnology", slot1.id)
+	slot0.inDevelopmentIcon.sprite = LoadSprite("GuildTechnology", slot1.id)
 	slot0.inDevelopmentName.text = slot1:getConfig("name")
 	slot5, slot6, slot7, slot8, slot9, slot10 = nil
 

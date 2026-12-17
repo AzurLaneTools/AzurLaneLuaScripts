@@ -50,7 +50,7 @@ slot0.Flush = function(slot0)
 	slot6 = slot4:GetResProgress()
 	slot7 = slot4:GetTotalResRequire()
 	slot8 = slot1.unlockPTLevel < slot1.metaPtData.level + 1
-	slot0.icon.sprite = GetSpriteFromAtlas("MetaWorldboss/" .. slot1.id, "archives")
+	slot0.icon.sprite = LoadSprite("MetaWorldboss/" .. slot1.id, "archives")
 	slot0.sLabel.localPosition = Vector3(slot0.sLabel.localPosition.x, slot0.sLabelLpos.y, 0)
 
 	if slot5 then

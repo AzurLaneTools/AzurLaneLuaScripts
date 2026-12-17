@@ -30,6 +30,10 @@ slot12 = function(slot0)
 	return uv0.obtainBtnSpriteNames[slot0]
 end
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1, slot2, slot3)
 	pg.DelegateInfo.New(slot0)
 	uv0.super.Ctor(slot0, slot2)
@@ -508,10 +512,10 @@ slot0.LoadMeshPainting = function(slot0, slot1, slot2)
 	slot7 = pg.UIMgr.GetInstance()
 
 	slot7:LoadingOn()
+	assert(not slot0.requestPaint)
 
-	slot7 = PoolMgr.GetInstance()
-
-	slot7:GetPainting(slot5, true, function (slot0)
+	slot7 = slot0:GetLoader()
+	slot0.requestPaint = slot7:GetPainting(slot5, true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
 		setParent(slot0, uv0, false)
 		ShipExpressionHelper.SetExpression(uv0:GetChild(0), uv1)
@@ -530,13 +534,16 @@ slot0.ClearMeshPainting = function(slot0)
 	slot1 = slot0.paintingTF:Find("fitter")
 
 	if slot0.paintingName and slot1.childCount > 0 then
-		slot2 = slot1:GetChild(0).gameObject
-
-		slot0:RevertShopHx(slot2.transform:Find("shop_hx"))
-		PoolMgr.GetInstance():ReturnPainting(slot0.paintingName, slot2)
+		slot0:RevertShopHx(slot1:GetChild(0).gameObject.transform:Find("shop_hx"))
 	end
 
 	slot0.paintingName = nil
+
+	if slot0.requestPaint then
+		slot0:GetLoader():Cancel(slot0.requestPaint)
+
+		slot0.requestPaint = nil
+	end
 end
 
 slot0.LoadL2dPainting = function(slot0, slot1)
@@ -816,7 +823,7 @@ end
 
 slot0.FlushObtainBtn = function(slot0, slot1)
 	if not slot0.obtainBtnSprites[slot0:GetObtainBtnState(slot1)] then
-		slot0.obtainBtnSprites[slot2] = GetSpriteFromAtlas("ui/skinshopui_atlas", uv0(slot2))
+		slot0.obtainBtnSprites[slot2] = LoadSprite("ui/skinshopui_atlas", uv0(slot2))
 	end
 
 	slot0.obtainBtnImg.sprite = slot3
@@ -916,6 +923,7 @@ slot0.OnItemPurchase = function(slot0, slot1)
 
 	slot0.voucherMsgBox:ExecuteAction("Show", {
 		itemList = slot4,
+		meshImageItemList = {},
 		skinId = slot5,
 		skinName = SwitchSpecialChar(pg.ship_skin_template[slot5].name, true),
 		price = slot1:GetPrice(),
@@ -1027,7 +1035,7 @@ end
 slot0.FlushTag = function(slot0, slot1)
 	slot0.uiTagList:make(function (slot0, slot1, slot2)
 		if slot0 == UIItemList.EventUpdate then
-			LoadSpriteAtlasAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(uv0[slot1 + 1]), function (slot0)
+			LoadSpriteAsync("SkinIcon", "type_" .. ShipSkin.Tag2Name(uv0[slot1 + 1]), function (slot0)
 				if uv0.exited then
 					return
 				end

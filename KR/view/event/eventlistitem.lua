@@ -80,7 +80,7 @@ slot0.Flush = function(slot0)
 		slot0.iconTip:SetActive(false)
 	end
 
-	LoadImageSpriteAsync("eventtype/" .. slot0.event.template.icon, slot0.iconType, true)
+	LoadImageSpriteAsync("eventtype/" .. slot0.event.template.icon, "", slot0.iconType, true)
 
 	slot0.iconType.transform.localScale = slot0.event:IsActivityType() and Vector3.one or Vector3(1.5, 1.5, 1.5)
 

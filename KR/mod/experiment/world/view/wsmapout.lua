@@ -5,7 +5,8 @@ slot0.Fields = {
 	emotion = "string",
 	transform = "userdata",
 	emotionTFs = "table",
-	fleet = "table"
+	fleet = "table",
+	requestDic = "table"
 }
 slot0.Listeners = {
 	onUpdateFleetEmotion = "OnUpdateFleetEmotion",
@@ -19,17 +20,18 @@ slot0.Setup = function(slot0)
 	pg.DelegateInfo.New(slot0)
 
 	slot0.emotionTFs = {}
+	slot0.requestDic = {}
 end
 
 slot0.Dispose = function(slot0)
 	slot0:RemoveFleetListener(slot0.fleet)
 	slot0:RemoveMapListener()
 
-	slot1 = PoolMgr.GetInstance()
-
-	for slot5, slot6 in pairs(slot0.emotionTFs) do
-		slot1:ReturnUI(slot5, go(slot6))
+	for slot4, slot5 in pairs(slot0.requestDic) do
+		slot0:GetLoader():CancelRequest(slot5)
 	end
+
+	slot0.requestDic = nil
 
 	pg.DelegateInfo.Dispose(slot0)
 	slot0:Clear()
@@ -91,8 +93,7 @@ slot0.OnUpdateFleetEmotion = function(slot0)
 	slot2 = nil
 
 	if slot0.emotion ~= slot0.map:GetCell(slot0.fleet.row, slot0.fleet.column):GetEmotion() then
-		slot3 = PoolMgr.GetInstance()
-		slot4 = {}
+		slot3 = {}
 
 		if slot0.emotion and slot0.emotionTFs[slot0.emotion] then
 			setActive(slot0.emotionTFs[slot0.emotion], false)
@@ -104,15 +105,18 @@ slot0.OnUpdateFleetEmotion = function(slot0)
 			if slot0.emotionTFs[slot1] then
 				setActive(slot0.emotionTFs[slot0.emotion], true)
 			else
-				slot3:GetUI(slot1, true, function (slot0)
-					if uv0.emotion == uv1 then
-						setParent(slot0, uv0.transform)
-						setActive(slot0, true)
+				if slot0.requestDic[slot1] then
+					slot0:GetLoader():CancelRequest(slot0.requestDic[slot1])
 
-						uv0.emotionTFs[uv1] = tf(slot0)
-					else
-						uv2:ReturnUI(uv1, slot0)
-					end
+					slot0.requestDic[slot1] = nil
+				end
+
+				slot5 = slot0:GetLoader()
+				slot0.requestDic[slot1] = slot5:GetPrefab("ui/" .. slot1, "", true, function (slot0)
+					setParent(slot0, uv0.transform)
+					setActive(slot0, true)
+
+					uv0.emotionTFs[uv1] = tf(slot0)
 				end)
 			end
 		end

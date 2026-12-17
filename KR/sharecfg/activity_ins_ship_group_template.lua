@@ -3967,7 +3967,7 @@ end)()
 		name = "Joffre",
 		background = "",
 		sculpture = "xiafei_4",
-		nationality = 0,
+		nationality = 9,
 		type = 1,
 		sculpture_ii = ""
 	}

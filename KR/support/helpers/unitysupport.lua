@@ -886,7 +886,7 @@ long2int = function(slot0)
 end
 
 OnSliderWithButton = function(slot0, slot1, slot2)
-	slot3 = slot1:GetComponent("Slider")
+	slot3 = slot1:GetComponent(typeof(Slider))
 	slot4 = slot3.onValueChanged
 
 	slot4:RemoveAllListeners()

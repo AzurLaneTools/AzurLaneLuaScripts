@@ -283,8 +283,8 @@ slot0.UpdateAttr = function(slot0, slot1, slot2, slot3, slot4)
 	end
 
 	slot11 = IslandShipAttr.Grade2Img(slot4:GetAttrGradeByValue(slot9))
-	slot1:Find("grade"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/IslandShipUI_atlas", slot11[1])
-	slot1:Find("grade_bg"):GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/IslandShipUI_atlas", slot11[2])
+	slot1:Find("grade"):GetComponent(typeof(Image)).sprite = LoadSprite("ui/IslandShipUI_atlas", slot11[1])
+	slot1:Find("grade_bg"):GetComponent(typeof(Image)).sprite = LoadSprite("ui/IslandShipUI_atlas", slot11[2])
 
 	setActive(slot1:Find("vx_tpl"), slot0.attrType == slot3)
 end

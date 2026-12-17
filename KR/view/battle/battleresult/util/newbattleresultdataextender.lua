@@ -5,7 +5,7 @@ slot0.NeedCloseCamera = function(slot0)
 end
 
 slot0.NeedVibrate = function(slot0)
-	return ys.Battle.BattleState.IsAutoBotActive() and PlayerPrefs.GetInt(AUTO_BATTLE_LABEL, 0) > 0 and not slot0
+	return ys.Battle.BattleState.IsAutoBotActive() and SettingsConst.GetConfigSettingsActivate(SettingsConst.VibrateOnAutoBattle) and not slot0
 end
 
 slot0.NeedHelpMessage = function(slot0, slot1)

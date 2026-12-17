@@ -1,30 +1,61 @@
 slot0 = class("WorldPortShoppingCommand", pm.SimpleCommand)
 
 slot0.execute = function(slot0, slot1)
-	if slot1:getBody().goods.count <= 0 then
-		pg.TipsMgr.GetInstance():ShowTips(i18n("buy_countLimit"))
-
+	if not slot1:getBody().goodsList or not next(slot3) then
 		return
 	end
 
-	slot4 = slot3.moneyItem
+	slot4 = {}
+	slot5 = {}
 
-	if slot4:getOwnedCount() < slot4.count then
-		pg.TipsMgr.GetInstance():ShowTips(i18n("buyProp_noResource_error", slot4:getName()))
+	for slot9, slot10 in pairs(slot3) do
+		if slot10.vo.count < slot10.buyCount then
+			pg.TipsMgr.GetInstance():ShowTips(i18n("buy_countLimit"))
 
-		return
+			return
+		end
+
+		slot11 = slot10.vo.moneyItem
+		slot5[slot12] = slot5[slot11.type .. "_" .. slot11.id] or {
+			total = 0,
+			type = slot11.type,
+			id = slot11.id,
+			drop = slot11
+		}
+		slot5[slot12].total = slot5[slot12].total + slot11.count * slot10.buyCount
+
+		table.insert(slot4, {
+			key = slot9,
+			value = slot10.buyCount
+		})
 	end
 
-	slot5 = pg.ConnectionMgr.GetInstance()
+	for slot9, slot10 in pairs(slot5) do
+		if slot10.drop:getOwnedCount() < slot10.total then
+			pg.TipsMgr.GetInstance():ShowTips(i18n("buyProp_noResource_error", slot10.drop:getName()))
 
-	slot5:Send(33403, {
-		count = 1,
+			return
+		end
+	end
+
+	slot6 = pg.ConnectionMgr.GetInstance()
+
+	slot6:Send(33411, {
 		shop_type = 1,
-		shop_id = slot3.id
-	}, 33404, function (slot0)
+		goods_list = slot4
+	}, 33412, function (slot0)
 		if slot0.result == 0 then
-			uv0:UpdateCount(uv0.count - 1)
-			reducePlayerOwn(uv1)
+			for slot4, slot5 in pairs(uv0) do
+				reducePlayerOwn(Drop.New({
+					type = slot5.type,
+					id = slot5.id,
+					count = slot5.total
+				}))
+			end
+
+			for slot4, slot5 in pairs(uv1) do
+				slot5.vo:UpdateCount(slot5.vo.count - slot5.buyCount)
+			end
 
 			slot1 = nowWorld()
 			slot2 = slot1:GetActiveMap():GetPort()

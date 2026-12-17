@@ -149,6 +149,7 @@ end
 slot0.InitRooms = function(slot0)
 	slot0.rooms = {}
 	slot0.roomChars = {}
+	slot0.requestChars = {}
 	slot1 = slot0.activity
 	slot0.roomIds = slot1:GetAllExploreRoomIds()
 
@@ -159,7 +160,6 @@ slot0.InitRooms = function(slot0)
 
 		if table.contains(uv0.roomIds, slot1) then
 			uv0.rooms[slot1] = LinerRoom.New(slot1)
-			uv0.roomChars[slot1] = {}
 		end
 	end)
 
@@ -321,23 +321,27 @@ slot0.UpdateRoomChar = function(slot0, slot1, slot2)
 
 	slot8 = slot2:Find("char")
 
-	if slot0.roomChars[slot1][1] and slot0.roomChars[slot1][2] then
+	if slot0.roomChars[slot1] then
 		if LeanTween.isTweening(slot0.roomChars[slot1][2]) then
 			LeanTween.cancel(slot0.roomChars[slot1][2])
 		end
 
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.roomChars[slot1][1], slot0.roomChars[slot1][2])
+		slot0.roomChars[slot1] = nil
+	end
 
-		slot0.roomChars[slot1][1] = nil
-		slot0.roomChars[slot1][2] = nil
+	if slot0.requestChars[slot1] then
+		slot0._loader:CancelRequest(slot0.requestChars[slot1])
+
+		slot0.requestChars[slot1] = nil
 	end
 
 	if slot7 ~= "" then
-		slot9 = PoolMgr.GetInstance()
-
-		slot9:GetSpineChar(slot7, true, function (slot0)
-			uv0.roomChars[uv1][1] = uv2
-			uv0.roomChars[uv1][2] = slot0
+		slot10 = slot0._loader
+		slot0.requestChars[slot1] = slot10:GetSpineChar(slot7, true, function (slot0)
+			uv0.roomChars[uv1] = {
+				uv2,
+				slot0
+			}
 
 			setLocalScale(tf(slot0), {
 				x = LinerRoomCharPoint.SCALE,
@@ -402,16 +406,17 @@ end
 
 slot0.InitRandomChars = function(slot0)
 	for slot4, slot5 in pairs(slot0.roomChars) do
-		if slot5[1] and slot5[2] then
-			if LeanTween.isTweening(slot5[2]) then
-				LeanTween.cancel(slot5[2])
-			end
-
-			PoolMgr.GetInstance():ReturnSpineChar(slot5[1], slot5[2])
-
-			slot0.roomChars[slot4][1] = nil
-			slot0.roomChars[slot4][2] = nil
+		if LeanTween.isTweening(slot5[2]) then
+			LeanTween.cancel(slot5[2])
 		end
+
+		slot0.roomChars[slot4] = nil
+	end
+
+	for slot4, slot5 in pairs(slot0.requestChars) do
+		slot0._loader:CancelRequest(slot5)
+
+		slot0.requestChars[slot4] = nil
 	end
 
 	slot2 = slot0:GetRandomItems(slot0.sdConfig, uv0.FINISH_CHAR_CNT)
@@ -419,11 +424,12 @@ slot0.InitRandomChars = function(slot0)
 	for slot6, slot7 in ipairs(slot0:GetRandomItems(underscore.filter(slot0.roomIds, function (slot0)
 		return slot0 ~= 4 and slot0 ~= 31
 	end), uv0.FINISH_CHAR_CNT)) do
-		slot9 = PoolMgr.GetInstance()
-
-		slot9:GetSpineChar(slot2[slot6], true, function (slot0)
-			uv0.roomChars[uv1][1] = uv2
-			uv0.roomChars[uv1][2] = slot0
+		slot10 = slot0._loader
+		slot0.requestChars[slot7] = slot10:GetSpineChar(slot2[slot6], true, function (slot0)
+			uv0.roomChars[uv1] = {
+				uv2,
+				slot0
+			}
 
 			setLocalScale(tf(slot0), {
 				x = LinerRoomCharPoint.SCALE,
@@ -458,15 +464,20 @@ slot0.FillRandomChars = function(slot0)
 
 	if slot0.randomIds and #slot0.randomIds > 0 then
 		for slot7, slot8 in pairs(slot0.roomChars) do
-			if slot8[1] and slot8[2] and table.contains(slot0.randomIds, slot7) then
+			if table.contains(slot0.randomIds, slot7) then
 				if LeanTween.isTweening(slot8[2]) then
 					LeanTween.cancel(slot8[2])
 				end
 
-				PoolMgr.GetInstance():ReturnSpineChar(slot8[1], slot8[2])
+				slot0.roomChars[slot7] = nil
+			end
+		end
 
-				slot0.roomChars[slot7][1] = nil
-				slot0.roomChars[slot7][2] = nil
+		for slot7, slot8 in pairs(slot0.requestChars) do
+			if table.contains(slot0.randomIds, slot7) then
+				slot0._loader:CancelRequest(slot8)
+
+				slot0.requestChars[slot7] = nil
 			end
 		end
 	end
@@ -482,11 +493,12 @@ slot0.FillRandomChars = function(slot0)
 	slot5 = slot0:GetRandomItems(slot2, slot4)
 
 	for slot9, slot10 in ipairs(slot0.randomIds) do
-		slot12 = PoolMgr.GetInstance()
-
-		slot12:GetSpineChar(slot5[slot9], true, function (slot0)
-			uv0.roomChars[uv1][1] = uv2
-			uv0.roomChars[uv1][2] = slot0
+		slot13 = slot0._loader
+		slot0.requestChars[slot10] = slot13:GetSpineChar(slot5[slot9], true, function (slot0)
+			uv0.roomChars[uv1] = {
+				uv2,
+				slot0
+			}
 
 			setLocalScale(tf(slot0), {
 				x = LinerRoomCharPoint.SCALE,
@@ -778,9 +790,9 @@ slot0.PlayAnim = function(slot0, slot1, slot2)
 	seriesAsync({
 		function (slot0)
 			if not uv0.swithAnimTF then
-				slot1 = PoolMgr.GetInstance()
+				slot1 = uv0._loader
 
-				slot1:GetUI("OtherworldCoverUI", true, function (slot0)
+				slot1:GetPrefab("ui/OtherworldCoverUI", "", true, function (slot0)
 					uv0.swithAnimTF = slot0.transform
 
 					setParent(uv0.swithAnimTF, uv0._tf, false)
@@ -831,8 +843,8 @@ slot0.willExit = function(slot0)
 	slot0.roomPage = nil
 
 	for slot4, slot5 in pairs(slot0.roomChars) do
-		if slot5[1] and slot5[2] then
-			PoolMgr.GetInstance():ReturnSpineChar(slot5[1], slot5[2])
+		if LeanTween.isTweening(slot5[2]) then
+			LeanTween.cancel(slot5[2])
 		end
 	end
 

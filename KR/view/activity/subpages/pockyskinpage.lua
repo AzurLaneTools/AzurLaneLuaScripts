@@ -11,18 +11,17 @@ slot0.OnInit = function(slot0)
 	slot0.taskDesc = slot0.leftStage:Find("task")
 	slot0.signDesc = slot0.leftStage:Find("signin")
 	slot0.spine = nil
-	slot0.spineLRQ = GetSpineRequestPackage.New("beierfasite_4", function (slot0)
+
+	slot0._loader:GetSpine("beierfasite_4", function (slot0)
 		SetParent(slot0, uv0.leftStage:Find("ship"))
 
 		uv0.spine = slot0
 		uv0.spine.transform.localScale = Vector3.one
 
 		uv0:SetAction("stand")
+	end)
 
-		uv0.spineLRQ = nil
-	end):Start()
 	slot0.startDay = PlayerPrefs.GetInt("PockySkinSignDay" .. (getProxy(PlayerProxy):getRawData().id or "-1"), 0)
-	slot0.usmLRQ = nil
 end
 
 slot0.OnDataSetting = function(slot0)
@@ -124,16 +123,16 @@ slot0.OnUpdateFlush = function(slot0)
 	slot0:UpdatePTList()
 
 	slot2 = "ui"
-	slot3 = slot0.startDay < slot0.GetCurrentDay() and "juu_factory_rest" or "juu_factory"
 
-	if slot0.usmLRQ and slot0.usmLRQ.name ~= slot3 then
-		slot0.usmLRQ:Stop()
+	if slot0.usmName ~= (slot0.startDay < slot0.GetCurrentDay() and "juu_factory_rest" or "juu_factory") then
+		if slot0.usmRequest then
+			slot0._loader:CancelRequest(slot0.usmRequest)
 
-		slot0.usmLRQ = nil
-	end
+			slot0.usmRequest = nil
+		end
 
-	if slot0.usmName ~= slot3 then
-		slot0.usmLRQ = LoadPrefabRequestPackage.New(slot2 .. "/" .. slot3, slot3, function (slot0)
+		slot4 = slot0._loader
+		slot0.usmRequest = slot4:GetPrefab(slot2 .. "/" .. slot3, "", true, function (slot0)
 			if not IsNil(uv0.usm) then
 				Destroy(uv0.usm)
 			end
@@ -141,7 +140,7 @@ slot0.OnUpdateFlush = function(slot0)
 			uv0.usm = slot0
 
 			setParent(slot0, uv0.bg:Find("usm"))
-		end):Start()
+		end)
 		slot0.usmName = slot3
 	end
 end
@@ -299,19 +298,12 @@ slot0.UpdatePTList = function(slot0)
 end
 
 slot0.OnDestroy = function(slot0)
-	if slot0.spineLRQ then
-		slot0.spineLRQ:Stop()
-
-		slot0.spineLRQ = nil
-	end
-
 	if slot0.spine then
 		slot0.spine.transform.localScale = Vector3.one
-
-		pg.PoolMgr.GetInstance():ReturnSpineChar("beierfasite_4", slot0.spine)
-
 		slot0.spine = nil
 	end
+
+	slot0.usmRequest = nil
 end
 
 return slot0

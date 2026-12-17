@@ -288,7 +288,11 @@ slot0.updateMax = function(slot0)
 
 		if slot1[slot6] then
 			setActive(slot9, true)
-			setPaintingPrefabAsync(slot9, Ship.getPaintingName(slot7), "biandui")
+			slot0._loader:GetPaintingPrefab({
+				slot9,
+				Ship.getPaintingName(slot7),
+				"biandui"
+			}, true, nil)
 
 			if slot6 == 2 then
 				setLocalRotation(slot9, {
@@ -475,7 +479,7 @@ slot0.updateShipList = function(slot0, slot1)
 
 		setFrame(slot1:Find("BG/icon_bg/frame"), slot9)
 		setIconColorful(slot1:Find("BG"), slot8 - 1, {})
-		setImageSprite(slot1:Find("BG"), GetSpriteFromAtlas("weaponframes", "bg" .. slot9))
+		setImageSprite(slot1:Find("BG"), LoadSprite("weaponframes", "bg" .. slot9))
 		setText(slot1:Find("NameBG/NameText"), shortenString(pg.ship_data_statistics[slot2].name, 6))
 
 		slot13 = slot1:Find("BG/SelectedImg")

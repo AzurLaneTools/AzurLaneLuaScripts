@@ -76,7 +76,7 @@ slot0.Update = function(slot0)
 	slot1 = nowWorld()
 	slot2 = slot1:GetWorldRank()
 
-	LoadImageSpriteAtlasAsync("ui/share/world_info_atlas", "level_phase_" .. slot2, slot0.powerIconTF)
+	LoadImageSpriteAsync("ui/share/world_info_atlas", "level_phase_" .. slot2, slot0.powerIconTF)
 	setActive(slot0.powerIconTF:Find("effect"), not PlayerPrefs.HasKey("world_rank_icon_click_" .. getProxy(PlayerProxy):getRawData().id))
 
 	slot8 = slot2

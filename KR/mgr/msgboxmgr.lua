@@ -48,7 +48,7 @@ slot2 = require("Mgr.const.MsgboxBtnNameMap")
 
 slot1.Init = function(slot0, slot1)
 	print("initializing msgbox manager...")
-	LoadAndInstantiateAsync("ui", "MsgBox", function (slot0)
+	LoadAnyAsync("ui/MsgBox", "", typeof(GameObject), function (slot0)
 		uv0._go = slot0
 
 		uv0._go:SetActive(false)
@@ -141,6 +141,10 @@ slot1.Init = function(slot0, slot1)
 
 		uv2()
 	end, true, true)
+end
+
+slot1.GetLoader = function(slot0)
+	return uv0.AutoLoaderMgr.GetInstance():GetBaseLoader()
 end
 
 slot1.getMsgBoxOb = function(slot0)
@@ -397,7 +401,17 @@ slot9 = function(slot0, slot1)
 
 	setActive(slot0._countDescTxt, slot0.settings.numUpdate ~= nil)
 	SetActive(slot0.singleItemIntro, slot9 == nil)
-	setText(slot0._sigleItemPanel:Find("display_panel/name_container/name/Text"), slot1.name or slot2:getConfig("name") or "")
+
+	slot10 = slot1.name or slot2:getConfig("name") or ""
+	slot11 = ""
+
+	if slot2.type == DROP_TYPE_ICON_FRAME then
+		slot11 = i18n("icon_frame_prefix") .. "-"
+	elseif slot2.type == DROP_TYPE_CHAT_FRAME then
+		slot11 = i18n("chat_frame_prefix") .. "-"
+	end
+
+	setText(slot0._sigleItemPanel:Find("display_panel/name_container/name/Text"), slot11 .. slot10)
 	UpdateOwnDisplay(slot0._sigleItemPanel:Find("left/own"), slot2)
 	RegisterDetailButton(slot0, slot0._sigleItemPanel:Find("left/detail"), slot2)
 
@@ -416,10 +430,10 @@ slot9 = function(slot0, slot1)
 	setText(slot8, slot1.subIntro or slot1.extendDesc or "")
 
 	if slot1.enabelYesBtn ~= nil then
-		slot11 = slot0._btnContainer:GetChild(1)
+		slot12 = slot0._btnContainer:GetChild(1)
 
-		setButtonEnabled(slot11, slot1.enabelYesBtn)
-		eachChild(slot11, function (slot0)
+		setButtonEnabled(slot12, slot1.enabelYesBtn)
+		eachChild(slot12, function (slot0)
 			GetOrAddComponent(slot0, typeof(CanvasGroup)).alpha = uv0.enabelYesBtn and 1 or 0.3
 		end)
 	end
@@ -541,7 +555,7 @@ slot10 = function(slot0, slot1)
 		if slot7.rawIcon then
 			slot11 = slot7.rawIcon.name
 
-			slot10:AddSprite(slot11, GetSpriteFromAtlas(slot7.rawIcon.atlas, slot11))
+			slot10:AddSprite(slot11, LoadSprite(slot7.rawIcon.atlas, slot11))
 			setText(slot8, "")
 
 			slot10.text = string.format("<icon name=%s w=0.7 h=0.7/>%s", slot11, HXSet.hxLan(slot7.info or ""))
@@ -1196,16 +1210,16 @@ slot1.Clear = function(slot0)
 		slot0._helpList:GetChild(slot5):Find("icon"):GetComponent(typeof(Image)).sprite = nil
 	end
 
-	for slot5, slot6 in pairs(slot0.pools) do
-		if slot6 then
-			PoolMgr.GetInstance():ReturnUI(slot6.name, slot6)
-		end
+	slot2 = slot0:GetLoader()
+
+	for slot6, slot7 in pairs(slot0.pools) do
+		slot2:CancelRequest(slot7)
 	end
 
 	slot0.pools = {}
 
-	for slot5, slot6 in pairs(slot0.timers) do
-		slot6:Stop()
+	for slot6, slot7 in pairs(slot0.timers) do
+		slot7:Stop()
 	end
 
 	slot0.timers = {}
@@ -1254,17 +1268,15 @@ slot1.ShowMsgBox = function(slot0, slot1)
 			uv1(uv2, uv0)
 		end,
 		[MSGBOX_TYPE_SECONDPWD] = function ()
-			PoolMgr.GetInstance():GetUI("Msgbox4SECPWD", true, function (slot0)
-				uv0.pools.SedondaryUI = slot0
-
-				if uv1.onPreShow then
-					uv1.onPreShow()
+			uv0.pools.SedondaryUI = uv0:GetLoader():GetPrefab("ui/Msgbox4SECPWD", "", true, function (slot0)
+				if uv0.onPreShow then
+					uv0.onPreShow()
 				end
 
-				uv1.secondaryUI = slot0
+				uv0.secondaryUI = slot0
 
-				SetParent(slot0, uv0._otherPanel, false)
-				uv2(uv0, uv1)
+				SetParent(slot0, uv1._otherPanel, false)
+				uv2(uv1, uv0)
 			end)
 		end,
 		[MSGBOX_TYPE_WORLD_RESET] = function ()

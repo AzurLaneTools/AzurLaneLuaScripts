@@ -209,12 +209,12 @@ end
 slot0.didEnter = function(slot0)
 	slot1 = pg.battlepass_event_pt[slot0.activity.id]
 
-	LoadImageSpriteAtlasAsync("bg/" .. slot1.bg, "", slot0._tf:Find("bg/bg_1"), true)
+	LoadImageSpriteAsync("bg/" .. slot1.bg, "", slot0._tf:Find("bg/bg_1"), true)
 
 	slot2 = slot0._tf:Find("bg/bg_2")
 
 	if slot1.bg_tips ~= "" then
-		LoadImageSpriteAtlasAsync("bg/" .. slot1.bg_tips, "", slot2, true)
+		LoadImageSpriteAsync("bg/" .. slot1.bg_tips, "", slot2, true)
 		setActive(slot2, true)
 	else
 		setActive(slot2, false)

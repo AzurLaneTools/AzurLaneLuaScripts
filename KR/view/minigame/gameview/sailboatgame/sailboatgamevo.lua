@@ -152,15 +152,15 @@ slot0.SetGameItems = function(slot0)
 end
 
 slot0.GetBulletSprite = function(slot0)
-	return GetSpriteFromAtlas(uv0.ui_atlas, slot0)
+	return LoadSprite(uv0.ui_atlas, slot0)
 end
 
 slot0.GetEquipIcon = function(slot0)
-	return GetSpriteFromAtlas(uv0.ui_atlas, slot0)
+	return LoadSprite(uv0.ui_atlas, slot0)
 end
 
 slot0.GetBgIcon = function(slot0)
-	return GetSpriteFromAtlas(uv0.ui_atlas, slot0)
+	return LoadSprite(uv0.ui_atlas, slot0)
 end
 
 slot0.GetGameBullet = function()

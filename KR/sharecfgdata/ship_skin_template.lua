@@ -29893,10 +29893,10 @@ _G.pg.base.ship_skin_template[102362] = {
 		0
 	},
 	shop_offset = {
-		-72.3,
-		-272.62,
+		-18,
+		185,
 		0,
-		0.45
+		0.78
 	},
 	spine_offset_profile = {
 		60,
@@ -36837,9 +36837,9 @@ _G.pg.base.ship_skin_template[103271] = {
 	},
 	spine_offset = {
 		231,
-		-699,
+		-689.5,
 		0,
-		0.4
+		0.33
 	},
 	special_effects = {
 		"lihui_luyisiweier_2",
@@ -72774,6 +72774,150 @@ _G.pg.base.ship_skin_template[202041] = {
 				}
 			}
 		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[202042] = {
+	name = "하얀 날개의 기도",
+	change_skin = "",
+	desc = "주인님께서 깊은 숲을 헤쳐 나가더라도 별일없이 무사히 다이도의 곁에 도착하시기를…… 아, 주인님? 방금 주인님을 위해 기도를 올리고 있었는데, 설마 정말로 주인님께서 나타나실 줄은……",
+	illustrator2 = -1,
+	ship_group = 20204,
+	group_index = 2,
+	purchase_offset = "",
+	painting = "daiduo_3",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 19,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "322",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	special_effects = "",
+	id = 202042,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "daiduo_3",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 169,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		46,
+		-65,
+		0,
+		0.65
+	},
+	live2d_offset_profile = {
+		46,
+		-65,
+		0,
+		0.65
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.136,
+				0.902,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.288,
+				0.834,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.819,
+				2.431,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.638,
+						2.603,
+						-0.568
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		80,
+		-36,
+		0,
+		0.65
 	}
 }
 
@@ -122656,6 +122800,178 @@ _G.pg.base.ship_skin_template[301295] = {
 				}
 			}
 		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				1401,
+				280,
+				2.5,
+				0,
+				-125,
+				2
+			},
+			{
+				324,
+				-374,
+				2.8,
+				-152,
+				0,
+				2
+			},
+			{
+				-968,
+				-157,
+				2.5,
+				0,
+				175,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[301296] = {
+	name = "러브 엔젤 콜",
+	change_skin = "",
+	desc = "지휘관공, 기다렸어요. 이곳은 사랑의 천사가 만든 비밀스러운 공간이자 연인들만을 위한 특별한 영역…… 여기에 들어오셨다는 건, 즉…… 지휘관공의 마음은 이제 시마카제의 것이라는 거죠♪ 에헤헤♡",
+	illustrator2 = -1,
+	ship_group = 30129,
+	group_index = 6,
+	purchase_offset = "",
+	painting = "daofeng_8",
+	lover_hand = "hand_2_02",
+	skin_type = 0,
+	shop_type_id = 19,
+	l2d_ignore_drag = 0,
+	hand_id = 14,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	bg_sp = "",
+	bg = "493",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 301296,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "daofeng_8",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 284,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		138,
+		-931,
+		0,
+		0.6
+	},
+	spine_offset_profile = {
+		-54,
+		-547,
+		0,
+		0.4
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				0.725,
+				0.738,
+				0
+			}
+		},
+		vicegun = {
+			{
+				0.819,
+				0.944,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.553,
+				2.371,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.59,
+						2.374,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		138,
+		-931,
+		0,
+		0.6
 	},
 	get_showing = {
 		show = 1,
@@ -191888,7 +192204,7 @@ _G.pg.base.ship_skin_template[402111] = {
 		33.75,
 		-76.33,
 		0,
-		0.49
+		0.8
 	}
 }
 

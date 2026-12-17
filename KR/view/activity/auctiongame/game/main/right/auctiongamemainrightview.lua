@@ -33,7 +33,7 @@ slot0.Init = function(slot0)
 	LoadSpriteAsync(Drop.New({
 		type = DROP_TYPE_VITEM,
 		id = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_AUCTION_GAME):getConfig("config_client").itemID
-	}):getIcon(), function (slot0)
+	}):getIcon(), "", function (slot0)
 		if not IsNil(uv0.uiCurrencyIcon) then
 			uv0.uiCurrencyIcon.sprite = slot0
 		end

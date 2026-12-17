@@ -40,8 +40,6 @@ slot0.init = function(slot0)
 	end)
 
 	pg.ViewUtils.SetSortingOrder(slot0._map:GetChild(slot0._map.childCount - 1), 1)
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.didEnter = function(slot0)

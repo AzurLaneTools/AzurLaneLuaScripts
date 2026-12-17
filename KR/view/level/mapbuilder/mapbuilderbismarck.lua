@@ -40,8 +40,6 @@ slot0.OnInit = function(slot0)
 	pg.ViewUtils.SetSortingOrder(slot0.effectDown:Find("zhongzhijiguang_jiasu"), ChapterConst.LayerWeightMap + 1)
 	slot0:InitTransformMapBtn(slot0.buttonDown, 1, slot0.effectDown)
 	slot0:InitTransformMapBtn(slot0.buttonUp, -1, slot0.effectUp)
-
-	slot0.loader = AutoLoader.New()
 end
 
 slot0.InitTransformMapBtn = function(slot0, slot1, slot2, slot3)
@@ -111,11 +109,11 @@ slot0.UpdateMapItem = function(slot0, slot1, slot2)
 	slot12 = string.split(slot3.name, "|")
 	slot13 = uv0[slot0.data:GetConfigID()]
 
-	slot0.loader:GetSpriteQuiet(slot0:GetAtlasPath(), "stage_bar_" .. slot13, slot4:Find("info/bk"))
-	slot0.loader:GetSpriteQuiet(slot0:GetAtlasPath(), "chapter_progress_bg_" .. slot13, slot4:Find("circle/bk"))
-	slot0.loader:GetSpriteQuiet(slot0:GetAtlasPath(), "chapter_progress_circle_" .. slot13, slot4:Find("circle/progress/Fill/progress"))
-	slot0.loader:GetSpriteQuiet(slot0:GetAtlasPath(), "chapter_progress_wave_" .. slot13, slot4:Find("circle/progress/Mask/Handler/Wave"))
-	slot0.loader:GetSpriteQuiet(slot0:GetAtlasPath(), "clear_text_" .. slot13, slot4:Find("circle/clear_flag"))
+	slot0._loader:GetImageSprite(slot0:GetAtlasPath(), "stage_bar_" .. slot13, slot4:Find("info/bk"))
+	slot0._loader:GetImageSprite(slot0:GetAtlasPath(), "chapter_progress_bg_" .. slot13, slot4:Find("circle/bk"))
+	slot0._loader:GetImageSprite(slot0:GetAtlasPath(), "chapter_progress_circle_" .. slot13, slot4:Find("circle/progress/Fill/progress"))
+	slot0._loader:GetImageSprite(slot0:GetAtlasPath(), "chapter_progress_wave_" .. slot13, slot4:Find("circle/progress/Mask/Handler/Wave"))
+	slot0._loader:GetImageSprite(slot0:GetAtlasPath(), "clear_text_" .. slot13, slot4:Find("circle/clear_flag"))
 	setSlider(slot4:Find("circle/progress"), 0, 1, slot2.progress / 100)
 
 	slot14 = not slot2.active and not slot2:isUnlock() and "#737373" or "#FFFFFF"
@@ -199,7 +197,7 @@ slot0.UpdateMapItem = function(slot0, slot1, slot2)
 	if slot23 then
 		slot28 = slot24:GetComponent(typeof(CanvasGroup))
 
-		slot0.sceneParent.loader:GetSprite("ui/levelmainscene_atlas", slot2:GetDailyBonusIconName(), slot25)
+		slot0._loader:GetImageSprite("ui/levelmainscene_atlas", slot2:GetDailyBonusIconName(), slot25)
 
 		if slot26 and slot0.bonusPtIconPath then
 			if slot27 then
@@ -238,11 +236,6 @@ slot0.UpdateMapItem = function(slot0, slot1, slot2)
 
 		uv0:TryOpenChapterInfo(uv1, Vector3(slot0.x - 10, slot0.y + 150))
 	end, SFX_UI_WEIGHANCHOR_SELECT)
-end
-
-slot0.OnDestroy = function(slot0)
-	slot0.loader:Clear()
-	uv0.super.OnDestroy(slot0)
 end
 
 return slot0

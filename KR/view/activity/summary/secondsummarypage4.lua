@@ -51,9 +51,9 @@ slot0.OnInit = function(slot0)
 				slot6 = uv4:getAttireFrame(AttireConst.TYPE_ICON_FRAME, slot4)
 
 				setLocalScale(slot2:Find("icon/frame"), Vector3(slot5, slot5, slot5))
-				PoolMgr.GetInstance():GetPrefab(slot6:getIcon(), slot6:getConfig("id"), true, function (slot0)
+				uv2:GetLoader():RegisterInst(slot2:Find("icon/frame"), uv2:GetLoader():GetPrefab(slot6:getIcon(), slot6:getConfig("id"), true, function (slot0)
 					setParent(slot0, uv0:Find("icon/frame"), false)
-				end)
+				end))
 				setText(slot2:Find("controll/name/Text"), slot6:getConfig("name"))
 				setText(slot2:Find("from/Text"), slot6:getConfig("gain_by"))
 			else
@@ -62,6 +62,15 @@ slot0.OnInit = function(slot0)
 		end
 	end)
 	slot6:align(#slot3)
+end
+
+slot0.Dispose = function(slot0)
+	slot2 = slot0._tf
+
+	eachChild(slot2:Find("scroll_rect/content"), function (slot0, slot1)
+		uv0:GetLoader():RemoveInst(slot0:Find("icon/frame"))
+	end)
+	uv0.super.Dispose(slot0)
 end
 
 return slot0

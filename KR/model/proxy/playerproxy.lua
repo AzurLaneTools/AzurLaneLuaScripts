@@ -82,7 +82,7 @@ slot0.register = function(slot0)
 	slot0:on(11802, function (slot0)
 		slot1 = uv0.data:clone()
 
-		slot1:SetCommonFlag(slot0.id, slot0.value == 1)
+		slot1:UpdateCommonFlag(slot0.id, slot0.value == 1)
 		uv0:updatePlayer(slot1)
 	end)
 end

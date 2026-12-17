@@ -24,7 +24,6 @@ slot0.OnInit = function(slot0)
 
 	setActive(tf(slot0.memoryItemList):Find("Item"), false)
 
-	slot0.loader = AutoLoader.New()
 	slot0.memoryItemViewport = tf(slot0.memoryItemList):Find("Viewport")
 	slot0.memoryItemsGrid = tf(slot0.memoryItemList):Find("Viewport/Content"):GetComponent(typeof(GridLayoutGroup))
 
@@ -62,7 +61,7 @@ slot0.onUpdateMemoryItem = function(slot0, slot1, slot2)
 
 		slot4:Find("normal/title"):GetComponent(typeof(Text)).text = slot3.title
 
-		slot0.loader:GetSpriteQuiet("memoryicon/" .. slot3.icon, "", slot4:Find("normal"))
+		slot0._loader:GetImageSprite("memoryicon/" .. slot3.icon, "", slot4:Find("normal"))
 		setText(slot4:Find("normal/id"), "#" .. slot0.memoryIds[slot1 + 1])
 	else
 		setActive(slot4:Find("normal"), false)

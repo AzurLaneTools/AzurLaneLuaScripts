@@ -76,12 +76,12 @@ slot0.findUI = function(slot0)
 	for slot6 = 1, uv0.PAGE_NUM do
 		slot7 = tf(instantiate(go(slot0.tplButtom)))
 
-		LoadSpriteAtlasAsync(uv1, "ship" .. slot6 .. "Icon", function (slot0)
+		LoadSpriteAsync(uv1, "ship" .. slot6 .. "Icon", function (slot0)
 			if uv0 then
 				setImageSprite(findTF(uv0, "icon"), slot0, true)
 			end
 		end)
-		LoadSpriteAtlasAsync(uv1, "ship" .. slot6 .. "Name", function (slot0)
+		LoadSpriteAsync(uv1, "ship" .. slot6 .. "Name", function (slot0)
 			if uv0 then
 				setImageSprite(findTF(uv0, "name"), slot0, true)
 			end
@@ -93,7 +93,7 @@ slot0.findUI = function(slot0)
 			end
 		end
 
-		LoadSpriteAtlasAsync(uv1, "ship" .. slot6 .. "NameSelect", slot11)
+		LoadSpriteAsync(uv1, "ship" .. slot6 .. "NameSelect", slot11)
 		setParent(slot7, slot2)
 		setActive(slot7, true)
 		table.insert(slot0.switchBtnList, slot7)
@@ -149,7 +149,7 @@ end
 slot0.updateMedalContainerView = function(slot0, slot1, slot2)
 	if slot2 then
 		setActive(slot0.picture, false)
-		LoadSpriteAtlasAsync(uv0, "pictureImage" .. slot1, function (slot0)
+		LoadSpriteAsync(uv0, "pictureImage" .. slot1, function (slot0)
 			setImageSprite(uv0.picture, slot0, true)
 
 			if LeanTween.isTweening(go(uv0.picture)) then
@@ -165,7 +165,7 @@ slot0.updateMedalContainerView = function(slot0, slot1, slot2)
 		end)
 	else
 		setActive(slot0.picture, true)
-		LoadSpriteAtlasAsync(uv0, "pictureImage" .. slot1, function (slot0)
+		LoadSpriteAsync(uv0, "pictureImage" .. slot1, function (slot0)
 			setImageSprite(uv0.picture, slot0, true)
 		end)
 	end
@@ -174,7 +174,7 @@ slot0.updateMedalContainerView = function(slot0, slot1, slot2)
 		setImageSprite(uv0.pictureName, slot0, true)
 	end
 
-	LoadSpriteAtlasAsync(uv0, "pictureName" .. slot1, slot6)
+	LoadSpriteAsync(uv0, "pictureName" .. slot1, slot6)
 
 	for slot6 = 1, #slot0.medalTfList do
 		slot8 = (slot1 - 1) * uv1.MEDAL_NUM_PER_PAGE + uv1.MEDAL_NUM_PER_PAGE

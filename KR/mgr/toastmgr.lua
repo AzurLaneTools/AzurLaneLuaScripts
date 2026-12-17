@@ -1,7 +1,6 @@
 pg = pg or {}
 pg.ToastMgr = singletonClass("ToastMgr")
 slot0 = pg.ToastMgr
-slot1 = require("Mgr/Pool/PoolPlural")
 slot0.TYPE_ATTIRE = "Attire"
 slot0.TYPE_TECPOINT = "Tecpoint"
 slot0.TYPE_TROPHY = "Trophy"
@@ -44,7 +43,7 @@ slot0.ToastInfo = {
 }
 
 slot0.Init = function(slot0, slot1)
-	LoadAndInstantiateAsync("ui", "ToastUI", function (slot0)
+	LoadAnyAsync("ui/ToastUI", "", typeof(GameObject), function (slot0)
 		uv0._go = slot0
 
 		uv0._go:SetActive(false)
@@ -73,15 +72,15 @@ slot0.Init = function(slot0, slot1)
 
 			setActive(slot7, false)
 
-			uv0.pools[slot5] = uv2.New(slot7.gameObject, 5)
+			uv0.pools[slot5] = PoolUtil.New(slot7.gameObject, 5)
 		end
 
 		uv0:ResetUIDandHistory()
 
-		if uv3 then
-			uv3()
+		if uv2 then
+			uv2()
 		end
-	end, true, true)
+	end)
 end
 
 slot0.ResetUIDandHistory = function(slot0)
@@ -139,7 +138,7 @@ slot0.Toast = function(slot0)
 			setActive(uv1._tf, false)
 
 			for slot3, slot4 in pairs(uv1.pools) do
-				slot4:ClearItems(false)
+				slot4:ClearItems()
 			end
 		end
 	end)
@@ -189,7 +188,7 @@ slot0.UpdateCombatUI = function(slot0, slot1, slot2, slot3)
 	slot4 = slot0:GetAndSet(slot1.type, slot0.container)
 	slot5 = pg.item_data_battleui[slot1.info.id]
 
-	LoadImageSpriteAsync("Props/" .. slot5.display_icon, slot4.transform:Find("content/icon"), true)
+	LoadImageSpriteAsync("Props/" .. slot5.display_icon, "", slot4.transform:Find("content/icon"), true)
 	setText(slot4.transform:Find("content/name"), slot5.name)
 	setText(slot4.transform:Find("content/label"), i18n("battle_ui_unlock"))
 
@@ -257,7 +256,7 @@ slot0.UpdateTecpoint = function(slot0, slot1, slot2, slot3)
 			slot15 = slot0:GetAndSet("Buff", slot0.container)
 			GetComponent(slot15.transform, "CanvasGroup").alpha = 0
 
-			setImageSprite(slot15.transform:Find("TypeImg").transform, GetSpriteFromAtlas("ShipType", "buffitem_tec_" .. slot6[slot14]))
+			setImageSprite(slot15.transform:Find("TypeImg").transform, LoadSprite("ShipType", "buffitem_tec_" .. slot6[slot14]))
 			setText(slot15.transform:Find("AttrText").transform, AttributeType.Type2Name(pg.attribute_info_by_type[slot7].name))
 			setText(slot15.transform:Find("ValueText").transform, "+" .. slot8)
 
@@ -334,7 +333,7 @@ slot0.UpdateTrophy = function(slot0, slot1, slot2, slot3)
 	slot4 = slot0:GetAndSet(slot1.type, slot0.container)
 	slot5 = pg.medal_template[slot1.info.id]
 
-	LoadImageSpriteAsync("medal/s_" .. slot5.icon, slot4.transform:Find("content/icon"), true)
+	LoadImageSpriteAsync("medal/s_" .. slot5.icon, "", slot4.transform:Find("content/icon"), true)
 	setText(slot4.transform:Find("content/name"), slot5.name)
 	setText(slot4.transform:Find("content/label"), i18n("trophy_achieved"))
 
@@ -466,7 +465,7 @@ slot0.UpdateCrusing = function(slot0, slot1, slot2, slot3)
 		id = slot4.ptId
 	})
 
-	LoadImageSpriteAtlasAsync(slot8:getIcon(), "", slot7:Find("PointIcon"), true)
+	LoadImageSpriteAsync(slot8:getIcon(), "", slot7:Find("PointIcon"), true)
 	setText(slot7:Find("info/name"), slot8:getName())
 	setText(slot7:Find("info/pt"), "+" .. slot4.ptCount)
 	setAnchoredPosition(slot7, {
@@ -496,7 +495,7 @@ slot0.UpdateVote = function(slot0, slot1, slot2, slot3)
 	})
 	slot8 = tf(slot0:GetAndSet(slot1.type, slot0.container))
 
-	LoadImageSpriteAtlasAsync(slot7:getIcon(), "", slot8:Find("PointIcon"), true)
+	LoadImageSpriteAsync(slot7:getIcon(), "", slot8:Find("PointIcon"), true)
 	setText(slot8:Find("info/name"), slot7:getName())
 	setText(slot8:Find("info/pt"), "+" .. slot4.ptCount)
 	setAnchoredPosition(slot8, {
@@ -547,6 +546,6 @@ slot0.Dispose = function(slot0)
 	slot0:ResetUIDandHistory()
 
 	for slot4, slot5 in pairs(slot0.pools) do
-		slot5:Clear(false)
+		slot5:Clear()
 	end
 end

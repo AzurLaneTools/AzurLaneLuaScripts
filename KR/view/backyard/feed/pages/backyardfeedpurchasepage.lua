@@ -49,7 +49,7 @@ slot0.Show = function(slot0, slot1)
 	slot6 = 1
 	slot0.total.text = slot3.resource_num * slot6
 
-	LoadSpriteAtlasAsync("props/" .. id2res(slot3.resource_type), "", function (slot0)
+	LoadSpriteAsync("props/" .. id2res(slot3.resource_type), "", function (slot0)
 		uv0.totalIcon.sprite = slot0
 		tf(uv0.totalIcon.gameObject).sizeDelta = Vector2(50, 50)
 	end)

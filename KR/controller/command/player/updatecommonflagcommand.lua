@@ -9,7 +9,7 @@ slot0.execute = function(slot0, slot1)
 		if getProxy(PlayerProxy) then
 			slot2 = slot1:getData()
 
-			slot2:UpdateCommonFlag(uv0)
+			slot2:UpdateCommonFlag(uv0, true)
 			slot1:updatePlayer(slot2)
 		end
 	end)

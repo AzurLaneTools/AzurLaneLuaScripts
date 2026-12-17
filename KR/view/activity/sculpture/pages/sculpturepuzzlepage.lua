@@ -46,22 +46,20 @@ end
 
 slot0.LoadLine = function(slot0, slot1)
 	slot2 = slot0.activity
-	slot3 = ResourceMgr.Inst
 
-	slot3:getAssetAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_puzzle_line", "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		slot1 = Object.Instantiate(slot0, uv0.lineTr)
-
-		eachChild(slot1, function (slot0)
+	LoadAnyAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_puzzle_line", "", nil, function (slot0)
+		setParent(slot0, uv0.lineTr)
+		eachChild(slot0, function (slot0)
 			uv0.slots[slot0.gameObject.name] = {
 				flag = false,
 				tr = slot0
 			}
 		end)
 
-		uv0.puzzleLine = slot1
+		uv0.puzzleLine = slot0
 
 		uv1()
-	end), true, true)
+	end)
 end
 
 Screen2Local = function(slot0, slot1)
@@ -127,17 +125,15 @@ end
 
 slot0.LoadPuzzle = function(slot0, slot1)
 	slot2 = slot0.activity
-	slot3 = ResourceMgr.Inst
 
-	slot3:getAssetAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_puzzle", "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-		slot1 = Object.Instantiate(slot0, uv0.frameTr)
+	LoadAnyAsync("ui/" .. slot2:GetResorceName(slot0.id) .. "_puzzle", "", nil, function (slot0)
+		setParent(slot0, uv0.frameTr)
+		uv0:HandlePuzzlePart(slot0.transform)
 
-		uv0:HandlePuzzlePart(slot1.transform)
-
-		uv0.puzzle = slot1
+		uv0.puzzle = slot0
 
 		uv1()
-	end), true, true)
+	end)
 end
 
 slot0.RegisterEvent = function(slot0)

@@ -263,7 +263,7 @@ slot0.handleNotification = function(slot0, slot1)
 			hideNo = true,
 			content = errorTip("login_loginMediator_serverLoginFail", slot3),
 			onYes = function ()
-				if pg.SdkMgr.GetInstance():GetLoginType() == LoginType.PLATFORM or slot0 == LoginType.PLATFORM_TENCENT then
+				if pg.SdkMgr.GetInstance():GetLoginType() == LoginType.PLATFORM or LoginType.PLATFORM_TENCENT then
 					uv0.viewComponent:switchToServer()
 				elseif slot0 == LoginType.PLATFORM_YOSTARJP or slot0 == LoginType.PLATFORM_YOSTARUS then
 					uv0.viewComponent:switchToAiriLogin()

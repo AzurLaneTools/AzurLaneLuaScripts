@@ -81,7 +81,7 @@ slot0.UpdateList = function(slot0, slot1, slot2, slot3, slot4)
 				end
 
 				if uv2.resIcon then
-					LoadImageSpriteAsync(uv2.resIcon, slot2:Find("target/icon"), false)
+					LoadImageSpriteAsync(uv2.resIcon, "", slot2:Find("target/icon"), false)
 				end
 
 				setActive(slot2:Find("target/icon"), uv2.resIcon)
@@ -190,7 +190,7 @@ slot0.updateResIcon = function(slot0, slot1, slot2)
 	setActive(slot0.ptIcon, slot0.resIcon)
 
 	if slot0.resIcon then
-		LoadImageSpriteAsync(slot0.resIcon, slot0.totalTitleIcon, false)
+		LoadImageSpriteAsync(slot0.resIcon, "", slot0.totalTitleIcon, false)
 	end
 end
 

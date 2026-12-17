@@ -7,9 +7,13 @@ slot0.OnInit = function(slot0)
 	if slot0.summaryInfoVO.isProPose then
 		slot2 = slot0._tf:Find("propose_panel")
 
-		setPaintingPrefabAsync(slot2:Find("paint_panel/painting"), Ship.New({
-			configId = slot0.summaryInfoVO.firstLadyId
-		}):getPainting(), "chuanwu")
+		slot0:GetLoader():GetPaintingPrefab({
+			slot2:Find("paint_panel/painting"),
+			Ship.New({
+				configId = slot0.summaryInfoVO.firstLadyId
+			}):getPainting(),
+			"chuanwu"
+		}, true, nil)
 		setText(slot2:Find("window_5/ship_name/Text"), slot0.summaryInfoVO.firstProposeName)
 		setText(slot2:Find("window_5/day/Text"), slot0.summaryInfoVO.proposeTime)
 		setText(slot2:Find("window_6/number/Text"), slot0.summaryInfoVO.proposeCount)

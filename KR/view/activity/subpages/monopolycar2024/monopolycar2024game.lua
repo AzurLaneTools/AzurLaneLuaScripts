@@ -25,6 +25,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3)
 
 	pg.DelegateInfo.New(slot0)
 
+	slot0._loader = pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
 	slot0.cg = GetOrAddComponent(slot0._tf, typeof(CanvasGroup))
 	slot0.maskTr = findTF(slot0._tf.parent, "mask")
 	slot0.pickPage = slot0:NewPickPage(slot2, slot3)
@@ -138,12 +139,12 @@ end
 slot0.InitCheerLeaders = function(slot0, slot1)
 	slot2 = {}
 	slot0.cheerLeaders = {}
+	slot0.requestDic = {}
 
 	for slot6, slot7 in ipairs(uv0) do
 		table.insert(slot2, function (slot0)
-			slot1 = PoolMgr.GetInstance()
-
-			slot1:GetSpineChar(uv0, true, function (slot0)
+			slot3 = uv0._loader
+			uv0.requestDic[uv1] = slot3:GetSpineChar(uv1, true, function (slot0)
 				slot1 = slot0
 				slot1.transform.localScale = Vector3(0.6, 0.6, 1)
 				slot1.transform.localPosition = uv0[uv1]
@@ -819,7 +820,7 @@ slot0.InitMap = function(slot0)
 				slot15 = Vector2(uv1 * slot12 + slot6.x, -uv2 * slot12 + slot6.y)
 				slot14.localPosition = slot15
 				slot16 = pg.activity_event_monopoly_map[slot13].icon
-				slot14:GetComponent(typeof(Image)).sprite = GetSpriteFromAtlas("ui/MonopolyCar2024_atlas", slot16)
+				slot14:GetComponent(typeof(Image)).sprite = LoadSprite("ui/MonopolyCar2024_atlas", slot16)
 				slot18 = slot14:GetComponent(typeof(Image))
 
 				slot18:SetNativeSize()
@@ -841,9 +842,8 @@ slot0.InitMap = function(slot0)
 end
 
 slot0.InitCar = function(slot0, slot1)
-	slot2 = PoolMgr.GetInstance()
-
-	slot2:GetSpineChar(uv0, true, function (slot0)
+	slot2 = slot0._loader
+	slot0.reqeustCard = slot2:GetSpineChar(uv0, true, function (slot0)
 		uv0.model = slot0
 		uv0.model.transform.localScale = Vector3.one
 		uv0.model.transform.localPosition = Vector3.zero
@@ -929,11 +929,16 @@ slot0.UpdateActivity = function(slot0, slot1)
 end
 
 slot0.Dispose = function(slot0)
-	slot1 = pairs
-	slot2 = slot0.cheerLeaders or {}
+	for slot4, slot5 in pairs(slot0.requestDic) do
+		slot0._loader:CancelRequest(slot5)
+	end
 
-	for slot4, slot5 in slot1(slot2) do
-		PoolMgr.GetInstance():ReturnSpineChar(slot4, slot5)
+	slot0.requestDic = nil
+
+	if slot0.reqeustCard then
+		slot0._loader:CancelRequest(slot0.reqeustCard)
+
+		slot0.reqeustCard = nil
 	end
 
 	if slot0.handle then
@@ -972,7 +977,6 @@ slot0.Dispose = function(slot0)
 
 	slot0.bubblePage:Dispose()
 	pg.DelegateInfo.Dispose(slot0)
-	PoolMgr.GetInstance():ReturnSpineChar(uv0, slot0.model)
 end
 
 return slot0

@@ -346,8 +346,8 @@ slot0.UpdateCoverTemp = function(slot0, slot1)
 end
 
 slot0._loadBg = function(slot0)
-	setImageSprite(slot0._bg:Find("day"), GetSpriteFromAtlas(slot0.cover:GetBg(LivingAreaCover.TYPE_DAY), ""), true)
-	setImageSprite(slot0._bg:Find("night"), GetSpriteFromAtlas(slot0.cover:GetBg(LivingAreaCover.TYPE_NIGHT), ""), true)
+	setImageSprite(slot0._bg:Find("day"), LoadSprite(slot0.cover:GetBg(LivingAreaCover.TYPE_DAY), ""), true)
+	setImageSprite(slot0._bg:Find("night"), LoadSprite(slot0.cover:GetBg(LivingAreaCover.TYPE_NIGHT), ""), true)
 end
 
 slot0.UpdateCoverTip = function(slot0)

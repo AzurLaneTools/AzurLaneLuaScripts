@@ -128,7 +128,7 @@ slot0.OnFirstFlush = function(slot0)
 
 	slot3:LoadingOn()
 
-	slot3 = PoolMgr.GetInstance()
+	slot3 = slot0._loader
 
 	slot3:GetSpineChar(slot1, true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
@@ -145,7 +145,7 @@ slot0.OnFirstFlush = function(slot0)
 
 	slot3:LoadingOn()
 
-	slot3 = PoolMgr.GetInstance()
+	slot3 = slot0._loader
 
 	slot3:GetSpineChar(slot2, true, function (slot0)
 		pg.UIMgr.GetInstance():LoadingOff()
@@ -316,15 +316,11 @@ end
 
 slot0.OnDestroy = function(slot0)
 	if slot0.prefab1 and slot0.model1 then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab1, slot0.model1)
-
 		slot0.prefab1 = nil
 		slot0.model1 = nil
 	end
 
 	if slot0.prefab2 and slot0.model2 then
-		PoolMgr.GetInstance():ReturnSpineChar(slot0.prefab2, slot0.model2)
-
 		slot0.prefab2 = nil
 		slot0.model2 = nil
 	end

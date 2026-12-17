@@ -52,7 +52,7 @@ slot0.UpdateApplyPanel = function(slot0)
 		configId = slot1:getCommader().icon
 	})
 
-	LoadSpriteAsync("QIcon/" .. slot2:getPainting(), function (slot0)
+	LoadSpriteAsync("QIcon/" .. slot2:getPainting(), "", function (slot0)
 		uv0.iconTF.sprite = slot0
 	end)
 
@@ -74,31 +74,18 @@ slot0.UpdateApplyPanel = function(slot0)
 	slot5 = slot1:getCommader()
 	slot6 = AttireFrame.attireFrameRes(slot5, slot5.id == getProxy(PlayerProxy):getRawData().id, AttireConst.TYPE_ICON_FRAME, slot5.propose)
 
-	PoolMgr.GetInstance():GetPrefab("IconFrame/" .. slot6, slot6, true, function (slot0)
-		if IsNil(uv0._tf) then
-			return
-		end
+	slot0._loader:RegisterInst(slot0.circle, slot0._loader:GetPrefab("IconFrame/" .. slot6, slot6, true, function (slot0)
+		slot0.name = uv0
+		findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
 
-		if uv0.circle then
-			slot0.name = uv1
-			findTF(slot0.transform, "icon"):GetComponent(typeof(Image)).raycastTarget = false
-
-			setParent(slot0, uv0.circle, false)
-		else
-			PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. uv1, uv1, slot0)
-		end
-	end)
+		setParent(slot0, uv1.circle, false)
+	end))
 end
 
 slot0.Hide = function(slot0)
 	uv0.super.Hide(slot0)
 	pg.UIMgr.GetInstance():UnOverlayPanel(slot0._tf, slot0._parentTf)
-
-	if slot0.circle.childCount > 0 then
-		slot1 = slot0.circle:GetChild(0).gameObject
-
-		PoolMgr.GetInstance():ReturnPrefab("IconFrame/" .. slot1.name, slot1.name, slot1)
-	end
+	slot0._loader:RemoveInst(slot0.circle)
 end
 
 slot0.OnDestroy = function(slot0)

@@ -162,7 +162,7 @@ slot0.OnItemUpdate = function(slot0, slot1)
 	end
 
 	slot1:Interactable(true)
-	LoadSpriteAtlasAsync("CryptolaliaShip/" .. slot3:GetShipGroupId(), "icon", function (slot0)
+	LoadSpriteAsync("CryptolaliaShip/" .. slot3:GetShipGroupId(), "icon", function (slot0)
 		uv0:UpdateSprite(slot0)
 	end)
 

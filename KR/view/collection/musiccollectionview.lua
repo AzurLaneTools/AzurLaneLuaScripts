@@ -16,7 +16,6 @@ end
 
 slot0.OnDestroy = function(slot0)
 	slot0.bgmMgr:UnregisterMusicCallback(slot0.__cname)
-	slot0.resLoader:Clear()
 	slot0:closeAlbumListPanel(true)
 end
 
@@ -50,7 +49,6 @@ slot0.initData = function(slot0)
 	slot0.likeIds = {}
 	slot0.curMidddleIndex = 1
 	slot0.isPlayingAni = false
-	slot0.resLoader = AutoLoader.New()
 end
 
 slot0.saveRunData = function(slot0)
@@ -416,7 +414,7 @@ slot0.updatePlateTF = function(slot0, slot1, slot2)
 	setActive(slot1:Find("PlateImg/empty"), not slot6)
 
 	if slot6 then
-		slot0.resLoader:LoadSprite(MusicCollectionConst.MUSIC_COVER_PATH_PREFIX .. slot6, slot6, slot1:Find("PlateImg/face"), false)
+		slot0._loader:GetImageSprite(MusicCollectionConst.MUSIC_COVER_PATH_PREFIX .. slot6, slot6, slot1:Find("PlateImg/face"), false)
 	end
 
 	if slot2 == slot0.curMidddleIndex then
@@ -591,7 +589,7 @@ slot0.updateAlbumTF = function(slot0, slot1, slot2)
 
 	slot6 = pg.music_album[pg.music_collect_config[slot0.appreciateProxy:getAlbumMusicList(slot3)[1]].album_id].cover
 
-	slot0.resLoader:LoadSprite(MusicCollectionConst.MUSIC_COVER_PATH_PREFIX .. slot6, slot6, slot1:Find("icon/face"), false)
+	slot0._loader:GetImageSprite(MusicCollectionConst.MUSIC_COVER_PATH_PREFIX .. slot6, slot6, slot1:Find("icon/face"), false)
 	changeToScrollText(slot1:Find("name"), slot3)
 	setActive(slot1:Find("icon/main"), slot3 == slot0.appreciateProxy:getMainPlayerAlbumName())
 	setActive(slot1:Find("playing"), slot0.musicPlayer and slot0.musicPlayer.albumName == slot3)
@@ -624,7 +622,7 @@ slot0.updatePlayPanel = function(slot0, slot1)
 	slot3 = pg.music_collect_config[slot0.musicPlayer:GetCurrentMusicId()]
 	slot5 = pg.music_album[slot3.album_id].cover
 
-	slot0.resLoader:LoadSprite(MusicCollectionConst.MUSIC_COVER_PATH_PREFIX .. slot5, slot5, slot0.songImg, false)
+	slot0._loader:GetImageSprite(MusicCollectionConst.MUSIC_COVER_PATH_PREFIX .. slot5, slot5, slot0.songImg, false)
 	changeToScrollText(slot0.playPanelNameText, slot3.name)
 	setActive(slot0.likeOnImg, slot0.likeDic[slot3.id])
 	setActive(slot0.playBtn, false)

@@ -163,20 +163,20 @@ slot0.InitPageFooter = function(slot0)
 		slot6 = cloneTplTo(slot0.btnTpl, slot0.btnContainer)
 		slot7 = slot6:Find("unsel")
 		slot7 = slot7:GetComponent(typeof(Image))
-		slot7.sprite = GetSpriteFromAtlas("ui/NewBackYardShopUI_atlas", "text_tag" .. slot4 - 1)
+		slot7.sprite = LoadSprite("ui/NewBackYardShopUI_atlas", "text_tag" .. slot4 - 1)
 
 		slot7:SetNativeSize()
 
 		slot8 = slot6:Find("sel/Text")
 		slot8 = slot8:GetComponent(typeof(Image))
-		slot8.sprite = GetSpriteFromAtlas("ui/NewBackYardShopUI_atlas", "text_tag" .. slot4 - 1)
+		slot8.sprite = LoadSprite("ui/NewBackYardShopUI_atlas", "text_tag" .. slot4 - 1)
 
 		slot8:SetNativeSize()
 
 		slot10 = slot6:Find("sel/icon")
 		slot10 = slot10:GetComponent(typeof(Image))
 
-		LoadSpriteAtlasAsync("ui/CourtyardUI_atlas", "icon_" .. uv0[slot4], function (slot0)
+		LoadSpriteAsync("ui/CourtyardUI_atlas", "icon_" .. uv0[slot4], function (slot0)
 			if uv0.exited then
 				return
 			end

@@ -1,5 +1,9 @@
 slot0 = class("CourtYardAgent")
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1)
 	setmetatable(slot0, {
 		__index = function (slot0, slot1)

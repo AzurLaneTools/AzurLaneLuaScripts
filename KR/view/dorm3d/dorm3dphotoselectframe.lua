@@ -128,11 +128,13 @@ slot0.init = function(slot0)
 			end
 
 			uv2.loadingDic[uv3] = true
-			slot4 = ResourceMgr.Inst
 
-			slot4:getAssetAsync("ui/" .. uv5.frameTfName, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
+			LoadAnyAsync("ui/" .. uv5.frameTfName, "", nil, function (slot0)
 				uv0.loadingDic[uv1] = false
-				uv0.frameDic[uv1] = Object.Instantiate(slot0, uv0.frameAdapter).transform
+
+				setParent(slot0, uv0.frameAdapter)
+
+				uv0.frameDic[uv1] = slot0.transform
 				slot2 = {
 					"mask/realImage"
 				}
@@ -227,7 +229,7 @@ slot0.init = function(slot0)
 				else
 					setActive(slot1, false)
 				end
-			end), true, true)
+			end)
 		end)
 
 		if slot1 == 1 then

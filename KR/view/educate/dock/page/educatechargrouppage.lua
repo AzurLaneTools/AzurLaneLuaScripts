@@ -1,5 +1,9 @@
 slot0 = class("EducateCharGroupPage", import("view.base.BaseEventLogic"))
 
+slot0.GetLoader = function(slot0)
+	return pg.AutoLoaderMgr.GetInstance():GetBaseLoader()
+end
+
 slot0.Ctor = function(slot0, slot1, slot2, slot3)
 	pg.DelegateInfo.New(slot0)
 	uv0.super.Ctor(slot0, slot2)
@@ -164,13 +168,21 @@ slot0.InitCard = function(slot0, slot1, slot2, slot3)
 	slot6 = slot2:GetShowPainting()
 
 	if slot5 then
-		setPaintingPrefabAsync(slot4:Find("sp_mask/painting"), slot6, "tb2")
+		slot0:GetLoader():GetPaintingPrefab({
+			slot4:Find("sp_mask/painting"),
+			slot6,
+			"tb2"
+		}, true, nil)
 	else
 		slot7 = slot4:Find("label/Text"):GetComponent(typeof(Image))
-		slot7.sprite = GetSpriteFromAtlas("ui/EducateDockUI_atlas", slot2:GetSpriteName())
+		slot7.sprite = LoadSprite("ui/EducateDockUI_atlas", slot2:GetSpriteName())
 
 		slot7:SetNativeSize()
-		setPaintingPrefabAsync(slot4:Find("mask/painting"), slot6, "tb2")
+		slot0:GetLoader():GetPaintingPrefab({
+			slot4:Find("mask/painting"),
+			slot6,
+			"tb2"
+		}, true, nil)
 	end
 
 	onButton(slot0, slot4, function ()
@@ -255,7 +267,9 @@ slot0.Destroy = function(slot0)
 	slot2 = slot0.cards or {}
 
 	for slot4, slot5 in slot1(slot2) do
-		retPaintingPrefab(slot5:IsSp() and slot4:Find("sp_mask/painting") or slot4:Find("mask/painting"), slot5:GetShowPainting())
+		slot7 = slot5:GetShowPainting()
+
+		slot0:GetLoader():RemoveInst(slot5:IsSp() and slot4:Find("sp_mask/painting") or slot4:Find("mask/painting"))
 	end
 
 	pg.DelegateInfo.Dispose(slot0)

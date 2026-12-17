@@ -113,7 +113,7 @@ slot0.setSpineStop = function(slot0, slot1)
 	slot2 = slot1 and 0 or BoatAdGameConst.spine_scale_time
 
 	for slot6 = 1, #slot0.graphicUI do
-		slot0.graphicUI[slot6].AnimationState.TimeScale = slot2
+		slot0.graphicUI[slot6].Animation.AnimationState.TimeScale = slot2
 	end
 end
 

@@ -103,7 +103,7 @@ slot0.Flush = function(slot0)
 	slot0:FlushCamera()
 
 	for slot7 = 1, #slot0.contextData.cucoloris do
-		LoadImageSpriteAtlasAsync(slot0.contextData.cucoloris[slot7]:GetIcon(), "", slot0.gameCucoloris:GetChild(slot7 - 1):Find("Image"), true)
+		LoadImageSpriteAsync(slot0.contextData.cucoloris[slot7]:GetIcon(), "", slot0.gameCucoloris:GetChild(slot7 - 1):Find("Image"), true)
 	end
 
 	if slot0.gamePhotos.childCount < slot2 then

@@ -22,7 +22,7 @@ end
 
 slot0.setGradeLabel = function(slot0)
 	setActive(slot0._tf:Find("grade/Xyz/bg13"), false)
-	LoadImageSpriteAsync("battlescore/grade_label_clear", slot0._tf:Find("grade/Xyz/bg14"), false)
+	LoadImageSpriteAsync("battlescore/grade_label_clear", "", slot0._tf:Find("grade/Xyz/bg14"), false)
 end
 
 slot0.rankAnimaFinish = function(slot0)

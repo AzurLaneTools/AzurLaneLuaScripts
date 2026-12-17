@@ -71,7 +71,7 @@ end
 slot3.test = function(slot0, slot1)
 	slot0._testContainer = slot1
 
-	LoadAndInstantiateAsync("UI", "CardTowerCardCombat", function (slot0)
+	LoadAnyAsync("ui/CardTowerCardCombat", "", typeof(GameObject), function (slot0)
 		slot5 = 7
 		slot6 = 20
 		uv0._cardPool = pg.Pool.New(uv0._testContainer, slot0, slot5, slot6, false, false):InitSize()

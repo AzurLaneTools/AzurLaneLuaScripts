@@ -61,8 +61,15 @@ slot0.handleNotification = function(slot0, slot1)
 
 	if slot1:getName() == GAME.REFLUX_SIGN_DONE then
 		if slot0:isCanUpdateView(slot0.viewComponent.signView) then
-			slot0.viewComponent.signView:updateUI()
-			slot0.viewComponent:emit(BaseUI.ON_ACHIEVE, slot3.awards)
+			slot4 = slot0.viewComponent.signView
+
+			slot4:updateUI()
+
+			slot4 = slot0.viewComponent
+
+			slot4:emit(BaseUI.ON_ACHIEVE, slot3.awards, function ()
+				uv0.viewComponent:TriggerToggle(RefluxScene.Summary)
+			end)
 		end
 
 		slot0.viewComponent:updateRedPotList()

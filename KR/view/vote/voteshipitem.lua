@@ -35,7 +35,7 @@ end
 slot0.flush = function(slot0)
 	slot3 = slot0.voteShip
 
-	LoadSpriteAsync("ShipYardIcon/" .. slot3:getPainting(), function (slot0)
+	LoadSpriteAsync("ShipYardIcon/" .. slot3:getPainting(), "", function (slot0)
 		if IsNil(uv0.icon) then
 			return
 		end

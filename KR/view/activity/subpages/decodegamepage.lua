@@ -96,8 +96,8 @@ end
 
 slot0.UpdateCanUseCnt = function(slot0, slot1)
 	slot2 = math.floor(slot1 / 10)
-	slot0.number1.sprite = GetSpriteFromAtlas("ui/DecodeGameNumber_atlas", slot2)
-	slot0.number2.sprite = GetSpriteFromAtlas("ui/DecodeGameNumber_atlas", slot1 % 10)
+	slot0.number1.sprite = LoadSprite("ui/DecodeGameNumber_atlas", slot2)
+	slot0.number2.sprite = LoadSprite("ui/DecodeGameNumber_atlas", slot1 % 10)
 	tf(slot0.number1).localPosition = slot2 == 1 and Vector3(571, 221.6) or Vector3(551.7, 221.6)
 	tf(slot0.number2).localPosition = slot3 == 1 and Vector3(644, 221.6) or Vector3(625.5, 221.6)
 end

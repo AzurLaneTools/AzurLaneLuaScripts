@@ -5,6 +5,7 @@ slot0.Fields = {
 	onEnd = "function",
 	transform = "userdata",
 	prefab = "string",
+	requestLoad = "table",
 	onTrigger = "function",
 	onStart = "function"
 }
@@ -20,23 +21,26 @@ slot0.Dispose = function(slot0)
 end
 
 slot0.Load = function(slot0)
-	slot2 = PoolMgr.GetInstance()
+	if slot0.requestLoad then
+		slot0:GetLoader():CancelRequest(slot0.requestLoad)
 
-	slot2:GetUI(slot0.prefab, true, function (slot0)
-		if uv0 == uv1.prefab then
-			uv1.transform = slot0.transform
+		slot0.requestLoad = nil
+	end
 
-			uv1:Init()
-			uv1:DispatchEvent(uv2.EventLoaded)
-		else
-			uv3:ReturnUI(uv0, slot0)
-		end
+	slot1 = slot0:GetLoader()
+	slot0.requestLoad = slot1:GetPrefab("ui/" .. slot0.prefab, "", true, function (slot0)
+		uv0.transform = slot0.transform
+
+		uv0:Init()
+		uv0:DispatchEvent(uv1.EventLoaded)
 	end)
 end
 
 slot0.Unload = function(slot0)
-	if slot0.prefab and slot0.transform then
-		PoolMgr.GetInstance():ReturnUI(slot0.prefab, slot0.transform.gameObject)
+	if slot0.requestLoad then
+		slot0:GetLoader():CancelRequest(slot0.requestLoad)
+
+		slot0.requestLoad = nil
 	end
 
 	slot0.prefab = nil

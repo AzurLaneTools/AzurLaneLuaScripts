@@ -25,16 +25,19 @@ slot0.preload = function(slot0, slot1)
 	slot0.cfg = pg.ship_data_create_exchange[REGULAR_BUILD_POOL_EXCHANGE_ID]
 	slot0.ids = slot0.cfg.exchange_ship_id
 	slot0.iconSprites = {}
+	slot2 = {}
 
-	AssetBundleHelper.LoadManyAssets("RegularExchangeIcon", underscore.map(slot0.ids, function (slot0)
-		return tostring(slot0)
-	end), typeof(Sprite), true, function (slot0)
-		for slot4, slot5 in pairs(slot0) do
-			uv0.iconSprites[tonumber(slot4)] = slot5
-		end
+	for slot6, slot7 in ipairs(slot0.ids) do
+		table.insert(slot2, function (slot0)
+			LoadSpriteAsync("RegularExchangeIcon", tostring(uv0), function (slot0)
+				uv0.iconSprites[uv1] = slot0
 
-		existCall(uv1)
-	end, true)
+				uv2()
+			end)
+		end)
+	end
+
+	seriesAsync(slot2, slot1)
 end
 
 slot0.setCount = function(slot0, slot1)
@@ -104,16 +107,16 @@ slot0.init = function(slot0)
 end
 
 slot0.setSelectedShip = function(slot0, slot1)
-	if slot0.shipVO then
-		retPaintingPrefab(slot0.rtPaint, slot0.shipVO:getPainting())
-	end
-
 	slot0.shipVO = slot1
 
 	GetImageSpriteFromAtlasAsync("shiptype", ShipType.Type2BattlePrint(slot1:getShipType()), slot0.rtName:Find("shiptype/Image"), true)
 	setText(slot0.rtName:Find("name"), slot1:getName())
 	setText(slot0.rtName:Find("english"), string.upper(slot1:getConfig("english_name")))
-	setPaintingPrefabAsync(slot0.rtPaint, slot1:getPainting(), "huode")
+	slot0._loader:GetPaintingPrefab({
+		slot0.rtPaint,
+		slot1:getPainting(),
+		"huode"
+	}, true, nil)
 end
 
 slot0.flush = function(slot0)
@@ -133,10 +136,6 @@ end
 
 slot0.willExit = function(slot0)
 	slot0.iconSprites = nil
-
-	if slot0.shipVO then
-		retPaintingPrefab(slot0.rtPaint, slot0.shipVO:getPainting())
-	end
 
 	slot0:UnOverlayPanel(slot0._tf)
 end

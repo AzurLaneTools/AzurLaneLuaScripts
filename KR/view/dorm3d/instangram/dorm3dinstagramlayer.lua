@@ -191,12 +191,12 @@ slot0.InitDetailPage = function(slot0)
 
 	slot0.pushTimeTxt.text = slot1:GetPushTime()
 
-	LoadSpriteAsync("Dorm3dIns/" .. slot1:GetPicture(), function (slot0)
+	LoadSpriteAsync("Dorm3dIns/" .. slot1:GetPicture(), "", function (slot0)
 		setImageSprite(uv0.imageTF, slot0, false)
 	end)
 
 	if slot1:GetBackground() and slot2 ~= "" then
-		LoadSpriteAsync("Dorm3dIns/" .. slot2, function (slot0)
+		LoadSpriteAsync("Dorm3dIns/" .. slot2, "", function (slot0)
 			setImageSprite(uv0.mainBg, slot0, false)
 		end)
 	end
@@ -266,7 +266,7 @@ slot1 = function(slot0, slot1, slot2)
 	setText(slot1:Find("main/time"), slot2:GetPushTime())
 
 	if isa(slot2, InstagramPlayerComment3Dorm) then
-		setImageSprite(slot1:Find("main/head/icon"), GetSpriteFromAtlas("ui/InstagramUI_atlas", "txdi_3"))
+		setImageSprite(slot1:Find("main/head/icon"), LoadSprite("ui/InstagramUI_atlas", "txdi_3"))
 	else
 		setImageSprite(slot1:Find("main/head/icon"), LoadSprite("qicon/" .. slot2:GetIcon()), false)
 	end

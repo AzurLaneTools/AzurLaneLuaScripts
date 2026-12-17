@@ -16,7 +16,7 @@ end
 slot0.Update = function(slot0, slot1, slot2)
 	slot0.themeVO = slot1
 
-	LoadSpriteAtlasAsync("BackYardTheme/" .. slot1.id, "", function (slot0)
+	LoadSpriteAsync("BackYardTheme/" .. slot1.id, "", function (slot0)
 		uv0.icon.sprite = slot0
 	end)
 
