@@ -13154,6 +13154,193 @@ _G.pg.base.bullet_template_2[171201] = {
 }
 
 
+_G.pg.base.bullet_template_2[171221] = {
+	range_offset = 0,
+	modle_ID = "paodan_huoqiu",
+	type = 1,
+	velocity = 12,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "None",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 3,
+	id = 171221,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {
+		{
+			u = 0.1,
+			flip = false,
+			v = 0,
+			t = 1
+		},
+		{
+			u = 0,
+			flip = false,
+			v = 0,
+			t = 2
+		}
+	},
+	cld_box = {
+		6,
+		6,
+		6
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 311,
+			group_level = 1
+		}
+	},
+	extra_param = {
+		ignoreB = true,
+		ignoreShield = true
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171222] = {
+	range_offset = 0,
+	modle_ID = "bingzhui",
+	type = 1,
+	velocity = 18,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "ShellHit",
+	range = 120,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 171222,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[171223] = {
+	range_offset = 0,
+	modle_ID = "shandianzidan",
+	type = 1,
+	velocity = 24,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "emptyfx",
+	range = 150,
+	effect_type = 1,
+	pierce_count = 50,
+	ammo_type = 2,
+	id = 171223,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		25,
+		5,
+		5
+	},
+	cld_offset = {
+		-10,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {
+		ignoreB = true,
+		ignoreShield = true
+	}
+}
+
+
 _G.pg.base.bullet_template_2[183881] = {
 	range_offset = 0,
 	modle_ID = "u2501-shuimu",
@@ -18658,6 +18845,133 @@ _G.pg.base.bullet_template_2[168418] = {
 		diveFilter = {
 			2
 		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168419] = {
+	range_offset = 10,
+	modle_ID = "kebu_yanzhao_alter",
+	type = 1,
+	velocity = 5,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 2,
+	id = 168419,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {
+		ignoreB = true,
+		ignoreShield = true
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168420] = {
+	range_offset = 10,
+	modle_ID = "kebu_yanzhao_alter",
+	type = 1,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 2,
+	id = 168420,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1
+		}
+	},
+	acceleration = {
+		{
+			u = 0.5,
+			flip = false,
+			t = 0.7,
+			v = -0
+		},
+		{
+			u = 0.1,
+			flip = false,
+			v = 0,
+			t = 1.7
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {
+		ignoreB = true,
+		ignoreShield = true
 	}
 }
 

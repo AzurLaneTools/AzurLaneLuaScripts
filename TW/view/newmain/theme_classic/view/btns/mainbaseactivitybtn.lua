@@ -151,7 +151,8 @@ slot0.InitTipImage = function(slot0)
 end
 
 slot0.UpdatePosition = function(slot0, slot1)
-	slot0._tf.anchoredPosition = Vector2(slot0._tf.anchoredPosition.x, -150 - (slot1 - 1) * (slot0._tf.sizeDelta.y + -20), 0)
+	slot2 = math.max(slot1 - 5, 0)
+	slot0._tf.anchoredPosition = Vector2(-6 - 200 * slot2, -150 - (slot1 - slot2 - 1) * (slot0._tf.sizeDelta.y + -20), 0)
 end
 
 slot0.Clear = function(slot0)

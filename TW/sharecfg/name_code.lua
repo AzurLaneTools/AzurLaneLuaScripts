@@ -451,6 +451,8 @@ pg.name_code.all = {
 	565,
 	566,
 	567,
+	570,
+	571,
 	10000,
 	10001,
 	10002,
@@ -3606,6 +3608,20 @@ end)()
 		type = 1,
 		id = 567,
 		code = "紐倫堡·META",
+		nation = 0
+	}
+	pg.base.name_code[570] = {
+		name = "馬克斯",
+		type = 1,
+		id = 570,
+		code = "馬克斯",
+		nation = 0
+	}
+	pg.base.name_code[571] = {
+		name = "英麥曼",
+		type = 1,
+		id = 571,
+		code = "英麥曼",
 		nation = 0
 	}
 	pg.base.name_code[10000] = {

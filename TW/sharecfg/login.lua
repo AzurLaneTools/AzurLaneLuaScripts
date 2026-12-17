@@ -2701,66 +2701,14 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[106] = {
-		op_play = 1,
+		op_play = 0,
+		op_time = "",
 		effective_channel = 0,
+		date = "stop",
 		id = 106,
 		login_static = "login",
 		login_cri = "",
-		bgm = "",
-		date = {
-			"timer",
-			{
-				{
-					2026,
-					12,
-					3
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					17
-				},
-				{
-					14,
-					59,
-					59
-				}
-			}
-		},
-		op_time = {
-			"timer",
-			{
-				{
-					2026,
-					12,
-					3
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					17
-				},
-				{
-					14,
-					59,
-					59
-				}
-			}
-		}
+		bgm = ""
 	}
 	pg.base.login[1001] = {
 		op_play = 1,

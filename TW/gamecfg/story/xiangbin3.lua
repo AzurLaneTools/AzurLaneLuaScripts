@@ -17,7 +17,7 @@ return {
 			},
 			sequence = {
 				{
-					"此刻即永恒\n\n<size=45>三 过往与未来</size>",
+					"此刻即永恆\n\n<size=45>3 過往與未來</size>",
 					1
 				}
 			}
@@ -28,7 +28,7 @@ return {
 			hidePaintObj = true,
 			bgName = "star_level_bg_307",
 			bgm = "story-richang-sooth",
-			say = "葡萄园",
+			say = "葡萄園",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -48,7 +48,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
-			say = "这里并不平整，葡萄藤沿着缓坡向远处铺展，如同一片被冻结的绿色海洋。",
+			say = "這裡並不平整，葡萄藤沿著緩坡向遠處鋪展，如同一片被凍結的綠色海洋。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -62,7 +62,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "香槟缓缓蹲下身，指尖轻轻触碰脚下松软的泥土。",
+			say = "香檳緩緩蹲下身，指尖輕輕觸碰腳下鬆軟的泥土。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -76,7 +76,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官，请看这株新藤。",
+			say = "指揮官，請看這株新藤。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -91,7 +91,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她指向身旁一株刚种下不久的葡萄藤。嫩叶在光中微微舒展，仿佛仍不习惯这片广阔天地。",
+			say = "她指向身旁一株剛種下不久的葡萄藤。嫩葉在光中微微舒展，彷彿仍不習慣這片廣闊天地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,7 +104,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "它没有厚重的历史，没有可供追索的过往。",
+			say = "它沒有厚重的歷史，也沒有可供追索的過往。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -118,7 +118,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "可它会扎根、成长、开花、结果……它的未来，会从今天开始。",
+			say = "但它會紮根、成長、開花、結果……它的未來，會從今天開始。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -131,7 +131,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "和我们一样？",
+			say = "和我們一樣？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,7 +145,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "嗯……既然过往无法追索，就一同把当下酿成未来的回忆。",
+			say = "嗯……既然過往無法追索，就一同把當下釀成未來的回憶。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -160,7 +160,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "香槟的怅惘渐渐消散。她转头看向我，眼底泛起光亮，语气也变得坚定。",
+			say = "香檳的悵惘漸漸消散。她轉頭看向我，眼底泛起光亮，語氣也變得堅定。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -174,7 +174,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官，香槟想与你一同……酿造关于我们的未来。",
+			say = "指揮官，香檳想與你一同……釀造關於我們的未來。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -188,7 +188,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "不是命运偶然垂落的微光，而是由我们亲手摘下、共同酿造的结果。",
+			say = "不是命運偶然垂落的微光，而是由我們親手摘下、共同釀造的結果。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -201,7 +201,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "那就从今天开始。",
+			say = "那就從今天開始。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,7 +216,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "香槟轻轻点头，挽起袖口，动作认真地摘下第一串葡萄。",
+			say = "香檳輕輕點頭，捲起袖口，動作認真地摘下第一串葡萄。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -231,7 +231,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "日光逐渐热烈，她的指尖沾染上葡萄的汁液，眉眼间满是从未有过的鲜活。",
+			say = "日光逐漸熱烈，她的指尖沾染上葡萄的汁液，眉眼間滿是從未有過的鮮活。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -245,7 +245,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官，你流汗了。",
+			say = "指揮官，你流汗了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,7 +259,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "最美的鸢尾花，会绽放在最辛勤的园丁的泥土上。",
+			say = "最美的鳶尾花，會綻放在最辛勤的園丁的泥土上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,7 +273,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "今日，你也是香槟的园丁。",
+			say = "今日，你也是香檳的園丁。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,7 +286,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "那你呢？",
+			say = "那妳呢？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -300,7 +300,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我会守护我们的未来。",
+			say = "我會守護我們的未來。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -315,7 +315,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "采摘结束后，我们开始准备酿造。香槟将手覆在我的手上，与我一同压榨葡萄。",
+			say = "採摘結束後，我們開始準備釀造。香檳將手覆在我的手上，與我一同壓榨葡萄。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -330,7 +330,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "紫红色的汁液自指缝间溢出，果香馥郁。她微凉的掌心也染上了与我相近的温度。",
+			say = "紫紅色的汁液自指縫間溢出，果香馥鬱。她微涼的掌心也染上了與我相近的溫度。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,7 +344,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "原来“创造”的触感，是这样的。",
+			say = "原來「創造」的觸感，是這樣的。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,7 +358,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "并非停留于纸面的辞句，而是重量、温度、香气……以及与指挥官交叠的掌心。",
+			say = "並非停留於紙面的辭句，而是重量、溫度、香氣……以及與指揮官交疊的掌心。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,7 +371,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "等酒酿好了，什么时候启封？",
+			say = "等酒釀好了，什麼時候啟封？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,7 +385,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "在某个……值得铭记的时刻。比如，待我与指挥官一同完成了某件意义非凡之事之后。",
+			say = "在某個……值得紀念的時刻。例如，待我與指揮官一同完成了某件意義非凡之事之後。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,7 +398,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "我会等着那天的到来。",
+			say = "我會等著那天的到來。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -412,7 +412,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "香槟也愿意等待。等待本身……也是值得珍视之物。",
+			say = "香檳也願意等待。等待本身……也是值得珍惜之物。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -423,7 +423,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
-			say = "一段时间后，我们在基酒中加入糖和酵母，灌入酒瓶中进行漫长的二次发酵。",
+			say = "一段時間後，我們在基酒中加入糖和酵母，灌入酒瓶中進行漫長的二次發酵。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,7 +435,7 @@ return {
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "香槟在标签上写下日期后，笔尖停顿片刻，又轻轻添上了一行小字——“与指挥官共酿”。",
+			say = "香檳在標籤上寫下日期後，筆尖停頓片刻，又輕輕添上了一行小字——「與指揮官共釀」。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -449,7 +449,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "香槟……期待着未来某日，与指挥官一同启封。",
+			say = "香檳……期待著未來某日，與指揮官一同啟封。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

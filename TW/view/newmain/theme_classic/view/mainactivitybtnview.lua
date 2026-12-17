@@ -35,6 +35,7 @@ slot0.GetActivityBtnList = function()
 		MainActToLoveBtn,
 		MainActHolidayVillaBtn,
 		MainCoreActivityBtn2,
+		MainCoreActivityBtn3,
 		MainActRemasterBtn,
 		MainActRemasterActivaingBtn,
 		MainActRemasterMapBtn
@@ -220,7 +221,7 @@ slot0.Flush = function(slot0)
 	slot7, slot8 = slot0:FilterSpActivityBtns()
 
 	for slot12, slot13 in pairs(slot7) do
-		slot13:Init(not slot4, slot3 >= 5)
+		slot13:Init(not slot4, math.max(slot3 - 4, 0))
 	end
 
 	for slot12, slot13 in pairs(slot8) do

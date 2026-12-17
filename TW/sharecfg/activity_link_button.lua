@@ -31,7 +31,8 @@ pg.activity_link_button.all = {
 	110,
 	121,
 	122,
-	125
+	125,
+	126
 }
 pg.activity_link_button.get_id_list_by_name = {
 	event_Atelier = {
@@ -67,6 +68,9 @@ pg.activity_link_button.get_id_list_by_name = {
 	event_core_2 = {
 		110,
 		125
+	},
+	event_core_3 = {
+		126
 	},
 	event_dreamland = {
 		103
@@ -509,17 +513,31 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[125] = {
-		param = "BlackFriday2026CoreActivityUI",
+		param = "BlackSunBCoreActivityUI",
 		name = "event_core_2",
 		text_pic = "text_event_core2",
 		type = 16,
-		pic = "event_20261119",
+		pic = "event_blackfriday2026",
 		id = 125,
 		group_id = 1,
 		order = 1,
 		time = {
 			"default",
-			50662
+			50680
+		}
+	}
+	pg.base.activity_link_button[126] = {
+		param = "BlackSunCoreActivityUI",
+		name = "event_core_3",
+		text_pic = "text_event_core3",
+		type = 16,
+		pic = "event_core3",
+		id = 126,
+		group_id = 1,
+		order = 1,
+		time = {
+			"default",
+			51695
 		}
 	}
 end)()

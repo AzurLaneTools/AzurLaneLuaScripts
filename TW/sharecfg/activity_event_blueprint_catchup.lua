@@ -40,7 +40,8 @@ pg.activity_event_blueprint_catchup.all = {
 	35,
 	36,
 	37,
-	38
+	38,
+	39
 }
 pg.base = pg.base or {}
 pg.base.activity_event_blueprint_catchup = {}
@@ -235,5 +236,10 @@ pg.base.activity_event_blueprint_catchup = {}
 		id = 38,
 		obtain_max = 30,
 		char_choice = 89904
+	}
+	pg.base.activity_event_blueprint_catchup[39] = {
+		id = 39,
+		obtain_max = 30,
+		char_choice = 79902
 	}
 end)()

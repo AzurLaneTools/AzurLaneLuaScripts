@@ -279,6 +279,7 @@ pg.memory_group.all = {
 	384,
 	385,
 	386,
+	387,
 	501,
 	502,
 	503,
@@ -395,6 +396,7 @@ pg.memory_group.all = {
 	625,
 	626,
 	627,
+	628,
 	629,
 	1000,
 	1001,
@@ -7445,6 +7447,26 @@ end)()
 			5673
 		}
 	}
+	pg.base.memory_group[387] = {
+		ship_group = 0,
+		icon = "title_event",
+		type = 2,
+		link_event = 51695,
+		title = "匣中序幕",
+		auto_unlock = "",
+		subtype = 1,
+		id = 387,
+		group_id = "",
+		memories = {
+			5691,
+			5692,
+			5693,
+			5694,
+			5695,
+			5696,
+			5697
+		}
+	}
 	pg.base.memory_group[501] = {
 		ship_group = 31201,
 		icon = "title_chara_mingshi",
@@ -7984,6 +8006,8 @@ end)()
 			10000
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_group[526] = {
 		ship_group = 20219,
 		icon = "title_chara_niukasier",
@@ -8006,8 +8030,6 @@ end)()
 			10000
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_group[527] = {
 		ship_group = 10212,
 		icon = "title_chara_huonululu",
@@ -10005,6 +10027,28 @@ end)()
 			5495,
 			5496,
 			5497
+		},
+		group_id = {
+			10000
+		}
+	}
+	pg.base.memory_group[628] = {
+		ship_group = 89902,
+		icon = "title_chara_xiangbin",
+		type = 3,
+		link_event = 0,
+		title = "此刻即永恆",
+		auto_unlock = "",
+		subtype = 0,
+		id = 628,
+		memories = {
+			5611,
+			5612,
+			5613,
+			5614,
+			5615,
+			5616,
+			5617
 		},
 		group_id = {
 			10000

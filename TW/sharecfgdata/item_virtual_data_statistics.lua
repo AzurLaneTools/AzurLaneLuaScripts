@@ -179705,14 +179705,14 @@ _G.pg.base.item_virtual_data_statistics[65111] = {
 
 _G.pg.base.item_virtual_data_statistics[65112] = {
 	drop_gold_max = 0,
-	name = "春季巡遊點數",
-	display = "參與「世界巡遊 春季贈禮」獲得的點數，累計一定程度可以領取獎勵，活動結束後將會消失",
+	name = "冬日巡遊點數",
+	display = "參與「世界巡遊 冬日贈禮」獲得的點數，累計一定程度可以領取獎勵，活動結束後將會消失",
 	type = 0,
 	is_world = 0,
 	shop_id = -1,
 	replace_item = 0,
 	time_limit = 0,
-	link_id = 7305,
+	link_id = 7308,
 	drop_arg = "",
 	album_config = "",
 	icon = "props/battlepass_winter_pt",
@@ -181476,6 +181476,60 @@ _G.pg.base.item_virtual_data_statistics[65562] = {
 	drop_oil_max = 0,
 	virtual_type = 0,
 	id = 65562,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[65563] = {
+	drop_gold_max = 0,
+	name = "換裝折扣券（冬日）",
+	display = "用於「換裝商店」內購買所有冬日返場換裝時享有300鑽石優惠\n有效期至：2026年12月24日24時",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51693,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_300_school",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 65563,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[65564] = {
+	drop_gold_max = 0,
+	name = "換裝折扣券（世界巡遊 冬日贈禮）",
+	display = "用於「換裝商店」內購買所有冬日返場與常駐換裝時享有180鑽石優惠\n有效期至：2027年01月06日 23:59:59",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51697,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_180_blackfriday",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 65564,
 	display_icon = {},
 	price = {},
 	index = {},
@@ -193372,6 +193426,33 @@ _G.pg.base.item_virtual_data_statistics[67005] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[67021] = {
+	drop_gold_max = 0,
+	name = "訓練點數",
+	display = "用於頭像框活動兌換，活動結束後將會消失",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/xunliandianshu_261210",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67021,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[68081] = {
 	drop_gold_max = 0,
 	name = "友好度-{namecode:544}",
@@ -197332,6 +197413,33 @@ _G.pg.base.item_virtual_data_statistics[69939] = {
 	drop_oil_max = 0,
 	virtual_type = 0,
 	id = 69939,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[69986] = {
+	drop_gold_max = 0,
+	name = "換裝折扣券（歸航獻禮）",
+	display = "用於「換裝商店」內購買所有冬季返場與常駐換裝時享有180鑽石優惠\n有效期限至：2027年1月6日 24時",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 50681,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_180_blackfriday",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 69986,
 	display_icon = {},
 	price = {},
 	index = {},
@@ -206268,6 +206376,251 @@ _G.pg.base.item_virtual_data_statistics[86231] = {
 			1500
 		}
 	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86232] = {
+	drop_gold_max = 0,
+	name = "隨機換裝",
+	display = "不会被看到",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86232,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {
+		{
+			818011,
+			1250
+		},
+		{
+			499063,
+			1250
+		},
+		{
+			503021,
+			1250
+		},
+		{
+			9600141,
+			1250
+		},
+		{
+			299052,
+			1250
+		},
+		{
+			105174,
+			1250
+		},
+		{
+			201355,
+			1250
+		},
+		{
+			206023,
+			1250
+		}
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86233] = {
+	drop_gold_max = 0,
+	name = "隨機換裝",
+	display = "不会被看到",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86233,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {
+		{
+			305103,
+			850
+		},
+		{
+			199033,
+			840
+		},
+		{
+			405071,
+			840
+		},
+		{
+			303117,
+			840
+		},
+		{
+			307161,
+			840
+		},
+		{
+			806011,
+			830
+		},
+		{
+			305161,
+			830
+		},
+		{
+			207055,
+			830
+		},
+		{
+			499092,
+			830
+		},
+		{
+			805032,
+			830
+		},
+		{
+			307085,
+			820
+		},
+		{
+			137061,
+			820
+		}
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86234] = {
+	drop_gold_max = 0,
+	name = "隨機換裝",
+	display = [[
+從如下換裝中隨機獲得1件未擁有的換裝(如果所有換裝都已擁有，則會轉化為獲得1080鑽石) 
+各換裝機率均等，包含換裝如下：埃米爾•貝爾坦換裝 藍色海岸;
+敦克爾克換裝 “甜蜜”夏日;
+大鳳換裝 毒蘋果;
+火奴魯魯換裝 盛夏的「災難」;
+火奴魯魯換裝 兩人的夏日祭;
+吸血鬼換裝 夜姬的正裝?;
+威嚴換裝 囚牢裡的危險兔;
+雷諾換裝 bunny·reno！;
+北卡羅來納換裝 秘密的換裝練習？;
+阿貝克隆比換裝 壞壞兔的惡作劇！;
+歐根親王換裝 Final Lap;
+企業換裝 Wind Catcher;
+羅恩換裝 蒼翠的安眠曲;
+大鳳換裝 放學後的甜蜜時光;
+樫野換裝 絆倒的迷糊女僕;
+布雷默頓換裝 悠然放鬆時光;
+應瑞換裝 松戲梅·其上;
+肇和換裝 松戲梅·其下;
+魯普雷希特親王換裝 騰龍戲春？;
+埃吉爾換裝 金龍騰祥雲;
+易北換裝 清純的＂反派小姐＂？;
+庫斯克換裝 霧中雪狼;
+威嚴換裝 野兔和蒸汽房;
+雷根斯堡換裝 暗之龍，光之岸;
+哥里加換裝 辦公室的「隔閡」;
+初月換裝 八月戀夏;
+雲仙換裝 嬉水碧海;
+烏爾里希·馮·胡滕換裝 一騎絕塵;
+關島換裝 魅力舞台;
+拉菲II換裝 睡意滿滿忙碌DAY;
+克里夫蘭換裝 休息室的意外邂逅？;
+阿爾比恩換裝 香氣來朱閣;
+安克拉治換裝 舟畔共明月;
+英仙座換裝 慵懶的春光;
+蘇維埃聯盟換裝 天幕危機;
+德文郡換裝 紅月下的惡魔;
+可畏換裝 值日生的春心萌動;
+亞爾薩斯換裝 盛夏的聖蹟;
+莫加多爾換裝 靜謐一隅的燥熱;
+聖路易斯換裝 郵輪上的誘人午後;
+史特拉斯堡換裝 賽場上的電子妖精;
+霞飛換裝 祝福的起步衝刺;
+弗里茨·魯梅換裝 Schwarzes Kaninchen;
+俾斯麥換裝 未完成的聖誕驚喜;
+埃吉爾換裝 私密閒暇時;
+信濃換裝 幻夢奇術;
+拿坡里換裝 Dreamy Night;
+納希莫夫海軍上將換裝 聚光燈下的初體驗;
+布雷斯特換裝 良夜春景;
+美因茲換裝 靜謐之所的安逸;
+讓·巴爾換裝 燈映星沉;
+拉斐爾換裝 愛與美的秘密珍藏;
+濟安換裝 異域綺夢;
+莫加多爾換裝 嗅診的照顧天使;
+七省換裝 相依偎的溫度;
+獅換裝 沙灘的慵懶主宰;
+特拉法加換裝 海風與夜語;
+大鳳換裝 綺願良宵;
+君主換裝 海灘享受計劃;
+腓特烈·卡爾換裝 夏日防曬計劃;
+可畏換裝 紀念印記;
+曾克爾將軍換裝 心動審訊練習中;
+Z13換裝 策略性約會進行時;
+吾妻換裝 心向何方的指導課;
+馬塞納換裝 醉甜之泉;
+企業換裝 雨霽於心晴之時;
+近江換裝 逃脫失敗…？;
+淺間換裝 綻放於妖異之夜;
+亞爾薩斯換裝 聖宵之鬼的醉意;
+雲仙換裝 萬船聚懷;
+關島換裝 女忍者的危險綜藝;
+列星頓II換裝 輕飄飄的女僕;
+考彭斯換裝 心動香甜補給中;
+信濃換裝 相融一夢;
+怨仇換裝 杯盞盈芳華;
+興登堡換裝 深閨舞戲;
+名寄換裝 Electric Affection;
+U-2501換裝 水幕後的珍寶;
+天城換裝 碧波綺尾;
+路易九世換裝 微醺的靜謐時光;
+岡依沙瓦號換裝 真我的顯影;]],
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86234,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
 }
 
 

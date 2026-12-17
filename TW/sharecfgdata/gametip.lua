@@ -37436,7 +37436,7 @@ _G.pg.base.gametip.rps_game_take_card = {
 _G.pg.base.gametip.SkinDiscountHelp_Winter = {
 	tip = {
 		{
-			info = "1.活動期間，以<color=#92fc63>原價</color>（不使用換裝折扣券）購買一件春季返場換裝、一個豪華春季促銷禮盒或一個春季促銷禮盒時，可領取一張<color=#92fc63>換裝折扣券（春季）</color>\n2.<color=#92fc63>換裝折扣券（春季）</color>可用於購買春季返場任意換裝時抵扣300鑽石（購買禮盒時不可折抵）\n3.未使用的<color=#92fc63>換裝折價券（春季）</color>將會在活動結束後（2026年4月30日維護）消失"
+			info = "1.活動期間，以<color=#92fc63>原價</color>（不使用換裝折扣券）購買冬日返場換裝、甄選換裝禮盒、驚喜換裝禮盒或奇遇換裝禮盒時，可領取一張<color=#92fc63>換裝折扣券（冬日）</color>\n2.<color=#92fc63>換裝折扣券（冬日）</color>可用於購買冬日返場任意換裝時抵扣300鑽石（購買禮盒時不可折抵）\n3.未使用的<color=#92fc63>換裝折價券（冬日）</color>將會在活動結束後（2026年12月24日23:59）消失"
 		}
 	}
 }
@@ -45681,7 +45681,7 @@ _G.pg.base.gametip.winter_battlepass_main_time_title = {
 
 
 _G.pg.base.gametip.winter_cruise_title_1211 = {
-	tip = "世界巡遊 春季贈禮"
+	tip = "世界巡遊 冬日贈禮"
 }
 
 
@@ -51266,6 +51266,45 @@ _G.pg.base.gametip.auto_chapter_unlock_tip_series_multi = {
 }
 
 
+_G.pg.base.gametip.blackfriday_battlepass_main_help_1210 = {
+	tip = {
+		{
+			info = [[
+世界巡遊 冬日贈禮(2026.12.17-2027.01.06)
+
+·<color=#92fc63>開放時間</color>
+ 2026.12.17 維護 ~ 2027.01.06 23:59:59
+
+·<color=#92fc63>巡遊進度說明</color>
+（1）活動期間，指揮官通過完成巡遊任務，可獲取「冬日巡遊點數」。
+（2）巡遊任務隨時間開放解鎖。
+（3）每獲取100點「冬日巡遊點數」即可增加1巡遊進度
+（4）巡遊進度提升後可以獲取相應等級的獎勵，巡遊進度最高可達15。
+
+·<color=#92fc63>獎勵規則</color>
+巡遊進度獎勵分為兩種：
+（1）基礎巡遊獎勵：包含<color=#ff5c5c>換裝折扣券</color>、<color=#ff5c5c>高級定向藍圖·八期</color>等獎勵；
+ 當巡遊達到指定進度時，指揮官可以直接領取相應的基礎巡遊獎勵。
+（2）特許巡遊獎勵：包含<color=#ff5c5c>戰鬥UI：心動購物季 </color>、<color=#ff5c5c>鑽石</color>等獎勵；
+ 購買「冬日特許巡遊憑證」，且巡遊達到指定進度時，可以領取特許巡遊獎勵。
+ 注：購買「冬日特許巡遊憑證」後，不會影響基礎巡遊獎勵的領取。
+
+·<color=#92fc63>「冬日特許巡遊憑證」說明</color>
+（1）「冬日特許巡遊憑證」可於「商店」-「優惠禮包」中購買，購買後可立刻獲得<color=#ff5c5c>200點</color>「冬日巡遊點數」同時解鎖特許巡遊獎勵。
+（2）「冬日特許巡遊憑證」將於<color=#ff5c5c>活動結束前一小時</color>停止販賣(即01.06 22:59:59停止)，請指揮官注意購買時間。
+
+·<color=#92fc63>任務說明</color>
+巡遊任務分為兩種：
+（1）每日任務 
+ 巡遊任務中共有12組每日任務。自活動開始後解鎖第一日任務，之後每日的0點解鎖下一天任務
+（2）S.P.任務
+ S.P.任務為一組特殊任務，在活動開始後會直接處於全部解鎖狀態。
+（3）巡遊任務在解鎖後將自動接取，滿足任務完成條件時，會自動完成並獲取對應獎勵。]]
+		}
+	}
+}
+
+
 _G.pg.base.gametip.monthsign_timer = {
 	tip = "<color=#A9F548>每日0時（GMT+8）更新</color>"
 }
@@ -51273,4 +51312,29 @@ _G.pg.base.gametip.monthsign_timer = {
 
 _G.pg.base.gametip.world_shop_purchase_count = {
 	tip = "兌換數量"
+}
+
+
+_G.pg.base.gametip.winter_luckybag_9025 = {
+	tip = "本次返場換裝已擁有$1/$2，購買本禮包可獲得<color=#92fc63>換裝折扣券（冬日）</color>，用於購買未獲得的其他返場換裝。"
+}
+
+
+_G.pg.base.gametip.winter_luckybag_9026 = {
+	tip = "本次返場換裝已擁有$1/$2，購買本禮包可獲得<color=#92fc63>換裝折扣券（冬日）</color>，用於購買未獲得的其他返場換裝。"
+}
+
+
+_G.pg.base.gametip.winter_luckybag_9027 = {
+	tip = "本次返場換裝已擁有$1/$2，購買本禮包可獲得<color=#92fc63>換裝折扣券（冬日）</color>，用於購買未獲得的其他返場換裝。"
+}
+
+
+_G.pg.base.gametip["261210_story_title"] = {
+	tip = "匣中序幕"
+}
+
+
+_G.pg.base.gametip["261210_story_title_en"] = {
+	tip = "Prelude of the Entombed"
 }

@@ -41,7 +41,20 @@ pg.black_friday_battlepass_task_group.all = {
 	50,
 	51,
 	52,
-	53
+	53,
+	61,
+	62,
+	63,
+	64,
+	65,
+	66,
+	67,
+	68,
+	69,
+	70,
+	71,
+	72,
+	73
 }
 pg.base = pg.base or {}
 pg.base.black_friday_battlepass_task_group = {}
@@ -839,6 +852,271 @@ pg.base.black_friday_battlepass_task_group = {}
 			},
 			{
 				43918
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[61] = {
+		id = 61,
+		group_mask = 1,
+		is_ontime = 1,
+		task_group = {
+			{
+				43860
+			},
+			{
+				43861
+			},
+			{
+				43862
+			},
+			{
+				43863
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[62] = {
+		id = 62,
+		group_mask = 2,
+		is_ontime = 1,
+		task_group = {
+			{
+				43864
+			},
+			{
+				43865
+			},
+			{
+				43866
+			},
+			{
+				43867
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[63] = {
+		id = 63,
+		group_mask = 3,
+		is_ontime = 1,
+		task_group = {
+			{
+				43868
+			},
+			{
+				43869
+			},
+			{
+				43870
+			},
+			{
+				43871
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[64] = {
+		id = 64,
+		group_mask = 4,
+		is_ontime = 1,
+		task_group = {
+			{
+				43872
+			},
+			{
+				43873
+			},
+			{
+				43874
+			},
+			{
+				43875
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[65] = {
+		id = 65,
+		group_mask = 5,
+		is_ontime = 1,
+		task_group = {
+			{
+				43876
+			},
+			{
+				43877
+			},
+			{
+				43878
+			},
+			{
+				43879
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[66] = {
+		id = 66,
+		group_mask = 6,
+		is_ontime = 1,
+		task_group = {
+			{
+				43880
+			},
+			{
+				43881
+			},
+			{
+				43882
+			},
+			{
+				43883
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[67] = {
+		id = 67,
+		group_mask = 7,
+		is_ontime = 1,
+		task_group = {
+			{
+				43884
+			},
+			{
+				43885
+			},
+			{
+				43886
+			},
+			{
+				43887
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[68] = {
+		id = 68,
+		group_mask = 8,
+		is_ontime = 1,
+		task_group = {
+			{
+				43888
+			},
+			{
+				43889
+			},
+			{
+				43890
+			},
+			{
+				43891
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[69] = {
+		id = 69,
+		group_mask = 9,
+		is_ontime = 1,
+		task_group = {
+			{
+				43892
+			},
+			{
+				43893
+			},
+			{
+				43894
+			},
+			{
+				43895
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[70] = {
+		id = 70,
+		group_mask = 10,
+		is_ontime = 1,
+		task_group = {
+			{
+				43896
+			},
+			{
+				43897
+			},
+			{
+				43898
+			},
+			{
+				43899
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[71] = {
+		id = 71,
+		group_mask = 11,
+		is_ontime = 1,
+		task_group = {
+			{
+				43900
+			},
+			{
+				43901
+			},
+			{
+				43902
+			},
+			{
+				43903
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[72] = {
+		id = 72,
+		group_mask = 12,
+		is_ontime = 1,
+		task_group = {
+			{
+				43904
+			},
+			{
+				43905
+			},
+			{
+				43906
+			},
+			{
+				43907
+			}
+		}
+	}
+	pg.base.black_friday_battlepass_task_group[73] = {
+		id = 73,
+		group_mask = 0,
+		is_ontime = 0,
+		task_group = {
+			{
+				43908
+			},
+			{
+				43909
+			},
+			{
+				43910
+			},
+			{
+				43911
+			},
+			{
+				43912
+			},
+			{
+				43913
+			},
+			{
+				43914
+			},
+			{
+				43915
+			},
+			{
+				43916
+			},
+			{
+				43919
 			}
 		}
 	}

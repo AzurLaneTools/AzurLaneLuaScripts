@@ -535,9 +535,18 @@ slot0.getBannerDisplays = function(slot0)
 		end
 	end
 
-	return _.select(slot1, function (slot0)
+	slot4 = pg.SdkMgr.GetInstance()
+	slot4 = slot4:GetChannelUIDIncludeHarmony()
+
+	return _.select(_.select(slot1, function (slot0)
 		if slot0.platform and type(slot1) == "table" and #slot1 > 0 then
 			return table.contains(slot1, PLATFORM)
+		end
+
+		return true
+	end), function (slot0)
+		if slot0.channel and type(slot1) == "table" and #slot1 > 0 then
+			return table.contains(slot1, uv0)
 		end
 
 		return true

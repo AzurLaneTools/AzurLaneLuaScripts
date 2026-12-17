@@ -260,7 +260,7 @@ slot0.GetEffect = function(slot0, slot1, slot2)
 			return
 		end
 
-		uv1(Instantiate(slot0))
+		uv1(slot0)
 	end)
 end
 

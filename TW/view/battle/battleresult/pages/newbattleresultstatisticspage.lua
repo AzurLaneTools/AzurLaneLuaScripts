@@ -565,7 +565,10 @@ slot0.UpdateFailedPainting = function(slot0, slot1)
 			return
 		end
 
-		Object.Instantiate(slot0, uv0.paintingTr).transform:SetAsFirstSibling()
+		slot1 = slot0
+
+		setParent(slot1.transform, uv0.paintingTr, true)
+		slot1.transform:SetAsFirstSibling()
 		uv1()
 	end)
 	slot0:DisplayShipDialogue(slot2[math.random(#slot2)])

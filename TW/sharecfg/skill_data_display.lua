@@ -4196,6 +4196,11 @@ pg.skill_data_display.all = {
 	1011813,
 	1013101,
 	1013102,
+	1012311,
+	1012312,
+	1012500,
+	1012501,
+	1012502,
 	1090020,
 	1090042,
 	1090043,
@@ -21147,6 +21152,26 @@ end)()
 		id = 1013102,
 		name = "火翼燎原 +"
 	}
+	pg.base.skill_data_display[1012311] = {
+		id = 1012311,
+		name = "先進火控系統 +"
+	}
+	pg.base.skill_data_display[1012312] = {
+		id = 1012312,
+		name = "先進火控系統 +"
+	}
+	pg.base.skill_data_display[1012500] = {
+		id = 1012500,
+		name = "咆哮的挑戰者 +"
+	}
+	pg.base.skill_data_display[1012501] = {
+		id = 1012501,
+		name = "咆哮的挑戰者 +"
+	}
+	pg.base.skill_data_display[1012502] = {
+		id = 1012502,
+		name = "咆哮的挑戰者 +"
+	}
 	pg.base.skill_data_display[1090020] = {
 		id = 1090020,
 		name = "火力全開·{namecode:422}"
@@ -21159,6 +21184,8 @@ end)()
 		id = 1090043,
 		name = "一分錢硬幣（普通）"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090044] = {
 		id = 1090044,
 		name = "一分錢硬幣（大量）"
@@ -21179,8 +21206,6 @@ end)()
 		id = 1090090,
 		name = "變遷的記憶·加富爾伯爵"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090091] = {
 		id = 1090091,
 		name = "變遷的記憶·加富爾伯爵"

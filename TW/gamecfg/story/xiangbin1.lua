@@ -17,7 +17,7 @@ return {
 			},
 			sequence = {
 				{
-					"此刻即永恒\n\n<size=45>一 诗与倒影</size>",
+					"此刻即永恆\n\n<size=45>1 詩與倒影</size>",
 					1
 				}
 			}
@@ -28,7 +28,7 @@ return {
 			hidePaintObj = true,
 			bgName = "star_level_bg_519",
 			bgm = "story-richang-10",
-			say = "港区·图书馆",
+			say = "港區圖書館",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -51,7 +51,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "书架深处，我看见一个熟悉的身影安静地坐在角落。",
+			say = "書架深處，我看見一個熟悉的身影安靜地坐在角落。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,7 +65,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她独自翻阅着手中的诗集，神情专注，指尖轻轻摩挲着书页，连我走近都未曾察觉。",
+			say = "她獨自翻閱手中的詩集，神情專注，指尖輕輕摩挲著書頁，連我走近都未曾察覺。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -78,7 +78,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "映于碧波，触之无痕，寻之无迹……",
+			say = "映於碧波，觸之無痕，尋之無跡……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -91,7 +91,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "香槟？",
+			say = "香檳？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,7 +106,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "听见我的声音，香槟才缓缓抬起头，眼底还残留着几分迷离。",
+			say = "聽見我的聲音，香檳才緩緩抬起頭，眼底還殘留著幾分迷離。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -120,7 +120,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官……你来了。",
+			say = "指揮官……你來了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -134,7 +134,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我正想着，若此刻你经过，便想请你为香槟解答一句诗。",
+			say = "我正想著，若此刻你經過，便想請你為香檳解答一句詩。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -160,7 +160,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "月影倒映水中，却从未真正存在。",
+			say = "月影倒映水中，卻從未真正存在。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -174,18 +174,18 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官……月影这般虚无之物，真的无法真正存在么？",
+			say = "指揮官……月影這般虛無之物，真的無法真正存在嗎？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			options = {
 				{
-					content = "月光本身就是真实的",
+					content = "月光本身就是真實的",
 					flag = 1
 				},
 				{
-					content = "那要看“存在”的定义",
+					content = "那要看「存在」的定義",
 					flag = 2
 				}
 			}
@@ -198,7 +198,7 @@ return {
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "月光是真实的，倒影只是它落在水面上的另一种样子",
+			say = "月光是真實的，倒影只是它落在水面上的另一種樣子",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -212,7 +212,7 @@ return {
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "如果“存在”意味着能被感知，那被我们的看见本身就是它存在的证明。",
+			say = "如果「存在」意味著能被感知，那被我們的看見本身就是它存在的證明。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -225,7 +225,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "确然如此……月光穿越无垠夜色，最终抵达水面。",
+			say = "的確如此……月光穿越無垠夜色，最終抵達水面。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,7 +238,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "即便只是倒影，也仍是真实光芒的延伸。",
+			say = "即便只是倒影，仍是真實光芒的延伸。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -252,7 +252,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官看待事物的方式，总是这样直接，却也……令人安心。",
+			say = "指揮官看待事物的方式，總是這樣直接，卻也……令人安心。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -267,7 +267,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她合上诗集，望向窗外。阳光穿过玻璃，在她发间留下细碎的光斑。",
+			say = "她闔上詩集，望向窗外。陽光穿過玻璃，在她髮間留下細碎的光斑。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -280,7 +280,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "这也是投影吧……可香槟能感受到它的温度。",
+			say = "這也是投影吧……但香檳能感受到它的溫度。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -293,7 +293,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "嗯，至少这份温暖一定是真的。",
+			say = "嗯，至少這份溫暖一定是真的。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,7 +306,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "……温暖的，投影。",
+			say = "……溫暖的，投影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -321,7 +321,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她静静望向我，眸中似是有光的涟漪，缓缓漾开。",
+			say = "她靜靜望向我，眸中似是有光的漣漪，緩緩漾開。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -335,7 +335,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "或许，我并非在倒影中迷失方向。",
+			say = "或許，我並非在倒影中迷失方向。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -349,7 +349,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "只是……想与能够给予我温暖之人，一同确认它的形状。",
+			say = "只是……想與能夠給我溫暖之人，一同確認它的形狀。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -364,7 +364,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "香槟浅浅一笑，将诗集往我这边轻轻挪了挪。",
+			say = "香檳淺淺一笑，將詩集往我這邊輕輕挪了挪。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -378,7 +378,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官，可愿暂时放下事务，与香槟共读这些纸页间的絮语？",
+			say = "指揮官，可願暫時放下事務，與香檳共讀這些紙頁間的絮語？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -391,7 +391,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "当然。",
+			say = "當然。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -406,7 +406,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我们并肩坐在窗边。她低声念着诗句，声音温柔而清晰，如同大提琴缓缓流淌的余韵。",
+			say = "我們並肩坐在窗邊。她低聲念著詩句，聲音溫柔而清晰，如同大提琴緩緩流淌的餘韻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,7 +420,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "指挥官，谢谢你陪我读这些……看似虚无的句子。",
+			say = "指揮官，謝謝你陪我讀這些……看似虛無的句子。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -433,7 +433,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
-			say = "正因为有人一同倾听，时间才像被墨迹固定，拥有了具体的轮廓。",
+			say = "正因為有人一同傾聽，時間才像墨跡固定，擁有了具體的輪廓。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -447,7 +447,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "所以，香槟还有一个请求。",
+			say = "所以，香檳還有一個請求。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -461,7 +461,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "请把今日接下来的时光，也暂时借给我。",
+			say = "請把今日接下來的時光，也暫時借給我。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -475,7 +475,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "读完诗中的倒影后，我想带你去看真正的光……去一个与“创造”有关的地方。",
+			say = "讀完詩中的倒影後，我想帶你去看真正的光……去一個與「創造」有關的地方。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -488,7 +488,7 @@ return {
 			hidePaintObj = true,
 			side = 2,
 			portrait = "zhihuiguan",
-			say = "好，我陪你。",
+			say = "好，我陪妳。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -502,7 +502,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "她将诗集合上，又拾起窗台边刚刚飘落的一片叶子，轻轻夹入书页之中。",
+			say = "她將詩集闔上，拾起窗台邊剛剛飄落的一片葉子，輕輕夾入書頁之中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -516,7 +516,7 @@ return {
 			actor = 899020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "那么，便让这片叶子作为书签。等我们回来，再从这里继续。",
+			say = "那麼，便讓這片葉子當作書籤。等我們回來，再從這裡繼續。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -528,7 +528,7 @@ return {
 			bgName = "star_level_bg_519",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "随后，我们一同离开了图书馆。她的步伐比平日快了些许，像是心中多了一份悄然生长的期待。",
+			say = "隨後，我們一同離開了圖書館。她的步伐比平日輕快了些許，像是心中多了一份悄悄生長的期待。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

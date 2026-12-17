@@ -230,9 +230,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2024,
-					2,
-					22
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -242,9 +242,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2024,
-					2,
-					28
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -310,9 +310,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2024,
-					6,
-					6
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -322,9 +322,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2024,
-					6,
-					12
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -364,8 +364,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					6,
-					18
+					12,
+					17
 				},
 				{
 					0,
@@ -376,7 +376,7 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					6,
+					12,
 					24
 				},
 				{
@@ -417,8 +417,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					1,
-					29
+					12,
+					17
 				},
 				{
 					0,
@@ -429,8 +429,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					2,
-					4
+					12,
+					24
 				},
 				{
 					23,
@@ -469,9 +469,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2024,
-					11,
-					21
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -481,9 +481,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2024,
-					11,
-					27
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -523,8 +523,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					8,
-					13
+					12,
+					17
 				},
 				{
 					0,
@@ -535,8 +535,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					8,
-					19
+					12,
+					24
 				},
 				{
 					23,
@@ -576,8 +576,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					10,
-					29
+					12,
+					17
 				},
 				{
 					0,
@@ -588,8 +588,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					11,
-					4
+					12,
+					24
 				},
 				{
 					23,
@@ -628,9 +628,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
-					8,
-					21
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -640,9 +640,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
-					8,
-					27
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -681,9 +681,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
-					8,
-					7
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -693,9 +693,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
-					8,
-					20
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -734,9 +734,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
-					8,
-					21
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -746,9 +746,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
-					8,
-					27
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -788,8 +788,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					1,
-					15
+					12,
+					17
 				},
 				{
 					0,
@@ -800,8 +800,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					1,
-					21
+					12,
+					24
 				},
 				{
 					23,
@@ -840,9 +840,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
-					7,
-					31
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -852,9 +852,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
-					8,
-					6
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -947,9 +947,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
-					7,
-					3
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -959,9 +959,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
-					7,
-					9
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -1000,9 +1000,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
-					7,
-					3
+					2026,
+					12,
+					17
 				},
 				{
 					0,
@@ -1012,9 +1012,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
-					7,
-					9
+					2026,
+					12,
+					24
 				},
 				{
 					23,
@@ -1053,9 +1053,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
+					2026,
 					12,
-					11
+					17
 				},
 				{
 					0,
@@ -1065,9 +1065,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
+					2026,
 					12,
-					17
+					24
 				},
 				{
 					23,
@@ -1107,8 +1107,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					1,
-					29
+					12,
+					17
 				},
 				{
 					0,
@@ -1119,8 +1119,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					2,
-					4
+					12,
+					24
 				},
 				{
 					23,
@@ -1159,9 +1159,9 @@ pg.base.soundstory_template = {}
 			"timer",
 			{
 				{
-					2025,
+					2026,
 					12,
-					11
+					17
 				},
 				{
 					0,
@@ -1171,9 +1171,9 @@ pg.base.soundstory_template = {}
 			},
 			{
 				{
-					2025,
+					2026,
 					12,
-					17
+					24
 				},
 				{
 					23,
@@ -1213,8 +1213,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					1,
-					29
+					12,
+					17
 				},
 				{
 					0,
@@ -1225,8 +1225,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					2,
-					4
+					12,
+					24
 				},
 				{
 					23,
@@ -1266,8 +1266,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					1,
-					29
+					12,
+					17
 				},
 				{
 					0,
@@ -1278,8 +1278,8 @@ pg.base.soundstory_template = {}
 			{
 				{
 					2026,
-					2,
-					4
+					12,
+					24
 				},
 				{
 					23,

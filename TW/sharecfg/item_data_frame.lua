@@ -66,6 +66,7 @@ pg.item_data_frame.all = {
 	342,
 	343,
 	344,
+	345,
 	401,
 	402,
 	414,
@@ -89,6 +90,7 @@ pg.item_data_frame.all = {
 	613,
 	614,
 	615,
+	616,
 	1001,
 	1002,
 	1003,
@@ -681,6 +683,15 @@ pg.base.item_data_frame = {}
 		desc = "「收容並非終點，我們終將理解彼此。」",
 		scene = {}
 	}
+	pg.base.item_data_frame[345] = {
+		name = "征服者之證",
+		gain_by = "致我的主角",
+		time_second = 0,
+		id = 345,
+		time_limit_type = 0,
+		desc = "通過後續活動獲得",
+		scene = {}
+	}
 	pg.base.item_data_frame[401] = {
 		name = "殿堂紀念：企業",
 		gain_by = "",
@@ -888,6 +899,15 @@ pg.base.item_data_frame = {}
 		desc = "全場目光向你看齊，你就是拍賣場無可爭議的傳說！ \n<color=#A7A7AA>透過參與「特別競標時刻」取得</color>",
 		scene = {}
 	}
+	pg.base.item_data_frame[616] = {
+		name = "心動特賣",
+		gain_by = "",
+		time_second = 0,
+		id = 616,
+		time_limit_type = 0,
+		desc = "心動不必等，喜歡就帶走吧~\n<color=#A7A7AA>通過參與「特別巡遊 冬日贈禮」獲取</color>",
+		scene = {}
+	}
 	pg.base.item_data_frame[1001] = {
 		name = "開服紀念",
 		gain_by = "",
@@ -1005,6 +1025,8 @@ pg.base.item_data_frame = {}
 		desc = "綠色的脈沖電流在裝置間劈啪作響，躍動的電光貓耳與燈泡一同閃爍。\n<color=#A7A7AA>通過提升「宿舍計劃」中納希莫夫海軍上將的契合度等級獲取</color>",
 		scene = {}
 	}
+end)()
+(function ()
 	pg.base.item_data_frame[1014] = {
 		name = "賽博問候",
 		gain_by = "",
@@ -1023,8 +1045,6 @@ pg.base.item_data_frame = {}
 		desc = "深色緞帶包裹著聖潔的光澤，花藤蜿蜒的弧度恰似晨禱時指尖劃過的軌跡。 \n<color=#A7A7AA>透過提升「宿舍計畫」中怨仇的契合度等級取得</color>",
 		scene = {}
 	}
-end)()
-(function ()
 	pg.base.item_data_frame[1016] = {
 		name = "絢爛幽光",
 		gain_by = "",

@@ -19,6 +19,7 @@ pg.item_data_battleui.all = {
 	114,
 	115,
 	116,
+	120,
 	201,
 	202,
 	203,
@@ -268,6 +269,21 @@ pg.base.item_data_battleui = {}
 		desc = "舊日的光影在界面間流轉，皇家的優雅餘韻也隨之鋪展開來，為每一次戰鬥添上一抹古典而精緻的氣息。",
 		id = 116,
 		icon = "116",
+		scene = {},
+		rare_display = {
+			1
+		}
+	}
+	pg.base.item_data_battleui[120] = {
+		name = "心動購物季",
+		key = "SkinNormal_20261210",
+		display_icon = "ui_120",
+		unlock = "特別巡遊冬日贈禮獲取",
+		is_unlock = 1,
+		rare = 3,
+		desc = "歡慶光彩點亮介面，將購物季的繽紛與熱鬧一並呈現。心動不必等待，快樂現在就啟程！",
+		id = 120,
+		icon = "120",
 		scene = {},
 		rare_display = {
 			1

@@ -58,7 +58,14 @@ pg.pay_data_display.all = {
 	9022,
 	9023,
 	9024,
+	9025,
+	9026,
+	9027,
+	9028,
+	9029,
+	9030,
 	1305,
+	1308,
 	2022,
 	2023,
 	2024,
@@ -307,6 +314,12 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9022,
 		9023,
 		9024,
+		9025,
+		9026,
+		9027,
+		9028,
+		9029,
+		9030,
 		2022,
 		2023,
 		2024,
@@ -465,6 +478,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 	},
 	[4] = {
 		1305,
+		1308,
 		4900,
 		4901,
 		4902,
@@ -6987,6 +7001,743 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
+	pg.base.pay_data_display[9025] = {
+		picture = "fudai40",
+		name = "甄選換裝禮盒（2026）",
+		type = 1,
+		second_text = "大量獎勵",
+		tag = 2,
+		subject = "甄選換裝禮盒（2026）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 1020,
+		descrip_extra = "*禮盒將會寄到信箱，請注意查收。\n*重複取得已擁有的換裝時，則自動置換成等價的鑽石。",
+		limit_group = 0,
+		id = 9025,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao174",
+		extra_gem = 0,
+		descrip = "可獲得一件角色換裝，2026鑽，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond212",
+		name_display = "甄選換裝禮盒（2026）",
+		first_text = "隨機換裝和大量鑽石",
+		akashi_pick = 1,
+		skin_inquire_relation = 86232,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86232,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				35
+			},
+			{
+				2,
+				15003,
+				12
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				35
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81240,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86232,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
+	pg.base.pay_data_display[9026] = {
+		picture = "fudai41",
+		name = "奇遇換裝禮盒（2026）",
+		type = 1,
+		second_text = "大量獎勵",
+		tag = 2,
+		subject = "奇遇換裝禮盒（2026）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 990,
+		descrip_extra = "*禮盒將會寄到信箱，請注意查收。\n*重複取得已擁有的換裝時，則自動置換成等價的鑽石。",
+		limit_group = 0,
+		id = 9026,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao175",
+		extra_gem = 0,
+		descrip = "可獲得一件角色換裝，2026鑽，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond213",
+		name_display = "奇遇換裝禮盒（2026）",
+		first_text = "隨機換裝和大量鑽石",
+		akashi_pick = 1,
+		skin_inquire_relation = 86233,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86233,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				35
+			},
+			{
+				2,
+				15003,
+				12
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				35
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81241,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86233,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
+	pg.base.pay_data_display[9027] = {
+		picture = "fudai_L2d_new",
+		name = "驚喜換裝禮盒（2026）",
+		type = 1,
+		second_text = "大量獎勵",
+		tag = 2,
+		subject = "驚喜換裝禮盒（2026）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 330,
+		descrip_extra = "*禮盒將會寄到信箱，請注意查收。\n*擁有清單中的所有換裝則轉換為獲得1080鑽石。",
+		limit_group = 0,
+		id = 9027,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao176",
+		extra_gem = 0,
+		descrip = "可獲得清單中未擁有的L2D換裝*1（擁有清單中所有換裝則轉換為獲得鑽石）和其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond214",
+		name_display = "驚喜換裝禮盒（2026）",
+		first_text = "隨機換裝",
+		akashi_pick = 1,
+		skin_inquire_relation = 86234,
+		extra_service = 3,
+		limit_arg = 2,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86234,
+				1
+			},
+			{
+				1,
+				1,
+				2000
+			},
+			{
+				1,
+				2,
+				1000
+			},
+			{
+				2,
+				15008,
+				20
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				1,
+				1,
+				2000
+			},
+			{
+				1,
+				2,
+				1000
+			},
+			{
+				2,
+				15008,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81242,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86234,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[9028] = {
+		picture = "pack_2024_98",
+		name = "心願自選禮盒·I（2026）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "心願自選禮盒·I（2026）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 490,
+		descrip_extra = "*禮盒將會寄到信箱，請注意查收。",
+		limit_group = 0,
+		id = 9028,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao177",
+		extra_gem = 0,
+		descrip = "可獲得980鑽，心願自選禮物盒1（2026）*1，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond215",
+		name_display = "心願自選禮盒·I（2026）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				81247,
+				1
+			},
+			{
+				1,
+				14,
+				980
+			},
+			{
+				2,
+				16501,
+				100
+			},
+			{
+				2,
+				59010,
+				1000
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				81247,
+				1
+			},
+			{
+				1,
+				14,
+				980
+			},
+			{
+				2,
+				16501,
+				100
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81243,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[9029] = {
+		picture = "pack_2024_198",
+		name = "心願自選禮盒·II（2026）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "心願自選禮盒·II（2026）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 990,
+		descrip_extra = "*禮盒將會寄到信箱，請注意查收。",
+		limit_group = 0,
+		id = 9029,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao178",
+		extra_gem = 0,
+		descrip = "可獲得1980鑽，心願自選禮物盒2（2026）*1，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond216",
+		name_display = "心願自選禮盒·II（2026）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				81248,
+				1
+			},
+			{
+				1,
+				14,
+				1980
+			},
+			{
+				2,
+				15008,
+				1000
+			},
+			{
+				2,
+				30114,
+				30
+			},
+			{
+				2,
+				59010,
+				2000
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				81248,
+				1
+			},
+			{
+				1,
+				14,
+				1980
+			},
+			{
+				2,
+				15008,
+				1000
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81244,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[9030] = {
+		picture = "pack_2024_328",
+		name = "心願自選禮盒·III（2026）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "心願自選禮盒·III（2026）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 1690,
+		descrip_extra = "*禮盒將會寄到信箱，請注意查收。",
+		limit_group = 0,
+		id = 9030,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao179",
+		extra_gem = 0,
+		descrip = "可獲得3280鑽，心願自選禮物盒3（2026）*1，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond217",
+		name_display = "心願自選禮盒·III（2026）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				81249,
+				1
+			},
+			{
+				1,
+				14,
+				3280
+			},
+			{
+				2,
+				15012,
+				150
+			},
+			{
+				2,
+				15008,
+				2000
+			},
+			{
+				2,
+				16004,
+				2
+			},
+			{
+				2,
+				16014,
+				2
+			},
+			{
+				2,
+				16024,
+				2
+			},
+			{
+				2,
+				16032,
+				30
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				81249,
+				1
+			},
+			{
+				1,
+				14,
+				3280
+			},
+			{
+				2,
+				15012,
+				150
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81245,
+				1
+			}
+		}
+	}
 	pg.base.pay_data_display[1305] = {
 		picture = "battlepass_winter_1",
 		name = "春季特許巡遊憑證",
@@ -7067,6 +7818,87 @@ pg.base.pay_data_display = {}
 		},
 		sub_display = {
 			7305,
+			200
+		},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[1308] = {
+		picture = "battlepass_winter_1",
+		name = "冬日特許巡遊憑證（2026.12）",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "冬日特許巡遊憑證（2026.12）",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 270,
+		descrip_extra = "*需透過任務達成對應巡遊進度後才可獲取",
+		limit_group = 0,
+		id = 1308,
+		type_order = 6,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.battlepass272",
+		extra_gem = 0,
+		descrip = "可獲得200巡遊點數，同時解鎖特許巡遊獎勵",
+		airijp_id = "com.hkmanjuu.azurlane.battlepass272",
+		name_display = "冬日特許巡遊憑證（2026.12）",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 4,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				8,
+				65112,
+				200
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					22,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				8,
+				65112,
+				200
+			}
+		},
+		sub_display = {
+			7308,
 			200
 		},
 		ignorePlatform = {},
@@ -10328,6 +11160,8 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[2070] = {
 		picture = "ui7",
 		name = "甜點女僕屋主題禮包（豪華版）",
@@ -10979,8 +11813,6 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[2081] = {
 		picture = "ui9",
 		name = "奢夢浮金主題禮包（豪華版）",
@@ -20885,6 +21717,8 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[4904] = {
 		picture = "battlepass_1",
 		name = "特許巡遊憑證（五期）",
@@ -21487,8 +22321,6 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[4911] = {
 		picture = "battlepass_1",
 		name = "特許巡遊憑證（十二期）",

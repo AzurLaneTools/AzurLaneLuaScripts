@@ -15,11 +15,10 @@ slot0.IsWorking = function(slot0)
 end
 
 slot0.InstantiateObj = function(slot0, slot1, slot2)
-	slot3 = Object.Instantiate(slot1, slot2)
+	setParent(slot1, slot2)
+	table.insert(slot0.rollBacks, slot1)
 
-	table.insert(slot0.rollBacks, slot3)
-
-	return slot3
+	return slot1
 end
 
 slot0.CloneTplTo = function(slot0, slot1, slot2, slot3)

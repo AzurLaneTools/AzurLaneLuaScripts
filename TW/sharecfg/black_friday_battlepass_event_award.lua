@@ -406,6 +406,14 @@ pg.base.black_friday_battlepass_event_award = {}
 			200
 		}
 	}
+	pg.base.black_friday_battlepass_event_award[103] = {
+		id = 103,
+		drop_client = {
+			8,
+			65564,
+			1
+		}
+	}
 	pg.base.black_friday_battlepass_event_award[105] = {
 		id = 105,
 		drop_client = {
@@ -419,6 +427,14 @@ pg.base.black_friday_battlepass_event_award = {}
 		drop_client = {
 			31,
 			118,
+			1
+		}
+	}
+	pg.base.black_friday_battlepass_event_award[112] = {
+		id = 112,
+		drop_client = {
+			31,
+			120,
 			1
 		}
 	}
@@ -459,6 +475,22 @@ pg.base.black_friday_battlepass_event_award = {}
 		drop_client = {
 			9,
 			3095,
+			1
+		}
+	}
+	pg.base.black_friday_battlepass_event_award[135] = {
+		id = 135,
+		drop_client = {
+			9,
+			3099,
+			1
+		}
+	}
+	pg.base.black_friday_battlepass_event_award[136] = {
+		id = 136,
+		drop_client = {
+			9,
+			3102,
 			1
 		}
 	}

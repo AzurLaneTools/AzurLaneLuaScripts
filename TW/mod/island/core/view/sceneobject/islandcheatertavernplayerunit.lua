@@ -91,7 +91,7 @@ slot0.LoadEffect = function(slot0, slot1)
 		return
 	end
 
-	slot0.objTfList[slot1] = Object.Instantiate(LoadAny(pg.island_unit_item[slot1].model, nil)).transform
+	slot0.objTfList[slot1] = LoadAny(pg.island_unit_item[slot1].model, nil).transform
 
 	setParent(slot0.objTfList[slot1], slot0._tf)
 end

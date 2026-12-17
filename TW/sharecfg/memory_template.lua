@@ -4215,6 +4215,13 @@ pg.memory_template.all = {
 	5551,
 	5552,
 	5601,
+	5611,
+	5612,
+	5613,
+	5614,
+	5615,
+	5616,
+	5617,
 	5621,
 	5622,
 	5623,
@@ -4252,6 +4259,13 @@ pg.memory_template.all = {
 	5685,
 	5686,
 	5687,
+	5691,
+	5692,
+	5693,
+	5694,
+	5695,
+	5696,
+	5697,
 	10011,
 	10012,
 	10013,
@@ -80330,6 +80344,132 @@ end)()
 			"LUCK49905"
 		}
 	}
+	pg.base.memory_template[5611] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "詩與倒影",
+		condition = "解鎖「此刻即永恆」任務1",
+		story = "XIANGBIN1",
+		mask = "bg/bg_memory",
+		task = 500301,
+		year = 0,
+		id = 5611,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN1"
+		}
+	}
+	pg.base.memory_template[5612] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "夢境與現實",
+		condition = "解鎖「此刻即永恆」任務2",
+		story = "XIANGBIN2",
+		mask = "bg/bg_memory",
+		task = 500302,
+		year = 0,
+		id = 5612,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN2"
+		}
+	}
+	pg.base.memory_template[5613] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "過往與未來",
+		condition = "解鎖「此刻即永恆」任務3",
+		story = "XIANGBIN3",
+		mask = "bg/bg_memory",
+		task = 500303,
+		year = 0,
+		id = 5613,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN3"
+		}
+	}
+	pg.base.memory_template[5614] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "當下即歷史",
+		condition = "解鎖「此刻即永恆」任務4",
+		story = "XIANGBIN4",
+		mask = "bg/bg_memory",
+		task = 500304,
+		year = 0,
+		id = 5614,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN4"
+		}
+	}
+	pg.base.memory_template[5615] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "詩的舞步",
+		condition = "解鎖「此刻即永恆」任務5",
+		story = "XIANGBIN5",
+		mask = "bg/bg_memory",
+		task = 500305,
+		year = 0,
+		id = 5615,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN5"
+		}
+	}
+	pg.base.memory_template[5616] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "暫藉之眠",
+		condition = "解鎖「此刻即永恆」任務6",
+		story = "XIANGBIN6",
+		mask = "bg/bg_memory",
+		task = 500306,
+		year = 0,
+		id = 5616,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN6"
+		}
+	}
+	pg.base.memory_template[5617] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "共醉此刻",
+		condition = "解鎖「此刻即永恆」任務7",
+		story = "XIANGBIN7",
+		mask = "bg/bg_memory",
+		task = 500307,
+		year = 0,
+		id = 5617,
+		icon = "",
+		is_open = 0,
+		unlock_pre = {
+			"XIANGBIN7"
+		}
+	}
 	pg.base.memory_template[5621] = {
 		ship_group = 0,
 		subtitle = "",
@@ -80994,6 +81134,132 @@ end)()
 		is_open = 0,
 		unlock_pre = {
 			"BEILAOSENLIN7"
+		}
+	}
+	pg.base.memory_template[5691] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "晶環之聲",
+		condition = "解鎖「匣中序幕」DAY1",
+		story = "XIAZHONGXUMU1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5691,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU1"
+		}
+	}
+	pg.base.memory_template[5692] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "黑白遊戲I",
+		condition = "解鎖「匣中序幕」DAY2",
+		story = "XIAZHONGXUMU2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5692,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU2"
+		}
+	}
+	pg.base.memory_template[5693] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "黑白遊戲II",
+		condition = "解鎖「匣中序幕」DAY3",
+		story = "XIAZHONGXUMU3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5693,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU3"
+		}
+	}
+	pg.base.memory_template[5694] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "黑白遊戲III",
+		condition = "解鎖「匣中序幕」DAY4",
+		story = "XIAZHONGXUMU4",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5694,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU4"
+		}
+	}
+	pg.base.memory_template[5695] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "一根小刺？",
+		condition = "解鎖「匣中序幕」DAY5",
+		story = "XIAZHONGXUMU5",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5695,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU5"
+		}
+	}
+	pg.base.memory_template[5696] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "日不落的異常",
+		condition = "解鎖「匣中序幕」DAY6",
+		story = "XIAZHONGXUMU6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5696,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU6"
+		}
+	}
+	pg.base.memory_template[5697] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "突破口",
+		condition = "解鎖「匣中序幕」DAY7",
+		story = "XIAZHONGXUMU7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5697,
+		icon = "memory_qiwuyutianyuanzhishang2",
+		is_open = 0,
+		unlock_pre = {
+			"XIAZHONGXUMU7"
 		}
 	}
 	pg.base.memory_template[10011] = {
@@ -81680,6 +81946,8 @@ end)()
 			"TACT50008"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -81932,8 +82200,6 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA14"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20014] = {
 		ship_group = 0,
 		subtitle = "",
@@ -83482,6 +83748,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA19"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20100] = {
 		ship_group = 0,
 		subtitle = "",
@@ -83734,8 +84002,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA33"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20114] = {
 		ship_group = 0,
 		subtitle = "",

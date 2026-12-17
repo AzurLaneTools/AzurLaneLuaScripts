@@ -30111,10 +30111,10 @@ _G.pg.base.ship_skin_template[102362] = {
 		0
 	},
 	shop_offset = {
-		-18,
-		185,
+		-72.3,
+		-272.62,
 		0,
-		0.78
+		0.45
 	},
 	spine_offset_profile = {
 		60,
@@ -37109,9 +37109,9 @@ _G.pg.base.ship_skin_template[103271] = {
 	},
 	spine_offset = {
 		231,
-		-689.5,
+		-699,
 		0,
-		0.33
+		0.4
 	},
 	special_effects = {
 		"lihui_luyisiweier_2",
@@ -193508,7 +193508,7 @@ _G.pg.base.ship_skin_template[402111] = {
 		33.75,
 		-76.33,
 		0,
-		0.8
+		0.49
 	}
 }
 
@@ -320262,6 +320262,126 @@ _G.pg.base.ship_skin_template[900564] = {
 	ship_l2d_id = "",
 	l2d_drag_rate = "",
 	prefab = "nichao_hei",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900565] = {
+	name = "克里蒙梭·META",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "無描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npckelaimengsuo_alter",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900565,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900565,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npckelaimengsuo_alter",
 	l2d_se = "",
 	no_showing = "0",
 	part_scale = "",
