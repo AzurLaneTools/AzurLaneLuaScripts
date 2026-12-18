@@ -89,6 +89,10 @@ slot0.load = function(slot0, slot1, slot2)
 
 	slot3:Init()
 	slot3:AddPreloadResource(slot3.GetMapResource(slot1))
+
+	slot5 = pg.UIMgr.GetInstance()
+
+	slot5:LoadingOn()
 	slot3:StartPreload(function ()
 		pg.UIMgr.GetInstance():LoadingOff()
 
@@ -104,7 +108,6 @@ slot0.load = function(slot0, slot1, slot2)
 			onNextTick(uv3)
 		end
 	end, nil)
-	pg.UIMgr.GetInstance():LoadingOn()
 end
 
 slot0.LoadShip = function(slot0, slot1, slot2, slot3, slot4)

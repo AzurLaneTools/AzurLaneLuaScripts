@@ -144,6 +144,8 @@ slot0.loadOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6)
 		else
 			uv0:CreateOrbitUI(0, slot0, uv1, uv2, uv3, uv4, uv5)
 		end
+
+		GameObject.Destroy(slot0)
 	end)
 end
 
@@ -155,7 +157,7 @@ slot0.CreateOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, 
 	slot8 = slot3 .. "_bound"
 	slot9 = slot7[slot8][1]
 	slot10 = slot7[slot8][2]
-	slot11 = Object.Instantiate(slot2)
+	slot11 = instantiate(slot2)
 	slot12 = 0
 
 	if slot1 ~= 0 then
@@ -215,7 +217,11 @@ slot0.CreateOrbitUI = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, 
 
 	SetActive(slot14, false)
 	onNextTick(function ()
-		SetActive(uv0, uv1._visible)
+		if uv0.state == uv1.STATE_DISPOSE then
+			return
+		end
+
+		SetActive(uv2, uv0._visible)
 	end)
 	slot0:sortAttachmentGO()
 end
