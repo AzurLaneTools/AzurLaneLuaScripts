@@ -172,6 +172,10 @@ slot0.GetLoveLetterMedal = function(slot0, slot1, slot2, slot3)
 		if uv3 and uv3.hideMark then
 			setActive(uv0:Find("front/mark"), false)
 		end
+
+		if uv3 and uv3.position then
+			uv0.localPosition = Vector3(uv3.position.x or uv0.localPosition.x, slot0.y or uv0.localPosition.y, slot0.z or uv0.localPosition.z)
+		end
 	end)
 	slot0:RegisterInst(slot1, slot4.prefab, slot4.sprite)
 

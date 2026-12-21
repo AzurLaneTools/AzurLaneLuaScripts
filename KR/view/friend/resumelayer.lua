@@ -136,10 +136,12 @@ slot0.display = function(slot0, slot1)
 				slot0._loader:GetLoveLetterMedal(slot13, LoveLetterTrophy.New({
 					id = slot14
 				}), {
-					hideMark = true
+					hideMark = true,
+					position = Vector3(0, -31, 0)
 				})
+				setActive(slot13:Find("icon"), false)
 			else
-				slot0._loader:GetImageSprite("medal/" .. pg.medal_template[slot1.displayTrophyList[slot12]].icon, slot13:Find("icon"), true)
+				slot0._loader:GetImageSprite("medal/" .. pg.medal_template[slot1.displayTrophyList[slot12]].icon, "", slot13:Find("icon"), true)
 			end
 		end
 	end
