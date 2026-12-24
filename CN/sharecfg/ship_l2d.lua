@@ -180649,7 +180649,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		action_trigger = {
 			circle = true,
@@ -180734,7 +180734,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -180749,6 +180749,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}

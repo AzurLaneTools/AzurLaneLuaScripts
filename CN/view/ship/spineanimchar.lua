@@ -72,6 +72,7 @@ end
 slot0.SetParent = function(slot0, slot1, slot2)
 	if not slot0:isComplete() then
 		slot0.loadedParent = slot1
+		slot0.loadedParentFlag = slot2
 
 		return
 	end
@@ -234,21 +235,22 @@ slot0.start = function(slot0, slot1)
 	slot0._skeletonAnimation = slot1:GetComponent("SkeletonAnimation")
 
 	if slot0.loadedParent then
-		slot0:setParent(slot1, slot0.parent)
-
 		slot0.loadedParent = nil
+		slot0.loadedParentFlag = nil
+
+		slot0:SetParent(slot0.loadedParent, slot0.loadedParentFlag)
 	end
 
 	if slot0.loadedScale then
-		slot0:setScale(slot0.loadedScale)
-
 		slot0.loadedScale = nil
+
+		slot0:SetLocalScale(slot0.loadedScale)
 	end
 
 	if slot0.loadedPosition then
-		slot0:setPosition(slot0.loadedPosition)
-
 		slot0.loadedPosition = nil
+
+		slot0:SetLocalPosition(slot0.loadedPosition)
 	end
 end
 
