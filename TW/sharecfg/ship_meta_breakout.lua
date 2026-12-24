@@ -188,6 +188,10 @@ pg.ship_meta_breakout.all = {
 	9705102,
 	9705103,
 	9705104,
+	9705111,
+	9705112,
+	9705113,
+	9705114,
 	9706011,
 	9706012,
 	9706013,
@@ -3218,6 +3222,71 @@ end)()
 		level = 0,
 		weapon_ids = {}
 	}
+	pg.base.ship_meta_breakout[9705111] = {
+		breakout_view = "習得技能【逐光之焰·克里蒙梭】/主炮預裝填+1/主炮效率提高5%",
+		item2 = 21001,
+		pre_id = 0,
+		repair = 0,
+		gold = 1000,
+		breakout_id = 9705112,
+		item1_num = 1,
+		item2_num = 0,
+		id = 9705111,
+		item1 = 21069,
+		level = 10,
+		weapon_ids = {
+			90400
+		}
+	}
+	pg.base.ship_meta_breakout[9705112] = {
+		breakout_view = "副炮底座+2/主炮效率提高10%",
+		item2 = 21001,
+		pre_id = 9705111,
+		repair = 0,
+		gold = 3000,
+		breakout_id = 9705113,
+		item1_num = 1,
+		item2_num = 0,
+		id = 9705112,
+		item1 = 21069,
+		level = 30,
+		weapon_ids = {
+			101,
+			101,
+			101
+		}
+	}
+	pg.base.ship_meta_breakout[9705113] = {
+		breakout_view = "【逐光之焰·克里蒙梭】升級/主炮底座+1/主炮效率提高15%",
+		item2 = 21001,
+		pre_id = 9705112,
+		repair = 0,
+		gold = 10000,
+		breakout_id = 9705114,
+		item1_num = 2,
+		item2_num = 0,
+		id = 9705113,
+		item1 = 21069,
+		level = 70,
+		weapon_ids = {
+			90400,
+			90400
+		}
+	}
+	pg.base.ship_meta_breakout[9705114] = {
+		breakout_view = "無",
+		item2 = 21001,
+		pre_id = 9705113,
+		repair = 0,
+		gold = 0,
+		breakout_id = 0,
+		item1_num = 0,
+		item2_num = 0,
+		id = 9705114,
+		item1 = 21069,
+		level = 0,
+		weapon_ids = {}
+	}
 	pg.base.ship_meta_breakout[9706011] = {
 		breakout_view = "習得技能【破敵之炬·{namecode:220}】/所有魚雷機+1/艦載機效率提高3%",
 		item2 = 21001,
@@ -3425,6 +3494,8 @@ end)()
 		level = 0,
 		weapon_ids = {}
 	}
+end)()
+(function ()
 	pg.base.ship_meta_breakout[9706041] = {
 		breakout_view = "習得技能【湮燼之核·{namecode:89}】/所有戰鬥機+1/艦載機效率提升3%",
 		item2 = 21001,
@@ -3494,8 +3565,6 @@ end)()
 		level = 0,
 		weapon_ids = {}
 	}
-end)()
-(function ()
 	pg.base.ship_meta_breakout[9706051] = {
 		breakout_view = "習得技能【逐光之焰·{namecode:468}】所有轟炸機+1/戰鬥機效率提高5%",
 		item2 = 21001,

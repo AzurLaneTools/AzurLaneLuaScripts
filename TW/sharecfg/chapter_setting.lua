@@ -1321,6 +1321,21 @@ pg.chapter_setting.all = {
 	2070041,
 	2070051,
 	2070052,
+	2080001,
+	2080002,
+	2080003,
+	2080004,
+	2080005,
+	2080006,
+	2080021,
+	2080022,
+	2080023,
+	2080024,
+	2080025,
+	2080026,
+	2080041,
+	2080051,
+	2080052,
 	2100001,
 	2100002,
 	2100003,
@@ -8478,6 +8493,81 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
+	pg.base.chapter_setting[2080001] = {
+		id = 2080001,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080002] = {
+		id = 2080002,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080003] = {
+		id = 2080003,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080004] = {
+		id = 2080004,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080005] = {
+		id = 2080005,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080006] = {
+		id = 2080006,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080021] = {
+		id = 2080021,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080022] = {
+		id = 2080022,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080023] = {
+		id = 2080023,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080024] = {
+		id = 2080024,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080025] = {
+		id = 2080025,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080026] = {
+		id = 2080026,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080041] = {
+		id = 2080041,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080051] = {
+		id = 2080051,
+		expedite = 1,
+		hide = 0
+	}
+	pg.base.chapter_setting[2080052] = {
+		id = 2080052,
+		expedite = 1,
+		hide = 0
+	}
 	pg.base.chapter_setting[2100001] = {
 		id = 2100001,
 		expedite = 1,
@@ -8813,6 +8903,8 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
+end)()
+(function ()
 	pg.base.chapter_setting[2100104] = {
 		id = 2100104,
 		expedite = 1,
@@ -8888,8 +8980,6 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
-end)()
-(function ()
 	pg.base.chapter_setting[2100131] = {
 		id = 2100131,
 		expedite = 1,
@@ -9315,6 +9405,8 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
+end)()
+(function ()
 	pg.base.chapter_setting[2100252] = {
 		id = 2100252,
 		expedite = 1,
@@ -9390,8 +9482,6 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
-end)()
-(function ()
 	pg.base.chapter_setting[2100275] = {
 		id = 2100275,
 		expedite = 1,
@@ -9817,6 +9907,8 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
+end)()
+(function ()
 	pg.base.chapter_setting[2100412] = {
 		id = 2100412,
 		expedite = 1,
@@ -9892,8 +9984,6 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
-end)()
-(function ()
 	pg.base.chapter_setting[2100434] = {
 		id = 2100434,
 		expedite = 1,
@@ -10319,6 +10409,8 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
+end)()
+(function ()
 	pg.base.chapter_setting[2100574] = {
 		id = 2100574,
 		expedite = 1,
@@ -10394,8 +10486,6 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
-end)()
-(function ()
 	pg.base.chapter_setting[2100595] = {
 		id = 2100595,
 		expedite = 1,
@@ -10821,6 +10911,8 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
+end)()
+(function ()
 	pg.base.chapter_setting[2200154] = {
 		id = 2200154,
 		expedite = 1,
@@ -10896,8 +10988,6 @@ end)()
 		expedite = 1,
 		hide = 0
 	}
-end)()
-(function ()
 	pg.base.chapter_setting[2200186] = {
 		id = 2200186,
 		expedite = 1,

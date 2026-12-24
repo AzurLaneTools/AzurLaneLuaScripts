@@ -29122,6 +29122,11 @@ _G.pg.base.gametip.battle_text_benningdun_2 = {
 }
 
 
+_G.pg.base.gametip.battle_text_kongxiang_1 = {
+	tip = "戰術模擬-主力艦隊裝填加速"
+}
+
+
 _G.pg.base.gametip.series_enemy_mood = {
 	tip = "心情不足"
 }
@@ -31494,6 +31499,21 @@ _G.pg.base.gametip.flagship_display_mode_3 = {
 }
 
 
+_G.pg.base.gametip.flagship_display_mode_cg_1 = {
+	tip = "不顯示影像"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_2 = {
+	tip = "僅顯示影像"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_3 = {
+	tip = "均顯示"
+}
+
+
 _G.pg.base.gametip.flagship_educate_slot_lock_tip = {
 	tip = "完成<color=#39bfff>「養成計畫」</color>主線劇情-新生活(上)後即可解鎖特殊秘書艦"
 }
@@ -32775,7 +32795,7 @@ _G.pg.base.gametip.commander_unsel_lock_flag_tip = {
 
 
 _G.pg.base.gametip.skin_discount_timelimit = {
-	tip = "道具$1將於$2維護後到期，請即時前往換裝商店使用"
+	tip = "道具$1將於$2 23:59後到期，請即時前往換裝商店使用"
 }
 
 
@@ -34430,6 +34450,15 @@ _G.pg.base.gametip.UrExchange_Pt_help = {
 	tip = {
 		{
 			info = "該頁面兌換規則與活動PT商店完全相同，兌換同時生效。 \n點擊即可兌換UR角色，在活動中累計只能被兌換2次。 \n第一次兌需要200點高級PT、第二次兌換需要300點高級PT。"
+		}
+	}
+}
+
+
+_G.pg.base.gametip.UrExchange_Pt_NPC_help = {
+	tip = {
+		{
+			info = "該頁面兌換規則與活動商店完全相同，兌換同時生效。\n在活動中至多可兌換2次，第一次兌換可使用200點「靈感」將空想（NPC）轉換為正式角色，第二次兌換可使用300點「靈感」獲得角色空想。"
 		}
 	}
 }
@@ -36944,7 +36973,7 @@ _G.pg.base.gametip.help_starLightAlbum = {
  ※ 活動進行時，指揮官可在<color=#92fc63>活動頁面或回憶介面</color>通過指定入口進入「紀念貼紙」收集頁面；
  ※ 活動結束後指揮官將只能通過<color=#92fc63>回憶介面</color>指定入口進入「紀念貼紙」收集頁面；
  ※ 「紀念貼紙」可以通過完成對應活動任務獲取；
- ※ 獎勵領取介面將延長至12月23日24時；]]
+ ※ 獎勵領取介面將延長至27年1月20日24時；]]
 		}
 	}
 }
@@ -47564,6 +47593,11 @@ _G.pg.base.gametip.exchange_code_skin_tip = {
 }
 
 
+_G.pg.base.gametip.exchange_code_outside_valid_period = {
+	tip = "兌換開放時間為$1至$2 "
+}
+
+
 _G.pg.base.gametip.battlepass_main_tip_2606 = {
 	tip = "2026/10/1-2026/11/30期間，完成巡遊任務累計<icon name=pt w=0.5 h=0.5/>可獲取<color=#854747>「柯尼斯堡·META」</color>在內的豐富獎勵"
 }
@@ -51337,4 +51371,160 @@ _G.pg.base.gametip["261210_story_title"] = {
 
 _G.pg.base.gametip["261210_story_title_en"] = {
 	tip = "Prelude of the Entombed"
+}
+
+
+_G.pg.base.gametip.npc_time_tip = {
+	tip = "目前設定換裝角色為NPC角色\n將於$1天後過期"
+}
+
+
+_G.pg.base.gametip.npc_time_over = {
+	tip = "秘書組中設定$1（npc）已過期\n已自動移出秘書組"
+}
+
+
+_G.pg.base.gametip.npc_time_skip_btn_txt = {
+	tip = "兌換"
+}
+
+
+_G.pg.base.gametip.npc_time_over_and_replace = {
+	tip = "目前設定$1（npc）已過期\n已自動替換為$2"
+}
+
+
+_G.pg.base.gametip.cg_skin_shop_buy_time_out = {
+	tip = "影像造型不在販賣時間中"
+}
+
+
+_G.pg.base.gametip.cg_skin_toggle_item = {
+	tip = "影像"
+}
+
+
+_G.pg.base.gametip.cg_skin_title = {
+	tip = "影像"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_on = {
+	tip = "切換特殊陣型：$1"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_off = {
+	tip = "目前不滿足特殊陣型條件，已自動切換至$1"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_ban = {
+	tip = "目前不滿足特殊陣型條件"
+}
+
+
+_G.pg.base.gametip.kongxiang_activity_end_prompt = {
+	tip = "已擁有換裝「怦然心動！」"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Pause_Text = {
+	tip = "繼續遊戲"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Leave_Text = {
+	tip = "退出遊戲會遺失本次遊戲進度，確定要退出嗎？"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_This_Text = {
+	tip = "目前紀錄"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_best_Text = {
+	tip = "最好紀錄"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_Time_Text = {
+	tip = "自動視角跟隨"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_ranktext = {
+	tip = "目前排名"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_timetext = {
+	tip = "完成時間"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_ranktip = {
+	tip = "排行榜僅顯示好友與大艦隊成員"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_help = {
+	tip = {
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help1"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help2"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help3"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help4"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help5"
+			}
+		},
+		disableScroll = true,
+		pageMode = true,
+		defaultpage = 1,
+		ImageMode = true,
+		windowSize = {
+			x = 1263,
+			y = 873
+		},
+		windowPos = {
+			y = -70
+		},
+		helpSize = {
+			x = 1176,
+			y = 1024
+		}
+	}
+}
+
+
+_G.pg.base.gametip.carracing_minigame_own_rank = {
+	tip = "我的排名"
+}
+
+
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
+	tip = "後續內容將於30日維修後解鎖"
 }

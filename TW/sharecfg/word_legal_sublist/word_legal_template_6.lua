@@ -75,6 +75,11 @@ temp = function()
 			["克"] = {
 				this = true
 			}
+		},
+		["曼"] = {
+			["第"] = {
+				this = true
+			}
 		}
 	}
 end

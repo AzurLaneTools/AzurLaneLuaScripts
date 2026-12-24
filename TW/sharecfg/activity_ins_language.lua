@@ -8299,6 +8299,82 @@ pg.activity_ins_language.all = {
 	"op_reply_683_1_1",
 	"ins_op_683_1_2",
 	"op_reply_683_1_2",
+	"ins_684",
+	"ins_discuss_684_1",
+	"ins_reply_684_1_1",
+	"ins_reply_684_1_2",
+	"ins_reply_684_1_3",
+	"ins_reply_684_1_4",
+	"ins_reply_684_1_5",
+	"ins_discuss_684_2",
+	"ins_reply_684_2_1",
+	"ins_discuss_684_3",
+	"ins_reply_684_3_1",
+	"ins_reply_684_3_2",
+	"ins_reply_684_3_3",
+	"ins_op_684_1_1",
+	"op_reply_684_1_1",
+	"ins_op_684_1_2",
+	"op_reply_684_1_2",
+	"ins_685",
+	"ins_discuss_685_1",
+	"ins_reply_685_1_1",
+	"ins_reply_685_1_2",
+	"ins_reply_685_1_3",
+	"ins_discuss_685_2",
+	"ins_reply_685_2_1",
+	"ins_reply_685_2_2",
+	"ins_reply_685_2_3",
+	"ins_op_685_1_1",
+	"op_reply_685_1_1",
+	"ins_op_685_1_2",
+	"op_reply_685_1_2",
+	"ins_686",
+	"ins_discuss_686_1",
+	"ins_reply_686_1_1",
+	"ins_discuss_686_2",
+	"ins_reply_686_2_1",
+	"ins_reply_686_2_2",
+	"ins_discuss_686_3",
+	"ins_reply_686_3_1",
+	"ins_reply_686_3_2",
+	"ins_reply_686_3_3",
+	"ins_op_686_1_1",
+	"op_reply_686_1_1",
+	"ins_op_686_1_2",
+	"op_reply_686_1_2",
+	"ins_687",
+	"ins_discuss_687_1",
+	"ins_reply_687_1_1",
+	"ins_discuss_687_2",
+	"ins_reply_687_2_1",
+	"ins_discuss_687_3",
+	"ins_reply_687_3_1",
+	"ins_reply_687_3_2",
+	"ins_reply_687_3_3",
+	"ins_reply_687_3_4",
+	"ins_reply_687_3_5",
+	"ins_reply_687_3_6",
+	"ins_op_687_1_1",
+	"op_reply_687_1_1",
+	"ins_op_687_1_2",
+	"op_reply_687_1_2",
+	"ins_688",
+	"ins_discuss_688_1",
+	"ins_reply_688_1_1",
+	"ins_reply_688_1_2",
+	"ins_discuss_688_2",
+	"ins_reply_688_2_1",
+	"ins_reply_688_2_2",
+	"ins_reply_688_2_3",
+	"ins_reply_688_2_4",
+	"ins_discuss_688_3",
+	"ins_reply_688_3_1",
+	"ins_reply_688_3_2",
+	"ins_op_688_1_1",
+	"op_reply_688_1_1",
+	"ins_op_688_1_2",
+	"op_reply_688_1_2",
 	"ins_20001",
 	"ins_discuss_20001_1",
 	"ins_reply_20001_1_1",
@@ -8887,7 +8963,51 @@ pg.activity_ins_language.all = {
 	"ins_op_20017_1_2",
 	"op_reply_20017_2_1",
 	"op_reply_20017_2_2",
-	"op_reply_20017_2_3"
+	"op_reply_20017_2_3",
+	"ins_20019",
+	"ins_discuss_20019_1",
+	"ins_reply_20019_1_1",
+	"ins_reply_20019_1_2",
+	"ins_reply_20019_1_3",
+	"ins_reply_20019_1_4",
+	"ins_discuss_20019_2",
+	"ins_reply_20019_2_1",
+	"ins_reply_20019_2_2",
+	"ins_reply_20019_2_3",
+	"ins_reply_20019_2_4",
+	"ins_discuss_20019_3",
+	"ins_reply_20019_3_1",
+	"ins_reply_20019_3_2",
+	"ins_reply_20019_3_3",
+	"ins_discuss_20019_4",
+	"ins_reply_20019_4_1",
+	"ins_reply_20019_4_2",
+	"ins_discuss_20019_5",
+	"ins_reply_20019_5_1",
+	"ins_reply_20019_5_2",
+	"ins_reply_20019_5_3",
+	"ins_discuss_20019_6",
+	"ins_reply_20019_6_1",
+	"ins_reply_20019_6_2",
+	"ins_reply_20019_6_3",
+	"ins_discuss_20019_7",
+	"ins_reply_20019_7_1",
+	"ins_reply_20019_7_2",
+	"ins_reply_20019_7_3",
+	"ins_discuss_20019_8",
+	"ins_reply_20019_8_1",
+	"ins_reply_20019_8_2",
+	"ins_op_20019_1_1",
+	"op_reply_20019_1_1",
+	"op_reply_20019_1_2",
+	"op_reply_20019_1_3",
+	"op_reply_20019_1_4",
+	"op_reply_20019_1_5",
+	"ins_op_20019_1_2",
+	"op_reply_20019_2_1",
+	"op_reply_20019_2_2",
+	"op_reply_20019_2_3",
+	"op_reply_20019_2_4"
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_language = {}
@@ -33942,6 +34062,236 @@ end)()
 	pg.base.activity_ins_language.op_reply_683_1_2 = {
 		value = ""
 	}
+	pg.base.activity_ins_language.ins_684 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_684_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_3 = {
+		value = ""
+	}
+end)()
+(function ()
+	pg.base.activity_ins_language.ins_reply_684_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_684_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_684_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_684_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_684_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_684_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_684_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_685 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_685_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_685_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_685_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_685_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_685_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_685_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_686 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_686_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_686_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_686_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_686_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_686_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_686_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_686_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_687 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_687_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_687_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_687_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_687_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_687_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_687_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_687_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_688 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_688_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_688_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_688_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_688_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_688_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_688_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_688_1_2 = {
+		value = ""
+	}
 	pg.base.activity_ins_language.ins_20001 = {
 		value = ""
 	}
@@ -33957,8 +34307,6 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20001_2 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20001_2_1 = {
 		value = ""
 	}
@@ -34031,6 +34379,8 @@ end)()
 	pg.base.activity_ins_language.op_reply_20001_2_1 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.op_reply_20001_2_2 = {
 		value = ""
 	}
@@ -34259,8 +34609,6 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20003_4 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20003_4_1 = {
 		value = ""
 	}
@@ -34333,6 +34681,8 @@ end)()
 	pg.base.activity_ins_language.ins_20006 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20006_1 = {
 		value = ""
 	}
@@ -34561,8 +34911,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20008_5_2 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_discuss_20008_6 = {
 		value = ""
 	}
@@ -34635,6 +34983,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20011_2_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20011_3 = {
 		value = ""
 	}
@@ -34863,8 +35213,6 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20009_3 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_discuss_20009_4 = {
 		value = ""
 	}
@@ -34937,6 +35285,8 @@ end)()
 	pg.base.activity_ins_language.ins_op_20009_1_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.op_reply_20009_2_1 = {
 		value = ""
 	}
@@ -35165,8 +35515,6 @@ end)()
 	pg.base.activity_ins_language.op_reply_20015_2_4 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.op_reply_20015_2_5 = {
 		value = ""
 	}
@@ -35239,6 +35587,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20013_8_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20013_9 = {
 		value = ""
 	}
@@ -35467,8 +35817,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20014_10_2 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20014_10_3 = {
 		value = ""
 	}
@@ -35541,6 +35889,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20018_5_3 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20018_5_4 = {
 		value = ""
 	}
@@ -35719,6 +36069,140 @@ end)()
 		value = ""
 	}
 	pg.base.activity_ins_language.op_reply_20017_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_20019 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_4_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_4_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_5_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_5_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_5_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_6_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_6_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_6_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_7 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_7_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_7_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_7_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_8 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_8_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_8_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_20019_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_20019_1_2 = {
+		value = ""
+	}
+end)()
+(function ()
+	pg.base.activity_ins_language.op_reply_20019_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_4 = {
 		value = ""
 	}
 end)()

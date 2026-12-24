@@ -165,7 +165,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51402
+			51211
 		}
 	}
 	pg.base.activity_link_button[11] = {
@@ -499,17 +499,17 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[122] = {
-		param = "VeritasAcademyCoreActivityUI",
+		param = "BlackSunCoreActivityUI",
 		name = "event_core",
-		text_pic = "text_event_core",
+		text_pic = "text_event_core3",
 		type = 16,
-		pic = "event_core2",
+		pic = "event_core3",
 		id = 122,
-		group_id = 1,
+		group_id = 2,
 		order = 1,
 		time = {
 			"default",
-			51404
+			51223
 		}
 	}
 	pg.base.activity_link_button[125] = {
@@ -529,15 +529,12 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[126] = {
 		param = "BlackSunCoreActivityUI",
 		name = "event_core_3",
+		time = "stop",
 		text_pic = "text_event_core3",
 		type = 16,
 		pic = "event_core3",
 		id = 126,
 		group_id = 1,
-		order = 1,
-		time = {
-			"default",
-			51695
-		}
+		order = 1
 	}
 end)()

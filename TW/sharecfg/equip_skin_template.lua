@@ -1327,6 +1327,24 @@ pg.equip_skin_template.all = {
 	4490,
 	4491,
 	4492,
+	4493,
+	4494,
+	4495,
+	4496,
+	4497,
+	4498,
+	4499,
+	4500,
+	4501,
+	4502,
+	4503,
+	4504,
+	4505,
+	4506,
+	4507,
+	4508,
+	4509,
+	4510,
 	1200,
 	1201,
 	1202,
@@ -1660,7 +1678,12 @@ pg.equip_skin_template.all = {
 	3099,
 	3101,
 	3102,
-	3103
+	3103,
+	3111,
+	3112,
+	3113,
+	3114,
+	3115
 }
 pg.base = pg.base or {}
 pg.base.equip_skin_template = {}
@@ -57326,6 +57349,759 @@ end)()
 			"wash"
 		}
 	}
+	pg.base.equip_skin_template[4493] = {
+		orbit_ui = "",
+		name = "甜心巧克力子彈",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "102901",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "zidan_qiaokeli",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4493,
+		hit_sfx = "",
+		desc = "咬一口甜蜜，把心意慢慢嘗出來~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "zidan_qiaokeli_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			1,
+			2,
+			3
+		},
+		weapon_ids = {
+			101,
+			101
+		}
+	}
+	pg.base.equip_skin_template[4494] = {
+		orbit_ui = "",
+		name = "驚喜骰子子彈",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "102902",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "zidan_aixintouzi",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4494,
+		hit_sfx = "",
+		desc = "下一面會是什麼呢？",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "zidan_aixintouzi_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			1,
+			2,
+			3
+		},
+		weapon_ids = {
+			101,
+			101
+		}
+	}
+	pg.base.equip_skin_template[4495] = {
+		orbit_ui = "",
+		name = "圈圈棒棒糖子彈",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "102903",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "zidan_yuanquanbangbangtang",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4495,
+		hit_sfx = "",
+		desc = "一圈圈甜蜜，慢慢嘗才有好滋味~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "zidan_yuanquanbangbangtang_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			1,
+			2,
+			3
+		},
+		weapon_ids = {
+			101,
+			101
+		}
+	}
+	pg.base.equip_skin_template[4496] = {
+		orbit_ui = "",
+		name = "告白蘋果魚雷",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102904",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "yulei_pingguokapian",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4496,
+		hit_sfx = "",
+		desc = "蘋果夠甜，卡片上的情意更甜~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			5,
+			13
+		},
+		weapon_ids = {
+			107,
+			107
+		}
+	}
+	pg.base.equip_skin_template[4497] = {
+		orbit_ui = "",
+		name = "貓爪拍拍魚雷",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "102905",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "yulei_maozhua",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4497,
+		hit_sfx = "",
+		desc = "輕輕一拍，留下今日份的心動！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "yulei_maozhua_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			5,
+			13
+		},
+		weapon_ids = {
+			107,
+			107
+		}
+	}
+	pg.base.equip_skin_template[4498] = {
+		orbit_ui = "",
+		name = "心晴小傘魚雷",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "102906",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "yulei_hongsan",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4498,
+		hit_sfx = "",
+		desc = "傘中包裹的，是滿滿的愛意~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "yulei_hongsan_hit",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			5,
+			13
+		},
+		weapon_ids = {
+			107,
+			107
+		}
+	}
+	pg.base.equip_skin_template[4499] = {
+		orbit_ui = "",
+		name = "待啟心鎖炮彈",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102907",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "paodan_aixinsuo",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4499,
+		hit_sfx = "",
+		desc = "咔噠~藏著的心意也解鎖啦！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			4,
+			11
+		},
+		weapon_ids = {
+			24000,
+			24000,
+			24000
+		}
+	}
+	pg.base.equip_skin_template[4500] = {
+		orbit_ui = "",
+		name = "浪漫玫瑰炮彈",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102908",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "paodan_meiguihuashu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4500,
+		hit_sfx = "",
+		desc = "想說的心裡話都藏進花香裡了~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			4,
+			11
+		},
+		weapon_ids = {
+			24000,
+			24000,
+			24000
+		}
+	}
+	pg.base.equip_skin_template[4501] = {
+		orbit_ui = "",
+		name = "甜蜜便當炮彈",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102909",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "paodan_biandang",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4501,
+		hit_sfx = "",
+		desc = "連飯團也要湊成一對！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			4,
+			11
+		},
+		weapon_ids = {
+			24000,
+			24000,
+			24000
+		}
+	}
+	pg.base.equip_skin_template[4502] = {
+		orbit_ui = "",
+		name = "愛神見習啾飛機（魚雷）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102910",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_jiubite",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4502,
+		hit_sfx = "",
+		desc = "接下來，這一箭會很甜啾！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "yulei_pingguokapian",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			8
+		},
+		weapon_ids = {
+			61503,
+			61504
+		}
+	}
+	pg.base.equip_skin_template[4503] = {
+		orbit_ui = "",
+		name = "愛神見習啾飛機（戰鬥）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102910",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_jiubite",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4503,
+		hit_sfx = "",
+		desc = "接下來，這一箭會很甜啾！",
+		derivate_boom = "paodan_aixinsuo",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			7
+		},
+		weapon_ids = {
+			61505,
+			54010
+		}
+	}
+	pg.base.equip_skin_template[4504] = {
+		orbit_ui = "",
+		name = "愛神見習啾飛機（轟炸）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102910",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_jiubite",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4504,
+		hit_sfx = "",
+		desc = "接下來，這一箭會很甜啾！",
+		derivate_boom = "paodan_aixinsuo",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			9
+		},
+		weapon_ids = {
+			61501,
+			54014
+		}
+	}
+	pg.base.equip_skin_template[4505] = {
+		orbit_ui = "",
+		name = "心意空投啾飛機（魚雷）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102911",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_qiqiujiu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4505,
+		hit_sfx = "",
+		desc = "禮物抱穩，乘著風去找你啾~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "yulei_hongsan",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			8
+		},
+		weapon_ids = {
+			61503,
+			61504
+		}
+	}
+	pg.base.equip_skin_template[4506] = {
+		orbit_ui = "",
+		name = "心意空投啾飛機（戰鬥）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102911",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_qiqiujiu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4506,
+		hit_sfx = "",
+		desc = "禮物抱穩，乘著風去找你啾~",
+		derivate_boom = "paodan_meiguihuashu",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			7
+		},
+		weapon_ids = {
+			61505,
+			54010
+		}
+	}
+	pg.base.equip_skin_template[4507] = {
+		orbit_ui = "",
+		name = "心意空投啾飛機（轟炸）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102911",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_qiqiujiu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4507,
+		hit_sfx = "",
+		desc = "禮物抱穩，乘著風去找你啾~",
+		derivate_boom = "paodan_meiguihuashu",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			9
+		},
+		weapon_ids = {
+			61501,
+			54014
+		}
+	}
+	pg.base.equip_skin_template[4508] = {
+		orbit_ui = "",
+		name = "貓耳萌萌啾飛機（魚雷）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102912",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_maoerjiu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4508,
+		hit_sfx = "",
+		desc = "貓耳戴上了，叫聲還沒改過來啾~",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "yulei_maozhua",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			8
+		},
+		weapon_ids = {
+			61503,
+			61504
+		}
+	}
+	pg.base.equip_skin_template[4509] = {
+		orbit_ui = "",
+		name = "貓耳萌萌啾飛機（戰鬥）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102912",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_maoerjiu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4509,
+		hit_sfx = "",
+		desc = "貓耳戴上了，叫聲還沒改過來啾~",
+		derivate_boom = "paodan_biandang",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			7
+		},
+		weapon_ids = {
+			61505,
+			54010
+		}
+	}
+	pg.base.equip_skin_template[4510] = {
+		orbit_ui = "",
+		name = "貓耳萌萌啾飛機（轟炸）",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "102912",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "feiji_maoerjiu",
+		orbit_combat_anima_change = "",
+		themeid = 93,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 4510,
+		hit_sfx = "",
+		desc = "貓耳戴上了，叫聲還沒改過來啾~",
+		derivate_boom = "paodan_biandang",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			9
+		},
+		weapon_ids = {
+			61501,
+			54014
+		}
+	}
 	pg.base.equip_skin_template[1200] = {
 		orbit_ui = "",
 		name = "白羊糖果子彈",
@@ -59755,6 +60531,8 @@ end)()
 			61504
 		}
 	}
+end)()
+(function ()
 	pg.base.equip_skin_template[1473] = {
 		orbit_ui = "",
 		name = "死亡的支配者（戰鬥）",
@@ -60554,8 +61332,6 @@ end)()
 			61504
 		}
 	}
-end)()
-(function ()
 	pg.base.equip_skin_template[1491] = {
 		orbit_ui = "",
 		name = "百萬光彩艦載機（戰鬥）",
@@ -64232,6 +65008,8 @@ end)()
 			107
 		}
 	}
+end)()
+(function ()
 	pg.base.equip_skin_template[2025] = {
 		orbit_ui = "",
 		name = "魔術骰子炮彈",
@@ -65069,8 +65847,6 @@ end)()
 			107
 		}
 	}
-end)()
-(function ()
 	pg.base.equip_skin_template[2043] = {
 		orbit_ui = "",
 		name = "氣功波炮彈",
@@ -68872,6 +69648,8 @@ end)()
 			"wash"
 		}
 	}
+end)()
+(function ()
 	pg.base.equip_skin_template[3001] = {
 		orbit_ui = "shebei_chushouui",
 		name = "觀察者之觸",
@@ -69684,8 +70462,6 @@ end)()
 			61504
 		}
 	}
-end)()
-(function ()
 	pg.base.equip_skin_template[3028] = {
 		orbit_ui = "",
 		name = "超級折扣推車（戰鬥）",
@@ -72522,6 +73298,256 @@ end)()
 			{
 				-19.91,
 				52.3
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3111] = {
+		orbit_ui = "",
+		name = "征服者光矛",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99224",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "paodan_guangmao",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3111,
+		hit_sfx = "",
+		desc = "用長矛征服風暴與雷霆吧！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			4,
+			11
+		},
+		weapon_ids = {
+			24000,
+			24000,
+			24000
+		}
+	}
+	pg.base.equip_skin_template[3112] = {
+		orbit_ui = "shebei_shandianguangyiui",
+		name = "征服者光翼",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99225",
+		orbit_combat = "shebei_shandianguangyi",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		bullet_name = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		orbit_slg = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3112,
+		hit_sfx = "",
+		desc = "用雙翼征服風暴與雷霆吧！",
+		derivate_boom = "",
+		orbit_rotate = false,
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 1,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				0.06,
+				-2.05,
+				-0.68
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				-4.1,
+				-128.7
+			}
+		},
+		orbit_hidden_action = {
+			"sleep",
+			"wash"
+		}
+	}
+	pg.base.equip_skin_template[3113] = {
+		orbit_ui = "",
+		name = "繪夢長劍",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "99226",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "yulei_huimengchangjian",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3113,
+		hit_sfx = "",
+		desc = "以空想為筆，用長劍刺穿你的心~！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			5,
+			13
+		},
+		weapon_ids = {
+			107,
+			107
+		}
+	}
+	pg.base.equip_skin_template[3114] = {
+		orbit_ui = "",
+		name = "繪夢星光",
+		orbit_ui_bound = "",
+		type = 1,
+		preview_hit_distance = 30,
+		icon = "99227",
+		orbit_combat = "",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		double_char_bone = "",
+		bullet_name = "zidan_huimengxingguang",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		orbit_slg = "",
+		orbit_hidden_action = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3114,
+		hit_sfx = "",
+		desc = "以空想為筆，用星光射穿你的心~！",
+		derivate_boom = "",
+		orbit_rotate = "",
+		mirror = 0,
+		orbit_combat_bound = "",
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 0,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			1,
+			2,
+			3
+		},
+		weapon_ids = {
+			101,
+			101
+		}
+	}
+	pg.base.equip_skin_template[3115] = {
+		orbit_ui = "shebei_huimenglingganui",
+		name = "繪夢靈感產生器",
+		type = 1,
+		preview_hit_distance = 0,
+		icon = "99228",
+		orbit_combat = "shebei_huimenglinggan",
+		ship_config_id = 100011,
+		orbit_rotate_ui = "",
+		bullet_name = "",
+		orbit_combat_anima_change = "",
+		themeid = 199,
+		orbit_slg = "",
+		miss_sfx = "",
+		rarity = 4,
+		id = 3115,
+		hit_sfx = "",
+		desc = "靈感已生成，該去創造更多浪漫了~！",
+		derivate_boom = "",
+		orbit_rotate = false,
+		mirror = 0,
+		derivate_bullet = "",
+		fire_fx_name = "",
+		hit_fx_name = "",
+		plane_group = 0,
+		orbit_ui_back = 1,
+		derivate_torpedo = "",
+		ship_skin_id = 0,
+		orbit_slg_bound = "",
+		equip_type = {
+			10
+		},
+		weapon_ids = {
+			101,
+			101
+		},
+		double_char_bone = {
+			1,
+			0,
+			1
+		},
+		orbit_combat_bound = {
+			"face",
+			{
+				-0.15,
+				-2.12,
+				-0.62
+			}
+		},
+		orbit_ui_bound = {
+			"face",
+			{
+				-10,
+				58
 			}
 		},
 		orbit_hidden_action = {

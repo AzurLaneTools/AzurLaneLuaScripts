@@ -28,7 +28,8 @@ pg.activity_medal_group.all = {
 	51143,
 	51154,
 	51611,
-	51409
+	51409,
+	51227
 }
 pg.base = pg.base or {}
 pg.base.activity_medal_group = {}
@@ -1241,6 +1242,50 @@ pg.base.activity_medal_group = {}
 		task_show = {
 			-1,
 			25748
+		}
+	}
+	pg.base.activity_medal_group[51227] = {
+		id = 51227,
+		entrance_picture = "medalAlbum/51227",
+		group_name = "致我的主角",
+		is_out_of_print = 0,
+		activity_link = {
+			{
+				1,
+				51227,
+				{
+					25757,
+					25758,
+					25759,
+					25760,
+					25761,
+					25762,
+					25763,
+					25764,
+					25765,
+					25766
+				}
+			}
+		},
+		ui_prefab = {
+			scene = "BlackSunMedalAlbumView",
+			mediator = "MedalAlbumTemplateMediator"
+		},
+		item_show = {
+			{
+				5,
+				355,
+				1
+			},
+			{
+				8,
+				66144,
+				1
+			}
+		},
+		task_show = {
+			25766,
+			25757
 		}
 	}
 end)()

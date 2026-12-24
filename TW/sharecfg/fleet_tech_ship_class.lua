@@ -294,6 +294,7 @@ pg.fleet_tech_ship_class.all = {
 	80203,
 	80204,
 	80205,
+	80206,
 	80301,
 	80302,
 	80303,
@@ -393,6 +394,7 @@ pg.fleet_tech_ship_class.all = {
 	970508,
 	970509,
 	970510,
+	970511,
 	970601,
 	970602,
 	970603,
@@ -3862,6 +3864,7 @@ end)()
 		t_level_1 = 132,
 		nation = 8,
 		ships = {
+			80110,
 			80101,
 			80107
 		}
@@ -3968,6 +3971,17 @@ end)()
 			80204
 		}
 	}
+	pg.base.fleet_tech_ship_class[80206] = {
+		shiptype = 2,
+		name = "拉·加利索尼埃級",
+		t_level = 5,
+		id = 80206,
+		t_level_1 = 135,
+		nation = 8,
+		ships = {
+			80205
+		}
+	}
 	pg.base.fleet_tech_ship_class[80301] = {
 		shiptype = 3,
 		name = "路易九世",
@@ -4056,6 +4070,8 @@ end)()
 			80502
 		}
 	}
+end)()
+(function ()
 	pg.base.fleet_tech_ship_class[80504] = {
 		shiptype = 5,
 		name = "亞爾薩斯級",
@@ -4064,11 +4080,10 @@ end)()
 		t_level_1 = 1,
 		nation = 8,
 		ships = {
-			80503
+			80503,
+			80504
 		}
 	}
-end)()
-(function ()
 	pg.base.fleet_tech_ship_class[80601] = {
 		shiptype = 6,
 		name = "貝勒森林",
@@ -4180,7 +4195,9 @@ end)()
 		ships = {
 			90102,
 			90103,
-			90104
+			90104,
+			90115,
+			90116
 		}
 	}
 	pg.base.fleet_tech_ship_class[90105] = {
@@ -4208,7 +4225,7 @@ end)()
 	}
 	pg.base.fleet_tech_ship_class[90201] = {
 		shiptype = 2,
-		name = "拉·加利索尼埃",
+		name = "拉·加利索尼埃級",
 		t_level = 5,
 		id = 90201,
 		t_level_1 = 135,
@@ -5069,6 +5086,17 @@ end)()
 			970510
 		}
 	}
+	pg.base.fleet_tech_ship_class[970511] = {
+		shiptype = 5,
+		name = "克里蒙梭·META",
+		t_level = 3,
+		id = 970511,
+		t_level_1 = 17,
+		nation = 97,
+		ships = {
+			970511
+		}
+	}
 	pg.base.fleet_tech_ship_class[970601] = {
 		shiptype = 6,
 		name = "飛鷹·META",
@@ -5157,6 +5185,8 @@ end)()
 			970703
 		}
 	}
+end)()
+(function ()
 	pg.base.fleet_tech_ship_class[970704] = {
 		shiptype = 7,
 		name = "貝亞恩·META",
@@ -5179,8 +5209,6 @@ end)()
 			970705
 		}
 	}
-end)()
-(function ()
 	pg.base.fleet_tech_ship_class[970706] = {
 		shiptype = 7,
 		name = "大黃蜂·META",

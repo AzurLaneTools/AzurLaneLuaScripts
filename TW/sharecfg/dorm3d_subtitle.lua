@@ -868,7 +868,7 @@ end)()
 	}
 	pg.base.dorm3d_subtitle[12003] = {
 		id = 12003,
-		subtitle = "总之，$dorm3d~我們的獨處空間現在很安全！"
+		subtitle = "總之，$dorm3d~我們的獨處空間現在很安全！"
 	}
 	pg.base.dorm3d_subtitle[12004] = {
 		id = 12004,
@@ -908,7 +908,7 @@ end)()
 	}
 	pg.base.dorm3d_subtitle[12022] = {
 		id = 12022,
-		subtitle = "呜呜……糟糕了……$dorm3d！救救大鳳啊~"
+		subtitle = "嗚嗚……糟糕了……$dorm3d！救救大鳳啊~"
 	}
 	pg.base.dorm3d_subtitle[12023] = {
 		id = 12023,

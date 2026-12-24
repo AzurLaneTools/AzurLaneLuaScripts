@@ -8656,6 +8656,64 @@ _G.pg.base.expedition_data_template[9809] = {
 }
 
 
+_G.pg.base.expedition_data_template[9810] = {
+	name = "角色體驗關卡",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 9810,
+	level = 100,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 9810,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-1",
+	difficulty = 1,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50183,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
 _G.pg.base.expedition_data_template[9907] = {
 	name = "战术模拟",
 	icon = "bossicon",
@@ -1079938,6 +1079996,13195 @@ _G.pg.base.expedition_data_template[2079602] = {
 	map_id = {
 		{
 			50235,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080001] = {
+	name = "小型偵查艦隊",
+	icon = "srqz3",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 105,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720101,
+	level = 21,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17021
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080002] = {
+	name = "中型偵查艦隊",
+	icon = "srqz3",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 121,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720102,
+	level = 22,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17021
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080003] = {
+	name = "大型偵查艦隊",
+	icon = "srqz3",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 138,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720103,
+	level = 23,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17021
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080004] = {
+	name = "小型主力艦隊",
+	icon = "srzl3",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 105,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720104,
+	level = 21,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17011
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080005] = {
+	name = "中型主力艦隊",
+	icon = "srzl3",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 121,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720105,
+	level = 22,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17011
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080006] = {
+	name = "大型主力艦隊",
+	icon = "srzl3",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 138,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720106,
+	level = 23,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17011
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080007] = {
+	name = "小型航空艦隊",
+	icon = "srhm3",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 105,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720107,
+	level = 21,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17041
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080008] = {
+	name = "中型航空艦隊",
+	icon = "srhm3",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 121,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720108,
+	level = 22,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17041
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080009] = {
+	name = "大型航空艦隊",
+	icon = "srhm3",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 138,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1720109,
+	level = 23,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200945
+		},
+		{
+			2,
+			17041
+		},
+		{
+			2,
+			17031
+		},
+		{
+			2,
+			17001
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080013] = {
+	name = "敵方旗艦",
+	icon = "shi",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 181,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2080013,
+	level = 25,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2080013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200932
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080101] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 130,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030001,
+	level = 26,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080102] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 148,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030002,
+	level = 27,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080103] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 168,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030003,
+	level = 28,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080104] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 130,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030004,
+	level = 26,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080105] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 148,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030005,
+	level = 27,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080106] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 168,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030006,
+	level = 28,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080107] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 130,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030007,
+	level = 26,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080108] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 148,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030008,
+	level = 27,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080109] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 168,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030009,
+	level = 28,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200946
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080113] = {
+	name = "敵方旗艦",
+	icon = "fuxu_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 217,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2080113,
+	level = 30,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2080113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200933
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080201] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 155,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030001,
+	level = 31,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080202] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 176,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030002,
+	level = 32,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080203] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 198,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030003,
+	level = 33,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080204] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 155,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030004,
+	level = 31,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080205] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 176,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030005,
+	level = 32,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080206] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 198,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030006,
+	level = 33,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080207] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 155,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030007,
+	level = 31,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080208] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 176,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030008,
+	level = 32,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080209] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 198,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2030009,
+	level = 33,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200947
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080213] = {
+	name = "敵方旗艦",
+	icon = "kaiersheng_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 254,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2080213,
+	level = 35,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2080213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200934
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080301] = {
+	name = "精英艦隊",
+	icon = "unknownV_mal_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 162,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2080301,
+	level = 24,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200932
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080302] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 196,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2080302,
+	level = 29,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200933
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2080303] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 229,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2080303,
+	level = 34,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2080303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200934
+		},
+		{
+			2,
+			54022
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081001] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 205,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031001,
+	level = 41,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081002] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 231,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031002,
+	level = 42,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081003] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 258,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031003,
+	level = 43,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081004] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 205,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031004,
+	level = 41,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081005] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 231,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031005,
+	level = 42,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081006] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 258,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031006,
+	level = 43,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081007] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 205,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031007,
+	level = 41,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081008] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 231,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031008,
+	level = 42,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081009] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 258,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031009,
+	level = 43,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200948
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081013] = {
+	name = "敵方旗艦",
+	icon = "mingyunnvshen_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 326,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081013,
+	level = 45,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2081013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200935
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081101] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 255,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031001,
+	level = 51,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081102] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 286,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031002,
+	level = 52,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081103] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 318,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031003,
+	level = 53,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081104] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 255,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031004,
+	level = 51,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081105] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 286,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031005,
+	level = 52,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081106] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 318,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031006,
+	level = 53,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081107] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 255,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031007,
+	level = 51,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081108] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 286,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031008,
+	level = 52,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081109] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 318,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2031009,
+	level = 53,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200949
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081113] = {
+	name = "敵方旗艦",
+	icon = "dunkeerke_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 399,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081113,
+	level = 55,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2081113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200936
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081201] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 280,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081001,
+	level = 56,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081202] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 313,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081002,
+	level = 57,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081203] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 348,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081003,
+	level = 58,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17022
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081204] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 280,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081004,
+	level = 56,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081205] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 313,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081005,
+	level = 57,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081206] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 348,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081006,
+	level = 58,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17012
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081207] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 280,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081007,
+	level = 56,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081208] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 313,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081008,
+	level = 57,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081209] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 348,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081009,
+	level = 58,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200950
+		},
+		{
+			2,
+			17042
+		},
+		{
+			2,
+			17032
+		},
+		{
+			2,
+			17002
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081213] = {
+	name = "敵方旗艦",
+	icon = "z46_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 435,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2081213,
+	level = 60,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2081213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-maxiImmelmann-ironbloodmeta",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56000
+		},
+		{
+			2,
+			200937
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081301] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 297,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081301,
+	level = 44,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200935
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081302] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 297,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081302,
+	level = 44,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200935
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081303] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 364,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081303,
+	level = 54,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200936
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081304] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 364,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081304,
+	level = 54,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081304,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200936
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081305] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 398,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081305,
+	level = 59,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081305,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200937
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2081306] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 398,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2081306,
+	level = 59,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2081306,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200937
+		},
+		{
+			2,
+			54023
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54015
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082001] = {
+	name = "小型偵查艦隊",
+	icon = "srqz3",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 355,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722101,
+	level = 71,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082002] = {
+	name = "中型偵查艦隊",
+	icon = "srqz3",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 396,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722102,
+	level = 72,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082003] = {
+	name = "大型偵查艦隊",
+	icon = "srqz3",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 438,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722103,
+	level = 73,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082004] = {
+	name = "小型主力艦隊",
+	icon = "srzl3",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 355,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722104,
+	level = 71,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082005] = {
+	name = "中型主力艦隊",
+	icon = "srzl3",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 396,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722105,
+	level = 72,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082006] = {
+	name = "大型主力艦隊",
+	icon = "srzl3",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 438,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722106,
+	level = 73,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082007] = {
+	name = "小型航空艦隊",
+	icon = "srhm3",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 355,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722107,
+	level = 71,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082008] = {
+	name = "中型航空艦隊",
+	icon = "srhm3",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 396,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722108,
+	level = 72,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082009] = {
+	name = "大型航空艦隊",
+	icon = "srhm3",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 438,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 1722109,
+	level = 73,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200951
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082013] = {
+	name = "敵方旗艦",
+	icon = "shi",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 544,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2082013,
+	level = 75,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2082013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200938
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082101] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 380,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032001,
+	level = 76,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082102] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 423,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032002,
+	level = 77,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082103] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 468,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032003,
+	level = 78,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082104] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 380,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032004,
+	level = 76,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082105] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 423,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032005,
+	level = 77,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082106] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 468,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032006,
+	level = 78,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082107] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 380,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032007,
+	level = 76,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082108] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 423,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032008,
+	level = 77,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082109] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 468,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032009,
+	level = 78,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200952
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082113] = {
+	name = "敵方旗艦",
+	icon = "fuxu_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 580,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2082113,
+	level = 80,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2082113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200939
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082201] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 405,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032001,
+	level = 81,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082202] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 451,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032002,
+	level = 82,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082203] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 498,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032003,
+	level = 83,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082204] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 405,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032004,
+	level = 81,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082205] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 451,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032005,
+	level = 82,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082206] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 498,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032006,
+	level = 83,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082207] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 405,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032007,
+	level = 81,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082208] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 451,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032008,
+	level = 82,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082209] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 498,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2032009,
+	level = 83,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200953
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082213] = {
+	name = "敵方旗艦",
+	icon = "kaiersheng_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 616,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2082213,
+	level = 85,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2082213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200940
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082301] = {
+	name = "精英艦隊",
+	icon = "unknownV_mal_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 499,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2082301,
+	level = 74,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200938
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082302] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2082302,
+	level = 79,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200939
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2082303] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 1,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 567,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2082303,
+	level = 84,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2082303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-normandy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200940
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083001] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 455,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033001,
+	level = 91,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083002] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 506,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033002,
+	level = 92,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083003] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 558,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033003,
+	level = 93,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083004] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 455,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033004,
+	level = 91,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083005] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 506,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033005,
+	level = 92,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083006] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 558,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033006,
+	level = 93,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083007] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 455,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033007,
+	level = 91,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083008] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 506,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033008,
+	level = 92,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083009] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 558,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033009,
+	level = 93,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200954
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083013] = {
+	name = "敵方旗艦",
+	icon = "mingyunnvshen_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 689,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083013,
+	level = 95,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2083013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200941
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083101] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 480,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033001,
+	level = 96,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083102] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033002,
+	level = 97,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083103] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 588,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033003,
+	level = 98,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083104] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 480,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033004,
+	level = 96,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083105] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033005,
+	level = 97,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083106] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 588,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033006,
+	level = 98,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083107] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 480,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033007,
+	level = 96,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083108] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 533,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033008,
+	level = 97,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083109] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 588,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2033009,
+	level = 98,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200955
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083113] = {
+	name = "敵方旗艦",
+	icon = "dunkeerke_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 725,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083113,
+	level = 100,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2083113,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-shenguang-holy",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200942
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083201] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 505,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083001,
+	level = 101,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083201,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083202] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 561,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083002,
+	level = 102,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083202,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083203] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 618,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083003,
+	level = 103,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083203,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083204] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 505,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083004,
+	level = 101,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083204,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083205] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 561,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083005,
+	level = 102,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083205,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083206] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 618,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083006,
+	level = 103,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083206,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083207] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 505,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083007,
+	level = 101,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083207,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083208] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 561,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083008,
+	level = 102,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083208,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083209] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 618,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083009,
+	level = 103,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083209,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200956
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083213] = {
+	name = "敵方旗艦",
+	icon = "z46_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 761,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2083213,
+	level = 105,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2083213,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-maxiImmelmann-ironbloodmeta",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56000
+		},
+		{
+			2,
+			200943
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083301] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 634,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083301,
+	level = 94,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200941
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083302] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 634,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083302,
+	level = 94,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200941
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083303] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 668,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083303,
+	level = 99,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200942
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083304] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 2,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 668,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083304,
+	level = 99,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083304,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200942
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083305] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 702,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083305,
+	level = 104,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083305,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200943
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2083306] = {
+	name = "精英艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 95,
+	time_limit = 120,
+	exp_commander = 3,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 702,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2083306,
+	level = 104,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2083306,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lefantasque-dream",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50237,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200943
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084001] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084001,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084002] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084002,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084003] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_bhr_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084003,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084004] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084004,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084005] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084005,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084006] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_bhr_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084006,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084007] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084007,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084008] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084008,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084008,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084009] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_bhr_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084009,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084009,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084101] = {
+	name = "小型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 1,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034001,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084101,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084102] = {
+	name = "中型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 2,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034002,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084102,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084103] = {
+	name = "大型偵查艦隊",
+	icon = "unknownV_mal_qz",
+	type = 3,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034003,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084103,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17023
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084104] = {
+	name = "小型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 4,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034004,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084104,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084105] = {
+	name = "中型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 5,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034005,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084105,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084106] = {
+	name = "大型主力艦隊",
+	icon = "unknownV_mal_zl",
+	type = 6,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034006,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084106,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17013
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084107] = {
+	name = "小型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 7,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 550,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034007,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084107,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084108] = {
+	name = "中型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 8,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 605,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034008,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084108,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084109] = {
+	name = "大型航空艦隊",
+	icon = "unknownV_mal_hm",
+	type = 9,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 660,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2034009,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "bomb_unknownV_slg",
+	icon_type = 1,
+	id = 2084109,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200957
+		},
+		{
+			2,
+			17043
+		},
+		{
+			2,
+			17033
+		},
+		{
+			2,
+			17003
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084013] = {
+	name = "敵方旗艦",
+	icon = "z46_alter",
+	type = 99,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 797,
+	exp_commander_ratio = 50,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2084013,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084013,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-maxiImmelmann-ironbloodmeta",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56000
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084301] = {
+	name = "精英艦隊",
+	icon = "kaiersheng_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084301,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084301,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084302] = {
+	name = "精英艦隊",
+	icon = "mingyunnvshen_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084302,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084302,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084303] = {
+	name = "精英艦隊",
+	icon = "fuxu_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084303,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084303,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2084304] = {
+	name = "精英艦隊",
+	icon = "dunkeerke_alter",
+	type = 98,
+	time_limit = 120,
+	exp_commander = 4,
+	add_icon = "",
+	ai_mov = 2,
+	exp = 742,
+	exp_commander_ratio = 30,
+	expose_speed = 15,
+	ai = 3,
+	dungeon_id = 2084304,
+	level = 110,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2084304,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {
+		{
+			2,
+			56500
+		},
+		{
+			2,
+			200944
+		},
+		{
+			2,
+			54024
+		},
+		{
+			2,
+			59001
+		},
+		{
+			2,
+			54016
+		}
+	},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2085001] = {
+	name = "敵方旗艦",
+	icon = "nuomandi",
+	type = 99,
+	time_limit = 150,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2085001,
+	level = 125,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2085001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		150
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2085002] = {
+	name = "敵方旗艦",
+	icon = "nuomandi",
+	type = 99,
+	time_limit = 150,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2085002,
+	level = 125,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 2,
+	id = 2085002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		150
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086001] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086001,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086001,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086002] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086002,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086002,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-lion",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086003] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086003,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086003,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086004] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086004,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086004,
+	scale = 100,
+	guide_desc = "",
+	bgm = "theme-vichy-slaughter",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086005] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086005,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086005,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris-union",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50236,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086006] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086006,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086006,
+	scale = 100,
+	guide_desc = "",
+	bgm = "story-normandy-pv",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
+			1
+		}
+	},
+	award_display = {},
+	objective_1 = {
+		1
+	},
+	objective_2 = {
+		2
+	},
+	objective_3 = {
+		5,
+		120
+	},
+	bufficon = {},
+	expose_line = {},
+	horizon_line = {
+		[1.0] = -50
+	},
+	aircraft_expose = {
+		15,
+		10
+	},
+	ship_expose = {
+		30,
+		10
+	}
+}
+
+
+_G.pg.base.expedition_data_template[2086007] = {
+	name = "敵方旗艦",
+	icon = "bossicon",
+	type = 99,
+	time_limit = 300,
+	exp_commander = 0,
+	add_icon = "",
+	ai_mov = 0,
+	exp = 0,
+	exp_commander_ratio = 0,
+	expose_speed = 15,
+	ai = 0,
+	dungeon_id = 2086007,
+	level = 120,
+	sink_limit = 1,
+	limit_type = 1,
+	SLG_destroy_FX = "",
+	icon_type = 1,
+	id = 2086007,
+	scale = 100,
+	guide_desc = "",
+	bgm = "battle-holyiris",
+	difficulty = 2,
+	effect_prefab = "",
+	plot_type = 0,
+	map_id = {
+		{
+			50238,
 			1
 		}
 	},

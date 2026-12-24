@@ -4,6 +4,46 @@ slot0.word_legal_template_14 = {}
 slot1 = slot0.word_legal_template_14
 
 temp = function()
+	uv0["瓦"] = {
+		["爾"] = {
+			["帕"] = {
+				["萊"] = {
+					["索"] = {
+						this = true
+					}
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["暴"] = {
+		["風"] = {
+			["雨"] = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["幻"] = {
+		["想"] = {
+			["號"] = {
+				this = true
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["珍"] = {
 		["珠"] = {
 			["號"] = {
@@ -449,18 +489,6 @@ temp = function()
 	uv0["出"] = {
 		["雲"] = {
 			this = true
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["喬"] = {
-		["治"] = {
-			["亞"] = {
-				this = true
-			}
 		}
 	}
 end

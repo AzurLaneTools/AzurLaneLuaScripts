@@ -455,6 +455,13 @@ pg.drop_data_restore.all = {
 	686,
 	687,
 	688,
+	689,
+	690,
+	691,
+	692,
+	693,
+	694,
+	695,
 	1142,
 	1143,
 	1145,
@@ -5001,6 +5008,69 @@ end)()
 		drop_id = "0",
 		target_id = 202042
 	}
+	pg.base.drop_data_restore[689] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 689,
+		resource_num = 1260,
+		drop_id = "998341",
+		target_id = 805041
+	}
+	pg.base.drop_data_restore[690] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 690,
+		resource_num = 1260,
+		drop_id = "998341",
+		target_id = 206074
+	}
+	pg.base.drop_data_restore[691] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 691,
+		resource_num = 980,
+		drop_id = "998341",
+		target_id = 802051
+	}
+	pg.base.drop_data_restore[692] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 692,
+		resource_num = 1030,
+		drop_id = "998341",
+		target_id = 802023
+	}
+	pg.base.drop_data_restore[693] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 693,
+		resource_num = 780,
+		drop_id = "998341",
+		target_id = 901151
+	}
+	pg.base.drop_data_restore[694] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 694,
+		resource_num = 780,
+		drop_id = "998341",
+		target_id = 901161
+	}
+	pg.base.drop_data_restore[695] = {
+		target_type = 7,
+		resource_type = 14,
+		type = 1,
+		id = 695,
+		resource_num = 980,
+		drop_id = "0",
+		target_id = 107104
+	}
 	pg.base.drop_data_restore[1142] = {
 		target_type = 7,
 		resource_type = 1,
@@ -5370,6 +5440,8 @@ end)()
 		drop_id = "998578",
 		target_id = 9600121
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[1421] = {
 		target_type = 7,
 		resource_type = 14,
@@ -5433,8 +5505,6 @@ end)()
 		drop_id = "998578",
 		target_id = 301572
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[1428] = {
 		target_type = 7,
 		resource_type = 14,
@@ -6272,6 +6342,8 @@ end)()
 		drop_id = "0",
 		target_id = 10005
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[7030] = {
 		target_type = 15,
 		resource_type = 1,
@@ -6335,8 +6407,6 @@ end)()
 		drop_id = "0",
 		target_id = 10012
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10001] = {
 		target_type = 7,
 		resource_type = 14,
@@ -7174,6 +7244,8 @@ end)()
 		drop_id = "4937",
 		target_id = 103111
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[10094] = {
 		target_type = 7,
 		resource_type = 14,
@@ -7237,8 +7309,6 @@ end)()
 		drop_id = "4938",
 		target_id = 202273
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10101] = {
 		target_type = 7,
 		resource_type = 14,
@@ -8076,6 +8146,8 @@ end)()
 		drop_id = "998105",
 		target_id = 205092
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[10194] = {
 		target_type = 7,
 		resource_type = 14,
@@ -8139,8 +8211,6 @@ end)()
 		drop_id = "998105",
 		target_id = 402041
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10201] = {
 		target_type = 7,
 		resource_type = 14,
@@ -8978,6 +9048,8 @@ end)()
 		drop_id = "998117",
 		target_id = 102053
 	}
+end)()
+(function ()
 	pg.base.drop_data_restore[10294] = {
 		target_type = 7,
 		resource_type = 14,
@@ -9041,8 +9113,6 @@ end)()
 		drop_id = "998324",
 		target_id = 904021
 	}
-end)()
-(function ()
 	pg.base.drop_data_restore[10301] = {
 		target_type = 7,
 		resource_type = 14,

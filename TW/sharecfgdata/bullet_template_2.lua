@@ -5473,6 +5473,250 @@ _G.pg.base.bullet_template_2[161285] = {
 }
 
 
+_G.pg.base.bullet_template_2[161286] = {
+	range_offset = 0,
+	modle_ID = "zidan_qiaozhi",
+	type = 1,
+	velocity = 12,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "CAHit",
+	range = 150,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161286,
+	random_damage_rate = 0,
+	damage_type = {
+		1.2,
+		1.2,
+		1.2
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			1.2
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		10,
+		1,
+		20
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 153112,
+			group_level = 1
+		}
+	},
+	extra_param = {
+		ignoreShield = true
+	}
+}
+
+
+_G.pg.base.bullet_template_2[161287] = {
+	range_offset = 0,
+	modle_ID = "BulletUK",
+	type = 5,
+	velocity = 15,
+	antisub_enhancement = 0,
+	out_bound = 4,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "CLHit",
+	range = 1,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161287,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		100,
+		0,
+		100
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {
+		lastTime = 0.5,
+		ignoreB = true,
+		shrapnel = {
+			{
+				emitterType = "BattleBulletEmitter",
+				bullet_ID = 161288,
+				reaim = true,
+				barrage_ID = 81111
+			},
+			FXID = ""
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[161288] = {
+	range_offset = 0,
+	modle_ID = "BulletUK",
+	type = 1,
+	velocity = 15,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "CLHit",
+	range = 200,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161288,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {
+		ignoreB = true
+	}
+}
+
+
+_G.pg.base.bullet_template_2[161289] = {
+	range_offset = 0,
+	modle_ID = "shuidizidan02",
+	type = 1,
+	velocity = 18,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "Clhit",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161289,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 1010884,
+			group_level = 1
+		}
+	},
+	extra_param = {}
+}
+
+
 _G.pg.base.bullet_template_2[164099] = {
 	range_offset = 10,
 	modle_ID = "BulletJP",
@@ -11004,6 +11248,133 @@ _G.pg.base.bullet_template_2[168369] = {
 		randomOffsetZ = 5,
 		randomOffsetX = 12,
 		dropOffset = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168434] = {
+	range_offset = 10,
+	modle_ID = "BulletUK",
+	type = 1,
+	velocity = 14,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 168434,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		0.75,
+		0.4
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 153253,
+			group_level = 1
+		}
+	},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[168435] = {
+	range_offset = 20,
+	modle_ID = "Torpedo01",
+	type = 3,
+	velocity = 6,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/torpedo-hit",
+	miss_fx = "",
+	miss_sfx = "",
+	alert_fx = "TorAlert",
+	hit_fx = "TorpedoHit3",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 4,
+	id = 168435,
+	random_damage_rate = 0,
+	damage_type = {
+		0.8,
+		1,
+		1.3
+	},
+	DMG_font = {
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			1.3
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 3
+	},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 153253,
+			group_level = 1
+		}
+	},
+	extra_param = {
 		diveFilter = {
 			2
 		}
@@ -18849,6 +19220,452 @@ _G.pg.base.bullet_template_2[168418] = {
 }
 
 
+_G.pg.base.bullet_template_2[161290] = {
+	range_offset = 10,
+	modle_ID = "Bullet2_faxi",
+	type = 1,
+	velocity = 2,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161290,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {
+		{
+			u = 0.15,
+			flip = false,
+			v = 0,
+			t = 0
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[161291] = {
+	range_offset = 10,
+	modle_ID = "Bullet3_faxi",
+	type = 1,
+	velocity = 2,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161291,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {
+		{
+			u = 0.15,
+			flip = false,
+			v = 0,
+			t = 0
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[161292] = {
+	range_offset = 10,
+	modle_ID = "Bullet1_faxi",
+	type = 1,
+	velocity = 2,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161292,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {
+		{
+			u = 0.15,
+			flip = false,
+			v = 0,
+			t = 0
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[161293] = {
+	range_offset = 10,
+	modle_ID = "Bullet2_faxi",
+	type = 1,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161293,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.9
+		}
+	},
+	acceleration = {
+		{
+			u = 0.5,
+			flip = false,
+			t = 0.7,
+			v = -0
+		},
+		{
+			u = 0.1,
+			flip = false,
+			v = 0,
+			t = 1.7
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[161294] = {
+	range_offset = 10,
+	modle_ID = "Bullet3_faxi",
+	type = 1,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161294,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.9
+		}
+	},
+	acceleration = {
+		{
+			u = 0.5,
+			flip = false,
+			t = 0.7,
+			v = -0
+		},
+		{
+			u = 0.1,
+			flip = false,
+			v = 0,
+			t = 1.7
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[161295] = {
+	range_offset = 10,
+	modle_ID = "Bullet1_faxi",
+	type = 1,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 161295,
+	random_damage_rate = 0,
+	damage_type = {
+		1.35,
+		0.95,
+		0.7
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.9
+		}
+	},
+	acceleration = {
+		{
+			u = 0.5,
+			flip = false,
+			t = 0.7,
+			v = -0
+		},
+		{
+			u = 0.1,
+			flip = false,
+			v = 0,
+			t = 1.7
+		}
+	},
+	cld_box = {
+		3,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[161296] = {
+	range_offset = 10,
+	modle_ID = "kuasheHE",
+	type = 1,
+	velocity = 16,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "CAHit",
+	range = 80,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 3,
+	id = 161296,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			0.7
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {
+		{
+			rant = 800,
+			buff_id = 311,
+			group_level = 3
+		}
+	},
+	extra_param = {
+		ignoreShield = true
+	}
+}
+
+
 _G.pg.base.bullet_template_2[168419] = {
 	range_offset = 10,
 	modle_ID = "kebu_yanzhao_alter",
@@ -18976,6 +19793,970 @@ _G.pg.base.bullet_template_2[168420] = {
 }
 
 
+_G.pg.base.bullet_template_2[168421] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168421,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 1,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168422] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168422,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 2,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168423] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168423,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 3,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168424] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168424,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 4,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168425] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168425,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 5,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168426] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168426,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 6,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168427] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168427,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 7,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168428] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168428,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 8,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168429] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168429,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 9,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168430] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168430,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.29,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153171,
+		exploDMG = 0,
+		offsetY = 1,
+		knockBack = false,
+		alert_duration = 0.1,
+		buff_level = 10,
+		force = 0,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[168431] = {
+	range_offset = 0,
+	modle_ID = "None",
+	type = 11,
+	velocity = 0.1,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "",
+	hit_fx = "nuomandi_qiang2",
+	range = 0.01,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 6,
+	id = 168431,
+	random_damage_rate = 0,
+	damage_type = {
+		1.1,
+		1.5,
+		0.95
+	},
+	DMG_font = {
+		{
+			2,
+			1
+		},
+		{
+			2,
+			1.2
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		interval = 0.5,
+		range = 50,
+		time = 3
+	},
+	attach_buff = {},
+	extra_param = {
+		buff_id = 153193,
+		alert_duration = 0.1,
+		force = 0,
+		offsetY = 1,
+		exploDMG = 0,
+		airdrop = true,
+		knockBack = false,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171224] = {
+	range_offset = 15,
+	modle_ID = "kuasheHE",
+	type = 2,
+	velocity = 14,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "AlertArea",
+	hit_fx = "ShellHit",
+	range = 120,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 3,
+	id = 171224,
+	random_damage_rate = 0,
+	damage_type = {
+		1.4,
+		1.1,
+		1.1
+	},
+	DMG_font = {
+		{
+			3,
+			1.2
+		},
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			0.7
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 15
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = -0.05,
+		randomOffsetX = 16,
+		randomOffsetZ = 16,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171225] = {
+	range_offset = 15,
+	modle_ID = "heiqiye02",
+	type = 2,
+	velocity = 14,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "AlertArea",
+	hit_fx = "ShellHit",
+	range = 120,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 2,
+	id = 171225,
+	random_damage_rate = 0,
+	damage_type = {
+		0.4,
+		1.4,
+		1.2
+	},
+	DMG_font = {
+		{
+			2,
+			0.8
+		},
+		{
+			2,
+			1.3
+		},
+		{
+			2,
+			1.1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 15
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = -0.05,
+		randomOffsetX = 16,
+		randomOffsetZ = 16,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[171226] = {
+	range_offset = 10,
+	modle_ID = "heiqiye04",
+	type = 1,
+	velocity = 3,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 120,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 2,
+	id = 171226,
+	random_damage_rate = 0,
+	damage_type = {
+		1.15,
+		0.9,
+		0.55
+	},
+	DMG_font = {
+		{
+			2,
+			0.8
+		},
+		{
+			2,
+			1.3
+		},
+		{
+			2,
+			1.1
+		}
+	},
+	acceleration = {
+		{
+			u = 0,
+			flip = false,
+			v = 0,
+			t = 0
+		},
+		{
+			u = 0.4,
+			flip = false,
+			v = 0,
+			t = 1.5
+		}
+	},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
 _G.pg.base.bullet_template_2[185011] = {
 	range_offset = 10,
 	modle_ID = "heiqiye05",
@@ -19095,6 +20876,699 @@ _G.pg.base.bullet_template_2[185021] = {
 			group_level = 1
 		}
 	},
+	extra_param = {
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[185101] = {
+	range_offset = 0,
+	modle_ID = "maozhua_kongxiang",
+	type = 2,
+	velocity = 12,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "AlertArea",
+	hit_fx = "ShellHit",
+	range = 200,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 185101,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 15
+	},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 153217,
+			group_level = 1
+		}
+	},
+	extra_param = {
+		gravity = -0.1,
+		dropOffset = true,
+		airdrop = true,
+		offsetY = 60,
+		randomOffsetX = 16,
+		randomOffsetZ = 16,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[185102] = {
+	range_offset = 10,
+	modle_ID = "maozhua_kongxiang_small",
+	type = 1,
+	velocity = 12,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "CAHit",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 185102,
+	random_damage_rate = 0,
+	damage_type = {
+		1,
+		1,
+		1
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {
+		{
+			rant = 10000,
+			buff_id = 153208,
+			group_level = 1
+		}
+	},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[185103] = {
+	range_offset = 15,
+	modle_ID = "maozhua_kongxiang",
+	type = 2,
+	velocity = 12,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "battle/sink",
+	alert_fx = "AlertArea",
+	hit_fx = "ShellHit",
+	range = 120,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 2,
+	id = 185103,
+	random_damage_rate = 0,
+	damage_type = {
+		0.4,
+		1.4,
+		1.2
+	},
+	DMG_font = {
+		{
+			2,
+			0.8
+		},
+		{
+			2,
+			1.3
+		},
+		{
+			2,
+			1.1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		5,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 15
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = -0.05,
+		randomOffsetX = 6,
+		randomOffsetZ = 6,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[185104] = {
+	range_offset = 20,
+	modle_ID = "None",
+	type = 2,
+	velocity = 0,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellHit",
+	miss_sfx = "",
+	alert_fx = "AlertArea",
+	hit_fx = "None",
+	range = 200,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 6,
+	id = 185104,
+	random_damage_rate = 0,
+	damage_type = {
+		0.8,
+		1,
+		1.3
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 10
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = 0,
+		offsetX = -5,
+		timeToExplode = 0.1,
+		offsetY = 10,
+		airdrop = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[185105] = {
+	range_offset = 20,
+	modle_ID = "None",
+	type = 2,
+	velocity = 0,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "None",
+	miss_sfx = "",
+	alert_fx = "AlertArea",
+	hit_fx = "kongxiang_jiguang",
+	range = 200,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 6,
+	id = 185105,
+	random_damage_rate = 0,
+	damage_type = {
+		0.8,
+		1,
+		1.3
+	},
+	DMG_font = {
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		},
+		{
+			1,
+			1
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 10
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = 0,
+		offsetX = -5,
+		timeToExplode = 0.1,
+		offsetY = 10,
+		airdrop = true,
+		diveFilter = {
+			1,
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[185106] = {
+	range_offset = 20,
+	modle_ID = "huojiandan",
+	type = 2,
+	velocity = 15,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMissBig",
+	miss_sfx = "",
+	alert_fx = "AlertArea",
+	hit_fx = "CAHit",
+	range = 200,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 6,
+	id = 185106,
+	random_damage_rate = 0,
+	damage_type = {
+		0.8,
+		1.1,
+		1.4
+	},
+	DMG_font = {
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			1.4
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		2,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 7
+	},
+	attach_buff = {},
+	extra_param = {
+		gravity = -0.05,
+		randomOffsetZ = 5,
+		randomOffsetX = 12,
+		dropOffset = true,
+		diveFilter = {
+			2
+		}
+	}
+}
+
+
+_G.pg.base.bullet_template_2[185107] = {
+	range_offset = 10,
+	modle_ID = "Bullet1_faxi",
+	type = 1,
+	velocity = 0.75,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 185107,
+	random_damage_rate = 0,
+	damage_type = {
+		1.2,
+		1.2,
+		1.2
+	},
+	DMG_font = {
+		{
+			3,
+			1.4
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.9
+		}
+	},
+	acceleration = {
+		{
+			u = -0.04,
+			flip = false,
+			v = 0,
+			t = 0
+		},
+		{
+			u = 0.7,
+			flip = false,
+			v = 0,
+			t = 0.6
+		},
+		{
+			u = 0.09,
+			flip = false,
+			v = 0,
+			t = 0.64
+		},
+		{
+			u = 0,
+			flip = false,
+			v = 0,
+			t = 1.4
+		}
+	},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[185108] = {
+	range_offset = 10,
+	modle_ID = "Bullet3_faxi",
+	type = 1,
+	velocity = 0.75,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 185108,
+	random_damage_rate = 0,
+	damage_type = {
+		1.2,
+		1.2,
+		1.2
+	},
+	DMG_font = {
+		{
+			3,
+			1.4
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.9
+		}
+	},
+	acceleration = {
+		{
+			u = -0.032,
+			flip = false,
+			v = 0,
+			t = 0
+		},
+		{
+			u = 0.62,
+			flip = false,
+			v = 0,
+			t = 0.55
+		},
+		{
+			u = 0.08,
+			flip = false,
+			v = 0,
+			t = 0.59
+		},
+		{
+			u = 0,
+			flip = false,
+			v = 0,
+			t = 1.35
+		}
+	},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[185109] = {
+	range_offset = 10,
+	modle_ID = "Bullet2_faxi",
+	type = 1,
+	velocity = 0.75,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/hit",
+	miss_fx = "ShellMiss",
+	miss_sfx = "battle/sink",
+	alert_fx = "",
+	hit_fx = "pofang",
+	range = 100,
+	effect_type = 1,
+	pierce_count = 0,
+	ammo_type = 1,
+	id = 185109,
+	random_damage_rate = 0,
+	damage_type = {
+		1.2,
+		1.2,
+		1.2
+	},
+	DMG_font = {
+		{
+			3,
+			1.4
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			0.9
+		}
+	},
+	acceleration = {
+		{
+			u = -0.026,
+			flip = false,
+			v = 0,
+			t = 0
+		},
+		{
+			u = 0.55,
+			flip = false,
+			v = 0,
+			t = 0.5
+		},
+		{
+			u = 0.075,
+			flip = false,
+			v = 0,
+			t = 0.54
+		},
+		{
+			u = 0,
+			flip = false,
+			v = 0,
+			t = 1.3
+		}
+	},
+	cld_box = {
+		6,
+		2,
+		2
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {},
+	attach_buff = {},
+	extra_param = {}
+}
+
+
+_G.pg.base.bullet_template_2[185110] = {
+	range_offset = 20,
+	modle_ID = "yulei_aixin",
+	type = 3,
+	velocity = 5,
+	antisub_enhancement = 0,
+	out_bound = 0,
+	hit_sfx = "battle/torpedo-hit",
+	miss_fx = "",
+	miss_sfx = "",
+	alert_fx = "TorAlert",
+	hit_fx = "TorpedoHit3",
+	range = 150,
+	effect_type = 1,
+	pierce_count = 1,
+	ammo_type = 4,
+	id = 185110,
+	random_damage_rate = 0,
+	damage_type = {
+		0.8,
+		1,
+		1.3
+	},
+	DMG_font = {
+		{
+			3,
+			0.8
+		},
+		{
+			3,
+			1
+		},
+		{
+			3,
+			1.3
+		}
+	},
+	acceleration = {},
+	cld_box = {
+		1.8,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	hit_type = {
+		time = -1,
+		range = 3
+	},
+	attach_buff = {},
 	extra_param = {
 		diveFilter = {
 			2

@@ -4,6 +4,48 @@ slot0.word_legal_template_13 = {}
 slot1 = slot0.word_legal_template_13
 
 temp = function()
+	uv0["騎"] = {
+		["士"] = {
+			["保"] = {
+				["羅"] = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["敦"] = {
+		["克"] = {
+			["爾"] = {
+				["克"] = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["讓"] = {
+		["·"] = {
+			["巴"] = {
+				["爾"] = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["四"] = {
 		["萬"] = {
 			["十"] = {
@@ -457,46 +499,6 @@ temp = function()
 	uv0["鄧"] = {
 		["肯"] = {
 			this = true
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["瓦"] = {
-		["爾"] = {
-			["帕"] = {
-				["萊"] = {
-					["索"] = {
-						this = true
-					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["暴"] = {
-		["風"] = {
-			["雨"] = {
-				this = true
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["幻"] = {
-		["想"] = {
-			["號"] = {
-				this = true
-			}
 		}
 	}
 end

@@ -130,6 +130,7 @@ slot0.init = function(slot0)
 	slot0.replaceBtnTip = slot0.replaceBtn:Find("tip")
 	slot0.cryptolaliaBtn = slot0._tf:Find("adapt/btns/cryptolalia_btn")
 	slot0.switchSkinBtnTag = slot0.switchSkinBtn:Find("Tag")
+	slot0.npcFlag = slot0._tf:Find("top/frame/npc")
 	slot0.titlt = slot0._tf:Find("top/frame/title")
 	slot0.titltNative = slot0._tf:Find("top/frame/title_native")
 	slot0.titltRandom = slot0._tf:Find("top/frame/title_random")
@@ -224,6 +225,8 @@ slot0.didEnter = function(slot0)
 		slot1 = true
 	end
 
+	slot0.isShowDetail = true
+
 	slot0:UpdatePainting()
 	slot0:UpdateReplaceTip()
 	slot0.detailPage:ExecuteAction("Show", slot0:GetPlayer(), slot1)
@@ -265,11 +268,18 @@ slot0.ShowOrHideMainView = function(slot0, slot1)
 	slot0.mainViewCg.blocksRaycasts = slot1
 	slot0.detailCg.alpha = slot1 and 1 or 0
 	slot0.detailCg.blocksRaycasts = slot1
+	slot0.isShowDetail = slot1
 
 	if slot1 then
 		slot0:UpdatePainting()
 		slot0:UpdateReplaceTip()
+	else
+		setActive(slot0.npcFlag, false)
 	end
+end
+
+slot0.UpdateNpcFlag = function(slot0, slot1)
+	UpdateNpcTag(slot0.npcFlag, slot1, slot0.isShowDetail)
 end
 
 slot0.UpdatePainting = function(slot0, slot1)
@@ -278,7 +288,13 @@ slot0.UpdatePainting = function(slot0, slot1)
 	slot4 = {}
 
 	for slot8, slot9 in ipairs(slot0.btns) do
-		if slot9:IsActive(slot2) then
+		slot10 = slot9:IsActive(slot2)
+
+		if isa(slot2, VirtualCgCharShip) then
+			slot10 = false
+		end
+
+		if slot10 then
 			table.insert(slot4, slot9)
 		end
 
@@ -306,7 +322,7 @@ slot0.UpdatePainting = function(slot0, slot1)
 
 		slot0.paintingName = slot5
 
-		setActive(slot0.switchSkinBtn, not HXSet.isHxSkin() and getProxy(ShipSkinProxy):HasFashion(slot2) and not isa(slot2, VirtualEducateCharShip))
+		setActive(slot0.switchSkinBtn, not HXSet.isHxSkin() and getProxy(ShipSkinProxy):HasFashion(slot2) and not isa(slot2, VirtualEducateCharShip) and not isa(slot2, VirtualCgCharShip))
 
 		slot0.displaySkinID = slot2:getSkinId()
 	end
@@ -314,6 +330,7 @@ slot0.UpdatePainting = function(slot0, slot1)
 	setActive(slot0.cryptolaliaBtn, getProxy(PlayerProxy):getRawData():ExistCryptolalia(slot2:getGroupId()))
 	slot0:updateSwitchSkinBtnTag()
 	slot0:checkShowResetL2dBtn()
+	slot0:UpdateNpcFlag(slot2)
 end
 
 slot0.updateSwitchSkinBtnTag = function(slot0)

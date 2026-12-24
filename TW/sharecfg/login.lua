@@ -72,6 +72,7 @@ pg.login.all = {
 	101,
 	105,
 	106,
+	108,
 	1001,
 	1002,
 	1003,
@@ -2709,6 +2710,68 @@ pg.base.login = {}
 		login_static = "login",
 		login_cri = "",
 		bgm = ""
+	}
+	pg.base.login[108] = {
+		op_play = 1,
+		effective_channel = 0,
+		id = 108,
+		login_static = "login_261216",
+		login_cri = "",
+		bgm = "",
+		date = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		},
+		op_time = {
+			"timer",
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
 	}
 	pg.base.login[1001] = {
 		op_play = 1,

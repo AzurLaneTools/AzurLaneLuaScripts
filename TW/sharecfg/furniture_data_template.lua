@@ -207,6 +207,8 @@ pg.furniture_data_template.all = {
 	351,
 	353,
 	354,
+	355,
+	356,
 	100002,
 	100003,
 	100004,
@@ -3529,7 +3531,34 @@ pg.furniture_data_template.all = {
 	346120,
 	346121,
 	346122,
-	346123
+	346123,
+	347001,
+	347002,
+	347101,
+	347102,
+	347103,
+	347104,
+	347105,
+	347106,
+	347107,
+	347108,
+	347109,
+	347110,
+	347111,
+	347112,
+	347113,
+	347114,
+	347115,
+	347116,
+	347117,
+	347118,
+	347119,
+	347120,
+	347301,
+	347302,
+	347303,
+	347304,
+	347305
 }
 pg.furniture_data_template.get_id_list_by_themeId = {
 	[0] = {
@@ -3734,6 +3763,8 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		351,
 		353,
 		354,
+		355,
+		356,
 		100002,
 		100003,
 		100004,
@@ -7311,6 +7342,35 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		346121,
 		346122,
 		346123
+	},
+	[147] = {
+		347001,
+		347002,
+		347101,
+		347102,
+		347103,
+		347104,
+		347105,
+		347106,
+		347107,
+		347108,
+		347109,
+		347110,
+		347111,
+		347112,
+		347113,
+		347114,
+		347115,
+		347116,
+		347117,
+		347118,
+		347119,
+		347120,
+		347301,
+		347302,
+		347303,
+		347304,
+		347305
 	}
 }
 pg.furniture_data_template.get_id_list_by_tag = {
@@ -9605,7 +9665,26 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		346119,
 		346120,
 		346121,
-		346122
+		346122,
+		347101,
+		347102,
+		347103,
+		347104,
+		347105,
+		347106,
+		347107,
+		347108,
+		347109,
+		347110,
+		347111,
+		347112,
+		347113,
+		347114,
+		347115,
+		347116,
+		347117,
+		347118,
+		347119
 	},
 	{
 		1108,
@@ -9866,7 +9945,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		343002,
 		344002,
 		345002,
-		346002
+		346002,
+		347002
 	},
 	{
 		1001,
@@ -9995,7 +10075,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		343001,
 		344001,
 		345001,
-		346001
+		346001,
+		347001
 	},
 	{
 		1301,
@@ -10373,7 +10454,12 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		344303,
 		344304,
 		344305,
-		344306
+		344306,
+		347301,
+		347302,
+		347303,
+		347304,
+		347305
 	},
 	{
 		1,
@@ -10493,6 +10579,7 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		349,
 		350,
 		354,
+		356,
 		100002,
 		100003,
 		100004,
@@ -10769,7 +10856,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		343119,
 		344119,
 		345108,
-		346123
+		346123,
+		347120
 	},
 	{
 		101,
@@ -10854,7 +10942,8 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		347,
 		348,
 		351,
-		353
+		353,
+		355
 	}
 }
 pg.furniture_data_template.get_id_list_by_type = {
@@ -10986,7 +11075,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		343002,
 		344002,
 		345002,
-		346002
+		346002,
+		347002
 	},
 	{
 		120,
@@ -13272,7 +13362,27 @@ pg.furniture_data_template.get_id_list_by_type = {
 		346120,
 		346121,
 		346122,
-		346123
+		346123,
+		347101,
+		347102,
+		347103,
+		347104,
+		347105,
+		347106,
+		347107,
+		347108,
+		347109,
+		347110,
+		347111,
+		347112,
+		347113,
+		347114,
+		347115,
+		347116,
+		347117,
+		347118,
+		347119,
+		347120
 	},
 	{
 		1108,
@@ -13533,7 +13643,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		343001,
 		344001,
 		345001,
-		346001
+		346001,
+		347001
 	},
 	{
 		1101,
@@ -14062,7 +14173,12 @@ pg.furniture_data_template.get_id_list_by_type = {
 		344303,
 		344304,
 		344305,
-		344306
+		344306,
+		347301,
+		347302,
+		347303,
+		347304,
+		347305
 	},
 	{
 		1,
@@ -14240,6 +14356,8 @@ pg.furniture_data_template.get_id_list_by_type = {
 		351,
 		353,
 		354,
+		355,
+		356,
 		100002,
 		100004,
 		100005,
@@ -24499,6 +24617,135 @@ end)()
 		},
 		interAction_group = {}
 	}
+	pg.base.furniture_data_template[355] = {
+		can_rotate = 0,
+		describe = "由鋼鐵與水晶共塑而成雕塑，紀念那場發生在實驗場SQ-3770中的偉大勝利。——「致我的主角」活動紀念",
+		gain_by = "致我的主角",
+		type = 7,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 1,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 0,
+		spine_extra = "",
+		level = 1,
+		rarity = 5,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "海峽群島戰役紀念章",
+		advice = 0,
+		id = 355,
+		tag = 8,
+		comfortable = 0,
+		icon = "haixiaqundaoxunzhangicon",
+		size = {
+			3,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			1
+		},
+		spine = {
+			{
+				"haixiaqundaoxunzhang",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[356] = {
+		advice = 0,
+		name = "故障快車",
+		count = 1,
+		type = 7,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "guzhangcheicon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 0,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 1,
+		canputon = 0,
+		id = 356,
+		comfortable = 4,
+		describe = "出發的心很急，引擎想休息~",
+		dorm_id = 0,
+		tag = 6,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			6,
+			4
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"guzhangcheB",
+				"normal"
+			},
+			{
+				"guzhangcheT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"sit"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{
+				{
+					-18.5,
+					117.6
+				},
+				{
+					400,
+					430
+				},
+				"chuanmo/kadingcheyaoyaole_mask"
+			},
+			{
+				33,
+				-117.5
+			},
+			{
+				1,
+				1
+			}
+		},
+		followBone = {
+			"char",
+			-1
+		},
+		interAction_group = {}
+	}
 	pg.base.furniture_data_template[100002] = {
 		advice = 0,
 		name = "友情的打氣筒",
@@ -30762,6 +31009,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[1303] = {
 		can_rotate = 0,
 		describe = "這個窗戶視野開闊，風景優美，就是，好像攔不住什麼啊",
@@ -30838,8 +31087,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[1305] = {
 		can_rotate = 0,
 		describe = "注意！開門的時候不要太大力！已經沒錢買新的了！",
@@ -34903,6 +35150,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[8002] = {
 		can_rotate = 0,
 		describe = "素雅的牆壁給酒吧營造了良好的氛圍",
@@ -34976,8 +35225,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[8102] = {
 		can_rotate = 0,
 		describe = "放在門口給進門用清理鞋底用的",
@@ -39351,6 +39598,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[11126] = {
 		can_rotate = 0,
 		describe = "新款式的地毯",
@@ -39427,8 +39676,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[11128] = {
 		can_rotate = 0,
 		describe = "草坪地皮",
@@ -43705,6 +43952,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[16104] = {
 		can_rotate = 0,
 		describe = "走累了就坐著休息下吧",
@@ -43857,8 +44106,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[16106] = {
 		can_rotate = 0,
 		describe = "暫替聖誕老人的蠻啾來囉",
@@ -48503,6 +48750,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[21101] = {
 		can_rotate = 0,
 		describe = "在粉鑽的閃耀下做個好夢吧",
@@ -48606,8 +48855,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[21103] = {
 		can_rotate = 0,
 		describe = "夢想中的氣球",
@@ -53319,6 +53566,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[24119] = {
 		can_rotate = 0,
 		describe = "好想！鑽進去！喵！",
@@ -53409,8 +53658,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[24121] = {
 		can_rotate = 0,
 		describe = "喵喵們進餐的地方",
@@ -58107,6 +58354,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[29104] = {
 		can_rotate = 0,
 		describe = "將貝殼打磨成光滑的平面真是不容易啊",
@@ -58196,8 +58445,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[29106] = {
 		can_rotate = 0,
 		describe = "海底的沙子都會是軟軟的嗎",
@@ -62799,6 +63046,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[35111] = {
 		can_rotate = 0,
 		describe = "我是死而復生的啾！",
@@ -62901,8 +63150,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[35113] = {
 		can_rotate = 0,
 		describe = "點亮的南瓜燈在註視著你",
@@ -67246,6 +67493,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[39107] = {
 		can_rotate = 0,
 		describe = "精心編製的白底手工地毯，很有節慶的氛圍",
@@ -67322,8 +67571,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[39109] = {
 		can_rotate = 0,
 		describe = "放置了各種各樣年貨的櫃子，家中必備",
@@ -71776,6 +72023,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[42123] = {
 		can_rotate = 0,
 		describe = "用來玩遊戲的道具，要用一些技巧才能扔好~哎咻！",
@@ -71865,8 +72114,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[42302] = {
 		can_rotate = 0,
 		describe = "房間裡必備的裝飾品，花朵是對未來的祈願~",
@@ -75968,6 +76215,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[46119] = {
 		can_rotate = 0,
 		describe = "「滋滋，通風不暢，警告——」",
@@ -76044,8 +76293,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[46121] = {
 		can_rotate = 0,
 		describe = "這次要休眠多久呢~？",
@@ -80298,6 +80545,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[50122] = {
 		can_rotate = 1,
 		describe = "來份香噴噴的熱狗吧～",
@@ -80374,8 +80623,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[50124] = {
 		advice = 0,
 		name = "下坡路段",
@@ -84768,6 +85015,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[57110] = {
 		can_rotate = 0,
 		describe = "好看的手鞠球，祝願新年平安。",
@@ -84844,8 +85093,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[57112] = {
 		can_rotate = 0,
 		describe = "要來一根好吃的糰子嗎~?",
@@ -89231,6 +89478,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[61113] = {
 		can_rotate = 0,
 		describe = "各就各位！預備——",
@@ -89307,8 +89556,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[61115] = {
 		can_rotate = 0,
 		describe = "嗶嗶，犯規了啾！警告啾！",
@@ -93402,6 +93649,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[66118] = {
 		can_rotate = 0,
 		describe = "指示燈，用於在夜間提示選手方向。",
@@ -93490,8 +93739,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[66120] = {
 		can_rotate = 0,
 		describe = "指示燈，用於在夜間提示選手方向。",
@@ -98275,6 +98522,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[72107] = {
 		can_rotate = 0,
 		describe = "伴隨著花香享用下午茶吧~",
@@ -98351,8 +98600,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[72109] = {
 		can_rotate = 0,
 		describe = "精緻的壁燈，散發著柔和的光芒。",
@@ -102623,6 +102870,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[76109] = {
 		can_rotate = 0,
 		describe = "當心不要落水了哦！",
@@ -102726,8 +102975,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[76111] = {
 		can_rotate = 0,
 		describe = "印有貓熊圖案的圓桌",
@@ -107046,6 +107293,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[80111] = {
 		can_rotate = 0,
 		describe = "好像…有點酸？",
@@ -107149,8 +107398,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[80113] = {
 		advice = 0,
 		name = "兔啾舞台",
@@ -111270,6 +111517,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[84164] = {
 		can_rotate = 0,
 		describe = "巨大的群山模型，可惜是空心的",
@@ -111346,8 +111595,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[84166] = {
 		can_rotate = 0,
 		describe = "水閘模型，也可以被當做座椅使用",
@@ -115767,6 +116014,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[88102] = {
 		can_rotate = 0,
 		describe = "聊天…得大聲點才能聽見了呢。",
@@ -115843,8 +116092,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[88105] = {
 		can_rotate = 0,
 		describe = "彈奏一首…夜晚的獨奏曲？",
@@ -119895,6 +120142,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[91125] = {
 		can_rotate = 0,
 		describe = "保持身體的柔韌度是很重要的！",
@@ -119971,8 +120220,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[91127] = {
 		can_rotate = 0,
 		describe = "保持身體的柔韌度是很重要的！",
@@ -124013,6 +124260,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[95127] = {
 		can_rotate = 0,
 		describe = "放著可以去各個採取地的採取地調合器的雜物台。",
@@ -124103,8 +124352,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[95129] = {
 		can_rotate = 0,
 		describe = "用於裝點室內的盆栽，為工房內帶來一絲綠意。",
@@ -128468,6 +128715,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[98142] = {
 		advice = 0,
 		name = "啾啾石雕",
@@ -128591,8 +128840,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[98202] = {
 		can_rotate = 0,
 		describe = "大部分的時候只是個烘托氣氛的裝飾",
@@ -133194,6 +133441,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[302106] = {
 		can_rotate = 0,
 		describe = "舒適的紅色沙發，還蠻寬敞的~",
@@ -133283,8 +133532,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[302108] = {
 		can_rotate = 0,
 		describe = "彷彿能聽到「指揮官指揮官，陪標槍玩嘛」",
@@ -137835,6 +138082,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[305108] = {
 		can_rotate = 0,
 		describe = "誰把窗戶開在了地板上！",
@@ -137911,8 +138160,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[305110] = {
 		can_rotate = 0,
 		describe = "擺滿了忍術的教科書！",
@@ -142629,6 +142876,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[310104] = {
 		can_rotate = 0,
 		describe = "好像是以Cyanidin的某位為原型設計呢！",
@@ -142715,8 +142964,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[310106] = {
 		can_rotate = 0,
 		describe = "準備OK，登場吧！",
@@ -147344,6 +147591,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[315106] = {
 		can_rotate = 0,
 		describe = "看起來都是蛛網的房子，要去探險嗎？",
@@ -147426,8 +147675,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[315108] = {
 		can_rotate = 0,
 		describe = "貼著尋人啟事和目擊到詭異觸手的告示，好可怕！",
@@ -152026,6 +152273,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[319301] = {
 		can_rotate = 0,
 		describe = "巨大的雕像彷彿在看著每一位訪客！",
@@ -152116,8 +152365,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[319303] = {
 		can_rotate = 0,
 		describe = "那些特別的金色紋路，會是暗示著某種咒語嗎？",
@@ -156797,6 +157044,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[325110] = {
 		can_rotate = 1,
 		describe = "桶子！",
@@ -156888,8 +157137,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[325112] = {
 		can_rotate = 0,
 		describe = "用於裝飾室內的觀葉植物",
@@ -161362,6 +161609,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[332002] = {
 		can_rotate = 0,
 		describe = "推開失落的門扉，在微光閃爍間，探尋古老的密語吧~",
@@ -161441,8 +161690,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[332102] = {
 		can_rotate = 0,
 		describe = "是想從星辰中召喚什麼特殊的存在嗎？",
@@ -166058,6 +166305,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[335107] = {
 		can_rotate = 0,
 		describe = "晃一晃，收下你的開年紅包~",
@@ -166154,8 +166403,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[335109] = {
 		can_rotate = 0,
 		describe = "整齊排列的席案，承載對珍寶的熱情與期待",
@@ -170743,6 +170990,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[341106] = {
 		can_rotate = 0,
 		describe = "病房標配床頭櫃，收納些隨手可取的東西正好",
@@ -170825,8 +171074,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[341108] = {
 		can_rotate = 0,
 		describe = "破損的隔簾，堪堪能擋住視線",
@@ -175236,6 +175483,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[345106] = {
 		can_rotate = 0,
 		describe = "請坐請坐，鑑賞會要開始了！",
@@ -175325,8 +175574,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[345108] = {
 		advice = 0,
 		name = "閃耀天使舞台",
@@ -176678,6 +176925,1224 @@ end)()
 		followBone = {
 			"char",
 			1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347001] = {
+		can_rotate = 0,
+		describe = "加入熱力全開的超頻派對，在電音與歡呼交織的氛圍中盡情舞動吧~",
+		gain_by = "",
+		type = 4,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/dibancp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		size = "",
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 0,
+		canputon = 0,
+		count = 1,
+		name = "超頻派對地板",
+		advice = 0,
+		tag = 4,
+		id = 347001,
+		icon = "dibancp2icon",
+		comfortable = 4,
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347002] = {
+		can_rotate = 0,
+		describe = "加入熱力全開的超頻派對，在電音與歡呼交織的氛圍中盡情舞動吧~",
+		gain_by = "",
+		type = 1,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/qiangbicp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		size = "",
+		spine_extra = "",
+		level = 5,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 0,
+		canputon = 0,
+		count = 1,
+		name = "超頻派對壁紙",
+		advice = 0,
+		tag = 3,
+		id = 347002,
+		icon = "qiangbicp2icon",
+		comfortable = 4,
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347101] = {
+		can_rotate = 0,
+		describe = "盡情搖擺，秩序就交給我啾！",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對保全啾",
+		advice = 0,
+		id = 347101,
+		tag = 1,
+		comfortable = 2,
+		icon = "baoanjiucp2icon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"baoanjiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347102] = {
+		can_rotate = 0,
+		describe = "來杯喜歡的飲品，再去舞池續上節拍~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對吧台",
+		advice = 0,
+		id = 347102,
+		tag = 1,
+		comfortable = 4,
+		icon = "bataicp2icon",
+		size = {
+			3,
+			8
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"bataicp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347103] = {
+		can_rotate = 0,
+		describe = "低音一響，連腳尖都忍不住跟著動~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/beisicp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對低音貝斯",
+		advice = 0,
+		tag = 1,
+		id = 347103,
+		icon = "beisicp2icon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347104] = {
+		can_rotate = 1,
+		describe = "裝備先寄存，輕裝上陣去跳舞！",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/cunbaoguicp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 3,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對存包櫃",
+		advice = 0,
+		tag = 1,
+		id = 347104,
+		icon = "cunbaoguicp2icon",
+		comfortable = 3,
+		size = {
+			7,
+			5
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347105] = {
+		can_rotate = 0,
+		describe = "這裡的植物，也有亮閃閃的派對穿搭~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/dengguanzhiwucp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 2,
+		name = "派對燈光植物",
+		advice = 0,
+		tag = 1,
+		id = 347105,
+		icon = "dengguanzhiwucp2icon",
+		comfortable = 2,
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347106] = {
+		can_rotate = 0,
+		describe = "搓碟、推桿，把全場的熱情一起拉滿！",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對DJ台",
+		advice = 0,
+		id = 347106,
+		tag = 1,
+		comfortable = 4,
+		icon = "djtaicp2icon",
+		size = {
+			9,
+			5
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"djtaicp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347107] = {
+		can_rotate = 0,
+		describe = "跳累了？坐這裡放鬆一下吧~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/fangyizicp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對方椅",
+		advice = 0,
+		id = 347107,
+		tag = 1,
+		comfortable = 1,
+		icon = "fangyizicp2icon",
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					-11.5,
+					44.1
+				},
+				{
+					-1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347108] = {
+		can_rotate = 0,
+		describe = "光碟疊高高，今晚的曲庫夠充實~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/guangpancp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對CD架",
+		advice = 0,
+		tag = 1,
+		id = 347108,
+		icon = "guangpancp2icon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347109] = {
+		can_rotate = 0,
+		describe = "咚噠~咚噠噠~咚咚噠噠咚咚噠~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/jiazigucp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對爵士鼓 ",
+		advice = 0,
+		tag = 1,
+		id = 347109,
+		icon = "jiazigucp2icon",
+		comfortable = 2,
+		size = {
+			4,
+			3
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347110] = {
+		can_rotate = 0,
+		describe = "撥動琴弦，把今夜的高光彈出來！",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/jitacp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對吉他",
+		advice = 0,
+		tag = 1,
+		id = 347110,
+		icon = "jitacp2icon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347111] = {
+		can_rotate = 0,
+		describe = "空罐請進這裡，別讓舞池多出障礙物~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/lajitongcp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對垃圾桶",
+		advice = 0,
+		tag = 1,
+		id = 347111,
+		icon = "lajitongcp2icon",
+		comfortable = 1,
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347112] = {
+		can_rotate = 0,
+		describe = "招牌一亮，今晚的派對就有了排面~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對霓虹燈牌",
+		advice = 0,
+		id = 347112,
+		tag = 1,
+		comfortable = 2,
+		icon = "nihongdengcp2icon",
+		size = {
+			1,
+			4
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"nihongdengcp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347113] = {
+		can_rotate = 0,
+		describe = "派對訊號已接入，快樂狀態滿格啾~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "超頻派對啾",
+		advice = 0,
+		id = 347113,
+		tag = 1,
+		comfortable = 2,
+		icon = "saibojiucp2icon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"saibojiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347114] = {
+		can_rotate = 0,
+		describe = "先坐一首歌的時間，下一首再去跳~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/shafacp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對沙發",
+		advice = 0,
+		id = 347114,
+		tag = 1,
+		comfortable = 2,
+		icon = "shafacp2icon",
+		size = {
+			5,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					20.5,
+					21.7
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347115] = {
+		can_rotate = 0,
+		describe = "外形有點太空風，收納倒很接地氣~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 3,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對收納櫃",
+		advice = 0,
+		id = 347115,
+		tag = 1,
+		comfortable = 3,
+		icon = "shounaguicp2icon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shounaguicp2",
+				"normal",
+				{
+					"action",
+					true
+				}
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347116] = {
+		can_rotate = 0,
+		describe = "像素可以少，節拍不能漏啾~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對像素啾",
+		advice = 0,
+		id = 347116,
+		tag = 1,
+		comfortable = 2,
+		icon = "xiangsujiucp2icon",
+		size = {
+			3,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"xiangsujiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347117] = {
+		can_rotate = 0,
+		describe = "易拉罐換個用途，吧台邊又多了個座位~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/yizicp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 1,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 2,
+		name = "派對易拉罐",
+		advice = 0,
+		id = 347117,
+		tag = 1,
+		comfortable = 1,
+		icon = "yizicp2icon",
+		size = {
+			1,
+			1
+		},
+		offset = {},
+		canputonGrid = {},
+		interAction = {
+			{
+				"sit",
+				{
+					-1.1,
+					65.8
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347118] = {
+		can_rotate = 0,
+		describe = "播放鍵風格的桌沿，把休息區也裝點得有聲有色",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/zhuozicp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對桌子",
+		advice = 0,
+		tag = 1,
+		id = 347118,
+		icon = "zhuozicp2icon",
+		comfortable = 2,
+		size = {
+			5,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347119] = {
+		can_rotate = 0,
+		describe = "沒醉啾！就是地板有點晃啾~",
+		gain_by = "",
+		type = 2,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 1,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "派對醉醉啾",
+		advice = 0,
+		id = 347119,
+		tag = 1,
+		comfortable = 2,
+		icon = "zuijiucp2icon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"zuijiucp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347120] = {
+		advice = 0,
+		name = "派對舞台",
+		count = 1,
+		type = 2,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "wutaicp2icon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 147,
+		gain_by = "",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 1,
+		canputon = 0,
+		id = 347120,
+		comfortable = 4,
+		describe = "舞台準備就緒，今晚的派對主角就是你！",
+		dorm_id = 0,
+		tag = 7,
+		spine_action_replace = "",
+		size = {
+			10,
+			10
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"wutaicp2",
+				"normal"
+			},
+			{},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"dance"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		spine_extra = {
+			{
+				{},
+				{
+					0,
+					0
+				},
+				{
+					1,
+					1
+				}
+			}
+		},
+		followBone = {
+			{
+				"char1",
+				1
+			},
+			{
+				"char2",
+				-1
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347301] = {
+		can_rotate = 1,
+		describe = "給舞池邊緣也添上一點閃亮！",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 5,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 3,
+		canputon = 0,
+		count = 1,
+		name = "派對燈飾",
+		advice = 0,
+		id = 347301,
+		tag = 5,
+		comfortable = 2,
+		icon = "dengshicp2icon",
+		size = {
+			6,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dengshicp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347302] = {
+		advice = 0,
+		name = "派對電動門",
+		count = 1,
+		type = 6,
+		dir = 0,
+		spine_combine_action_replace = "",
+		icon = "diandongmencp2icon",
+		is_get_time_note = 0,
+		effect = "",
+		picture = "",
+		is_3d_obj = 0,
+		themeId = 147,
+		gain_by = "",
+		deblocking = 1,
+		level = 5,
+		can_rotate = 0,
+		rarity = 4,
+		belong = 2,
+		canputon = 0,
+		id = 347302,
+		comfortable = 4,
+		describe = "門一開，今晚的熱鬧撲面而來！",
+		dorm_id = 0,
+		tag = 5,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			8,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"diandongmencp2B",
+				"normal"
+			},
+			{
+				"diandongmencp2T"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"walk"
+					}
+				},
+				{
+					nil,
+					1
+				},
+				{
+					0
+				}
+			},
+			{},
+			{
+				0,
+				0
+			},
+			{
+				1,
+				1
+			}
+		},
+		followBone = {
+			"char",
+			-1
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347303] = {
+		can_rotate = 0,
+		describe = "外星訊號連接中，難道它們也想來湊個熱鬧？",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 5,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 2,
+		canputon = 0,
+		count = 1,
+		name = "派對電子螢幕1",
+		advice = 0,
+		id = 347303,
+		tag = 5,
+		comfortable = 2,
+		icon = "dianziping1cp2icon",
+		size = {
+			6,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dianziping1cp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347304] = {
+		can_rotate = 0,
+		describe = "一格一格拼出的啾啾，也要閃亮登場！",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 5,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 2,
+		canputon = 0,
+		count = 1,
+		name = "派對電子螢幕2",
+		advice = 0,
+		id = 347304,
+		tag = 5,
+		comfortable = 2,
+		icon = "dianziping2cp2icon",
+		size = {
+			4,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"dianziping2cp2",
+				"normal"
+			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[347305] = {
+		can_rotate = 0,
+		describe = "飛碟與像素圖案並列，墻面也有了派對趣味",
+		gain_by = "",
+		type = 6,
+		dir = 0,
+		dorm_id = 0,
+		picture = "cp2/zhuangshihuacp2",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 147,
+		spine_extra = "",
+		level = 5,
+		rarity = 2,
+		spine_action_replace = "",
+		belong = 2,
+		canputon = 0,
+		count = 1,
+		name = "派對裝飾畫",
+		advice = 0,
+		tag = 5,
+		id = 347305,
+		icon = "zhuangshihuacp2icon",
+		comfortable = 2,
+		size = {
+			8,
+			0
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
 		},
 		interAction_group = {}
 	}

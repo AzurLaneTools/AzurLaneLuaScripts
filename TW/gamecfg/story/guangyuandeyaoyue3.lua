@@ -99,7 +99,7 @@ return {
 			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
-			say = "來吧，替余稍作整理－再為餘選出今夜最能蠱惑人心的姿態吧~",
+			say = "來吧，替余稍作整理－再為余選出今夜最能蠱惑人心的姿態吧~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

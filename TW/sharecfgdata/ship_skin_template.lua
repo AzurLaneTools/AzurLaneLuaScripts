@@ -23036,6 +23036,133 @@ _G.pg.base.ship_skin_template[102134] = {
 }
 
 
+_G.pg.base.ship_skin_template[102139] = {
+	name = "聖路易斯.改",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "呼……這種掌控全局的充實感，真是讓人著迷。指揮官，現在的我，已經不再需要等待好運眷顧了——接下來，我會為你親手拿回每一次捷報。",
+	group_index = 9,
+	purchase_offset = "",
+	painting = "shengluyisi_g",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 9997,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 10213,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = 2,
+	special_effects = "",
+	id = 102139,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "shengluyisi_g",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 114,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = 30,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.28,
+				1.24,
+				0
+			}
+		},
+		vicegun = {
+			{
+				0.99,
+				0.88,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.05,
+				0.13,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.77,
+				2.16,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.62,
+						2.28,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[102140] = {
 	name = "蒙彼利埃",
 	shop_offset = "",
@@ -30111,10 +30238,10 @@ _G.pg.base.ship_skin_template[102362] = {
 		0
 	},
 	shop_offset = {
-		-72.3,
-		-272.62,
+		-18,
+		185,
 		0,
-		0.45
+		0.78
 	},
 	spine_offset_profile = {
 		60,
@@ -37109,9 +37236,9 @@ _G.pg.base.ship_skin_template[103271] = {
 	},
 	spine_offset = {
 		231,
-		-699,
+		-689.5,
 		0,
-		0.4
+		0.33
 	},
 	special_effects = {
 		"lihui_luyisiweier_2",
@@ -50692,6 +50819,175 @@ _G.pg.base.ship_skin_template[107103] = {
 		-678,
 		0,
 		0.68
+	},
+	special_effects = {
+		"lihui_yuekechengII_2",
+		{
+			1585,
+			-99,
+			0
+		},
+		{
+			1.3
+		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1240.8,
+				-483,
+				2,
+				0,
+				135,
+				1.6
+			},
+			{
+				-757.4,
+				437,
+				2,
+				189,
+				0,
+				2
+			},
+			{
+				54.1,
+				-201.52,
+				2,
+				0,
+				-222,
+				2.5
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[107104] = {
+	name = "綺夢安眠",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "柔軟的臥榻，絢麗的美夢，溫暖的懷抱……指揮官想要的一切，我都準備好了哦。放鬆身體，安心地把自己交給我吧~",
+	group_index = 4,
+	purchase_offset = "",
+	painting = "yuekechengII_5",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 20,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 10710,
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	skin_type = 0,
+	id = 107104,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "yuekechengII_5",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 42,
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "3",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		30,
+		70,
+		0,
+		0.45
+	},
+	spine_offset_profile = {
+		9,
+		69,
+		0,
+		0.35
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		antiaircraft = {
+			{
+				0.661,
+				2.288,
+				0
+			}
+		},
+		plane = {
+			{
+				1.17,
+				0.94,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.827,
+						2.397,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-142,
+		-24,
+		0,
+		0.45
 	},
 	special_effects = {
 		"lihui_yuekechengII_2",
@@ -103221,6 +103517,291 @@ _G.pg.base.ship_skin_template[206073] = {
 		-1097.6,
 		0,
 		0.7
+	}
+}
+
+
+_G.pg.base.ship_skin_template[206074] = {
+	name = "霓虹的遊戲時光",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "這是……為了「轉換心情」而準備的服裝？嗯，只要是跟指揮官一起，我會努力適應的…！",
+	group_index = 4,
+	purchase_offset = "",
+	painting = "aerbien_5",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	ship_group = 20607,
+	bg = "607",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = 0,
+	special_effects = "",
+	id = 206074,
+	voice_actor_2 = -1,
+	gyro = 0,
+	prefab = "aerbien_5",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71433,
+	voice_actor = 344,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		9,
+		2
+	},
+	live2d_offset = {
+		-36,
+		-86,
+		0,
+		45
+	},
+	shop_offset = {
+		21,
+		-37,
+		0,
+		32.5
+	},
+	live2d_offset_profile = {
+		54,
+		-73,
+		0,
+		40
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.27,
+				1.04,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.24,
+				1.02,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.65,
+				2.27,
+				0
+			}
+		},
+		plane = {
+			{
+				1.283,
+				1.014,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.52,
+						2.21,
+						-0.55
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	l2d_para_range = {
+		ParamEyeBallX = {
+			-0.1,
+			0.1
+		},
+		ParamEyeBallY = {
+			-0.1,
+			0.1
+		}
+	},
+	ship_l2d_id = {
+		20607401,
+		20607402,
+		20607403,
+		20607404,
+		20607405,
+		20607406,
+		20607407,
+		20607408,
+		20607409,
+		20607410,
+		20607411,
+		20607412,
+		20607413,
+		20607414,
+		20607415,
+		20607416,
+		20607417,
+		20607418,
+		20607419,
+		20607420,
+		20607421,
+		20607422,
+		20607423,
+		20607424,
+		20607425,
+		20607426,
+		20607427,
+		20607428,
+		20607429,
+		20607430,
+		20607431,
+		20607432,
+		20607433,
+		20607434,
+		20607435,
+		20607436,
+		20607437,
+		20607438,
+		20607439,
+		20607440,
+		20607441,
+		20607442,
+		20607443,
+		20607444,
+		20607445,
+		20607446,
+		20607447,
+		20607448,
+		20607449,
+		20607450,
+		20607451,
+		20607452,
+		20607453,
+		20607454,
+		20607455,
+		20607456,
+		20607457,
+		20607458,
+		20607459,
+		20607460,
+		20607461,
+		20607462,
+		20607463,
+		20607464,
+		20607465,
+		20607466,
+		20607467,
+		20607468,
+		20607469,
+		20607470,
+		20607471,
+		20607472,
+		20607473,
+		20607474,
+		20607475,
+		20607476,
+		20607477,
+		20607478,
+		20607479,
+		20607480
+	},
+	l2d_drag_rate = {
+		0.2,
+		0.2,
+		0.2
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-400,
+				1282,
+				2,
+				168,
+				0,
+				2
+			},
+			{
+				745,
+				277,
+				2,
+				0,
+				-168,
+				2
+			},
+			{
+				717,
+				-428,
+				2,
+				-113,
+				0,
+				2
+			}
+		}
 	}
 }
 
@@ -193508,7 +194089,7 @@ _G.pg.base.ship_skin_template[402111] = {
 		33.75,
 		-76.33,
 		0,
-		0.49
+		0.8
 	}
 }
 
@@ -257636,6 +258217,562 @@ _G.pg.base.ship_skin_template[801090] = {
 }
 
 
+_G.pg.base.ship_skin_template[801100] = {
+	name = "空想",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "空想級驅逐艦——空想",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kongxiang",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 80110,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	skin_type = -1,
+	special_effects = "",
+	id = 801100,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kongxiang",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 269,
+	get_showing = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	spine_offset_profile = {
+		-73,
+		-102.1,
+		0,
+		0.5
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.4,
+				1.22,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.28,
+				0.77,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.69,
+				2.4,
+				0
+			}
+		},
+		remote = {
+			-50,
+			0,
+			0
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.68,
+						2.29,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		123,
+		-125,
+		0,
+		0.5
+	}
+}
+
+
+_G.pg.base.ship_skin_template[801101] = {
+	name = "空想的灰姑娘",
+	shop_offset = "",
+	illustrator2 = -1,
+	desc = "今天的空想，正在體驗另一種人生~白天總是灰撲撲的女僕，會在夜晚遇見命中註定的……我的主角，你怎麼提前登場了？這超乎預期的浪漫邂逅——",
+	group_index = 1,
+	purchase_offset = "",
+	painting = "kongxiang_2",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	lover_kiss = "lip02",
+	ship_group = 80110,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = 0,
+	special_effects = "",
+	id = 801101,
+	voice_actor_2 = -1,
+	gyro = 0,
+	prefab = "kongxiang_2",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 269,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		8,
+		1
+	},
+	change_skin = {
+		group = 80110,
+		action = "changeBlack",
+		next = 801102,
+		state = 4,
+		index = 2
+	},
+	live2d_offset = {
+		-60,
+		-103,
+		0,
+		59.5
+	},
+	live2d_offset_profile = {
+		-54.6,
+		0,
+		0,
+		42.4
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.03,
+				1.22,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.36,
+				0.9,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.77,
+				2.27,
+				0
+			}
+		},
+		remote = {
+			-50,
+			0,
+			0
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.54,
+						2.446,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		80110101,
+		80110102,
+		80110103,
+		80110104,
+		80110105,
+		80110106,
+		80110107,
+		80110108,
+		80110109,
+		80110110,
+		80110111,
+		80110112,
+		80110113,
+		80110114,
+		80110115,
+		80110116,
+		80110117,
+		80110118,
+		80110119,
+		80110120,
+		80110121,
+		80110122,
+		80110123,
+		80110124,
+		80110125,
+		80110126,
+		80110127,
+		80110128,
+		80110129,
+		80110130,
+		80110131,
+		80110132,
+		80110133,
+		80110134,
+		80110135,
+		80110136,
+		80110137,
+		80110138,
+		80110139,
+		80110140,
+		80110141,
+		80110142,
+		80110143,
+		80110144,
+		80110145,
+		80110146,
+		80110147,
+		80110148,
+		80110149,
+		80110150,
+		80110151,
+		80110152,
+		80110153,
+		80110154,
+		80110155,
+		80110156,
+		80110157,
+		80110158,
+		80110159,
+		80110160,
+		80110161,
+		80110162
+	},
+	l2d_drag_rate = {
+		0.5,
+		0.5,
+		0.5
+	}
+}
+
+
+_G.pg.base.ship_skin_template[801102] = {
+	name = "空想的灰姑娘",
+	illustrator2 = -1,
+	desc = "故事總喜歡用「從此，主角們幸福地生活在一起」作為結尾，但我覺得，「未來」才是最值得書寫的新篇章呢~我的主角，往後也請多多指教了呢！",
+	group_index = 2,
+	purchase_offset = "",
+	painting = "kongxiang_3",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 80110,
+	bg = "145",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	skin_type = 0,
+	special_effects = "",
+	id = 801102,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kongxiang_3",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71431,
+	voice_actor = 269,
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		8,
+		6,
+		2
+	},
+	change_skin = {
+		group = 80110,
+		action = "changeBlack",
+		next = 801101,
+		state = 4,
+		index = 1
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		-143,
+		0,
+		0,
+		0.3
+	},
+	spine_offset_profile = {
+		-80,
+		0,
+		0,
+		0.3
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.03,
+				1.22,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.36,
+				0.9,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.77,
+				2.27,
+				0
+			}
+		},
+		remote = {
+			-50,
+			0,
+			0
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.54,
+						2.446,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-1.5,
+		25,
+		0,
+		0.35
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				847,
+				99,
+				2,
+				0,
+				131,
+				2
+			},
+			{
+				-708,
+				397,
+				2,
+				-161,
+				0,
+				2
+			},
+			{
+				-483,
+				-402,
+				2,
+				0,
+				-147,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[802010] = {
 	name = "埃米爾•貝爾坦",
 	shop_offset = "",
@@ -258835,6 +259972,179 @@ _G.pg.base.ship_skin_template[802022] = {
 }
 
 
+_G.pg.base.ship_skin_template[802023] = {
+	name = "秘蹟魔法「演出秀」",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "正如吉尚所說，演出是一場能讓我們緊密相連的大型「魔法」，從中會誕生「愛」……唔，我、我好像說得太多了，讓我們繼續練習吧！",
+	group_index = 3,
+	purchase_offset = "",
+	painting = "shengnvzhende_4",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 80202,
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	skin_type = 0,
+	special_effects = "",
+	id = 802023,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "shengnvzhende_4",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71435,
+	voice_actor = 146,
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		7,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		-47,
+		34,
+		0,
+		0.48
+	},
+	spine_offset_profile = {
+		-47,
+		34,
+		0,
+		0.48
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.43,
+				1.21,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.17,
+				0.83,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.684,
+				2.23,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.72,
+						2.51,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		140,
+		-15,
+		0,
+		0.6
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-606,
+				734,
+				2,
+				-120,
+				0,
+				2
+			},
+			{
+				-1078,
+				256,
+				2,
+				0,
+				-153,
+				2
+			},
+			{
+				-746,
+				-478,
+				2,
+				183,
+				0,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[802030] = {
 	name = "吉尚",
 	shop_offset = "",
@@ -259746,6 +261056,306 @@ _G.pg.base.ship_skin_template[802041] = {
 			{
 				350,
 				-484,
+				2,
+				0,
+				-120,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[802050] = {
+	name = "喬治·萊格",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "拉·加利索尼埃級輕巡洋艦——喬治·萊格",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "qiaozhilaige",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 80205,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 802050,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qiaozhilaige",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 535,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.28,
+				0.94,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.28,
+				0.78,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.75,
+				2.23,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[802051] = {
+	name = "失控邊緣的園丁兔",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "我已經順應自身的渴望，換上了這身兔女郎裝扮……但畢竟是第一次扮演這樣的角色，腦海裡時不時會冒出各種奇怪的念頭。果然還是得「剪除」吧……？",
+	group_index = 1,
+	purchase_offset = "",
+	painting = "qiaozhilaige_2",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 80205,
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	skin_type = 0,
+	special_effects = "",
+	id = 802051,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qiaozhilaige_2",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71434,
+	voice_actor = 535,
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		-151,
+		100,
+		0,
+		0.45
+	},
+	spine_offset_profile = {
+		-78,
+		98,
+		0,
+		0.45
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.484,
+				0.919,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.401,
+				1.277,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.684,
+				2.184,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.8,
+						2.35,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		148,
+		-2,
+		0,
+		0.6
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				722,
+				227,
+				2,
+				0,
+				100,
+				2
+			},
+			{
+				-519,
+				676,
+				2,
+				-148,
+				0,
+				2
+			},
+			{
+				-915,
+				-198,
 				2,
 				0,
 				-120,
@@ -262436,6 +264046,408 @@ _G.pg.base.ship_skin_template[805032] = {
 				2,
 				0,
 				120,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[805040] = {
+	name = "諾曼第",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "亞爾薩斯級戰列艦——諾曼第",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "nuomandi",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 80504,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	skin_type = -1,
+	special_effects = "",
+	id = 805040,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "nuomandi",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 534,
+	get_showing = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	spine_offset_profile = {
+		-47,
+		-2180,
+		0,
+		0.65
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.79,
+				2.03,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.45,
+				1.89,
+				0
+			}
+		},
+		torpedo = {
+			{
+				-0.02,
+				0.62,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.58,
+				3.51,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.56,
+						2.43,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-47,
+		-2180,
+		0,
+		0.65
+	}
+}
+
+
+_G.pg.base.ship_skin_template[805041] = {
+	name = "諾曼第征服",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "指揮官，「征服之夜」的主宰者向你致意~雖然名義上是服務員，但自我落座起，誰是這家酒吧的主人，事實已經很明顯了吧，呵呵~♪",
+	group_index = 1,
+	purchase_offset = "",
+	painting = "nuomandi_2",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	ship_group = 80504,
+	bg = "607",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = 0,
+	special_effects = "",
+	id = 805041,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "nuomandi_2",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71432,
+	voice_actor = 534,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		9,
+		2
+	},
+	live2d_offset = {
+		0,
+		3,
+		0,
+		54
+	},
+	shop_offset = {
+		40,
+		18,
+		0,
+		48
+	},
+	live2d_offset_profile = {
+		85,
+		27,
+		0,
+		47.8
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.82,
+				2.05,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.43,
+				1.54,
+				0
+			}
+		},
+		torpedo = {
+			{
+				-0.09,
+				0.67,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.69,
+				3.47,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.69,
+						2.31,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		8050401,
+		8050402,
+		8050403,
+		8050404,
+		8050405,
+		8050406,
+		8050407,
+		8050408,
+		8050409,
+		8050410,
+		8050411,
+		8050412,
+		8050413,
+		8050414,
+		8050415,
+		8050416,
+		8050417,
+		8050418,
+		8050419,
+		8050420,
+		8050421,
+		8050422,
+		8050423,
+		8050424,
+		8050425,
+		8050426,
+		8050427,
+		8050428,
+		8050429,
+		8050430,
+		8050431,
+		8050432,
+		8050433,
+		8050434,
+		8050435,
+		8050436,
+		8050437,
+		8050438,
+		8050439,
+		8050440,
+		8050441,
+		8050442,
+		8050443,
+		8050444,
+		8050445,
+		8050446,
+		8050447,
+		8050448,
+		8050449,
+		8050450,
+		8050451,
+		8050452,
+		8050453,
+		8050454,
+		8050455,
+		8050456,
+		8050457,
+		8050458,
+		8050459,
+		8050460,
+		8050461,
+		8050462,
+		8050463,
+		8050464,
+		8050465,
+		8050466,
+		8050467,
+		8050468,
+		8050469,
+		8050470,
+		8050471,
+		8050472,
+		8050473,
+		8050474,
+		8050475,
+		8050476,
+		8050477,
+		8050478,
+		8050479,
+		8050480
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-907,
+				-201,
+				2,
+				0,
+				145,
+				2
+			},
+			{
+				-174,
+				399,
+				2,
+				127,
+				0,
+				2
+			},
+			{
+				323,
+				-391,
+				3,
+				0,
+				-176,
 				2
 			}
 		}
@@ -269424,6 +271436,574 @@ _G.pg.base.ship_skin_template[901141] = {
 						0
 					}
 				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901150] = {
+	name = "卡薩爾",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "沃克蘭級驅逐艦——卡薩爾",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kasaer",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 90115,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 901150,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kasaer",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 380,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.42,
+				0.73,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.09,
+				0.99,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.67,
+				2.31,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901151] = {
+	name = "今夜，盡情狂歡！",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "呀哈哈~看招看招，被高壓水流射中的滋味怎麼樣呀！啊，指揮官，這裡這裡！跟緊點——我幫你開路！",
+	group_index = 1,
+	purchase_offset = "",
+	painting = "kasaer_2",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 90115,
+	bg = "608",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = 0,
+	special_effects = "",
+	id = 901151,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kasaer_2",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71436,
+	voice_actor = 380,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.53,
+				0.79,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.32,
+				0.75,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.62,
+				2.39,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.59,
+						2.51,
+						0
+					}
+				}
+			}
+		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-96,
+				496,
+				2,
+				-192,
+				0,
+				2
+			},
+			{
+				-603,
+				207,
+				2,
+				0,
+				-155,
+				2
+			},
+			{
+				-451,
+				-383,
+				2,
+				114,
+				0,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901160] = {
+	name = "騎士保羅",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "沃克蘭級驅逐艦——騎士保羅",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "qishibaoluo",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 90116,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 901160,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qishibaoluo",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 536,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				0.98,
+				0.8,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.32,
+				1,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.76,
+				2.2,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[901161] = {
+	name = "吧檯下，逃避現實",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "歡、歡迎光臨……那個，我是聽說這裡需要幫工才來的，但這份工作太複雜了……我應該搞不定……嗚……還是在吧台下逃避一會兒吧……",
+	group_index = 1,
+	purchase_offset = "",
+	painting = "qishibaoluo_2",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 90116,
+	bg = "160",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = 0,
+	special_effects = "",
+	id = 901161,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qishibaoluo_2",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71437,
+	voice_actor = 536,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.09,
+				0.85,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.32,
+				1.09,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.69,
+				2.35,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.6,
+						2.26,
+						0
+					}
+				}
+			}
+		}
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1886,
+				-16,
+				2,
+				0,
+				131,
+				2
+			},
+			{
+				-1080,
+				633,
+				2,
+				118,
+				0,
+				2
+			},
+			{
+				-243,
+				-305,
+				2,
+				0,
+				-137,
+				2
 			}
 		}
 	}
@@ -320471,6 +323051,726 @@ _G.pg.base.ship_skin_template[900565] = {
 }
 
 
+_G.pg.base.ship_skin_template[900566] = {
+	name = "？？？",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "无描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npcnuomandi",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900566,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900566,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npcnuomandi",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900567] = {
+	name = "？？？",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "无描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npcqiaozhilaige",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900567,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900567,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npcqiaozhilaige",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900568] = {
+	name = "？？？",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "无描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "npcz46_alter",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900568,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900568,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "npcz46_alter",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900569] = {
+	name = "？？？",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "无描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "z46_alter",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900569,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900569,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "z46_alter",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				5,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900570] = {
+	name = "清除者",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "无描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "qingchuzhe",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900570,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900570,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "qingchuzhe",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				1.74,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[900571] = {
+	name = "測試者",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "无描述",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "unknown1",
+	lover_hand = "hand_1_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	ship_group = 900571,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 900571,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "unknown1",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = -1,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.17,
+				1.74,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0.04,
+				0.89,
+				0
+			}
+		},
+		plane = {
+			{
+				-1.02,
+				3.05,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			70,
+			{
+				{
+					"smokebig",
+					{
+						-0.62,
+						2.54,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[1101010] = {
 	name = "埃佛森",
 	shop_offset = "",
@@ -325928,8 +329228,8 @@ _G.pg.base.ship_skin_template[9600122] = {
 		use_event = true
 	},
 	spine_offset = {
-		166.4,
-		-848.6,
+		-85,
+		-845,
 		0,
 		0.9
 	},
@@ -330356,6 +333656,260 @@ _G.pg.base.ship_skin_template[9701120] = {
 }
 
 
+_G.pg.base.ship_skin_template[9701140] = {
+	name = "凯尔圣·META",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "初次见面，指挥官……我是黑日教廷的修女，凯尔圣。您不必畏惧这身狰狞的装备……纵使步入黑暗，我亦能带来光明。",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kaiersheng_alter",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 970114,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 9701140,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kaiersheng_alter",
+	l2d_se = "",
+	no_showing = "1",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 380,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				0.838,
+				1.078,
+				0
+			}
+		},
+		vicegun = {
+			{
+				0.971,
+				0.964,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.695,
+				2.243,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.565,
+						2.319,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[9701150] = {
+	name = "可怖·META",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "我知道您，指挥官。我是可怖·META，早已等候您多时了——很惊讶么？呵呵~您眼中满溢的求知渴望真是美丽呢。",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kebu_alter",
+	lover_hand = "hand_2_02",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip02",
+	ship_group = 970115,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 9701150,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kebu_alter",
+	l2d_se = "",
+	no_showing = "1",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 291,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.173,
+				1.04,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.173,
+				0.985,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.711,
+				2.44,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.613,
+						2.426,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[9702010] = {
 	name = "海倫娜·META",
 	shop_offset = "",
@@ -334722,6 +338276,126 @@ _G.pg.base.ship_skin_template[9705100] = {
 					{
 						-0.782,
 						2.36,
+						0
+					}
+				}
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[9705110] = {
+	name = "克里蒙梭·META",
+	shop_offset = "",
+	change_skin = "",
+	illustrator2 = -1,
+	desc = "「審判」已至，你無處可逃了哦。",
+	group_index = 0,
+	purchase_offset = "",
+	painting = "kelaimengsuo_alter",
+	lover_hand = "",
+	bg_sp = "",
+	shop_type_id = 0,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "",
+	ship_group = 970511,
+	bg = "",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	skin_type = -1,
+	special_effects = "",
+	id = 9705110,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "kelaimengsuo_alter",
+	l2d_se = "",
+	no_showing = "0",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 377,
+	get_showing = "",
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	shop_dynamic_hx = 0,
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.19,
+				0.9,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.39,
+				1.19,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.52,
+				2.32,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.7,
+						2.35,
 						0
 					}
 				}

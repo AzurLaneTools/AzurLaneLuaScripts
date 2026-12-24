@@ -16712,6 +16712,37 @@ _G.pg.base.item_data_statistics[21065] = {
 }
 
 
+_G.pg.base.item_data_statistics[21069] = {
+	open_directly = 0,
+	name = "結晶：克里蒙梭·META",
+	type = 4,
+	display = "克里蒙梭·META的專用性能提升裝置，可在「META研究室」-「能量啟動」中使用。",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21069",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21069,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[21101] = {
 	open_directly = 0,
 	name = "結晶化熱強鋼",
@@ -30139,6 +30170,131 @@ _G.pg.base.item_data_statistics[30390] = {
 		{
 			9,
 			4491,
+			1
+		}
+	},
+	price = {
+		1,
+		7000
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30391] = {
+	open_directly = 1,
+	name = "外觀裝備箱(浪漫心意)",
+	type = 11,
+	display = "可以獲得一件隨機的浪漫心意風格外觀裝備",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyi",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "30388",
+	id = 30391,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
 			1
 		}
 	},
@@ -47564,6 +47720,219 @@ _G.pg.base.item_data_statistics[30574] = {
 }
 
 
+_G.pg.base.item_data_statistics[30575] = {
+	open_directly = 0,
+	name = "定向外觀裝備箱(浪漫心意)",
+	type = 13,
+	display = "使用後可從「浪漫心意」主題外觀裝備中任意選擇一種獲得1個",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop_appointed",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyizixuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 30575,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[30900] = {
 	open_directly = 0,
 	name = "定向部件T4",
@@ -52195,6 +52564,90 @@ _G.pg.base.item_data_statistics[40092] = {
 		{
 			31,
 			211,
+			1
+		},
+		{
+			1,
+			14,
+			3060
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40093] = {
+	open_directly = 1,
+	name = "巧遇心意主題禮包（基礎版）",
+	type = 17,
+	display = "購買禮包可獲得戰鬥介面主題 巧遇心意*1,1000物資",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4093",
+	id = 40093,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
+			1
+		},
+		{
+			1,
+			1,
+			1000
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40094] = {
+	open_directly = 1,
+	name = "巧遇心意主題禮包（豪華版）",
+	type = 17,
+	display = "購買禮包可獲得戰鬥介面主題 巧遇心意*1,3060鑽石",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4094",
+	id = 40094,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
 			1
 		},
 		{
@@ -104286,6 +104739,73 @@ _G.pg.base.item_data_statistics[81249] = {
 			30
 		}
 	},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81250] = {
+	open_directly = 1,
+	name = "浪漫繽紛夜禮盒·I",
+	type = 17,
+	display = "購買禮包可獲得隨機換裝*1，鑽石*2027，高級定向藍圖·九期*2，心智單元*50，心智魔方*20，快速完成工具*10，家具幣*100",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/fudai42",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "998341",
+	id = 81250,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			86235,
+			1
+		},
+		{
+			1,
+			14,
+			2027
+		},
+		{
+			2,
+			42086,
+			2
+		},
+		{
+			2,
+			15008,
+			50
+		},
+		{
+			2,
+			20001,
+			20
+		},
+		{
+			2,
+			15003,
+			10
+		},
+		{
+			1,
+			6,
+			100
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
 	limit = {}
 }
 

@@ -11783,7 +11783,524 @@ pg.activity_ins_chat_language.all = {
 	12904,
 	12905,
 	12906,
-	12907
+	12907,
+	12987,
+	12988,
+	12989,
+	12990,
+	12991,
+	12992,
+	12993,
+	12994,
+	12995,
+	12996,
+	12997,
+	12998,
+	12999,
+	13000,
+	13001,
+	13002,
+	13003,
+	13004,
+	13005,
+	13006,
+	13007,
+	13008,
+	13009,
+	13010,
+	13011,
+	13012,
+	13013,
+	13014,
+	13015,
+	13016,
+	13017,
+	13018,
+	13019,
+	13020,
+	13021,
+	13022,
+	13023,
+	13024,
+	13025,
+	13026,
+	13027,
+	13028,
+	13029,
+	13030,
+	13031,
+	13032,
+	13033,
+	13034,
+	13035,
+	13036,
+	13037,
+	13038,
+	13039,
+	13040,
+	13041,
+	13042,
+	13043,
+	13044,
+	13045,
+	13046,
+	13047,
+	13048,
+	13049,
+	13050,
+	13051,
+	13052,
+	13053,
+	13054,
+	13055,
+	13056,
+	13057,
+	13058,
+	13059,
+	13060,
+	13061,
+	13062,
+	13063,
+	13064,
+	13065,
+	13066,
+	13067,
+	13068,
+	13069,
+	13070,
+	13071,
+	13072,
+	13073,
+	13074,
+	13075,
+	13076,
+	13077,
+	13078,
+	13079,
+	13080,
+	13081,
+	13082,
+	13083,
+	13084,
+	13085,
+	13086,
+	13087,
+	13088,
+	13089,
+	13090,
+	13091,
+	13092,
+	13093,
+	13094,
+	13095,
+	13096,
+	13097,
+	13098,
+	13099,
+	13100,
+	13101,
+	13102,
+	13103,
+	13104,
+	13105,
+	13106,
+	13107,
+	13108,
+	13109,
+	13110,
+	13111,
+	13112,
+	13113,
+	13114,
+	13115,
+	13116,
+	13117,
+	13118,
+	13119,
+	13120,
+	13121,
+	13122,
+	13123,
+	13124,
+	13125,
+	13126,
+	13127,
+	13128,
+	13129,
+	13130,
+	13131,
+	13132,
+	13133,
+	13134,
+	13135,
+	13136,
+	13137,
+	13138,
+	13139,
+	13140,
+	13141,
+	13142,
+	13143,
+	13144,
+	13145,
+	13146,
+	13147,
+	13148,
+	13149,
+	13150,
+	13151,
+	13152,
+	13153,
+	13154,
+	13155,
+	13156,
+	13157,
+	13158,
+	13159,
+	13160,
+	13161,
+	13162,
+	13163,
+	13164,
+	13165,
+	13166,
+	13167,
+	13168,
+	13169,
+	13170,
+	13171,
+	13172,
+	13173,
+	13174,
+	13175,
+	13176,
+	13177,
+	13178,
+	13179,
+	13180,
+	13181,
+	13182,
+	13183,
+	13184,
+	13185,
+	13186,
+	13187,
+	13188,
+	13189,
+	13190,
+	13191,
+	13192,
+	13193,
+	13194,
+	13195,
+	13196,
+	13197,
+	13198,
+	13199,
+	13200,
+	13201,
+	13202,
+	13203,
+	13204,
+	13205,
+	13206,
+	13207,
+	13208,
+	13209,
+	13210,
+	13211,
+	13212,
+	13213,
+	13214,
+	13215,
+	13216,
+	13217,
+	13218,
+	13219,
+	13220,
+	13221,
+	13222,
+	13223,
+	13224,
+	13225,
+	13226,
+	13227,
+	13228,
+	13229,
+	13230,
+	13231,
+	13232,
+	13233,
+	13234,
+	13235,
+	13236,
+	13237,
+	13238,
+	13239,
+	13240,
+	13241,
+	13242,
+	13243,
+	13244,
+	13245,
+	13246,
+	13247,
+	13248,
+	13249,
+	13250,
+	13251,
+	13252,
+	13253,
+	13254,
+	13255,
+	13256,
+	13257,
+	13258,
+	13259,
+	13260,
+	13261,
+	13262,
+	13263,
+	13264,
+	13265,
+	13266,
+	13267,
+	13268,
+	13269,
+	13270,
+	13271,
+	13272,
+	13273,
+	13274,
+	13275,
+	13276,
+	13277,
+	13278,
+	13279,
+	13280,
+	13281,
+	13282,
+	13283,
+	13284,
+	13285,
+	13286,
+	13287,
+	13288,
+	13289,
+	13290,
+	13291,
+	13292,
+	13293,
+	13294,
+	13295,
+	13296,
+	13297,
+	13298,
+	13299,
+	13300,
+	13301,
+	13302,
+	13303,
+	13304,
+	13305,
+	13306,
+	13307,
+	13308,
+	13309,
+	13310,
+	13311,
+	13312,
+	13313,
+	13314,
+	13315,
+	13316,
+	13317,
+	13318,
+	13319,
+	13320,
+	13321,
+	13322,
+	13323,
+	13324,
+	13325,
+	13326,
+	13327,
+	13328,
+	13329,
+	13330,
+	13331,
+	13332,
+	13333,
+	13334,
+	13335,
+	13336,
+	13337,
+	13338,
+	13339,
+	13340,
+	13341,
+	13342,
+	13343,
+	13344,
+	13345,
+	13346,
+	13347,
+	13348,
+	13349,
+	13350,
+	13351,
+	13352,
+	13353,
+	13354,
+	13355,
+	13356,
+	13357,
+	13358,
+	13359,
+	13360,
+	13361,
+	13362,
+	13363,
+	13364,
+	13365,
+	13366,
+	13367,
+	13368,
+	13369,
+	13370,
+	13371,
+	13372,
+	13373,
+	13374,
+	13375,
+	13376,
+	13377,
+	13378,
+	13379,
+	13380,
+	13381,
+	13382,
+	13383,
+	13384,
+	13385,
+	13386,
+	13387,
+	13388,
+	13389,
+	13390,
+	13391,
+	13392,
+	13393,
+	13394,
+	13395,
+	13396,
+	13397,
+	13398,
+	13399,
+	13400,
+	13401,
+	13402,
+	13403,
+	13404,
+	13405,
+	13406,
+	13407,
+	13408,
+	13409,
+	13410,
+	13411,
+	13412,
+	13413,
+	13414,
+	13415,
+	13416,
+	13417,
+	13418,
+	13419,
+	13420,
+	13421,
+	13422,
+	13423,
+	13424,
+	13425,
+	13426,
+	13427,
+	13428,
+	13429,
+	13430,
+	13431,
+	13432,
+	13433,
+	13434,
+	13435,
+	13436,
+	13437,
+	13438,
+	13439,
+	13440,
+	13441,
+	13442,
+	13443,
+	13444,
+	13445,
+	13446,
+	13447,
+	13448,
+	13449,
+	13450,
+	13451,
+	13452,
+	13453,
+	13454,
+	13455,
+	13456,
+	13457,
+	13458,
+	13459,
+	13460,
+	13461,
+	13462,
+	13463,
+	13464,
+	13465,
+	13466,
+	13467,
+	13468,
+	13469,
+	13470,
+	13471,
+	13472,
+	13473,
+	13474,
+	13475,
+	13476,
+	13477,
+	13478,
+	13479,
+	13480,
+	13481,
+	13482,
+	13483,
+	13484,
+	13485,
+	13486,
+	13487,
+	13488,
+	13489,
+	13490,
+	13491,
+	13492,
+	13493,
+	13494,
+	13495,
+	13496,
+	13497,
+	13498,
+	13499,
+	13500,
+	13501,
+	13502,
+	13503
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_chat_language = {}
@@ -115303,5 +115820,4497 @@ end)()
 		type = 1,
 		id = 12907,
 		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12987] = {
+		param = "指揮官，現在方便嗎？",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12987,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12988] = {
+		param = "我剛剛調閱了港區的佈置圖",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12988,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12989] = {
+		param = "整體來說，規劃算得上優秀，各功能區之間的分佈也十分合理",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12989,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[12990] = {
+		param = "不過，我認為作為港區核心的指揮室還有進一步強化的空間",
+		ship_group = 80504,
+		type = 1,
+		id = 12990,
+		flag = 0,
+		option = {
+			{
+				1,
+				"……強化？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12991] = {
+		param = "……妳打算怎麼強化？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12991,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[12992] = {
+		param = "很簡單，將指揮室改建為堡壘",
+		ship_group = 80504,
+		type = 1,
+		id = 12992,
+		flag = 1,
+		option = {
+			{
+				2,
+				"？？？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12993] = {
+		param = "？？？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 12993,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12994] = {
+		param = "在驚訝之前，先來看看我的設計方案吧",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12994,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[12995] = {
+		param = "諾曼第上傳圖片《指揮室堡壘化構想圖》",
+		ship_group = 1,
+		type = 5,
+		id = 12995,
+		flag = 2,
+		option = {
+			{
+				3,
+				"接收文件"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[12996] = {
+		param = "《指揮室堡壘化構想圖》已接收",
+		ship_group = 0,
+		option = "",
+		type = 5,
+		id = 12996,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12997] = {
+		param = "這份方案的核心理念為：在任何情況下都能確保指揮官的安全",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12997,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12998] = {
+		param = "為此，我將改建後的堡壘指揮室劃分為地上三區與地下兩區，總共五個主要區域",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12998,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[12999] = {
+		param = "以上區域與更進一步的細分均已在圖上標出，下面，我將依次為你進行講解",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 12999,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13000] = {
+		param = "或者你有什麼疑問的話，也可以先提出來",
+		ship_group = 80504,
+		type = 1,
+		id = 13000,
+		flag = 3,
+		option = {
+			{
+				4,
+				"我有問題！"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13001] = {
+		param = "我有問題！我看到妳把指揮室的休息區域放在地下了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13001,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13002] = {
+		param = "考慮到港區艦船的數量，休息區的安全性應該是毋庸置疑的，首先還是考慮舒適性",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13002,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13003] = {
+		param = "安全真的毋庸置疑嗎……",
+		ship_group = 80504,
+		type = 1,
+		id = 13003,
+		flag = 4,
+		option = {
+			{
+				5,
+				"毋庸置疑！"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13004] = {
+		param = "毋庸置疑！",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13004,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13005] = {
+		param = "不過妳的設計，似乎很適合作為末日生存類型的小說設定去展開",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13005,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13006] = {
+		param = "末日生存……",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13006,
+		flag = 5
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13007] = {
+		param = "孤身守衛據點、收集資源、招募隊友，再一點點擴張安全區、抵禦外敵，最後重整秩序？",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13007,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13008] = {
+		param = "呵，聽起來很有趣",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13008,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13009] = {
+		param = "如果考慮末日環境，堡壘規模、物資清單和循環系統都需要重新調整",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13009,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13010] = {
+		param = "我會先去了解現在流行的小說設定，等整理完資料，再給你一份創作用修訂版",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13010,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13011] = {
+		param = "至於真正改建指揮室的申請……暫時擱置",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13011,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13012] = {
+		param = "暫時哦~",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13012,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13013] = {
+		param = "指揮官，我想邀請你參加一場新的征服",
+		ship_group = 80504,
+		type = 1,
+		id = 13013,
+		flag = 0,
+		option = {
+			{
+				1,
+				"……新的征服？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13014] = {
+		param = "……新的征服？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13014,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13015] = {
+		param = "呵呵~別緊張，是港區最近流行的戰略遊戲",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13015,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13016] = {
+		param = "我試著玩了幾局，結果比想像中更令人沉迷",
+		ship_group = 80504,
+		type = 1,
+		id = 13016,
+		flag = 1,
+		option = {
+			{
+				2,
+				"戰略遊戲……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13017] = {
+		param = "那個戰略遊戲……我確實有所耳聞",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13017,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13018] = {
+		param = "看起來妳非常推薦我試試看？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13018,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13019] = {
+		param = "沒錯",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13019,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13020] = {
+		param = "在遊戲中，你扮演的是一個勢力，而不是某個特定的人",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13020,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13021] = {
+		param = "你需要規劃生產、調配資源、訓練軍隊、制定戰略目標",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13021,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13022] = {
+		param = "算了",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13022,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13023] = {
+		param = "打字來說明效率還是太低，疏漏也太多了",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13023,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13024] = {
+		param = "稍等",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13024,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13025] = {
+		param = "諾曼第已上傳文件《諾曼第的戰略征服書》",
+		ship_group = 1,
+		type = 5,
+		id = 13025,
+		flag = 2,
+		option = {
+			{
+				3,
+				"接收文件"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13026] = {
+		param = "《諾曼第的戰略征服書》已接收",
+		ship_group = 0,
+		option = "",
+		type = 5,
+		id = 13026,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13027] = {
+		param = "這是我整理的攻略書",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13027,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13028] = {
+		param = "包括建設思路、產線規劃、編制配置、外交佈局、常見失敗原因，以及幾套適合新手的開局方案",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13028,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13029] = {
+		param = "你可以先看看",
+		ship_group = 80504,
+		type = 1,
+		id = 13029,
+		flag = 3,
+		option = {
+			{
+				4,
+				"看起來很有趣"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13030] = {
+		param = "看起來很有趣，有空的時候一起試試看吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13030,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13031] = {
+		param = "對了，這個遊戲能兩個人一起玩嗎？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13031,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13032] = {
+		param = "當然",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13032,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13033] = {
+		param = "兩人對戰、兩人組隊、多人混戰或多人分組對抗都可以哦",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13033,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13034] = {
+		param = "港區裡面常玩的人也不少，我們甚至有做一個積分排行榜",
+		ship_group = 80504,
+		type = 1,
+		id = 13034,
+		flag = 4,
+		option = {
+			{
+				5,
+				"排行榜？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13035] = {
+		param = "居然還有排行榜？目前排名是什麼樣的？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13035,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13036] = {
+		param = "我剛打贏了伊莉莎白女王，目前積分和克里蒙梭持平，並列第三",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13036,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13037] = {
+		param = "第二的莫斯科很難對付，我暫時還沒有穩定勝過她的方法",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13037,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13038] = {
+		param = "至於積分榜第一的腓特烈大帝……差距依然明顯",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13038,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13039] = {
+		param = "不過，若你加入，局勢就不同了",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13039,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13040] = {
+		param = "你我兩人強強聯合，一同征服排行榜吧~",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13040,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13041] = {
+		param = "6",
+		ship_group = 80504,
+		option = "",
+		type = 4,
+		id = 13041,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13042] = {
+		param = "待接收文件【征服約會計劃書草案A】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13042,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13043] = {
+		param = "待接收文件【征服約會計劃書草案B】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13043,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13044] = {
+		param = "待接收文件【征服約會計劃書草案C】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13044,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13045] = {
+		param = "待接收文件【征服約會計劃書草案D】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13045,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13046] = {
+		param = "待接收文件【征服約會計劃書草案E】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13046,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13047] = {
+		param = "待接收文件【征服約會計劃書草案F】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13047,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13048] = {
+		param = "待接收文件【征服約會計劃書草案G】",
+		ship_group = 1,
+		type = 5,
+		id = 13048,
+		flag = 0,
+		option = {
+			{
+				1,
+				"等等，先別發了！"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13049] = {
+		param = "等等，先別發了！這些是什麼？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13049,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13050] = {
+		param = "嗯？這些是我為明天準備的約會計劃書，我還沒發完呢",
+		ship_group = 80504,
+		type = 1,
+		id = 13050,
+		flag = 1,
+		option = {
+			{
+				2,
+				"……這麼多份都是？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13051] = {
+		param = "約會計劃書……？這麼多份都是？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13051,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13052] = {
+		param = "沒錯，因為可能性從出門前的那一刻就開始疊加了",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13052,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13053] = {
+		param = "首先是服飾搭配",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13053,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13054] = {
+		param = "然後是出門方式、上午的行程、午餐選擇、下午的行程、晚餐選擇，還有晚餐後的安排",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13054,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13055] = {
+		param = "每一項都有不同組合，稍微展開就會形成龐大的分支",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13055,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13056] = {
+		param = "我已經盡力精簡過了，最後只剩下26套方案",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13056,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13057] = {
+		param = "哼哼，我故意選用了英文字母編號，這樣就能確保方案總數不超過26套",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13057,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13058] = {
+		param = "這份智慧，難道不值得稱讚？",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13058,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13059] = {
+		param = "或許，我終於要征服自己在日常事務中的選擇困難症了",
+		ship_group = 80504,
+		type = 1,
+		id = 13059,
+		flag = 2,
+		option = {
+			{
+				3,
+				"…………"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13060] = {
+		param = "……正常來說，這種事應該只有一份，或最多三份方案吧？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13060,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13061] = {
+		param = "……是這樣嗎，那我繼續精簡一下",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13061,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13062] = {
+		param = "不過時間有些緊張，看來今夜會是一場艱苦的戰役了",
+		ship_group = 80504,
+		type = 1,
+		id = 13062,
+		flag = 3,
+		option = {
+			{
+				4,
+				"……不如乾脆交給我？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13063] = {
+		param = "……不如乾脆交給我決定？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13063,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13064] = {
+		param = "妳只需要安心享受明日的快樂就好",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13064,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13065] = {
+		param = "哦？將明天的安排全都交給你來決定嗎？",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13065,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13066] = {
+		param = "呵呵~好像確實是個簡單又大膽的方案呢",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13066,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13067] = {
+		param = "偶爾這樣，將主動權交給信任的人……感覺也不錯",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13067,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13068] = {
+		param = "那就期待你的安排了",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13068,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13069] = {
+		param = "喔——不過，也請你期待一下",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13069,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13070] = {
+		param = "在被你安排了一整天，導致平衡感被打破後……",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13070,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13071] = {
+		param = "到了夜晚，我會怎麼把主動權討回來呢？",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13071,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13072] = {
+		param = "我親愛的指揮官~",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13072,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13073] = {
+		param = "我的主角~在不在呀？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13073,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13074] = {
+		param = "44",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13074,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13075] = {
+		param = "我有一個很~重要的問題想問你",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13075,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13076] = {
+		param = "如果必須從下面三個稱呼里選一個的話，你會怎麼選？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13076,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13077] = {
+		param = "1、「前輩」",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13077,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13078] = {
+		param = "2、「達令」",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13078,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13079] = {
+		param = "3、「主人」",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13079,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13080] = {
+		param = "其實我是在幫新故事找靈感~憑直覺選一個就好",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13080,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13081] = {
+		param = "放心吧，無論選哪一個，我都會為你準備一段專屬的浪漫體驗~",
+		ship_group = 80110,
+		type = 1,
+		id = 13081,
+		flag = 0,
+		option = {
+			{
+				1,
+				"那……「前輩」？"
+			},
+			{
+				4,
+				"那就选「达令」吧"
+			},
+			{
+				7,
+				"如果选「主人」的话会怎样？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13082] = {
+		param = "那……「前輩」？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13082,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13083] = {
+		param = "好~那從這一秒鐘開始，我就是你的後輩了哦",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13083,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13084] = {
+		param = "嗯……讓我稍微找找感覺……有了！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13084,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13085] = {
+		param = "前輩，你現在很忙嗎？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13085,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13086] = {
+		param = "今天的作業，有一處怎麼也搞不懂……可以佔用前輩一點點時間教我嗎？",
+		ship_group = 80110,
+		type = 1,
+		id = 13086,
+		flag = 1,
+		option = {
+			{
+				2,
+				"沒問題"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13087] = {
+		param = "沒問題，先把不會的部分寄過來給我看看",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13087,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13088] = {
+		param = "欸？前輩答應得這麼乾脆，真是可靠呢",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13088,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13089] = {
+		param = "其實……根本沒有什麼不會的作業啦",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13089,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13090] = {
+		param = "我只是想找個正當理由和前輩多聊一下子……會不會打擾到你了呀？",
+		ship_group = 80110,
+		type = 1,
+		id = 13090,
+		flag = 2,
+		option = {
+			{
+				3,
+				"完全不會"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13091] = {
+		param = "完全不會，能陪妳聊天我很開心",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13091,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13092] = {
+		param = "前輩這樣說也太犯規了！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13092,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13093] = {
+		param = "明明是我來攻略前輩的，結果反過來了……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13093,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13094] = {
+		param = "既然這樣，以後想找你的時候，我就不需要再找藉口了吧~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13094,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13095] = {
+		param = "那，我現在還可以提一個任性的要求嗎？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13095,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13096] = {
+		param = "等到放學了……請前輩陪我一起回家吧~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13096,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13097] = {
+		param = "45",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13097,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13098] = {
+		param = "那就選「達令」吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13098,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13099] = {
+		param = "好~從現在開始，我們就是如膠似漆的同居伴侶了~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13099,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13100] = {
+		param = "達令，今天的工作還順利嗎？有沒有想我呀？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13100,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13101] = {
+		param = "晚餐已經在鍋子裡咕嘟咕冒泡啦，你大概還要多久才到家？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13101,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13102] = {
+		param = "要是加班的話，記得跟我說一聲，不然我會忍不住一直往門口看的~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13102,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13103] = {
+		param = "對了，我們之前一起去挑的那盆花，今天終於開了哦",
+		ship_group = 80110,
+		type = 1,
+		id = 13103,
+		flag = 4,
+		option = {
+			{
+				5,
+				"是妳的功勞"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13104] = {
+		param = "能讓它順利開花，都是妳照顧得好",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13104,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13105] = {
+		param = "達令，這麼誇我的話，我會不好意思的///",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13105,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13106] = {
+		param = "那個……對了對了！達令回家的時候，可以順便去樓下超市買點牛奶嗎？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13106,
+		flag = 5
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13107] = {
+		param = "還有就是……我想你了，早點回來好嗎？",
+		ship_group = 80110,
+		type = 1,
+		id = 13107,
+		flag = 5,
+		option = {
+			{
+				6,
+				"我聽妳的"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13108] = {
+		param = "我聽妳的。剩下的工作我會快速解決，然後飛奔回去",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13108,
+		flag = 6
+	}
+	pg.base.activity_ins_chat_language[13109] = {
+		param = "如果我回來晚了，妳睏了就先睡吧，別讓我擔心",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13109,
+		flag = 6
+	}
+	pg.base.activity_ins_chat_language[13110] = {
+		param = "達令，你怎麼這麼溫柔……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13110,
+		flag = 6
+	}
+	pg.base.activity_ins_chat_language[13111] = {
+		param = "既然你都這麼說了，那無論多晚，我都會等你回來的~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13111,
+		flag = 6
+	}
+	pg.base.activity_ins_chat_language[13112] = {
+		param = "313",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13112,
+		flag = 6
+	}
+	pg.base.activity_ins_chat_language[13113] = {
+		param = "如果選「主人」的話會怎樣？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13113,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13114] = {
+		param = "哦哦~這個選項嗎~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13114,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13115] = {
+		param = "那麼從現在開始，我就是主人的女僕了~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13115,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13116] = {
+		param = "主人，整理了一天的演習報告，您辛苦了~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13116,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13117] = {
+		param = "工作這麼忙碌，肚子應該已經餓了吧？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13117,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13118] = {
+		param = "我準備了一些三明治和熱牛奶，這就幫您送過去哦",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13118,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13119] = {
+		param = "除了這些，主人還有什麼要吩咐的嗎？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13119,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13120] = {
+		param = "是需要全身按摩放鬆一下？還是想再加一份特製甜點？又或者——",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13120,
+		flag = 7
+	}
+	pg.base.activity_ins_chat_language[13121] = {
+		param = "讓我一直留在指揮室，就這樣靜靜地陪著您？",
+		ship_group = 80110,
+		type = 1,
+		id = 13121,
+		flag = 7,
+		option = {
+			{
+				8,
+				"可以全都要嗎？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13122] = {
+		param = "既然這樣……以上的選項，我全都要",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13122,
+		flag = 8
+	}
+	pg.base.activity_ins_chat_language[13123] = {
+		param = "主、主人……您這樣也太貪心了吧！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13123,
+		flag = 8
+	}
+	pg.base.activity_ins_chat_language[13124] = {
+		param = "不過嘛……既然是主人的命令，身為專屬女僕，我當然沒有拒絕的理由啦~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13124,
+		flag = 8
+	}
+	pg.base.activity_ins_chat_language[13125] = {
+		param = "那我現在就去廚房大展身手吧！乖乖在指揮室期待我的到來吧，主人~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13125,
+		flag = 8
+	}
+	pg.base.activity_ins_chat_language[13126] = {
+		param = "234",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13126,
+		flag = 8
+	}
+	pg.base.activity_ins_chat_language[13127] = {
+		param = "感覺怎麼樣？剛才的這些對話，有讓你心跳加速嗎~",
+		ship_group = 80110,
+		type = 1,
+		id = 13127,
+		flag = 0,
+		option = {
+			{
+				9,
+				"很浪漫"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13128] = {
+		param = "很浪漫，不知不覺就順著妳的節奏進入劇情了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13128,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13129] = {
+		param = "嘿嘿，我可是有點浪漫出版社的主編哦",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13129,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13130] = {
+		param = "不過……為了能一直寫出關於你的浪漫劇情，我還需要累積更多、更多的靈感呢",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13130,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13131] = {
+		param = "像現在這樣聊天雖然也很開心，不過……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13131,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13132] = {
+		param = "要追求最極致的浪漫效果，果然還是得更靠近你才行吧？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13132,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13133] = {
+		param = "嗯，決定了！我現在就直接去找你！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13133,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13134] = {
+		param = "目標指揮室，全速前進~！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13134,
+		flag = 9
+	}
+	pg.base.activity_ins_chat_language[13135] = {
+		param = "我的主角！！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13135,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13136] = {
+		param = "不好了，出大事了！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13136,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13137] = {
+		param = "362",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13137,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13138] = {
+		param = "我的「變身器」找不到了！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13138,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13139] = {
+		param = "啊，就是我隨身帶著的那支能錄音的筆！裡面存著我所有的靈感和創意……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13139,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13140] = {
+		param = "要是找不到就糟了！不只靈感素材全沒了，下一期的稿子也絕對趕不上了！",
+		ship_group = 80110,
+		type = 1,
+		id = 13140,
+		flag = 0,
+		option = {
+			{
+				1,
+				"先別慌，慢慢想"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13141] = {
+		param = "先別慌，慢慢想。妳最後一次看到它是在哪裡？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13141,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13142] = {
+		param = "好，我冷靜……我努力想想……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13142,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13143] = {
+		param = "其實，我最近一直在籌備一個關於你的專屬特展",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13143,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13144] = {
+		param = "名字早就定好了，就叫《陪伴你、接近你、我們一起度過的每時每刻》",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13144,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13145] = {
+		param = "總之……為了盡快佈置好特展，我這幾天其實一步都沒有離開過展場……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13145,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13146] = {
+		param = "然後……我好像佈置到一半就睡著了",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13146,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13147] = {
+		param = "等我醒來的時候，就發現變身器不見了！",
+		ship_group = 80110,
+		type = 1,
+		id = 13147,
+		flag = 1,
+		option = {
+			{
+				2,
+				"睡醒了之後…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13148] = {
+		param = "睡醒之後有發現什麼異常嗎？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13148,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13149] = {
+		param = "異常……啊！！我剛才光顧著急，居然把這麼離譜的事情漏掉了！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13149,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13150] = {
+		param = "我醒過來的時候，發現身邊莫名其妙多了一圈點心和飲料，剛好把我圍在中間",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13150,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13151] = {
+		param = "有五顏六色的汽水啊，還有各種口味的糖果餅乾之類的…",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13151,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13152] = {
+		param = "……咦？等等",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13152,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13153] = {
+		param = "這些好像……全都是我的妹妹們喜歡的東西！",
+		ship_group = 80110,
+		type = 1,
+		id = 13153,
+		flag = 2,
+		option = {
+			{
+				3,
+				"這麼看來…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13154] = {
+		param = "這麼看來，很可能是妹妹們拿走保管了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13154,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13155] = {
+		param = "啊……我剛才只顧著來找你，居然沒注意到未讀訊息！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13155,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13156] = {
+		param = "等等，我確認一下——",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13156,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13157] = {
+		param = "……欸？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13157,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13158] = {
+		param = "欸欸欸？？？",
+		ship_group = 80110,
+		type = 1,
+		id = 13158,
+		flag = 3,
+		option = {
+			{
+				4,
+				"怎麼了？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13159] = {
+		param = "怎麼了？妹妹們說什麼了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13159,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13160] = {
+		param = "她們告訴我，原來我已經在展場連續佈置了兩天兩夜…",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13160,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13161] = {
+		param = "不會吧……我明明只是覺得稍微弄了一下子，時間怎麼過得這麼快！",
+		ship_group = 80110,
+		type = 1,
+		id = 13161,
+		flag = 4,
+		option = {
+			{
+				5,
+				"兩天兩夜……？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13162] = {
+		param = "兩天兩夜確實太辛苦了吧……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13162,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13163] = {
+		param = "嘿嘿……準備特展實在太開心了，一沉浸進去就完全感覺不到時間流逝了",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13163,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13164] = {
+		param = "明明我才是做姊姊的那個，結果反過來讓妹妹們擔心了呢……真是的",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13164,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13165] = {
+		param = "對了對了，說到特展——",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13165,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13166] = {
+		param = "等到全部完工開幕的時候，我的主角，你一定要來看哦",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13166,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13167] = {
+		param = "這可是傾注了全部心血，只為你一個人打造的絕版限定浪漫企劃呢~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13167,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13168] = {
+		param = "321",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13168,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13169] = {
+		param = "我的主角~剛才發呆的時候，我突然想到一個很重要的問題",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13169,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13170] = {
+		param = "在你的心裡，究竟什麼樣的感覺才算是真正的「浪漫」呢？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13170,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13171] = {
+		param = "是那種精心準備的、非常盛大的驚喜？還是日常生活中每分每秒的陪伴？",
+		ship_group = 80110,
+		type = 1,
+		id = 13171,
+		flag = 0,
+		option = {
+			{
+				1,
+				"我想……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13172] = {
+		param = "我想，這些都是浪漫的",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13172,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13173] = {
+		param = "在生活中的確是這樣呢，不過放到創作上，這就產生了新的問題",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13173,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13174] = {
+		param = "像是戀愛故事裡，總是需要安排一些戲劇性的大場面，才顯得夠深刻、夠浪漫對吧？",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13174,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13175] = {
+		param = "例如精心準備的告白、令人難忘的求婚啦，或是在各種紀念日精心安排的驚喜之類的……",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13175,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13176] = {
+		param = "那些大場面確實很能打動人心，但能想到的經典橋段，畢竟也就那麼多呀！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13176,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13177] = {
+		param = "等所有的套路都用完了，以後的故事不就只能循環重複這些套路了嗎？",
+		ship_group = 80110,
+		type = 1,
+		id = 13177,
+		flag = 1,
+		option = {
+			{
+				2,
+				"我相信……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13178] = {
+		param = "我相信這些對妳來說都不是問題",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13178,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13179] = {
+		param = "嘿嘿，我的主角很相信我的實力呢，好開心~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13179,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13180] = {
+		param = "對於這個問題，我確實有解答了哦",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13180,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13181] = {
+		param = "只是很想再聽聽你的想法呢",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13181,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13182] = {
+		param = "我的靈感，其實一直都來自你……來自我們一起度過的日常，以及那些每天都在發生的平常小事",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13182,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13183] = {
+		param = "只要在你身邊，我就能一直寫下去",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13183,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13184] = {
+		param = "不用擔心靈感枯竭，也不怕寫不出浪漫的故事",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13184,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13185] = {
+		param = "因為和你在一起的每一天，都是最浪漫的故事♡",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13185,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13186] = {
+		param = "所以呢，想通了之後，我做了一個非常非常重要的決定——",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13186,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13187] = {
+		param = "我想和你一起生活~一起吃飯~一起鑽被窩~！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13187,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13188] = {
+		param = "48",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13188,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13189] = {
+		param = "怎麼樣，我的主角~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13189,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13190] = {
+		param = "這可是我深思熟慮之後，能想到的最浪漫的提案了哦♡",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13190,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13191] = {
+		param = "370",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13191,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13192] = {
+		param = "指揮官……",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13192,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13193] = {
+		param = "這些天，我的花園外總是有一群小朋友",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13193,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13194] = {
+		param = "她們會趴在柵欄上，眼巴巴地看著花園裡的花和蝴蝶",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13194,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13195] = {
+		param = "我並不討厭她們進來，只是……有些拿不準主意",
+		ship_group = 80205,
+		type = 1,
+		id = 13195,
+		flag = 0,
+		option = {
+			{
+				1,
+				"是怕她們弄亂花園嗎？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13196] = {
+		param = "是怕她們弄亂花園嗎？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13196,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13197] = {
+		param = "嗯，這算是其中一個原因",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13197,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13198] = {
+		param = "花園裡還有不少帶刺的花，和循著花香而來的蜜蜂",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13198,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13199] = {
+		param = "要是她們一時興奮，在裡面亂跑，可能會受傷",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13199,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13200] = {
+		param = "所以我想……",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13200,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13201] = {
+		param = "不如剪除她們過於旺盛的好奇心",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13201,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13202] = {
+		param = "這樣就能安靜參觀了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13202,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13203] = {
+		param = "不會弄亂花園，也不會傷到自己",
+		ship_group = 80205,
+		type = 1,
+		id = 13203,
+		flag = 1,
+		option = {
+			{
+				2,
+				"等一下！"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13204] = {
+		param = "等一下！還是我來幫妳辦一場花園遊玩的小活動吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13204,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13205] = {
+		param = "讓小朋友沿著安全的路線參觀，應該就沒問題了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13205,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13206] = {
+		param = "……唔",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13206,
+		flag = 2
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13207] = {
+		param = "原來如此。不是剪除，而是引導……",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13207,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13208] = {
+		param = "這樣既能保留她們的期待，也能避開危險",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13208,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13209] = {
+		param = "那與小朋友之間的溝通就麻煩你了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13209,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13210] = {
+		param = "我去規劃參觀路線了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13210,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13211] = {
+		param = "對了，我平常會收集一些形狀漂亮的落葉和花瓣",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13211,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13212] = {
+		param = "正好可以做成紀念品送給參觀的孩子們",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13212,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13213] = {
+		param = "至於指揮官……既然你幫了我這麼大的忙",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13213,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13214] = {
+		param = "你的那份，我會單獨準備",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13214,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13215] = {
+		param = "大概會比送給其他的人還要漂亮",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13215,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13216] = {
+		param = "……這是給提出優秀方案之人的回報",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13216,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13217] = {
+		param = "不要告訴小朋友哦",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13217,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13218] = {
+		param = "指揮官，明天有空嗎？",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13218,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13219] = {
+		param = "上次在花園……我也玩得很開心",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13219,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13220] = {
+		param = "所以這次也想邀請你出門",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13220,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13221] = {
+		param = "就我們兩個人，一起野餐",
+		ship_group = 80205,
+		type = 1,
+		id = 13221,
+		flag = 0,
+		option = {
+			{
+				1,
+				"沒問題"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13222] = {
+		param = "沒問題",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13222,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13223] = {
+		param = "野餐要準備些什麼食材，需要我幫忙嗎？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13223,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13224] = {
+		param = "不必，我已經準備好了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13224,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13225] = {
+		param = "我買了新款的壓縮餅乾",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13225,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13226] = {
+		param = "口感比舊款鬆脆一些，味道也不錯",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13226,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13227] = {
+		param = "還有能量飲料",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13227,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13228] = {
+		param = "這樣就不用擔心餅乾太乾，還可以隨時補充體力",
+		ship_group = 80205,
+		type = 1,
+		id = 13228,
+		flag = 1,
+		option = {
+			{
+				2,
+				"[流汗]"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13229] = {
+		param = "54",
+		ship_group = 0,
+		option = "",
+		type = 4,
+		id = 13229,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13230] = {
+		param = "等一下！還是我來另外準備點心吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13230,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13231] = {
+		param = "欸？",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13231,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13232] = {
+		param = "能吃到指揮官親手做的飯嗎？",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13232,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13233] = {
+		param = "好高興……雖然有點不好意思",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13233,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13234] = {
+		param = "那就麻煩指揮官了",
+		ship_group = 80205,
+		type = 1,
+		id = 13234,
+		flag = 2,
+		option = {
+			{
+				3,
+				"對了……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13235] = {
+		param = "對了，野餐之後還有別的安排嗎？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13235,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13236] = {
+		param = "沒了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13236,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13237] = {
+		param = "野餐……不就是野餐嗎",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13237,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13238] = {
+		param = "找個安靜的地方坐下，吃東西，看一陣子風景",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13238,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13239] = {
+		param = "如果還能聞到花香，就更好了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13239,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13240] = {
+		param = "不需要太複雜吧？",
+		ship_group = 80205,
+		type = 1,
+		id = 13240,
+		flag = 3,
+		option = {
+			{
+				4,
+				"還真是一次流程簡潔的約會"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13241] = {
+		param = "還真是一次流程簡潔的約會",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13241,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13242] = {
+		param = "確實",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13242,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13243] = {
+		param = "……？",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13243,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13244] = {
+		param = "原來我是在邀請指揮官約會嗎？原來指揮官答應我的約會邀約了？！",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13244,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13245] = {
+		param = "指揮官……我現在腦子裡的雜念有點多……",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13245,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13246] = {
+		param = "麻煩你稍微等等……我需要先梳理一下",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13246,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13247] = {
+		param = "至少，先弄清楚約會該做些什麼",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13247,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13248] = {
+		param = "喬治·萊格寄了文件【加班申請審核表】",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13248,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13249] = {
+		param = "這是今天的加班申請",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13249,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13250] = {
+		param = "指揮官，請批准",
+		ship_group = 80205,
+		type = 1,
+		id = 13250,
+		flag = 0,
+		option = {
+			{
+				1,
+				"今天的工作不是都做完了？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13251] = {
+		param = "今天的工作不是都做完了？為什麼還要加班",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13251,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13252] = {
+		param = "部分文件需要重新核查",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13252,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13253] = {
+		param = "今天工作的時候……我沒忍住，一直在偷瞄指揮官",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13253,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13254] = {
+		param = "注意力不集中，導致文件處理得不夠仔細",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13254,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13255] = {
+		param = "我想再檢查一次是否有疏漏",
+		ship_group = 80205,
+		type = 1,
+		id = 13255,
+		flag = 1,
+		option = {
+			{
+				2,
+				"那些文件我已經看過了"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13256] = {
+		param = "那些文件我已經看過了，沒問題，做得很好",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13256,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13257] = {
+		param = "嗯……其實還有一件事",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13257,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13258] = {
+		param = "我放在指揮室窗台上的花，也需要照顧",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13258,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13259] = {
+		param = "既然是我把它們帶來的，就該由我負責到底",
+		ship_group = 80205,
+		type = 1,
+		id = 13259,
+		flag = 2,
+		option = {
+			{
+				3,
+				"我記得妳今早上班前剛澆水……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13260] = {
+		param = "我記得妳今早上班前剛澆水……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13260,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13261] = {
+		param = "直接說說妳想來加班的真實原因吧，別有顧慮",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13261,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13262] = {
+		param = "其實……",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13262,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13263] = {
+		param = "我就是想見你",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13263,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13264] = {
+		param = "但直接說出來，總覺得有些難為情",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13264,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13265] = {
+		param = "但是也不想把這樣的情緒剪掉",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13265,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13266] = {
+		param = "只好找點能名正言順地待在你身邊的理由",
+		ship_group = 80205,
+		type = 1,
+		id = 13266,
+		flag = 3,
+		option = {
+			{
+				4,
+				"這種事情不需要理由"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13267] = {
+		param = "這種事情不需要理由",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13267,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13268] = {
+		param = "妳想來就來，想在我身邊待多久都沒問題",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13268,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13269] = {
+		param = "真的嗎？我馬上就到",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13269,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13270] = {
+		param = "五分鐘……不，三分鐘！",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13270,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13271] = {
+		param = "對了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13271,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13272] = {
+		param = "我想起來，之前放在你家裡的那盆花，也到了該好好打理的時候了",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13272,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13273] = {
+		param = "今晚……得去看看狀況",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13273,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13274] = {
+		param = "307",
+		ship_group = 80205,
+		option = "",
+		type = 4,
+		id = 13274,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13275] = {
+		param = "指揮官，那個……現在方便嗎？",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13275,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13276] = {
+		param = "我準備發布一篇騎士團招募公告，想先請您幫我看看",
+		ship_group = 90116,
+		type = 1,
+		id = 13276,
+		flag = 0,
+		option = {
+			{
+				1,
+				"可以啊"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13277] = {
+		param = "可以啊，具體是什麼內容？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13277,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13278] = {
+		param = "藍花丹騎士團現公開招募團長一名",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13278,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13279] = {
+		param = "需具備基礎指揮能力、判斷力，個性可靠冷靜，會照顧人",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13279,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13280] = {
+		param = "最好還具有出眾的個人魅力和領導力，有能力招募更多團員……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13280,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13281] = {
+		param = "有意者請與騎士保羅聯絡",
+		ship_group = 90116,
+		type = 1,
+		id = 13281,
+		flag = 1,
+		option = {
+			{
+				2,
+				"竟然是招募團長嗎"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13282] = {
+		param = "竟然是招募團長嗎",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13282,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13283] = {
+		param = "我以為妳是團長在招募成員",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13283,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13284] = {
+		param = "不是啦，現在騎士團只有我一個正式成員",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13284,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13285] = {
+		param = "雖然醫務室值班和戰場救助這些工作，我都有認真在做",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13285,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13286] = {
+		param = "但這些是成員該做的事，而不是團長該做的事",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13286,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13287] = {
+		param = "如果能有一位可靠的團長負責統籌安排，再慢慢招募成員的話……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13287,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13288] = {
+		param = "藍花丹騎士團就能名副其實地運作起來了……",
+		ship_group = 90116,
+		type = 1,
+		id = 13288,
+		flag = 2,
+		option = {
+			{
+				3,
+				"那妳直接當團長不就好了？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13289] = {
+		param = "那妳直接當團長不就好了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13289,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13290] = {
+		param = "欸！我、我不行……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13290,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13291] = {
+		param = "我還要照顧病人、保護傷者、整理藥品和紀錄……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13291,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13292] = {
+		param = "再兼任團長的話，就有點忙不過來了",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13292,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13293] = {
+		param = "而且我覺得自己其實不怎麼可靠……",
+		ship_group = 90116,
+		type = 1,
+		id = 13293,
+		flag = 3,
+		option = {
+			{
+				4,
+				"據我所知……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13294] = {
+		param = "據我所知，有不少被妳救助過的人對你印像很好",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13294,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13295] = {
+		param = "有人說妳總是最早趕到醫務室，也有人說受傷時第一個看見的就是妳",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13295,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13296] = {
+		param = "能被大家記住、認可，在我看來就已經很可靠了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13296,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13297] = {
+		param = "咦！這，這樣嗎……明明我只是做了我該做的事而已……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13297,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13298] = {
+		param = "不過……謝謝指揮官，能被您和大家認可我很開心！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13298,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13299] = {
+		param = "我會繼續努力去救助更多人的！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13299,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13300] = {
+		param = "所以……如果您之後有空的話，也請幫我一起留意一下，哪裡能找到可靠的團長吧！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13300,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13301] = {
+		param = "指揮官，我這裡有「貼身守護」申請要交給您！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13301,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13302] = {
+		param = "主要內容是申請在您外出或執行高風險任務時，由我擔任近身護衛",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13302,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13303] = {
+		param = "後面還附了盾牌改造說明，一起看會比較清楚~",
+		ship_group = 90116,
+		type = 1,
+		id = 13303,
+		flag = 0,
+		option = {
+			{
+				1,
+				"盾牌改造？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13304] = {
+		param = "盾牌改造是指……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13304,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13305] = {
+		param = "是在原有盾牌的基礎上做了調整！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13305,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13306] = {
+		param = "現在的盾牌比以前更輕、更穩，展開速度更快了……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13306,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13307] = {
+		param = "而最關鍵的是，盾面增加了閃光結構！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13307,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13308] = {
+		param = "只要時機合適，就可以短暫致盲敵人",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13308,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13309] = {
+		param = "這樣在近距離保護目標的時候，會更靈活安全一些",
+		ship_group = 90116,
+		type = 1,
+		id = 13309,
+		flag = 1,
+		option = {
+			{
+				2,
+				"聽起來可以試試"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13310] = {
+		param = "聽起來可以試試",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13310,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13311] = {
+		param = "真的麼？那太好了……！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13311,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13312] = {
+		param = "如果這個設計能順利投入實用，防護效率一定會提升很多",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13312,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13313] = {
+		param = "比如說，在突發情況下，我可以超快展開盾牌，中途截停攻擊",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13313,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13314] = {
+		param = "隨後立刻貼近您，確認您在盾牌保護範圍後，再開閃幹擾敵人",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13314,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13315] = {
+		param = "所以申請裡才會寫，最佳的防護姿態是先貼近您，將您護至身後",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13315,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13316] = {
+		param = "簡而言之重點就是：貼近、貼近、再貼近！",
+		ship_group = 90116,
+		type = 1,
+		id = 13316,
+		flag = 2,
+		option = {
+			{
+				3,
+				"等等……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13317] = {
+		param = "等等……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13317,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13318] = {
+		param = "「貼近」的出現頻率是不是有點太高了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13318,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13319] = {
+		param = "嗯……這只是保護您的流程而已！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13319,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13320] = {
+		param = "是說，如果要避免閃光誤傷，最穩當的方式確實是要貼近您……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13320,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13321] = {
+		param = "然後再舉盾，再調整角度，再完成致盲防護……",
+		ship_group = 90116,
+		type = 1,
+		id = 13321,
+		flag = 3,
+		option = {
+			{
+				4,
+				"真的只有這些？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13322] = {
+		param = "真的只有這些？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13322,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13323] = {
+		param = "不……我不否認確實是想離指揮官近點啦……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13323,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13324] = {
+		param = "但這不只是為了黏著指揮官哦！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13324,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13325] = {
+		param = "畢竟只要在指揮官身邊，我的防禦力就會提升！",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13325,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13326] = {
+		param = "這樣就能更好保護指揮官了，這也算是正當理由嘛……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13326,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13327] = {
+		param = "所以，指揮官就通過這個申請嘛……求求你啦~",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13327,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13328] = {
+		param = "45",
+		ship_group = 90116,
+		option = "",
+		type = 4,
+		id = 13328,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13329] = {
+		param = "指揮官，休息了嗎？",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13329,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13330] = {
+		param = "有空的話，來找我說說話吧",
+		ship_group = 90116,
+		type = 1,
+		id = 13330,
+		flag = 0,
+		option = {
+			{
+				1,
+				"剛做完工作……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13331] = {
+		param = "剛做完工作，發生什麼事了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13331,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13332] = {
+		param = "嗯……也沒什麼大事~",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13332,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13333] = {
+		param = "只是剛忙完之後，一個人坐下來，就忍不住開始想今天的事",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13333,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13334] = {
+		param = "我今天照顧了幾位壓力很大的同伴，已經很順利地安撫好了",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13334,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13335] = {
+		param = "但我總覺得，可以做得更好一點",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13335,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13336] = {
+		param = "例如今天說話的時候語速有點快，下次應該更慢更溫柔些的……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13336,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13337] = {
+		param = "或是今天用的香薰味道不太合適，下次也許該換成更柔和的……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13337,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13338] = {
+		param = "想著想著，就想找指揮官聊了",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13338,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13339] = {
+		param = "也想聽指揮官聊聊自己，會不會也有這種煩惱呢？",
+		ship_group = 90116,
+		type = 1,
+		id = 13339,
+		flag = 1,
+		option = {
+			{
+				2,
+				"煩惱……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13340] = {
+		param = "煩惱的話，或多或少都會有一點吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13340,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13341] = {
+		param = "嗯……煩惱這種事，好像總是會被人下意識地說成「只有一點點」呢……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13341,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13342] = {
+		param = "明明心裡已經裝了很多，還是會先說「沒什麼」",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13342,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13343] = {
+		param = "但其實……稍微放鬆一點，說出來也沒關係哦",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13343,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13344] = {
+		param = "不用一下子全說出來，也不用整理得很清楚",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13344,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13345] = {
+		param = "就挑一件最近最在意的事，慢慢說給我聽吧？",
+		ship_group = 90116,
+		type = 1,
+		id = 13345,
+		flag = 2,
+		option = {
+			{
+				3,
+				"最近在意的事嗎……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13346] = {
+		param = "最近在意的事嗎……那大概是前不久的會議吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13346,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13347] = {
+		param = "沒有達到預期的效果，還多出不少需要後續處理的工作",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13347,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13348] = {
+		param = "原來是這樣……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13348,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13349] = {
+		param = "即便知道付出可能沒有回報，你還是一直努力到現在",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13349,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13350] = {
+		param = "指揮官真的是個很了不起的人哦",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13350,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13351] = {
+		param = "沒關係的，做得不夠好的地方，可以之後再慢慢想",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13351,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13352] = {
+		param = "現在就先把肩膀放鬆下來，把那些悶在心裡的事都交給我，我會好好陪著您的",
+		ship_group = 90116,
+		type = 1,
+		id = 13352,
+		flag = 3,
+		option = {
+			{
+				4,
+				"呼……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13353] = {
+		param = "呼……確實，這麼說出來會放鬆些",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13353,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13354] = {
+		param = "看來我也在不經意累積了不少壓力啊",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13354,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13355] = {
+		param = "48",
+		ship_group = 90116,
+		option = "",
+		type = 4,
+		id = 13355,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13356] = {
+		param = "指揮官偶爾也要讓自己停下來，說出自己的煩惱哦",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13356,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13357] = {
+		param = "請稍等~我現在就來指揮室，陪您好好聊聊~",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13357,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13358] = {
+		param = "指揮官，現在方便看訊息嗎？",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13358,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13359] = {
+		param = "有沒有興趣跟我談一筆合作~",
+		ship_group = 90115,
+		type = 1,
+		id = 13359,
+		flag = 0,
+		option = {
+			{
+				1,
+				"合作？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13360] = {
+		param = "我聽說妳在接委託，合作是指這個嗎？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13360,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13361] = {
+		param = "正確的說，是成為我的合作對象，可以僱用我完成你想要完成的事",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13361,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13362] = {
+		param = "把這統稱為委託，倒也沒什麼問題~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13362,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13363] = {
+		param = "從最簡單的護送、支援到合理掠奪、高風險目標處理",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13363,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13364] = {
+		param = "只要條件合適，價碼合適，都可以談！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13364,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13365] = {
+		param = "保證不拖泥帶水，也能順利利收尾~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13365,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13366] = {
+		param = "戰利品什麼的也會合理分配，絕不存在虛報獨吞的情況！",
+		ship_group = 90115,
+		type = 1,
+		id = 13366,
+		flag = 1,
+		option = {
+			{
+				2,
+				"聽起來……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13367] = {
+		param = "聽起來妳對自己的業務評價很高啊",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13367,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13368] = {
+		param = "但這麼說的話，估計收費也不是小數目吧？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13368,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13369] = {
+		param = "通常來說，越難做的委託收費越高",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13369,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13370] = {
+		param = "不過如果是指揮官的話，可以享受七折優惠哦哦！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13370,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13371] = {
+		param = "畢竟我很中意你，你一定是個優秀的合作對象！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13371,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13372] = {
+		param = "我的眼光向來不會出錯~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13372,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13373] = {
+		param = "怎麼樣，要考慮下嗎？",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13373,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13374] = {
+		param = "剛好我還有個委託要處理，你有時間慢慢想~",
+		ship_group = 90115,
+		type = 1,
+		id = 13374,
+		flag = 2,
+		option = {
+			{
+				3,
+				"？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13375] = {
+		param = "妳不會是在一邊戰鬥一邊跟我聊合作吧？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13375,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13376] = {
+		param = "啊哈~猜得沒錯~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13376,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13377] = {
+		param = "別擔心別擔心，我有自信能處理好這個局面",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13377,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13378] = {
+		param = "指揮官要是想見識下我的實力的話，下次我找個不需保密的委託",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13378,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13379] = {
+		param = "你可以來全程觀摩哦~",
+		ship_group = 90115,
+		type = 1,
+		id = 13379,
+		flag = 3,
+		option = {
+			{
+				4,
+				"這倒是不用了……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13380] = {
+		param = "這倒是不用了，合作可以，但我還有個問題",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13380,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13381] = {
+		param = "如果合作後，有人出高價買我的情報……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13381,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13382] = {
+		param = "那一定不能賣啊！！！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13382,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13383] = {
+		param = "指揮官，我可不是那種會為了錢出賣同伴的人！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13383,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13384] = {
+		param = "而且，為了眼前一點收益，就把長期合作的招牌砸掉",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13384,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13385] = {
+		param = "只有蠢貨才會做那種事",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13385,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13386] = {
+		param = "你的情報、你的委託、你的信任，都不在外售範圍",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13386,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13387] = {
+		param = "放心吧~！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13387,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13388] = {
+		param = "指揮官，你了解直播嗎？",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13388,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13389] = {
+		param = "我準備開個直播宣傳我的委託業務！",
+		ship_group = 90115,
+		type = 1,
+		id = 13389,
+		flag = 0,
+		option = {
+			{
+				1,
+				"業務宣傳？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13390] = {
+		param = "業務宣傳？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13390,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13391] = {
+		param = "怎麼突然想著開直播搞宣傳了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13391,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13392] = {
+		param = "因為最近行業寒冬，業務量慘淡啊——",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13392,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13393] = {
+		param = "不多搞委託，就沒有曝光度",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13393,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13394] = {
+		param = "沒曝光度，名氣打不出來",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13394,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13395] = {
+		param = "沒名氣的話，那就更沒人來委託了！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13395,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13396] = {
+		param = "所以必須想個別的提升曝光度的方法！也就是直播！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13396,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13397] = {
+		param = "我都已經想好標題了，就叫——",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13397,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13398] = {
+		param = "《手到擒來！困難委託輕鬆解決，限時合作9折優惠，機不可失時不再來！》",
+		ship_group = 90115,
+		type = 1,
+		id = 13398,
+		flag = 1,
+		option = {
+			{
+				2,
+				"好……有氣勢的標題"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13399] = {
+		param = "好……有氣勢的標題",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13399,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13400] = {
+		param = "對吧？夠響亮，夠直接，夠吸引目光",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13400,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13401] = {
+		param = "只要能讓更多人點進來，平台就會增加曝光度",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13401,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13402] = {
+		param = "到時候打出名氣指日可待啊！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13402,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13403] = {
+		param = "指揮官覺得這種怎麼樣？",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13403,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13404] = {
+		param = "如果不行……其實我還想了另一種路線~",
+		ship_group = 90115,
+		type = 1,
+		id = 13404,
+		flag = 2,
+		option = {
+			{
+				3,
+				"還有高手？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13405] = {
+		param = "還有高手？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13405,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13406] = {
+		param = "咳咳，另一種是優雅精緻型啦~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13406,
+		flag = 3
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13407] = {
+		param = "標題可以改成《卡薩爾的理財大講堂》",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13407,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13408] = {
+		param = "內容就講委託規劃、收益分配、風險控制，順帶一點貴族生活品味",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13408,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13409] = {
+		param = "虛擬宣傳和實體業務兩邊都要",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13409,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13410] = {
+		param = "連直播選址、背景佈置、潛在利潤，我都可以一起算進去！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13410,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13411] = {
+		param = "指揮官覺得哪一種好些？",
+		ship_group = 90115,
+		type = 1,
+		id = 13411,
+		flag = 3,
+		option = {
+			{
+				4,
+				"雷霆標題型"
+			},
+			{
+				5,
+				"優雅精緻型"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13412] = {
+		param = "感覺用雷霆大標題比較容易吸引目光，製造熱度",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13412,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13413] = {
+		param = "啊哈~我就說這種容易紅嘛！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13413,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13414] = {
+		param = "感覺包裝的優雅精緻度會收穫一部分人的青睞",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13414,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13415] = {
+		param = "先在小圈子打響名氣嗎，有道理！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13415,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13416] = {
+		param = "那就決定用這種了！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13416,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13417] = {
+		param = "明天就正式開始直播，指揮官記得來捧場哦~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13417,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13418] = {
+		param = "指揮官~猜猜我發現了什麼~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13418,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13419] = {
+		param = "21",
+		ship_group = 90115,
+		option = "",
+		type = 4,
+		id = 13419,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13420] = {
+		param = "你的小·金·庫哦~",
+		ship_group = 90115,
+		type = 1,
+		id = 13420,
+		flag = 0,
+		option = {
+			{
+				1,
+				"[驚]"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13421] = {
+		param = "41",
+		ship_group = 0,
+		option = "",
+		type = 4,
+		id = 13421,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13422] = {
+		param = "別緊張別緊張，又不會幹嘛~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13422,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13423] = {
+		param = "稍微看了看資金流動情況就能發現啦",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13423,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13424] = {
+		param = "不過……像這樣只是把錢單純地放在那裡，也太可惜了",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13424,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13425] = {
+		param = "不如有效利用一下，讓錢生錢，你看怎麼樣~",
+		ship_group = 90115,
+		type = 1,
+		id = 13425,
+		flag = 1,
+		option = {
+			{
+				2,
+				"妳的意思是……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13426] = {
+		param = "妳的意思是……想拿這筆錢出去投資？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13426,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13427] = {
+		param = "bingo~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13427,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13428] = {
+		param = "我最近整理了一些在港區內的、適合長期投資的項目",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13428,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13429] = {
+		param = "有幾個很不錯，風險穩，回報也漂亮",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13429,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13430] = {
+		param = "剛好可以用指揮官的小金庫",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13430,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13431] = {
+		param = "先做一部分長期配置，再留一部分應急",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13431,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13432] = {
+		param = "還可以撥一點出來改善生活質量",
+		ship_group = 90115,
+		type = 1,
+		id = 13432,
+		flag = 2,
+		option = {
+			{
+				3,
+				"感覺……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13433] = {
+		param = "我感覺我的存款支撐不了妳做這麼多事……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13433,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13434] = {
+		param = "哎呀，這不是還有我嗎，又不可能只讓你一個人全出~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13434,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13435] = {
+		param = "我的收入就是你的存款，以後共同的收益，完全可以一起統計~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13435,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13436] = {
+		param = "然後我來管理，做一份理財計劃",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13436,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13437] = {
+		param = "畢竟是長期投資，要有足夠的眼光和耐心才行",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13437,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13438] = {
+		param = "當然，會挪出來一部分給指揮官的",
+		ship_group = 90115,
+		type = 1,
+		id = 13438,
+		flag = 3,
+		option = {
+			{
+				4,
+				"妳說的一部分……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13439] = {
+		param = "妳說的一部分是指多少？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13439,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13440] = {
+		param = "想花多少找我直接要就行~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13440,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13441] = {
+		param = "只要能讓指揮官開心，那這錢就是該花的！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13441,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13442] = {
+		param = "啊，不過大手大腳的浪費，以撒錢為樂那種可不行！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13442,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13443] = {
+		param = "從今天開始，我也會好好監督你的！",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13443,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13444] = {
+		param = "在此基礎上，指揮官就等著看自己的存款越來越多吧~",
+		ship_group = 90115,
+		option = "",
+		type = 1,
+		id = 13444,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13445] = {
+		param = "今天這場雪下得不小，有人想要來打雪仗嗎？",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13445,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13446] = {
+		param = "我想來舉辦一場打雪仗比賽，拜託加斯科涅設計了基礎規則",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13446,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13447] = {
+		param = "聽起來跟常規打雪仗不太一樣，可以先講解嗎？",
+		ship_group = 89903,
+		option = "",
+		type = 1,
+		id = 13447,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13448] = {
+		param = "1.每場遊戲時間20分鐘，大家自由組隊，每支小隊不超過五人。",
+		ship_group = 99901,
+		option = "",
+		type = 1,
+		id = 13448,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13449] = {
+		param = "2.場地上存在數個資源點，插上隊伍旗幟佔據資源點達到1分鐘即可得分，最終分數高者勝。",
+		ship_group = 99901,
+		option = "",
+		type = 1,
+		id = 13449,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13450] = {
+		param = "3.只能採用「雪」作為進攻武器，每人受擊5次後必須返回「基地」復活。",
+		ship_group = 99901,
+		option = "",
+		type = 1,
+		id = 13450,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13451] = {
+		param = "除以上基礎規則外，無其他限制條件",
+		ship_group = 99901,
+		option = "",
+		type = 1,
+		id = 13451,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13452] = {
+		param = "對了，我會借來演習使用的感測器作為受擊判定依據，大家貼在身上就行",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13452,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13453] = {
+		param = "貼在身上的話……",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13453,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13454] = {
+		param = "如果我用盾牌擋住了對手丟過來的雪球，就不算被攻擊了？",
+		ship_group = 90116,
+		option = "",
+		type = 1,
+		id = 13454,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13455] = {
+		param = "沒錯，你甚至可以在盾牌上添加反射塗層，把對手的攻擊反彈回去",
+		ship_group = 80504,
+		type = 1,
+		id = 13455,
+		flag = 0,
+		option = {
+			{
+				1,
+				"有點意思"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13456] = {
+		param = "聽起來有點意思",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13456,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13457] = {
+		param = "每個人都可以挖掘自己的可能性，還可以看作是一場趣味演習",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13457,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13458] = {
+		param = "可是只能用雪來攻擊的話，我的小槌就用不了了？",
+		ship_group = 80602,
+		option = "",
+		type = 1,
+		id = 13458,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13459] = {
+		param = "我可以用「雪之魔法」來幫你塑出一柄冰雪小錘哦，呵呵~",
+		ship_group = 80203,
+		option = "",
+		type = 1,
+		id = 13459,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13460] = {
+		param = "好方便的魔法，我們組隊吧！",
+		ship_group = 80602,
+		option = "",
+		type = 1,
+		id = 13460,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13461] = {
+		param = "沒問題♪",
+		ship_group = 80203,
+		option = "",
+		type = 1,
+		id = 13461,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13462] = {
+		param = "那我可以剪除對手們的戰意，讓她們陷入迷惘嗎？",
+		ship_group = 80205,
+		option = "",
+		type = 1,
+		id = 13462,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13463] = {
+		param = "剪除戰意行為不屬於直接進攻，判定為未違反規則",
+		ship_group = 99901,
+		option = "",
+		type = 1,
+		id = 13463,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13464] = {
+		param = "那這麼說，使用幻術也是可以的囉？",
+		ship_group = 81801,
+		option = "",
+		type = 1,
+		id = 13464,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13465] = {
+		param = "讓場地多出來幾個新「據點」的話，似乎也很有趣，呵呵呵~",
+		ship_group = 81801,
+		option = "",
+		type = 1,
+		id = 13465,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13466] = {
+		param = "這種打打殺殺的遊戲，可能不太適合柔弱的人家的說~",
+		ship_group = 80105,
+		option = "",
+		type = 1,
+		id = 13466,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13467] = {
+		param = "不過佩勒厄已經幫忙準備起來了，那我就勉為其難一起玩吧~",
+		ship_group = 80105,
+		option = "",
+		type = 1,
+		id = 13467,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13468] = {
+		param = "想要突破巨大武裝的防線攻擊大膽，確實很困難",
+		ship_group = 90113,
+		option = "",
+		type = 1,
+		id = 13468,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13469] = {
+		param = "但以我們的速度，打敗你並非不可能！",
+		ship_group = 90113,
+		option = "",
+		type = 1,
+		id = 13469,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13470] = {
+		param = "讓大家見識一下空想級的實力吧！<color=#93e9ff>@VivaLaze @Le Fantasque</color>",
+		ship_group = 90113,
+		option = "",
+		type = 1,
+		id = 13470,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13471] = {
+		param = "44",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13471,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13472] = {
+		param = "51",
+		ship_group = 90111,
+		option = "",
+		type = 4,
+		id = 13472,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13473] = {
+		param = "我要睡覺",
+		ship_group = 90111,
+		option = "",
+		type = 1,
+		id = 13473,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13474] = {
+		param = "別這麼說嘛小惡毒~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13474,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13475] = {
+		param = "一起來玩，一定很有趣的！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13475,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13476] = {
+		param = "一起來玩吧！姐姐帶你們贏哦~<color=#93e9ff>@L'Audacieux @Le Terrible @Le.Triomphant</color>",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13476,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13477] = {
+		param = "沒問題，算我一個",
+		ship_group = 80107,
+		option = "",
+		type = 1,
+		id = 13477,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13478] = {
+		param = "雖然沒有嘗試過這種打雪仗，但我會努力的！",
+		ship_group = 80101,
+		option = "",
+		type = 1,
+		id = 13478,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13479] = {
+		param = "抱歉，這幾天輪到我值班，抽不開身",
+		ship_group = 90114,
+		option = "",
+		type = 1,
+		id = 13479,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13480] = {
+		param = "不去，聽起來好麻煩的樣子",
+		ship_group = 90111,
+		option = "",
+		type = 1,
+		id = 13480,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13481] = {
+		param = "好吧好吧，我們會帶著贏下的獎品去犒賞妳們的~",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13481,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13482] = {
+		param = "說起來，優勝者獎品是什麼？",
+		ship_group = 80110,
+		type = 1,
+		id = 13482,
+		flag = 1,
+		option = {
+			{
+				2,
+				"讓我猜猜……"
+			},
+			{
+				3,
+				"我知道？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13483] = {
+		param = "讓我猜猜……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13483,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13484] = {
+		param = "我知道了！獎品是指揮官！",
+		ship_group = 80801,
+		option = "",
+		type = 1,
+		id = 13484,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13485] = {
+		param = "我知道？獎品不會跟我有關吧……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13485,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13486] = {
+		param = "聰明！指揮官已經學會搶答了！",
+		ship_group = 80504,
+		option = "",
+		type = 1,
+		id = 13486,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13487] = {
+		param = "諾曼第之前來找我討論過，想讓我製作一些蒙布朗當作獎品",
+		ship_group = 90401,
+		option = "",
+		type = 1,
+		id = 13487,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13488] = {
+		param = "我提議如果獎品蒙布朗的製作者是指揮官，絕對會更有吸引力",
+		ship_group = 90401,
+		option = "",
+		type = 1,
+		id = 13488,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13489] = {
+		param = "就是不知道指揮官有沒有時間？",
+		ship_group = 90401,
+		type = 1,
+		id = 13489,
+		flag = 0,
+		option = {
+			{
+				4,
+				"沒問題"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13490] = {
+		param = "沒問題，我有空",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13490,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13491] = {
+		param = "獎品是美味的蒙布朗……等等，指揮官做的？",
+		ship_group = 90111,
+		option = "",
+		type = 1,
+		id = 13491,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13492] = {
+		param = "五人小隊……空想組應該剛好還差一人",
+		ship_group = 90111,
+		option = "",
+		type = 1,
+		id = 13492,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13493] = {
+		param = "讓大家見識一下空想級的實力吧！<color=#93e9ff>@VivaLaze @Le Fantasque</color>",
+		ship_group = 90111,
+		option = "",
+		type = 1,
+		id = 13493,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13494] = {
+		param = "好耶！看姐姐我是如何在暴風雪中保護惡毒妹妹的！",
+		ship_group = 80110,
+		option = "",
+		type = 1,
+		id = 13494,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13495] = {
+		param = "「除以上基礎規則外，無其他限制條件」……意思是對參與者方面也無限制吧？",
+		ship_group = 80202,
+		option = "",
+		type = 1,
+		id = 13495,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13496] = {
+		param = "這麼說，可以邀請指揮官來提供場外戰術支援？",
+		ship_group = 80202,
+		option = "",
+		type = 1,
+		id = 13496,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13497] = {
+		param = "居然直接說出來了……我還打算偷偷找指揮官支援的",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13497,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13498] = {
+		param = "41",
+		ship_group = 80110,
+		option = "",
+		type = 4,
+		id = 13498,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13499] = {
+		param = "41",
+		ship_group = 90104,
+		option = "",
+		type = 4,
+		id = 13499,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13500] = {
+		param = "41",
+		ship_group = 99901,
+		type = 4,
+		id = 13500,
+		flag = 4,
+		option = {
+			{
+				5,
+				"[驚]"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13501] = {
+		param = "41",
+		ship_group = 0,
+		option = "",
+		type = 4,
+		id = 13501,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13502] = {
+		param = "妳們先聊，我先去找敦克爾克學做蒙布朗",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13502,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13503] = {
+		param = "沒問題，我現在正好有空哦~",
+		ship_group = 90401,
+		option = "",
+		type = 1,
+		id = 13503,
+		flag = 5
 	}
 end)()

@@ -61,8 +61,11 @@ pg.activity_banner.get_id_list_by_type = {
 	[2] = {
 		1,
 		2,
+		3,
+		4,
+		5,
+		6,
 		7,
-		8,
 		9,
 		1000,
 		1001,
@@ -91,10 +94,7 @@ pg.activity_banner.get_id_list_by_type = {
 		1064
 	},
 	[3] = {
-		3,
-		4,
-		5,
-		6,
+		8,
 		301,
 		302
 	},
@@ -143,52 +143,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					17
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
 					24
-				},
-				{
-					23,
-					59,
-					59
-				}
-			}
-		}
-	}
-	pg.base.activity_banner[2] = {
-		time = "stop",
-		type = 2,
-		id = 2,
-		pic = "temp2",
-		param = {
-			"scene get boat",
-			{
-				projectName = "new",
-				page = 1
-			}
-		}
-	}
-	pg.base.activity_banner[3] = {
-		param = "7308",
-		type = 3,
-		id = 3,
-		pic = "temp3",
-		time = {
-			{
-				{
-					2026,
-					12,
-					17
 				},
 				{
 					0,
@@ -200,7 +155,7 @@ pg.base.activity_banner = {}
 				{
 					2027,
 					1,
-					6
+					13
 				},
 				{
 					23,
@@ -210,17 +165,23 @@ pg.base.activity_banner = {}
 			}
 		}
 	}
-	pg.base.activity_banner[4] = {
-		param = "51695",
-		type = 3,
-		id = 4,
-		pic = "temp4",
+	pg.base.activity_banner[2] = {
+		type = 2,
+		id = 2,
+		pic = "temp2",
+		param = {
+			"scene get boat",
+			{
+				projectName = "new",
+				page = 1
+			}
+		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					17
+					24
 				},
 				{
 					0,
@@ -235,24 +196,29 @@ pg.base.activity_banner = {}
 					14
 				},
 				{
-					14,
-					59,
-					59
+					15,
+					0,
+					0
 				}
 			}
 		}
 	}
-	pg.base.activity_banner[5] = {
-		param = "51698",
-		type = 3,
-		id = 5,
-		pic = "temp5",
+	pg.base.activity_banner[3] = {
+		type = 2,
+		id = 3,
+		pic = "temp3",
+		param = {
+			"scene charge",
+			{
+				wrap = 4
+			}
+		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					17
+					24
 				},
 				{
 					0,
@@ -262,9 +228,83 @@ pg.base.activity_banner = {}
 			},
 			{
 				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[4] = {
+		type = 2,
+		id = 4,
+		pic = "temp4",
+		param = {
+			"scene core activity",
+			{
+				coreName = "BlackSunCoreActivityUI"
+			}
+		},
+		time = {
+			{
+				{
 					2026,
 					12,
 					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					15,
+					0,
+					0
+				}
+			}
+		}
+	}
+	pg.base.activity_banner[5] = {
+		type = 2,
+		id = 5,
+		pic = "temp5",
+		param = {
+			"scene charge",
+			{
+				wrap = 4
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
 				},
 				{
 					23,
@@ -275,16 +315,22 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[6] = {
-		param = "51085",
-		type = 3,
+		type = 2,
 		id = 6,
 		pic = "temp6",
+		param = {
+			"scene shop",
+			{
+				warp = 5,
+				type = "skin"
+			}
+		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					17
+					24
 				},
 				{
 					0,
@@ -307,31 +353,21 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[7] = {
-		time = "stop",
 		type = 2,
 		id = 7,
 		pic = "temp7",
 		param = {
-			"scene level",
+			"scene charge",
 			{
-				open_remaster = true,
-				isSP = false
+				wrap = 2
 			}
-		}
-	}
-	pg.base.activity_banner[8] = {
-		type = 2,
-		id = 8,
-		pic = "temp8",
-		param = {
-			"crusing"
 		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					1
+					24
 				},
 				{
 					0,
@@ -341,9 +377,9 @@ pg.base.activity_banner = {}
 			},
 			{
 				{
-					2026,
-					12,
-					30
+					2027,
+					1,
+					13
 				},
 				{
 					23,
@@ -353,16 +389,69 @@ pg.base.activity_banner = {}
 			}
 		}
 	}
+	pg.base.activity_banner[8] = {
+		param = "51226",
+		type = 3,
+		id = 8,
+		pic = "temp8",
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					14
+				},
+				{
+					15,
+					0,
+					0
+				}
+			}
+		}
+	}
 	pg.base.activity_banner[9] = {
-		time = "stop",
 		type = 2,
 		id = 9,
 		pic = "temp9",
 		param = {
-			"scene equip",
+			"scene court yard"
+		},
+		time = {
 			{
-				designPage = 2,
-				warp = "WARP_TO_DESIGN"
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		}
 	}
@@ -397,7 +486,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					3
+					24
 				},
 				{
 					0,
@@ -407,9 +496,9 @@ pg.base.activity_banner = {}
 			},
 			{
 				{
-					2026,
-					12,
-					16
+					2027,
+					1,
+					13
 				},
 				{
 					23,
@@ -499,10 +588,35 @@ pg.base.activity_banner = {}
 	}
 	pg.base.activity_banner[104] = {
 		param = "拐杖糖|據說最原始的拐杖糖是白色的呢。<color=#6dd329>（提高經驗加成5%，持續60分鐘）</color>",
-		time = "stop",
 		type = 10,
 		id = 104,
-		pic = "christmas"
+		pic = "christmas",
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					7
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
 	}
 	pg.base.activity_banner[105] = {
 		param = "餃子|廣受歡迎的傳統特色食物！<color=#6dd329>（提高經驗加成5%，持續60分鐘）</color>",
@@ -513,10 +627,35 @@ pg.base.activity_banner = {}
 	}
 	pg.base.activity_banner[198] = {
 		param = "",
-		time = "stop",
 		type = 13,
 		id = 198,
-		pic = "christmas"
+		pic = "christmas",
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					7
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
 	}
 	pg.base.activity_banner[199] = {
 		param = "",
@@ -534,7 +673,7 @@ pg.base.activity_banner = {}
 	}
 	pg.base.activity_banner[201] = {
 		param = "",
-		time = "always",
+		time = "stop",
 		type = 13,
 		id = 201,
 		pic = "autumn"

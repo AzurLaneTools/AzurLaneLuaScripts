@@ -673,6 +673,11 @@ pg.activity_ins_template.all = {
 	681,
 	682,
 	683,
+	684,
+	685,
+	686,
+	687,
+	688,
 	20001,
 	20002,
 	20004,
@@ -688,7 +693,8 @@ pg.activity_ins_template.all = {
 	20015,
 	20016,
 	20017,
-	20018
+	20018,
+	20019
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_template = {}
@@ -29091,6 +29097,146 @@ end)()
 		time_persist = {},
 		npc_discuss_persist = {}
 	}
+	pg.base.activity_ins_template[684] = {
+		ship_group = 80110,
+		name = "Le Fantasque",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "kongxiang",
+		id = 684,
+		group_id = 684,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
+			},
+			{
+				11,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[685] = {
+		ship_group = 80205,
+		name = "Georges Leygues",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "qiaozhilaige",
+		id = 685,
+		group_id = 685,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				25
+			},
+			{
+				15,
+				0,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[686] = {
+		ship_group = 80504,
+		name = "Normandie",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "nuomandi",
+		id = 686,
+		group_id = 686,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
+			},
+			{
+				19,
+				36,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[687] = {
+		ship_group = 90115,
+		name = "Cassard",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "kasaer",
+		id = 687,
+		group_id = 687,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				26
+			},
+			{
+				17,
+				42,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[688] = {
+		ship_group = 90116,
+		name = "Chevalier Paul",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "qishibaoluo",
+		id = 688,
+		group_id = 688,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				27
+			},
+			{
+				19,
+				50,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
 	pg.base.activity_ins_template[20001] = {
 		ship_group = 0,
 		name = "",
@@ -29529,6 +29675,34 @@ end)()
 				2026,
 				12,
 				3
+			},
+			{
+				14,
+				0,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[20019] = {
+		ship_group = 0,
+		name = "",
+		type = 2,
+		picture_persist = "",
+		title = "【港區訪談】讀者來信公開！",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "",
+		id = 20019,
+		group_id = 20019,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
 			},
 			{
 				14,

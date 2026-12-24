@@ -89,6 +89,7 @@ pg.equip_skin_theme_template.all = {
 	90,
 	91,
 	92,
+	93,
 	101,
 	102,
 	103,
@@ -2065,6 +2066,30 @@ pg.base.equip_skin_theme_template = {}
 			4490,
 			4491,
 			4492
+		}
+	}
+	pg.base.equip_skin_theme_template[93] = {
+		id = 93,
+		name = "浪漫心意",
+		ids = {
+			4493,
+			4494,
+			4495,
+			4496,
+			4497,
+			4498,
+			4499,
+			4500,
+			4501,
+			4502,
+			4503,
+			4504,
+			4505,
+			4506,
+			4507,
+			4508,
+			4509,
+			4510
 		}
 	}
 	pg.base.equip_skin_theme_template[101] = {

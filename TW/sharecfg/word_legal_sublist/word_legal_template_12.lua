@@ -284,6 +284,16 @@ end
 temp()
 
 temp = function()
+	uv0["空"] = {
+		["想"] = {
+			this = true
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["吉"] = {
 		["尚"] = {
 			this = true
@@ -304,6 +314,25 @@ temp = function()
 						}
 					}
 				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
+	uv0["喬"] = {
+		["治"] = {
+			["·"] = {
+				["萊"] = {
+					["格"] = {
+						this = true
+					}
+				}
+			},
+			["亞"] = {
+				this = true
 			}
 		}
 	}
@@ -414,34 +443,6 @@ temp = function()
 							}
 						}
 					}
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["敦"] = {
-		["克"] = {
-			["爾"] = {
-				["克"] = {
-					this = true
-				}
-			}
-		}
-	}
-end
-
-temp()
-
-temp = function()
-	uv0["讓"] = {
-		["·"] = {
-			["巴"] = {
-				["爾"] = {
-					this = true
 				}
 			}
 		}

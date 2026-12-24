@@ -638,6 +638,7 @@ pg.ship_data_group.all = {
 	701,
 	745,
 	637,
+	770,
 	347,
 	522,
 	523,
@@ -645,6 +646,7 @@ pg.ship_data_group.all = {
 	454,
 	603,
 	702,
+	771,
 	600,
 	643,
 	700,
@@ -652,6 +654,7 @@ pg.ship_data_group.all = {
 	453,
 	602,
 	641,
+	769,
 	699,
 	744,
 	458,
@@ -661,6 +664,7 @@ pg.ship_data_group.all = {
 	351,
 	452,
 	457,
+	772,
 	601,
 	645,
 	646,
@@ -669,6 +673,7 @@ pg.ship_data_group.all = {
 	556,
 	481,
 	653,
+	773,
 	456,
 	598,
 	524,
@@ -880,7 +885,8 @@ pg.ship_data_group.all = {
 	30060,
 	30061,
 	30063,
-	30065
+	30065,
+	30069
 }
 pg.ship_data_group.get_id_list_by_group_type = {
 	[10000] = {
@@ -2908,6 +2914,9 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	[80109] = {
 		637
 	},
+	[80110] = {
+		770
+	},
 	[80201] = {
 		349
 	},
@@ -2919,6 +2928,9 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	},
 	[80204] = {
 		702
+	},
+	[80205] = {
+		771
 	},
 	[80301] = {
 		600
@@ -2940,6 +2952,9 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	},
 	[80503] = {
 		641
+	},
+	[80504] = {
+		769
 	},
 	[80601] = {
 		699
@@ -3006,6 +3021,12 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	},
 	[90114] = {
 		653
+	},
+	[90115] = {
+		772
+	},
+	[90116] = {
+		773
 	},
 	[90201] = {
 		456
@@ -3258,6 +3279,9 @@ pg.ship_data_group.get_id_list_by_group_type = {
 	},
 	[970510] = {
 		30057
+	},
+	[970511] = {
+		30069
 	},
 	[970601] = {
 		30006
@@ -4151,6 +4175,7 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		701,
 		745,
 		637,
+		770,
 		347,
 		522,
 		523,
@@ -4158,6 +4183,7 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		454,
 		603,
 		702,
+		771,
 		600,
 		643,
 		700,
@@ -4165,6 +4191,7 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		453,
 		602,
 		641,
+		769,
 		699,
 		744,
 		458,
@@ -4174,6 +4201,7 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		351,
 		452,
 		457,
+		772,
 		601,
 		645,
 		646,
@@ -4182,6 +4210,7 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		556,
 		481,
 		653,
+		773,
 		456,
 		598,
 		524,
@@ -4399,7 +4428,8 @@ pg.ship_data_group.get_id_list_by_handbook_type = {
 		30060,
 		30061,
 		30063,
-		30065
+		30065,
+		30069
 	}
 }
 pg.base = pg.base or {}
@@ -7188,7 +7218,7 @@ pg.base.ship_data_group = {}
 		trans_type = 0,
 		handbook_type = 0,
 		redirect_id = 101,
-		trans_skin = 0,
+		trans_skin = 102139,
 		hide = 0,
 		group_type = 10213,
 		index_id = 63,
@@ -7202,8 +7232,17 @@ pg.base.ship_data_group = {}
 			"B",
 			"C"
 		},
-		trans_radar_chart = {},
-		trans_skill = {},
+		trans_radar_chart = {
+			"B",
+			"E",
+			"E",
+			"B",
+			"A",
+			"B"
+		},
+		trans_skill = {
+			153130
+		},
 		description = {
 			{
 				"進行輕型艦建造",
@@ -31538,6 +31577,38 @@ end)()
 			}
 		}
 	}
+	pg.base.ship_data_group[770] = {
+		nationality = 8,
+		type = 1,
+		trans_type = 0,
+		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80110,
+		index_id = 637,
+		code = 770,
+		share_group_id = {},
+		property_hexagon = {
+			"A",
+			"B",
+			"E",
+			"A",
+			"D",
+			"D"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"限時活動：致我的主角",
+				{
+					""
+				},
+				0
+			}
+		}
+	}
 	pg.base.ship_data_group[347] = {
 		nationality = 8,
 		type = 1,
@@ -31547,7 +31618,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80101,
-		index_id = 637,
+		index_id = 638,
 		code = 347,
 		share_group_id = {},
 		property_hexagon = {
@@ -31599,7 +31670,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80107,
-		index_id = 638,
+		index_id = 639,
 		code = 522,
 		share_group_id = {},
 		property_hexagon = {
@@ -31642,7 +31713,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80108,
-		index_id = 639,
+		index_id = 640,
 		code = 523,
 		share_group_id = {},
 		property_hexagon = {
@@ -31685,7 +31756,7 @@ end)()
 		trans_skin = 802019,
 		hide = 0,
 		group_type = 80201,
-		index_id = 640,
+		index_id = 641,
 		code = 349,
 		share_group_id = {},
 		property_hexagon = {
@@ -31726,7 +31797,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80202,
-		index_id = 641,
+		index_id = 642,
 		code = 454,
 		share_group_id = {},
 		property_hexagon = {
@@ -31769,7 +31840,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80203,
-		index_id = 642,
+		index_id = 643,
 		code = 603,
 		share_group_id = {},
 		property_hexagon = {
@@ -31801,7 +31872,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80204,
-		index_id = 643,
+		index_id = 644,
 		code = 702,
 		share_group_id = {},
 		property_hexagon = {
@@ -31824,6 +31895,38 @@ end)()
 			}
 		}
 	}
+	pg.base.ship_data_group[771] = {
+		nationality = 8,
+		type = 2,
+		trans_type = 0,
+		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80205,
+		index_id = 645,
+		code = 771,
+		share_group_id = {},
+		property_hexagon = {
+			"B",
+			"B",
+			"E",
+			"B",
+			"C",
+			"B"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"限時活動：致我的主角",
+				{
+					""
+				},
+				0
+			}
+		}
+	}
 	pg.base.ship_data_group[600] = {
 		nationality = 8,
 		type = 3,
@@ -31833,7 +31936,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80301,
-		index_id = 644,
+		index_id = 646,
 		code = 600,
 		share_group_id = {},
 		property_hexagon = {
@@ -31865,7 +31968,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80302,
-		index_id = 645,
+		index_id = 647,
 		code = 643,
 		share_group_id = {},
 		property_hexagon = {
@@ -31897,7 +32000,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80303,
-		index_id = 646,
+		index_id = 648,
 		code = 700,
 		share_group_id = {},
 		property_hexagon = {
@@ -31929,7 +32032,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80401,
-		index_id = 647,
+		index_id = 649,
 		code = 698,
 		share_group_id = {},
 		property_hexagon = {
@@ -31961,7 +32064,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80501,
-		index_id = 648,
+		index_id = 650,
 		code = 453,
 		share_group_id = {},
 		property_hexagon = {
@@ -32004,7 +32107,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80502,
-		index_id = 649,
+		index_id = 651,
 		code = 602,
 		share_group_id = {},
 		property_hexagon = {
@@ -32036,7 +32139,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80503,
-		index_id = 650,
+		index_id = 652,
 		code = 641,
 		share_group_id = {},
 		property_hexagon = {
@@ -32059,6 +32162,38 @@ end)()
 			}
 		}
 	}
+	pg.base.ship_data_group[769] = {
+		nationality = 8,
+		type = 5,
+		trans_type = 0,
+		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 80504,
+		index_id = 653,
+		code = 769,
+		share_group_id = {},
+		property_hexagon = {
+			"S",
+			"E",
+			"E",
+			"C",
+			"D",
+			"A"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"限時活動：致我的主角",
+				{
+					""
+				},
+				0
+			}
+		}
+	}
 	pg.base.ship_data_group[699] = {
 		nationality = 8,
 		type = 6,
@@ -32068,7 +32203,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80601,
-		index_id = 651,
+		index_id = 654,
 		code = 699,
 		share_group_id = {},
 		property_hexagon = {
@@ -32100,7 +32235,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80602,
-		index_id = 652,
+		index_id = 655,
 		code = 744,
 		share_group_id = {},
 		property_hexagon = {
@@ -32132,7 +32267,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80701,
-		index_id = 653,
+		index_id = 656,
 		code = 458,
 		share_group_id = {},
 		property_hexagon = {
@@ -32174,7 +32309,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80702,
-		index_id = 654,
+		index_id = 657,
 		code = 599,
 		share_group_id = {},
 		property_hexagon = {
@@ -32206,7 +32341,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 80801,
-		index_id = 655,
+		index_id = 658,
 		code = 350,
 		share_group_id = {},
 		property_hexagon = {
@@ -32249,7 +32384,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 81801,
-		index_id = 656,
+		index_id = 659,
 		code = 743,
 		share_group_id = {},
 		property_hexagon = {
@@ -32281,7 +32416,7 @@ end)()
 		trans_skin = 901019,
 		hide = 0,
 		group_type = 90101,
-		index_id = 657,
+		index_id = 660,
 		code = 351,
 		share_group_id = {},
 		property_hexagon = {
@@ -32333,7 +32468,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90102,
-		index_id = 658,
+		index_id = 661,
 		code = 452,
 		share_group_id = {},
 		property_hexagon = {
@@ -32376,7 +32511,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90103,
-		index_id = 659,
+		index_id = 662,
 		code = 457,
 		share_group_id = {},
 		property_hexagon = {
@@ -32410,6 +32545,38 @@ end)()
 			}
 		}
 	}
+	pg.base.ship_data_group[772] = {
+		nationality = 9,
+		type = 1,
+		trans_type = 0,
+		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90115,
+		index_id = 663,
+		code = 772,
+		share_group_id = {},
+		property_hexagon = {
+			"A",
+			"C",
+			"E",
+			"A",
+			"D",
+			"D"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"限時活動：致我的主角",
+				{
+					""
+				},
+				0
+			}
+		}
+	}
 	pg.base.ship_data_group[601] = {
 		nationality = 9,
 		type = 1,
@@ -32419,7 +32586,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90104,
-		index_id = 660,
+		index_id = 664,
 		code = 601,
 		share_group_id = {},
 		property_hexagon = {
@@ -32451,7 +32618,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90105,
-		index_id = 661,
+		index_id = 665,
 		code = 645,
 		share_group_id = {},
 		property_hexagon = {
@@ -32483,7 +32650,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90106,
-		index_id = 662,
+		index_id = 666,
 		code = 646,
 		share_group_id = {},
 		property_hexagon = {
@@ -32515,7 +32682,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90107,
-		index_id = 663,
+		index_id = 667,
 		code = 642,
 		share_group_id = {},
 		property_hexagon = {
@@ -32547,7 +32714,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90111,
-		index_id = 664,
+		index_id = 668,
 		code = 394,
 		share_group_id = {
 			90112
@@ -32601,7 +32768,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90113,
-		index_id = 665,
+		index_id = 669,
 		code = 556,
 		share_group_id = {},
 		property_hexagon = {
@@ -32633,7 +32800,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90112,
-		index_id = 666,
+		index_id = 670,
 		code = 481,
 		share_group_id = {
 			90111
@@ -32677,7 +32844,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90114,
-		index_id = 667,
+		index_id = 671,
 		code = 653,
 		share_group_id = {},
 		property_hexagon = {
@@ -32700,6 +32867,38 @@ end)()
 			}
 		}
 	}
+	pg.base.ship_data_group[773] = {
+		nationality = 9,
+		type = 1,
+		trans_type = 0,
+		handbook_type = 0,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 90116,
+		index_id = 672,
+		code = 773,
+		share_group_id = {},
+		property_hexagon = {
+			"A",
+			"C",
+			"E",
+			"A",
+			"D",
+			"D"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"限時活動：致我的主角",
+				{
+					""
+				},
+				0
+			}
+		}
+	}
 	pg.base.ship_data_group[456] = {
 		nationality = 9,
 		type = 2,
@@ -32709,7 +32908,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90201,
-		index_id = 668,
+		index_id = 673,
 		code = 456,
 		share_group_id = {},
 		property_hexagon = {
@@ -32751,7 +32950,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90202,
-		index_id = 669,
+		index_id = 674,
 		code = 598,
 		share_group_id = {},
 		property_hexagon = {
@@ -32783,7 +32982,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90301,
-		index_id = 670,
+		index_id = 675,
 		code = 524,
 		share_group_id = {},
 		property_hexagon = {
@@ -32815,7 +33014,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90302,
-		index_id = 671,
+		index_id = 676,
 		code = 455,
 		share_group_id = {},
 		property_hexagon = {
@@ -32858,7 +33057,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90303,
-		index_id = 672,
+		index_id = 677,
 		code = 654,
 		share_group_id = {},
 		property_hexagon = {
@@ -32890,7 +33089,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90401,
-		index_id = 673,
+		index_id = 678,
 		code = 352,
 		share_group_id = {},
 		property_hexagon = {
@@ -32933,7 +33132,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90402,
-		index_id = 674,
+		index_id = 679,
 		code = 652,
 		share_group_id = {},
 		property_hexagon = {
@@ -32965,7 +33164,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90501,
-		index_id = 675,
+		index_id = 680,
 		code = 353,
 		share_group_id = {},
 		property_hexagon = {
@@ -33017,7 +33216,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90502,
-		index_id = 676,
+		index_id = 681,
 		code = 604,
 		share_group_id = {},
 		property_hexagon = {
@@ -33049,7 +33248,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90503,
-		index_id = 677,
+		index_id = 682,
 		code = 418,
 		share_group_id = {
 			99901
@@ -33094,7 +33293,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 90701,
-		index_id = 678,
+		index_id = 683,
 		code = 555,
 		share_group_id = {},
 		property_hexagon = {
@@ -33126,7 +33325,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 110101,
-		index_id = 679,
+		index_id = 684,
 		code = 687,
 		share_group_id = {},
 		property_hexagon = {
@@ -33158,7 +33357,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 110201,
-		index_id = 680,
+		index_id = 685,
 		code = 686,
 		share_group_id = {},
 		property_hexagon = {
@@ -33190,7 +33389,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960001,
-		index_id = 681,
+		index_id = 686,
 		code = 571,
 		share_group_id = {},
 		property_hexagon = {
@@ -33222,7 +33421,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960002,
-		index_id = 682,
+		index_id = 687,
 		code = 613,
 		share_group_id = {},
 		property_hexagon = {
@@ -33265,7 +33464,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960003,
-		index_id = 683,
+		index_id = 688,
 		code = 610,
 		share_group_id = {},
 		property_hexagon = {
@@ -33308,7 +33507,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960004,
-		index_id = 684,
+		index_id = 689,
 		code = 611,
 		share_group_id = {},
 		property_hexagon = {
@@ -33351,7 +33550,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960005,
-		index_id = 685,
+		index_id = 690,
 		code = 614,
 		share_group_id = {},
 		property_hexagon = {
@@ -33394,7 +33593,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960006,
-		index_id = 686,
+		index_id = 691,
 		code = 612,
 		share_group_id = {},
 		property_hexagon = {
@@ -33436,7 +33635,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960007,
-		index_id = 687,
+		index_id = 692,
 		code = 664,
 		share_group_id = {},
 		property_hexagon = {
@@ -33479,7 +33678,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960008,
-		index_id = 688,
+		index_id = 693,
 		code = 665,
 		share_group_id = {},
 		property_hexagon = {
@@ -33522,7 +33721,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960009,
-		index_id = 689,
+		index_id = 694,
 		code = 666,
 		share_group_id = {},
 		property_hexagon = {
@@ -33565,7 +33764,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960010,
-		index_id = 690,
+		index_id = 695,
 		code = 667,
 		share_group_id = {},
 		property_hexagon = {
@@ -33608,7 +33807,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960011,
-		index_id = 691,
+		index_id = 696,
 		code = 668,
 		share_group_id = {},
 		property_hexagon = {
@@ -33650,7 +33849,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960012,
-		index_id = 692,
+		index_id = 697,
 		code = 709,
 		share_group_id = {},
 		property_hexagon = {
@@ -33693,7 +33892,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960013,
-		index_id = 693,
+		index_id = 698,
 		code = 710,
 		share_group_id = {},
 		property_hexagon = {
@@ -33736,7 +33935,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960014,
-		index_id = 694,
+		index_id = 699,
 		code = 711,
 		share_group_id = {},
 		property_hexagon = {
@@ -33779,7 +33978,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960015,
-		index_id = 695,
+		index_id = 700,
 		code = 712,
 		share_group_id = {},
 		property_hexagon = {
@@ -33822,7 +34021,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960016,
-		index_id = 696,
+		index_id = 701,
 		code = 713,
 		share_group_id = {},
 		property_hexagon = {
@@ -33864,7 +34063,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960017,
-		index_id = 697,
+		index_id = 702,
 		code = 763,
 		share_group_id = {},
 		property_hexagon = {
@@ -33887,6 +34086,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.ship_data_group[762] = {
 		nationality = 96,
 		type = 22,
@@ -33896,7 +34097,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960018,
-		index_id = 698,
+		index_id = 703,
 		code = 762,
 		share_group_id = {},
 		property_hexagon = {
@@ -33928,7 +34129,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960019,
-		index_id = 699,
+		index_id = 704,
 		code = 764,
 		share_group_id = {},
 		property_hexagon = {
@@ -33960,7 +34161,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960020,
-		index_id = 700,
+		index_id = 705,
 		code = 760,
 		share_group_id = {},
 		property_hexagon = {
@@ -33992,7 +34193,7 @@ end)()
 		trans_skin = 0,
 		hide = 0,
 		group_type = 960021,
-		index_id = 701,
+		index_id = 706,
 		code = 761,
 		share_group_id = {},
 		property_hexagon = {
@@ -34047,8 +34248,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.ship_data_group[10062] = {
 		nationality = 106,
 		type = 5,
@@ -37177,6 +37376,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.ship_data_group[20029] = {
 		nationality = 3,
 		type = 2,
@@ -37352,8 +37553,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.ship_data_group[20034] = {
 		nationality = 3,
 		type = 5,
@@ -40009,6 +40208,38 @@ end)()
 		description = {
 			{
 				"限時活動：幽影迷城",
+				{
+					""
+				},
+				0
+			}
+		}
+	}
+	pg.base.ship_data_group[30069] = {
+		nationality = 97,
+		type = 5,
+		trans_type = 0,
+		handbook_type = 3,
+		redirect_id = 101,
+		trans_skin = 0,
+		hide = 0,
+		group_type = 970511,
+		index_id = 30069,
+		code = 30069,
+		share_group_id = {},
+		property_hexagon = {
+			"S",
+			"E",
+			"E",
+			"C",
+			"D",
+			"A"
+		},
+		trans_radar_chart = {},
+		trans_skill = {},
+		description = {
+			{
+				"限時活動：致我的主角",
 				{
 					""
 				},

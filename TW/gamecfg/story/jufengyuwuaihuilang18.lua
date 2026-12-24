@@ -168,7 +168,7 @@ return {
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "對，它之前以表面威脅的姿態實際幫助我們實際度過了一次危機。",
+			say = "對，它之前以表面威脅的姿態實際幫助我們度過了一次危機。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

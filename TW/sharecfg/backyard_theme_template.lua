@@ -129,7 +129,8 @@ pg.backyard_theme_template.all = {
 	143,
 	144,
 	145,
-	146
+	146,
+	147
 }
 pg.base = pg.base or {}
 pg.base.backyard_theme_template = {}
@@ -5443,6 +5444,50 @@ end)()
 			346120,
 			346121,
 			346122
+		}
+	}
+	pg.base.backyard_theme_template[147] = {
+		Cfg_1 = 5,
+		name = "超頻派對",
+		desc = "加入熱力全開的超頻派對，在電音與歡呼交織的氛圍中盡情舞動吧~",
+		deblocking = 1,
+		new = 1,
+		hot = 1,
+		Cfg_2 = 8,
+		is_view = 1,
+		discount = 0,
+		order = 147,
+		id = 147,
+		icon = "cp2themeicon",
+		comfortable = 0,
+		discount_time = "",
+		ids = {
+			347001,
+			347002,
+			347101,
+			347102,
+			347103,
+			347104,
+			347105,
+			347106,
+			347107,
+			347108,
+			347109,
+			347110,
+			347111,
+			347112,
+			347113,
+			347114,
+			347115,
+			347116,
+			347117,
+			347118,
+			347119,
+			347301,
+			347302,
+			347303,
+			347304,
+			347305
 		}
 	}
 end)()

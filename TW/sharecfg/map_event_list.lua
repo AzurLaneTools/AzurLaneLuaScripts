@@ -279,6 +279,7 @@ pg.map_event_list.all = {
 	2020003,
 	2020004,
 	2020041,
+	2080041,
 	2100243,
 	2100244,
 	2100245,
@@ -4837,6 +4838,17 @@ end)()
 			"helpbg/battle_doa"
 		}
 	}
+	pg.base.map_event_list[2080041] = {
+		help_open = 0,
+		chapter_id = 2080041,
+		event_list = {
+			936
+		},
+		event_list_loop = {
+			936
+		},
+		help_pictures = {}
+	}
 	pg.base.map_event_list[2100243] = {
 		help_open = 1,
 		chapter_id = 2100243,
@@ -5224,6 +5236,8 @@ end)()
 			"helpbg/battle_dexiv3_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.map_event_list[2100304] = {
 		help_open = 0,
 		chapter_id = 2100304,
@@ -5237,8 +5251,6 @@ end)()
 			"helpbg/battle_dexiv3_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.map_event_list[2100305] = {
 		help_open = 0,
 		chapter_id = 2100305,
@@ -6661,6 +6673,8 @@ end)()
 			"helpbg/coastalgun_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.map_event_list[2200083] = {
 		help_open = 0,
 		chapter_id = 2200083,
@@ -6671,8 +6685,6 @@ end)()
 			"helpbg/coastalgun_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.map_event_list[2200084] = {
 		help_open = 0,
 		chapter_id = 2200084,

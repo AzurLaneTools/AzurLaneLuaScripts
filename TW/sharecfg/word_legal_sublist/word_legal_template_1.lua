@@ -152,6 +152,9 @@ temp = function()
 						this = true
 					}
 				}
+			},
+			["爾"] = {
+				this = true
 			}
 		},
 		["律"] = {
@@ -346,6 +349,17 @@ temp = function()
 							["排"] = {
 								["）"] = {
 									this = true
+								}
+							}
+						}
+					},
+					["·"] = {
+						M = {
+							E = {
+								T = {
+									A = {
+										this = true
+									}
 								}
 							}
 						}

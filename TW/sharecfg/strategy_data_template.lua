@@ -178,6 +178,7 @@ pg.strategy_data_template.all = {
 	10031,
 	10032,
 	10033,
+	80110,
 	200000,
 	200003,
 	200006,
@@ -390,6 +391,11 @@ pg.strategy_data_template.all = {
 	201928,
 	201935,
 	201940,
+	201983,
+	201985,
+	201986,
+	201987,
+	201988,
 	205001,
 	205002,
 	205003,
@@ -2381,6 +2387,19 @@ end)()
 		icon = "10033",
 		arg = {}
 	}
+	pg.base.strategy_data_template[80110] = {
+		buff_id = 153219,
+		name = "空想故事會",
+		desc = "下一場戰鬥，先鋒艦隊機動屬性提高40%，炮擊屬性降低8%",
+		type = 11,
+		iconSize = "",
+		buff_type = 0,
+		id = 80110,
+		icon = "80110",
+		arg = {
+			80110
+		}
+	}
 	pg.base.strategy_data_template[200000] = {
 		buff_id = 200000,
 		name = "飛空戰艦支援",
@@ -2656,6 +2675,8 @@ end)()
 		icon = "200081",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[200082] = {
 		buff_id = 0,
 		name = "失落之都",
@@ -2667,8 +2688,6 @@ end)()
 		icon = "200082",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[200083] = {
 		buff_id = 0,
 		name = "核心之所",
@@ -3830,6 +3849,8 @@ META角色只會根據侵蝕等級提升自己造成的傷害，不受負面效�
 		icon = "201193",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[201194] = {
 		buff_id = 201194,
 		name = "ID-50-飛劍龍",
@@ -3841,8 +3862,6 @@ META角色只會根據侵蝕等級提升自己造成的傷害，不受負面效�
 		icon = "201194",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[201197] = {
 		buff_id = 201197,
 		name = "永恆之星",
@@ -4957,6 +4976,70 @@ META單位受到的效果有所不同，每有一層【污染】，其<color=#92
 		icon = "200908",
 		arg = {}
 	}
+	pg.base.strategy_data_template[201983] = {
+		buff_id = 201983,
+		name = "交會點支援",
+		desc = "「交會點」已展開，支援體系已建立。我方角色戰鬥中全屬性提升3%，皇家與鳶尾陣營角色額外提升2%，並在進入戰鬥時恢復1%的耐久。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201983,
+		icon = "201983",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201985] = {
+		buff_id = 0,
+		name = "ÄâĚŹÎďR",
+		desc = "/*ÄâĚŹÎďR*/被擊破時，會釋放出/*ÄâĚŹÎďR*/，為周圍的/*ÄâĚŹÎďR*/提供更多/*ÄâĚŹÎďR*/.\n\n——你注意到/ÄâĚŹÎďR*/的存在了，/*ÄâĚŹÎďR*/可愛嗎？",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201985,
+		icon = "201985",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201986] = {
+		buff_id = 201986,
+		name = "潘多拉的贈禮",
+		desc = "戰場中受到未知衝擊影響，我方所有META單位全屬性降低3%，敵方所有META單位造成與受到的傷害同時提升3%，所有R型擬態物全屬性提升3%。\n——收下吧，來自潘多拉的贈禮。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201986,
+		icon = "201986",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201987] = {
+		buff_id = 0,
+		name = "挑戰說明",
+		desc = "諾曼第在戰鬥中會使用長槍進行兩種特殊攻擊，第一種為直接發射，長槍在<color=#92fc63>離開視野後會調頭並重新鎖定攻擊</color>一次。第二種長槍會從天而降造成<color=#92fc63>墜落打擊並生成特殊傷害區域</color>，被二者攻擊命中均會陷入【秩序重塑】狀態，在<color=#92fc63>8秒內航速降低30%並額外受到40%傷害</color>。\n二次鎖定攻擊與特殊傷害區域的效果均<color=#ffff00>不分敵我</color>。",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201987,
+		icon = "200908",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201988] = {
+		buff_id = 0,
+		name = "挑戰說明",
+		desc = [[
+諾曼第在戰鬥中會使用長槍進行兩種特殊攻擊，第一種為直接發射，長槍在<color=#92fc63>離開視野後會調頭並重新鎖定攻擊</color>一次。第二種長槍會從天而降造成<color=#92fc63>墜落打擊並生成特殊傷害區域</color>，被二者攻擊命中均會陷入【秩序重塑】狀態，在<color=#92fc63>8秒內航速降低30%並額外受到40%傷害</color>。
+二次鎖定攻擊與特殊傷害區域的效果均<color=#ffff00>不分敵我</color>。
+
+困難模式特性：
+我方先鋒艦隊角色<color=#92fc63>受擊判定大幅度縮小，且同一時間只有處於領艦位置的角色擁有受擊判定</color>，其餘角色為無敵狀態，同時角色獲得受擊判定時也會附帶短暫無敵效果。
+敵方傷害<color=#ffc038>極大幅度提高</color>，且子彈無法被主動消除，不過相應的，我方發動空襲時會額外為先鋒領艦添加<color=#92fc63>持續3秒的傷害免疫護盾</color>。
+
+以下裝備或技能中的<color=#92fc63>減傷/回避及其派生效果</color>無法在本挑戰中生效：
+【背水之戰】、【彩虹計劃】、【絕體絕命】、【不屈意志】]],
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201988,
+		icon = "200908",
+		arg = {}
+	}
 	pg.base.strategy_data_template[205001] = {
 		buff_id = 205001,
 		name = "活动关卡标志A",
@@ -5045,6 +5128,8 @@ META單位受到的效果有所不同，每有一層【污染】，其<color=#92
 		icon = "buff_yumia_1",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[300002] = {
 		buff_id = 0,
 		name = "核心等級LV2",
@@ -5111,8 +5196,6 @@ META單位受到的效果有所不同，每有一層【污染】，其<color=#92
 		icon = "buff_yumia_3",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[300008] = {
 		buff_id = 0,
 		name = "核心等級LV4",

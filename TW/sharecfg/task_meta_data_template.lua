@@ -384,6 +384,11 @@ pg.task_meta_data_template.all = {
 	100603,
 	100604,
 	100605,
+	100641,
+	100642,
+	100643,
+	100644,
+	100645,
 	200001,
 	200002,
 	200003,
@@ -579,7 +584,11 @@ pg.task_meta_data_template.all = {
 	200511,
 	200512,
 	200513,
-	200514
+	200514,
+	200551,
+	200552,
+	200553,
+	200554
 }
 pg.base = pg.base or {}
 pg.base.task_meta_data_template = {}
@@ -3631,6 +3640,46 @@ end)()
 		target_num = 1,
 		desc = "使用勝利·META擊破等級>100的敵方1次"
 	}
+	pg.base.task_meta_data_template[100641] = {
+		target_id = "0",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100641,
+		target_num = 1,
+		desc = "使用克里蒙梭·META獲得1次勝利"
+	}
+	pg.base.task_meta_data_template[100642] = {
+		target_id = "30",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100642,
+		target_num = 1,
+		desc = "使用克里蒙梭·META擊破等級＞30的敵方1次"
+	}
+	pg.base.task_meta_data_template[100643] = {
+		target_id = "55",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100643,
+		target_num = 1,
+		desc = "使用克里蒙梭·META擊破等級＞55的敵方1次"
+	}
+	pg.base.task_meta_data_template[100644] = {
+		target_id = "80",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100644,
+		target_num = 1,
+		desc = "使用克里蒙梭·META擊破等級＞80的敵方1次"
+	}
+	pg.base.task_meta_data_template[100645] = {
+		target_id = "100",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100645,
+		target_num = 1,
+		desc = "使用克里蒙梭·META擊破等級＞100的敵方1次"
+	}
 	pg.base.task_meta_data_template[200001] = {
 		target_id = "0",
 		sub_type = 302,
@@ -3751,6 +3800,8 @@ end)()
 		target_num = 1,
 		desc = "大型作戰內使用謝菲爾德.META擊破等級>90的敵方1次"
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200044] = {
 		target_id = "100",
 		sub_type = 302,
@@ -3791,8 +3842,6 @@ end)()
 		target_num = 1,
 		desc = "大型作戰內使用伊莉莎白女王.META擊破等級>100的敵方1次"
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200061] = {
 		target_id = "0",
 		sub_type = 302,
@@ -4553,6 +4602,8 @@ end)()
 		target_num = 1,
 		desc = "大型作戰內使用博爾扎諾·META擊破等級＞90的敵方1次"
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200294] = {
 		target_id = "100",
 		sub_type = 302,
@@ -4593,8 +4644,6 @@ end)()
 		target_num = 1,
 		desc = "大型作戰內使用安德烈亞·多里亞·META擊破等級＞100的敵方1次"
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200311] = {
 		target_id = "0",
 		sub_type = 302,
@@ -5202,5 +5251,37 @@ end)()
 		id = 200514,
 		target_num = 1,
 		desc = "大型作戰內使用勝利·META擊破等級＞100的敵方1次"
+	}
+	pg.base.task_meta_data_template[200551] = {
+		target_id = "0",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200551,
+		target_num = 1,
+		desc = "大型作戰內使用克里蒙梭·META獲得1次勝利"
+	}
+	pg.base.task_meta_data_template[200552] = {
+		target_id = "70",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200552,
+		target_num = 1,
+		desc = "大型作戰內使用克里蒙梭·META擊破等級＞70的敵方1次"
+	}
+	pg.base.task_meta_data_template[200553] = {
+		target_id = "90",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200553,
+		target_num = 1,
+		desc = "大型作戰內使用克里蒙梭·META擊破等級＞90的敵方1次"
+	}
+	pg.base.task_meta_data_template[200554] = {
+		target_id = "100",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200554,
+		target_num = 1,
+		desc = "大型作戰內使用克里蒙梭·META擊破等級＞100的敵方1次"
 	}
 end)()
