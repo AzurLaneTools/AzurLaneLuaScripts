@@ -176130,11 +176130,9 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			4
 		},
 		action_trigger = {
-			circle = true,
-			target = 1,
 			type = 2
 		}
 	}
@@ -176171,7 +176169,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			4
 		},
 		react_condition = {
 			idle_on = {
@@ -176191,6 +176189,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -216058,7 +216057,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -216073,6 +216072,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -216110,7 +216110,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -216125,6 +216125,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}
@@ -245730,7 +245731,7 @@ end)()
 		revert_action_index = 0,
 		draw_able_name = "",
 		ship_skin_id = 1299011,
-		mode = 2,
+		mode = 1,
 		react_pos_y = 0,
 		revert = -1,
 		react_pos_x = 0,
@@ -245763,9 +245764,17 @@ end)()
 				{
 					1,
 					{
+						"TouchDrag18",
+						"TouchDrag19"
+					},
+					0.5
+				},
+				{
+					1,
+					{
 						"TouchDrag16"
 					},
-					0.2
+					-0.5
 				},
 				{
 					2,
@@ -247058,7 +247067,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -250053,7 +250062,7 @@ end)()
 		offset_circle = "",
 		range = {
 			0,
-			999
+			3
 		},
 		listener_data = {
 			type = 2,
@@ -250068,6 +250077,7 @@ end)()
 			}
 		},
 		action_trigger = {
+			max_reset = 1,
 			type = 7
 		}
 	}

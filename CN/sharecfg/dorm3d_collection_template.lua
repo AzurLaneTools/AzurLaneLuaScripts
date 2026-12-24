@@ -5868,7 +5868,7 @@ end)()
 		time = 0,
 		room_id = 23,
 		desc = "日常小物各得其所，取用时自然省心不少。",
-		text = "dorm3d_yuekecheng_chair",
+		text = "dorm3d_yuekecheng_bed",
 		id = 2319,
 		icon = "3Ddrom_yuekecheng_item19",
 		model = {
