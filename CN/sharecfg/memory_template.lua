@@ -4555,11 +4555,21 @@ pg.memory_template.all = {
 	5736,
 	5741,
 	5742,
+	5743,
+	5744,
 	5745,
 	5746,
 	5747,
 	5748,
 	5749,
+	5750,
+	5751,
+	5752,
+	5753,
+	5754,
+	5755,
+	5756,
+	5757,
 	10011,
 	10012,
 	10013,
@@ -86850,6 +86860,42 @@ end)()
 			"JINTIANQINGZHUIRUZHECHANGLANGMAN2"
 		}
 	}
+	pg.base.memory_template[5743] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "浪漫筹码与新的邀请函",
+		condition = "进入《今天请坠入这场浪漫》下篇活动页",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5743,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN3"
+		}
+	}
+	pg.base.memory_template[5744] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "空想的浪漫体验",
+		condition = "阅读完《今天请坠入这场浪漫》下篇所有剧情",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN4",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5744,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN4"
+		}
+	}
 	pg.base.memory_template[5745] = {
 		ship_group = 0,
 		subtitle = "",
@@ -86938,6 +86984,150 @@ end)()
 		is_open = 0,
 		unlock_pre = {
 			"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+		}
+	}
+	pg.base.memory_template[5750] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "秘密据点的双人作战",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN10",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5750,
+		icon = "memory_jintianqingzhuiruzhechanglangman7",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN10"
+		}
+	}
+	pg.base.memory_template[5751] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "宝藏与守护之龙",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN11",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5751,
+		icon = "memory_jintianqingzhuiruzhechanglangman8",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN11"
+		}
+	}
+	pg.base.memory_template[5752] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "失手的出千者",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN12",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5752,
+		icon = "memory_jintianqingzhuiruzhechanglangman9",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN12"
+		}
+	}
+	pg.base.memory_template[5753] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "红宝石的幸运顾客",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN13",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5753,
+		icon = "memory_jintianqingzhuiruzhechanglangman10",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN13"
+		}
+	}
+	pg.base.memory_template[5754] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "丝茧，微醺，无尽夜",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN14",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5754,
+		icon = "memory_jintianqingzhuiruzhechanglangman11",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN14"
+		}
+	}
+	pg.base.memory_template[5755] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "阿尔萨斯的紧急求援",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN15",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5755,
+		icon = "memory_jintianqingzhuiruzhechanglangman12",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN15"
+		}
+	}
+	pg.base.memory_template[5756] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "特殊的情绪调节方案",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN16",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5756,
+		icon = "memory_jintianqingzhuiruzhechanglangman13",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN16"
+		}
+	}
+	pg.base.memory_template[5757] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "缱绻时光",
+		condition = "完成「今天请坠入这场浪漫」的签到",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN17",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5757,
+		icon = "memory_jintianqingzhuiruzhechanglangman14",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN17"
 		}
 	}
 	pg.base.memory_template[10011] = {
@@ -87552,6 +87742,8 @@ end)()
 			"YINGHUA4"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10055] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87732,8 +87924,6 @@ end)()
 			"YINGHUA14"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10072] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89354,6 +89544,8 @@ end)()
 			"LINGHANGYUANTANXIN25"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20077] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89534,8 +89726,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA5"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20087] = {
 		ship_group = 0,
 		subtitle = "",
@@ -91156,6 +91346,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA28"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20178] = {
 		ship_group = 0,
 		subtitle = "",
@@ -91336,8 +91528,6 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA38"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20188] = {
 		ship_group = 0,
 		subtitle = "",

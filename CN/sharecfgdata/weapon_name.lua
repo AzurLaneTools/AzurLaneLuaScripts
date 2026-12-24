@@ -11086,6 +11086,174 @@ _G.pg.base.weapon_name[53513] = {
 }
 
 
+_G.pg.base.weapon_name[53520] = {
+	id = 53520,
+	name = "2 x 500lb 炸弹"
+}
+
+
+_G.pg.base.weapon_name[53521] = {
+	id = 53521,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53522] = {
+	id = 53522,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53523] = {
+	id = 53523,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53524] = {
+	id = 53524,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53525] = {
+	id = 53525,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53526] = {
+	id = 53526,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53527] = {
+	id = 53527,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53528] = {
+	id = 53528,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53529] = {
+	id = 53529,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53530] = {
+	id = 53530,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53531] = {
+	id = 53531,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53532] = {
+	id = 53532,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53533] = {
+	id = 53533,
+	base = 53520
+}
+
+
+_G.pg.base.weapon_name[53540] = {
+	id = 53540,
+	name = "2 x 机载鱼雷-撒丁"
+}
+
+
+_G.pg.base.weapon_name[53541] = {
+	id = 53541,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53542] = {
+	id = 53542,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53543] = {
+	id = 53543,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53544] = {
+	id = 53544,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53545] = {
+	id = 53545,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53546] = {
+	id = 53546,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53547] = {
+	id = 53547,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53548] = {
+	id = 53548,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53549] = {
+	id = 53549,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53550] = {
+	id = 53550,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53551] = {
+	id = 53551,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53552] = {
+	id = 53552,
+	base = 53540
+}
+
+
+_G.pg.base.weapon_name[53553] = {
+	id = 53553,
+	base = 53540
+}
+
+
 _G.pg.base.weapon_name[59000] = {
 	id = 59000,
 	name = "2 x MG FF 20mm机炮"

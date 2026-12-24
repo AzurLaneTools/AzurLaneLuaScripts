@@ -88,8 +88,85 @@ pg.base.voice_bgm = {}
 	}
 	pg.base.voice_bgm.NewMainScene = {
 		default_bgm = "main",
-		special_bgm = "",
-		bgm = "main"
+		bgm = "main",
+		special_bgm = {
+			{
+				1,
+				0,
+				{
+					{
+						{
+							{
+								2026,
+								12,
+								24
+							},
+							{
+								0,
+								0,
+								0
+							}
+						},
+						{
+							{
+								2026,
+								12,
+								31
+							},
+							{
+								23,
+								59,
+								59
+							}
+						}
+					},
+					{
+						{
+							"always",
+							"main-christmas"
+						}
+					}
+				}
+			},
+			{
+				1,
+				0,
+				{
+					{
+						{
+							{
+								2027,
+								1,
+								1
+							},
+							{
+								0,
+								0,
+								0
+							}
+						},
+						{
+							{
+								2027,
+								1,
+								7
+							},
+							{
+								23,
+								59,
+								59
+							}
+						}
+					},
+					{
+						{
+							"always",
+							"newyear2"
+						}
+					}
+				}
+			}
+		}
 	}
 	pg.base.voice_bgm.HoloLiveLinkGameView = {
 		default_bgm = "holo-fff-inst",
@@ -3764,5 +3841,15 @@ end)()
 		default_bgm = "story-cardrive-racing",
 		special_bgm = "",
 		bgm = "story-cardrive-racing"
+	}
+	pg.base.voice_bgm.DormTaskTwoPage = {
+		default_bgm = "story-room-yorktown",
+		special_bgm = "",
+		bgm = "story-room-yorktown"
+	}
+	pg.base.voice_bgm.MainBuySkinGiveGiftCorePage = {
+		default_bgm = "story-jazznight-party-pv",
+		special_bgm = "",
+		bgm = "story-jazznight-party-pv"
 	}
 end)()

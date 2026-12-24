@@ -302,7 +302,45 @@ pg.dorm3d_subtitle.all = {
 	22035,
 	22036,
 	22037,
-	22038
+	22038,
+	23001,
+	23002,
+	23003,
+	23004,
+	23005,
+	23006,
+	23007,
+	23008,
+	23009,
+	23010,
+	23011,
+	23012,
+	23013,
+	23014,
+	23015,
+	23016,
+	23021,
+	23022,
+	23023,
+	23024,
+	23025,
+	23026,
+	23027,
+	23028,
+	23029,
+	23030,
+	23031,
+	23032,
+	23033,
+	23034,
+	23035,
+	23036,
+	23037,
+	23038,
+	23039,
+	23040,
+	23041,
+	23042
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_subtitle = {}
@@ -1507,5 +1545,159 @@ end)()
 	pg.base.dorm3d_subtitle[22038] = {
 		id = 22038,
 		subtitle = "那么接下来……轮到我来为您“书写”了哦～♡ "
+	}
+	pg.base.dorm3d_subtitle[23001] = {
+		id = 23001,
+		subtitle = "我还以为，你会再晚一点呢~"
+	}
+end)()
+(function ()
+	pg.base.dorm3d_subtitle[23002] = {
+		id = 23002,
+		subtitle = "呀……！"
+	}
+	pg.base.dorm3d_subtitle[23003] = {
+		id = 23003,
+		subtitle = "抱歉……明明想体面一点下来迎接你的。"
+	}
+	pg.base.dorm3d_subtitle[23004] = {
+		id = 23004,
+		subtitle = "不过，既然已经这样了……"
+	}
+	pg.base.dorm3d_subtitle[23005] = {
+		id = 23005,
+		subtitle = "让我稍微多抱一会，应该也没关系吧？"
+	}
+	pg.base.dorm3d_subtitle[23006] = {
+		id = 23006,
+		subtitle = "嗯……好像还是有些杂音。"
+	}
+	pg.base.dorm3d_subtitle[23007] = {
+		id = 23007,
+		subtitle = "明明刚才，还能听得更清楚一些。"
+	}
+	pg.base.dorm3d_subtitle[23008] = {
+		id = 23008,
+		subtitle = "嗯……这样感觉好多了。"
+	}
+	pg.base.dorm3d_subtitle[23009] = {
+		id = 23009,
+		subtitle = "在你的手上，连这老旧的收音机都变听话起来了呢~"
+	}
+	pg.base.dorm3d_subtitle[23010] = {
+		id = 23010,
+		subtitle = "让我靠着你，把这一段听完……"
+	}
+	pg.base.dorm3d_subtitle[23011] = {
+		id = 23011,
+		subtitle = "电话……是$dorm3d的专线…"
+	}
+	pg.base.dorm3d_subtitle[23012] = {
+		id = 23012,
+		subtitle = "喂，$dorm3d……？"
+	}
+	pg.base.dorm3d_subtitle[23013] = {
+		id = 23013,
+		subtitle = "$dorm3d……原来你已经到了啊。"
+	}
+	pg.base.dorm3d_subtitle[23014] = {
+		id = 23014,
+		subtitle = "真是的……故意用这种方式看我紧张的样子，是吗？"
+	}
+	pg.base.dorm3d_subtitle[23015] = {
+		id = 23015,
+		subtitle = "既然是你先犯规的……"
+	}
+	pg.base.dorm3d_subtitle[23016] = {
+		id = 23016,
+		subtitle = "那接下来，就请你好好接受我的“惩罚”吧。"
+	}
+	pg.base.dorm3d_subtitle[23021] = {
+		id = 23021,
+		subtitle = "平时总是我在照顾大家……"
+	}
+	pg.base.dorm3d_subtitle[23022] = {
+		id = 23022,
+		subtitle = "像这样被$dorm3d照顾，确实是少有的体验呢~"
+	}
+	pg.base.dorm3d_subtitle[23023] = {
+		id = 23023,
+		subtitle = "啊……有一点凉……"
+	}
+	pg.base.dorm3d_subtitle[23024] = {
+		id = 23024,
+		subtitle = "唔……那里，的确有些酸呢……"
+	}
+	pg.base.dorm3d_subtitle[23025] = {
+		id = 23025,
+		subtitle = "呼……被照顾的感觉，是这样让人安心……"
+	}
+	pg.base.dorm3d_subtitle[23026] = {
+		id = 23026,
+		subtitle = "嗯……好舒服……全身都轻松了不少呢~"
+	}
+	pg.base.dorm3d_subtitle[23027] = {
+		id = 23027,
+		subtitle = "呀……那里，稍微有些敏感……"
+	}
+	pg.base.dorm3d_subtitle[23028] = {
+		id = 23028,
+		subtitle = "唔~嗯……这个力道刚刚好呢……"
+	}
+	pg.base.dorm3d_subtitle[23029] = {
+		id = 23029,
+		subtitle = "$dorm3d……把我当成小孩子了吗？"
+	}
+	pg.base.dorm3d_subtitle[23030] = {
+		id = 23030,
+		subtitle = "那让我像个孩子一样向你撒撒娇……应该也没关系吧？"
+	}
+	pg.base.dorm3d_subtitle[23031] = {
+		id = 23031,
+		subtitle = "如果你还愿意继续照顾我的话……"
+	}
+	pg.base.dorm3d_subtitle[23032] = {
+		id = 23032,
+		subtitle = "唔……是没见过的仪器呢，专门用来放松身体的吗？"
+	}
+	pg.base.dorm3d_subtitle[23033] = {
+		id = 23033,
+		subtitle = "唔……原来是这种感觉……比预想中要刺激……但是好舒服……"
+	}
+	pg.base.dorm3d_subtitle[23034] = {
+		id = 23034,
+		subtitle = "接下来，是肩膀吗？"
+	}
+	pg.base.dorm3d_subtitle[23035] = {
+		id = 23035,
+		subtitle = "唔~就是那里……嗯啊~再稍微久一点也没关系……呼……"
+	}
+	pg.base.dorm3d_subtitle[23036] = {
+		id = 23036,
+		subtitle = "最近站着的时间有些长……腿那里，确实会有点酸。"
+	}
+	pg.base.dorm3d_subtitle[23037] = {
+		id = 23037,
+		subtitle = "唔……$dorm3d的手法比想象中好很多……"
+	}
+	pg.base.dorm3d_subtitle[23038] = {
+		id = 23038,
+		subtitle = "唔啊……！那里……稍微有一点……刺激了呢……"
+	}
+	pg.base.dorm3d_subtitle[23039] = {
+		id = 23039,
+		subtitle = "呼……身子已经完全软下来了呢……"
+	}
+	pg.base.dorm3d_subtitle[23040] = {
+		id = 23040,
+		subtitle = "虽然……好像还可以继续……不过$dorm3d也累了吧？"
+	}
+	pg.base.dorm3d_subtitle[23041] = {
+		id = 23041,
+		subtitle = "那么……现在就和我躺一会吧~"
+	}
+	pg.base.dorm3d_subtitle[23042] = {
+		id = 23042,
+		subtitle = "好吗？"
 	}
 end)()

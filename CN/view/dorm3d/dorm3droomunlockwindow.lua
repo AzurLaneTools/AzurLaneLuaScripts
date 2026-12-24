@@ -70,11 +70,11 @@ slot0.didEnter = function(slot0)
 			id = slot3:GetResType(),
 			count = slot4
 		}).count == 0 then
-			setText(slot0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_free", "<icon name=" .. slot3:GetResIcon() .. " w=1.1 h=1.1/>", slot6, ShipGroup.getDefaultShipNameByGroupID(slot0.contextData.groupId), slot1:getConfig("room")))
+			setText(slot0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_free", "<icon name=" .. slot3:GetResIcon() .. " w=1.1 h=1.1/>", slot6, Apartment.GetName(slot0.contextData.groupId), slot1:getConfig("room")))
 		elseif slot5 > 0 then
-			setText(slot0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_discount", "<icon name=" .. slot3:GetResIcon() .. " w=1.1 h=1.1/>", slot7.count, slot6, ShipGroup.getDefaultShipNameByGroupID(slot0.contextData.groupId), slot1:getConfig("room")))
+			setText(slot0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_discount", "<icon name=" .. slot3:GetResIcon() .. " w=1.1 h=1.1/>", slot7.count, slot6, Apartment.GetName(slot0.contextData.groupId), slot1:getConfig("room")))
 		else
-			setText(slot0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_original", "<icon name=" .. slot3:GetResIcon() .. " w=1.1 h=1.1/>", slot7.count, ShipGroup.getDefaultShipNameByGroupID(slot0.contextData.groupId), slot1:getConfig("room")))
+			setText(slot0._tf:Find("Window/Content"), i18n("dorm3d_invite_confirm_original", "<icon name=" .. slot3:GetResIcon() .. " w=1.1 h=1.1/>", slot7.count, Apartment.GetName(slot0.contextData.groupId), slot1:getConfig("room")))
 		end
 
 		setText(slot0._tf:Find("Window/Download"), "")

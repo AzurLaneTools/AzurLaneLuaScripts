@@ -291,7 +291,22 @@ pg.equip_upgrade_data.all = {
 	85840,
 	85860,
 	85880,
-	85580
+	85580,
+	14540,
+	26560,
+	32360,
+	34240,
+	34241,
+	34340,
+	42360,
+	43160,
+	46420,
+	90260,
+	90480,
+	95760,
+	95840,
+	95860,
+	95880
 }
 pg.base = pg.base or {}
 pg.base.equip_upgrade_data = {}
@@ -6078,6 +6093,308 @@ end)()
 			{
 				18103,
 				24
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[14540] = {
+		coin_consume = 4000,
+		id = 14540,
+		upgrade_from = 14340,
+		target_id = 14540,
+		material_consume = {
+			{
+				18126,
+				7
+			},
+			{
+				18117,
+				10
+			},
+			{
+				18106,
+				48
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[26560] = {
+		coin_consume = 10000,
+		id = 26560,
+		upgrade_from = 26540,
+		target_id = 26560,
+		material_consume = {
+			{
+				18122,
+				9
+			},
+			{
+				18106,
+				60
+			},
+			{
+				18114,
+				48
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[32360] = {
+		coin_consume = 2500,
+		id = 32360,
+		upgrade_from = 32240,
+		target_id = 32360,
+		material_consume = {
+			{
+				18126,
+				6
+			},
+			{
+				18117,
+				6
+			},
+			{
+				18103,
+				24
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[34240] = {
+		coin_consume = 7500,
+		id = 34240,
+		upgrade_from = 34340,
+		target_id = 34240,
+		material_consume = {
+			{
+				18118,
+				9
+			},
+			{
+				18103,
+				36
+			},
+			{
+				18106,
+				36
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[34241] = {
+		coin_consume = 10000,
+		id = 34241,
+		upgrade_from = 34180,
+		target_id = 34240,
+		material_consume = {
+			{
+				18118,
+				9
+			},
+			{
+				18103,
+				64
+			},
+			{
+				18109,
+				54
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[34340] = {
+		coin_consume = 4000,
+		id = 34340,
+		upgrade_from = 34300,
+		target_id = 34340,
+		material_consume = {
+			{
+				18117,
+				9
+			},
+			{
+				18103,
+				39
+			},
+			{
+				18106,
+				39
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[42360] = {
+		coin_consume = 4000,
+		id = 42360,
+		upgrade_from = 42240,
+		target_id = 42360,
+		material_consume = {
+			{
+				18126,
+				7
+			},
+			{
+				18117,
+				10
+			},
+			{
+				18103,
+				48
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[43160] = {
+		coin_consume = 7500,
+		id = 43160,
+		upgrade_from = 43060,
+		target_id = 43160,
+		material_consume = {
+			{
+				18127,
+				6
+			},
+			{
+				18117,
+				20
+			},
+			{
+				18106,
+				20
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[46420] = {
+		coin_consume = 4000,
+		id = 46420,
+		upgrade_from = 46440,
+		target_id = 46420,
+		material_consume = {
+			{
+				18126,
+				7
+			},
+			{
+				18121,
+				10
+			},
+			{
+				18106,
+				48
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[90260] = {
+		coin_consume = 2400,
+		id = 90260,
+		upgrade_from = 90240,
+		target_id = 90260,
+		material_consume = {
+			{
+				18117,
+				3
+			},
+			{
+				18103,
+				26
+			},
+			{
+				18109,
+				26
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[90480] = {
+		coin_consume = 2500,
+		id = 90480,
+		upgrade_from = 90440,
+		target_id = 90480,
+		material_consume = {
+			{
+				18126,
+				6
+			},
+			{
+				18117,
+				6
+			},
+			{
+				18103,
+				24
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.equip_upgrade_data[95760] = {
+		coin_consume = 450,
+		id = 95760,
+		upgrade_from = 95780,
+		target_id = 95760,
+		material_consume = {
+			{
+				18105,
+				18
+			},
+			{
+				18111,
+				12
+			},
+			{
+				18115,
+				9
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[95840] = {
+		coin_consume = 500,
+		id = 95840,
+		upgrade_from = 95760,
+		target_id = 95840,
+		material_consume = {
+			{
+				18105,
+				24
+			},
+			{
+				18111,
+				18
+			},
+			{
+				18115,
+				9
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[95860] = {
+		coin_consume = 1500,
+		id = 95860,
+		upgrade_from = 95840,
+		target_id = 95860,
+		material_consume = {
+			{
+				18123,
+				3
+			},
+			{
+				18106,
+				15
+			},
+			{
+				18116,
+				12
+			}
+		}
+	}
+	pg.base.equip_upgrade_data[95880] = {
+		coin_consume = 1500,
+		id = 95880,
+		upgrade_from = 95860,
+		target_id = 95880,
+		material_consume = {
+			{
+				18126,
+				2
+			},
+			{
+				18123,
+				1
+			},
+			{
+				18106,
+				3
 			}
 		}
 	}

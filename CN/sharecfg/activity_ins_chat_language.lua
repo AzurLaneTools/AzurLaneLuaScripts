@@ -13420,7 +13420,407 @@ pg.activity_ins_chat_language.all = {
 	13500,
 	13501,
 	13502,
-	13503
+	13503,
+	13504,
+	13505,
+	13506,
+	13507,
+	13508,
+	13509,
+	13510,
+	13511,
+	13512,
+	13513,
+	13514,
+	13515,
+	13516,
+	13517,
+	13518,
+	13519,
+	13520,
+	13521,
+	13522,
+	13523,
+	13524,
+	13525,
+	13526,
+	13527,
+	13528,
+	13529,
+	13530,
+	13531,
+	13532,
+	13533,
+	13534,
+	13535,
+	13536,
+	13537,
+	13538,
+	13539,
+	13540,
+	13541,
+	13542,
+	13543,
+	13544,
+	13545,
+	13546,
+	13547,
+	13548,
+	13549,
+	13550,
+	13551,
+	13552,
+	13553,
+	13554,
+	13555,
+	13556,
+	13557,
+	13558,
+	13559,
+	13560,
+	13561,
+	13562,
+	13563,
+	13564,
+	13565,
+	13566,
+	13567,
+	13568,
+	13569,
+	13570,
+	13571,
+	13572,
+	13573,
+	13574,
+	13575,
+	13576,
+	13577,
+	13578,
+	13579,
+	13580,
+	13581,
+	13582,
+	13583,
+	13584,
+	13585,
+	13586,
+	13587,
+	13588,
+	13589,
+	13590,
+	13591,
+	13592,
+	13593,
+	13594,
+	13595,
+	13596,
+	13597,
+	13598,
+	13599,
+	13600,
+	13601,
+	13602,
+	13603,
+	13604,
+	13605,
+	13606,
+	13607,
+	13608,
+	13609,
+	13610,
+	13611,
+	13612,
+	13613,
+	13614,
+	13615,
+	13616,
+	13617,
+	13618,
+	13619,
+	13620,
+	13621,
+	13622,
+	13623,
+	13624,
+	13625,
+	13626,
+	13627,
+	13628,
+	13629,
+	13630,
+	13631,
+	13632,
+	13633,
+	13634,
+	13635,
+	13636,
+	13637,
+	13638,
+	13639,
+	13640,
+	13641,
+	13642,
+	13643,
+	13644,
+	13645,
+	13646,
+	13647,
+	13648,
+	13649,
+	13650,
+	13651,
+	13652,
+	13653,
+	13654,
+	13655,
+	13656,
+	13657,
+	13658,
+	13659,
+	13660,
+	13661,
+	13662,
+	13663,
+	13664,
+	13665,
+	13666,
+	13667,
+	13668,
+	13669,
+	13670,
+	13671,
+	13672,
+	13673,
+	13674,
+	13675,
+	13676,
+	13677,
+	13678,
+	13679,
+	13680,
+	13681,
+	13682,
+	13683,
+	13684,
+	13685,
+	13686,
+	13687,
+	13688,
+	13689,
+	13690,
+	13691,
+	13692,
+	13693,
+	13694,
+	13695,
+	13696,
+	13697,
+	13698,
+	13699,
+	13700,
+	13701,
+	13702,
+	13703,
+	13704,
+	13705,
+	13706,
+	13707,
+	13708,
+	13709,
+	13710,
+	13711,
+	13712,
+	13713,
+	13714,
+	13715,
+	13716,
+	13717,
+	13718,
+	13719,
+	13720,
+	13721,
+	13722,
+	13723,
+	13724,
+	13725,
+	13726,
+	13727,
+	13728,
+	13729,
+	13730,
+	13731,
+	13732,
+	13733,
+	13734,
+	13735,
+	13736,
+	13737,
+	13738,
+	13739,
+	13740,
+	13741,
+	13742,
+	13743,
+	13744,
+	13745,
+	13746,
+	13747,
+	13748,
+	13749,
+	13750,
+	13751,
+	13752,
+	13753,
+	13754,
+	13755,
+	13756,
+	13757,
+	13758,
+	13759,
+	13760,
+	13761,
+	13762,
+	13763,
+	13764,
+	13765,
+	13766,
+	13767,
+	13768,
+	13769,
+	13770,
+	13771,
+	13772,
+	13773,
+	13774,
+	13775,
+	13776,
+	13777,
+	13778,
+	13779,
+	13780,
+	13781,
+	13782,
+	13783,
+	13784,
+	13785,
+	13786,
+	13787,
+	13788,
+	13789,
+	13790,
+	13791,
+	13792,
+	13793,
+	13794,
+	13795,
+	13796,
+	13797,
+	13798,
+	13799,
+	13800,
+	13801,
+	13802,
+	13803,
+	13804,
+	13805,
+	13806,
+	13807,
+	13808,
+	13809,
+	13810,
+	13811,
+	13812,
+	13813,
+	13814,
+	13815,
+	13816,
+	13817,
+	13818,
+	13819,
+	13820,
+	13821,
+	13822,
+	13823,
+	13824,
+	13825,
+	13826,
+	13827,
+	13828,
+	13829,
+	13830,
+	13831,
+	13832,
+	13833,
+	13834,
+	13835,
+	13836,
+	13837,
+	13838,
+	13839,
+	13840,
+	13841,
+	13842,
+	13843,
+	13844,
+	13845,
+	13846,
+	13847,
+	13848,
+	13849,
+	13850,
+	13851,
+	13852,
+	13853,
+	13854,
+	13855,
+	13856,
+	13857,
+	13858,
+	13859,
+	13860,
+	13861,
+	13862,
+	13863,
+	13864,
+	13865,
+	13866,
+	13867,
+	13868,
+	13869,
+	13870,
+	13871,
+	13872,
+	13873,
+	13874,
+	13875,
+	13876,
+	13877,
+	13878,
+	13879,
+	13880,
+	13881,
+	13882,
+	13883,
+	13884,
+	13885,
+	13886,
+	13887,
+	13888,
+	13889,
+	13890,
+	13891,
+	13892,
+	13893,
+	13894,
+	13895,
+	13896,
+	13897,
+	13898,
+	13899,
+	13900,
+	13901,
+	13902,
+	13903
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_chat_language = {}
@@ -131299,5 +131699,3473 @@ end)()
 		type = 1,
 		id = 13503,
 		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13504] = {
+		param = "指挥官，你听说过《光明之灵》这个游戏吗？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13504,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13505] = {
+		param = "我最近把简单、普通、困难模式全通后，卡在噩梦难度了",
+		ship_group = 89905,
+		type = 1,
+		id = 13505,
+		flag = 0,
+		option = {
+			{
+				1,
+				"这么厉害？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13506] = {
+		param = "这么厉害？我听说那是个很难的硬核游戏",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13506,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13507] = {
+		param = "嗯，确实很难",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13507,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13508] = {
+		param = "怪物会读指令，陷阱藏在陷阱后面，甚至还有宝箱怪",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13508,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13509] = {
+		param = "我第一次打开的时候，还在想里面会有什么奖励",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13509,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13510] = {
+		param = "结果它奖励了我一次从头开始，很有教育意义",
+		ship_group = 89905,
+		type = 1,
+		id = 13510,
+		flag = 1,
+		option = {
+			{
+				2,
+				"怎么感觉你……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13511] = {
+		param = "怎么感觉你……好像玩得很开心？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13511,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13512] = {
+		param = "没有",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13512,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13513] = {
+		param = "只是在经历上百次失败之后，心情会进入一种很平静的状态",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13513,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13514] = {
+		param = "像站在风暴中心",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13514,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13515] = {
+		param = "进行死亡的循环",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13515,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13516] = {
+		param = "总之，我想问问指挥官有没有游戏攻略",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13516,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13517] = {
+		param = "比如Boss读招、帧数窗口、或者有没有什么我不知道的隐藏机制",
+		ship_group = 89905,
+		type = 1,
+		id = 13517,
+		flag = 2,
+		option = {
+			{
+				3,
+				"我没详细了解过"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13518] = {
+		param = "我没详细了解过……不过一般卡关的话",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13518,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13519] = {
+		param = "我都会去提升下属性和装备再来",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13519,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13520] = {
+		param = "指挥官，你这是在诱导我走向堕落",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13520,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13521] = {
+		param = "不靠装备，靠自己的反应和预判打赢boss才有意义",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13521,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13522] = {
+		param = "被Boss暴揍的次数，熬夜重试的次数，以及按到快失灵的手柄",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13522,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13523] = {
+		param = "这些都将成为我通关后的勋章",
+		ship_group = 89905,
+		type = 1,
+		id = 13523,
+		flag = 3,
+		option = {
+			{
+				4,
+				"我怎么感觉……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13524] = {
+		param = "我怎么感觉……你不是来问攻略的",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13524,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13525] = {
+		param = "你发现了……其实我只是想找个人分享一下这个游戏有多难",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13525,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13526] = {
+		param = "总之，等我通关了会第一时间告诉你的",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13526,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13527] = {
+		param = "指挥官，在吗？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13527,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13528] = {
+		param = "我要领取加班补偿，现在、立刻、马上就要……",
+		ship_group = 89905,
+		type = 1,
+		id = 13528,
+		flag = 0,
+		option = {
+			{
+				1,
+				"加班补偿……？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13529] = {
+		param = "加班补偿……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13529,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13530] = {
+		param = "港区还有这种东西么？我平时都是自愿加班的",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13530,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13531] = {
+		param = "59",
+		ship_group = 89905,
+		option = "",
+		type = 4,
+		id = 13531,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13532] = {
+		param = "我要的不是港区给的补偿，而是指挥官你给的",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13532,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13533] = {
+		param = "你不会忘了吧？上周末，还有前几天，还有昨天凌晨",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13533,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13534] = {
+		param = "你加班的时候，我都给你加班补偿了",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13534,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13535] = {
+		param = "所以现在该你补偿我了，很合理吧？",
+		ship_group = 89905,
+		type = 1,
+		id = 13535,
+		flag = 1,
+		option = {
+			{
+				2,
+				"啊？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13536] = {
+		param = "啊？我怎么不知道你有补偿过我什么？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13536,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13537] = {
+		param = "陪伴啊",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13537,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13538] = {
+		param = "上周末你加班的时候，我在指挥室陪了你两个小时",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13538,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13539] = {
+		param = "还有前几天，虽然我有外派工作没法过来",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13539,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13540] = {
+		param = "但一直和你聊天，还顺手帮你处理了几份文件",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13540,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13541] = {
+		param = "还有昨天凌晨，你在指挥室加班，我给你带了一杯咖啡",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13541,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13542] = {
+		param = "以上就是最近我为你提供的“加班补偿”服务",
+		ship_group = 89905,
+		type = 1,
+		id = 13542,
+		flag = 2,
+		option = {
+			{
+				3,
+				"原来是这个啊"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13543] = {
+		param = "原来是这个啊……我明白是明白了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13543,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13544] = {
+		param = "可我今天也在加班，也没办法过去陪你",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13544,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13545] = {
+		param = "我记得指挥官今天没有工作啊？是临时加班吗",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13545,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13546] = {
+		param = "既然这样……那就先欠着吧",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13546,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13547] = {
+		param = "什么时候还我说了算",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13547,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13548] = {
+		param = "至少会挑一整天，陪伴的方式我也会规划好",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13548,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13549] = {
+		param = "指挥官做好心理准备吧",
+		ship_group = 89905,
+		type = 1,
+		id = 13549,
+		flag = 3,
+		option = {
+			{
+				4,
+				"挑一天一起加班算么？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13550] = {
+		param = "挑一天一起加班算么？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13550,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13551] = {
+		param = "当然不算！你这是试图用新的债务偿还旧的债务",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13551,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13552] = {
+		param = "不过你倒是提醒我了，等会我把工作带去指挥室，我们一起处理",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13552,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13553] = {
+		param = "效率会高一点，结束后还能一起吃夜宵",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13553,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13554] = {
+		param = "就这样决定了！",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13554,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13555] = {
+		param = "【任务汇报】——编号001-1",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13555,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13556] = {
+		param = "开始执行长途传令任务、天气多云、有微风、很舒服",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13556,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13557] = {
+		param = "【任务汇报】——编号001-2",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13557,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13558] = {
+		param = "即将进入第一目标海域、雷暴天、浪高两米、像在跑酷挑战、挺有意思",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13558,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13559] = {
+		param = "【任务汇报】——编号001-3",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13559,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13560] = {
+		param = "进入海域、看到一群海豚、可惜没拍到、它们潜得很快……未收到指挥官回复",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13560,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13561] = {
+		param = "【任务汇报】——编号001-4",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13561,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13562] = {
+		param = "海域正中、有漩涡、有暗礁、开始进行躲避球游戏……指挥官还没回复、记到小本本上",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13562,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13563] = {
+		param = "【任务汇报】——编号001-5",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13563,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13564] = {
+		param = "即将出目标海域、无伤通关、成就加一……未回复，再记一笔",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13564,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13565] = {
+		param = "【任务汇报】——编号001-6",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13565,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13566] = {
+		param = "已出目标海域、阳光明媚、海风温和、适合放松……未回复，再记两笔",
+		ship_group = 89905,
+		type = 1,
+		id = 13566,
+		flag = 0,
+		option = {
+			{
+				1,
+				"嗯？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13567] = {
+		param = "嗯？怎么突然发来这么多汇报？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13567,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13568] = {
+		param = "欸？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13568,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13569] = {
+		param = "指挥官是一口气收到的？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13569,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13570] = {
+		param = "我明白了，应该是目标海域信号不稳定，之前的消息都积压了",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13570,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13571] = {
+		param = "刚离开海域，才一起发送成功",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13571,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13572] = {
+		param = "咳咳……看来我是错怪指挥官了",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13572,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13573] = {
+		param = "我还以为你是故意不回我消息的",
+		ship_group = 89905,
+		type = 1,
+		id = 13573,
+		flag = 1,
+		option = {
+			{
+				2,
+				"没关系"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13574] = {
+		param = "没关系，不过既然是误会……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13574,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13575] = {
+		param = "那能把你记上的那几笔划掉么？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13575,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13576] = {
+		param = "不行……墨水已经干了。",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13576,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13577] = {
+		param = "不过作为补偿，我会继续给你分享接下来的航行见闻",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13577,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13578] = {
+		param = "顺便……顺便跟你保持联络，免得你担心……",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13578,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13579] = {
+		param = "好啦！就是这样，你收到我给你发的那些汇报就行了",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13579,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13580] = {
+		param = "我继续执行其它任务了！",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13580,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13581] = {
+		param = "指挥官，为避免重要文件在传递途中被截获",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13581,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13582] = {
+		param = "我准备用更专业的方式，将它送到您的手上",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13582,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13583] = {
+		param = "请注意您桌上的字母饼干",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13583,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13584] = {
+		param = "将字母正确排列后",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13584,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13585] = {
+		param = "就会得到下一阶段的接头地点信息",
+		ship_group = 29906,
+		type = 1,
+		id = 13585,
+		flag = 0,
+		option = {
+			{
+				1,
+				"饼干么……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13586] = {
+		param = "饼干么……怎么碎掉了这么多？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13586,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13587] = {
+		param = "已经分不清是C还是G了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13587,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13588] = {
+		param = "原来如此，看来暗号的保存方式还有待改进",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13588,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13589] = {
+		param = "您不必担心，我还有B计划",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13589,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13590] = {
+		param = "请前往走廊尽头的自动贩卖机",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13590,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13591] = {
+		param = "购买第二排第三列的饮料",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13591,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13592] = {
+		param = "完整密文已经被我记录在饮料的腰封内侧",
+		ship_group = 29906,
+		type = 1,
+		id = 13592,
+		flag = 1,
+		option = {
+			{
+				2,
+				"第二排第三列？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13593] = {
+		param = "我来迟了，第二排第三列的饮料已经售空了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13593,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13594] = {
+		param = "42",
+		ship_group = 29906,
+		option = "",
+		type = 4,
+		id = 13594,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13595] = {
+		param = "目标饮料被提前买走，说明行动现场存在不可控变量",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13595,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13596] = {
+		param = "已记录：港区后勤系统具备一定反侦查能力",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13596,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13597] = {
+		param = "请指挥官待在原地不要走动",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13597,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13598] = {
+		param = "我已经启动C计划",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13598,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13599] = {
+		param = "文件成功投递到您办公桌的抽屉里，当前状态安全",
+		ship_group = 29906,
+		type = 1,
+		id = 13599,
+		flag = 2,
+		option = {
+			{
+				3,
+				"抽屉里么……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13600] = {
+		param = "抽屉里么……真的多出来一份文件",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13600,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13601] = {
+		param = "你是怎么放进来的？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13601,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13602] = {
+		param = "当然是用特工的神秘手段",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13602,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13603] = {
+		param = "我绝对没有趁您出门购买饮料时直接走进指挥室投放文件",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13603,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13604] = {
+		param = "那样毫无技巧且非常容易暴露",
+		ship_group = 29906,
+		type = 1,
+		id = 13604,
+		flag = 3,
+		option = {
+			{
+				4,
+				"但我们刚才不是……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13605] = {
+		param = "但我们刚才不是在指挥室门口打了个照面……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13605,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13606] = {
+		param = "……您记错了，指挥官",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13606,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13607] = {
+		param = "一个优秀的特工怎么可能犯这种低级错误呢",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13607,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13608] = {
+		param = "我现在就去把拍到我们的那段监控视频删掉",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13608,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13609] = {
+		param = "绝不让证据活到明天",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13609,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13610] = {
+		param = "指挥官，请进入安全频道",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13610,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13611] = {
+		param = "如果您能收到这条消息，请回复今日暗号",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13611,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13612] = {
+		param = "你对我感觉怎么样？",
+		ship_group = 29906,
+		type = 1,
+		id = 13612,
+		flag = 0,
+		option = {
+			{
+				1,
+				"我爱你"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13613] = {
+		param = "我爱你",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13613,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13614] = {
+		param = "回答正确，我也爱你",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13614,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13615] = {
+		param = "不，应该是暗号正确才对",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13615,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13616] = {
+		param = "指挥官果然没有忘记",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13616,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13617] = {
+		param = "13",
+		ship_group = 29906,
+		type = 4,
+		id = 13617,
+		flag = 1,
+		option = {
+			{
+				2,
+				"所以突然发暗号……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13618] = {
+		param = "所以突然发暗号，是有紧急任务？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13618,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13619] = {
+		param = "不，只是对今日护卫记录的补充汇报",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13619,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13620] = {
+		param = "担任您护卫的这段时间，我一直在观察您的行动习惯",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13620,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13621] = {
+		param = "比如您白天一般都会待在指挥室里处理文件",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13621,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13622] = {
+		param = "外出也会选择不容易遭遇伏击的开阔路线",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13622,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13623] = {
+		param = "作为护卫对象，您相当省心",
+		ship_group = 29906,
+		type = 1,
+		id = 13623,
+		flag = 2,
+		option = {
+			{
+				3,
+				"我也有注意到"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13624] = {
+		param = "我也有注意到邓肯每次都会坐在靠墙的位置，还会确认门口和窗边的动静",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13624,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13625] = {
+		param = "专业程度不输给电影里的超级特工",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13625,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13626] = {
+		param = "谢谢指挥官的夸奖",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13626,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13627] = {
+		param = "指挥官能看到这些细节，我很高兴",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13627,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13628] = {
+		param = "不过作为专业特工，我的细节可不止如此",
+		ship_group = 29906,
+		type = 1,
+		id = 13628,
+		flag = 3,
+		option = {
+			{
+				4,
+				"比如说？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13629] = {
+		param = "比如说？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13629,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13630] = {
+		param = "比如经过长时间的训练，我已经习惯在行走时控制手臂摆幅",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13630,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13631] = {
+		param = "右手会自然停在最容易取用工具的位置",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13631,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13632] = {
+		param = "小提琴盒只是最显眼的一层伪装",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13632,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13633] = {
+		param = "真正用于应急的东西，不一定都放在那里",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13633,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13634] = {
+		param = "这样一旦遇到危急情况",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13634,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13635] = {
+		param = "我能在第一时间掏出武器反制",
+		ship_group = 29906,
+		type = 1,
+		id = 13635,
+		flag = 4,
+		option = {
+			{
+				5,
+				"没想到连走路也藏着这样的细节"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13636] = {
+		param = "没想到连走路也藏着这样的细节",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13636,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13637] = {
+		param = "指挥官想学的话",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13637,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13638] = {
+		param = "我可以为准备一整套特工训练流程",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13638,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13639] = {
+		param = "贴身指导您成为一名真正的特工",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13639,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13640] = {
+		param = "事不宜迟，我们就从今晚开始吧！",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13640,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13641] = {
+		param = "没想到，指挥官作为一名特工也这么有天赋",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13641,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13642] = {
+		param = "这么短时间额训练，您就已经接近我的水平了",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13642,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13643] = {
+		param = "进步很大",
+		ship_group = 29906,
+		type = 1,
+		id = 13643,
+		flag = 0,
+		option = {
+			{
+				1,
+				"是邓肯教得好"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13644] = {
+		param = "是邓肯教得好",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13644,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13645] = {
+		param = "谢谢指挥官的夸赞，我会继续用心指导您的",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13645,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13646] = {
+		param = "等指挥官成长起来以后",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13646,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13647] = {
+		param = "我就不用再独自面对世界可能出现的危机了",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13647,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13648] = {
+		param = "231",
+		ship_group = 29906,
+		type = 4,
+		id = 13648,
+		flag = 1,
+		option = {
+			{
+				2,
+				"世界……危机？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13649] = {
+		param = "世界……危机？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13649,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13650] = {
+		param = "嗯",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13650,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13651] = {
+		param = "如果世界真有一天陷入危机，我将作为“拯救者特工1号”挺身而出，力挽狂澜",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13651,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13652] = {
+		param = "但是，一个人的力量终究有限",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13652,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13653] = {
+		param = "我在脑海中进行了许多次预演",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13653,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13654] = {
+		param = "结果都不太理想",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13654,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13655] = {
+		param = "没有搭档的话，剧情会推进得相当缓慢",
+		ship_group = 29906,
+		type = 1,
+		id = 13655,
+		flag = 2,
+		option = {
+			{
+				3,
+				"搭档……我？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13656] = {
+		param = "搭档……我？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13656,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13657] = {
+		param = "那我现在就是“拯救者特工2号”了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13657,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13658] = {
+		param = "指挥官太厉害了，一下就看穿了我的计划",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13658,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13659] = {
+		param = "不过，您不是“2号”",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13659,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13660] = {
+		param = "而是更为神秘强大，才智与武力兼备的——“拯救者特工0号”",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13660,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13661] = {
+		param = "不过要想成为真正的搭档",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13661,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13662] = {
+		param = "我们还需要进行一些默契训练才行",
+		ship_group = 29906,
+		type = 1,
+		id = 13662,
+		flag = 3,
+		option = {
+			{
+				4,
+				"这训练是什么样的？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13663] = {
+		param = "这训练是什么样的？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13663,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13664] = {
+		param = "通过观摩大量优秀特工电影",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13664,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13665] = {
+		param = "我设计了一条需要双人配合闯关的陷阱走廊",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13665,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13666] = {
+		param = "我们需要将后背毫无保留地交给彼此才能完美通过",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13666,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13667] = {
+		param = "指挥官，我在走廊这里等您过来。让我们一起拯救世界吧",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13667,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13668] = {
+		param = "指挥官……能收到我的消息吗？",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13668,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13669] = {
+		param = "我是高梁",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13669,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13670] = {
+		param = "按通讯设备介绍书上说的，这样应该可以联系到你了吧",
+		ship_group = 39908,
+		type = 1,
+		id = 13670,
+		flag = 0,
+		option = {
+			{
+				1,
+				"能看到，是我"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13671] = {
+		param = "我是，不用这么拘谨",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13671,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13672] = {
+		param = "呵呵，真是指挥官啊。没找错人就好",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13672,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13673] = {
+		param = "因为我过去一直住在山洞里修行",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13673,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13674] = {
+		param = "对港区这些新鲜的东西还不太熟悉",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13674,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13675] = {
+		param = "听说现在大家都喜欢用“网络”交流",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13675,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13676] = {
+		param = "就跟着这本《网上冲浪秘籍》注册了账号",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13676,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13677] = {
+		param = "还顺着大家告诉我的名字，找到了指挥官",
+		ship_group = 39908,
+		type = 1,
+		id = 13677,
+		flag = 1,
+		option = {
+			{
+				2,
+				"感觉如何？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13678] = {
+		param = "感觉如何？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13678,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13679] = {
+		param = "嗯……很奇妙。明明看不见，也摸不到",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13679,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13680] = {
+		param = "却能像丝线一样，把我和指挥官连在一起这样对话",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13680,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13681] = {
+		param = "俗世之物，果然不可小看呢",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13681,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13682] = {
+		param = "不过账号虽然注册好了",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13682,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13683] = {
+		param = "但书上写的发动态却不知道该发些什么才好",
+		ship_group = 39908,
+		type = 1,
+		id = 13683,
+		flag = 2,
+		option = {
+			{
+				3,
+				"发些自己觉得有趣可爱的就可以了"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13684] = {
+		param = "发些自己觉得有趣可爱的就可以了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13684,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13685] = {
+		param = "我会给你点赞评论的",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13685,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13686] = {
+		param = "48",
+		ship_group = 39908,
+		option = "",
+		type = 4,
+		id = 13686,
+		flag = 3
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13687] = {
+		param = "原来如此，指挥官这么说我就安心了",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13687,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13688] = {
+		param = "有趣、可爱的东西啊……让我看看",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13688,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13689] = {
+		param = "这里、这里，还有这里……嗯，意外地不少呢",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13689,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13690] = {
+		param = "应该够发两三百条了",
+		ship_group = 39908,
+		type = 1,
+		id = 13690,
+		flag = 3,
+		option = {
+			{
+				4,
+				"这么多？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13691] = {
+		param = "这么多？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13691,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13692] = {
+		param = "嗯，我平日里会织些护符、发饰，还有小动物模样的线偶",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13692,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13693] = {
+		param = "手指忙起来后，心里就会慢慢静下来",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13693,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13694] = {
+		param = "等下就一起发出去",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13694,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13695] = {
+		param = "指挥官，记得都要帮我点赞评论哦~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13695,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13696] = {
+		param = "指挥官，昨日我按你说的，试着发了几件织物的照片",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13696,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13697] = {
+		param = "大家似乎都很喜欢那些小小织物",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13697,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13698] = {
+		param = "为表感谢，我也送指挥官一只吧",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13698,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13699] = {
+		param = "已经放在你的办公桌上了，希望你能喜欢",
+		ship_group = 39908,
+		type = 1,
+		id = 13699,
+		flag = 0,
+		option = {
+			{
+				1,
+				"谢谢，我看到了，很可爱"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13700] = {
+		param = "谢谢，我看到了，很可爱",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13700,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13701] = {
+		param = "但你想和我说的应该不只是这件事？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13701,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13702] = {
+		param = "52",
+		ship_group = 39908,
+		option = "",
+		type = 4,
+		id = 13702,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13703] = {
+		param = "呵呵，果然瞒不过你",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13703,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13704] = {
+		param = "确实是有个问题想问指挥官哦~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13704,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13705] = {
+		param = "你喜欢什么颜色的丝线呢？",
+		ship_group = 39908,
+		type = 1,
+		id = 13705,
+		flag = 1,
+		option = {
+			{
+				2,
+				"什么颜色……？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13706] = {
+		param = "什么颜色……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13706,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13707] = {
+		param = "是要为我做什么东西么？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13707,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13708] = {
+		param = "嗯，这么说也没错",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13708,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13709] = {
+		param = "我想织一个能把指挥官装进来的大袋子",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13709,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13710] = {
+		param = "因为最近看过一些猫咪的照片",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13710,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13711] = {
+		param = "评论里常有人问它们喜欢什么颜色的袋子",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13711,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13712] = {
+		param = "所以想给指挥官也织一个",
+		ship_group = 39908,
+		type = 1,
+		id = 13712,
+		flag = 2,
+		option = {
+			{
+				3,
+				"那都是开玩笑的"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13713] = {
+		param = "那都是开玩笑的，别当真",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13713,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13714] = {
+		param = "我当然知道她们是开玩笑的~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13714,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13715] = {
+		param = "但我不是哦~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13715,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13716] = {
+		param = "如果你一时半会还决定不了自己喜欢什么颜色",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13716,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13717] = {
+		param = "我就只能按自己的想法织下去了",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13717,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13718] = {
+		param = "这样等你最后收到的时候……就不能找借口拒绝了呢~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13718,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13719] = {
+		param = "指挥官，我好像听到你的声音了",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13719,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13720] = {
+		param = "刚才是你在外面敲门吗？",
+		ship_group = 39908,
+		type = 1,
+		id = 13720,
+		flag = 0,
+		option = {
+			{
+				1,
+				"你在指挥室里面？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13721] = {
+		param = "你在指挥室里面？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13721,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13722] = {
+		param = "是的，指挥室现在正在施工中",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13722,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13723] = {
+		param = "我打算稍微改造一下房间",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13723,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13724] = {
+		param = "毕竟是你每日停留最久的地方",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13724,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13725] = {
+		param = "我想把这里的每个角落，都变得更加舒适一些",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13725,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13726] = {
+		param = "再过三个四个小时，大概就能织好了",
+		ship_group = 39908,
+		type = 1,
+		id = 13726,
+		flag = 1,
+		option = {
+			{
+				2,
+				"可我还有几份文件需要处理"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13727] = {
+		param = "可我还有几份文件需要处理",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13727,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13728] = {
+		param = "有没有办法先让我进去？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13728,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13729] = {
+		param = "指挥官有看到我放在门口的“施工服”吗？",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13729,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13730] = {
+		param = "那是我用蛛丝织成的",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13730,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13731] = {
+		param = "穿上这个，蛛丝感知到你的位置",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13731,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13732] = {
+		param = "就会放你进来了",
+		ship_group = 39908,
+		type = 1,
+		id = 13732,
+		flag = 2,
+		option = {
+			{
+				3,
+				"我穿上了……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13733] = {
+		param = "我穿上了，但怎么好像……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13733,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13734] = {
+		param = "这件衣服在自己收紧？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13734,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13735] = {
+		param = "那大概是因为……",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13735,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13736] = {
+		param = "太阳已经快落下去了呢~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13736,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13737] = {
+		param = "入夜后，我的丝线会比白天敏感许多",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13737,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13738] = {
+		param = "尤其是在触碰你的时候",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13738,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13739] = {
+		param = "啊啊……我感受到了，指挥官的呼吸和心跳",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13739,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13740] = {
+		param = "都很清晰地通过蛛丝传递给我了呢~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13740,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13741] = {
+		param = "这种感觉……太醉人了",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13741,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13742] = {
+		param = "唔，指挥官还在外面呢，我真粗心~",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13742,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13743] = {
+		param = "我马上就来，把你抱入我改造好的巢穴里哦~♡",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13743,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13744] = {
+		param = "御龙者，我发现了一个相当严肃的问题",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13744,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13745] = {
+		param = "你对“龙”的辨识能力，似乎存在明显短板",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13745,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13746] = {
+		param = "作为远古钢铁之龙，我有义务为你进行一次基础知识普及",
+		ship_group = 49911,
+		type = 1,
+		id = 13746,
+		flag = 0,
+		option = {
+			{
+				1,
+				"怎么突然开始上课了？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13747] = {
+		param = "怎么突然开始上课了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13747,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13748] = {
+		param = "基础知识普及怎么能叫上课呢？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13748,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13749] = {
+		param = "首先，龙应当拥有翅膀、长尾和威严的眼神",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13749,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13750] = {
+		param = "其次，还要能喷吐灼热的龙焰——和我一样",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13750,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13751] = {
+		param = "虽然有时会烫到舌头，但那只是龙焰过于强大的证明",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13751,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13752] = {
+		param = "接着是……嗯？终端上这是什么？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13752,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13753] = {
+		param = "东煌的龙，有着蛇一样长的身体",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13753,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13754] = {
+		param = "全身覆盖坚固的鳞片，还长着鹿角……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13754,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13755] = {
+		param = "等下，这也是龙？但它没长翅膀啊！",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13755,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13756] = {
+		param = "没有翅膀的话，它要怎么统治天空？靠气势飘起来吗？",
+		ship_group = 49911,
+		type = 1,
+		id = 13756,
+		flag = 1,
+		option = {
+			{
+				2,
+				"没错……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13757] = {
+		param = "没错，东煌龙不需要翅膀也能飞",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13757,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13758] = {
+		param = "……好吧，世界广阔，各家有各家龙，我可以理解",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13758,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13759] = {
+		param = "但终端上这个完全是用纸拼起来的……也叫龙？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13759,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13760] = {
+		param = "重樱的同伴好像管这个叫水龙式纸",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13760,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13761] = {
+		param = "水和纸……这样根本就没法喷火吧！",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13761,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13762] = {
+		param = "不对，我为什么开始认真分析了？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13762,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13763] = {
+		param = "御龙者，你们对“龙”的定义是不是太宽松了点？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13763,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13764] = {
+		param = "难道我引以为傲的天空主宰之姿",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13764,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13765] = {
+		param = "在这里也只是“龙族风格之一”？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13765,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13766] = {
+		param = "214",
+		ship_group = 49911,
+		type = 4,
+		id = 13766,
+		flag = 2,
+		option = {
+			{
+				3,
+				"或许……是吧？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13767] = {
+		param = "或许……是吧？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13767,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13768] = {
+		param = "……我需要吃点甜食冷静一下",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13768,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13769] = {
+		param = "然后，再找时间去了解一下我这些……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13769,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13770] = {
+		param = "充满个性的同类们",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13770,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13771] = {
+		param = "御龙者，我有一份重要通知要正式传达给你",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13771,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13772] = {
+		param = "经过这段时间的观察，我不得不承认一个事实",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13772,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13773] = {
+		param = "你已经不再是那个需要我时时看护的人类了",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13773,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13774] = {
+		param = "哪怕没有我，你也能独自处理那些麻烦的事务",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13774,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13775] = {
+		param = "现在的你……已经是足以与我并肩仰望天空的御龙者了",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13775,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13776] = {
+		param = "一想到这里，我竟觉得有一丝丝欣慰……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13776,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13777] = {
+		param = "以及心酸……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13777,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13778] = {
+		param = "我从未想过有一天……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13778,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13779] = {
+		param = "竟会因为你的强大而感到落寞……",
+		ship_group = 49911,
+		type = 1,
+		id = 13779,
+		flag = 0,
+		option = {
+			{
+				1,
+				"怎么突然这么感伤？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13780] = {
+		param = "怎么突然这么感伤？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13780,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13781] = {
+		param = "因为，被龙守护的人类总有一天会变得强大",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13781,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13782] = {
+		param = "当你能够独自走向远方时",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13782,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13783] = {
+		param = "我就没有理由再把你留在羽翼之下了",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13783,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13784] = {
+		param = "虽然很舍不得",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13784,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13785] = {
+		param = "但龙族就是这么骄傲的生物……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13785,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13786] = {
+		param = "312",
+		ship_group = 49911,
+		type = 4,
+		id = 13786,
+		flag = 1,
+		option = {
+			{
+				2,
+				"并非如此……"
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13787] = {
+		param = "并非如此……能独自走向远方，并不代表我会离开你",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13787,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13788] = {
+		param = "以后也一样，你守护我，我照顾你",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13788,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13789] = {
+		param = "啊……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13789,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13790] = {
+		param = "……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13790,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13791] = {
+		param = "……呵呵，真拿你没办法",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13791,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13792] = {
+		param = "既然你都这么说了",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13792,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13793] = {
+		param = "那我就收起那些多余的忧虑，继续为你遮风蔽浪吧",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13793,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13794] = {
+		param = "属于我们的时间，还有很多很多",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13794,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13795] = {
+		param = "你可要好好证明，你会一直把我放在心间哦？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13795,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13796] = {
+		param = "御龙者，稍后有时间吗？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13796,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13797] = {
+		param = "我刚才去花店挑了很久",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13797,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13798] = {
+		param = "最后选了一朵艳丽如龙焰的玫瑰",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13798,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13799] = {
+		param = "我想它应该很适合作为礼物送给你",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13799,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13800] = {
+		param = "当然，我还安排好了一场属于我们的约会",
+		ship_group = 49911,
+		type = 1,
+		id = 13800,
+		flag = 0,
+		option = {
+			{
+				1,
+				"我很期待"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13801] = {
+		param = "我很期待",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13801,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13802] = {
+		param = "嗯……我认真参考了一些书上的建议",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13802,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13803] = {
+		param = "准备先去海岸边走走，吹吹海风，听听波涛的声音",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13803,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13804] = {
+		param = "在那种景色下",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13804,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13805] = {
+		param = "就算静默不语，我也能感受到你的心跳",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13805,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13806] = {
+		param = "然后……就是我最期待的补给环节了",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13806,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13807] = {
+		param = "不仅有我喜欢的蜜蜂之吻",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13807,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13808] = {
+		param = "还为你准备了一杯超甜的特调咖啡",
+		ship_group = 49911,
+		type = 1,
+		id = 13808,
+		flag = 1,
+		option = {
+			{
+				2,
+				"为什么要强调甜度？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13809] = {
+		param = "为什么要强调甜度？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13809,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13810] = {
+		param = "因为书上说，约会时最好能让双方一直保持愉快",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13810,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13811] = {
+		param = "而愉快的心情等于足够的甜食",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13811,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13812] = {
+		param = "所以只要足够甜，我们约会的成功率就会无限接近百分之百",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13812,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13813] = {
+		param = "很合理吧，御龙者？",
+		ship_group = 49911,
+		type = 1,
+		id = 13813,
+		flag = 2,
+		option = {
+			{
+				3,
+				"……很合理"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13814] = {
+		param = "……很合理",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13814,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13815] = {
+		param = "那现在快去换上方便活动的衣服吧",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13815,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13816] = {
+		param = "我已经等不及想要把你占为己有了",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13816,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13817] = {
+		param = "可别让一头饥饿的巨龙等太久哦？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13817,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13818] = {
+		param = "我的御龙者~",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13818,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13819] = {
+		param = "308",
+		ship_group = 49911,
+		option = "",
+		type = 4,
+		id = 13819,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13820] = {
+		param = "指挥官~现在可以借我一点时间吗？",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13820,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13821] = {
+		param = "不是什么紧急事务哦~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13821,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13822] = {
+		param = "我刚刚沿着港口散了会儿步，今天的海风温柔得正好呢~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13822,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13823] = {
+		param = "所以想来问问你，要不要来陪我坐坐呢？",
+		ship_group = 129901,
+		type = 1,
+		id = 13823,
+		flag = 0,
+		option = {
+			{
+				1,
+				"好"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13824] = {
+		param = "好，等我再处理几份文件就来",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13824,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13825] = {
+		param = "指挥官每次这么说，最后往往都会耽搁不少时间呢",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13825,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13826] = {
+		param = "虽然工作是很重要",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13826,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13827] = {
+		param = "但一直靠自己硬撑，也不是合适的处理方式哦~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13827,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13828] = {
+		param = "每天多喝一杯咖啡，多处理一份文件，再少睡半小时……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13828,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13829] = {
+		param = "一直得不到充分休息的话",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13829,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13830] = {
+		param = "疲劳就会不断堆积",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13830,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13831] = {
+		param = "很容易会像港口爆仓那样，“砰”地一下子漫出来呢",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13831,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13832] = {
+		param = "不过呢，我大概也能想到",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13832,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13833] = {
+		param = "你肯定会觉得，现在不处理，之后只会更难办吧？",
+		ship_group = 129901,
+		type = 1,
+		id = 13833,
+		flag = 1,
+		option = {
+			{
+				2,
+				"确实是这样"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13834] = {
+		param = "确实是这样",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13834,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13835] = {
+		param = "类似的事情，我也经历过",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13835,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13836] = {
+		param = "港口收下货物之后，如果迟迟没有安排送出，货物就会一点点堆积起来",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13836,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13837] = {
+		param = "一开始可能只是多出几箱，看起来还能放得下",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13837,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13838] = {
+		param = "可要是一直这样下去，再宽敞的仓库，迟早也会被塞满的",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13838,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13839] = {
+		param = "所以这种时候，就不该继续一个人守着仓库加班",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13839,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13840] = {
+		param = "而是要调整货物的接收量，或者增派人手才行",
+		ship_group = 129901,
+		type = 1,
+		id = 13840,
+		flag = 2,
+		option = {
+			{
+				3,
+				"增派人手……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13841] = {
+		param = "增派人手……听起来也是个办法",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13841,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13842] = {
+		param = "嗯嗯~偶尔也向我寻求一下帮助吧",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13842,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13843] = {
+		param = "只要是指挥官的需求，不论什么我都不会拒绝",
+		ship_group = 129901,
+		type = 1,
+		id = 13843,
+		flag = 3,
+		option = {
+			{
+				4,
+				"那明天的工作……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13844] = {
+		param = "那明天的工作，就拜托你和我一起完成了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13844,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13845] = {
+		param = "好哦~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13845,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13846] = {
+		param = "既然明天已经有帮手了，那今天就不需要给自己那么多压力了呢",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13846,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13847] = {
+		param = "指挥官，我会在港口等你哦",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13847,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13848] = {
+		param = "你喜欢的饮品、靠海的座位，还有能让你安心下来的怀抱",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13848,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13849] = {
+		param = "我都会替你准备好~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13849,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13850] = {
+		param = "'129901'发送了文件【红宝石宣传候选图_最终版.zip】",
+		ship_group = 1,
+		type = 5,
+		id = 13850,
+		flag = 0,
+		option = {
+			{
+				1,
+				"【接收文件】"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13851] = {
+		param = "对方发送的文件较大（124.7GB），请等待文件传输",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13851,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13852] = {
+		param = "文件已接收",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13852,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13853] = {
+		param = "这是什么文件？怎么这么大……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13853,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13854] = {
+		param = "是图包哦",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13854,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13855] = {
+		param = "我想在juus发一些照片",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13855,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13856] = {
+		param = "给自己的红宝石生意做点宣传",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13856,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13857] = {
+		param = "可是里面的每一张图我都很喜欢……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13857,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13858] = {
+		param = "实在挑不出来该用哪张",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13858,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13859] = {
+		param = "所以想请指挥官帮我一起看看",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13859,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13860] = {
+		param = "照片全在这里了，大概有两万多张吧",
+		ship_group = 129901,
+		type = 1,
+		id = 13860,
+		flag = 1,
+		option = {
+			{
+				2,
+				"[表情包-惊]"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13861] = {
+		param = "41",
+		ship_group = 0,
+		option = "",
+		type = 4,
+		id = 13861,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13862] = {
+		param = "就算是为了找最完美的拍摄角度",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13862,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13863] = {
+		param = "也没必要拍这么多吧？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13863,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13864] = {
+		param = "不是哦",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13864,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13865] = {
+		param = "每一颗红宝石，我都只拍了一张",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13865,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13866] = {
+		param = "只是手边刚好有两万多颗",
+		ship_group = 129901,
+		type = 1,
+		id = 13866,
+		flag = 2,
+		option = {
+			{
+				3,
+				"我点开看了几张……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13867] = {
+		param = "我点开看了几张……好像都没什么区别？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13867,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13868] = {
+		param = "不，完全不一样的",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13868,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13869] = {
+		param = "每颗红宝石的光泽、纹理，还有其中流动的能量都各不相同",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13869,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13870] = {
+		param = "它们有自己的性情，也有自己的声音",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13870,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13871] = {
+		param = "每一颗都很出色，每一颗都值得被看见……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13871,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13872] = {
+		param = "所以我才会为此感到为难",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13872,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13873] = {
+		param = "上次送你的那一颗，我也是认真挑了很久",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13873,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13874] = {
+		param = "才从那么多红宝石里，选出最适合你的那一颗",
+		ship_group = 129901,
+		type = 1,
+		id = 13874,
+		flag = 3,
+		option = {
+			{
+				4,
+				"原来如此……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13875] = {
+		param = "原来如此，那直接用你送给我的这颗红宝石怎么样？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13875,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13876] = {
+		param = "用来当宣传图应该也很合适吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13876,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13877] = {
+		param = "指挥官，你说得对",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13877,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13878] = {
+		param = "最适合指挥官的红宝石，自然也该是最完美的那一颗",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13878,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13879] = {
+		param = "我这就带拍摄设备过来找你",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13879,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13880] = {
+		param = "指挥官，你还在指挥室加班吧？",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13880,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13881] = {
+		param = "我给你送了一杯咖啡过来哦~还是你最习惯的口味",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13881,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13882] = {
+		param = "温度刚刚好，放在门口了",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13882,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13883] = {
+		param = "记得趁热喝，好吗？别又忙到忘记了",
+		ship_group = 129901,
+		type = 1,
+		id = 13883,
+		flag = 0,
+		option = {
+			{
+				1,
+				"你来得正是时候"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13884] = {
+		param = "你来得正是时候",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13884,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13885] = {
+		param = "我刚刚还在想，要是现在能有杯咖啡就好了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13885,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13886] = {
+		param = "呵呵~我就知道了",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13886,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13887] = {
+		param = "和指挥官相处了这么久，你什么时候会口渴，什么时候会开始犯困……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13887,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13888] = {
+		param = "这些小信号，我全都知道哦",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13888,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13889] = {
+		param = "235",
+		ship_group = 129901,
+		type = 4,
+		id = 13889,
+		flag = 1,
+		option = {
+			{
+				2,
+				"不愧是你"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13890] = {
+		param = "不愧是你，一切都恰到好处",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13890,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13891] = {
+		param = "真正在乎你的人，会比你自己更早发现你需要什么呢",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13891,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13892] = {
+		param = "只要是指挥官需要的东西",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13892,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13893] = {
+		param = "我都会想办法把它送到你身边~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13893,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13894] = {
+		param = "不过咖啡只能暂时提神，并不能真正消除疲劳",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13894,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13895] = {
+		param = "如果太累了，就停下来休息",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13895,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13896] = {
+		param = "不许用“再处理一会儿”来骗我哦",
+		ship_group = 129901,
+		type = 1,
+		id = 13896,
+		flag = 2,
+		option = {
+			{
+				3,
+				"放心吧……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13897] = {
+		param = "放心吧，今天的工作已经差不多处理完了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13897,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13898] = {
+		param = "太好了~辛苦了，指挥官",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13898,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13899] = {
+		param = "那我也该准备一下了呢~",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13899,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13900] = {
+		param = "咖啡之后，就该是热水，一个安静的房间，还有……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13900,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13901] = {
+		param = "一处可以让你安心歇息的港湾",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13901,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13902] = {
+		param = "我等你回来哦，指挥官",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13902,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13903] = {
+		param = "48",
+		ship_group = 129901,
+		option = "",
+		type = 4,
+		id = 13903,
+		flag = 3
 	}
 end)()

@@ -36,7 +36,10 @@ pg.dorm3d_camera_zone_template.all = {
 	26003,
 	22001,
 	22002,
-	22003
+	22003,
+	23001,
+	23002,
+	23003
 }
 pg.dorm3d_camera_zone_template.get_id_list_by_room_id = {
 	{
@@ -89,6 +92,11 @@ pg.dorm3d_camera_zone_template.get_id_list_by_room_id = {
 		22001,
 		22002,
 		22003
+	},
+	[23] = {
+		23001,
+		23002,
+		23003
 	},
 	[26] = {
 		26001,
@@ -2030,6 +2038,16 @@ pg.base.dorm3d_camera_zone_template = {}
 					26009,
 					26010
 				}
+			},
+			{
+				10710,
+				{
+					26011,
+					26012,
+					26013,
+					26014,
+					26015
+				}
 			}
 		},
 		special_furniture = {},
@@ -2077,6 +2095,26 @@ pg.base.dorm3d_camera_zone_template = {}
 					26004,
 					26005
 				}
+			},
+			{
+				20707,
+				{
+					26006,
+					26007,
+					26008,
+					26009,
+					26010
+				}
+			},
+			{
+				10710,
+				{
+					26011,
+					26012,
+					26013,
+					26014,
+					26015
+				}
 			}
 		},
 		special_furniture = {},
@@ -2123,6 +2161,26 @@ pg.base.dorm3d_camera_zone_template = {}
 					26003,
 					26004,
 					26005
+				}
+			},
+			{
+				20707,
+				{
+					26006,
+					26007,
+					26008,
+					26009,
+					26010
+				}
+			},
+			{
+				10710,
+				{
+					26011,
+					26012,
+					26013,
+					26014,
+					26015
 				}
 			}
 		},
@@ -2315,6 +2373,205 @@ pg.base.dorm3d_camera_zone_template = {}
 			{
 				2203,
 				2220301
+			}
+		},
+		anim_speeds = {
+			0.2,
+			0.5,
+			1,
+			1.5,
+			2
+		},
+		focus_distance = {
+			0.1,
+			5
+		},
+		blur_strength = {
+			-2,
+			2
+		},
+		exposure = {
+			-3,
+			3
+		},
+		contrast = {
+			-100,
+			100
+		},
+		saturation = {
+			-100,
+			100
+		}
+	}
+	pg.base.dorm3d_camera_zone_template[23001] = {
+		name = "卧室",
+		record_time = 60,
+		room_id = 23,
+		id = 23001,
+		watch_camera = "Bed",
+		regular_anim = {
+			{
+				10710,
+				{
+					23001,
+					23002,
+					23003,
+					23004,
+					23005,
+					23006,
+					23007,
+					23008,
+					23009,
+					23010,
+					23011,
+					23012,
+					23013,
+					23014,
+					23015,
+					23016,
+					23017,
+					23018
+				}
+			}
+		},
+		special_furniture = {
+			{
+				2301,
+				2230101
+			},
+			{
+				2361,
+				2230104
+			}
+		},
+		anim_speeds = {
+			0.2,
+			0.5,
+			1,
+			1.5,
+			2
+		},
+		focus_distance = {
+			0.1,
+			5
+		},
+		blur_strength = {
+			-2,
+			2
+		},
+		exposure = {
+			-3,
+			3
+		},
+		contrast = {
+			-100,
+			100
+		},
+		saturation = {
+			-100,
+			100
+		}
+	}
+	pg.base.dorm3d_camera_zone_template[23002] = {
+		name = "琴房",
+		record_time = 60,
+		room_id = 23,
+		id = 23002,
+		watch_camera = "Table",
+		regular_anim = {
+			{
+				10710,
+				{
+					23001,
+					23002,
+					23003,
+					23004,
+					23005,
+					23006,
+					23007,
+					23008,
+					23009,
+					23010,
+					23011,
+					23012,
+					23013,
+					23014,
+					23015,
+					23016,
+					23017,
+					23018
+				}
+			}
+		},
+		special_furniture = {
+			{
+				2302,
+				2230201
+			}
+		},
+		anim_speeds = {
+			0.2,
+			0.5,
+			1,
+			1.5,
+			2
+		},
+		focus_distance = {
+			0.1,
+			5
+		},
+		blur_strength = {
+			-2,
+			2
+		},
+		exposure = {
+			-3,
+			3
+		},
+		contrast = {
+			-100,
+			100
+		},
+		saturation = {
+			-100,
+			100
+		}
+	}
+	pg.base.dorm3d_camera_zone_template[23003] = {
+		name = "客厅",
+		record_time = 60,
+		room_id = 23,
+		id = 23003,
+		watch_camera = "Chair",
+		regular_anim = {
+			{
+				10710,
+				{
+					23001,
+					23002,
+					23003,
+					23004,
+					23005,
+					23006,
+					23007,
+					23008,
+					23009,
+					23010,
+					23011,
+					23012,
+					23013,
+					23014,
+					23015,
+					23016,
+					23017,
+					23018
+				}
+			}
+		},
+		special_furniture = {
+			{
+				2303,
+				2230301
 			}
 		},
 		anim_speeds = {

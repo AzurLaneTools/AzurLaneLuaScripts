@@ -54,7 +54,10 @@ pg.dorm3d_shop_template.all = {
 	48,
 	49,
 	50,
-	51
+	51,
+	52,
+	53,
+	54
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_shop_template = {}
@@ -1179,6 +1182,71 @@ pg.base.dorm3d_shop_template = {}
 		},
 		banners = {
 			"banner_furniture2162"
+		}
+	}
+	pg.base.dorm3d_shop_template[52] = {
+		rarity = 4,
+		name = "约克城维修区工作站邀请函",
+		type = 3,
+		room_id = 10710,
+		unlock = "",
+		item_id = 26,
+		id = 52,
+		realroom_id = 0,
+		order = "1",
+		panel = {
+			2
+		},
+		shop_id = {
+			270123
+		},
+		banners = {
+			"banner_carwash3"
+		}
+	}
+	pg.base.dorm3d_shop_template[53] = {
+		rarity = 4,
+		name = "风华私藏",
+		type = 1,
+		room_id = 10710,
+		unlock = "",
+		item_id = 2361,
+		id = 53,
+		realroom_id = 0,
+		order = "1",
+		panel = {
+			1,
+			2,
+			3,
+			4
+		},
+		shop_id = {
+			270901
+		},
+		banners = {
+			"banner_furniture2361"
+		}
+	}
+	pg.base.dorm3d_shop_template[54] = {
+		rarity = 4,
+		name = "温养按摩套装",
+		type = 2,
+		room_id = 10710,
+		unlock = "",
+		item_id = 1071001,
+		id = 54,
+		realroom_id = 0,
+		order = "1",
+		panel = {
+			2,
+			3,
+			4
+		},
+		shop_id = {
+			260901
+		},
+		banners = {
+			"banner_gift1071001"
 		}
 	}
 end)()

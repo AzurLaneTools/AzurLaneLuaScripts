@@ -131,6 +131,8 @@ pg.pay_data_display.all = {
 	9030,
 	9031,
 	9032,
+	9033,
+	9034,
 	1000,
 	1001,
 	1002,
@@ -280,6 +282,7 @@ pg.pay_data_display.all = {
 	70001,
 	70002,
 	70003,
+	70004,
 	80001
 }
 pg.pay_data_display.get_id_list_by_extra_service = {
@@ -415,6 +418,8 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9030,
 		9031,
 		9032,
+		9033,
+		9034,
 		2001,
 		2002,
 		2003,
@@ -568,6 +573,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		70001,
 		70002,
 		70003,
+		70004,
 		80001
 	}
 }
@@ -16221,6 +16227,276 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[9033] = {
+		picture = "fudai43",
+		name = "浪漫缤纷夜礼盒·II",
+		type = 1,
+		second_text = "大量奖励",
+		tag = 2,
+		subject = "浪漫缤纷夜礼盒·II",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 198,
+		descrip_extra = "*礼盒将发送到邮箱，请注意查收。\n*重复获得已拥有的换装时，则自动置换成等价的钻石。",
+		limit_group = 0,
+		id = 9033,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.zuanshi232",
+		extra_gem = 0,
+		descrip = "可获得一件角色换装，2027钻，和大量其他奖励",
+		airijp_id = "com.yostarjp.azurlane.diamond220",
+		name_display = "浪漫缤纷夜礼盒·II",
+		first_text = "随机换装和大量钻石",
+		akashi_pick = 1,
+		skin_inquire_relation = 86236,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86236,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81251,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86236,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			}
+		}
+	}
+	pg.base.pay_data_display[9034] = {
+		picture = "fudai31",
+		name = "庆典狂欢夜礼盒·II复刻",
+		type = 1,
+		second_text = "大量奖励",
+		tag = 2,
+		subject = "庆典狂欢夜礼盒·II复刻",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 198,
+		descrip_extra = "*礼盒将发送到邮箱，请注意查收。\n*重复获得已拥有的换装时，则自动置换成等价的钻石。",
+		limit_group = 0,
+		id = 9034,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.bilibili.blhx.zuanshi233",
+		extra_gem = 0,
+		descrip = "可获得一件角色换装，2026钻，和大量其他奖励",
+		airijp_id = "com.yostarjp.azurlane.diamond221",
+		name_display = "庆典狂欢夜礼盒·II复刻",
+		first_text = "随机换装和大量钻石",
+		akashi_pick = 1,
+		skin_inquire_relation = 86223,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86223,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81231,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86223,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
 	pg.base.pay_data_display[1000] = {
 		picture = "battlepass_1",
 		name = "特许巡游凭证",
@@ -22368,6 +22644,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[2037] = {
 		picture = "ui2",
 		name = "圣诞雪境主题礼包",
@@ -22530,8 +22808,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[2039] = {
 		picture = "ui2",
 		name = "圣诞雪境主题礼包（豪华版）",
@@ -28850,6 +29126,7 @@ end)()
 		name_display = "午夜的瑰色电梯",
 		first_text = "",
 		akashi_pick = 1,
+		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -28860,32 +29137,6 @@ end)()
 				7,
 				304091,
 				1
-			}
-		},
-		time = {
-			{
-				{
-					2026,
-					9,
-					8
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					16
-				},
-				{
-					23,
-					59,
-					59
-				}
 			}
 		},
 		limit_args = {},
@@ -28922,6 +29173,7 @@ end)()
 		name_display = "微笑的白色魅影",
 		first_text = "",
 		akashi_pick = 1,
+		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -28932,32 +29184,6 @@ end)()
 				7,
 				9600033,
 				1
-			}
-		},
-		time = {
-			{
-				{
-					2026,
-					9,
-					17
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					9,
-					23
-				},
-				{
-					23,
-					59,
-					59
-				}
 			}
 		},
 		limit_args = {},
@@ -28994,6 +29220,7 @@ end)()
 		name_display = "怦然心动！",
 		first_text = "",
 		akashi_pick = 1,
+		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -29006,30 +29233,51 @@ end)()
 				1
 			}
 		},
-		time = {
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[70004] = {
+		picture = "",
+		name = "受缚的幻梦",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "受缚的幻梦",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 138,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 70004,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 168,
+		id_str = "com.bilibili.blhx.skin4",
+		extra_gem = 0,
+		descrip = "受缚的幻梦",
+		airijp_id = "com.yostarjp.azurlane.skin4",
+		display = "",
+		name_display = "受缚的幻梦",
+		first_text = "",
+		akashi_pick = 1,
+		time = "always",
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
 			{
-				{
-					2026,
-					12,
-					16
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					23
-				},
-				{
-					23,
-					59,
-					59
-				}
+				7,
+				805033,
+				1
 			}
 		},
 		limit_args = {},

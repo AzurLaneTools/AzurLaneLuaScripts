@@ -71,7 +71,7 @@ pg.activity_banner.get_id_list_by_type = {
 		5,
 		6,
 		7,
-		9,
+		8,
 		1001,
 		1002,
 		1003,
@@ -106,7 +106,7 @@ pg.activity_banner.get_id_list_by_type = {
 		1068
 	},
 	[3] = {
-		8,
+		9,
 		301,
 		302,
 		303,
@@ -153,7 +153,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					16
+					24
 				},
 				{
 					0,
@@ -165,7 +165,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					23
+					30
 				},
 				{
 					23,
@@ -400,10 +400,12 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[8] = {
-		param = "51226",
-		type = 3,
+		type = 2,
 		id = 8,
 		pic = "temp8",
+		param = {
+			"dorm 3d select"
+		},
 		time = {
 			{
 				{
@@ -432,18 +434,16 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[9] = {
-		type = 2,
+		param = "51229",
+		type = 3,
 		id = 9,
 		pic = "temp9",
-		param = {
-			"scene court yard"
-		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					16
+					24
 				},
 				{
 					0,
@@ -454,8 +454,8 @@ pg.base.activity_banner = {}
 			{
 				{
 					2027,
-					1,
-					6
+					12,
+					30
 				},
 				{
 					23,
@@ -562,17 +562,67 @@ pg.base.activity_banner = {}
 	}
 	pg.base.activity_banner[203] = {
 		param = "",
-		time = "always",
 		type = 13,
 		id = 203,
-		pic = "christmas"
+		pic = "christmas",
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
 	}
 	pg.base.activity_banner[204] = {
 		param = "",
-		time = "stop",
 		type = 13,
 		id = 204,
-		pic = "newyear"
+		pic = "newyear",
+		time = {
+			{
+				{
+					2027,
+					1,
+					1
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					7
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		}
 	}
 	pg.base.activity_banner[205] = {
 		param = "",

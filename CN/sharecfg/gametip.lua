@@ -32695,5 +32695,33 @@ cs.gametip = {
 	BlackSunSkinMagazinePage_tip = {
 		1408031,
 		131
+	},
+	BlackSunSkinMagazinePage_tip_readAll = {
+		1408162,
+		127
+	},
+	main_buy_skin_give_gift_tip = {
+		1408289,
+		167
+	},
+	common_stop_remind = {
+		1408456,
+		94
+	},
+	buy_skin_give_gift_title = {
+		1408550,
+		100
+	},
+	dorm3d_yuekecheng_chair = {
+		1408650,
+		93
+	},
+	dorm3d_yuekecheng_bed = {
+		1408743,
+		91
+	},
+	dorm3d_yuekecheng_table = {
+		1408834,
+		93
 	}
 }

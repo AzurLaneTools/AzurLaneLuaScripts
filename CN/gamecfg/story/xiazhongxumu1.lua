@@ -73,7 +73,7 @@ return {
 			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_cg1",
 			hidePaintObj = true,
-			say = "随着调查逐步展开，我们遇到了同样被卷入城内的埃塞克斯、本宁顿、威克斯堡等人。",
+			say = "随着调查逐步展开，我们遇到了同样被卷入城内的埃塞克斯、本宁顿、维克斯堡等人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -77,7 +77,17 @@ pg.dorm3d_ins_language.all = {
 	"yuanchou_2_1",
 	"yuanchou_2_1_1",
 	"yuanchou_2_2",
-	"yuanchou_2_2_1"
+	"yuanchou_2_2_1",
+	"yuekechengII_1",
+	"yuekechengII_1_1",
+	"yuekechengII_1_1_1",
+	"yuekechengII_1_2",
+	"yuekechengII_1_2_1",
+	"yuekechengII_2",
+	"yuekechengII_2_1",
+	"yuekechengII_2_1_1",
+	"yuekechengII_2_2",
+	"yuekechengII_2_2_1"
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_language = {}
@@ -456,6 +466,56 @@ pg.base.dorm3d_ins_language = {}
 	pg.base.dorm3d_ins_language.yuanchou_2_2_1 = {
 		value = "我专门为你留了一杯，快来我这尝尝吧~",
 		key = "yuanchou_2_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1 = {
+		value = "新换了插花，红茶的温度也刚好。明明只是和平常一样的下午，可一想到对面的位子还空着，就总觉得还差了些什么。",
+		key = "yuekechengII_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_1 = {
+		value = "另一杯茶是留给我的？",
+		key = "yuekechengII_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_1_1 = {
+		value = "呵呵，从一开始，那只杯子就是为指挥官准备的哦。",
+		key = "yuekechengII_1_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_2 = {
+		value = "你是在等我？",
+		key = "yuekechengII_1_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_2_1 = {
+		value = "……这么明显吗？呵呵。不过既然被你看出来了，那就请快点过来吧~",
+		key = "yuekechengII_1_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2 = {
+		value = "窗边的风很舒服，书也看到了最适合停下来的地方。像这样的午后，要是身边刚好有人能让我靠一靠，就更完美了。",
+		key = "yuekechengII_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_1 = {
+		value = "我的肩膀，今天也可以借给你。",
+		key = "yuekechengII_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_1_1 = {
+		value = "那我就记下了哦~可不许反悔，我已经把身边的位置和薄毯，都替你准备好了呢~",
+		key = "yuekechengII_2_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_2 = {
+		value = "要注意别着凉了哦~",
+		key = "yuekechengII_2_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_2_1 = {
+		value = "好~不过如果你在的话，我大概会一直靠在你身上，也就没什么机会着凉了呢~",
+		key = "yuekechengII_2_2_1",
 		is_active = "0"
 	}
 end)()

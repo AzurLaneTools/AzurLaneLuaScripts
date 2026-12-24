@@ -435,6 +435,28 @@ pg.base.painting_filte_map = {}
 			"painting/aersasi_3"
 		}
 	}
+	pg.base.painting_filte_map.aersasi_4 = {
+		key = "aersasi_4",
+		res_list = {
+			"painting/aersasi_4_tex",
+			"painting/aersasi_4_rw_tex",
+			"painting/aersasi_4_n_rw_tex",
+			"painting/aersasi_4_n",
+			"painting/aersasi_4_bj1_tex",
+			"painting/aersasi_4"
+		}
+	}
+	pg.base.painting_filte_map.aersasi_5 = {
+		key = "aersasi_5",
+		res_list = {
+			"painting/aersasi_5_tex",
+			"painting/aersasi_5_rw_tex",
+			"painting/aersasi_5_n_rw_tex",
+			"painting/aersasi_5_n",
+			"painting/aersasi_5_bj1_tex",
+			"painting/aersasi_5"
+		}
+	}
 	pg.base.painting_filte_map.afuleer = {
 		key = "afuleer",
 		res_list = {
@@ -941,6 +963,8 @@ pg.base.painting_filte_map = {}
 			"painting/ailunsamuna_3"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.ailunsamuna_hei = {
 		key = "ailunsamuna_hei",
 		res_list = {
@@ -957,8 +981,6 @@ pg.base.painting_filte_map = {}
 			"painting/aimannuaier"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.aimannuaier_2 = {
 		key = "aimannuaier_2",
 		res_list = {
@@ -1842,6 +1864,8 @@ end)()
 			"painting/baerdimo_idol"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.baifeng = {
 		key = "baifeng",
 		res_list = {
@@ -1865,8 +1889,6 @@ end)()
 			"painting/baifeng_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.baifeng_3 = {
 		key = "baifeng_3",
 		res_list = {
@@ -2234,6 +2256,16 @@ end)()
 			"painting/baofengyu_n_rw_tex",
 			"painting/baofengyu_n",
 			"painting/baofengyu"
+		}
+	}
+	pg.base.painting_filte_map.baofengyu_2 = {
+		key = "baofengyu_2",
+		res_list = {
+			"painting/baofengyu_2_tex",
+			"painting/baofengyu_2_rw_tex",
+			"painting/baofengyu_2_n_rw_tex",
+			"painting/baofengyu_2_n",
+			"painting/baofengyu_2"
 		}
 	}
 	pg.base.painting_filte_map.baolei1 = {
@@ -2768,6 +2800,8 @@ end)()
 			"painting/biaoyu"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.biaoyu_2 = {
 		key = "biaoyu_2",
 		res_list = {
@@ -2789,8 +2823,6 @@ end)()
 			"painting/biluokexi"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.biluokexi_2 = {
 		key = "biluokexi_2",
 		res_list = {
@@ -3689,6 +3721,8 @@ end)()
 			"painting/canglong_alter_hei"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.canglong_g = {
 		key = "canglong_g",
 		res_list = {
@@ -3712,8 +3746,6 @@ end)()
 			"painting/chaijun_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.chaijun_3 = {
 		key = "chaijun_3",
 		res_list = {
@@ -4542,6 +4574,8 @@ end)()
 			"painting/dafeng_4"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.dafeng_5 = {
 		key = "dafeng_5",
 		res_list = {
@@ -4575,8 +4609,6 @@ end)()
 			"painting/dafeng_7"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.dafeng_alter = {
 		key = "dafeng_alter",
 		res_list = {
@@ -4982,6 +5014,29 @@ end)()
 			"painting/dengken_n",
 			"painting/dengken_bj_tex",
 			"painting/dengken"
+		}
+	}
+	pg.base.painting_filte_map.dengken_2 = {
+		key = "dengken_2",
+		res_list = {
+			"painting/dengken_2_tex",
+			"painting/dengken_2_rw_tex",
+			"painting/dengken_2_rw_hx_tex",
+			"painting/dengken_2_n_tex",
+			"painting/dengken_2_n_rw_tex",
+			"painting/dengken_2_n_rw_hx_tex",
+			"painting/dengken_2_n_hx_tex",
+			"painting/dengken_2_n_hx",
+			"painting/dengken_2_n",
+			"painting/dengken_2_hx_tex",
+			"painting/dengken_2_hx",
+			"painting/dengken_2"
+		}
+	}
+	pg.base.painting_filte_map.dengken_2_asmr = {
+		key = "dengken_2_asmr",
+		res_list = {
+			"painting/dengken_2_asmr"
 		}
 	}
 	pg.base.painting_filte_map.devil = {
@@ -5484,6 +5539,8 @@ end)()
 			"painting/duli_7"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.duli_g = {
 		key = "duli_g",
 		res_list = {
@@ -5526,8 +5583,6 @@ end)()
 			"painting/dunkeerke_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.dunkeerke_3 = {
 		key = "dunkeerke_3",
 		res_list = {
@@ -5753,6 +5808,16 @@ end)()
 			"painting/fage_2_hx_tex",
 			"painting/fage_2_hx",
 			"painting/fage_2"
+		}
+	}
+	pg.base.painting_filte_map.fage_3 = {
+		key = "fage_3",
+		res_list = {
+			"painting/fage_3_tex",
+			"painting/fage_3_rw_tex",
+			"painting/fage_3_n_rw_tex",
+			"painting/fage_3_n",
+			"painting/fage_3"
 		}
 	}
 	pg.base.painting_filte_map.fanji = {
@@ -6394,6 +6459,8 @@ end)()
 			"painting/fusang_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.fusang_3 = {
 		key = "fusang_3",
 		res_list = {
@@ -6440,8 +6507,6 @@ end)()
 			"painting/fushun_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.fushun_g = {
 		key = "fushun_g",
 		res_list = {
@@ -6583,6 +6648,17 @@ end)()
 			"painting/gaoliang_n_rw_tex",
 			"painting/gaoliang_n",
 			"painting/gaoliang"
+		}
+	}
+	pg.base.painting_filte_map.gaoliang_2 = {
+		key = "gaoliang_2",
+		res_list = {
+			"painting/gaoliang_2_tex",
+			"painting/gaoliang_2_rw_tex",
+			"painting/gaoliang_2_n_rw_tex",
+			"painting/gaoliang_2_n",
+			"painting/gaoliang_2_bj1_tex",
+			"painting/gaoliang_2"
 		}
 	}
 	pg.base.painting_filte_map.gaoxiong = {
@@ -7289,6 +7365,8 @@ end)()
 			"painting/haerbin_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.haerbin_3 = {
 		key = "haerbin_3",
 		res_list = {
@@ -7358,8 +7436,6 @@ end)()
 			"painting/haichou"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.haichou_2 = {
 		key = "haichou_2",
 		res_list = {
@@ -8159,6 +8235,8 @@ end)()
 			"painting/hemin_5"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.hemin_6 = {
 		key = "hemin_6",
 		res_list = {
@@ -8224,8 +8302,6 @@ end)()
 			"painting/hesitiya"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.hesitiya_2 = {
 		key = "hesitiya_2",
 		res_list = {
@@ -9078,6 +9154,8 @@ end)()
 			"painting/i56"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.i56_2 = {
 		key = "i56_2",
 		res_list = {
@@ -9133,8 +9211,6 @@ end)()
 			"painting/jiahe"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.jiahe_2 = {
 		key = "jiahe_2",
 		res_list = {
@@ -10017,6 +10093,8 @@ end)()
 			"painting/jiuyun_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.jiuyun_3 = {
 		key = "jiuyun_3",
 		res_list = {
@@ -10075,8 +10153,6 @@ end)()
 			"painting/juejiang"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.juejiang_2 = {
 		key = "juejiang_2",
 		res_list = {
@@ -10932,6 +11008,8 @@ end)()
 			"painting/kenisibao_alter"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map["kenisibao-ui"] = {
 		key = "kenisibao-ui",
 		res_list = {
@@ -10993,8 +11071,6 @@ end)()
 			"painting/kewei_5"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.kewei_6 = {
 		key = "kewei_6",
 		res_list = {
@@ -11845,6 +11921,8 @@ end)()
 			"painting/liang_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.liangbo = {
 		key = "liangbo",
 		res_list = {
@@ -11901,8 +11979,6 @@ end)()
 			"painting/liekexingdun"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.liekexingdun_2 = {
 		key = "liekexingdun_2",
 		res_list = {
@@ -12677,6 +12753,8 @@ end)()
 			"painting/longxiang_3"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.longxiang_4 = {
 		key = "longxiang_4",
 		res_list = {
@@ -12731,8 +12809,6 @@ end)()
 			"painting/lulutiye_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.lumang = {
 		key = "lumang",
 		res_list = {
@@ -13288,6 +13364,16 @@ end)()
 			"painting/makesi"
 		}
 	}
+	pg.base.painting_filte_map.makesi_2 = {
+		key = "makesi_2",
+		res_list = {
+			"painting/makesi_2_tex",
+			"painting/makesi_2_rw_tex",
+			"painting/makesi_2_n_rw_tex",
+			"painting/makesi_2_n",
+			"painting/makesi_2"
+		}
+	}
 	pg.base.painting_filte_map.malani = {
 		key = "malani",
 		res_list = {
@@ -13578,6 +13664,8 @@ end)()
 			"painting/masazhusai_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.mayebuleize = {
 		key = "mayebuleize",
 		res_list = {
@@ -13662,8 +13750,6 @@ end)()
 			"painting/meiyinci_3"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.mengbiliai = {
 		key = "mengbiliai",
 		res_list = {
@@ -14514,6 +14600,8 @@ end)()
 			"painting/nana_2_tolove"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.nana_tolove = {
 		key = "nana_tolove",
 		res_list = {
@@ -14577,8 +14665,6 @@ end)()
 			"painting/naximofu"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.naximofu_2 = {
 		key = "naximofu_2",
 		res_list = {
@@ -15332,6 +15418,8 @@ end)()
 			"painting/npcpucimaosi_2_n"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.npcqiaozhilaige = {
 		key = "npcqiaozhilaige",
 		res_list = {
@@ -15393,8 +15481,6 @@ end)()
 			"painting/npctianjinfeng_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.npctianlangxing_5 = {
 		key = "npctianlangxing_5",
 		res_list = {
@@ -16220,6 +16306,8 @@ end)()
 			"painting/qianlai_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.qianlai_3 = {
 		key = "qianlai_3",
 		res_list = {
@@ -16305,8 +16393,6 @@ end)()
 			"painting/qianwei"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.qianwei_2 = {
 		key = "qianwei_2",
 		res_list = {
@@ -17079,6 +17165,8 @@ end)()
 			"painting/saidelici_6"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.saidelici_7 = {
 		key = "saidelici_7",
 		res_list = {
@@ -17160,8 +17248,6 @@ end)()
 			"painting/saiwasituoboer"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.saiwasituoboer_2 = {
 		key = "saiwasituoboer_2",
 		res_list = {
@@ -17948,6 +18034,8 @@ end)()
 			"painting/shentong_g"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.shenxue = {
 		key = "shenxue",
 		res_list = {
@@ -18030,8 +18118,6 @@ end)()
 			"painting/shi"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.shi_2 = {
 		key = "shi_2",
 		res_list = {
@@ -18864,6 +18950,8 @@ end)()
 			"painting/taiyuan"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.taiyuan_2 = {
 		key = "taiyuan_2",
 		res_list = {
@@ -18935,8 +19023,6 @@ end)()
 			"painting/tangsi"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.tangsi_2 = {
 		key = "tangsi_2",
 		res_list = {
@@ -19760,6 +19846,8 @@ end)()
 			"painting/u31"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.u31_2 = {
 		key = "u31_2",
 		res_list = {
@@ -19829,8 +19917,6 @@ end)()
 			"painting/u47"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.u47_2 = {
 		key = "u47_2",
 		res_list = {
@@ -20295,6 +20381,25 @@ end)()
 			"painting/waerpalaisuo"
 		}
 	}
+	pg.base.painting_filte_map.waerpalaisuo_3 = {
+		key = "waerpalaisuo_3",
+		res_list = {
+			"painting/waerpalaisuo_3_tex",
+			"painting/waerpalaisuo_3_rw_tex",
+			"painting/waerpalaisuo_3_rw_hx_tex",
+			"painting/waerpalaisuo_3_n_rw_tex",
+			"painting/waerpalaisuo_3_n_rw_hx_tex",
+			"painting/waerpalaisuo_3_n_hx",
+			"painting/waerpalaisuo_3_n_bj_tex",
+			"painting/waerpalaisuo_3_n_bj_hx_tex",
+			"painting/waerpalaisuo_3_n",
+			"painting/waerpalaisuo_3_hx_tex",
+			"painting/waerpalaisuo_3_hx",
+			"painting/waerpalaisuo_3_bj_hx_tex",
+			"painting/waerpalaisuo_3_bj1_tex",
+			"painting/waerpalaisuo_3"
+		}
+	}
 	pg.base.painting_filte_map.wanpi = {
 		key = "wanpi",
 		res_list = {
@@ -20626,6 +20731,8 @@ end)()
 			"painting/weizhang_3"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.weizhang_h = {
 		key = "weizhang_h",
 		res_list = {
@@ -20695,8 +20802,6 @@ end)()
 			"painting/wokelan"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.wokelan_2 = {
 		key = "wokelan_2",
 		res_list = {
@@ -21433,6 +21538,8 @@ end)()
 		key = "xiaoyue_2",
 		res_list = {
 			"painting/xiaoyue_2_tex",
+			"painting/xiaoyue_2_rw_tex",
+			"painting/xiaoyue_2_bj1_tex",
 			"painting/xiaoyue_2"
 		}
 	}
@@ -21481,6 +21588,8 @@ end)()
 			"painting/xiefeierde_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.xiefeierde_3 = {
 		key = "xiefeierde_3",
 		res_list = {
@@ -21552,8 +21661,6 @@ end)()
 			"painting/xifujiniya_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.xifujiniya_3 = {
 		key = "xifujiniya_3",
 		res_list = {
@@ -22389,6 +22496,8 @@ end)()
 			"painting/xufulun_2"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.xufulun_3 = {
 		key = "xufulun_3",
 		res_list = {
@@ -22481,8 +22590,6 @@ end)()
 			"painting/yaerweite_2"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.yalisangna = {
 		key = "yalisangna",
 		res_list = {
@@ -23288,6 +23395,8 @@ end)()
 			"painting/yonggan"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.yonggan_g = {
 		key = "yonggan_g",
 		res_list = {
@@ -23371,8 +23480,6 @@ end)()
 			"painting/youmiya"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.youmiya_2 = {
 		key = "youmiya_2",
 		res_list = {
@@ -24203,6 +24310,8 @@ end)()
 			"painting/z28_3"
 		}
 	}
+end)()
+(function ()
 	pg.base.painting_filte_map.z28_4 = {
 		key = "z28_4",
 		res_list = {
@@ -24277,8 +24386,6 @@ end)()
 			"painting/z46"
 		}
 	}
-end)()
-(function ()
 	pg.base.painting_filte_map.z46_2 = {
 		key = "z46_2",
 		res_list = {

@@ -26,15 +26,15 @@ slot0.OnDataSetting = function(slot0)
 	slot0.isAchieved = slot0.activity.data1
 	slot0.playCount = slot0.activity.data2
 	slot0.startTimestamp = slot0.activity.data3
-	slot0.maxDay = slot0.activity:getConfig("config_id")
+	slot0.maxDay = pg.activity_event_count[slot0.activity:getConfig("config_id")].total_num
 	slot0.dayFromStart = pg.TimeMgr.GetInstance():DiffDay(slot0.startTimestamp, pg.TimeMgr.GetInstance():GetServerTime()) + 1
 	slot0.curDay = math.clamp(slot0.dayFromStart, 1, slot0.maxDay)
 	slot0.storyIDTable = {}
 
-	if slot0.activity:getConfig("config_client") and type(slot1) == "table" and slot1.story then
-		for slot6, slot7 in ipairs(slot2) do
-			if slot7[1] then
-				slot0.storyIDTable[slot6] = slot8
+	if slot0.activity:getConfig("config_client") and type(slot2) == "table" and slot2.story then
+		for slot7, slot8 in ipairs(slot3) do
+			if slot8[1] then
+				slot0.storyIDTable[slot7] = slot9
 			end
 		end
 	end

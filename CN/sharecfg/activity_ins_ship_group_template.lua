@@ -734,7 +734,10 @@ pg.activity_ins_ship_group_template.all = {
 	89905,
 	80110,
 	80504,
-	90116
+	90116,
+	29906,
+	129901,
+	10151
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_ship_group_template = {}
@@ -7059,7 +7062,7 @@ end)()
 		name = "Max Immelmann",
 		background = "",
 		sculpture = "makesi",
-		nationality = 3,
+		nationality = 4,
 		type = 1,
 		sculpture_ii = ""
 	}
@@ -7341,6 +7344,33 @@ end)()
 		background = "",
 		sculpture = "qishibaoluo",
 		nationality = 9,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[29906] = {
+		ship_group = 29906,
+		name = "Duncan",
+		background = "",
+		sculpture = "dengken",
+		nationality = 2,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[129901] = {
+		ship_group = 129901,
+		name = "Valparaíso",
+		background = "",
+		sculpture = "waerpalaisuo",
+		nationality = 12,
+		type = 1,
+		sculpture_ii = ""
+	}
+	pg.base.activity_ins_ship_group_template[10151] = {
+		ship_group = 10151,
+		name = "Laffey II",
+		background = "",
+		sculpture = "lafeiII",
+		nationality = 1,
 		type = 1,
 		sculpture_ii = ""
 	}

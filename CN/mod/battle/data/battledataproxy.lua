@@ -1640,11 +1640,8 @@ slot9.SpawnAirFighter = function(slot0, slot1)
 	slot5 = function(slot0)
 		if uv0.currentNumber < uv0.totalNumber then
 			uv0.currentNumber = slot1 + 1
-			slot2 = uv1:CreateAirFighter(uv2)
 
-			slot2:SetFormationOffset(uv3[slot0])
-			slot2:SetFormationIndex(slot0)
-			slot2:SetDeadCallBack(function ()
+			uv1:CreateAirFighter(uv5, uv6[slot0], slot0, function ()
 				uv0.totalNumber = uv0.totalNumber - 1
 				uv0.currentNumber = uv0.currentNumber - 1
 
@@ -1652,8 +1649,7 @@ slot9.SpawnAirFighter = function(slot0, slot1)
 					index = uv4
 				}))
 				uv1:DispatchEvent(uv2.Event.New(uv3.UPDATE_AIR_SUPPORT_LABEL, {}))
-			end)
-			slot2:SetLiveCallBack(function ()
+			end, function ()
 				uv0.currentNumber = uv0.currentNumber - 1
 			end)
 		end
@@ -1756,13 +1752,17 @@ slot9.CreateAircraft = function(slot0, slot1, slot2, slot3, slot4)
 	return slot6
 end
 
-slot9.CreateAirFighter = function(slot0, slot1)
-	slot2 = slot0:GenerateAircraftID()
-	slot3 = uv0.CreateAirFighterUnit(slot2, slot1)
+slot9.CreateAirFighter = function(slot0, slot1, slot2, slot3, slot4, slot5)
+	slot6 = slot0:GenerateAircraftID()
+	slot7 = uv0.CreateAirFighterUnit(slot6, slot1)
 
-	slot0:doCreateAirUnit(slot2, slot3, uv1.UnitType.AIRFIGHTER_UNIT, true)
+	slot7:SetDeadCallBack(slot4)
+	slot7:SetLiveCallBack(slot5)
+	slot7:SetFormationOffset(slot2)
+	slot7:SetFormationIndex(slot3)
+	slot0:doCreateAirUnit(slot6, slot7, uv1.UnitType.AIRFIGHTER_UNIT, true)
 
-	return slot3
+	return slot7
 end
 
 slot9.doCreateAirUnit = function(slot0, slot1, slot2, slot3, slot4)
@@ -1848,9 +1848,11 @@ slot9.CreateBulletUnit = function(slot0, slot1, slot2, slot3, slot4)
 end
 
 slot9.RemoveBulletUnit = function(slot0, slot1)
-	if slot0._bulletList[slot1] == nil then
+	if slot0._bulletList[slot1] == nil or slot2._removing then
 		return
 	end
+
+	slot2._removing = true
 
 	slot2:DamageUnitListWriteback()
 

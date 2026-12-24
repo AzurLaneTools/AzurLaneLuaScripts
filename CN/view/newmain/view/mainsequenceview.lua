@@ -25,6 +25,7 @@ slot0.Ctor = function(slot0)
 		MainReplaceFoodSequence.New(),
 		MainOverDueEquipmentSequence.New(),
 		MainSkinDiscountItemTipSequence.New(),
+		MainBuySkinGiveGiftTipSequence.New(),
 		MainOverDueSkinDiscountItemSequence.New(),
 		MainOverDueAttireSequence.New(),
 		MainOverDueSkinSequence.New(),

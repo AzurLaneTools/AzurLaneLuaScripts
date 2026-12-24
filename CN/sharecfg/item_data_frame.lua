@@ -112,6 +112,8 @@ pg.item_data_frame.all = {
 	1014,
 	1015,
 	1016,
+	1017,
+	1018,
 	10001,
 	10002,
 	10003,
@@ -1101,6 +1103,24 @@ end)()
 		id = 1016,
 		time_limit_type = 0,
 		desc = "玫瑰窗的彩光嵌在暗影里，绚烂与幽暗正在穹顶深处和谐相融。 \n<color=#A7A7AA>通过提升「宿舍计划」中怨仇的契合度等级获取</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[1017] = {
+		name = "海空相随",
+		gain_by = "",
+		time_second = 0,
+		id = 1017,
+		time_limit_type = 0,
+		desc = "机群掠过海浪，熟悉的海空风景，陪着你们留下新的回忆。  \n<color=#A7A7AA>通过提升「宿舍计划」中约克城的契合度等级获取</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[1018] = {
+		name = "星羽相伴 ",
+		gain_by = "",
+		time_second = 0,
+		id = 1018,
+		time_limit_type = 0,
+		desc = "星点与羽饰相伴，装点每一次见面时的好心情。 \n<color=#A7A7AA>通过提升「宿舍计划」中约克城的契合度等级获取</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[10001] = {

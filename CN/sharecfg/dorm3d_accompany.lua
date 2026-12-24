@@ -19,12 +19,18 @@ pg.dorm3d_accompany.all = {
 	211,
 	212,
 	221,
-	222
+	222,
+	231,
+	232
 }
 pg.dorm3d_accompany.get_id_list_by_ship_id = {
 	[10517] = {
 		111,
 		112
+	},
+	[10710] = {
+		231,
+		232
 	},
 	[19903] = {
 		31,
@@ -434,6 +440,50 @@ pg.base.dorm3d_accompany = {}
 			5,
 			26,
 			20707
+		}
+	}
+	pg.base.dorm3d_accompany[231] = {
+		sceneInfo = "map_yuekecheng_01|Yuekecheng_DB/Yuekechenghostel",
+		name = "日常相伴",
+		performance_time = 20,
+		image = "yuekecheng2_accompany_room",
+		ship_id = 10710,
+		resource_room = 23,
+		timeline = "Xiangban_personal_10710",
+		id = 231,
+		favor = {
+			300,
+			{
+				1015,
+				1016,
+				1017
+			}
+		},
+		jump_trigger = {},
+		unlock = {}
+	}
+	pg.base.dorm3d_accompany[232] = {
+		sceneInfo = "map_carwash_01|Carwash",
+		name = "休闲相伴",
+		performance_time = 20,
+		image = "carwash_accompany",
+		ship_id = 10710,
+		resource_room = 26,
+		timeline = "Xiangban_carwash_10710",
+		id = 232,
+		favor = {
+			300,
+			{
+				1015,
+				1016,
+				1017
+			}
+		},
+		jump_trigger = {},
+		unlock = {
+			5,
+			26,
+			10710
 		}
 	}
 end)()

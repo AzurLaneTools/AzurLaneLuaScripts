@@ -2,6 +2,7 @@ pg = pg or {}
 pg.dorm3d_dorm_template = rawget(pg, "dorm3d_dorm_template") or setmetatable({
 	__name = "dorm3d_dorm_template"
 }, confNEO)
+pg.dorm3d_dorm_template.__namecode__ = true
 pg.dorm3d_dorm_template.all = {
 	20220,
 	30221,
@@ -10,7 +11,8 @@ pg.dorm3d_dorm_template.all = {
 	30707,
 	49905,
 	79902,
-	20707
+	20707,
+	10710
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_dorm_template = {}
@@ -26,7 +28,7 @@ pg.base.dorm3d_dorm_template = {}
 	}
 	pg.base.dorm3d_dorm_template[30221] = {
 		skin_model = 302211,
-		name = "能代",
+		name = "{namecode:50}",
 		bind_room = 2,
 		asset_name = "nengdai_db",
 		id = 30221,
@@ -42,7 +44,7 @@ pg.base.dorm3d_dorm_template = {}
 	}
 	pg.base.dorm3d_dorm_template[10517] = {
 		skin_model = 105171,
-		name = "新泽西",
+		name = "{namecode:199}",
 		bind_room = 11,
 		asset_name = "Xinzexi_DB",
 		id = 10517,
@@ -50,7 +52,7 @@ pg.base.dorm3d_dorm_template = {}
 	}
 	pg.base.dorm3d_dorm_template[30707] = {
 		skin_model = 307071,
-		name = "大凤",
+		name = "{namecode:97}",
 		bind_room = 12,
 		asset_name = "Dafeng_DB",
 		id = 30707,
@@ -58,7 +60,7 @@ pg.base.dorm3d_dorm_template = {}
 	}
 	pg.base.dorm3d_dorm_template[49905] = {
 		skin_model = 499051,
-		name = "埃吉尔",
+		name = "{namecode:480}",
 		bind_room = 14,
 		asset_name = "Aijier_DB",
 		id = 49905,
@@ -78,6 +80,14 @@ pg.base.dorm3d_dorm_template = {}
 		bind_room = 22,
 		asset_name = "Yuanchou_DB",
 		id = 20707,
+		default_appellation = "指挥官"
+	}
+	pg.base.dorm3d_dorm_template[10710] = {
+		skin_model = 107101,
+		name = "约克城",
+		bind_room = 23,
+		asset_name = "yuekecheng2_DB",
+		id = 10710,
 		default_appellation = "指挥官"
 	}
 end)()

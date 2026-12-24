@@ -193898,6 +193898,33 @@ _G.pg.base.item_virtual_data_statistics[67022] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[67023] = {
+	drop_gold_max = 0,
+	name = "换装体验券",
+	display = "用于「限时体验商店」兑换角色限时换装",
+	type = 98,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skinTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67023,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[68081] = {
 	drop_gold_max = 0,
 	name = "友好度-{namecode:544}",
@@ -194866,6 +194893,33 @@ _G.pg.base.item_virtual_data_statistics[68774] = {
 	drop_oil_max = 0,
 	virtual_type = 1,
 	id = 68774,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[68775] = {
+	drop_gold_max = 0,
+	name = "冬日的心愿",
+	display = "收集7次后，可以得到「心愿卡」",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65794",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 68775,
 	display_icon = {},
 	price = {},
 	index = {},
@@ -205328,6 +205382,58 @@ _G.pg.base.item_virtual_data_statistics[86235] = {
 		{
 			901161,
 			2000
+		}
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86236] = {
+	drop_gold_max = 0,
+	name = "随机换装",
+	display = "不会被看到",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86236,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {
+		{
+			499111,
+			1500
+		},
+		{
+			1299011,
+			1500
+		},
+		{
+			299061,
+			1750
+		},
+		{
+			399081,
+			1750
+		},
+		{
+			899051,
+			1750
+		},
+		{
+			102332,
+			1750
 		}
 	}
 }

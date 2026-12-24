@@ -107,6 +107,9 @@ slot0.getIcon = function(slot0)
 		end,
 		[DROP_TYPE_ISLAND_SKIN] = function ()
 			return uv0:getConfig("icon_normal")
+		end,
+		[DROP_TYPE_CG] = function ()
+			return "squareicon/" .. uv0:getConfig("prefab")
 		end
 	}, function ()
 		return uv0:getConfig("icon")
@@ -194,7 +197,7 @@ slot0.getIslandRarity = function(slot0)
 end
 
 slot0.getCount = function(slot0)
-	if slot0.type == DROP_TYPE_OPERATION or slot0.type == DROP_TYPE_LOVE_LETTER or slot0.type == DROP_TYPE_GALLERY or MallActivity.IsStaffDrop(slot0) then
+	if slot0.type == DROP_TYPE_OPERATION or slot0.type == DROP_TYPE_LOVE_LETTER or slot0.type == DROP_TYPE_GALLERY or slot0.type == DROP_TYPE_CG or MallActivity.IsStaffDrop(slot0) then
 		return 1
 	else
 		return slot0.count
@@ -491,6 +494,16 @@ slot0.InitSwitch = function()
 		[DROP_TYPE_ACTIVITY_MEDAL] = function (slot0)
 			return pg.item_virtual_data_statistics[pg.activity_medal_template[slot0.id].item]
 		end,
+		[DROP_TYPE_CG] = function (slot0)
+			slot1 = pg.ship_skin_illustration[slot0.id]
+
+			assert(slot1, slot0.id)
+
+			slot0.name = slot1.name
+			slot0.desc = slot1.name_illustration
+
+			return slot1
+		end,
 		[DROP_TYPE_GALLERY] = function (slot0)
 			slot1 = pg.gallery_config[slot0.id]
 
@@ -668,6 +681,9 @@ slot0.InitSwitch = function()
 
 			return 0
 		end,
+		[DROP_TYPE_CG] = function (slot0)
+			return getProxy(PlayerProxy):getRawData():ExistCgId(slot0.id) and 1 or 0, true
+		end,
 		[DROP_TYPE_ISLAND_DRESS] = function (slot0)
 			if getProxy(IslandProxy):GetIsland() then
 				if slot0:getConfig("belongto") == 1 then
@@ -750,6 +766,9 @@ slot0.InitSwitch = function()
 			return 1
 		end,
 		[DROP_TYPE_SKIN] = function (slot0)
+			return 1
+		end,
+		[DROP_TYPE_CG] = function (slot0)
 			return 1
 		end
 	}
@@ -857,6 +876,9 @@ slot0.InitSwitch = function()
 			return ItemRarity.Gold
 		end,
 		[DROP_TYPE_GALLERY] = function (slot0)
+			return ItemRarity.Gold
+		end,
+		[DROP_TYPE_CG] = function (slot0)
 			return ItemRarity.Gold
 		end
 	}
@@ -1012,6 +1034,11 @@ slot0.InitSwitch = function()
 		end,
 		[DROP_TYPE_BUFF] = function (slot0)
 			return nil, slot0
+		end,
+		[DROP_TYPE_CG] = function (slot0)
+			slot0.isNew = not getProxy(PlayerProxy):getRawData():ExistCgId(slot0.id)
+
+			return slot0
 		end
 	}
 
@@ -1536,6 +1563,13 @@ slot0.InitSwitch = function()
 		[DROP_TYPE_GALLERY] = function (slot0)
 			getProxy(AppreciateProxy):addPicIDToUnlockList(slot0.id)
 			getProxy(LoadingPicProxy):addGalleryDropNewID(slot0.id)
+		end,
+		[DROP_TYPE_CG] = function (slot0)
+			slot1 = getProxy(PlayerProxy)
+			slot2 = slot1:getRawData()
+
+			slot2:AddCgChar(slot0.id)
+			slot1:updatePlayer(slot2)
 		end
 	}
 

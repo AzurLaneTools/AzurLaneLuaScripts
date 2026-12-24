@@ -13,12 +13,18 @@ pg.dorm3d_ins_telephone_group.all = {
 	79902301,
 	79902302,
 	20707301,
-	20707302
+	20707302,
+	10710301,
+	10710302
 }
 pg.dorm3d_ins_telephone_group.get_id_list_by_ship_group = {
 	[10517] = {
 		10517301,
 		10517302
+	},
+	[10710] = {
+		10710301,
+		10710302
 	},
 	[20707] = {
 		20707301,
@@ -159,6 +165,30 @@ pg.base.dorm3d_ins_telephone_group = {}
 		content = {
 			22,
 			220602
+		}
+	}
+	pg.base.dorm3d_ins_telephone_group[10710301] = {
+		ship_group = 10710,
+		name = "约克城视频通话1",
+		background = "voice_placeholder",
+		type = 1,
+		id = 10710301,
+		unlock_desc = "累计进入宿舍1天",
+		content = {
+			23,
+			230601
+		}
+	}
+	pg.base.dorm3d_ins_telephone_group[10710302] = {
+		ship_group = 10710,
+		name = "约克城视频通话2",
+		background = "voice_placeholder",
+		type = 1,
+		id = 10710302,
+		unlock_desc = "默契12级",
+		content = {
+			23,
+			230602
 		}
 	}
 end)()

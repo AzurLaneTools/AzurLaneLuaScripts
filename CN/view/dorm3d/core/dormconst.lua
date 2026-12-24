@@ -41,6 +41,8 @@ slot0.BONE_TO_TOUCH = {
 slot0.GetDefaultSystemClasses = function()
 	return {
 		FurnitureSystem,
+		DormEffectSystem,
+		DormIkShortTimelineSystem,
 		SlideExtraSystem,
 		Dorm3dStockingMgr,
 		TeleportSystem,

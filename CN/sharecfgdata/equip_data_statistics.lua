@@ -69248,6 +69248,208 @@ _G.pg.base.equip_data_statistics[26553] = {
 }
 
 
+_G.pg.base.equip_data_statistics[26560] = {
+	name = "双联装113mm高射炮Mark 7",
+	speciality = "<[SRG]>",
+	type = 6,
+	tech = 0,
+	value_2 = 65,
+	icon = "26560",
+	attribute_2 = "antiaircraft",
+	descrip = "说明未填写",
+	rarity = 6,
+	damage = "72<[WAVE]>",
+	nationality = 2,
+	ammo = 5,
+	value_3 = 0,
+	id = 26560,
+	torpedo_ammo = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {
+		1,
+		2,
+		6,
+		10
+	},
+	weapon_id = {
+		26560
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		1,
+		2,
+		3,
+		4,
+		5,
+		6,
+		10,
+		12,
+		13,
+		18,
+		19,
+		20,
+		21
+	},
+	part_sub = {
+		1,
+		2,
+		3,
+		4,
+		5,
+		6,
+		10,
+		12,
+		13,
+		18,
+		19,
+		20,
+		21
+	},
+	equip_parameters = {},
+	label = {
+		"HMS",
+		"ST",
+		"AA"
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26561] = {
+	id = 26561,
+	damage = "79<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26561
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26562] = {
+	id = 26562,
+	damage = "87<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26562
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26563] = {
+	id = 26563,
+	damage = "94<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26563
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26564] = {
+	id = 26564,
+	damage = "101<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26564
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26565] = {
+	id = 26565,
+	damage = "108<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26565
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26566] = {
+	id = 26566,
+	damage = "116<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26566
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26567] = {
+	id = 26567,
+	damage = "123<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26567
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26568] = {
+	id = 26568,
+	damage = "131<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26568
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26569] = {
+	id = 26569,
+	damage = "139<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26569
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26570] = {
+	id = 26570,
+	damage = "148<[WAVE]>",
+	base = 26560,
+	weapon_id = {
+		26570
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26571] = {
+	anti_siren = 100,
+	damage = "148<[WAVE]>",
+	base = 26560,
+	id = 26571,
+	weapon_id = {
+		26571
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26572] = {
+	anti_siren = 200,
+	damage = "148<[WAVE]>",
+	base = 26560,
+	id = 26572,
+	weapon_id = {
+		26572
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[26573] = {
+	anti_siren = 300,
+	damage = "148<[WAVE]>",
+	base = 26560,
+	id = 26573,
+	weapon_id = {
+		26573
+	}
+}
+
+
 _G.pg.base.equip_data_statistics[26600] = {
 	name = "双联装40mm博福斯STAAG",
 	speciality = "<[SRG]>",
@@ -87586,6 +87788,208 @@ _G.pg.base.equip_data_statistics[34333] = {
 	id = 34333,
 	weapon_id = {
 		34333
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34340] = {
+	name = "460mm连装炮",
+	speciality = "<[VOL]>",
+	type = 4,
+	tech = 0,
+	value_2 = 45,
+	icon = "34340",
+	attribute_2 = "cannon",
+	descrip = "说明未填写",
+	rarity = 5,
+	damage = "72 x 2",
+	nationality = 3,
+	ammo = 1,
+	value_3 = 0,
+	id = 34340,
+	torpedo_ammo = 0,
+	property_rate = {},
+	ammo_icon = {
+		2
+	},
+	ammo_info = {
+		{
+			2,
+			1518
+		}
+	},
+	equip_info = {
+		1,
+		2,
+		6,
+		10,
+		11,
+		12
+	},
+	weapon_id = {
+		34340
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		4,
+		5,
+		10,
+		13
+	},
+	part_sub = {},
+	equip_parameters = {},
+	label = {
+		"IJN",
+		"BB",
+		"MG",
+		"AP"
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[34341] = {
+	damage = "86 x 2",
+	base = 34340,
+	id = 34341,
+	weapon_id = {
+		34341
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34342] = {
+	damage = "100 x 2",
+	base = 34340,
+	id = 34342,
+	weapon_id = {
+		34342
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34343] = {
+	damage = "116 x 2",
+	base = 34340,
+	id = 34343,
+	weapon_id = {
+		34343
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34344] = {
+	damage = "130 x 2",
+	base = 34340,
+	id = 34344,
+	weapon_id = {
+		34344
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34345] = {
+	damage = "144 x 2",
+	base = 34340,
+	id = 34345,
+	weapon_id = {
+		34345
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34346] = {
+	damage = "158 x 2",
+	base = 34340,
+	id = 34346,
+	weapon_id = {
+		34346
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34347] = {
+	damage = "172 x 2",
+	base = 34340,
+	id = 34347,
+	weapon_id = {
+		34347
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34348] = {
+	damage = "188 x 2",
+	base = 34340,
+	id = 34348,
+	weapon_id = {
+		34348
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34349] = {
+	damage = "202 x 2",
+	base = 34340,
+	id = 34349,
+	weapon_id = {
+		34349
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34350] = {
+	damage = "216 x 2",
+	base = 34340,
+	id = 34350,
+	weapon_id = {
+		34350
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34351] = {
+	anti_siren = 100,
+	damage = "216 x 2",
+	base = 34340,
+	id = 34351,
+	weapon_id = {
+		34351
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34352] = {
+	anti_siren = 200,
+	damage = "216 x 2",
+	base = 34340,
+	id = 34352,
+	weapon_id = {
+		34352
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[34353] = {
+	anti_siren = 300,
+	damage = "216 x 2",
+	base = 34340,
+	id = 34353,
+	weapon_id = {
+		34353
 	},
 	hidden_skill_id = {}
 }
@@ -176046,6 +176450,134 @@ _G.pg.base.equip_data_statistics[95771] = {
 }
 
 
+_G.pg.base.equip_data_statistics[95780] = {
+	name = "SAIMAN 200",
+	type = 7,
+	speciality = "<[AIR]>",
+	rarity = 3,
+	tech = 0,
+	value_2 = 12,
+	icon = "55780",
+	attribute_2 = "air",
+	descrip = "说明未填写",
+	nationality = 6,
+	ammo = 5,
+	value_3 = 0,
+	id = 95780,
+	torpedo_ammo = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {},
+	equip_info = {
+		6,
+		7,
+		8,
+		9
+	},
+	weapon_id = {
+		95780
+	},
+	skill_id = {
+		{
+			61200,
+			1
+		}
+	},
+	hidden_skill_id = {},
+	part_main = {
+		6,
+		7
+	},
+	part_sub = {
+		6,
+		7
+	},
+	equip_parameters = {},
+	label = {
+		"RN",
+		"CV",
+		"FT"
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[95781] = {
+	base = 95780,
+	id = 95781,
+	ammo_info = {},
+	weapon_id = {
+		95781
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95782] = {
+	base = 95780,
+	id = 95782,
+	ammo_info = {},
+	weapon_id = {
+		95782
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95783] = {
+	base = 95780,
+	id = 95783,
+	ammo_info = {},
+	weapon_id = {
+		95783
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95784] = {
+	base = 95780,
+	id = 95784,
+	ammo_info = {},
+	weapon_id = {
+		95784
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95785] = {
+	base = 95780,
+	id = 95785,
+	ammo_info = {},
+	weapon_id = {
+		95785
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95786] = {
+	base = 95780,
+	id = 95786,
+	ammo_info = {},
+	weapon_id = {
+		95786
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95787] = {
+	base = 95780,
+	id = 95787,
+	ammo_info = {},
+	weapon_id = {
+		95787
+	},
+	hidden_skill_id = {}
+}
+
+
 _G.pg.base.equip_data_statistics[95800] = {
 	name = "Re.2001公羊",
 	type = 7,
@@ -176722,6 +177254,656 @@ _G.pg.base.equip_data_statistics[95851] = {
 	weapon_id = {
 		95851,
 		86111
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95860] = {
+	name = "Re.2001 OR",
+	type = 7,
+	speciality = "<[AIR]>",
+	rarity = 5,
+	tech = 0,
+	value_2 = 45,
+	icon = "55860",
+	attribute_2 = "air",
+	descrip = "说明未填写",
+	nationality = 6,
+	ammo = 5,
+	value_3 = 0,
+	id = 95860,
+	torpedo_ammo = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {
+		{
+			6,
+			50740
+		},
+		{
+			5,
+			53520
+		}
+	},
+	equip_info = {
+		6,
+		7,
+		8,
+		9
+	},
+	weapon_id = {
+		95860,
+		86180
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		6,
+		7
+	},
+	part_sub = {
+		6,
+		7
+	},
+	equip_parameters = {},
+	label = {
+		"RN",
+		"CV",
+		"FT"
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[95861] = {
+	base = 95860,
+	id = 95861,
+	ammo_info = {
+		{
+			6,
+			50741
+		},
+		{
+			5,
+			53521
+		}
+	},
+	weapon_id = {
+		95861,
+		86181
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95862] = {
+	base = 95860,
+	id = 95862,
+	ammo_info = {
+		{
+			6,
+			50742
+		},
+		{
+			5,
+			53522
+		}
+	},
+	weapon_id = {
+		95862,
+		86182
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95863] = {
+	base = 95860,
+	id = 95863,
+	ammo_info = {
+		{
+			6,
+			50743
+		},
+		{
+			5,
+			53523
+		}
+	},
+	weapon_id = {
+		95863,
+		86183
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95864] = {
+	base = 95860,
+	id = 95864,
+	ammo_info = {
+		{
+			6,
+			50744
+		},
+		{
+			5,
+			53524
+		}
+	},
+	weapon_id = {
+		95864,
+		86184
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95865] = {
+	base = 95860,
+	id = 95865,
+	ammo_info = {
+		{
+			6,
+			50745
+		},
+		{
+			5,
+			53525
+		}
+	},
+	weapon_id = {
+		95865,
+		86185
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95866] = {
+	base = 95860,
+	id = 95866,
+	ammo_info = {
+		{
+			6,
+			50746
+		},
+		{
+			5,
+			53526
+		}
+	},
+	weapon_id = {
+		95866,
+		86186
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95867] = {
+	base = 95860,
+	id = 95867,
+	ammo_info = {
+		{
+			6,
+			50747
+		},
+		{
+			5,
+			53527
+		}
+	},
+	weapon_id = {
+		95867,
+		86187
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95868] = {
+	base = 95860,
+	id = 95868,
+	ammo_info = {
+		{
+			6,
+			50748
+		},
+		{
+			5,
+			53528
+		}
+	},
+	weapon_id = {
+		95868,
+		86188
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95869] = {
+	base = 95860,
+	id = 95869,
+	ammo_info = {
+		{
+			6,
+			50749
+		},
+		{
+			5,
+			53529
+		}
+	},
+	weapon_id = {
+		95869,
+		86189
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95870] = {
+	base = 95860,
+	id = 95870,
+	ammo_info = {
+		{
+			6,
+			50750
+		},
+		{
+			5,
+			53530
+		}
+	},
+	weapon_id = {
+		95870,
+		86190
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95871] = {
+	anti_siren = 100,
+	base = 95860,
+	id = 95871,
+	ammo_info = {
+		{
+			6,
+			50751
+		},
+		{
+			5,
+			53531
+		}
+	},
+	weapon_id = {
+		95871,
+		86191
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95872] = {
+	anti_siren = 200,
+	base = 95860,
+	id = 95872,
+	ammo_info = {
+		{
+			6,
+			50752
+		},
+		{
+			5,
+			53532
+		}
+	},
+	weapon_id = {
+		95872,
+		86192
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95873] = {
+	anti_siren = 300,
+	base = 95860,
+	id = 95873,
+	ammo_info = {
+		{
+			6,
+			50753
+		},
+		{
+			5,
+			53533
+		}
+	},
+	weapon_id = {
+		95873,
+		86193
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95880] = {
+	name = "试作舰载型Re.2001G",
+	type = 8,
+	speciality = "<[TRP]>",
+	rarity = 5,
+	tech = 0,
+	value_2 = 45,
+	icon = "55880",
+	attribute_2 = "air",
+	descrip = "说明未填写",
+	nationality = 6,
+	ammo = 5,
+	value_3 = 0,
+	id = 95880,
+	torpedo_ammo = 0,
+	property_rate = {},
+	ammo_icon = {},
+	ammo_info = {
+		{
+			6,
+			50740
+		},
+		{
+			4,
+			53540
+		}
+	},
+	equip_info = {
+		6,
+		7,
+		8,
+		9
+	},
+	weapon_id = {
+		95880
+	},
+	skill_id = {},
+	hidden_skill_id = {},
+	part_main = {
+		6,
+		7
+	},
+	part_sub = {
+		6,
+		7
+	},
+	equip_parameters = {},
+	label = {
+		"RN",
+		"CV",
+		"TB"
+	}
+}
+
+
+_G.pg.base.equip_data_statistics[95881] = {
+	base = 95880,
+	id = 95881,
+	ammo_info = {
+		{
+			6,
+			50741
+		},
+		{
+			4,
+			53541
+		}
+	},
+	weapon_id = {
+		95881
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95882] = {
+	base = 95880,
+	id = 95882,
+	ammo_info = {
+		{
+			6,
+			50742
+		},
+		{
+			4,
+			53542
+		}
+	},
+	weapon_id = {
+		95882
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95883] = {
+	base = 95880,
+	id = 95883,
+	ammo_info = {
+		{
+			6,
+			50743
+		},
+		{
+			4,
+			53543
+		}
+	},
+	weapon_id = {
+		95883
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95884] = {
+	base = 95880,
+	id = 95884,
+	ammo_info = {
+		{
+			6,
+			50744
+		},
+		{
+			4,
+			53544
+		}
+	},
+	weapon_id = {
+		95884
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95885] = {
+	base = 95880,
+	id = 95885,
+	ammo_info = {
+		{
+			6,
+			50745
+		},
+		{
+			4,
+			53545
+		}
+	},
+	weapon_id = {
+		95885
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95886] = {
+	base = 95880,
+	id = 95886,
+	ammo_info = {
+		{
+			6,
+			50746
+		},
+		{
+			4,
+			53546
+		}
+	},
+	weapon_id = {
+		95886
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95887] = {
+	base = 95880,
+	id = 95887,
+	ammo_info = {
+		{
+			6,
+			50747
+		},
+		{
+			4,
+			53547
+		}
+	},
+	weapon_id = {
+		95887
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95888] = {
+	base = 95880,
+	id = 95888,
+	ammo_info = {
+		{
+			6,
+			50748
+		},
+		{
+			4,
+			53548
+		}
+	},
+	weapon_id = {
+		95888
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95889] = {
+	base = 95880,
+	id = 95889,
+	ammo_info = {
+		{
+			6,
+			50749
+		},
+		{
+			4,
+			53549
+		}
+	},
+	weapon_id = {
+		95889
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95890] = {
+	base = 95880,
+	id = 95890,
+	ammo_info = {
+		{
+			6,
+			50750
+		},
+		{
+			4,
+			53550
+		}
+	},
+	weapon_id = {
+		95890
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95891] = {
+	anti_siren = 100,
+	base = 95880,
+	id = 95891,
+	ammo_info = {
+		{
+			6,
+			50751
+		},
+		{
+			4,
+			53551
+		}
+	},
+	weapon_id = {
+		95891
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95892] = {
+	anti_siren = 200,
+	base = 95880,
+	id = 95892,
+	ammo_info = {
+		{
+			6,
+			50752
+		},
+		{
+			4,
+			53552
+		}
+	},
+	weapon_id = {
+		95892
+	},
+	hidden_skill_id = {}
+}
+
+
+_G.pg.base.equip_data_statistics[95893] = {
+	anti_siren = 300,
+	base = 95880,
+	id = 95893,
+	ammo_info = {
+		{
+			6,
+			50753
+		},
+		{
+			4,
+			53553
+		}
+	},
+	weapon_id = {
+		95893
 	},
 	hidden_skill_id = {}
 }

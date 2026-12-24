@@ -672,7 +672,7 @@ return {
 			NextIcon = 1,
 			actor = 801102,
 			nameColor = "#A9F548FF",
-			say = "这么一想，果然还是我自己去穿比较好，就比麻烦您——",
+			say = "这么一想，果然还是我自己去穿比较好，就不麻烦您——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -718,7 +718,7 @@ return {
 			hideRecordIco = true,
 			actor = 801102,
 			NextIcon = 1,
-			say = "随后拢住纤细的脚趾，基于它们稳固的支撑，感受细腻的袜料在掌心泛起浅浅褶痕。",
+			say = "随后拢住纤细的脚趾，给予它们稳固的支撑，感受细腻的袜料在掌心泛起浅浅褶痕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

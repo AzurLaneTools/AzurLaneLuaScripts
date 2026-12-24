@@ -295,18 +295,20 @@ slot0.updateRecoverTime = function(slot0, slot1)
 	slot2 = findTF(slot0.seasonInfoPanel, "recover_container/time")
 
 	if slot1 == 0 then
-		setText(slot2, "")
+		setTextWithFontRuns(slot2, "", true)
 
 		return
 	end
 
 	slot0.recoverTimer = Timer.New(function ()
 		if uv0 - pg.TimeMgr.GetInstance():GetServerTime() > 0 then
-			setText(uv1, i18n("exercise_count_recover_tip", pg.TimeMgr.GetInstance():DescCDTime(slot0)))
+			setTextWithFontRuns(uv1, i18n("exercise_count_recover_tip", pg.TimeMgr.GetInstance():DescCDTime(slot0)), true)
 		else
 			uv2.recoverTimer:Stop()
 
 			uv2.recoverTimer = nil
+
+			setTextWithFontRuns(uv1, "", true)
 		end
 	end, 1, -1)
 
