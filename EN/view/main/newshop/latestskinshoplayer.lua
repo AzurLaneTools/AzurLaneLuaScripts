@@ -931,6 +931,12 @@ slot0.UpdateMainView = function(slot0, slot1)
 end
 
 slot0.FlushBuySkinGiveGiftTag = function(slot0)
+	if slot0.mode ~= uv0.MODE_OVERVIEW then
+		setActive(slot0.buySkinGiveGiftTag, false)
+
+		return
+	end
+
 	slot1 = false
 	slot5 = ActivityConst.ACTIVITY_TYPE_BUY_SKIN_GIVE_GIFT
 

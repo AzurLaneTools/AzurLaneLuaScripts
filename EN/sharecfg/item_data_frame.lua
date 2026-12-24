@@ -1091,7 +1091,7 @@ end)()
 		time_second = 0,
 		id = 1017,
 		time_limit_type = 0,
-		desc = "A fleet glides over the sea surface. The familiar sea and sky become the backdrop of new, shared memories.",
+		desc = "A fleet glides over the sea surface. The familiar sea and sky become the backdrop of new, shared memories.\n<color=#A7A7AA>Can be obtained by raising Yorktown's Intimacy in the Private Quarters.</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[1018] = {
@@ -1100,7 +1100,7 @@ end)()
 		time_second = 0,
 		id = 1018,
 		time_limit_type = 0,
-		desc = "A frame adorned with stardust and feathers, capturing the joy of every encounter.",
+		desc = "A frame adorned with stardust and feathers, capturing the joy of every encounter.\n<color=#A7A7AA>Can be obtained by raising Yorktown's Intimacy in the Private Quarters.</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[10001] = {

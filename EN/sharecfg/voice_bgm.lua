@@ -3842,7 +3842,7 @@ end)()
 		special_bgm = "",
 		bgm = "story-cardrive-racing"
 	}
-	pg.base.voice_bgm.DormTaskTwoPage = {
+	pg.base.voice_bgm.DormTaskThreePage = {
 		default_bgm = "story-room-yorktown",
 		special_bgm = "",
 		bgm = "story-room-yorktown"

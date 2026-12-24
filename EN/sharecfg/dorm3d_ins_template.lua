@@ -289,7 +289,7 @@ pg.base.dorm3d_ins_template = {}
 	}
 	pg.base.dorm3d_ins_template[10710201] = {
 		ship_group = 10710,
-		name = "约克城",
+		name = "Yorktown",
 		sculpture = "yuekechengII",
 		picture = "Ins_107101",
 		message = "yuekechengII_1",
@@ -304,7 +304,7 @@ pg.base.dorm3d_ins_template = {}
 	}
 	pg.base.dorm3d_ins_template[10710202] = {
 		ship_group = 10710,
-		name = "约克城",
+		name = "Yorktown",
 		sculpture = "yuekechengII",
 		picture = "Ins_107102",
 		message = "yuekechengII_2",

@@ -13039,7 +13039,7 @@ _G.pg.base.gametip.commander_skill_point_noengough = {
 
 
 _G.pg.base.gametip.buildship_new_tip = {
-	tip = "Get Azuchi guaranteed with every 200 event builds (can be done up to 4 times)!"
+	tip = "Get Normandie guaranteed with every 200 event builds (can be done up to 4 times)!"
 }
 
 

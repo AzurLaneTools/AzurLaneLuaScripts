@@ -83,7 +83,7 @@ pg.base.dorm3d_ins_ship_group_template = {}
 	}
 	pg.base.dorm3d_ins_ship_group_template[10710] = {
 		ship_group = 10710,
-		name = "约克城",
+		name = "Yorktown",
 		background = "",
 		sculpture = "yuekechengII",
 		nationality = 0,

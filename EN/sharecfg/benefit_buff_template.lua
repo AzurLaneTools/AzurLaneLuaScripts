@@ -2893,7 +2893,7 @@ end)()
 	}
 	pg.base.benefit_buff_template[152] = {
 		icon = "Props/jianchuanxinyuan",
-		name = "贝尔法斯特的祈愿",
+		name = "Belfast's Wish",
 		hide = 0,
 		max_time = 86400,
 		act_id = 0,

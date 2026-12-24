@@ -317,14 +317,19 @@ end
 slot0.GetHolyLightScreenShotInfo = function(slot0)
 	slot1 = {}
 	slot2 = {}
+	slot3 = not SystemInfo.graphicsUVStartsAtTop
 
-	for slot6 = 0, slot0.childCount - 1 do
-		if isActive(slot0:GetChild(slot6).gameObject) then
-			slot8, slot9, slot10 = slot7:GetComponent(typeof(HolyLightController)):GetScreenShotInfo(nil, )
+	for slot7 = 0, slot0.childCount - 1 do
+		if isActive(slot0:GetChild(slot7).gameObject) then
+			slot9, slot10, slot11 = slot8:GetComponent(typeof(HolyLightController)):GetScreenShotInfo(nil, )
 
-			if slot8 then
-				table.insert(slot1, slot9)
-				table.insert(slot2, slot10)
+			if slot9 then
+				if slot3 then
+					slot10.w = 1 - slot10.w - slot10.y
+				end
+
+				table.insert(slot1, slot10)
+				table.insert(slot2, slot11)
 			end
 		end
 	end

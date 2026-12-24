@@ -109,7 +109,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFFFFF",
-			say = "不会。倒不如说，我一直在等你愿意停下来休息的时候。",
+			say = "Never! Really... I've always waited for the moment you'd decide to stop and rest.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

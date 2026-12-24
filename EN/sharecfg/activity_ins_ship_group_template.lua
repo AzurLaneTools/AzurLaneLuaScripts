@@ -7062,7 +7062,7 @@ end)()
 		name = "Max Immelmann",
 		background = "",
 		sculpture = "makesi",
-		nationality = 3,
+		nationality = 4,
 		type = 1,
 		sculpture_ii = ""
 	}

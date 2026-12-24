@@ -10321,6 +10321,7 @@ pg.base.ship_l2d_tips = {}
 					"TouchDrag16",
 					"TouchDrag17",
 					"TouchDrag18",
+					"TouchDrag19",
 					"TouchDrag20",
 					"TouchDrag22",
 					"TouchDrag23",
@@ -10446,7 +10447,8 @@ pg.base.ship_l2d_tips = {}
 					"TouchIdle42",
 					"TouchIdle43",
 					"TouchIdle44",
-					"TouchIdle45"
+					"TouchIdle45",
+					"TouchIdle31"
 				}
 			},
 			{

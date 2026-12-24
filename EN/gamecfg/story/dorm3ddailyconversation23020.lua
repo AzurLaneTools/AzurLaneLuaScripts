@@ -137,7 +137,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFFFFF",
-			say = "那时，这首曲子就不只是关于海浪与阳光了。",
+			say = "By then, it won't just be about those two things...",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -388,6 +388,11 @@ pg.dorm3d_camera_anim_template.all = {
 	26008,
 	26009,
 	26010,
+	26011,
+	26012,
+	26013,
+	26014,
+	26015,
 	22001,
 	22002,
 	22003,
@@ -610,6 +615,11 @@ pg.dorm3d_camera_anim_template.get_id_list_by_furniture_id = {
 		26008,
 		26009,
 		26010,
+		26011,
+		26012,
+		26013,
+		26014,
+		26015,
 		22001,
 		22002,
 		22003,
@@ -9036,6 +9046,96 @@ end)()
 		hide_scene_item = "",
 		enter_scene_anim = ""
 	}
+	pg.base.dorm3d_camera_anim_template[26011] = {
+		anim_time = 0,
+		finish_anim = 26011,
+		pre_anim = 0,
+		state = "Idle",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "静待",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26011,
+		icon = "camera_action2",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26012] = {
+		anim_time = 5.533,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_doubt_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "疑惑",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26012,
+		icon = "camera_action1",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26013] = {
+		anim_time = 6.433,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_talk_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "交谈",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26013,
+		icon = "camera_action8",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26014] = {
+		anim_time = 7.467,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_peace_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "开心",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26014,
+		icon = "camera_action2",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26015] = {
+		anim_time = 5.667,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_think_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "思考",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26015,
+		icon = "camera_action3",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
 	pg.base.dorm3d_camera_anim_template[22001] = {
 		anim_time = 0,
 		finish_anim = 22001,
@@ -9216,6 +9316,8 @@ end)()
 		hide_scene_item = "",
 		enter_scene_anim = ""
 	}
+end)()
+(function ()
 	pg.base.dorm3d_camera_anim_template[22011] = {
 		anim_time = 6.933,
 		finish_anim = 22001,
@@ -9306,8 +9408,6 @@ end)()
 		hide_scene_item = "",
 		enter_scene_anim = ""
 	}
-end)()
-(function ()
 	pg.base.dorm3d_camera_anim_template[22101] = {
 		anim_time = 0,
 		finish_anim = 22101,

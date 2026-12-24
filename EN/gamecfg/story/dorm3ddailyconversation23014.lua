@@ -109,7 +109,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFFFFF",
-			say = "呵呵，那当然是因为我是它的主人啦~",
+			say = "I'm Eagle's owner, after all!",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

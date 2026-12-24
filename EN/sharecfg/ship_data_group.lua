@@ -29147,6 +29147,16 @@ end)()
 					""
 				},
 				0
+			},
+			{
+				"Core Data Shop",
+				{
+					"SHOP",
+					{
+						warp = "sham"
+					}
+				},
+				0
 			}
 		}
 	}
@@ -29177,6 +29187,16 @@ end)()
 				"Event: World Within the Painting",
 				{
 					""
+				},
+				0
+			},
+			{
+				"Core Data Shop",
+				{
+					"SHOP",
+					{
+						warp = "sham"
+					}
 				},
 				0
 			}

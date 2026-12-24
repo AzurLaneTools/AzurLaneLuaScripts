@@ -1025,7 +1025,7 @@ pg.base.dorm3d_ins_unlock = {}
 		trigger_type = 153
 	}
 	pg.base.dorm3d_ins_unlock[10710104] = {
-		text = "Interact with Implacable 3 times in her private quarters.",
+		text = "Interact with Yorktown 3 times in her private quarters.",
 		trigger_num = 3,
 		trigger_id = 0,
 		type = 1,

@@ -29275,7 +29275,7 @@ _G.pg.base.ship_skin_template[102332] = {
 		data = {
 			{
 				582,
-				949,
+				729.3,
 				2,
 				-112,
 				0,
@@ -29290,10 +29290,10 @@ _G.pg.base.ship_skin_template[102332] = {
 				2
 			},
 			{
-				-37,
+				-208.5,
 				-230,
 				2,
-				-141,
+				141,
 				0,
 				2
 			}
@@ -50807,7 +50807,7 @@ _G.pg.base.ship_skin_template[107104] = {
 	l2d_se = "",
 	part_scale = "",
 	main_UI_FX = "",
-	shop_id = 0,
+	shop_id = 71438,
 	voice_actor = 42,
 	shop_dynamic_hx = 0,
 	illustrator = -1,
@@ -262810,7 +262810,7 @@ _G.pg.base.ship_skin_template[805032] = {
 
 _G.pg.base.ship_skin_template[805033] = {
 	name = "Hands Bound, Fantasy Unbound",
-	desc = "In this bound holy site, a servant awaits liberation... Battleship Alsace begs for freedom. C-Commander, please extend a helping hand! Aah...♡",
+	desc = "The Sacrament bound, a servant awaiting liberation... Battleship Alsace begs for freedom. C-Commander, please extend a helping hand! Aah...♡",
 	illustrator2 = -1,
 	ship_group = 80503,
 	group_index = 3,
@@ -385010,8 +385010,15 @@ _G.pg.base.ship_skin_template[1299011] = {
 	bound_bone = {
 		cannon = {
 			{
-				0.07,
-				3.44,
+				0.749,
+				0.883,
+				0
+			}
+		},
+		vicegun = {
+			{
+				0.473,
+				0.86,
 				0
 			}
 		},
@@ -385024,8 +385031,8 @@ _G.pg.base.ship_skin_template[1299011] = {
 		},
 		antiaircraft = {
 			{
-				0.52,
-				2.35,
+				0.537,
+				2.435,
 				0
 			}
 		}

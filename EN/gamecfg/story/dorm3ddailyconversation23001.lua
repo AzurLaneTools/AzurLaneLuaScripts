@@ -17,7 +17,7 @@ return {
 			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#FFFFFF",
-			say = "{dorm3d}，贵安。我正在整理今天的日程……嗯？这本不是工作日程，是我的私人备忘录。",
+			say = "Greetings, Commander. I was just putting together today's schedule... Hmm? This? It's my personal memo, not a work notebook.",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
