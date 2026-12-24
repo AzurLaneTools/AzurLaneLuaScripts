@@ -26,7 +26,8 @@ pg.world_joint_boss_template.all = {
 	21,
 	22,
 	23,
-	24
+	24,
+	25
 }
 pg.base = pg.base or {}
 pg.base.world_joint_boss_template = {}
@@ -643,6 +644,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[19] = {
 		name = "카와카제·META",
 		boss_level_id = 271,
+		state = "always",
 		item_id = 100000,
 		painting = "jiangfeng",
 		meta_id = 970108,
@@ -657,32 +659,6 @@ pg.base.world_joint_boss_template = {}
 				"과거의 그림자",
 				3,
 				"\n「이도류·석양」의 참격이 누적 10회 명중 및 대미지를 가했을 때, 혹은 단일 전투에서 자신의 내구도가 20% 감소할 때마다, 카와카제·META는 「피의 그림자」를 소환하여 <color=#92fc63>자신의 포격 및 뇌장 스탯을 영구적으로 강화하고 「이도류·석양」의 발동 간격을 단축시킨다</color>."
-			}
-		},
-		state = {
-			{
-				{
-					2025,
-					6,
-					19
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2025,
-					9,
-					18
-				},
-				{
-					23,
-					59,
-					59
-				}
 			}
 		},
 		p_offset = {
@@ -868,6 +844,7 @@ pg.base.world_joint_boss_template = {}
 	pg.base.world_joint_boss_template[24] = {
 		name = "새러토가·META",
 		boss_level_id = 346,
+		state = "stop",
 		item_id = 100000,
 		painting = "salatuojia",
 		meta_id = 970710,
@@ -888,32 +865,6 @@ pg.base.world_joint_boss_template = {}
 				"새러토가·META의 장갑 타입이 25초마다 <color=#92fc63>중형 장갑/중장갑으로 교체된다</color>(우측 상단에 장갑 타입 변경 카운트다운이 출현, 전투 시작 시에는 중형 장갑). 장갑 타입이 교체될 때마다 함재기에 의한 항공 공격을 퍼붓는다. "
 			}
 		},
-		state = {
-			{
-				{
-					2026,
-					9,
-					17
-				},
-				{
-					0,
-					0,
-					0
-				}
-			},
-			{
-				{
-					2026,
-					12,
-					24
-				},
-				{
-					12,
-					0,
-					0
-				}
-			}
-		},
 		p_offset = {
 			-392,
 			483,
@@ -923,6 +874,69 @@ pg.base.world_joint_boss_template = {}
 		p_offset_other = {
 			261,
 			523,
+			0.7,
+			0.7
+		}
+	}
+	pg.base.world_joint_boss_template[25] = {
+		name = "르 테리블·META",
+		boss_level_id = 361,
+		item_id = 100000,
+		painting = "kebu",
+		meta_id = 970115,
+		id = 25,
+		description = {
+			{
+				"서고의 관리자",
+				1,
+				"「르 테리블·META」는 전투 중 마도서를 사용해 영창을 진행하고 공격을 펼친다. 영창은 1회당 5초가 소요되며, 영창 도중 일정량의 피해를 입으면 중단된다. 영창에 성공하면 <color=#92fc63>현재 남은 내구 비율에 따라 대응하는 마법 공격을 펼치고</color>, 전투 종료 시까지 자신이 주는 피해량이 5% 증가한다. \n<color=#92fc63>펼치는 마법 공격은 자신의 남은 내구가 70% 초과, 70%~40%, 40% 미만일 때 바뀌며</color>, 각각 <color=#ff0000>화염</color>, <color=#00ffff>빙결</color>, <color=#ff00ff>뇌전</color> 속성이 된다. \n영창의 성공 및 중단 여부와 관계없이, 영창이 시작된 지 10초가 지나면 「르 테리블·META」는 다시 영창을 진행한다."
+			},
+			{
+				"고속 영창",
+				1,
+				"「르 테리블·META」이 한 전투에서 내구가 25% 감소할 때마다, 또는 영창에 실패할 때마다 자신에게 인장을 1장 추가한다. 영창 시작 시 인장이 존재할 경우, <color=#92fc63>해당 인장을 제거하고 영창을 즉시 성공시킨다</color>. "
+			},
+			{
+				"종막의 심판",
+				2,
+				"남은 전투 시간이 10초일 때 「르 테리블·META」의 영창은 일반 마법 공격 대신 스킬 「종막의 심판」을 발동한다. 「종막의 심판」이 발동하면 <color=#92fc63>아군 선봉함대의 내구가 각각 최대치의 10%만큼 감소하고, 전투 종료 시까지 이동 및 공격이 불가능해진다</color>."
+			}
+		},
+		state = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					3,
+					25
+				},
+				{
+					12,
+					0,
+					0
+				}
+			}
+		},
+		p_offset = {
+			-384,
+			463,
+			0.75,
+			0.75
+		},
+		p_offset_other = {
+			288,
+			492,
 			0.7,
 			0.7
 		}

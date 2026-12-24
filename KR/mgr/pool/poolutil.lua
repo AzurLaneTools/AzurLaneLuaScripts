@@ -136,15 +136,13 @@ slot0.Clear = function(slot0)
 end
 
 slot0.Destroy = function(slot0)
-	slot2 = UIUtil.IsGameObject(slot0) and UIUtil.IsPrefab(slot0)
-
-	if slot1 and not slot2 then
+	if UIUtil.IsGameObject(slot0) and slot0.scene:IsValid() then
 		Object.Destroy(slot0)
 
 		return true
-	else
-		return false
 	end
+
+	return false
 end
 
 return slot0

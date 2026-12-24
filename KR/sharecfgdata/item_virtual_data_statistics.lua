@@ -179214,6 +179214,60 @@ _G.pg.base.item_virtual_data_statistics[65562] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[65563] = {
+	drop_gold_max = 0,
+	name = "换装折扣券（冬日）",
+	display = "用于「换装商店」内购买所有冬日返场换装时享有300钻石优惠\n有效期至：2026年12月17日24时",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51693,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_300_school",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 65563,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[65564] = {
+	drop_gold_max = 0,
+	name = "换装折扣券（世界巡游 冬日赠礼）",
+	display = "用于「换装商店」内购买所有冬日返场与常驻换装时享有180钻石优惠\n有效期至：2026年12月30日 23:59:59",
+	type = 0,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 51697,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skin_180_blackfriday",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 13,
+	id = 65564,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[65570] = {
 	drop_gold_max = 0,
 	name = "밸리 병원 조사 기념장",
@@ -192147,6 +192201,33 @@ _G.pg.base.item_virtual_data_statistics[67006] = {
 	drop_oil_max = 0,
 	virtual_type = 0,
 	id = 67006,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[67021] = {
+	drop_gold_max = 0,
+	name = "훈련 PT",
+	display = "아이콘 테두리 이벤트 교환에 사용하는 아이템. 이벤트 종료 후에 제거됩니다.",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/xunliandianshu_261210",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67021,
 	display_icon = {},
 	price = {},
 	index = {},

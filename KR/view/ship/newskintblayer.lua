@@ -136,4 +136,8 @@ slot0.willExit = function(slot0)
 	cameraPaintViewAdjust(false)
 end
 
+slot0.recyclePainting = function(slot0)
+	slot0._loader:RemoveInst(slot0._paintingTF)
+end
+
 return slot0

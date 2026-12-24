@@ -36,8 +36,8 @@ slot0.Play = function(slot0, slot1, slot2, slot3)
 	slot5 = slot1.param[2] or 3
 
 	if checkABExist("educateanim/" .. (slot0:getCpkName(slot1.param[1]) or "")) then
-		LoadAnyAsync("educateanim/" .. slot4, "", nil, function (slot0)
-			setParent(slot0, uv0.root)
+		LoadAnyAsync("educateanim/" .. slot4, "", typeof(GameObject), function (slot0)
+			setParent(slot0, uv0.cpkParentTF)
 			setActive(uv0.bgTF, true)
 
 			slot2 = slot0.transform

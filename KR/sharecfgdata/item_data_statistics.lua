@@ -17121,6 +17121,37 @@ _G.pg.base.item_data_statistics[21067] = {
 }
 
 
+_G.pg.base.item_data_statistics[21068] = {
+	open_directly = 0,
+	name = "결정: 르 테리블·META",
+	type = 4,
+	display = "르 테리블·META의 능력을 상승시키는 아이템. META 연구실의 한계돌파에서 사용 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21068",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21068,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[21101] = {
 	open_directly = 0,
 	name = "결정화 내열강",
@@ -17978,6 +18009,37 @@ _G.pg.base.item_data_statistics[21924] = {
 	other_item_cost = "[]",
 	usage_arg = "[]",
 	id = 21924,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[21925] = {
+	open_directly = 0,
+	name = "르 테리블·META 동기화 수치",
+	type = 4,
+	display = "르 테리블·META의 동기화 수치",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21925",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21925,
 	compose_number = 0,
 	target_id = 0,
 	display_icon = {},

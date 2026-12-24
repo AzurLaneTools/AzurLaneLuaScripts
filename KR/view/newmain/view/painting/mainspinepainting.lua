@@ -28,7 +28,7 @@ slot0.OnLoad = function(slot0, slot1)
 		end
 
 		uv0:AdJustOrderInLayer(slot0)
-		uv0:InitSpecialTouch()
+		uv0:InitSpecialTouch(slot0)
 
 		for slot4, slot5 in ipairs(uv0._initCallback) do
 			slot5()
@@ -77,15 +77,15 @@ slot0.AdJustOrderInLayer = function(slot0, slot1)
 	end
 end
 
-slot0.InitSpecialTouch = function(slot0)
-	slot1 = slot0.ship:getPainting()
+slot0.InitSpecialTouch = function(slot0, slot1)
+	slot2 = slot0.ship:getPainting()
 	slot0.specialClickDic = {}
 
-	if not findTF(slot0.spTF:GetChild(0), "hitArea") then
+	if not findTF(slot1:GetSpineTransform(), "hitArea") then
 		return
 	end
 
-	eachChild(slot2, function (slot0)
+	eachChild(slot3, function (slot0)
 		if uv0:getDragTouchAble(slot0.name, uv1) then
 			uv0.dragEvent = GetOrAddComponent(slot0, typeof(EventTriggerListener))
 			slot1 = uv0.dragEvent

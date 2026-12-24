@@ -281,7 +281,7 @@ end
 
 slot0.LoadRes = function(slot0, slot1, slot2)
 	LoadAnyAsync(slot1, "", nil, function (slot0)
-		uv0(Instantiate(slot0))
+		uv0(slot0)
 	end)
 end
 

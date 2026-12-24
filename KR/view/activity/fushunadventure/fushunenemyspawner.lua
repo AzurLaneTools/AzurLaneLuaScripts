@@ -63,7 +63,7 @@ slot0.Spawn = function(slot0)
 
 	assert(slot3)
 	LoadAnyAsync("ui/fa_" .. slot3.name, "", nil, function (slot0)
-		instantiate(slot0).transform:SetParent(uv0.parent, false)
+		slot0.transform:SetParent(uv0.parent, false)
 
 		if uv0.OnSpawn then
 			uv0.OnSpawn({

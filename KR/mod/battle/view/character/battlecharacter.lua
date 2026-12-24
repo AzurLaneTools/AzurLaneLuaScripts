@@ -47,6 +47,11 @@ slot7.Init = function(slot0)
 	slot0._arrowVector = Vector3.zero
 	slot0._arrowAngleVector = Vector3.zero
 	slot0._blinkDict = {}
+	slot0._blinkList = {}
+	slot0._blinkSeq = 0
+	slot0._blinkTweenId = nil
+	slot0._instantBlink = false
+	slot0._blinkCurColor = nil
 	slot0._coverSpineHPBarOffset = 0
 	slot0._shaderType = nil
 	slot0._color = nil
@@ -228,27 +233,140 @@ slot7.AddBlink = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, slot7
 		return nil
 	end
 
-	slot6 = slot6 or false
-	slot8 = SpineAnim.CharBlink(slot0._go, slot1, slot2, slot3, slot7 or 0.18, slot4 or 0.1, slot5 or 0.1, slot6)
+	slot8 = {
+		r = slot1,
+		g = slot2,
+		b = slot3,
+		a = slot7 or 0.18,
+		peroid = slot4 or 0.1,
+		duration = slot5 or 0.1
+	}
+	slot9 = -1
 
-	if not slot6 then
-		slot0._blinkDict[slot8] = {
-			r = slot1,
-			g = slot2,
-			b = slot3,
-			a = slot7,
-			peroid = slot4,
-			duration = slot5
-		}
+	if not (slot6 or false) then
+		slot9 = slot0:pushBlinkData(slot8)
 	end
 
-	return slot8
+	slot0:setBlink(Color.New(slot1, slot2, slot3, slot7), slot4, slot5, slot6)
+
+	return slot9
 end
 
 slot7.RemoveBlink = function(slot0, slot1)
-	slot0._blinkDict[slot1] = nil
+	if slot0._blinkDict[slot1] then
+		slot0._blinkDict[slot1] = nil
 
-	SpineAnim.RemoveBlink(slot0._go, slot1)
+		for slot6 = #slot0._blinkList, 1, -1 do
+			if slot0._blinkList[slot6] == slot2 then
+				table.remove(slot0._blinkList, slot6)
+
+				break
+			end
+		end
+	end
+
+	if #slot0._blinkList == 0 then
+		if slot0._blinkTweenId and LeanTween.isTweening(slot0._blinkTweenId) and slot0._instantBlink then
+			return
+		end
+
+		slot0:cancelBlinkTween()
+		slot0:setBlinkColor(Color.New(0, 0, 0, 0))
+
+		slot0._instantBlink = false
+	else
+		slot4 = slot0._blinkList[slot3]
+
+		slot0:setBlink(Color.New(slot4.r, slot4.g, slot4.b, slot4.a), slot4.peroid, slot4.duration, false)
+	end
+end
+
+slot7.pushBlinkData = function(slot0, slot1)
+	slot2 = slot0._blinkSeq
+	slot0._blinkSeq = slot0._blinkSeq + 1
+	slot0._blinkDict[slot2] = slot1
+
+	table.insert(slot0._blinkList, slot1)
+
+	return slot2
+end
+
+slot7.getSpineRenderer = function(slot0)
+	if not slot0._go then
+		return nil
+	end
+
+	if slot0._blinkRendererGo ~= slot0._go then
+		slot0._blinkRendererGo = slot0._go
+		slot0._blinkRenderer = slot0._go:GetComponent(typeof(Renderer))
+	end
+
+	return slot0._blinkRenderer
+end
+
+slot7.setBlinkColor = function(slot0, slot1)
+	slot0._blinkCurColor = slot1
+
+	if not slot0:getSpineRenderer() then
+		return
+	end
+
+	for slot7 = 0, slot2.sharedMaterials.Length - 1 do
+		if slot3[slot7] and slot8:HasProperty("_Color") then
+			slot8:SetColor("_Color", slot1)
+		end
+	end
+end
+
+slot7.cancelBlinkTween = function(slot0)
+	if slot0._blinkTweenId and LeanTween.isTweening(slot0._blinkTweenId) then
+		LeanTween.cancel(slot0._blinkTweenId)
+	end
+
+	slot0._blinkTweenId = nil
+end
+
+slot7.setBlink = function(slot0, slot1, slot2, slot3, slot4)
+	if not slot0._go then
+		return
+	end
+
+	slot5 = true
+	slot6 = Color.New(0, 0, 0, 0)
+
+	if slot0._blinkTweenId and LeanTween.isTweening(slot0._blinkTweenId) then
+		if slot0._instantBlink and slot4 then
+			LeanTween.cancel(slot0._blinkTweenId)
+		elseif not slot0._instantBlink then
+			LeanTween.cancel(slot0._blinkTweenId)
+
+			slot6 = slot0._blinkCurColor or slot6
+		else
+			slot5 = false
+		end
+	end
+
+	if not slot5 then
+		return
+	end
+
+	slot0._instantBlink = slot4
+	slot7 = slot1
+	slot0._blinkTweenId = LeanTween.value(slot0._go, 0, 1, slot2):setLoopPingPong(math.floor(slot3 / slot2 + 0.0001)):setOnUpdate(System.Action_float(function (slot0)
+		uv0:setBlinkColor(Color.Lerp(uv1, uv2, slot0))
+	end)):setOnComplete(System.Action(function ()
+		uv0._blinkTweenId = nil
+
+		if #uv0._blinkList == 0 then
+			uv0:setBlinkColor(Color.New(0, 0, 0, 0))
+
+			uv0._instantBlink = false
+		else
+			slot1 = uv0._blinkList[slot0]
+
+			uv0:setBlink(Color.New(slot1.r, slot1.g, slot1.b, slot1.a), slot1.peroid, slot1.duration, false)
+		end
+	end)).id
 end
 
 slot7.AddShaderColor = function(slot0, slot1)
@@ -256,7 +374,7 @@ slot7.AddShaderColor = function(slot0, slot1)
 		return
 	end
 
-	SpineAnim.AddShaderColor(slot0._go, slot1 or Color.New(0, 0, 0, 0))
+	slot0:setBlinkColor(slot1 or Color.New(0, 0, 0, 0))
 end
 
 slot7.GetPosition = function(slot0)
@@ -670,7 +788,23 @@ slot7.spineSemiTransparentFade = function(slot0, slot1, slot2, slot3)
 
 		uv1 = uv1 or 0
 
-		SpineAnim.ShaderTransparentFade(uv0._go, uv2, uv3, uv1, "_Invisible")
+		if not uv0._go:GetComponent(typeof(Renderer)) then
+			return
+		end
+
+		slot1 = function(slot0)
+			for slot5 = 0, uv0.sharedMaterials.Length - 1 do
+				if slot1[slot5] and slot6:HasProperty("_Invisible") then
+					slot6:SetFloat("_Invisible", slot0)
+				end
+			end
+		end
+
+		if uv1 == 0 then
+			slot1(uv2)
+		else
+			LeanTween.value(uv0._go, uv3, uv2, uv1):setOnUpdate(System.Action_float(slot1))
+		end
 	end, 0.06)
 end
 
@@ -894,6 +1028,7 @@ slot7.Dispose = function(slot0)
 
 	slot0._popNumPool = nil
 
+	slot0:cancelBlinkTween()
 	Object.Destroy(slot0._popGO)
 
 	if slot0._voicePlaybackInfo then
@@ -1081,16 +1216,15 @@ slot7.SwitchModel = function(slot0, slot1, slot2)
 	end)
 	slot0:SwitchShader(slot0._shaderType, slot0._color)
 
-	slot5 = {}
 	slot6 = {}
+	slot0._blinkDict = {}
+	slot0._blinkList = {}
 
 	for slot10, slot11 in pairs(slot0._blinkDict) do
-		slot12 = SpineAnim.CharBlink(slot0._go, slot11.r, slot11.g, slot11.b, slot11.a, slot11.peroid, slot11.duration, false)
-		slot5[slot12] = slot11
-		slot6[slot10] = slot12
-	end
+		slot6[slot10] = slot0:pushBlinkData(slot11)
 
-	slot0._blinkDict = slot5
+		slot0:setBlink(Color.New(slot11.r, slot11.g, slot11.b, slot11.a), slot11.peroid, slot11.duration, false)
+	end
 
 	slot0:PlayAction(slot0._actionIndex)
 
@@ -1690,9 +1824,11 @@ slot7.onSwitchSpine = function(slot0, slot1)
 end
 
 slot7.SwitchSpine = function(slot0, slot1)
-	for slot5, slot6 in pairs(slot0._blinkDict) do
-		SpineAnim.RemoveBlink(slot0._go, slot5)
-	end
+	slot0:cancelBlinkTween()
+	slot0:setBlinkColor(Color.New(0, 0, 0, 0))
+
+	slot0._instantBlink = false
+	slot0._blinkList = {}
 
 	slot0._factory:SwitchCharacterSpine(slot0, slot1)
 end

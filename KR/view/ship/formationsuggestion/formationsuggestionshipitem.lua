@@ -23,11 +23,6 @@ end
 
 slot0.SetData = function(slot0, slot1, slot2, slot3)
 	slot0.id = slot1
-
-	if slot0.shipVO then
-		retPaintingPrefab(slot0.uiPaintingTf, slot0.shipVO:getPainting())
-	end
-
 	slot4 = pg.chapter_suggestion_char[slot0.id]
 	slot5 = Ship.New({
 		id = slot0.id,
@@ -52,10 +47,15 @@ slot0.SetData = function(slot0, slot1, slot2, slot3)
 		end
 	end)
 	slot0.UIlist:align(slot5:getMaxStar())
-	setPaintingPrefabAsync(slot0.uiPaintingTf, slot5:getPainting(), "biandui", nil, {
-		skinID = slot5:getSkinId(),
-		rotateZ = slot0.paintingDefaultAngle.z
-	})
+	slot0:GetLoader():GetPaintingPrefab({
+		slot0.uiPaintingTf,
+		slot5:getPainting(),
+		"biandui",
+		[6] = {
+			skinID = slot5:getSkinId(),
+			rotateZ = slot0.paintingDefaultAngle.z
+		}
+	}, true)
 
 	slot8 = slot5:rarity2bgPrint()
 
@@ -67,9 +67,6 @@ slot0.SetData = function(slot0, slot1, slot2, slot3)
 	setFrameEffect(slot0.uiEffectTf, slot10)
 	setProposeMarkIcon(slot0.uiProposeTf, slot5)
 	setImageSprite(slot0.uiTypeImage, LoadSprite("shiptype", shipType2print(slot5:getShipType())))
-
-	slot0.shipVO = slot5
-
 	setActive(slot0.uiFlagGo, slot2)
 
 	if slot2 then
@@ -86,11 +83,8 @@ slot0.SetData = function(slot0, slot1, slot2, slot3)
 end
 
 slot0.willExit = function(slot0)
+	slot0:GetLoader():RemoveInst(slot0.uiPaintingTf)
 	slot0:detach()
-
-	if slot0.shipVO then
-		retPaintingPrefab(slot0.uiPaintingTf, slot1:getPainting())
-	end
 end
 
 return slot0

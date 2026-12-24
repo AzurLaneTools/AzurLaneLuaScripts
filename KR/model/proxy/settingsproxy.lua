@@ -12,6 +12,7 @@ slot0.onRegister = function(slot0)
 	slot0:resetEquipSceneIndex()
 
 	slot0.lastRequestVersionTime = nil
+	slot0.newVersionKickFlag = nil
 	slot0.worldBossFlag = {}
 	slot0.worldFlag = {}
 end

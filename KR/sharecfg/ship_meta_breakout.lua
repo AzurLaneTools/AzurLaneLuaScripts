@@ -60,6 +60,10 @@ pg.ship_meta_breakout.all = {
 	9701142,
 	9701143,
 	9701144,
+	9701151,
+	9701152,
+	9701153,
+	9701154,
 	9702011,
 	9702012,
 	9702013,
@@ -1159,6 +1163,69 @@ pg.base.ship_meta_breakout = {}
 		level = 0,
 		weapon_ids = {}
 	}
+	pg.base.ship_meta_breakout[9701151] = {
+		breakout_view = "[염추의 재 - 르 테리블] 습득 / 주포 보정 +5%",
+		item2 = 21068,
+		pre_id = 0,
+		repair = 0,
+		gold = 1000,
+		breakout_id = 9701152,
+		item1_num = 1,
+		item2_num = 0,
+		id = 9701151,
+		item1 = 21068,
+		level = 10,
+		weapon_ids = {
+			80751
+		}
+	}
+	pg.base.ship_meta_breakout[9701152] = {
+		breakout_view = "어뢰 장전 수 +1 / 시작 시 어뢰 +1 / 주포 보정 +10%",
+		item2 = 21068,
+		pre_id = 9701151,
+		repair = 0,
+		gold = 3000,
+		breakout_id = 9701153,
+		item1_num = 1,
+		item2_num = 0,
+		id = 9701152,
+		item1 = 21068,
+		level = 30,
+		weapon_ids = {
+			106,
+			106
+		}
+	}
+	pg.base.ship_meta_breakout[9701153] = {
+		breakout_view = "[염추의 재 - 르 테리블] 강화 / 무기 보정 +5%",
+		item2 = 21068,
+		pre_id = 9701152,
+		repair = 0,
+		gold = 10000,
+		breakout_id = 9701154,
+		item1_num = 2,
+		item2_num = 0,
+		id = 9701153,
+		item1 = 21068,
+		level = 70,
+		weapon_ids = {
+			80752
+		}
+	}
+	pg.base.ship_meta_breakout[9701154] = {
+		breakout_view = "없음",
+		item2 = 21068,
+		pre_id = 9701153,
+		repair = 0,
+		gold = 0,
+		breakout_id = 0,
+		item1_num = 0,
+		item2_num = 0,
+		id = 9701154,
+		item1 = 21068,
+		level = 0,
+		weapon_ids = {}
+	}
 	pg.base.ship_meta_breakout[9702011] = {
 		breakout_view = "스킬 [섬멸의 횃불·헬레나] 습득/주포 효율 5% 향상",
 		item2 = 21001,
@@ -1789,6 +1856,8 @@ pg.base.ship_meta_breakout = {}
 		level = 0,
 		weapon_ids = {}
 	}
+end)()
+(function ()
 	pg.base.ship_meta_breakout[9702111] = {
 		breakout_view = "[염추의 재 - 레겐스부르크] 습득 / 주포 보정 +5%",
 		item2 = 21058,
@@ -1852,8 +1921,6 @@ pg.base.ship_meta_breakout = {}
 		level = 0,
 		weapon_ids = {}
 	}
-end)()
-(function ()
 	pg.base.ship_meta_breakout[9702121] = {
 		breakout_view = "[염추의 재·쾨니히스베르크] 습득 / 무기 보정 +2%",
 		item2 = 21060,
@@ -3423,6 +3490,8 @@ end)()
 		level = 0,
 		weapon_ids = {}
 	}
+end)()
+(function ()
 	pg.base.ship_meta_breakout[9706011] = {
 		breakout_view = "스킬 [섬멸의 횃불·{namecode:220}] 습득/모든 뇌격기+1/ 함재기 효율 +3%",
 		item2 = 21001,
@@ -3492,8 +3561,6 @@ end)()
 		level = 0,
 		weapon_ids = {}
 	}
-end)()
-(function ()
 	pg.base.ship_meta_breakout[9706021] = {
 		breakout_view = "스킬 [섬멸의 횃불·{namecode:221}] 습득/폭격기 탑재량 +1/ 함재기 효율 +3%",
 		item2 = 21001,

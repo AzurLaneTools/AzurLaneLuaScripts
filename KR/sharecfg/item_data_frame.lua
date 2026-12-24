@@ -68,6 +68,7 @@ pg.item_data_frame.all = {
 	342,
 	343,
 	344,
+	345,
 	401,
 	402,
 	413,
@@ -691,7 +692,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 343,
 		time_limit_type = 0,
-		desc = "「희미한 빛이라도 있다면, 우리는 희망을 향해 자라날 수 있어.」",
+		desc = "「희미한 빛이라도 있다면, 우리는 희망을 향해 자라날 수 있어.」\n<color=#A7A7AA>「유영 미성」 이벤트 참가</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[344] = {
@@ -700,7 +701,16 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 344,
 		time_limit_type = 0,
-		desc = "「격리는 끝이 아니야. 언젠가 분명 우리는 서로를 이해할 수 있을 거야.」",
+		desc = "「격리는 끝이 아니야. 언젠가 분명 우리는 서로를 이해할 수 있을 거야.」\n<color=#A7A7AA>「이상한 일상 진행 중」 이벤트 참가</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[345] = {
+		name = "정복자의 증빙",
+		gain_by = "나의 주인공에게",
+		time_second = 0,
+		id = 345,
+		time_limit_type = 0,
+		desc = "추후 진행 예정인 이벤트에서 획득 가능",
 		scene = {}
 	}
 	pg.base.item_data_frame[401] = {
@@ -1018,6 +1028,8 @@ pg.base.item_data_frame = {}
 		desc = "<color=#ffffff>바람과 함께 흩날리는 벚꽃잎. 봄의 생명력과 아름다움을 이야기하고 있다. </color>「교류 숙소」에서의 다이호 친밀도 Lv 보상",
 		scene = {}
 	}
+end)()
+(function ()
 	pg.base.item_data_frame[1010] = {
 		name = "봉황의 빛",
 		gain_by = "",
@@ -1027,8 +1039,6 @@ pg.base.item_data_frame = {}
 		desc = "<color=#ffffff>금빛 날개를 펼치면, 깃털이 빛처럼 반짝인다. 우아하고도 신비로운 자태.</color>\n「교류 숙소」에서의 다이호 친밀도 Lv 보상",
 		scene = {}
 	}
-end)()
-(function ()
 	pg.base.item_data_frame[1011] = {
 		name = "심연의 사슬",
 		gain_by = "",

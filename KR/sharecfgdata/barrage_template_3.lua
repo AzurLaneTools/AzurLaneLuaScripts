@@ -3118,6 +3118,1786 @@ _G.pg.base.barrage_template_3[29666082] = {
 }
 
 
+_G.pg.base.barrage_template_3[29667001] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.08,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 6,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667001,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667002] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.12,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 3,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667002,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667003] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 10,
+	delta_angle = 0,
+	primal_repeat = 5,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667003,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667004] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = -10,
+	delta_angle = 0,
+	primal_repeat = 4,
+	offset_z = 0,
+	first_delay = 0.1,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667004,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667005] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.08,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 6,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667005,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667006] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.12,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 3,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667006,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667007] = {
+	offset_prioritise = false,
+	delta_offset_x = 10,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.4,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 10,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667007,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667008] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 10,
+	delta_angle = 0,
+	primal_repeat = 6,
+	offset_z = -30,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667008,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667009] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = -25,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 12,
+	delta_angle = 0,
+	primal_repeat = 5,
+	offset_z = -30,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667009,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667010] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = -25,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = -12,
+	delta_angle = 0,
+	primal_repeat = 5,
+	offset_z = 30,
+	first_delay = 2.6,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667010,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667011] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.08,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 6,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667011,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667012] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0.12,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 3,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 1,
+	id = 29667012,
+	senior_delay = 1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667013] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 40,
+	primal_repeat = 2,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 3,
+	id = 29667013,
+	senior_delay = 2.8,
+	angle = -40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667014] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 40,
+	primal_repeat = 2,
+	offset_z = 26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 3,
+	id = 29667014,
+	senior_delay = 2.8,
+	angle = -40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667015] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = true,
+	senior_repeat = 14,
+	id = 29667015,
+	senior_delay = 0.15,
+	angle = 360,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667016] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 90,
+	primal_repeat = 1,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 9,
+	id = 29667016,
+	senior_delay = 0.3,
+	angle = 135,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667017] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 20,
+	primal_repeat = 4,
+	offset_z = -13,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 4,
+	id = 29667017,
+	senior_delay = 2,
+	angle = -40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667018] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 20,
+	primal_repeat = 4,
+	offset_z = 13,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 4,
+	id = 29667018,
+	senior_delay = 2,
+	angle = -40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667019] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 12,
+	primal_repeat = 10,
+	offset_z = -26,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 20,
+	id = 29667019,
+	senior_delay = 1.5,
+	angle = -60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667020] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 12,
+	primal_repeat = 10,
+	offset_z = 26,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 20,
+	id = 29667020,
+	senior_delay = 1.5,
+	angle = -60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667021] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 12,
+	primal_repeat = 10,
+	offset_z = -13,
+	first_delay = 0.5,
+	random_angle = false,
+	senior_repeat = 20,
+	id = 29667021,
+	senior_delay = 1.5,
+	angle = -60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667022] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 12,
+	primal_repeat = 10,
+	offset_z = 13,
+	first_delay = 0.5,
+	random_angle = false,
+	senior_repeat = 20,
+	id = 29667022,
+	senior_delay = 1.5,
+	angle = -60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667023] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 12,
+	offset_z = -13,
+	first_delay = 0,
+	random_angle = true,
+	senior_repeat = 20,
+	id = 29667023,
+	senior_delay = 1.5,
+	angle = 120,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667024] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 12,
+	offset_z = -13,
+	first_delay = 0,
+	random_angle = true,
+	senior_repeat = 20,
+	id = 29667024,
+	senior_delay = 1.5,
+	angle = 120,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667025] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 5,
+	offset_z = 13,
+	first_delay = 0,
+	random_angle = true,
+	senior_repeat = 20,
+	id = 29667025,
+	senior_delay = 1.5,
+	angle = 120,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667026] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 5,
+	offset_z = 13,
+	first_delay = 0,
+	random_angle = true,
+	senior_repeat = 20,
+	id = 29667026,
+	senior_delay = 1.5,
+	angle = 120,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667027] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 36,
+	primal_repeat = 2,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 40,
+	id = 29667027,
+	senior_delay = 3.5,
+	angle = -36,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667028] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 36,
+	primal_repeat = 2,
+	offset_z = 26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 40,
+	id = 29667028,
+	senior_delay = 3.5,
+	angle = -36,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667029] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 36,
+	primal_repeat = 9,
+	offset_z = 0,
+	first_delay = 2.4,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667029,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667030] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 24,
+	primal_repeat = 15,
+	offset_z = 0,
+	first_delay = 2.4,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667030,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667031] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = -13,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 200,
+	id = 29667031,
+	senior_delay = 0.1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667032] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 13,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 200,
+	id = 29667032,
+	senior_delay = 0.1,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667033] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 12,
+	primal_repeat = 9,
+	offset_z = -13,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 20,
+	id = 29667033,
+	senior_delay = 1.5,
+	angle = -54,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667034] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 12,
+	primal_repeat = 9,
+	offset_z = 13,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 20,
+	id = 29667034,
+	senior_delay = 1.5,
+	angle = -54,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667035] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 30,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667035,
+	senior_delay = 4,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667036] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = -40,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667036,
+	senior_delay = 4,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667037] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 25,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667037,
+	senior_delay = 4,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667038] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = -35,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667038,
+	senior_delay = 4,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667039] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = -2.5,
+	primal_repeat = 0,
+	offset_z = 2,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667039,
+	senior_delay = 2,
+	angle = 100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667040] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = 2.5,
+	primal_repeat = 0,
+	offset_z = 2,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667040,
+	senior_delay = 2,
+	angle = -100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667041] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = -2.5,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667041,
+	senior_delay = 2,
+	angle = 100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667042] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = 2.5,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667042,
+	senior_delay = 2,
+	angle = -100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667043] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = -2.5,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667043,
+	senior_delay = 2,
+	angle = 100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667044] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = 2.5,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667044,
+	senior_delay = 2,
+	angle = -100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667045] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -15,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = -2.5,
+	primal_repeat = 0,
+	offset_z = -11,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667045,
+	senior_delay = 2,
+	angle = 100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667046] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -15,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = 2.5,
+	primal_repeat = 0,
+	offset_z = -11,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667046,
+	senior_delay = 2,
+	angle = -100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667047] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -15,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = -2.5,
+	primal_repeat = 0,
+	offset_z = 15,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667047,
+	senior_delay = 2,
+	angle = 100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667048] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -15,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 5,
+	delta_angle = 2.5,
+	primal_repeat = 0,
+	offset_z = 15,
+	first_delay = 1,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667048,
+	senior_delay = 2,
+	angle = -100,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667049] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667049,
+	senior_delay = 0,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667050] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 90,
+	primal_repeat = 3,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667050,
+	senior_delay = 1.6,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667051] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667051,
+	senior_delay = 1.6,
+	angle = 9,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667052] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667052,
+	senior_delay = 1.6,
+	angle = 99,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667053] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667053,
+	senior_delay = 1.6,
+	angle = 189,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667054] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = -26,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667054,
+	senior_delay = 1.6,
+	angle = 279,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667055] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 90,
+	primal_repeat = 3,
+	offset_z = 26,
+	first_delay = 0.8,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667055,
+	senior_delay = 1.6,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667056] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = 26,
+	first_delay = 0.8,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667056,
+	senior_delay = 1.6,
+	angle = 9,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667057] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = 26,
+	first_delay = 0.8,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667057,
+	senior_delay = 1.6,
+	angle = 99,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667058] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = 26,
+	first_delay = 0.8,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667058,
+	senior_delay = 1.6,
+	angle = 189,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667059] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 12,
+	offset_z = 26,
+	first_delay = 0.8,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667059,
+	senior_delay = 1.6,
+	angle = 279,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667060] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 30,
+	primal_repeat = 4,
+	offset_z = -13,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667060,
+	senior_delay = 2.5,
+	angle = -60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667061] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 30,
+	primal_repeat = 4,
+	offset_z = 13,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 99,
+	id = 29667061,
+	senior_delay = 2.5,
+	angle = -60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667062] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 7,
+	id = 29667062,
+	senior_delay = 0.12,
+	angle = -40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667063] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0.7,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667063,
+	senior_delay = 0,
+	angle = -80,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667064] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0.7,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667064,
+	senior_delay = 0,
+	angle = 80,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667065] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 7,
+	id = 29667065,
+	senior_delay = 0.12,
+	angle = 40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667066] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 0,
+	delta_angle = 0.5,
+	primal_repeat = 19,
+	offset_z = -13,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 5,
+	id = 29667066,
+	senior_delay = 2,
+	angle = -85,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667067] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 0,
+	delta_angle = -0.5,
+	primal_repeat = 19,
+	offset_z = -13,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 5,
+	id = 29667067,
+	senior_delay = 2,
+	angle = -75,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667068] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 0,
+	delta_angle = -0.5,
+	primal_repeat = 19,
+	offset_z = 13,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 5,
+	id = 29667068,
+	senior_delay = 2,
+	angle = 85,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667069] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 13,
+	delta_delay = 0,
+	delay = 0.1,
+	delta_offset_z = 0,
+	delta_angle = 0.5,
+	primal_repeat = 19,
+	offset_z = 13,
+	first_delay = 2,
+	random_angle = false,
+	senior_repeat = 5,
+	id = 29667069,
+	senior_delay = 2,
+	angle = 75,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667070] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667070,
+	senior_delay = 0,
+	angle = 160,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667071] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667071,
+	senior_delay = 0,
+	angle = -160,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667072] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = true,
+	senior_repeat = 99,
+	id = 29667072,
+	senior_delay = 2,
+	angle = 40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667073] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 50,
+	primal_repeat = 2,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667073,
+	senior_delay = 0,
+	angle = -50,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667074] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 5,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667074,
+	senior_delay = 0,
+	angle = -90,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667075] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 5,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667075,
+	senior_delay = 0,
+	angle = -40,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667076] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 5,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667076,
+	senior_delay = 0,
+	angle = 10,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667077] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 6,
+	primal_repeat = 5,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667077,
+	senior_delay = 0,
+	angle = 60,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667078] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 0,
+	first_delay = 1,
+	random_angle = true,
+	senior_repeat = 99,
+	id = 29667078,
+	senior_delay = 2,
+	angle = 10,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667079] = {
+	offset_prioritise = false,
+	delta_offset_x = 0,
+	offset_x = 0,
+	delta_delay = 0,
+	delay = 0,
+	delta_offset_z = 0,
+	delta_angle = 10,
+	primal_repeat = 16,
+	offset_z = 0,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667079,
+	senior_delay = 0,
+	angle = -80,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667080] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = 1,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667080,
+	senior_delay = 2,
+	angle = -70,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667081] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = 0.5,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667081,
+	senior_delay = 2,
+	angle = -35,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667082] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667082,
+	senior_delay = 2,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667083] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = -0.5,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667083,
+	senior_delay = 2,
+	angle = 35,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667084] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = -1,
+	primal_repeat = 0,
+	offset_z = -24,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667084,
+	senior_delay = 2,
+	angle = 70,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667085] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = 1,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667085,
+	senior_delay = 2,
+	angle = -70,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667086] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = 0.5,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667086,
+	senior_delay = 2,
+	angle = -35,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667087] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = 0,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667087,
+	senior_delay = 2,
+	angle = 0,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667088] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = -0.5,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667088,
+	senior_delay = 2,
+	angle = 35,
+	trans_ID = -1
+}
+
+
+_G.pg.base.barrage_template_3[29667089] = {
+	offset_prioritise = true,
+	delta_offset_x = 150,
+	offset_x = -2,
+	delta_delay = 0.2,
+	delay = 4,
+	delta_offset_z = 4,
+	delta_angle = -1,
+	primal_repeat = 0,
+	offset_z = 28,
+	first_delay = 0,
+	random_angle = false,
+	senior_repeat = 0,
+	id = 29667089,
+	senior_delay = 2,
+	angle = 70,
+	trans_ID = -1
+}
+
+
 _G.pg.base.barrage_template_3[3390001] = {
 	offset_prioritise = false,
 	delta_offset_x = 0,

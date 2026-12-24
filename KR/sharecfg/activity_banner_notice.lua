@@ -56,7 +56,9 @@ pg.activity_banner_notice.all = {
 	51,
 	52,
 	53,
-	54
+	54,
+	55,
+	56
 }
 pg.base = pg.base or {}
 pg.base.activity_banner_notice = {}
@@ -519,6 +521,24 @@ pg.base.activity_banner_notice = {}
 			"scene core activity",
 			{
 				coreName = "VeritasAcademyCoreActivityUI"
+			}
+		}
+	}
+	pg.base.activity_banner_notice[55] = {
+		id = 55,
+		param = {
+			"scene core activity",
+			{
+				coreName = "BlackSunCoreActivityUI"
+			}
+		}
+	}
+	pg.base.activity_banner_notice[56] = {
+		id = 56,
+		param = {
+			"scene core activity",
+			{
+				coreName = "BlackSunBCoreActivityUI"
 			}
 		}
 	}

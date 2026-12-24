@@ -3288,6 +3288,10 @@ slot0.doPlayStrikeAnim = function(slot0, slot1, slot2, slot3)
 		uv1()
 	end)
 
+	slot0.strikeChars = slot0.strikeChars or {}
+
+	table.insert(slot0.strikeChars, slot5)
+
 	if not slot0.strikeAnims[slot2] then
 		if slot0.requestDic["strike_" .. slot2] then
 			slot0._loader:CancelRequest(slot0.requestDic["strike_" .. slot2])
@@ -3305,6 +3309,16 @@ slot0.doPlayStrikeAnim = function(slot0, slot1, slot2, slot3)
 end
 
 slot0.destroyStrikeAnim = function(slot0)
+	if slot0.strikeChars then
+		for slot4, slot5 in ipairs(slot0.strikeChars) do
+			if slot5 and not slot5:isDispose() then
+				slot5:Dispose()
+			end
+		end
+
+		slot0.strikeChars = nil
+	end
+
 	if slot0.strikeAnims then
 		for slot4, slot5 in pairs(slot0.strikeAnims) do
 			slot5:GetComponent("DftAniEvent"):SetEndEvent(nil)
@@ -3398,6 +3412,10 @@ slot0.doPlayEnemyAnim = function(slot0, slot1, slot2, slot3)
 		slot0:SetLocalScale(Vector3.one)
 		uv0()
 	end)
+
+	slot0.strikeChars = slot0.strikeChars or {}
+
+	table.insert(slot0.strikeChars, slot4)
 
 	if not slot0.strikeAnims[slot2] then
 		if slot0.requestDic["strike_" .. slot2] then

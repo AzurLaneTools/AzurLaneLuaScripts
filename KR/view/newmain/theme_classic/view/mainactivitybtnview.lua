@@ -35,6 +35,7 @@ slot0.GetActivityBtnList = function()
 		MainActToLoveBtn,
 		MainActHolidayVillaBtn,
 		MainCoreActivityBtn2,
+		MainCoreActivityBtn3,
 		MainActRemasterBtn,
 		MainActRemasterActivaingBtn,
 		MainActRemasterMapBtn

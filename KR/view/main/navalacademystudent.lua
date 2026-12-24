@@ -218,8 +218,6 @@ slot0.clear = function(slot0)
 	slot0:clearLogic()
 
 	if slot0.model then
-		slot0.model:SetActionCallBack(nil)
-		slot0.model:SetLocalScale(Vector3.one)
 		slot0.model:Dispose()
 	end
 

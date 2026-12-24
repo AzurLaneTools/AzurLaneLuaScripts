@@ -3725,6 +3725,8 @@ pg.skill_data_display.all = {
 	802432,
 	802435,
 	802437,
+	802443,
+	802444,
 	902201,
 	1010140,
 	1010143,
@@ -4003,6 +4005,10 @@ pg.skill_data_display.all = {
 	201905,
 	201952,
 	201954,
+	201971,
+	201972,
+	201973,
+	201974,
 	1011540,
 	1011541,
 	1090010,
@@ -19273,6 +19279,14 @@ end)()
 		id = 802437,
 		name = "염추의 재 - 케르생Ⅱ"
 	}
+	pg.base.skill_data_display[802443] = {
+		id = 802443,
+		name = "고속 영창"
+	}
+	pg.base.skill_data_display[802444] = {
+		id = 802444,
+		name = "고속 영창"
+	}
 	pg.base.skill_data_display[902201] = {
 		id = 902201,
 		name = "환상의 고리"
@@ -19581,6 +19595,8 @@ end)()
 		id = 200348,
 		name = "거룩한 말"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[200349] = {
 		id = 200349,
 		name = "고귀한 의지"
@@ -19589,8 +19605,6 @@ end)()
 		id = 200351,
 		name = "신앙 가호-아이리스"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[200352] = {
 		id = 200352,
 		name = "신앙 가호-로열"
@@ -19983,6 +19997,8 @@ end)()
 		id = 201025,
 		name = "무사시의 뇌명"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201028] = {
 		id = 201028,
 		name = "미카사의 각오"
@@ -19991,8 +20007,6 @@ end)()
 		id = 201030,
 		name = "카가의 사명"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[201091] = {
 		id = 201091,
 		name = "세계 샘플"
@@ -20385,16 +20399,32 @@ end)()
 		id = 201952,
 		name = "「프린츠 오이겐의 엄호」 "
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[201954] = {
 		id = 201954,
 		name = "「Grin and fire！」"
+	}
+	pg.base.skill_data_display[201971] = {
+		id = 201971,
+		name = "화염의 비적"
+	}
+	pg.base.skill_data_display[201972] = {
+		id = 201972,
+		name = "빙결의 비적"
+	}
+	pg.base.skill_data_display[201973] = {
+		id = 201973,
+		name = "뇌전의 비적"
+	}
+	pg.base.skill_data_display[201974] = {
+		id = 201974,
+		name = "종막의 심판"
 	}
 	pg.base.skill_data_display[1011540] = {
 		id = 1011540,
 		name = "최후의 포화 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1011541] = {
 		id = 1011541,
 		name = "최후의 포화 +"
@@ -20771,6 +20801,8 @@ end)()
 		id = 1010481,
 		name = "자매의 연 +"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1010491] = {
 		id = 1010491,
 		name = "자매의 연 +"
@@ -20795,8 +20827,6 @@ end)()
 		id = 1019110,
 		name = "철갑 가공 유탄+"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1019111] = {
 		id = 1019111,
 		name = "철갑 가공 유탄+"
@@ -21173,6 +21203,8 @@ end)()
 		id = 1019170,
 		name = "키타카제류·일절참+"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1019171] = {
 		id = 1019171,
 		name = "키타카제류·일절참+"
@@ -21197,8 +21229,6 @@ end)()
 		id = 1011811,
 		name = "임전필승 +"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1011812] = {
 		id = 1011812,
 		name = "임전필승 +"
@@ -21575,6 +21605,8 @@ end)()
 		id = 1090482,
 		name = "포켓 전함 - 도이칠란트"
 	}
+end)()
+(function ()
 	pg.base.skill_data_display[1090483] = {
 		id = 1090483,
 		name = "포켓 전함 - 도이칠란트"
@@ -21599,8 +21631,6 @@ end)()
 		id = 1090494,
 		name = "장전 지령·펜사콜라"
 	}
-end)()
-(function ()
 	pg.base.skill_data_display[1090495] = {
 		id = 1090495,
 		name = "장전 지령·펜사콜라"

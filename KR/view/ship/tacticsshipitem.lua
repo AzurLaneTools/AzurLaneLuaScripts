@@ -22,7 +22,7 @@ slot0.Ctor = function(slot0, slot1, slot2, slot3, slot4)
 		end
 
 		LoadAnyAsync("template/shipcardtpl", "", nil, function (slot0)
-			uv0(Instantiate(slot0))
+			uv0(slot0)
 		end)
 
 		return

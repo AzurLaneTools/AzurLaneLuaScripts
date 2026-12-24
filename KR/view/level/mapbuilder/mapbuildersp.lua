@@ -1014,7 +1014,7 @@ slot0.UpdateStory = function(slot0)
 		slot20 = slot0.spStoryUnreleasedNode
 
 		LoadAnyAsync("ui/" .. slot20:GetCleanAnimator(), nil, typeof(GameObject), function (slot0)
-			slot1 = Instantiate(slot0)
+			slot1 = slot0
 			tf(slot1).localPosition = Vector3.New(-525, 0, 380)
 
 			setParent(slot1, uv0)

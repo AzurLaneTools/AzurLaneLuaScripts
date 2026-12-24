@@ -47,7 +47,7 @@ end
 
 slot0.loadPrefab = function(slot0, slot1, slot2)
 	LoadAnyAsync(slot1, "", nil, function (slot0)
-		uv0(instantiate(slot0))
+		uv0(slot0)
 	end)
 end
 

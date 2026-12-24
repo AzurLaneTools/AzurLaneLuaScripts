@@ -167,6 +167,90 @@ slot9 = function(slot0)
 end
 
 slot10 = function(slot0)
+	if not slot0._mouthCtrl or IsNil(slot1) or not slot1.enabled then
+		return
+	end
+
+	if not slot0._mouthDestinations then
+		if not slot0._mouthDestinationsProp:Get(slot1, null) then
+			return
+		end
+
+		slot0._mouthDestinations = slot2:ToTable()
+	end
+
+	if not slot0._mouthOpeningLateField:Get(slot1) or slot2 <= 0 then
+		slot2 = slot0._mouthOpeningField:Get(slot1) or 0
+	end
+
+	if slot2 > 0 then
+		slot0._mouthOverriding = true
+	elseif slot0._mouthOverriding then
+		slot0._mouthOverriding = false
+	else
+		return
+	end
+
+	for slot6, slot7 in ipairs(slot0._mouthDestinations) do
+		slot7.Value = slot2
+	end
+end
+
+slot11 = function(slot0)
+	if not slot0._go:GetComponent("CubismMouthController") then
+		return
+	end
+
+	slot2 = System.Reflection.BindingFlags
+	slot5 = tolua.getfield(slot1:GetType(), "BlendMode", bit.bor(slot2.Instance, slot2.Public, slot2.NonPublic))
+
+	slot5:Destroy()
+
+	if tostring(slot5:Get(slot1)) ~= tostring(CubismParameterBlendMode.Override) then
+		return
+	end
+
+	slot0._mouthCtrl = slot1
+	slot0._mouthOpeningField = tolua.getfield(slot4, "MouthOpening", slot3)
+	slot0._mouthOpeningLateField = tolua.getfield(slot4, "MouthOpeningLate", slot3)
+	slot0._mouthDestinationsProp = tolua.getproperty(slot4, "Destinations", slot3)
+	slot0._mouthDestinations = nil
+	slot0._mouthOverriding = false
+	slot0._mouthLateHandle = LateUpdateBeat:CreateListener(uv0, slot0)
+
+	LateUpdateBeat:AddListener(slot0._mouthLateHandle)
+end
+
+slot12 = function(slot0)
+	if slot0._mouthLateHandle then
+		LateUpdateBeat:RemoveListener(slot0._mouthLateHandle)
+
+		slot0._mouthLateHandle = nil
+	end
+
+	if slot0._mouthOpeningField then
+		slot0._mouthOpeningField:Destroy()
+
+		slot0._mouthOpeningField = nil
+	end
+
+	if slot0._mouthOpeningLateField then
+		slot0._mouthOpeningLateField:Destroy()
+
+		slot0._mouthOpeningLateField = nil
+	end
+
+	if slot0._mouthDestinationsProp then
+		slot0._mouthDestinationsProp:Destroy()
+
+		slot0._mouthDestinationsProp = nil
+	end
+
+	slot0._mouthCtrl = nil
+	slot0._mouthDestinations = nil
+end
+
+slot13 = function(slot0)
 	if slot0.live2dData:GetShipSkinConfig().l2d_para_range ~= nil and type(slot2) == "table" then
 		for slot6, slot7 in pairs(slot2) do
 			slot0.liveCom:SetParaRange(slot6, slot7)
@@ -174,11 +258,11 @@ slot10 = function(slot0)
 	end
 end
 
-slot11 = function(slot0)
+slot14 = function(slot0)
 	return not slot0._readlyToStop
 end
 
-slot12 = function(slot0, slot1)
+slot15 = function(slot0, slot1)
 	if not slot1 or slot1 == "" then
 		return false
 	end
@@ -224,7 +308,7 @@ slot12 = function(slot0, slot1)
 	return true
 end
 
-slot13 = function(slot0, slot1, slot2)
+slot16 = function(slot0, slot1, slot2)
 	if not uv0(slot0, slot1) then
 		return false
 	end
@@ -268,19 +352,19 @@ slot13 = function(slot0, slot1, slot2)
 	return false
 end
 
-slot14 = function(slot0, slot1)
+slot17 = function(slot0, slot1)
 	slot0.liveCom:SetCenterPart("Drawables/TouchHead", Vector3.zero)
 
 	slot0.liveCom.DampingTime = 0.3
 end
 
-slot15 = function(slot0, slot1, slot2)
+slot18 = function(slot0, slot1, slot2)
 	if table.contains(Live2DPainting.NOTICE_ACTION_LIST, slot1) then
 		slot0:onListenerHandle(slot1, slot2)
 	end
 end
 
-slot16 = function(slot0, slot1, slot2)
+slot19 = function(slot0, slot1, slot2)
 	if slot1 == Live2DPainting.EVENT_ACTION_APPLY then
 		slot3 = slot2.id
 		slot5 = slot2.callback
@@ -423,7 +507,7 @@ slot0.setDragCommonData = function(slot0, slot1, slot2)
 	slot0.dragCommonData[slot1] = slot2
 end
 
-slot17 = function(slot0, slot1)
+slot20 = function(slot0, slot1)
 	if not slot0._l2dCharEnable then
 		return
 	end
@@ -493,7 +577,7 @@ slot17 = function(slot0, slot1)
 	end
 end
 
-slot18 = function(slot0)
+slot21 = function(slot0)
 	slot1 = {}
 
 	for slot6, slot7 in ipairs(slot0.cubismModelCom.Parameters:ToTable()) do
@@ -505,13 +589,13 @@ slot18 = function(slot0)
 	return slot1
 end
 
-slot19 = function(slot0, slot1, slot2, slot3, slot4)
+slot22 = function(slot0, slot1, slot2, slot3, slot4)
 	if slot1[slot2] then
 		slot0.liveCom:AddParameterValue(slot5, slot3, slot4)
 	end
 end
 
-slot20 = function(slot0)
+slot23 = function(slot0)
 	slot0.drags = {}
 	slot0.dragParts = {}
 	slot0.dragCommonData = {}
@@ -670,7 +754,7 @@ slot0.changeTriggerFlag = function(slot0, slot1)
 	slot0.useEventTriggerFlag = slot1
 end
 
-slot21 = function(slot0, slot1)
+slot24 = function(slot0, slot1)
 	slot0._go = slot1
 	slot0._tf = tf(slot1)
 
@@ -781,12 +865,13 @@ slot21 = function(slot0, slot1)
 	uv6(slot0)
 	uv7(slot0)
 	uv8(slot0)
+	uv9(slot0)
 	slot0:setEnableActions({})
 	slot0:setIgnoreActions({})
 	slot0:changeIdleIndex(0)
 
 	if slot0.live2dData.shipL2dId and #slot0.live2dData.shipL2dId > 0 then
-		uv9(slot0)
+		uv10(slot0)
 		slot0:loadLive2dData()
 
 		slot0.timer = Timer.New(function ()
@@ -794,10 +879,10 @@ slot21 = function(slot0, slot1)
 		end, 0.03333333333333333, -1)
 
 		slot0.timer:Start()
-		uv10(slot0)
+		uv11(slot0)
 	end
 
-	slot0.state = uv11.STATE_INITED
+	slot0.state = uv12.STATE_INITED
 
 	if slot0.live2dData and slot0.live2dData.ship and slot0.live2dData.ship.propose then
 		slot0:changeParamaterValue("Paramring", 1)
@@ -828,7 +913,7 @@ slot21 = function(slot0, slot1)
 	end
 
 	slot0:offsetL2dPositonDelay(0.5, 5)
-	uv12(slot0, "idle", true)
+	uv13(slot0, "idle", true)
 	Live2DPainting.SetL2dSortingLayer(slot1, LayerWeightConst.L2D_DEFAULT_LAYER)
 end
 
@@ -1152,9 +1237,9 @@ slot0.setPurchaseOffset = function(slot0, slot1)
 	end
 end
 
-slot22 = 0.2
-slot23 = 2
-slot24 = 1.2
+slot25 = 0.2
+slot26 = 2
+slot27 = 1.2
 
 slot0.offsetL2dPositonDelay = function(slot0, slot1, slot2, slot3)
 	slot0:stopL2dOffsetTimer()
@@ -1502,6 +1587,7 @@ slot0.Dispose = function(slot0)
 	pg.CriMgr.GetInstance():DisposePaintingBgm()
 	slot0:unloadCueSheet()
 	slot0:stopL2dOffsetTimer()
+	uv1(slot0)
 
 	if slot0.changeBgmVolume then
 		pg.CriMgr.GetInstance():changeBGMVolume(pg.CriMgr.GetInstance():getBGMVolume())

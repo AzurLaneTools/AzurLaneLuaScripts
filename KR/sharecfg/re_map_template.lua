@@ -3049,7 +3049,7 @@ pg.base.re_map_template = {}
 					2,
 					11037
 				},
-				"困难"
+				"하드"
 			}
 		},
 		tickets = {
