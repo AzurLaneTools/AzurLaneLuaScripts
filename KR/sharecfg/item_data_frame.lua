@@ -14,7 +14,6 @@ pg.item_data_frame.all = {
 	108,
 	109,
 	110,
-	111,
 	201,
 	202,
 	203,
@@ -216,15 +215,6 @@ pg.base.item_data_frame = {}
 		id = 110,
 		time_limit_type = 0,
 		desc = "8th Anniversary！ \n<color=#A7A7AA>　8주년 기념 이벤트에서 오픈 가능</color>",
-		scene = {}
-	}
-	pg.base.item_data_frame[111] = {
-		name = "九周年纪念",
-		gain_by = "",
-		time_second = 0,
-		id = 111,
-		time_limit_type = 0,
-		desc = "献给所有九年间持续奋斗在港区的指挥官们\n<color=#A7A7AA>通过参与九周年限定活动获取</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[201] = {
@@ -1028,8 +1018,6 @@ pg.base.item_data_frame = {}
 		desc = "<color=#ffffff>바람과 함께 흩날리는 벚꽃잎. 봄의 생명력과 아름다움을 이야기하고 있다. </color>「교류 숙소」에서의 다이호 친밀도 Lv 보상",
 		scene = {}
 	}
-end)()
-(function ()
 	pg.base.item_data_frame[1010] = {
 		name = "봉황의 빛",
 		gain_by = "",
@@ -1039,6 +1027,8 @@ end)()
 		desc = "<color=#ffffff>금빛 날개를 펼치면, 깃털이 빛처럼 반짝인다. 우아하고도 신비로운 자태.</color>\n「교류 숙소」에서의 다이호 친밀도 Lv 보상",
 		scene = {}
 	}
+end)()
+(function ()
 	pg.base.item_data_frame[1011] = {
 		name = "심연의 사슬",
 		gain_by = "",
