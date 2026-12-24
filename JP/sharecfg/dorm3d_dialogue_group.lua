@@ -1050,7 +1050,93 @@ pg.dorm3d_dialogue_group.all = {
 	220225,
 	220226,
 	220227,
-	220228
+	220228,
+	230001,
+	230002,
+	230003,
+	230004,
+	230005,
+	230006,
+	230007,
+	230008,
+	230009,
+	230010,
+	230011,
+	230012,
+	230013,
+	230014,
+	230015,
+	230016,
+	230017,
+	230018,
+	230019,
+	230020,
+	230021,
+	230022,
+	230023,
+	230024,
+	230025,
+	230026,
+	230027,
+	230028,
+	230029,
+	230030,
+	230601,
+	230602,
+	230101,
+	230102,
+	230103,
+	230104,
+	230105,
+	230106,
+	230107,
+	230108,
+	230109,
+	230110,
+	230111,
+	230112,
+	230113,
+	230114,
+	230115,
+	230301,
+	230302,
+	230303,
+	230304,
+	230510,
+	230511,
+	230520,
+	230521,
+	230530,
+	230531,
+	230541,
+	230542,
+	230543,
+	230201,
+	230202,
+	230203,
+	230204,
+	230205,
+	230206,
+	230207,
+	230208,
+	230209,
+	230210,
+	230211,
+	230212,
+	230220,
+	230221,
+	230222,
+	230223,
+	230224,
+	230225,
+	230226,
+	230227,
+	230228,
+	230051,
+	230052,
+	230053,
+	230054,
+	230055
 }
 pg.dorm3d_dialogue_group.get_id_list_by_char_id = {
 	[10517] = {
@@ -1187,6 +1273,94 @@ pg.dorm3d_dialogue_group.get_id_list_by_char_id = {
 		110551,
 		110552,
 		110553
+	},
+	[10710] = {
+		230001,
+		230002,
+		230003,
+		230004,
+		230005,
+		230006,
+		230007,
+		230008,
+		230009,
+		230010,
+		230011,
+		230012,
+		230013,
+		230014,
+		230015,
+		230016,
+		230017,
+		230018,
+		230019,
+		230020,
+		230021,
+		230022,
+		230023,
+		230024,
+		230025,
+		230026,
+		230027,
+		230028,
+		230029,
+		230030,
+		230601,
+		230602,
+		230101,
+		230102,
+		230103,
+		230104,
+		230105,
+		230106,
+		230107,
+		230108,
+		230109,
+		230110,
+		230111,
+		230112,
+		230113,
+		230114,
+		230115,
+		230301,
+		230302,
+		230303,
+		230304,
+		230510,
+		230511,
+		230520,
+		230521,
+		230530,
+		230531,
+		230541,
+		230542,
+		230543,
+		230201,
+		230202,
+		230203,
+		230204,
+		230205,
+		230206,
+		230207,
+		230208,
+		230209,
+		230210,
+		230211,
+		230212,
+		230220,
+		230221,
+		230222,
+		230223,
+		230224,
+		230225,
+		230226,
+		230227,
+		230228,
+		230051,
+		230052,
+		230053,
+		230054,
+		230055
 	},
 	[19903] = {
 		30101,
@@ -3177,6 +3351,89 @@ pg.dorm3d_dialogue_group.get_id_list_by_room_id = {
 		220227,
 		220228
 	},
+	[23] = {
+		230001,
+		230002,
+		230003,
+		230004,
+		230005,
+		230006,
+		230007,
+		230008,
+		230009,
+		230010,
+		230011,
+		230012,
+		230013,
+		230014,
+		230015,
+		230016,
+		230017,
+		230018,
+		230019,
+		230020,
+		230021,
+		230022,
+		230023,
+		230024,
+		230025,
+		230026,
+		230027,
+		230028,
+		230029,
+		230030,
+		230601,
+		230602,
+		230101,
+		230102,
+		230103,
+		230104,
+		230105,
+		230106,
+		230107,
+		230108,
+		230109,
+		230110,
+		230111,
+		230112,
+		230113,
+		230114,
+		230115,
+		230301,
+		230302,
+		230303,
+		230304,
+		230510,
+		230511,
+		230520,
+		230521,
+		230530,
+		230531,
+		230541,
+		230542,
+		230543,
+		230201,
+		230202,
+		230203,
+		230204,
+		230205,
+		230206,
+		230207,
+		230208,
+		230209,
+		230210,
+		230211,
+		230212,
+		230220,
+		230221,
+		230222,
+		230223,
+		230224,
+		230225,
+		230226,
+		230227,
+		230228
+	},
 	[26] = {
 		210051,
 		210052,
@@ -3187,7 +3444,12 @@ pg.dorm3d_dialogue_group.get_id_list_by_room_id = {
 		220052,
 		220053,
 		220054,
-		220055
+		220055,
+		230051,
+		230052,
+		230053,
+		230054,
+		230055
 	}
 }
 pg.base = pg.base or {}
@@ -23197,6 +23459,1647 @@ end)()
 		unlock = {
 			1,
 			20707,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230001] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23001",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230001,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230002] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23002",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230002,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230003] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23003",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230003,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230004] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23004",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230004,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230005] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23005",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230005,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230006] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23006",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230006,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230007] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23007",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230007,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230008] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23008",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230008,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230009] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23009",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230009,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230010] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23010",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230010,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230011] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23011",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230011,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230012] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23012",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230012,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230013] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23013",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230013,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230014] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23014",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230014,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230015] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23015",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230015,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230016] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23016",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230016,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230017] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23017",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230017,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230018] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23018",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230018,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230019] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23019",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230019,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230020] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23020",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230020,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			6
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230021] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23021",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230021,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230022] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23022",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230022,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230023] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23023",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230023,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230024] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23024",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230024,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230025] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23025",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230025,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230026] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23026",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230026,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230027] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23027",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230027,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230028] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23028",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230028,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230029] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23029",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230029,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230030] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23030",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230030,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			11
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230601] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 800,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DVIDEO2301",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230601,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230602] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 800,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DVIDEO2302",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230602,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			12
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230101] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23001",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230101,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230102] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23002",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230102,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230103] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23003",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230103,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230104] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23004",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230104,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230105] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23005",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230105,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230106] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23006",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230106,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230107] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23007",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230107,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230108] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23008",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230108,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230109] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23009",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230109,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230110] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23010",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230110,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230111] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23011",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230111,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230112] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23012",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230112,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230113] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23013",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230113,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230114] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23014",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230114,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230115] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 104,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DHELLO23015",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230115,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230301] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 402,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DGIFTFEEDBACK2301",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230301,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230302] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 402,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DGIFTFEEDBACK2302",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230302,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230303] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 402,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DGIFTFEEDBACK2303",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230303,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230304] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 402,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DGIFTFEEDBACK2304",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230304,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230510] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 700,
+		bgm = "",
+		performance_type = 1,
+		story = "DormLvPerformance2301",
+		char_id = 10710,
+		extend_loading = 1,
+		id = 230510,
+		action_type = "sit",
+		trigger_config = {
+			23
+		},
+		unlock = {
+			1,
+			10710,
+			4
+		}
+	}
+end)()
+(function ()
+	pg.base.dorm3d_dialogue_group[230511] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 600,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3TIMELINE23001",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230511,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			4
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230520] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 700,
+		bgm = "",
+		performance_type = 1,
+		story = "DormLvPerformance2302",
+		char_id = 10710,
+		extend_loading = 1,
+		id = 230520,
+		action_type = "sit",
+		trigger_config = {
+			23
+		},
+		unlock = {
+			1,
+			10710,
+			8
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230521] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 600,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3TIMELINE23002",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230521,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			8
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230530] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 700,
+		bgm = "",
+		performance_type = 1,
+		story = "DormLvPerformance2303",
+		char_id = 10710,
+		extend_loading = 1,
+		id = 230530,
+		action_type = "sit",
+		trigger_config = {
+			23
+		},
+		unlock = {
+			1,
+			10710,
+			12
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230531] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 600,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3TIMELINE23003",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230531,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			12
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230541] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 700,
+		bgm = "",
+		performance_type = 1,
+		story = "DormLvPerformance2304",
+		char_id = 10710,
+		extend_loading = 1,
+		id = 230541,
+		action_type = "sit",
+		trigger_config = {
+			23
+		},
+		unlock = {
+			3,
+			1071001
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230542] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 600,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DGIFTAVG23041",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230542,
+		action_type = "sit",
+		unlock = {
+			3,
+			1071001
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230543] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 600,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3TIMELINE23004",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230543,
+		action_type = "sit",
+		unlock = {
+			3,
+			1071001
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230201] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23001",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230201,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230202] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23002",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230202,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230203] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23003",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230203,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230204] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23004",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230204,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230205] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23005",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230205,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230206] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23006",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230206,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230207] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23007",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230207,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230208] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23008",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230208,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230209] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23009",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230209,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230210] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23010",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230210,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230211] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23011",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230211,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230212] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23012",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230212,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230220] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23020",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230220,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230221] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23021",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230221,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230222] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23022",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230222,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230223] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23023",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230223,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230224] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23024",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230224,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230225] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23025",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230225,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230226] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23026",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230226,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230227] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23027",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230227,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230228] = {
+		reward = 0,
+		room_id = 23,
+		trigger_area = "",
+		type = 500,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DTOUCH23028",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230228,
+		action_type = "sit",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230051] = {
+		reward = 0,
+		room_id = 26,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23051",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230051,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230052] = {
+		reward = 0,
+		room_id = 26,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23052",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230052,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230053] = {
+		reward = 0,
+		room_id = 26,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23053",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230053,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230054] = {
+		reward = 0,
+		room_id = 26,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23054",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230054,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
+			1
+		}
+	}
+	pg.base.dorm3d_dialogue_group[230055] = {
+		reward = 0,
+		room_id = 26,
+		trigger_area = "",
+		type = 200,
+		bgm = "",
+		trigger_config = "",
+		performance_type = 0,
+		story = "DORM3DDAILYCONVERSATION23055",
+		char_id = 10710,
+		extend_loading = 0,
+		id = 230055,
+		action_type = "stand",
+		unlock = {
+			1,
+			10710,
 			1
 		}
 	}

@@ -111,6 +111,8 @@ pg.item_data_frame.all = {
 	1014,
 	1015,
 	1016,
+	1017,
+	1018,
 	10001,
 	10002,
 	10003,
@@ -1091,6 +1093,24 @@ end)()
 		id = 1016,
 		time_limit_type = 0,
 		desc = "薔薇色のステンガラスが闇に輝く。絢爛なる光が影とアーチの頂きに溶け合い、一つとなる。 \n「交流宿舎」でインプラカブルの親密度を上げると入手可能",
+		scene = {}
+	}
+	pg.base.item_data_frame[1017] = {
+		name = "海と空と",
+		gain_by = "",
+		time_second = 0,
+		id = 1017,
+		time_limit_type = 0,
+		desc = "海面をかすめて飛ぶ編隊。見慣れた海と空の景色の中で、二人の新しい思い出が重なっていく。",
+		scene = {}
+	}
+	pg.base.item_data_frame[1018] = {
+		name = "星と羽根と",
+		gain_by = "",
+		time_second = 0,
+		id = 1018,
+		time_limit_type = 0,
+		desc = "星くずと羽根飾りをあしらったフレーム。会う時の嬉しい気持ちを飾ってくれる。",
 		scene = {}
 	}
 	pg.base.item_data_frame[10001] = {

@@ -42,7 +42,11 @@ pg.dorm3d_recall.all = {
 	221,
 	222,
 	223,
-	224
+	224,
+	231,
+	232,
+	233,
+	234
 }
 pg.dorm3d_recall.get_id_list_by_story_id = {
 	[10010] = {
@@ -164,6 +168,18 @@ pg.dorm3d_recall.get_id_list_by_story_id = {
 	},
 	[220541] = {
 		224
+	},
+	[230510] = {
+		231
+	},
+	[230520] = {
+		232
+	},
+	[230530] = {
+		233
+	},
+	[230541] = {
+		234
 	}
 }
 pg.base = pg.base or {}
@@ -714,6 +730,61 @@ pg.base.dorm3d_recall = {}
 		unlock = {
 			3,
 			2070701
+		}
+	}
+	pg.base.dorm3d_recall[231] = {
+		story_id = 230510,
+		name = "受け止めた幸せ",
+		type = 1,
+		id = 231,
+		image = "recall_231",
+		unlock_text = "ヨークタウン親密度Lv4で解放",
+		desc = "急いで出迎えようとしたあまり、ヨークタウンはあなたの腕の中に飛び込む形に。もう少しだけこのままで。",
+		unlock = {
+			1,
+			10710,
+			4
+		}
+	}
+	pg.base.dorm3d_recall[232] = {
+		story_id = 230520,
+		name = "ラジオのメロディー",
+		type = 1,
+		id = 232,
+		image = "recall_232",
+		unlock_text = "ヨークタウン親密度Lv8で解放",
+		desc = "聴き慣れたメロディーがまたラジオから流れ出す。寄り添ったまま、この曲を最後まで聴いていよう。",
+		unlock = {
+			1,
+			10710,
+			8
+		}
+	}
+	pg.base.dorm3d_recall[233] = {
+		story_id = 230530,
+		name = "ベルが鳴った後で",
+		type = 1,
+		id = 233,
+		image = "recall_233",
+		unlock_text = "ヨークタウン親密度Lv12で解放",
+		desc = "電話の相手はすぐ後ろに立っていた。ヨークタウンをからかった「お仕置き」は一体どんなものになるだろう？",
+		unlock = {
+			1,
+			10710,
+			12
+		}
+	}
+	pg.base.dorm3d_recall[234] = {
+		story_id = 230541,
+		name = "温もりのマッサージ",
+		type = 1,
+		id = 234,
+		image = "recall_234",
+		unlock_text = "温もりのマッサージセットを贈ることで解放",
+		desc = "いつもお世話してくれるヨークタウンだが、今日はあなたに身を預けて、心置きなく甘えたいらしい。",
+		unlock = {
+			3,
+			1071001
 		}
 	}
 end)()

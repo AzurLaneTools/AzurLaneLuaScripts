@@ -53549,3 +53549,38 @@ _G.pg.base.gametip.carracing_minigame_own_rank = {
 _G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
 	tip = "12/24（木）メンテで開放"
 }
+
+
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip_readAll = {
+	tip = "前編ストーリー全部確認で開放"
+}
+
+
+_G.pg.base.gametip.main_buy_skin_give_gift_tip = {
+	tip = "対象着せ替え<color=#953D3A>$1</color>/$2着入手で誓いの指輪入手可能"
+}
+
+
+_G.pg.base.gametip.common_stop_remind = {
+	tip = "これ以上表\n示しません"
+}
+
+
+_G.pg.base.gametip.buy_skin_give_gift_title = {
+	tip = "聖夜の鈴音"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_chair = {
+	tip = "リビング"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_bed = {
+	tip = "寝室"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_table = {
+	tip = "ピアノ"
+}

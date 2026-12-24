@@ -49,34 +49,43 @@ end
 slot1.InitCri = function(slot0, slot1)
 	slot2 = GameObject.Find("CRIWARE")
 
-	slot2:AddComponent(typeof(CriWareMgr))
+	GetOrAddComponent(slot2, typeof(CriWareMgr))
 
 	slot0.criInitializer = slot2:GetComponent(typeof(CriWare.CriWareInitializer))
-	slot0.criInitializer.fileSystemConfig.numberOfLoaders = 128
-	slot0.criInitializer.manaConfig.numberOfDecoders = 128
-	slot0.criInitializer.atomConfig.useRandomSeedWithTime = true
-	slot0.criInitializer.DecrypterConfig.key = "621561580448882"
 
-	slot0.criInitializer:Initialize()
+	if not CriWare.CriWareInitializer.IsInitialized() then
+		slot0.criInitializer.fileSystemConfig.numberOfLoaders = 128
+		slot0.criInitializer.manaConfig.numberOfDecoders = 128
+		slot0.criInitializer.atomConfig.useRandomSeedWithTime = true
+		slot0.criInitializer.DecrypterConfig.key = "621561580448882"
 
-	slot0.criInst = CriWareMgr.Inst
+		slot0.criInitializer:Initialize()
+	end
 
-	slot0.criInst:Init(function ()
+	CriWareMgr.Inst:Init(function ()
+		if uv0.criInst == uv1 and not IsNil(uv0.bgmWaveAnalyzer) then
+			uv2()
+
+			return
+		end
+
+		uv0.criInst = uv1
+
 		uv0:ResetAllVolume()
 
-		slot0 = uv0.criInst:GetChannelData(uv1.C_VOICE)
+		slot0 = uv0.criInst:GetChannelData(uv3.C_VOICE)
 
-		uv0.criInst:CreateChannel(uv1.C_GALLERY_MUSIC, CriWareMgr.CRI_CHANNEL_TYPE.SINGLE)
+		uv0.criInst:CreateChannel(uv3.C_GALLERY_MUSIC, CriWareMgr.CRI_CHANNEL_TYPE.SINGLE)
 
-		uv0.criInst:GetChannelData(uv1.C_BGM).channelPlayer.loop = true
+		uv0.criInst:GetChannelData(uv3.C_BGM).channelPlayer.loop = true
 
-		uv0.criInst:CreateChannel(uv1.C_BATTLE_CV_EXTRA, CriWareMgr.CRI_CHANNEL_TYPE.SINGLE)
+		uv0.criInst:CreateChannel(uv3.C_BATTLE_CV_EXTRA, CriWareMgr.CRI_CHANNEL_TYPE.SINGLE)
 
-		uv0.criInst:GetChannelData(uv1.C_BATTLE_CV_EXTRA).channelPlayer.volume = 0.6
+		uv0.criInst:GetChannelData(uv3.C_BATTLE_CV_EXTRA).channelPlayer.volume = 0.6
 
-		uv0.criInst:CreateChannel(uv1.C_SE_LOOP, CriWareMgr.CRI_CHANNEL_TYPE.MULTI_NOT_REPEAT)
+		uv0.criInst:CreateChannel(uv3.C_SE_LOOP, CriWareMgr.CRI_CHANNEL_TYPE.MULTI_NOT_REPEAT)
 
-		uv0.criInst:GetChannelData(uv1.C_SE_LOOP).channelPlayer.loop = true
+		uv0.criInst:GetChannelData(uv3.C_SE_LOOP).channelPlayer.loop = true
 		uv0.bgmWaveAnalyzer = GetOrAddComponent(GameObject.Find("CRIWARE/C_BGM"), typeof(CriAtomWaveAnalyzer))
 
 		uv0.bgmWaveAnalyzer:Init()

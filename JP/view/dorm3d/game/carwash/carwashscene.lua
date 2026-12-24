@@ -33,6 +33,7 @@ slot0.loadingQueue = function(slot0)
 end
 
 slot0.preload = function(slot0, slot1)
+	slot0.dormLoader = Dorm3dLoader.New(slot0)
 	slot0.sceneInfo = {
 		{
 			name = "map_carwash_01",
@@ -43,12 +44,11 @@ slot0.preload = function(slot0, slot1)
 			path = "dorm3d/scenesres/scenes/carwash/carwash_gameplay_scene"
 		}
 	}
-	slot0.loader = AutoLoader.New()
-	slot0.hxHelper = Dorm3dHxHelper.New(slot0.loader)
+	slot0.hxHelper = Dorm3dHxHelper.New()
 
 	seriesAsync({
 		function (slot0)
-			uv0.hxHelper:LoadMaterials(uv0.contextData.groupId, slot0)
+			uv0.hxHelper:LoadMaterials(uv0.dormLoader, uv0.contextData.groupId, slot0)
 		end,
 		function (slot0)
 			slot1 = SceneOpMgr.Inst
@@ -66,15 +66,93 @@ slot0.preload = function(slot0, slot1)
 			end)
 		end,
 		function (slot0)
-			slot2 = uv0.loader
+			slot2 = uv0.dormLoader
 
-			slot2:GetPrefab(pg.dorm3d_carwash[uv0.contextData.groupId].character_prefab, "", function (slot0)
+			slot2:GetPrefab(pg.dorm3d_carwash[uv0.contextData.groupId].character_prefab, "", true, function (slot0)
 				uv0.ladyGO = slot0
 
 				uv1()
 			end)
+		end,
+		function (slot0)
+			uv0.extraProps = {}
+
+			if #uv0:CollectExtraPropABPaths() == 0 then
+				slot0()
+
+				return
+			end
+
+			parallelAsync(underscore.map(slot1, function (slot0)
+				return function (slot0)
+					slot1 = uv0.dormLoader
+
+					slot1:GetPrefab(uv1, "", true, function (slot0)
+						setActive(slot0, false)
+
+						slot1 = slot0:GetComponent(typeof(Animator)) or slot0:GetComponentInChildren(typeof(Animator), true)
+
+						assert(slot1, "CarWash extra prop Animator not found: " .. tostring(uv0))
+
+						uv1.extraProps[uv0] = {
+							ab = uv0,
+							go = slot0,
+							tf = slot0.transform,
+							animator = slot1
+						}
+
+						uv2()
+					end)
+				end
+			end), slot0)
 		end
 	}, slot1)
+end
+
+slot0.CollectExtraPropABPaths = function(slot0)
+	slot2 = {}
+	slot3 = {}
+
+	slot4 = function(slot0)
+		if type(slot0) ~= "table" or not slot0[1] or slot0[1] == "" then
+			return
+		end
+
+		if not uv0[slot0[1]] then
+			uv0[slot1] = true
+
+			table.insert(uv1, slot1)
+		end
+	end
+
+	slot5 = {}
+	slot6 = ipairs
+	slot7 = pg.dorm3d_carwash[slot0.contextData.groupId].pos or {}
+
+	for slot9, slot10 in slot6(slot7) do
+		table.insert(slot5, slot10)
+	end
+
+	if slot1.pos_phase2 and slot1.pos_phase2 ~= 0 then
+		table.insert(slot5, slot1.pos_phase2)
+	end
+
+	for slot9, slot10 in ipairs(slot5) do
+		if pg.dorm3d_carwash_pos[slot10] then
+			slot4(slot11.extra_item)
+
+			slot12 = ipairs
+			slot13 = slot11.fury_anim or {}
+
+			for slot15, slot16 in slot12(slot13) do
+				if pg.dorm3d_carwash_animation[slot16] then
+					slot4(slot17.extra_item)
+				end
+			end
+		end
+	end
+
+	return slot2
 end
 
 slot0.willExit = function(slot0)
@@ -86,9 +164,9 @@ slot0.willExit = function(slot0)
 		slot0.updateHandler = nil
 	end
 
-	slot1 = slot0.loader
+	slot1 = slot0.dormLoader
 
-	slot1:Clear()
+	slot1:Dispose()
 
 	slot0.hxHelper = nil
 

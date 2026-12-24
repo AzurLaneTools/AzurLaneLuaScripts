@@ -388,6 +388,11 @@ pg.dorm3d_camera_anim_template.all = {
 	26008,
 	26009,
 	26010,
+	26011,
+	26012,
+	26013,
+	26014,
+	26015,
 	22001,
 	22002,
 	22003,
@@ -421,7 +426,43 @@ pg.dorm3d_camera_anim_template.all = {
 	22404,
 	22405,
 	22406,
-	22407
+	22407,
+	23001,
+	23002,
+	23003,
+	23004,
+	23005,
+	23006,
+	23007,
+	23008,
+	23009,
+	23010,
+	23011,
+	23012,
+	23013,
+	23014,
+	23015,
+	23016,
+	23017,
+	23018,
+	23101,
+	23102,
+	23103,
+	23104,
+	23201,
+	23202,
+	23203,
+	23204,
+	23301,
+	23302,
+	23303,
+	23304,
+	23401,
+	23402,
+	23403,
+	23404,
+	23405,
+	23406
 }
 pg.dorm3d_camera_anim_template.get_id_list_by_furniture_id = {
 	[0] = {
@@ -574,6 +615,11 @@ pg.dorm3d_camera_anim_template.get_id_list_by_furniture_id = {
 		26008,
 		26009,
 		26010,
+		26011,
+		26012,
+		26013,
+		26014,
+		26015,
 		22001,
 		22002,
 		22003,
@@ -588,7 +634,25 @@ pg.dorm3d_camera_anim_template.get_id_list_by_furniture_id = {
 		22012,
 		22013,
 		22014,
-		22015
+		22015,
+		23001,
+		23002,
+		23003,
+		23004,
+		23005,
+		23006,
+		23007,
+		23008,
+		23009,
+		23010,
+		23011,
+		23012,
+		23013,
+		23014,
+		23015,
+		23016,
+		23017,
+		23018
 	},
 	{
 		1201,
@@ -942,6 +1006,32 @@ pg.dorm3d_camera_anim_template.get_id_list_by_furniture_id = {
 		22405,
 		22406,
 		22407
+	},
+	[2301] = {
+		23101,
+		23102,
+		23103,
+		23104
+	},
+	[2302] = {
+		23201,
+		23202,
+		23203,
+		23204
+	},
+	[2303] = {
+		23301,
+		23302,
+		23303,
+		23304
+	},
+	[2361] = {
+		23401,
+		23402,
+		23403,
+		23404,
+		23405,
+		23406
 	}
 }
 pg.base = pg.base or {}
@@ -8956,6 +9046,96 @@ end)()
 		hide_scene_item = "",
 		enter_scene_anim = ""
 	}
+	pg.base.dorm3d_camera_anim_template[26011] = {
+		anim_time = 0,
+		finish_anim = 26011,
+		pre_anim = 0,
+		state = "Idle",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "待機",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26011,
+		icon = "camera_action2",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26012] = {
+		anim_time = 5.533,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_doubt_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "疑問",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26012,
+		icon = "camera_action1",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26013] = {
+		anim_time = 6.433,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_talk_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "お喋り",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26013,
+		icon = "camera_action8",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26014] = {
+		anim_time = 7.467,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_peace_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "嬉しい",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26014,
+		icon = "camera_action2",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[26015] = {
+		anim_time = 5.667,
+		finish_anim = 26011,
+		pre_anim = 26011,
+		state = "GGX_think_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "考え事",
+		zone = "",
+		staypoint = "",
+		room = 26,
+		enter_extra_item = "",
+		id = 26015,
+		icon = "camera_action3",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
 	pg.base.dorm3d_camera_anim_template[22001] = {
 		anim_time = 0,
 		finish_anim = 22001,
@@ -9136,6 +9316,8 @@ end)()
 		hide_scene_item = "",
 		enter_scene_anim = ""
 	}
+end)()
+(function ()
 	pg.base.dorm3d_camera_anim_template[22011] = {
 		anim_time = 6.933,
 		finish_anim = 22001,
@@ -9226,8 +9408,6 @@ end)()
 		hide_scene_item = "",
 		enter_scene_anim = ""
 	}
-end)()
-(function ()
 	pg.base.dorm3d_camera_anim_template[22101] = {
 		anim_time = 0,
 		finish_anim = 22101,
@@ -9703,6 +9883,702 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/chamber/pre_db_yuanchou01_chamber02_0",
 			"no_bake_pay_prop/chamber/pre_db_yuanchou01_chamber02_0_night"
+		}
+	}
+	pg.base.dorm3d_camera_anim_template[23001] = {
+		anim_time = 0,
+		finish_anim = 23001,
+		pre_anim = 0,
+		state = "Idle",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "待機",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23001,
+		icon = "camera_action2",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23002] = {
+		anim_time = 10,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "nod_01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "頷く",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23002,
+		icon = "camera_action7",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23003] = {
+		anim_time = 13.167,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "shake_01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "頭を振る",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23003,
+		icon = "camera_action12",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23004] = {
+		anim_time = 5.1,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "doubt_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "疑問",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23004,
+		icon = "camera_action1",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23005] = {
+		anim_time = 7.433,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "hello_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "挨拶",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23005,
+		icon = "camera_action5",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23006] = {
+		anim_time = 5.9,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "happy_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "嬉しい",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23006,
+		icon = "camera_action6",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23007] = {
+		anim_time = 8.1,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "excited_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "喜び",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23007,
+		icon = "camera_action7",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23008] = {
+		anim_time = 6,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "talk_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "お喋り",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23008,
+		icon = "camera_action8",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23009] = {
+		anim_time = 7.8,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "hug_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "ハグ",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23009,
+		icon = "camera_action9",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23010] = {
+		anim_time = 8,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "anger_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "怒る",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23010,
+		icon = "camera_action5",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23011] = {
+		anim_time = 10.733,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "talk_02-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "説明",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23011,
+		icon = "camera_action11",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23012] = {
+		anim_time = 4.6,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "think_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "考え事",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23012,
+		icon = "camera_action3",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23013] = {
+		anim_time = 5.333,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "expect_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "失敗",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23013,
+		icon = "camera_action11",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23014] = {
+		anim_time = 6.433,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "shy_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "照れ",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23014,
+		icon = "camera_action11",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23015] = {
+		anim_time = 6.967,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "peace_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "平静",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23015,
+		icon = "camera_action2",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23016] = {
+		anim_time = 6,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "amazed_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "驚き",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23016,
+		icon = "camera_action5",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23017] = {
+		anim_time = 5.7,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "panic_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "慌て",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23017,
+		icon = "camera_action14",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23018] = {
+		anim_time = 5.233,
+		finish_anim = 23001,
+		pre_anim = 23001,
+		state = "dizzy_01-start",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 0,
+		desc = "めまい",
+		zone = "",
+		staypoint = "",
+		room = 23,
+		enter_extra_item = "",
+		id = 23018,
+		icon = "camera_action10",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23101] = {
+		anim_time = 0,
+		finish_anim = 23101,
+		pre_anim = 0,
+		state = "IK_bed01_idle01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2301,
+		desc = "待機",
+		zone = "23001",
+		staypoint = "Pos900110",
+		room = 23,
+		enter_extra_item = "",
+		id = 23101,
+		icon = "camera_action13",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23102] = {
+		anim_time = 17.8,
+		finish_anim = 23101,
+		pre_anim = 23101,
+		state = "IK_bed01_idle01_fb01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2301,
+		desc = "嬉しい",
+		zone = "23001",
+		staypoint = "Pos900110",
+		room = 23,
+		enter_extra_item = "",
+		id = 23102,
+		icon = "camera_action14",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23103] = {
+		anim_time = 13.267,
+		finish_anim = 23101,
+		pre_anim = 23101,
+		state = "IK_bed01_idle01_fb02",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2301,
+		desc = "誘い",
+		zone = "23001",
+		staypoint = "Pos900110",
+		room = 23,
+		enter_extra_item = "",
+		id = 23103,
+		icon = "camera_action15",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23104] = {
+		anim_time = 16.233,
+		finish_anim = 23101,
+		pre_anim = 23101,
+		state = "IK_bed01_idle01_fb03",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2301,
+		desc = "照れ",
+		zone = "23001",
+		staypoint = "Pos900110",
+		room = 23,
+		enter_extra_item = "",
+		id = 23104,
+		icon = "camera_action16",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23201] = {
+		anim_time = 0,
+		finish_anim = 23201,
+		pre_anim = 0,
+		state = "IK_piano01_idle01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2302,
+		desc = "待機",
+		zone = "23002",
+		staypoint = "Pos900310",
+		room = 23,
+		enter_extra_item = "",
+		id = 23201,
+		icon = "camera_action17",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23202] = {
+		anim_time = 22.133,
+		finish_anim = 23201,
+		pre_anim = 23201,
+		state = "IK_piano01_idle01_fb01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2302,
+		desc = "質問",
+		zone = "23002",
+		staypoint = "Pos900310",
+		room = 23,
+		enter_extra_item = "",
+		id = 23202,
+		icon = "camera_action18",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23203] = {
+		anim_time = 11.767,
+		finish_anim = 23201,
+		pre_anim = 23201,
+		state = "IK_piano01_idle01_fb02",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2302,
+		desc = "誘い",
+		zone = "23002",
+		staypoint = "Pos900310",
+		room = 23,
+		enter_extra_item = "",
+		id = 23203,
+		icon = "camera_action19",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23204] = {
+		anim_time = 26.233,
+		finish_anim = 23201,
+		pre_anim = 23201,
+		state = "IK_piano01_idle01_fb03",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2302,
+		desc = "のんびり",
+		zone = "23002",
+		staypoint = "Pos900310",
+		room = 23,
+		enter_extra_item = "",
+		id = 23204,
+		icon = "camera_action20",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23301] = {
+		anim_time = 0,
+		finish_anim = 23301,
+		pre_anim = 0,
+		state = "IK_living01_idle01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2303,
+		desc = "待機",
+		zone = "23003",
+		staypoint = "Pos900210",
+		room = 23,
+		enter_extra_item = "",
+		id = 23301,
+		icon = "camera_action13",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23302] = {
+		anim_time = 13.667,
+		finish_anim = 23301,
+		pre_anim = 23301,
+		state = "IK_living01_idle01_fb01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2303,
+		desc = "目を擦る",
+		zone = "23003",
+		staypoint = "Pos900210",
+		room = 23,
+		enter_extra_item = "",
+		id = 23302,
+		icon = "camera_action14",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23303] = {
+		anim_time = 16.5,
+		finish_anim = 23301,
+		pre_anim = 23301,
+		state = "IK_living01_idle01_fb02",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2303,
+		desc = "のんびり",
+		zone = "23003",
+		staypoint = "Pos900210",
+		room = 23,
+		enter_extra_item = "",
+		id = 23303,
+		icon = "camera_action15",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23304] = {
+		anim_time = 14.333,
+		finish_anim = 23301,
+		pre_anim = 23301,
+		state = "IK_living01_idle01_fb03",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2303,
+		desc = "誘い",
+		zone = "23003",
+		staypoint = "Pos900210",
+		room = 23,
+		enter_extra_item = "",
+		id = 23304,
+		icon = "camera_action16",
+		hide_scene_item = "",
+		enter_scene_anim = ""
+	}
+	pg.base.dorm3d_camera_anim_template[23401] = {
+		anim_time = 0,
+		finish_anim = 23401,
+		pre_anim = 0,
+		state = "FFIK_closet01_idle01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2361,
+		desc = "待機",
+		zone = "23001",
+		staypoint = "Pos900410",
+		room = 23,
+		enter_extra_item = "",
+		id = 23401,
+		icon = "camera_action13",
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_CG"
+			}
+		},
+		hide_scene_item = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0",
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night"
+		}
+	}
+	pg.base.dorm3d_camera_anim_template[23402] = {
+		anim_time = 27.367,
+		finish_anim = 23401,
+		pre_anim = 23401,
+		state = "FFIK_closet01_idle01_fb01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2361,
+		desc = "足上げ",
+		zone = "23001",
+		staypoint = "Pos900410",
+		room = 23,
+		enter_extra_item = "",
+		id = 23402,
+		icon = "camera_action20",
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_fb01_CG"
+			}
+		},
+		hide_scene_item = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0",
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night"
+		}
+	}
+	pg.base.dorm3d_camera_anim_template[23403] = {
+		anim_time = 23.1,
+		finish_anim = 23401,
+		pre_anim = 23401,
+		state = "FFIK_closet01_idle01_fb02",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2361,
+		desc = "確認",
+		zone = "23001",
+		staypoint = "Pos900410",
+		room = 23,
+		enter_extra_item = "",
+		id = 23403,
+		icon = "camera_action21",
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_fb02_CG"
+			}
+		},
+		hide_scene_item = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0",
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night"
+		}
+	}
+	pg.base.dorm3d_camera_anim_template[23404] = {
+		anim_time = 0,
+		finish_anim = 23404,
+		pre_anim = 0,
+		state = "FFIK_closet01_idle02",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2361,
+		desc = "待機",
+		zone = "23001",
+		staypoint = "Pos900430",
+		room = 23,
+		enter_extra_item = "",
+		id = 23404,
+		icon = "camera_action2",
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_CG"
+			}
+		},
+		hide_scene_item = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0",
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night"
+		}
+	}
+	pg.base.dorm3d_camera_anim_template[23405] = {
+		anim_time = 20.633,
+		finish_anim = 23404,
+		pre_anim = 23404,
+		state = "FFIK_closet01_idle02_fb01",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2361,
+		desc = "思案",
+		zone = "23001",
+		staypoint = "Pos900430",
+		room = 23,
+		enter_extra_item = "",
+		id = 23405,
+		icon = "camera_action11",
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_fb01_CG"
+			}
+		},
+		hide_scene_item = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0",
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night"
+		}
+	}
+	pg.base.dorm3d_camera_anim_template[23406] = {
+		anim_time = 22.667,
+		finish_anim = 23404,
+		pre_anim = 23404,
+		state = "FFIK_closet01_idle02_fb02",
+		unlock = "",
+		ship_group = 10710,
+		furniture_id = 2361,
+		desc = "質問",
+		zone = "23001",
+		staypoint = "Pos900430",
+		room = 23,
+		enter_extra_item = "",
+		id = 23406,
+		icon = "camera_action12",
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_fb02_CG"
+			}
+		},
+		hide_scene_item = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0",
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night"
 		}
 	}
 end)()

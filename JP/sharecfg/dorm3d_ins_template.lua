@@ -17,13 +17,19 @@ pg.dorm3d_ins_template.all = {
 	79902201,
 	79902202,
 	20707201,
-	20707202
+	20707202,
+	10710201,
+	10710202
 }
 pg.dorm3d_ins_template.get_id_list_by_ship_group = {
 	[10517] = {
 		10517201,
 		10517202,
 		10517203
+	},
+	[10710] = {
+		10710201,
+		10710202
 	},
 	[19903] = {
 		19903201,
@@ -279,6 +285,36 @@ pg.base.dorm3d_ins_template = {}
 		discuss = {
 			29,
 			30
+		}
+	}
+	pg.base.dorm3d_ins_template[10710201] = {
+		ship_group = 10710,
+		name = "Yorktown",
+		sculpture = "yuekechengII",
+		picture = "Ins_107101",
+		message = "yuekechengII_1",
+		background = "ins_199032_bg",
+		id = 10710201,
+		group_id = 1,
+		npc_discuss = "",
+		discuss = {
+			31,
+			32
+		}
+	}
+	pg.base.dorm3d_ins_template[10710202] = {
+		ship_group = 10710,
+		name = "Yorktown",
+		sculpture = "yuekechengII",
+		picture = "Ins_107102",
+		message = "yuekechengII_2",
+		background = "ins_199032_bg",
+		id = 10710202,
+		group_id = 1,
+		npc_discuss = "",
+		discuss = {
+			33,
+			34
 		}
 	}
 end)()

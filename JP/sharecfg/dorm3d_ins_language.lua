@@ -77,7 +77,17 @@ pg.dorm3d_ins_language.all = {
 	"yuanchou_2_1",
 	"yuanchou_2_1_1",
 	"yuanchou_2_2",
-	"yuanchou_2_2_1"
+	"yuanchou_2_2_1",
+	"yuekechengII_1",
+	"yuekechengII_1_1",
+	"yuekechengII_1_1_1",
+	"yuekechengII_1_2",
+	"yuekechengII_1_2_1",
+	"yuekechengII_2",
+	"yuekechengII_2_1",
+	"yuekechengII_2_1_1",
+	"yuekechengII_2_2",
+	"yuekechengII_2_2_1"
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_language = {}
@@ -456,6 +466,56 @@ pg.base.dorm3d_ins_language = {}
 	pg.base.dorm3d_ins_language.yuanchou_2_2_1 = {
 		value = "指揮官のために一杯取っておいたの、早く味見しに来てちょうだい♪",
 		key = "yuanchou_2_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1 = {
+		value = "新しいお花を変えたし、紅茶もちょうどいい温度…いつもと変わらない昼下がりのはずなのに、向かいの席が空いていると……どこか物足りない……",
+		key = "yuekechengII_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_1 = {
+		value = "――もう一杯は自分のために用意してくれたの？",
+		key = "yuekechengII_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_1_1 = {
+		value = "ふふふ、はじめから指揮官様のために用意していたものよ",
+		key = "yuekechengII_1_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_2 = {
+		value = "――待ってる感じ？",
+		key = "yuekechengII_1_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_2_1 = {
+		value = "……そんなにわかりやすかったかしら…？指揮官様にはバレバレね。じゃあ早く来て？",
+		key = "yuekechengII_1_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2 = {
+		value = "窓辺の風が心地いい。本も区切りのいいところまで読めた。こんな午後に……隣に寄りかからせてくれる人がいたら……",
+		key = "yuekechengII_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_1 = {
+		value = "――今日も寄りかかってもいいんじゃない？",
+		key = "yuekechengII_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_1_1 = {
+		value = "指揮官様、ありがとう。じゃあ絶対に来てね？私の隣も空いてるし、ブランケットも準備してるから",
+		key = "yuekechengII_2_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_2 = {
+		value = "――風邪をひかないようにね",
+		key = "yuekechengII_2_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_2_1 = {
+		value = "ええ。でも指揮官様がいてくれたら、私はずっと寄りかかってるでしょうし、風邪なんて引かないと思うわ",
+		key = "yuekechengII_2_2_1",
 		is_active = "0"
 	}
 end)()

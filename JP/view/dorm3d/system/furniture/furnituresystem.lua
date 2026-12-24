@@ -15,6 +15,8 @@ slot0.OnInit = function(slot0)
 	slot0.slotDict = {}
 	slot0.displaySlots = nil
 	slot0.slotTriggers = {}
+	slot0.cancelSlotLoads = {}
+	slot0.slotLoadedRequests = {}
 	slot0.artSceneChanging = false
 
 	slot0:InitSlots()
@@ -119,28 +121,30 @@ slot0.RefreshSlots = function(slot0, slot1, slot2)
 	slot6 = slot0:GetLoader()
 
 	slot0:Emit(Dorm3dRoomTemplateScene.SHOW_BLOCK)
+	slot0:CancelSlotLoads()
+
+	slot7 = false
+
 	table.ParallelIpairsAsync(slot1:GetSlots(), function (slot0, slot1, slot2)
 		if not uv0.slotDict[slot1:GetConfigID()] then
 			return slot2()
 		end
 
-		slot6 = _.detect(uv1, function (slot0)
-			return slot0:GetSlotID() == uv0
-		end) and slot5:GetModel(uv0:GetTimeIndex()) or false
 		slot7 = slot4.model
-		slot4.displayModelName = slot6
-		slot4.furnitureId = slot5 and slot5:GetConfigID()
 
 		slot8 = function(slot0)
-			if uv0 then
-				setActive(uv0, uv1 == "")
+			uv0.displayModelName = uv1
+			uv0.furnitureId = uv2 and uv2:GetConfigID()
+
+			if uv3 then
+				setActive(uv3, uv1 == "")
 			end
 
-			table.Foreach(uv2.sceneHides or {}, function (slot0, slot1)
+			table.Foreach(uv0.sceneHides or {}, function (slot0, slot1)
 				setActive(slot1.trans, slot1.visible)
 			end)
 
-			uv2.sceneHides = {}
+			uv0.sceneHides = {}
 
 			if not slot0 then
 				return
@@ -161,31 +165,76 @@ slot0.RefreshSlots = function(slot0, slot1, slot2)
 			end
 		end
 
-		if slot6 == false or slot6 == "" then
-			uv3:ClearRequest("slot_" .. slot3)
+		if (_.detect(uv1, function (slot0)
+			return slot0:GetSlotID() == uv0
+		end) and slot5:GetModel(uv0:GetTimeIndex()) or false) == false or slot6 == "" then
+			uv0:CancelSlotRequest(uv0.slotLoadedRequests, slot3)
+
+			slot4.loadedModel = nil
+
 			slot8()
 
 			return slot2()
 		end
 
 		slot9 = slot4.trans
+		slot11 = nil
+		slot11 = uv3:GetPrefab("dorm3d/furniture/prefabs/" .. slot6, "", true, function (slot0, slot1)
+			uv0 = true
+			uv1.cancelSlotLoads[uv2] = nil
 
-		if uv3:GetLoadingRP("slot_" .. slot3) then
-			uv0:Emit(Dorm3dRoomTemplateScene.HIDE_BLOCK)
+			uv1:CancelSlotRequest(uv1.slotLoadedRequests, uv2)
+
+			uv1.slotLoadedRequests[uv2] = slot1
+
+			setParent(slot0, uv3)
+
+			uv4.loadedModel = tf(slot0)
+
+			uv5(uv6)
+			uv7()
+		end)
+
+		if not false then
+			uv0.cancelSlotLoads[slot3] = function ()
+				uv0 = true
+
+				uv1:CancelRequest(uv2)
+				uv3()
+			end
 		end
-
-		uv3:GetPrefabBYStopLoading("dorm3d/furniture/prefabs/" .. slot6, "", function (slot0)
-			assert(slot0)
-			setParent(slot0, uv0)
-			uv1(uv2)
-			uv3()
-		end, "slot_" .. slot3)
 	end, function ()
 		uv0:Emit(Dorm3dRoomTemplateScene.HIDE_BLOCK)
-		existCall(uv1)
+
+		if uv1 then
+			return
+		end
+
+		existCall(uv2)
 		warning("RefreshSlots", "Done")
-		uv0:Emit(uv2.REFRESH_DONE)
+		uv0:Emit(uv3.REFRESH_DONE)
 	end)
+end
+
+slot0.CancelSlotLoads = function(slot0)
+	slot1 = pairs
+	slot2 = slot0.cancelSlotLoads or {}
+
+	for slot4, slot5 in slot1(slot2) do
+		slot0.cancelSlotLoads[slot4] = nil
+
+		slot5()
+	end
+end
+
+slot0.CancelSlotRequest = function(slot0, slot1, slot2)
+	if not slot1[slot2] then
+		return
+	end
+
+	slot1[slot2] = nil
+
+	slot0:GetLoader():CancelRequest(slot3)
 end
 
 slot0.RefreshSlotsDefault = function(slot0, slot1)
@@ -230,6 +279,18 @@ slot0.GetSlotByID = function(slot0, slot1)
 	assert(slot0.isInitialized, "FurnitureSystem is not initialized")
 
 	return slot0.displaySlots and slot0.displaySlots[slot1] and slot0.displaySlots[slot1].trans
+end
+
+slot0.GetFurnitureRoot = function(slot0, slot1)
+	for slot5, slot6 in pairs(slot0.slotDict) do
+		if slot6.furnitureId == slot1 then
+			if slot6.displayModelName == "" then
+				return slot6.model
+			end
+
+			return slot6.loadedModel
+		end
+	end
 end
 
 slot0.HideFurnitureSlots = function(slot0)
@@ -297,6 +358,8 @@ slot0.UpdateDisplaySlots = function(slot0, slot1)
 end
 
 slot0.OnDispose = function(slot0)
+	slot0:CancelSlotLoads()
+
 	slot1 = pairs
 	slot2 = slot0.slotTriggers or {}
 

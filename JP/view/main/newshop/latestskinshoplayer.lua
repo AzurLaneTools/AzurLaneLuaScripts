@@ -229,6 +229,10 @@ slot0.init = function(slot0)
 	slot0.showOwnBtn = slot0.adapt:Find("bottom/showOwnBtn")
 	slot0.filterBtn = slot0.adapt:Find("bottom/filterBtn")
 	slot0.search = slot0.adapt:Find("bottom/search")
+	slot0.buySkinGiveGiftTag = slot0.adapt:Find("bottom/buy_skin_give_gift_tag")
+
+	setActive(slot0.buySkinGiveGiftTag, false)
+
 	slot0.scrollrect = slot0.adapt:Find("bottom/scroll/content"):GetComponent("LScrollRect")
 	slot0.sdTg = slot0.adapt:Find("right/sdTg")
 	slot0.hideUITg = slot0.adapt:Find("right/hideUITg")
@@ -975,6 +979,7 @@ slot0.RefreshMainView = function(slot0, slot1)
 	slot0:SwitchPreview(slot1, slot0.isPreviewFurniture)
 	slot0:FlushPaintingToggle(slot1)
 	slot0:FlushTag()
+	slot0:FlushBuySkinGiveGiftTag()
 	slot0:FlushBG(slot1)
 	slot0:FlushPainting(slot1)
 	slot0:FlushPrice(slot1)
@@ -983,6 +988,29 @@ slot0.RefreshMainView = function(slot0, slot1)
 	setActive(slot0.npcFlag, slot0.shipSkin:AvailableForNpc())
 
 	slot0.showingCommodity = slot1
+end
+
+slot0.FlushBuySkinGiveGiftTag = function(slot0)
+	if slot0.mode ~= uv0.MODE_OVERVIEW then
+		setActive(slot0.buySkinGiveGiftTag, false)
+
+		return
+	end
+
+	slot1 = false
+	slot5 = ActivityConst.ACTIVITY_TYPE_BUY_SKIN_GIVE_GIFT
+
+	for slot5, slot6 in ipairs(getProxy(ActivityProxy):getActivitiesByType(slot5)) do
+		if slot0.skinId and slot6:ShouldShowSkinTag(slot0.skinId) then
+			slot1 = true
+
+			setText(slot0.buySkinGiveGiftTag:Find("Text"), i18n("main_buy_skin_give_gift_tip", slot6:GetOwnedSkinCount(), slot6:GetTargetCount()))
+
+			break
+		end
+	end
+
+	setActive(slot0.buySkinGiveGiftTag, slot1)
 end
 
 slot0.FlushChangeSkin = function(slot0, slot1)

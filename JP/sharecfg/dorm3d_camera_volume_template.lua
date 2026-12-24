@@ -22,7 +22,7 @@ pg.base.dorm3d_camera_volume_template = {}
 		unlock = {}
 	}
 	pg.base.dorm3d_camera_volume_template[3] = {
-		unlock_text = "親愛度Lv9で開放",
+		unlock_text = "シリアス親密度Lv9で解放",
 		name = "トワイライト",
 		volume = "dusk_volume",
 		id = 3,
@@ -36,7 +36,7 @@ pg.base.dorm3d_camera_volume_template = {}
 		}
 	}
 	pg.base.dorm3d_camera_volume_template[4] = {
-		unlock_text = "親愛度Lv13で開放",
+		unlock_text = "シリアス親密度Lv13で解放",
 		name = "ソフトライト",
 		volume = "soft_volume",
 		id = 4,

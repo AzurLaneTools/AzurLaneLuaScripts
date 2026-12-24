@@ -681,6 +681,11 @@ pg.activity_ins_template.all = {
 	686,
 	687,
 	688,
+	689,
+	690,
+	691,
+	692,
+	693,
 	20001,
 	20002,
 	20003,
@@ -699,7 +704,8 @@ pg.activity_ins_template.all = {
 	20016,
 	20017,
 	20018,
-	20019
+	20019,
+	20020
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_template = {}
@@ -29411,19 +29417,159 @@ end)()
 		time_persist = {},
 		npc_discuss_persist = {}
 	}
+	pg.base.activity_ins_template[689] = {
+		ship_group = 29906,
+		name = "Duncan",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "dengken",
+		id = 689,
+		group_id = 689,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
+			},
+			{
+				16,
+				0,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[690] = {
+		ship_group = 39908,
+		name = "Takahashi",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "gaoliang",
+		id = 690,
+		group_id = 690,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				25
+			},
+			{
+				11,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[691] = {
+		ship_group = 89905,
+		name = "Orage",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "baofengyu",
+		id = 691,
+		group_id = 691,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				26
+			},
+			{
+				10,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[692] = {
+		ship_group = 49911,
+		name = "Max Immelmann",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "makesi",
+		id = 692,
+		group_id = 692,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				27
+			},
+			{
+				18,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[693] = {
+		ship_group = 129901,
+		name = "Valparaíso",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "waerpalaisuo",
+		id = 693,
+		group_id = 693,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				28
+			},
+			{
+				10,
+				17,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
 	pg.base.activity_ins_template[20001] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260326JP_OA4bigldklYOjgVP5SyeJa.png",
 		title = "饅頭ニュースのフォローお願いします！",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20001",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20001,
 		group_id = 20001,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260326JP_OA4small8EQug8e3sX1bYtqN.png",
 		time = {
 			{
 				2026,
@@ -29436,22 +29582,49 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				3,
+				26
+			},
+			{
+				13,
+				0,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100001,
+			100004,
+			100006,
+			100007,
+			100008,
+			100009,
+			100010,
+			100011,
+			100013,
+			100014,
+			100015,
+			100016,
+			100018,
+			100019,
+			100020
+		}
 	}
 	pg.base.activity_ins_template[20002] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260326_OA2bigMMwdfawHI7buhdmj.png",
 		title = "「母港ニュース」サラトガ映画製作所に新技術導入",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20002",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20002,
 		group_id = 20002,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260326_OA2smallzjwgEh1GPcCiOpgZ.png",
 		time = {
 			{
 				2026,
@@ -29464,22 +29637,43 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				3,
+				26
+			},
+			{
+				13,
+				5,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100034,
+			100035,
+			100037,
+			100038,
+			100039,
+			100040,
+			100042,
+			100044,
+			100046
+		}
 	}
 	pg.base.activity_ins_template[20003] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260409_OA5bigBXL6ARzz6bGlGjjD.png",
 		title = "「母港物語」いよいよクライマックス！指揮官の常駐スポットNo.1を探れ！撫順の奇妙な大冒険（1）",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20003",
+		is_active = 0,
 		official_type = 1,
 		sculpture = "",
 		id = 20003,
 		group_id = 20003,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260409_OA5smallspbhyPHdJ8DVP2ip.png",
 		time = {
 			{
 				2026,
@@ -29492,22 +29686,40 @@ end)()
 				17
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				4,
+				9
+			},
+			{
+				14,
+				0,
+				17
+			}
+		},
+		npc_discuss_persist = {
+			100066,
+			100068,
+			100071,
+			100074,
+			100078,
+			100083
+		}
 	}
 	pg.base.activity_ins_template[20004] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260417_OA6bigobP4JHtJyCjXOBfO.png",
 		title = "【母港ファッション】爽やかサマー、トレンドを先取り",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20004",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20004,
 		group_id = 20004,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260417_OA6small8rO4TfMdf28PDddb.png",
 		time = {
 			{
 				2026,
@@ -29520,22 +29732,40 @@ end)()
 				17
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				4,
+				17
+			},
+			{
+				11,
+				0,
+				17
+			}
+		},
+		npc_discuss_persist = {
+			100099,
+			100103,
+			100106,
+			100108,
+			100110,
+			100114
+		}
 	}
 	pg.base.activity_ins_template[20006] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260528_OA8bigi5sZESxn8ofVpPzn.png",
 		title = "「母港物語」新ロケーションが解禁！撫順の奇妙な大冒険（2）",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20006",
+		is_active = 0,
 		official_type = 1,
 		sculpture = "",
 		id = 20006,
 		group_id = 20006,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260528_OA8small5DjOEcf18Sk7CAo3.png",
 		time = {
 			{
 				2026,
@@ -29548,22 +29778,42 @@ end)()
 				17
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				5,
+				28
+			},
+			{
+				14,
+				0,
+				17
+			}
+		},
+		npc_discuss_persist = {
+			100167,
+			100168,
+			100170,
+			100171,
+			100175,
+			100179,
+			100180,
+			100182
+		}
 	}
 	pg.base.activity_ins_template[20005] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260514_OA7bigbdxMVgnLZVbd7ax3.png",
 		title = "「母港特ダネ」バカンスの最新情報！！",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20005",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20005,
 		group_id = 20005,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260514_OA7smallbTSn1Lu5HSfW7Hb7.png",
 		time = {
 			{
 				2026,
@@ -29576,22 +29826,48 @@ end)()
 				17
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				5,
+				14
+			},
+			{
+				11,
+				0,
+				17
+			}
+		},
+		npc_discuss_persist = {
+			100129,
+			100130,
+			100131,
+			100132,
+			100133,
+			100136,
+			100138,
+			100139,
+			100141,
+			100142,
+			100144,
+			100145,
+			100147,
+			100152
+		}
 	}
 	pg.base.activity_ins_template[20007] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260612_OA9bigNVUIHu6v1uLB01qw.png",
 		title = "「母港物語」火山の謎を探ろう！撫順の奇妙な大冒険（3）",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20007",
+		is_active = 0,
 		official_type = 1,
 		sculpture = "",
 		id = 20007,
 		group_id = 20007,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260612_OA9smallVsd9h0QWwtHZM6il.png",
 		time = {
 			{
 				2026,
@@ -29604,22 +29880,42 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				6,
+				12
+			},
+			{
+				15,
+				17,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100201,
+			100202,
+			100203,
+			100207,
+			100209,
+			100214,
+			100215,
+			100219
+		}
 	}
 	pg.base.activity_ins_template[20008] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260625_OA9bigkgqyh8fPVcIWoFLN.png",
 		title = "【母港ニュース】ドリームサーカスが開幕、連日大盛況！",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20008",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20008,
 		group_id = 20008,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260625_OA9small0rVEMlSHvsYmPWoH.png",
 		time = {
 			{
 				2026,
@@ -29632,22 +29928,43 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				6,
+				25
+			},
+			{
+				16,
+				0,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100232,
+			100233,
+			100235,
+			100237,
+			100240,
+			100243,
+			100245,
+			100247,
+			100249
+		}
 	}
 	pg.base.activity_ins_template[20011] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260806_OA11biggTZXOUOvr1fMzT7u.png",
 		title = "【母港ニュース】シーサイドスピードバトル――新たなレース企画を発表！",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20011",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20011,
 		group_id = 20011,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260806_OA11smallLkIQN4V1zudtYidj.png",
 		time = {
 			{
 				2026,
@@ -29660,22 +29977,42 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				8,
+				6
+			},
+			{
+				11,
+				0,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100324,
+			100325,
+			100328,
+			100332,
+			100336,
+			100339,
+			100345,
+			100353
+		}
 	}
 	pg.base.activity_ins_template[20012] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260813_OA12bigzm6ZjifVJDQrGZvQ.png",
 		title = "【母港ファッション】近づく轟音、「戦装束」の準備はいかが？",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20012",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20012,
 		group_id = 20012,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260813_OA12small6Yg1ZotUTatztOUi.png",
 		time = {
 			{
 				2026,
@@ -29688,22 +30025,40 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				8,
+				13
+			},
+			{
+				15,
+				0,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100367,
+			100370,
+			100375,
+			100377,
+			100380,
+			100385
+		}
 	}
 	pg.base.activity_ins_template[20009] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260709_OA9bigbY6yfRk6vShrOrJN.png",
 		title = "「母港特ダネ」もしかして良いことかも？",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20009",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20009,
 		group_id = 20009,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260709_OA9smallfae4rvBSFN5JOfO3.png",
 		time = {
 			{
 				2026,
@@ -29716,22 +30071,45 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				7,
+				9
+			},
+			{
+				11,
+				0,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100263,
+			100264,
+			100265,
+			100266,
+			100267,
+			100271,
+			100272,
+			100273,
+			100276,
+			100277,
+			100280
+		}
 	}
 	pg.base.activity_ins_template[20010] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260723_OA10bigZCgkmw5jYod5t5Jr.png",
 		title = "【母港取材】怪談作家プリンツ・モーリッツに特別インタビュー！",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20010",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20010,
 		group_id = 20010,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260723_OA10smallIhj80FNN8DLXvBpS.png",
 		time = {
 			{
 				2026,
@@ -29744,22 +30122,44 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				7,
+				23
+			},
+			{
+				13,
+				15,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100293,
+			100294,
+			100295,
+			100296,
+			100298,
+			100300,
+			100302,
+			100304,
+			100307,
+			100311
+		}
 	}
 	pg.base.activity_ins_template[20013] = {
 		ship_group = 0,
 		name = "",
 		type = 2,
-		picture_persist = "",
+		picture_persist = "https://blhxstatic.yo-star.com/pic/260904_OA13bigsdAygMVb481n9ng0.png",
 		title = "【母港ニュース】母港幸福度調査、実施中！今、あなたは幸せですか？",
-		message_persist = "",
-		is_active = 1,
+		message_persist = "ins_20013",
+		is_active = 0,
 		official_type = 0,
 		sculpture = "",
 		id = 20013,
 		group_id = 20013,
-		oalist_pic_persist = "",
+		oalist_pic_persist = "https://blhxstatic.yo-star.com/pic/260904_OA13smallEz426XgVncm438HV.png",
 		time = {
 			{
 				2026,
@@ -29772,8 +30172,29 @@ end)()
 				0
 			}
 		},
-		time_persist = {},
-		npc_discuss_persist = {}
+		time_persist = {
+			{
+				2026,
+				9,
+				4
+			},
+			{
+				14,
+				0,
+				0
+			}
+		},
+		npc_discuss_persist = {
+			100401,
+			100403,
+			100405,
+			100407,
+			100410,
+			100414,
+			100415,
+			100417,
+			100420
+		}
 	}
 	pg.base.activity_ins_template[20014] = {
 		ship_group = 0,
@@ -29887,6 +30308,8 @@ end)()
 		time_persist = {},
 		npc_discuss_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_template[20018] = {
 		ship_group = 0,
 		name = "",
@@ -29936,6 +30359,34 @@ end)()
 			},
 			{
 				14,
+				0,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[20020] = {
+		ship_group = 0,
+		name = "",
+		type = 2,
+		picture_persist = "",
+		title = "【母港特ダネ】年越しの夜の過ごし方大調査！",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "",
+		id = 20020,
+		group_id = 20020,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
+			},
+			{
+				15,
 				0,
 				0
 			}

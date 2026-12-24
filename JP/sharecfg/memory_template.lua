@@ -4524,11 +4524,21 @@ pg.memory_template.all = {
 	5736,
 	5741,
 	5742,
+	5743,
+	5744,
 	5745,
 	5746,
 	5747,
 	5748,
 	5749,
+	5750,
+	5751,
+	5752,
+	5753,
+	5754,
+	5755,
+	5756,
+	5757,
 	10000,
 	10001,
 	10002,
@@ -86285,6 +86295,42 @@ end)()
 			"JINTIANQINGZHUIRUZHECHANGLANGMAN2"
 		}
 	}
+	pg.base.memory_template[5743] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "ロマンチップと新しい招待状",
+		condition = "「今日はロマンに酔いしれて」後編のイベント画面に移動",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5743,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN3"
+		}
+	}
+	pg.base.memory_template[5744] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "ル・ファンタスクのロマン",
+		condition = "「今日はロマンに酔いしれて」後編のストーリーをすべて読む",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN4",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5744,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN4"
+		}
+	}
 	pg.base.memory_template[5745] = {
 		ship_group = 0,
 		subtitle = "",
@@ -86373,6 +86419,150 @@ end)()
 		is_open = 0,
 		unlock_pre = {
 			"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+		}
+	}
+	pg.base.memory_template[5750] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "秘密基地でコンビ作戦",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN10",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5750,
+		icon = "memory_jintianqingzhuiruzhechanglangman7",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN10"
+		}
+	}
+	pg.base.memory_template[5751] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "宝物庫を守るドラゴン",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN11",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5751,
+		icon = "memory_jintianqingzhuiruzhechanglangman8",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN11"
+		}
+	}
+	pg.base.memory_template[5752] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "失敗ペテンバニー",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN12",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5752,
+		icon = "memory_jintianqingzhuiruzhechanglangman9",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN12"
+		}
+	}
+	pg.base.memory_template[5753] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "ルビーのラッキーゲスト",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN13",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5753,
+		icon = "memory_jintianqingzhuiruzhechanglangman10",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN13"
+		}
+	}
+	pg.base.memory_template[5754] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "対飲せし新巣、燈炬照らす無明",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN14",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5754,
+		icon = "memory_jintianqingzhuiruzhechanglangman11",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN14"
+		}
+	}
+	pg.base.memory_template[5755] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "アルザスの緊急SOS",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN15",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5755,
+		icon = "memory_jintianqingzhuiruzhechanglangman12",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN15"
+		}
+	}
+	pg.base.memory_template[5756] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "エモーションチェンジスペシャル",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN16",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5756,
+		icon = "memory_jintianqingzhuiruzhechanglangman13",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN16"
+		}
+	}
+	pg.base.memory_template[5757] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "癒しのひととき",
+		condition = "「今日はロマンに酔いしれて」のストーリーを開放",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN17",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5757,
+		icon = "memory_jintianqingzhuiruzhechanglangman14",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN17"
 		}
 	}
 	pg.base.memory_template[10000] = {
@@ -87545,6 +87735,8 @@ end)()
 			"YINGHUA14"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10065] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87725,8 +87917,6 @@ end)()
 			"TACT50002"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10075] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89347,6 +89537,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA2"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20084] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89527,8 +89719,6 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA13"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20094] = {
 		ship_group = 0,
 		subtitle = "",
@@ -91149,6 +91339,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA35"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20185] = {
 		ship_group = 0,
 		subtitle = "",
@@ -91329,8 +91521,6 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA45"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20195] = {
 		ship_group = 0,
 		subtitle = "",

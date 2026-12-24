@@ -28,7 +28,10 @@ pg.livingarea_cover.all = {
 	102103,
 	102201,
 	102202,
-	102203
+	102203,
+	102301,
+	102302,
+	102303
 }
 pg.base = pg.base or {}
 pg.base.livingarea_cover = {}
@@ -333,5 +336,41 @@ pg.base.livingarea_cover = {}
 		id = 102203,
 		icon = "Props/drom3d_camera1003",
 		icon_res = "102203_icon"
+	}
+	pg.base.livingarea_cover[102301] = {
+		get_tips = "親密度壁紙を入手しました",
+		name = "リビングでおしゃべり",
+		nighttime_res = "102301_bg_night",
+		daytime_res = "102301_bg_day",
+		rarity = 3,
+		desc = "「母港」の壁紙を「リビングでおしゃべり」にすることが可能",
+		unlock_text = "ヨークタウン親密度Lv2で解放",
+		id = 102301,
+		icon = "Props/drom3d_camera1003",
+		icon_res = "102301_icon"
+	}
+	pg.base.livingarea_cover[102302] = {
+		get_tips = "親密度壁紙を入手しました",
+		name = "海辺のメロディ",
+		nighttime_res = "102302_bg_night",
+		daytime_res = "102302_bg_day",
+		rarity = 3,
+		desc = "「母港」の壁紙を「海辺のメロディ」にすることが可能",
+		unlock_text = "ヨークタウン親密度Lv7で解放",
+		id = 102302,
+		icon = "Props/drom3d_camera1003",
+		icon_res = "102302_icon"
+	}
+	pg.base.livingarea_cover[102303] = {
+		get_tips = "親密度壁紙を入手しました",
+		name = "枕辺で待ちにけり",
+		nighttime_res = "102303_bg_night",
+		daytime_res = "102303_bg_day",
+		rarity = 3,
+		desc = "「母港」の壁紙を「枕辺で待ちにけり」にすることが可能",
+		unlock_text = "ヨークタウン親密度Lv10で解放",
+		id = 102303,
+		icon = "Props/drom3d_camera1003",
+		icon_res = "102303_icon"
 	}
 end)()

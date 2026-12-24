@@ -193140,6 +193140,33 @@ _G.pg.base.item_virtual_data_statistics[67022] = {
 }
 
 
+_G.pg.base.item_virtual_data_statistics[67023] = {
+	drop_gold_max = 0,
+	name = "試着貸出チケット（2027.01.06まで）",
+	display = "「試着貸出」対象になった着せ替えを一定時間内使用可能にするチケット。イベント終了（2027.01.06まで）で削除されます",
+	type = 98,
+	is_world = 0,
+	shop_id = 1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/skinTicket",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 67023,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
 _G.pg.base.item_virtual_data_statistics[68081] = {
 	drop_gold_max = 0,
 	name = "友好度-エーギルちゃん",
@@ -194108,6 +194135,33 @@ _G.pg.base.item_virtual_data_statistics[68774] = {
 	drop_oil_max = 0,
 	virtual_type = 1,
 	id = 68774,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[68775] = {
+	drop_gold_max = 0,
+	name = "冬の願い",
+	display = "7個集めると、SSR艦船と交換できる「願いのカード」を入手可能！",
+	type = 0,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/65794",
+	order = 0,
+	rarity = 2,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 68775,
 	display_icon = {},
 	price = {},
 	index = {},
@@ -204198,6 +204252,58 @@ _G.pg.base.item_virtual_data_statistics[86235] = {
 		{
 			901161,
 			2000
+		}
+	}
+}
+
+
+_G.pg.base.item_virtual_data_statistics[86236] = {
+	drop_gold_max = 0,
+	name = "ランダム衣装",
+	display = "不会被看到",
+	type = 98,
+	is_world = 0,
+	shop_id = -1,
+	replace_item = 0,
+	time_limit = 0,
+	link_id = 0,
+	drop_arg = "",
+	album_config = "",
+	icon = "Props/clothIcon",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	drop_oil_max = 0,
+	virtual_type = 0,
+	id = 86236,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {
+		{
+			499111,
+			1500
+		},
+		{
+			1299011,
+			1500
+		},
+		{
+			299061,
+			1750
+		},
+		{
+			399081,
+			1750
+		},
+		{
+			899051,
+			1750
+		},
+		{
+			102332,
+			1750
 		}
 	}
 }

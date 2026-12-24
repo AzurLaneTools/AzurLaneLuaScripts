@@ -62,7 +62,7 @@ pg.base.shop_banner_template = {}
 		pic = "shopbanner/shop_skin",
 		id = 10,
 		relation_param = "",
-		order = 10,
+		order = 8,
 		time = {
 			{
 				{
@@ -96,14 +96,39 @@ pg.base.shop_banner_template = {}
 	}
 	pg.base.shop_banner_template[11] = {
 		name = "banner_big",
-		time = "stop",
 		type = 2,
 		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_skin2",
 		id = 11,
 		relation_param = "",
-		order = 9,
+		order = 10,
+		time = {
+			{
+				{
+					2026,
+					12,
+					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
 		param = {
 			"scene skinshop",
 			{}
@@ -117,13 +142,13 @@ pg.base.shop_banner_template = {}
 		pic = "shopbanner/shop_skin3",
 		id = 12,
 		relation_param = "",
-		order = 8,
+		order = 9,
 		time = {
 			{
 				{
 					2026,
-					11,
-					12
+					12,
+					24
 				},
 				{
 					0,
@@ -133,9 +158,9 @@ pg.base.shop_banner_template = {}
 			},
 			{
 				{
-					2026,
-					11,
-					26
+					2027,
+					1,
+					6
 				},
 				{
 					23,
@@ -186,7 +211,7 @@ pg.base.shop_banner_template = {}
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 20,
-		order = 99,
+		order = 91,
 		time = {
 			{
 				{
@@ -231,7 +256,7 @@ pg.base.shop_banner_template = {}
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 21,
-		order = 98,
+		order = 90,
 		time = {
 			{
 				{
@@ -288,13 +313,38 @@ pg.base.shop_banner_template = {}
 	}
 	pg.base.shop_banner_template[23] = {
 		name = "banner_middle",
-		time = "stop",
 		type = 2,
 		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 23,
-		order = 92,
+		order = 99,
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
 		param = {
 			"scene charge",
 			{
@@ -303,18 +353,43 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9025
+			9033
 		}
 	}
 	pg.base.shop_banner_template[24] = {
 		name = "banner_middle",
-		time = "stop",
 		type = 2,
 		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 24,
-		order = 91,
+		order = 98,
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
 		param = {
 			"scene charge",
 			{
@@ -323,7 +398,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9026
+			9034
 		}
 	}
 	pg.base.shop_banner_template[25] = {

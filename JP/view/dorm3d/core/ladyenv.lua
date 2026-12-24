@@ -178,7 +178,7 @@ end
 
 slot0.InitCharacterEffects = function(slot0)
 	slot1 = function(slot0, slot1, slot2)
-		uv0:Get("loader"):GetPrefab(slot0, slot1, function (slot0)
+		uv0:Get("dormLoader"):GetPrefab(slot0, slot1, true, function (slot0)
 			slot0.name = uv0
 			uv1[uv0] = tf(slot0)
 
@@ -349,35 +349,42 @@ slot0.PlaySingleAction = function(slot0, slot1, slot2, slot3)
 				return
 			end
 
-			uv1:Get("loader"):GetPrefab(string.lower("dorm3d/furniture/item/" .. uv0.item_prefab), "", function (slot0)
-				setParent(slot0, uv0.lady)
+			slot3 = nil
 
-				if uv1.item_shield ~= "" then
-					uv2 = {}
+			uv1.animExtraItemCallback = function()
+				if uv0 then
+					uv1:CancelRequest(uv0)
+				end
 
-					for slot4, slot5 in ipairs(uv1.item_shield) do
-						if not uv0:Get("modelRoot"):Find(slot5) then
-							warning(string.format("dorm3d_anim_extraitem:%d without hide item:%s", uv1.id, slot5))
+				slot0 = pairs
+				slot1 = uv2 or {}
+
+				for slot3, slot4 in slot0(slot1) do
+					setActive(uv3:Get("modelRoot"):Find(slot3), slot4)
+				end
+			end
+
+			slot3 = uv1:Get("dormLoader"):GetPrefab(string.lower("dorm3d/furniture/item/" .. uv0.item_prefab), "", true, function (slot0, slot1)
+				uv0 = slot1
+
+				setParent(slot0, uv1.lady)
+
+				if uv2.item_shield ~= "" then
+					uv3 = {}
+
+					for slot5, slot6 in ipairs(uv2.item_shield) do
+						if not uv1:Get("modelRoot"):Find(slot6) then
+							warning(string.format("dorm3d_anim_extraitem:%d without hide item:%s", uv2.id, slot6))
 						else
-							uv2[slot5] = isActive(slot6)
+							uv3[slot6] = isActive(slot7)
 
-							setActive(slot6, false)
+							setActive(slot7, false)
 						end
 					end
 				end
 
-				uv0.animExtraItemCallback = function()
-					uv0:Get("loader"):ClearRequest("AnimExtraItem")
-
-					if uv1 then
-						for slot3, slot4 in pairs(uv1) do
-							setActive(uv0:Get("modelRoot"):Find(slot3), slot4)
-						end
-					end
-				end
-
-				uv3()
-			end, "AnimExtraItem")
+				uv4()
+			end)
 		end,
 		function (slot0)
 			uv0.nowState = uv1

@@ -302,7 +302,45 @@ pg.dorm3d_subtitle.all = {
 	22035,
 	22036,
 	22037,
-	22038
+	22038,
+	23001,
+	23002,
+	23003,
+	23004,
+	23005,
+	23006,
+	23007,
+	23008,
+	23009,
+	23010,
+	23011,
+	23012,
+	23013,
+	23014,
+	23015,
+	23016,
+	23021,
+	23022,
+	23023,
+	23024,
+	23025,
+	23026,
+	23027,
+	23028,
+	23029,
+	23030,
+	23031,
+	23032,
+	23033,
+	23034,
+	23035,
+	23036,
+	23037,
+	23038,
+	23039,
+	23040,
+	23041,
+	23042
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_subtitle = {}
@@ -1507,5 +1545,159 @@ end)()
 	pg.base.dorm3d_subtitle[22038] = {
 		id = 22038,
 		subtitle = "さあ、次は……私があなたに「書き込む」番よ♡"
+	}
+	pg.base.dorm3d_subtitle[23001] = {
+		id = 23001,
+		subtitle = "もう少し遅くなると思ってたわ"
+	}
+end)()
+(function ()
+	pg.base.dorm3d_subtitle[23002] = {
+		id = 23002,
+		subtitle = "きゃっ……！"
+	}
+	pg.base.dorm3d_subtitle[23003] = {
+		id = 23003,
+		subtitle = "ごめんなさい……ちゃんと出迎えようと思ったのに……"
+	}
+	pg.base.dorm3d_subtitle[23004] = {
+		id = 23004,
+		subtitle = "でも、こうなってしまったからには……"
+	}
+	pg.base.dorm3d_subtitle[23005] = {
+		id = 23005,
+		subtitle = "もう少しだけこのまま抱きしめていても…いいよね…？"
+	}
+	pg.base.dorm3d_subtitle[23006] = {
+		id = 23006,
+		subtitle = "ん……まだ少しノイズがあるわね"
+	}
+	pg.base.dorm3d_subtitle[23007] = {
+		id = 23007,
+		subtitle = "さっきはもう少し聞こえてたんだけど……"
+	}
+	pg.base.dorm3d_subtitle[23008] = {
+		id = 23008,
+		subtitle = "ん……だいぶよくなったわ"
+	}
+	pg.base.dorm3d_subtitle[23009] = {
+		id = 23009,
+		subtitle = "指揮官様が触れば、古いラジオでも素直になるのね"
+	}
+	pg.base.dorm3d_subtitle[23010] = {
+		id = 23010,
+		subtitle = "指揮官様にもたれかかって、この曲を最後まで聴いても……"
+	}
+	pg.base.dorm3d_subtitle[23011] = {
+		id = 23011,
+		subtitle = "電話は……指揮官様の専用回線だから……"
+	}
+	pg.base.dorm3d_subtitle[23012] = {
+		id = 23012,
+		subtitle = "もしもし、指揮官様……？"
+	}
+	pg.base.dorm3d_subtitle[23013] = {
+		id = 23013,
+		subtitle = "あら……もう着いてたのね"
+	}
+	pg.base.dorm3d_subtitle[23014] = {
+		id = 23014,
+		subtitle = "もう、今のは私が慌てるところを見たかったの…？"
+	}
+	pg.base.dorm3d_subtitle[23015] = {
+		id = 23015,
+		subtitle = "指揮官様が先にイジワルしたから……"
+	}
+	pg.base.dorm3d_subtitle[23016] = {
+		id = 23016,
+		subtitle = "私の「お仕置き」をしっかり受けてもらうわ"
+	}
+	pg.base.dorm3d_subtitle[23021] = {
+		id = 23021,
+		subtitle = "いつもは私が皆のお世話をしているから……"
+	}
+	pg.base.dorm3d_subtitle[23022] = {
+		id = 23022,
+		subtitle = "こうして指揮官様にお世話されるなんて、なかなか珍しいわ～"
+	}
+	pg.base.dorm3d_subtitle[23023] = {
+		id = 23023,
+		subtitle = "あ……少し冷たいわ……"
+	}
+	pg.base.dorm3d_subtitle[23024] = {
+		id = 23024,
+		subtitle = "んっ……そこ、確かにちょっと凝ってるわね……"
+	}
+	pg.base.dorm3d_subtitle[23025] = {
+		id = 23025,
+		subtitle = "ふぅ……気を使ってもらえるのって、こんなに安心するものなのね……"
+	}
+	pg.base.dorm3d_subtitle[23026] = {
+		id = 23026,
+		subtitle = "ん……いい気持ち……体中がだいぶ楽になったような…"
+	}
+	pg.base.dorm3d_subtitle[23027] = {
+		id = 23027,
+		subtitle = "きゃっ……そこはちょっと敏感で……"
+	}
+	pg.base.dorm3d_subtitle[23028] = {
+		id = 23028,
+		subtitle = "んんん……ちょうどいい力加減……"
+	}
+	pg.base.dorm3d_subtitle[23029] = {
+		id = 23029,
+		subtitle = "指揮官様……もしかして私を子供扱いしているの…？"
+	}
+	pg.base.dorm3d_subtitle[23030] = {
+		id = 23030,
+		subtitle = "じゃあ子供みたいに甘えてみても……いいかしら？"
+	}
+	pg.base.dorm3d_subtitle[23031] = {
+		id = 23031,
+		subtitle = "指揮官様がもう少しお世話してくれるのなら……"
+	}
+	pg.base.dorm3d_subtitle[23032] = {
+		id = 23032,
+		subtitle = "……見たことのない機器ね…身体をほぐすためのものなの？"
+	}
+	pg.base.dorm3d_subtitle[23033] = {
+		id = 23033,
+		subtitle = "んっ……こういう感じなのね……思ったより刺激的……でも気持ちいいわ……"
+	}
+	pg.base.dorm3d_subtitle[23034] = {
+		id = 23034,
+		subtitle = "次は…肩？"
+	}
+	pg.base.dorm3d_subtitle[23035] = {
+		id = 23035,
+		subtitle = "う……そこ……んん…もう少し続けてもらっても構わないわ……はぁ……"
+	}
+	pg.base.dorm3d_subtitle[23036] = {
+		id = 23036,
+		subtitle = "最近ちょっと立ってる時間が長くて……脚が少し張ってて"
+	}
+	pg.base.dorm3d_subtitle[23037] = {
+		id = 23037,
+		subtitle = "んっ……指揮官様、意外と上手……"
+	}
+	pg.base.dorm3d_subtitle[23038] = {
+		id = 23038,
+		subtitle = "ん、あぁ……！そこは……少し……刺激が強いわ……"
+	}
+	pg.base.dorm3d_subtitle[23039] = {
+		id = 23039,
+		subtitle = "はぁはぁ……力が入らないわ……"
+	}
+	pg.base.dorm3d_subtitle[23040] = {
+		id = 23040,
+		subtitle = "まだ……続けてもいいけど……指揮官様も疲れたんじゃないかしら？"
+	}
+	pg.base.dorm3d_subtitle[23041] = {
+		id = 23041,
+		subtitle = "じゃあ……少し一緒に横になりましょう"
+	}
+	pg.base.dorm3d_subtitle[23042] = {
+		id = 23042,
+		subtitle = "いいかしら？"
 	}
 end)()

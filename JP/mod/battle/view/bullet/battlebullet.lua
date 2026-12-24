@@ -9,6 +9,9 @@ slot4 = slot0.Battle.BattleBullet
 
 slot4.Ctor = function(slot0)
 	uv0.super.Ctor(slot0)
+
+	slot0._disposed = false
+
 	uv1.EventListener.AttachEventListener(slot0)
 
 	slot0.resMgr = uv1.Battle.BattleResourceManager.GetInstance()
@@ -18,6 +21,10 @@ slot4.Ctor = function(slot0)
 end
 
 slot4.Update = function(slot0, slot1)
+	if slot0._disposed or not slot0._bulletData or not slot0._tf then
+		return
+	end
+
 	slot2 = slot0._bulletData:GetSpeed()
 
 	slot0._calcSpeed:Set(slot2.x, slot2.y, slot2.z)
@@ -76,18 +83,30 @@ slot4.RemoveBulletEvent = function(slot0)
 end
 
 slot4.onBulletHit = function(slot0, slot1)
+	if slot0._disposed or not slot0._go or IsNil(slot0._go) then
+		return
+	end
+
 	slot2 = slot1.Data
 
 	slot0:_bulletHitFunc(slot1.Data.UID, slot1.Data.type)
 end
 
 slot4.onIntercepted = function(slot0)
+	if slot0._disposed or not slot0._go or IsNil(slot0._go) then
+		return
+	end
+
 	slot1, slot2 = uv0.Battle.BattleFXPool.GetInstance():GetFX(slot0:GetBulletData():GetTemplate().hit_fx)
 
 	pg.EffectMgr.GetInstance():PlayBattleEffect(slot1, slot2:Add(slot0:GetPosition()), true)
 end
 
 slot4.onOutRange = function(slot0, slot1)
+	if slot0._disposed or not slot0._go or IsNil(slot0._go) then
+		return
+	end
+
 	slot0:DoOutRange()
 end
 
@@ -100,6 +119,8 @@ slot4.GetPosition = function(slot0)
 end
 
 slot4.Dispose = function(slot0)
+	slot0._disposed = true
+
 	if slot0._rotateScript then
 		slot0._rotateScript:SetSpeed(Vector3.zero)
 	end
@@ -141,6 +162,12 @@ slot4.GetTrackFXID = function(slot0)
 end
 
 slot4.AddModel = function(slot0, slot1)
+	if slot0._disposed then
+		uv0.Battle.BattleResourceManager.GetInstance():DestroyOb(slot1)
+
+		return false
+	end
+
 	if slot0._isTempGO and slot0._go == nil then
 		uv0.Battle.BattleResourceManager.GetInstance():DestroyOb(slot1)
 

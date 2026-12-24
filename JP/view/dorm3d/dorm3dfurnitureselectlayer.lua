@@ -541,6 +541,12 @@ slot0.UpdateViewFurnitureItem = function(slot0, slot1)
 
 			uv2:UpdateView()
 		end
+
+		if uv0.template:getConfig("camera") and slot1 ~= "" then
+			uv2.scene:SwitchFurnitureCamera(slot1)
+		elseif uv2.normalZones[uv2.zoneIndex] then
+			uv2.scene:SwitchFurnitureZone(uv2.normalZones[uv2.zoneIndex])
+		end
 	end)
 
 	slot12 = slot3.count == 0 and slot3.template:GetShopID() or 0

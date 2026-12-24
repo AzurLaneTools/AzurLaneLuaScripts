@@ -13420,7 +13420,407 @@ pg.activity_ins_chat_language.all = {
 	13500,
 	13501,
 	13502,
-	13503
+	13503,
+	13504,
+	13505,
+	13506,
+	13507,
+	13508,
+	13509,
+	13510,
+	13511,
+	13512,
+	13513,
+	13514,
+	13515,
+	13516,
+	13517,
+	13518,
+	13519,
+	13520,
+	13521,
+	13522,
+	13523,
+	13524,
+	13525,
+	13526,
+	13527,
+	13528,
+	13529,
+	13530,
+	13531,
+	13532,
+	13533,
+	13534,
+	13535,
+	13536,
+	13537,
+	13538,
+	13539,
+	13540,
+	13541,
+	13542,
+	13543,
+	13544,
+	13545,
+	13546,
+	13547,
+	13548,
+	13549,
+	13550,
+	13551,
+	13552,
+	13553,
+	13554,
+	13555,
+	13556,
+	13557,
+	13558,
+	13559,
+	13560,
+	13561,
+	13562,
+	13563,
+	13564,
+	13565,
+	13566,
+	13567,
+	13568,
+	13569,
+	13570,
+	13571,
+	13572,
+	13573,
+	13574,
+	13575,
+	13576,
+	13577,
+	13578,
+	13579,
+	13580,
+	13581,
+	13582,
+	13583,
+	13584,
+	13585,
+	13586,
+	13587,
+	13588,
+	13589,
+	13590,
+	13591,
+	13592,
+	13593,
+	13594,
+	13595,
+	13596,
+	13597,
+	13598,
+	13599,
+	13600,
+	13601,
+	13602,
+	13603,
+	13604,
+	13605,
+	13606,
+	13607,
+	13608,
+	13609,
+	13610,
+	13611,
+	13612,
+	13613,
+	13614,
+	13615,
+	13616,
+	13617,
+	13618,
+	13619,
+	13620,
+	13621,
+	13622,
+	13623,
+	13624,
+	13625,
+	13626,
+	13627,
+	13628,
+	13629,
+	13630,
+	13631,
+	13632,
+	13633,
+	13634,
+	13635,
+	13636,
+	13637,
+	13638,
+	13639,
+	13640,
+	13641,
+	13642,
+	13643,
+	13644,
+	13645,
+	13646,
+	13647,
+	13648,
+	13649,
+	13650,
+	13651,
+	13652,
+	13653,
+	13654,
+	13655,
+	13656,
+	13657,
+	13658,
+	13659,
+	13660,
+	13661,
+	13662,
+	13663,
+	13664,
+	13665,
+	13666,
+	13667,
+	13668,
+	13669,
+	13670,
+	13671,
+	13672,
+	13673,
+	13674,
+	13675,
+	13676,
+	13677,
+	13678,
+	13679,
+	13680,
+	13681,
+	13682,
+	13683,
+	13684,
+	13685,
+	13686,
+	13687,
+	13688,
+	13689,
+	13690,
+	13691,
+	13692,
+	13693,
+	13694,
+	13695,
+	13696,
+	13697,
+	13698,
+	13699,
+	13700,
+	13701,
+	13702,
+	13703,
+	13704,
+	13705,
+	13706,
+	13707,
+	13708,
+	13709,
+	13710,
+	13711,
+	13712,
+	13713,
+	13714,
+	13715,
+	13716,
+	13717,
+	13718,
+	13719,
+	13720,
+	13721,
+	13722,
+	13723,
+	13724,
+	13725,
+	13726,
+	13727,
+	13728,
+	13729,
+	13730,
+	13731,
+	13732,
+	13733,
+	13734,
+	13735,
+	13736,
+	13737,
+	13738,
+	13739,
+	13740,
+	13741,
+	13742,
+	13743,
+	13744,
+	13745,
+	13746,
+	13747,
+	13748,
+	13749,
+	13750,
+	13751,
+	13752,
+	13753,
+	13754,
+	13755,
+	13756,
+	13757,
+	13758,
+	13759,
+	13760,
+	13761,
+	13762,
+	13763,
+	13764,
+	13765,
+	13766,
+	13767,
+	13768,
+	13769,
+	13770,
+	13771,
+	13772,
+	13773,
+	13774,
+	13775,
+	13776,
+	13777,
+	13778,
+	13779,
+	13780,
+	13781,
+	13782,
+	13783,
+	13784,
+	13785,
+	13786,
+	13787,
+	13788,
+	13789,
+	13790,
+	13791,
+	13792,
+	13793,
+	13794,
+	13795,
+	13796,
+	13797,
+	13798,
+	13799,
+	13800,
+	13801,
+	13802,
+	13803,
+	13804,
+	13805,
+	13806,
+	13807,
+	13808,
+	13809,
+	13810,
+	13811,
+	13812,
+	13813,
+	13814,
+	13815,
+	13816,
+	13817,
+	13818,
+	13819,
+	13820,
+	13821,
+	13822,
+	13823,
+	13824,
+	13825,
+	13826,
+	13827,
+	13828,
+	13829,
+	13830,
+	13831,
+	13832,
+	13833,
+	13834,
+	13835,
+	13836,
+	13837,
+	13838,
+	13839,
+	13840,
+	13841,
+	13842,
+	13843,
+	13844,
+	13845,
+	13846,
+	13847,
+	13848,
+	13849,
+	13850,
+	13851,
+	13852,
+	13853,
+	13854,
+	13855,
+	13856,
+	13857,
+	13858,
+	13859,
+	13860,
+	13861,
+	13862,
+	13863,
+	13864,
+	13865,
+	13866,
+	13867,
+	13868,
+	13869,
+	13870,
+	13871,
+	13872,
+	13873,
+	13874,
+	13875,
+	13876,
+	13877,
+	13878,
+	13879,
+	13880,
+	13881,
+	13882,
+	13883,
+	13884,
+	13885,
+	13886,
+	13887,
+	13888,
+	13889,
+	13890,
+	13891,
+	13892,
+	13893,
+	13894,
+	13895,
+	13896,
+	13897,
+	13898,
+	13899,
+	13900,
+	13901,
+	13902,
+	13903
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_chat_language = {}
@@ -131289,5 +131689,3473 @@ end)()
 		type = 1,
 		id = 13503,
 		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13504] = {
+		param = "指揮官、『ライトソウル』ってゲーム知ってる？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13504,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13505] = {
+		param = "ハードまではクリアできたけど、ナイトメア難度で詰まってるの",
+		ship_group = 89905,
+		type = 1,
+		id = 13505,
+		flag = 0,
+		option = {
+			{
+				1,
+				"すごいな…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13506] = {
+		param = "すごいな…かなり硬派で難しいゲームらしいね？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13506,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13507] = {
+		param = "ええ、確かに激ムズよ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13507,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13508] = {
+		param = "敵はこっちの入力に超反応するし、罠の裏に違う罠があったり、おまけにミミックまでいる",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13508,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13509] = {
+		param = "初めて宝箱を開けたときは、どんな報酬が入ってるのかって考えてたのに",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13509,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13510] = {
+		param = "出たのは「最初からやり直し」。むしろ教育的にさえ感じたわ",
+		ship_group = 89905,
+		type = 1,
+		id = 13510,
+		flag = 1,
+		option = {
+			{
+				2,
+				"なんだか……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13511] = {
+		param = "なんだか……すごく楽しんでるね",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13511,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13512] = {
+		param = "別に",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13512,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13513] = {
+		param = "ただ、百回も失敗を重ねてると、逆にすごく穏やかな気持ちになってるわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13513,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13514] = {
+		param = "まるで嵐の中心に立っているみたいに",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13514,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13515] = {
+		param = "ただ無心に死のループを回し続けられる",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13515,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13516] = {
+		param = "とにかく、攻略のヒントになりそうなことをなんでもいいから聞きたくて",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13516,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13517] = {
+		param = "ボスの先読みへの対策とか、フレーム単位の猶予とか、わたしの知らない隠し仕様とか",
+		ship_group = 89905,
+		type = 1,
+		id = 13517,
+		flag = 2,
+		option = {
+			{
+				3,
+				"詳しくは知らないけど…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13518] = {
+		param = "詳しくは知らないけど……こういう行き詰まった時は",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13518,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13519] = {
+		param = "自分ならステータスを上げたり、装備を変えたりして挑み直すかな",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13519,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13520] = {
+		param = "指揮官はわたしを堕落させようとしてるのね",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13520,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13521] = {
+		param = "装備に頼らず、自分の反応と読みでボスに勝つことに意味があるわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13521,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13522] = {
+		param = "ボスにボコられた回数、夜通しリトライした回数、酷使しすぎて入力が怪しくなったコントローラー",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13522,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13523] = {
+		param = "全部、クリアした後の勲章になるんだから",
+		ship_group = 89905,
+		type = 1,
+		id = 13523,
+		flag = 3,
+		option = {
+			{
+				4,
+				"オラージュ……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13524] = {
+		param = "オラージュ……もしかして、攻略を聞きに来たわけじゃない？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13524,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13525] = {
+		param = "バレちゃった……本当はこのゲームがどれだけ難しいか、誰かに話したかっただけよ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13525,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13526] = {
+		param = "とにかく、クリアしたら真っ先に報告するわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13526,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13527] = {
+		param = "指揮官、いる？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13527,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13528] = {
+		param = "残業手当がほしい。今すぐ",
+		ship_group = 89905,
+		type = 1,
+		id = 13528,
+		flag = 0,
+		option = {
+			{
+				1,
+				"残業手当……？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13529] = {
+		param = "残業手当……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13529,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13530] = {
+		param = "母港にそんな制度あったっけ？いつも残業してるけど知らないな…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13530,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13531] = {
+		param = "59",
+		ship_group = 89905,
+		option = "",
+		type = 4,
+		id = 13531,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13532] = {
+		param = "母港からの手当じゃなくて、指揮官個人からの手当がほしいわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13532,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13533] = {
+		param = "もう忘れた？先週末からここ数日の分",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13533,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13534] = {
+		param = "指揮官が残業してたとき、わたしはちゃんと手当を出してたわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13534,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13535] = {
+		param = "だから今度は指揮官が返す番。筋は通ってるでしょ？",
+		ship_group = 89905,
+		type = 1,
+		id = 13535,
+		flag = 1,
+		option = {
+			{
+				2,
+				"ん？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13536] = {
+		param = "ん？何か手当をもらった覚えなんてないけど…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13536,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13537] = {
+		param = "そばにいてあげたじゃない",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13537,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13538] = {
+		param = "先週末、執務室で残業してる指揮官に、2時間そばにいてあげたわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13538,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13539] = {
+		param = "この前は任務があるから直接そばにいてあげられなかったけど",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13539,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13540] = {
+		param = "ずっとチャットに付き合ってあげたし、ついでに書類も何枚か片付けてあげたわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13540,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13541] = {
+		param = "昨日の明け方も、執務室で残業してたあなたにコーヒーを届けてあげた",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13541,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13542] = {
+		param = "これらが直近でわたしが提供した「手当」よ",
+		ship_group = 89905,
+		type = 1,
+		id = 13542,
+		flag = 2,
+		option = {
+			{
+				3,
+				"なるほど"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13543] = {
+		param = "なるほどね……言いたいことは分かった",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13543,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13544] = {
+		param = "でもまだ残業中だから、オラージュのそばにいてあげられない…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13544,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13545] = {
+		param = "指揮官、今日は仕事の予定なんてなかったはずだよね？急な要件が発生したの？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13545,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13546] = {
+		param = "それなら……ひとまずツケにしておくわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13546,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13547] = {
+		param = "いつ返してもらうかは、わたしが決めるから",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13547,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13548] = {
+		param = "最低でも丸一日は付き合ってもらうとして…内容もこっちで組み立てるから",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13548,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13549] = {
+		param = "指揮官、覚悟しておいて",
+		ship_group = 89905,
+		type = 1,
+		id = 13549,
+		flag = 3,
+		option = {
+			{
+				4,
+				"一緒に残業するのは？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13550] = {
+		param = "提案だけど、一緒に残業するのはどうかな？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13550,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13551] = {
+		param = "残業するのはノーカウントよ。そんなの新しい借金で古い借金を返そうとしてるだけ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13551,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13552] = {
+		param = "でも、おかげで思いついたわ。あとで仕事を執務室に持っていくから、一緒に片付けましょう",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13552,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13553] = {
+		param = "そのほうが効率もいいし、終わったら夜食も一緒に食べられる",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13553,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13554] = {
+		param = "決まりね",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13554,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13555] = {
+		param = "【任務報告】――No.001-1",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13555,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13556] = {
+		param = "長距離伝令任務を開始。曇り・微風、心地いい気温",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13556,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13557] = {
+		param = "【任務報告】――No.001-2",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13557,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13558] = {
+		param = "第一目標海域に進入予定。雷雨、波高は2メートル、なんだかパルクールみたいで楽しい",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13558,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13559] = {
+		param = "【任務報告】――No.001-3",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13559,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13560] = {
+		param = "海域に進入した。イルカの群れを発見、潜るのが速すぎて撮影失敗……指揮官からの返信未だなし",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13560,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13561] = {
+		param = "【任務報告】――No.001-4",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13561,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13562] = {
+		param = "海域の中心に到着。渦あり・暗礁あり・ドッジボールゲームのプレイを開始……返信未だなし、手帳に記録",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13562,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13563] = {
+		param = "【任務報告】――No.001-5",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13563,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13564] = {
+		param = "目標海域から離脱予定。ノーダメージ達成で実績を一つ追加……返信なし。もう一行足す",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13564,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13565] = {
+		param = "【任務報告】――No.001-6",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13565,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13566] = {
+		param = "目標海域より離脱。快晴、海風も穏やか、のんびり日和……返信なし。さらに二行追加",
+		ship_group = 89905,
+		type = 1,
+		id = 13566,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ん？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13567] = {
+		param = "ん？なんかいきなり報告が大量に届いたような……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13567,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13568] = {
+		param = "えっ？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13568,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13569] = {
+		param = "まとめて届いたの？",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13569,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13570] = {
+		param = "分かったわ。目標海域の電波状況が不安定だったせいで、送ったメッセージが溜まってたのね…",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13570,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13571] = {
+		param = "海域を出た途端、まとめて送信できたみたい",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13571,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13572] = {
+		param = "こほん……どうやら指揮官を誤解してたみたい",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13572,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13573] = {
+		param = "わざとスルーしてたのかと思ったわ",
+		ship_group = 89905,
+		type = 1,
+		id = 13573,
+		flag = 1,
+		option = {
+			{
+				2,
+				"そんなわけないよ"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13574] = {
+		param = "そんなわけないよ。ただ、誤解だったなら……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13574,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13575] = {
+		param = "その「追加した何行か」を消してもらえないか？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13575,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13576] = {
+		param = "無理ね……インクはもう乾いてるもの",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13576,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13577] = {
+		param = "埋め合わせに、これからも航海の見聞を送ってあげる",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13577,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13578] = {
+		param = "ついでに……ついでに連絡も取り続けるわ。指揮官が心配しないように……",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13578,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13579] = {
+		param = "我ながらいいアイデア…！そうしましょう！送った報告は指揮官がちゃんと受信できたし",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13579,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13580] = {
+		param = "任務に戻るわ",
+		ship_group = 89905,
+		option = "",
+		type = 1,
+		id = 13580,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13581] = {
+		param = "指揮官、重要書類が受け渡しの途中で奪われるのを防ぐため",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13581,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13582] = {
+		param = "より専門的な手段で、あなたの手元にお届けすることにしました",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13582,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13583] = {
+		param = "机の上のアルファベットビスケットにご注目を",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13583,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13584] = {
+		param = "文字を正しく並べ替えれば",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13584,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13585] = {
+		param = "次の接触地点の情報が手に入ります",
+		ship_group = 29906,
+		type = 1,
+		id = 13585,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ビスケットか……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13586] = {
+		param = "ビスケットか……ずいぶん砕けてるんだけど？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13586,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13587] = {
+		param = "もうCなのかGなのか分からない…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13587,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13588] = {
+		param = "なるほど。暗号の保管方法にはまだ改善の余地がありそうですね",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13588,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13589] = {
+		param = "ご心配なく。プランBがあります",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13589,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13590] = {
+		param = "廊下の突き当たりにある自動販売機へ向かってください",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13590,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13591] = {
+		param = "二段目、三列目の飲み物をご購入ください",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13591,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13592] = {
+		param = "完全な暗号文は、その飲み物の帯の内側に記してあります",
+		ship_group = 29906,
+		type = 1,
+		id = 13592,
+		flag = 1,
+		option = {
+			{
+				2,
+				"二段目の三列目？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13593] = {
+		param = "遅かった…。二段目の三列目はもう売り切れてるな",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13593,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13594] = {
+		param = "42",
+		ship_group = 29906,
+		option = "",
+		type = 4,
+		id = 13594,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13595] = {
+		param = "目標の飲み物が先に買われています。行動現場に制御不能な変数が存在するということです",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13595,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13596] = {
+		param = "記録済み。母港の後方兵站システムには、一定の対工作能力が備わってる、と",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13596,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13597] = {
+		param = "指揮官はその場を動かないでください",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13597,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13598] = {
+		param = "プランCを実行しました",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13598,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13599] = {
+		param = "あなたのデスクの引き出しへ書類を投函完了。現在安全な状態です",
+		ship_group = 29906,
+		type = 1,
+		id = 13599,
+		flag = 2,
+		option = {
+			{
+				3,
+				"引き出しに……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13600] = {
+		param = "引き出しに……本当だ。書類が増えてる",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13600,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13601] = {
+		param = "どうやって入れたんだ？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13601,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13602] = {
+		param = "もちろん、エージェントの秘密の手段で",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13602,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13603] = {
+		param = "あなたが飲み物を買いに出た隙に執務室へ入って置いた、などということは断じてありません",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13603,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13604] = {
+		param = "そんな方法は技巧に欠ける上、露見しやすいですから",
+		ship_group = 29906,
+		type = 1,
+		id = 13604,
+		flag = 3,
+		option = {
+			{
+				4,
+				"さっき執務室の前で……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13605] = {
+		param = "さっき執務室の前ですれ違わなかった……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13605,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13606] = {
+		param = "……記憶違いですよ。指揮官",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13606,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13607] = {
+		param = "優秀なエージェントがそんな初歩的なミスを犯すはずがありません",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13607,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13608] = {
+		param = "我々が映った監視カメラの記録を消してきます",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13608,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13609] = {
+		param = "証拠を明日まで生かしてはおきませんので",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13609,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13610] = {
+		param = "指揮官、安全チャンネルへ切り替えてください",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13610,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13611] = {
+		param = "このメッセージを受信できましたら、本日の合言葉で応答を",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13611,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13612] = {
+		param = "私のこと、どう思っていますか？",
+		ship_group = 29906,
+		type = 1,
+		id = 13612,
+		flag = 0,
+		option = {
+			{
+				1,
+				"愛してる"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13613] = {
+		param = "愛してる",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13613,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13614] = {
+		param = "応答、正解です。私も指揮官のことを愛しています",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13614,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13615] = {
+		param = "いえ、合言葉が正解、と言うべきでした",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13615,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13616] = {
+		param = "ちゃんと覚えていますね",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13616,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13617] = {
+		param = "13",
+		ship_group = 29906,
+		type = 4,
+		id = 13617,
+		flag = 1,
+		option = {
+			{
+				2,
+				"急に合言葉なんて……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13618] = {
+		param = "急に合言葉なんて、緊急任務か？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13618,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13619] = {
+		param = "いいえ。本日の護衛記録の補足報告です",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13619,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13620] = {
+		param = "護衛を務めてる間、同時にあなたの行動習慣をずっと観察していました",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13620,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13621] = {
+		param = "例えば日中は、基本的に執務室で書類の処理をなさって",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13621,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13622] = {
+		param = "外出の際も待ち伏せを受けにくい、見通しのいいルートをよく選ばれる",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13622,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13623] = {
+		param = "護衛対象としては、実に手のかからない方です",
+		ship_group = 29906,
+		type = 1,
+		id = 13623,
+		flag = 2,
+		option = {
+			{
+				3,
+				"こっちも気づいたことがある"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13624] = {
+		param = "こっちも気づいたことがある。ダンカンはいつも壁際の席に座って、出入口と窓際の様子を確認してくれてるよね",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13624,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13625] = {
+		param = "映画に出てくるようなスーパーエージェントにも引けを取らないな",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13625,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13626] = {
+		param = "お褒めいただき光栄です、指揮官",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13626,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13627] = {
+		param = "そうした細部に気づいていただけて、嬉しく思います",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13627,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13628] = {
+		param = "ですがプロのエージェントとして、私の細部はそれだけではありません",
+		ship_group = 29906,
+		type = 1,
+		id = 13628,
+		flag = 3,
+		option = {
+			{
+				4,
+				"例えば？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13629] = {
+		param = "例えば？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13629,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13630] = {
+		param = "例えば長い訓練の末、歩くときの腕の振り幅を抑える習慣を身につけました",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13630,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13631] = {
+		param = "今や右手は自然と、道具を取り出すのに最適な位置で止まります",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13631,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13632] = {
+		param = "ヴァイオリンケースは、最も目につく偽装の一種にすぎません",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13632,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13633] = {
+		param = "本当の緊急時に使うものが、必ずしもすべてあの中にあるとは限らないのです",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13633,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13634] = {
+		param = "こうしておけば、緊急状況に陥っても",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13634,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13635] = {
+		param = "即座に武器を抜いて反撃できます",
+		ship_group = 29906,
+		type = 1,
+		id = 13635,
+		flag = 4,
+		option = {
+			{
+				5,
+				"歩き方にそんな細部が"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13636] = {
+		param = "歩き方にそんな細部が",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13636,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13637] = {
+		param = "指揮官も学びたいのでしたら",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13637,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13638] = {
+		param = "エージェント訓練のプログラムを一通りご用意できます",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13638,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13639] = {
+		param = "本物のエージェントになれるよう、つきっきりで指導いたします",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13639,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13640] = {
+		param = "善は急げです、今夜から始めましょう",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13640,
+		flag = 5
+	}
+	pg.base.activity_ins_chat_language[13641] = {
+		param = "驚きました。指揮官はエージェントとしても相当な才能をお持ちのようです",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13641,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13642] = {
+		param = "これほど短い訓練で、もう私とほぼ同格になるとは",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13642,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13643] = {
+		param = "大きな進歩です",
+		ship_group = 29906,
+		type = 1,
+		id = 13643,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ダンカンの教え方がいいから"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13644] = {
+		param = "ダンカンの教え方がいいから",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13644,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13645] = {
+		param = "お褒めの言葉、ありがとうございます。これからも心を込めて指導いたします",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13645,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13646] = {
+		param = "指揮官が一人前になれば",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13646,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13647] = {
+		param = "世界に訪れるかもしれない危機に、私一人で立ち向かわずに済みますから",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13647,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13648] = {
+		param = "231",
+		ship_group = 29906,
+		type = 4,
+		id = 13648,
+		flag = 1,
+		option = {
+			{
+				2,
+				"世界の……危機？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13649] = {
+		param = "世界の……危機？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13649,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13650] = {
+		param = "ええ",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13650,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13651] = {
+		param = "もし本当に世界の危機が訪れたら、私は「セイヴァーエージェント1号」として立ち上がり、窮地を覆してみせます",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13651,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13652] = {
+		param = "ですが、一人の力では限界があります",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13652,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13653] = {
+		param = "頭の中で何度もシミュレーションを重ねました",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13653,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13654] = {
+		param = "結果はどれも芳しくありません",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13654,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13655] = {
+		param = "相棒がいなければ、物語の進行がかなり遅れます",
+		ship_group = 29906,
+		type = 1,
+		id = 13655,
+		flag = 2,
+		option = {
+			{
+				3,
+				"相棒……自分が？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13656] = {
+		param = "相棒……自分が？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13656,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13657] = {
+		param = "じゃあこれからは「セイヴァーエージェント2号」ってわけ？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13657,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13658] = {
+		param = "さすが指揮官、一瞬で計画を見抜きましたね",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13658,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13659] = {
+		param = "ですが、あなたは「2号」ではありません",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13659,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13660] = {
+		param = "より神秘的で強大で、知略と武力を兼ね備えた――「セイヴァーエージェント0号」です",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13660,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13661] = {
+		param = "ただし本物のコンビになるには",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13661,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13662] = {
+		param = "もう少し連携の訓練が必要かと",
+		ship_group = 29906,
+		type = 1,
+		id = 13662,
+		flag = 3,
+		option = {
+			{
+				4,
+				"どんな訓練？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13663] = {
+		param = "どんな訓練？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13663,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13664] = {
+		param = "優れたエージェント映画を大量に研究し",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13664,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13665] = {
+		param = "二人の連携がなければ突破できない罠だらけの廊下を考えしました",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13665,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13666] = {
+		param = "互いに背中を預け合わなければ、完璧には通過できません",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13666,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13667] = {
+		param = "指揮官、廊下でお待ちしています。共に世界を救いましょう",
+		ship_group = 29906,
+		option = "",
+		type = 1,
+		id = 13667,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13668] = {
+		param = "指揮官……めっせーじ、届いているかしら",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13668,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13669] = {
+		param = "高梁よ",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13669,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13670] = {
+		param = "通信機の手引き書にあった通りにすれば、そちと繋がるはずなのだけれど……",
+		ship_group = 39908,
+		type = 1,
+		id = 13670,
+		flag = 0,
+		option = {
+			{
+				1,
+				"届いてるよ"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13671] = {
+		param = "ちゃんと届いてるよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13671,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13672] = {
+		param = "ふふ、本当に指揮官なのね。人違いでなくてよかったわ",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13672,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13673] = {
+		param = "長いこと洞天に籠って修行していたものだから",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13673,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13674] = {
+		param = "娑婆の目新しいものにはまだ疎くて……",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13674,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13675] = {
+		param = "今は皆「ねっと」で言葉を交わすと聞いたから",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13675,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13676] = {
+		param = "この『ねっとさーふぃん秘伝書』に従って、あかうんとを作ってみたわ",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13676,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13677] = {
+		param = "そうして皆に教えてもらった名前を頼りに、そちにたどり着いた",
+		ship_group = 39908,
+		type = 1,
+		id = 13677,
+		flag = 1,
+		option = {
+			{
+				2,
+				"どんな感じ？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13678] = {
+		param = "どんな感じ？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13678,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13679] = {
+		param = "ええ……不思議ね。直接見えるわけでも、触れもしないのに",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13679,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13680] = {
+		param = "糸のように私とそちを繋いで、こうして言葉を交わせるなんて",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13680,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13681] = {
+		param = "浮世のものは侮りがたし",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13681,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13682] = {
+		param = "ただ、あかうんとは作ったものの",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13682,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13683] = {
+		param = "秘伝書にある「モーメンツ」に、何を載せればいいのか分からなくて",
+		ship_group = 39908,
+		type = 1,
+		id = 13683,
+		flag = 2,
+		option = {
+			{
+				3,
+				"面白い、可愛いと思った内容とか"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13684] = {
+		param = "面白い、可愛いと思った内容とか",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13684,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13685] = {
+		param = "「いいね」を押してコメントも付けるから",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13685,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13686] = {
+		param = "48",
+		ship_group = 39908,
+		option = "",
+		type = 4,
+		id = 13686,
+		flag = 3
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13687] = {
+		param = "なるほど。そちにそう言ってもらえると安心するわ",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13687,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13688] = {
+		param = "面白いもの、可愛いもの……か…",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13688,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13689] = {
+		param = "ここにも、そこにも、それからあそこにも……ええ、思いのほか多いわね",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13689,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13690] = {
+		param = "二、三百通は投稿できそう",
+		ship_group = 39908,
+		type = 1,
+		id = 13690,
+		flag = 3,
+		option = {
+			{
+				4,
+				"そんなに？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13691] = {
+		param = "そんなに？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13691,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13692] = {
+		param = "ええ。普段織っている護符や髪飾り、小動物の形の糸人形とか…",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13692,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13693] = {
+		param = "無心で指を動かしていると、心も少しずつ凪いでいくわ",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13693,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13694] = {
+		param = "あとでまとめて投稿するわね",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13694,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13695] = {
+		param = "功徳を積むと思って、ひとつ残らず「いいね」と「こめんと」をお願いね。",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13695,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13696] = {
+		param = "昨日はそちに言われた通り、織物の写真をいくつか上げてみた",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13696,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13697] = {
+		param = "皆、あの小さな織物をとても気に入ってくれたみたい",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13697,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13698] = {
+		param = "お礼に、そちにも一つ贈るわね",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13698,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13699] = {
+		param = "机の上に置いてあるから、気に入ってくれると嬉しいわ",
+		ship_group = 39908,
+		type = 1,
+		id = 13699,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ありがとう。なかなか可愛い"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13700] = {
+		param = "ありがとう。なかなか可愛い",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13700,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13701] = {
+		param = "それで…話はそれだけじゃないんじゃない？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13701,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13702] = {
+		param = "52",
+		ship_group = 39908,
+		option = "",
+		type = 4,
+		id = 13702,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13703] = {
+		param = "ふふ、やはりそちにはお見通しね",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13703,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13704] = {
+		param = "確かに一点、伺いたいことがあって",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13704,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13705] = {
+		param = "そちは何色の糸が好き？",
+		ship_group = 39908,
+		type = 1,
+		id = 13705,
+		flag = 1,
+		option = {
+			{
+				2,
+				"何色……？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13706] = {
+		param = "何色……？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13706,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13707] = {
+		param = "何か作ってくれるの？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13707,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13708] = {
+		param = "ええ、そう言ってもいいわね",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13708,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13709] = {
+		param = "指揮官がすっぽり入るくらいの、大きな袋を織ろうと思って",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13709,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13710] = {
+		param = "最近、猫の写真をいくつか見たのだけど",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13710,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13711] = {
+		param = "皆、袋に入れて我が家に連れて帰りたい、と返信しているから",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13711,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13712] = {
+		param = "そちのことも洞天に持ち帰りたくなって",
+		ship_group = 39908,
+		type = 1,
+		id = 13712,
+		flag = 2,
+		option = {
+			{
+				3,
+				"あれはただのネタでは…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13713] = {
+		param = "あれはただのネタでは…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13713,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13714] = {
+		param = "もちろん、冗談なのは分かっているの",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13714,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13715] = {
+		param = "でも私は違う",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13715,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13716] = {
+		param = "ああ、すぐには決められないなら",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13716,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13717] = {
+		param = "私の好みで織り進めるしかないわね",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13717,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13718] = {
+		param = "このまま編み上がったらもう……その時に要望を述べられても聞いてあげないわ♪",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13718,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13719] = {
+		param = "指揮官、今そちの声が聞こえた気がするわ",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13719,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13720] = {
+		param = "さっき外で扉を叩いたかしら？",
+		ship_group = 39908,
+		type = 1,
+		id = 13720,
+		flag = 0,
+		option = {
+			{
+				1,
+				"執務室の中にいるの？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13721] = {
+		param = "執務室の中にいるの？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13721,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13722] = {
+		param = "ええ。執務室は今、普請の最中",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13722,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13723] = {
+		param = "少し部屋に手を入れようと思って",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13723,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13724] = {
+		param = "なにせそちが一日で一番過ごす場所だもの",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13724,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13725] = {
+		param = "ここの隅々まで、もっと心地よくしてあげたくて",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13725,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13726] = {
+		param = "あと三、四時間もあれば、織り上がると思うわ",
+		ship_group = 39908,
+		type = 1,
+		id = 13726,
+		flag = 1,
+		option = {
+			{
+				2,
+				"まだ書類が何枚か残ってて…"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13727] = {
+		param = "まだ書類が何枚か残ってて…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13727,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13728] = {
+		param = "入れてもらえないかな？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13728,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13729] = {
+		param = "それなら、扉の前に置いた「作務衣」が見える？",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13729,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13730] = {
+		param = "あれは私が蜘蛛の糸で織ったもので",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13730,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13731] = {
+		param = "着れば、糸がそちの居場所を感じ取って",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13731,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13732] = {
+		param = "中へ通してくれるわ",
+		ship_group = 39908,
+		type = 1,
+		id = 13732,
+		flag = 2,
+		option = {
+			{
+				3,
+				"着てみた……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13733] = {
+		param = "着てみたけど、なんだか……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13733,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13734] = {
+		param = "この服、勝手に締まってきてる…",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13734,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13735] = {
+		param = "それはきっと……",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13735,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13736] = {
+		param = "もう逢魔が時だからでしょうね♪",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13736,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13737] = {
+		param = "夜になると、私の糸は昼よりずっと敏感になるの",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13737,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13738] = {
+		param = "特に……そちに触れているときは",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13738,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13739] = {
+		param = "ああ、感じるわ……指揮官の呼吸と鼓動を……",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13739,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13740] = {
+		param = "蜘蛛の糸を通して、はっきりと伝わってくる…♪",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13740,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13741] = {
+		param = "この感覚……煩悩に溺れてしまいそう",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13741,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13742] = {
+		param = "あら、そちをまだ外に立たせたままだったわね。私としたことが♪",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13742,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13743] = {
+		param = "すぐ迎えに行くわ。そちを抱えて、作り替えた巣の中へ連れていってあげる♡",
+		ship_group = 39908,
+		option = "",
+		type = 1,
+		id = 13743,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13744] = {
+		param = "龍使い、かなり深刻な問題が一つあることに気づいたわ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13744,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13745] = {
+		param = "あなたの「龍」を見分ける力だけど、明らかに能力不足よ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13745,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13746] = {
+		param = "古の鋼鉄のドラゴンとして、一度基礎知識を教えてあげる義務がある",
+		ship_group = 49911,
+		type = 1,
+		id = 13746,
+		flag = 0,
+		option = {
+			{
+				1,
+				"急に授業？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13747] = {
+		param = "急に授業？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13747,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13748] = {
+		param = "基礎知識の周知程度じゃ授業とは言えないでしょう？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13748,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13749] = {
+		param = "まず、龍は翼と長い尾、そして威厳ある眼がある",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13749,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13750] = {
+		param = "さらに灼熱のブレスを吐ける――私のようにね",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13750,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13751] = {
+		param = "たまに舌を火傷するけれど、それは単にブレスが強すぎる証拠よ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13751,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13752] = {
+		param = "それから……ん？端末に映ってるこれは何？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13752,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13753] = {
+		param = "東煌の龍は、蛇のように長い体で",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13753,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13754] = {
+		param = "全身が硬い鱗に覆われていて、鹿みたいな角が生えてる……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13754,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13755] = {
+		param = "待って、これも龍なの？でも翼がないじゃない！",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13755,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13756] = {
+		param = "翼がないのにどうやって空を支配するの？気合で浮くとでもいうの？",
+		ship_group = 49911,
+		type = 1,
+		id = 13756,
+		flag = 1,
+		option = {
+			{
+				2,
+				"その通り……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13757] = {
+		param = "その通り、東煌の龍は翼がなくても飛べる",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13757,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13758] = {
+		param = "……いいわ、世界は広いもの。風土が変われば龍も変わる、ということね",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13758,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13759] = {
+		param = "でも端末にあるこれ、完全に紙を貼り合わせただけ……これも龍？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13759,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13760] = {
+		param = "重桜の仲間は、式紙水龍と呼んでいたけれど",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13760,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13761] = {
+		param = "紙でできてるって……それじゃ炎のブレスを吐けないじゃない！",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13761,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13762] = {
+		param = "違う違う、どうして私は真面目に分析し始めてるの？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13762,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13763] = {
+		param = "龍使い、あなたたちの「龍」の定義はちょっと緩すぎない？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13763,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13764] = {
+		param = "私が誇りにしている、空の支配者の雄姿は",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13764,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13765] = {
+		param = "ここでは「龍っぽいことの一つ」でしかないっていうの？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13765,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13766] = {
+		param = "214",
+		ship_group = 49911,
+		type = 4,
+		id = 13766,
+		flag = 2,
+		option = {
+			{
+				3,
+				"たぶん……そうかも"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13767] = {
+		param = "たぶん……そうかも",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13767,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13768] = {
+		param = "……甘いものを食べて頭を冷やさないと……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13768,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13769] = {
+		param = "いずれ時間を作って……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13769,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13770] = {
+		param = "私の……実に個性豊かな同族たちのことを色々知っておかないと…",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13770,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13771] = {
+		param = "龍使い、一つ大事なことを伝えたい",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13771,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13772] = {
+		param = "この間の観察で、私はあることを認めざるを得なくなった",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13772,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13773] = {
+		param = "あなたはもう、私が四六時中見守っていなければならない人間ではなくなった",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13773,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13774] = {
+		param = "私がいなくても、厄介な雑務くらい一人で片付けられる",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13774,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13775] = {
+		param = "あなたはもう……私と並んで空を仰げる龍使いよ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13775,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13776] = {
+		param = "うっ、そう思うと少しだけ嬉しくもあり……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13776,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13777] = {
+		param = "少しだけ切なくもある……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13777,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13778] = {
+		param = "まさか、こんな日が来るなんて……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13778,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13779] = {
+		param = "あなたが強くなったことで、寂しくなるなんて……",
+		ship_group = 49911,
+		type = 1,
+		id = 13779,
+		flag = 0,
+		option = {
+			{
+				1,
+				"どうしたの？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13780] = {
+		param = "どうしたの？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13780,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13781] = {
+		param = "だって、龍に守られた人間は、いつか必ず強くなるもの",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13781,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13782] = {
+		param = "あなたが一人で遠くへ行けるようになったなら",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13782,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13783] = {
+		param = "もう翼の下に留めておく理由がないでしょう",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13783,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13784] = {
+		param = "とても名残惜しいけれど",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13784,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13785] = {
+		param = "龍というのは、そういう誇り高い生き物なのよ……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13785,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13786] = {
+		param = "312",
+		ship_group = 49911,
+		type = 4,
+		id = 13786,
+		flag = 1,
+		option = {
+			{
+				2,
+				"ええと……"
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13787] = {
+		param = "ええと、そうじゃないよ？一人で遠くへ行けることと、離れていなくなることは別だ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13787,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13788] = {
+		param = "これからも同じで守ってもらう代わりに、持ちつ持たれつだよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13788,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13789] = {
+		param = "あ……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13789,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13790] = {
+		param = "……",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13790,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13791] = {
+		param = "……ふふふ、本当に仕方のない人ね",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13791,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13792] = {
+		param = "あなたがそこまで言うのなら",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13792,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13793] = {
+		param = "もう余計に悩まない。これからも風と荒波から守ってあげる",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13793,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13794] = {
+		param = "私たちの時間はたっぷりあるもの",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13794,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13795] = {
+		param = "ずっと私のことを想っていることを、しっかり証明してみせてね？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13795,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13796] = {
+		param = "龍使い、このあと時間ある？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13796,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13797] = {
+		param = "さっき花屋ですごく時間をかけて選んで",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13797,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13798] = {
+		param = "龍炎のように鮮やかな薔薇を一輪買ったの",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13798,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13799] = {
+		param = "あなたへの贈り物にぴったりだと思って",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13799,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13800] = {
+		param = "もちろん、私たちのデートの準備もしたわ",
+		ship_group = 49911,
+		type = 1,
+		id = 13800,
+		flag = 0,
+		option = {
+			{
+				1,
+				"楽しみだ"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13801] = {
+		param = "楽しみだ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13801,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13802] = {
+		param = "うん。本の助言を真面目に参考にした",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13802,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13803] = {
+		param = "まずは浜辺を散歩して、潮風に吹かれながら波の音に耳を傾ける",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13803,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13804] = {
+		param = "そんな景色の中でなら",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13804,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13805] = {
+		param = "静かにあなたの鼓動を感じ取れるわ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13805,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13806] = {
+		param = "そして……私が一番楽しみにしているエネルギー補給の時間よ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13806,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13807] = {
+		param = "私が大好きなビーネンシュティヒはもちろん",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13807,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13808] = {
+		param = "あなたのために、とびきり甘い特製コーヒーも用意したわ",
+		ship_group = 49911,
+		type = 1,
+		id = 13808,
+		flag = 1,
+		option = {
+			{
+				2,
+				"とびきり甘い？"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13809] = {
+		param = "とびきり甘い？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13809,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13810] = {
+		param = "そうよ。本によると、デートは終始楽しい気分でいるのが一番",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13810,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13811] = {
+		param = "そして楽しい気分とは、甘いものをいっぱい食べること",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13811,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13812] = {
+		param = "つまり十分に甘ければ、デートの成功率は限りなく100%に近づくわ",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13812,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13813] = {
+		param = "ものすごく合理的でしょ？龍使い？",
+		ship_group = 49911,
+		type = 1,
+		id = 13813,
+		flag = 2,
+		option = {
+			{
+				3,
+				"……理に適ってる"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13814] = {
+		param = "……理に適ってる",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13814,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13815] = {
+		param = "なら、早く動きやすい服に着替えてきて",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13815,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13816] = {
+		param = "あなたを独り占めしたくて、もう我慢できないの",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13816,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13817] = {
+		param = "腹を空かせたドラゴンをあまり待たせないことね？",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13817,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13818] = {
+		param = "私の龍使い♪",
+		ship_group = 49911,
+		option = "",
+		type = 1,
+		id = 13818,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13819] = {
+		param = "308",
+		ship_group = 49911,
+		option = "",
+		type = 4,
+		id = 13819,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13820] = {
+		param = "指揮官、少しだけ時間をもらえないかしら",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13820,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13821] = {
+		param = "急ぎの用事ではないわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13821,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13822] = {
+		param = "さっき港沿いを少し歩いてきたの。今日の海風はちょうどいい感じで優しいよ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13822,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13823] = {
+		param = "だからつい聞いてみたくなったけど……こっちに来てくれない？そして一緒にどこかで座りましょう",
+		ship_group = 129901,
+		type = 1,
+		id = 13823,
+		flag = 0,
+		option = {
+			{
+				1,
+				"わかった"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13824] = {
+		param = "わかった、あと何枚か書類を片付けたら行くよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13824,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13825] = {
+		param = "指揮官はいつもそう言って、結局遅れに遅れちゃうのよね",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13825,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13826] = {
+		param = "仕事が大切なのは分かるけれど",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13826,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13827] = {
+		param = "一人で無理をして、全部抱え込むのはあまり良いやり方とは言えないわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13827,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13828] = {
+		param = "書類を一枚でも多く処理しようと、毎日コーヒーを一杯増やし、睡眠を30分削って……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13828,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13829] = {
+		param = "このままでは、十分な休みを取れないわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13829,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13830] = {
+		param = "そうやってどんどん疲れが溜まっていけば",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13830,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13831] = {
+		param = "いずれ港の倉庫のように、「どん」と一気にパンクするわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13831,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13832] = {
+		param = "とはいえ、指揮官の考えていることも分かる…",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13832,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13833] = {
+		param = "今やらなければ後がもっと大変になる、そう思っているのでしょう？",
+		ship_group = 129901,
+		type = 1,
+		id = 13833,
+		flag = 1,
+		option = {
+			{
+				2,
+				"その通りだ"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13834] = {
+		param = "その通りだ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13834,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13835] = {
+		param = "似たようなことなら、私も経験があるわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13835,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13836] = {
+		param = "港に積荷を下ろしたけど、送り出す手配が遅れ、積荷が少しずつ積み上がっていった",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13836,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13837] = {
+		param = "最初はコンテナ数個程度だと甘く見ていたけど",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13837,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13838] = {
+		param = "そのまま放置してたら、広い倉庫がどんどん埋まってしまっていた",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13838,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13839] = {
+		param = "つまり、こういうときは倉庫ばかりを見て残業してはいけないってことよ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13839,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13840] = {
+		param = "下ろす積み荷の量を調整するか、送り出すための人手を増やすか、そのどちらかね",
+		ship_group = 129901,
+		type = 1,
+		id = 13840,
+		flag = 2,
+		option = {
+			{
+				3,
+				"人手を増やす……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13841] = {
+		param = "人手を増やす……それも手か",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13841,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13842] = {
+		param = "ええ、たまには私にも助けを求めてほしいわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13842,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13843] = {
+		param = "指揮官のリクエストなら、どんなことでもしてあげるわ",
+		ship_group = 129901,
+		type = 1,
+		id = 13843,
+		flag = 3,
+		option = {
+			{
+				4,
+				"じゃあ明日……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13844] = {
+		param = "じゃあ明日、仕事の片付けを手伝ってもらってもいい？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13844,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13845] = {
+		param = "ええ、喜んで",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13845,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13846] = {
+		param = "明日は私が手伝うんだし、今日はそんなに自分を追い込まなくていいのよ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13846,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13847] = {
+		param = "指揮官、埠頭で待っているわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13847,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13848] = {
+		param = "あなたが好きな飲み物も、海がよく見える場所も、それから安心して体を預けられる場所も",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13848,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13849] = {
+		param = "全部、用意できてるから",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13849,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13850] = {
+		param = "バルパライソがファイル【ルビー宣伝候補画像_最終版.zip】を送信しました",
+		ship_group = 1,
+		type = 5,
+		id = 13850,
+		flag = 0,
+		option = {
+			{
+				1,
+				"【ファイルを受信】"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13851] = {
+		param = "送信されたファイルのサイズが大きすぎるため（124.7GB）、しばらくお待ちください",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13851,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13852] = {
+		param = "ファイルを受信しました",
+		ship_group = 1,
+		option = "",
+		type = 5,
+		id = 13852,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13853] = {
+		param = "何のファイル？やけに大きいが……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13853,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13854] = {
+		param = "画像集よ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13854,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13855] = {
+		param = "艦船通信に写真をいくつか上げたいの",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13855,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13856] = {
+		param = "自分のルビーの商いを、少し宣伝したくて",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13856,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13857] = {
+		param = "でも、どの写真もすごくいい出来で……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13857,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13858] = {
+		param = "どれを使えばいいか選べないの",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13858,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13859] = {
+		param = "だから指揮官にも一緒に見てほしくて",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13859,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13860] = {
+		param = "写真は全部それに入ってるわ。二万枚くらいかしら",
+		ship_group = 129901,
+		type = 1,
+		id = 13860,
+		flag = 1,
+		option = {
+			{
+				2,
+				"[スタンプ-びっくり]"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13861] = {
+		param = "41",
+		ship_group = 0,
+		option = "",
+		type = 4,
+		id = 13861,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13862] = {
+		param = "完璧な画角を探したいのは分かるけど……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13862,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13863] = {
+		param = "そんなに撮る必要もないんじゃない？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13863,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13864] = {
+		param = "そうじゃないわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13864,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13865] = {
+		param = "ルビー1個につき、一枚しか撮っていないわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13865,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13866] = {
+		param = "ただ、手元にたまたま二万個くらいあったから……",
+		ship_group = 129901,
+		type = 1,
+		id = 13866,
+		flag = 2,
+		option = {
+			{
+				3,
+				"何枚か見てみたけど……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13867] = {
+		param = "何枚か見てみたけど……違いが分からないよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13867,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13868] = {
+		param = "ううん、みんな違うわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13868,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13869] = {
+		param = "それぞれの輝き、模様、内に流れる力…みんな違うの",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13869,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13870] = {
+		param = "この子たちには気性があって、声もあるわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13870,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13871] = {
+		param = "どれも素晴らしくて、どれも見てもらう価値があるから……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13871,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13872] = {
+		param = "だからこそ、選べられなくて…",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13872,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13873] = {
+		param = "この前あなたに贈ったルビーも、すごく厳選したの",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13873,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13874] = {
+		param = "たくさんのルビーの中から、あなたに相応しい1個を……",
+		ship_group = 129901,
+		type = 1,
+		id = 13874,
+		flag = 3,
+		option = {
+			{
+				4,
+				"なるほど……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13875] = {
+		param = "なるほど……それなら、バルパライソが贈ってくれたルビーを使うのはどう？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13875,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13876] = {
+		param = "宣伝用の写真にもちょうどいい気がする",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13876,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13877] = {
+		param = "そうね",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13877,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13878] = {
+		param = "そのルビーなら完璧なはず",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13878,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13879] = {
+		param = "すぐに撮影機材を持ってそっちに行くわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13879,
+		flag = 4
+	}
+	pg.base.activity_ins_chat_language[13880] = {
+		param = "指揮官、まだ執務室で残業してるんじゃない？",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13880,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13881] = {
+		param = "コーヒーを一杯差し入れに行くわ。いつも飲んでる味よ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13881,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13882] = {
+		param = "飲みやすい温度で作ってあるから、このまま扉の前に置いておくわね",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13882,
+		flag = 0
+	}
+	pg.base.activity_ins_chat_language[13883] = {
+		param = "あとで忙しくて忘れてしまわないように…早めに飲んでちょうだい？",
+		ship_group = 129901,
+		type = 1,
+		id = 13883,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ナイスタイミング"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13884] = {
+		param = "ナイスタイミング",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13884,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13885] = {
+		param = "ちょうどコーヒーを飲もうかと思ってたところ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13885,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13886] = {
+		param = "ふふ、そうだと思ったわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13886,
+		flag = 1
+	}
+end)()
+(function ()
+	pg.base.activity_ins_chat_language[13887] = {
+		param = "指揮官はいつ喉が渇くのか、いつ眠くなるのか……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13887,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13888] = {
+		param = "一緒に過ごしてきたもの。そんな小さな合図も含めて、全部分かるわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13888,
+		flag = 1
+	}
+	pg.base.activity_ins_chat_language[13889] = {
+		param = "235",
+		ship_group = 129901,
+		type = 4,
+		id = 13889,
+		flag = 1,
+		option = {
+			{
+				2,
+				"さすがだな"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13890] = {
+		param = "さすがだな。バルパライソのフォローはいつも適切だよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13890,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13891] = {
+		param = "本当に相手を想ってるなら、相手が何を必要としているのか、本人より先に気づくものよ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13891,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13892] = {
+		param = "指揮官が必要としているものなら",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13892,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13893] = {
+		param = "どんな手を使ってでも届けるわ",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13893,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13894] = {
+		param = "でもコーヒーは一時的に眠気を飛ばすだけで、疲れそのものは消せないの",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13894,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13895] = {
+		param = "疲れが限界になったら、手を止めて休むこと",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13895,
+		flag = 2
+	}
+	pg.base.activity_ins_chat_language[13896] = {
+		param = "「もう少しだけ」なんて言って、誤魔化してはダメよ",
+		ship_group = 129901,
+		type = 1,
+		id = 13896,
+		flag = 2,
+		option = {
+			{
+				3,
+				"大丈夫……"
+			}
+		}
+	}
+	pg.base.activity_ins_chat_language[13897] = {
+		param = "大丈夫、今日の仕事はもうあらかた片付いた",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 13897,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13898] = {
+		param = "それはよかったわ。指揮官、お疲れさま",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13898,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13899] = {
+		param = "私もそろそろ準備をしなくてはね",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13899,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13900] = {
+		param = "コーヒーの次は、お風呂と、静かに休める場所……",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13900,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13901] = {
+		param = "あなたが安心して休める港になるように、ね",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13901,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13902] = {
+		param = "待っているわ。指揮官",
+		ship_group = 129901,
+		option = "",
+		type = 1,
+		id = 13902,
+		flag = 3
+	}
+	pg.base.activity_ins_chat_language[13903] = {
+		param = "48",
+		ship_group = 129901,
+		option = "",
+		type = 4,
+		id = 13903,
+		flag = 3
 	}
 end)()

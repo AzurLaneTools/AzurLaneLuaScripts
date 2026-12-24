@@ -128,11 +128,23 @@ slot0.init = function(slot0)
 			end
 
 			uv2.loadingDic[uv3] = true
-			slot4 = ResourceMgr.Inst
 
-			slot4:getAssetAsync("ui/" .. uv5.frameTfName, "", UnityEngine.Events.UnityAction_UnityEngine_Object(function (slot0)
-				uv0.loadingDic[uv1] = false
-				uv0.frameDic[uv1] = Object.Instantiate(slot0, uv0.frameAdapter).transform
+			Dorm3dLoader.LoadFrameInstance("ui/" .. uv5.frameTfName, function (slot0)
+				uv0.loadingDic[uv1] = nil
+
+				if IsNil(slot0) then
+					return
+				end
+
+				if uv0.exited then
+					Object.Destroy(slot0)
+
+					return
+				end
+
+				setParent(slot0, uv0.frameAdapter)
+
+				uv0.frameDic[uv1] = slot0.transform
 				slot2 = {
 					"mask/realImage"
 				}
@@ -227,7 +239,7 @@ slot0.init = function(slot0)
 				else
 					setActive(slot1, false)
 				end
-			end), true, true)
+			end)
 		end)
 
 		if slot1 == 1 then
@@ -241,6 +253,10 @@ slot0.didEnter = function(slot0)
 		uv0:closeView()
 	end, SFX_CANCEL)
 	onButton(slot0, slot0.confirmBtnTrans, function ()
+		if not uv0.frameDic[uv0.selectIndex] then
+			return
+		end
+
 		uv0:SelectFrame()
 		uv0:closeView()
 	end, SFX_CANCEL)

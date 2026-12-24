@@ -233,7 +233,14 @@ pg.item_usage_invitation.all = {
 	3505,
 	3506,
 	3507,
-	3508
+	3508,
+	3511,
+	3512,
+	3513,
+	3514,
+	3515,
+	3516,
+	3517
 }
 pg.base = pg.base or {}
 pg.base.item_usage_invitation = {}
@@ -1397,5 +1404,40 @@ end)()
 		id = 3508,
 		coin_id = 62007,
 		ship_id = 702041
+	}
+	pg.base.item_usage_invitation[3511] = {
+		id = 3511,
+		coin_id = 62011,
+		ship_id = 407011
+	}
+	pg.base.item_usage_invitation[3512] = {
+		id = 3512,
+		coin_id = 62012,
+		ship_id = 202121
+	}
+	pg.base.item_usage_invitation[3513] = {
+		id = 3513,
+		coin_id = 62013,
+		ship_id = 105141
+	}
+	pg.base.item_usage_invitation[3514] = {
+		id = 3514,
+		coin_id = 62014,
+		ship_id = 702051
+	}
+	pg.base.item_usage_invitation[3515] = {
+		id = 3515,
+		coin_id = 62015,
+		ship_id = 402101
+	}
+	pg.base.item_usage_invitation[3516] = {
+		id = 3516,
+		coin_id = 62016,
+		ship_id = 206071
+	}
+	pg.base.item_usage_invitation[3517] = {
+		id = 3517,
+		coin_id = 62017,
+		ship_id = 802021
 	}
 end)()

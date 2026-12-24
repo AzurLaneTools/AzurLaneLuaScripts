@@ -89,7 +89,19 @@ pg.dorm3d_ins_unlock.all = {
 	20707201,
 	20707202,
 	20707301,
-	20707302
+	20707302,
+	10710101,
+	10710102,
+	10710103,
+	10710104,
+	10710105,
+	10710106,
+	10710107,
+	10710108,
+	10710201,
+	10710202,
+	10710301,
+	10710302
 }
 pg.dorm3d_ins_unlock.get_id_list_by_type = {
 	{
@@ -154,7 +166,15 @@ pg.dorm3d_ins_unlock.get_id_list_by_type = {
 		20707107,
 		20707108,
 		20707109,
-		20707110
+		20707110,
+		10710101,
+		10710102,
+		10710103,
+		10710104,
+		10710105,
+		10710106,
+		10710107,
+		10710108
 	},
 	{
 		10517301,
@@ -166,7 +186,9 @@ pg.dorm3d_ins_unlock.get_id_list_by_type = {
 		79902301,
 		79902302,
 		20707301,
-		20707302
+		20707302,
+		10710301,
+		10710302
 	},
 	{
 		19,
@@ -183,7 +205,9 @@ pg.dorm3d_ins_unlock.get_id_list_by_type = {
 		79902201,
 		79902202,
 		20707201,
-		20707202
+		20707202,
+		10710201,
+		10710202
 	}
 }
 pg.base = pg.base or {}
@@ -971,6 +995,114 @@ pg.base.dorm3d_ins_unlock = {}
 		type = 2,
 		id = 20707302,
 		content = 20707302,
+		trigger_type = 101
+	}
+	pg.base.dorm3d_ins_unlock[10710101] = {
+		text = "累计进入宿舍1天",
+		trigger_num = 1,
+		trigger_id = 0,
+		type = 1,
+		id = 10710101,
+		content = 10710101,
+		trigger_type = 152
+	}
+	pg.base.dorm3d_ins_unlock[10710102] = {
+		text = "解锁宿舍2天",
+		trigger_num = 2,
+		trigger_id = 0,
+		type = 1,
+		id = 10710102,
+		content = 10710102,
+		trigger_type = 151
+	}
+	pg.base.dorm3d_ins_unlock[10710103] = {
+		text = "收集20个物品",
+		trigger_num = 20,
+		trigger_id = 0,
+		type = 1,
+		id = 10710103,
+		content = 10710103,
+		trigger_type = 153
+	}
+	pg.base.dorm3d_ins_unlock[10710104] = {
+		text = "累计互动3次",
+		trigger_num = 3,
+		trigger_id = 0,
+		type = 1,
+		id = 10710104,
+		content = 10710104,
+		trigger_type = 156
+	}
+	pg.base.dorm3d_ins_unlock[10710105] = {
+		text = "累计赠礼5次",
+		trigger_num = 5,
+		trigger_id = 0,
+		type = 1,
+		id = 10710105,
+		content = 10710105,
+		trigger_type = 157
+	}
+	pg.base.dorm3d_ins_unlock[10710106] = {
+		text = "解锁宿舍7天",
+		trigger_num = 7,
+		trigger_id = 0,
+		type = 1,
+		id = 10710106,
+		content = 10710106,
+		trigger_type = 151
+	}
+	pg.base.dorm3d_ins_unlock[10710107] = {
+		text = "累计对话15次",
+		trigger_num = 15,
+		trigger_id = 0,
+		type = 1,
+		id = 10710107,
+		content = 10710107,
+		trigger_type = 155
+	}
+	pg.base.dorm3d_ins_unlock[10710108] = {
+		text = "累计赠礼10次",
+		trigger_num = 10,
+		trigger_id = 0,
+		type = 1,
+		id = 10710108,
+		content = 10710108,
+		trigger_type = 157
+	}
+	pg.base.dorm3d_ins_unlock[10710201] = {
+		text = "约克城默契5级",
+		trigger_num = 5,
+		trigger_id = 0,
+		type = 3,
+		id = 10710201,
+		content = 10710201,
+		trigger_type = 101
+	}
+	pg.base.dorm3d_ins_unlock[10710202] = {
+		text = "约克城默契10级",
+		trigger_num = 10,
+		trigger_id = 0,
+		type = 3,
+		id = 10710202,
+		content = 10710202,
+		trigger_type = 101
+	}
+	pg.base.dorm3d_ins_unlock[10710301] = {
+		text = "累计进入宿舍1天",
+		trigger_num = 1,
+		trigger_id = 0,
+		type = 2,
+		id = 10710301,
+		content = 10710301,
+		trigger_type = 152
+	}
+	pg.base.dorm3d_ins_unlock[10710302] = {
+		text = "默契12级",
+		trigger_num = 12,
+		trigger_id = 0,
+		type = 2,
+		id = 10710302,
+		content = 10710302,
 		trigger_type = 101
 	}
 end)()

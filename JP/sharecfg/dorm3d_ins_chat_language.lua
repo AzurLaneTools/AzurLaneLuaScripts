@@ -968,7 +968,114 @@ pg.dorm3d_ins_chat_language.all = {
 	962,
 	963,
 	964,
-	965
+	965,
+	966,
+	967,
+	968,
+	969,
+	970,
+	971,
+	972,
+	973,
+	974,
+	975,
+	976,
+	977,
+	978,
+	979,
+	980,
+	981,
+	982,
+	983,
+	984,
+	985,
+	986,
+	987,
+	988,
+	989,
+	990,
+	991,
+	992,
+	993,
+	994,
+	995,
+	996,
+	997,
+	998,
+	999,
+	1000,
+	1001,
+	1002,
+	1003,
+	1004,
+	1005,
+	1006,
+	1007,
+	1008,
+	1009,
+	1010,
+	1011,
+	1012,
+	1013,
+	1014,
+	1015,
+	1016,
+	1017,
+	1018,
+	1019,
+	1020,
+	1021,
+	1022,
+	1023,
+	1024,
+	1025,
+	1026,
+	1027,
+	1028,
+	1029,
+	1030,
+	1031,
+	1032,
+	1033,
+	1034,
+	1035,
+	1036,
+	1037,
+	1038,
+	1039,
+	1040,
+	1041,
+	1042,
+	1043,
+	1044,
+	1045,
+	1046,
+	1047,
+	1048,
+	1049,
+	1050,
+	1051,
+	1052,
+	1053,
+	1054,
+	1055,
+	1056,
+	1057,
+	1058,
+	1059,
+	1060,
+	1061,
+	1062,
+	1063,
+	1064,
+	1065,
+	1066,
+	1067,
+	1068,
+	1069,
+	1070,
+	1071,
+	1072
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_chat_language = {}
@@ -9465,6 +9572,949 @@ end)()
 		option = "",
 		type = 1,
 		id = 965,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[966] = {
+		param = "指揮官様。その…今日初めて私の部屋に来た時……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 966,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[967] = {
+		param = "どうだったかしら……想像してた通りだった？",
+		ship_group = 10710,
+		type = 1,
+		id = 967,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ヨークタウンの部屋って感じだったよ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[968] = {
+		param = "――ヨークタウンの部屋って感じだったよ。整理整頓がよくできてて、居心地がよくて、あっさりといい香りがしたし",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 968,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[969] = {
+		param = "――帰りたくなくなってしまうくらい",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 969,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[970] = {
+		param = "ふふ、そう言ってもらえると、部屋を大掃除した甲斐があったわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 970,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[971] = {
+		param = "前までは、部屋は休めさえすれば、あとはどうだっていいって思ってたの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 971,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[972] = {
+		param = "でも今日、あなたが隣に座ってる間……この部屋がなんだか特別に思えたわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 972,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[973] = {
+		param = "まるで「誰かの帰りを待つ場所」って意味ができたみたいに",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 973,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[974] = {
+		param = "まるで……家になったみたいに",
+		ship_group = 10710,
+		type = 1,
+		id = 974,
+		flag = 1,
+		option = {
+			{
+				2,
+				"これからも時々会いに行くよ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[975] = {
+		param = "――ヨークタウンがいいって言ってくれるなら、これからも時々会いに行くよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 975,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[976] = {
+		param = "願ってもないことだわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 976,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[977] = {
+		param = "むしろ、来てくれなくなったら……どこで間違えたのかなって心配になっちゃうわ…",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 977,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[978] = {
+		param = "だったら来週の非番日は…先に空けておくわね？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 978,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[979] = {
+		param = "あなたの好きなお茶とお菓子も用意しておくし",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 979,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[980] = {
+		param = "なんだったら…夕食も一緒に作りましょう",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 980,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[981] = {
+		param = "指揮官様、今日は忙しい？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 981,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[982] = {
+		param = "さっきレシピを見ながら焼き菓子を作ってみたの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 982,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[983] = {
+		param = "完成したものが……その、少し見栄えがきれいじゃないんだけど、指揮官にあげたくて…",
+		ship_group = 10710,
+		type = 1,
+		id = 983,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ありがたくもらうよ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[984] = {
+		param = "――ありがたくもらうよ。ヨークタウンの手作りだし食べたい",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 984,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[985] = {
+		param = "そう言われると、なんだか照れてしまうわ……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 985,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[986] = {
+		param = "そんなに大したお菓子じゃなくて、ただのバタークッキーよ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 986,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[987] = {
+		param = "形が不格好なのを気にしないでくれるなら……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 987,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[988] = {
+		param = "あとで、私の部屋まで寄ってくれると嬉しいわ",
+		ship_group = 10710,
+		type = 1,
+		id = 988,
+		flag = 1,
+		option = {
+			{
+				2,
+				"一段落ついたらいくよ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[989] = {
+		param = "――一段落ついたらいくよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 989,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[990] = {
+		param = "じゃあ……クッキーに合う紅茶を用意しないとね",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 990,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[991] = {
+		param = "見た目はさておき、味は悪くないと思うわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 991,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[992] = {
+		param = "部屋で待ってるから……ティータイムを一緒に楽しみましょう",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 992,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[993] = {
+		param = "指揮官様は最近、私の部屋で過ごすことが増えたわね",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 993,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[994] = {
+		param = "この前は棚に飾ってある古い写真をじっくり見てたわよね",
+		ship_group = 10710,
+		type = 1,
+		id = 994,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ここにいると落ち着くから"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[995] = {
+		param = "――ここにいると、なんだか心が落ち着くんだ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 995,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[996] = {
+		param = "ふふ、指揮官様の安らげる場所になれたならよかったわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 996,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[997] = {
+		param = "どれもありふれたものだけど、ひとつひとつに私のこれまでの道のりが刻まれてるの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 997,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[998] = {
+		param = "この部屋の隅々まで見てくれたってことは……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 998,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[999] = {
+		param = "それだけ、少しずつヨークタウンの暮らしの中に入ってきてくれたってことかしら？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 999,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1000] = {
+		param = "それも……もう二度と離れたくないと思うくらいに、ね",
+		ship_group = 10710,
+		type = 1,
+		id = 1000,
+		flag = 1,
+		option = {
+			{
+				2,
+				"ここにいると落ち着くから"
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.dorm3d_ins_chat_language[1001] = {
+		param = "――ヨークタウンにまつわるものは、全部大切にするよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1001,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1002] = {
+		param = "こんなに大切に思ってもらえるなんて……すごく温かい気持ちになるわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1002,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1003] = {
+		param = "私の思い出を知りたくなったら",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1003,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1004] = {
+		param = "いつでも私に聞いて。一つずつ聞かせてあげるわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1004,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1005] = {
+		param = "私自身を少しずつ、あなたに預けていくみたいに…",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1005,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1006] = {
+		param = "指揮官様、最近……やけに私の頭を撫でてない？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1006,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1007] = {
+		param = "「いい子いい子」って言いながら、頭を撫で撫でしてあげたいのは、私のほうなのに",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1007,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1008] = {
+		param = "あなたはいつも小動物でもあやすみたいに、私の頭を撫でてきて……",
+		ship_group = 10710,
+		type = 1,
+		id = 1008,
+		flag = 0,
+		option = {
+			{
+				1,
+				"触り心地がいいから"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1009] = {
+		param = "――ヨークタウンの髪は触り心地がよくて、つい……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1009,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1010] = {
+		param = "――嫌なら今度から気をつけるよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1010,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1011] = {
+		param = "あ……ううん、別に嫌じゃないの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1011,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1012] = {
+		param = "ただ、指揮官様がいつも優しくしてくれるから……私、よくない考えをしてしまうわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1012,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1013] = {
+		param = "あなたの前でなら、ずっと真面目に立ち振る舞わなくてもいいかなって…",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1013,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1014] = {
+		param = "甘やかされてると、少しくらいわがままを言ってもいいって……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1014,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1015] = {
+		param = "そのうち、甘えることまで当たり前だって…思ってしまうわ…",
+		ship_group = 10710,
+		type = 1,
+		id = 1015,
+		flag = 1,
+		option = {
+			{
+				2,
+				"甘えてもいいよ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1016] = {
+		param = "――時々甘えてくれてもいいよ？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1016,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1017] = {
+		param = "指揮官様はいつもそうやって私を甘やかすのね……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1017,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1018] = {
+		param = "じゃあ今夜、膝枕してもらっても…いい？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1018,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1019] = {
+		param = "ついでに……もう一度、やさしく髪を整えてくれる？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1019,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1020] = {
+		param = "あなたが触れてくれたときの、あの安心する感じ……好きなの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1020,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1021] = {
+		param = "ババ抜きは……やっぱり奥が深いわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1021,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1022] = {
+		param = "どんなに頑張っても、指揮官様に勝てない……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1022,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1023] = {
+		param = "覗き見してくるわけでもないのに、いったいどうしてなのかしら？",
+		ship_group = 10710,
+		type = 1,
+		id = 1023,
+		flag = 0,
+		option = {
+			{
+				1,
+				"顔に出やすいから"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1024] = {
+		param = "――ヨークタウンはすぐ顔に出てる",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1024,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1025] = {
+		param = "――ババを引くたびに、やましいことでもあるみたいに視線を横に逸らすんだ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1025,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1026] = {
+		param = "えっ？！そんなに分かりやすかったの……？そんなつもりなかったのに",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1026,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1027] = {
+		param = "もう……とっくに気づいてたなら教えてくれたって……",
+		ship_group = 10710,
+		type = 1,
+		id = 1027,
+		flag = 1,
+		option = {
+			{
+				2,
+				"すごく可愛かったから"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1028] = {
+		param = "――必死なヨークタウンが、すごく可愛かったから",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1028,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1029] = {
+		param = "指揮官様って……恥ずかしいことをさらっと言っちゃうんだから",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1029,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1030] = {
+		param = "弱点を見抜かれたからには、次は作戦を変えないとね",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1030,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1031] = {
+		param = "たとえば……私の反応を観察する隙を与えないように、最初から最後までじーっと指揮官様を見つめるとか…",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1031,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1032] = {
+		param = "でもそれだと……指揮官様に気を取られてしまいそうで、ゲームに集中できなくなるわね…",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1032,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1033] = {
+		param = "今夜、何回か練習に付き合ってくれる？私も指揮官様の心を読めるように頑張りたいの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1033,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1034] = {
+		param = "指揮官様、今窓の外を見てる？",
+		ship_group = 10710,
+		type = 1,
+		id = 1034,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ううん"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1035] = {
+		param = "――ううん。ずっと書類に集中してたよ。どうかしたの？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1035,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1036] = {
+		param = "少しだけ手を止めて、窓の外を見てみて",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1036,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1037] = {
+		param = "今の夕焼けがすごく綺麗で",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1037,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1038] = {
+		param = "バルコニーで風に当たってただけなのに、気づいたら見入ってしまって",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1038,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1039] = {
+		param = "あまりに綺麗だったから、あなたと分かち合いたくなったの",
+		ship_group = 10710,
+		type = 1,
+		id = 1039,
+		flag = 1,
+		option = {
+			{
+				2,
+				"確かにきれいだ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1040] = {
+		param = "――確かにきれいだ。なんだか今日の疲れが取れた気がする",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1040,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1041] = {
+		param = "ふふ、指揮官様もリラックスできたなら、この夕焼けはやっぱり素敵だったわね",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1041,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1042] = {
+		param = "でも……もし今、あなたの隣に、もし私が立っていたら……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1042,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1043] = {
+		param = "この景色はもっと素晴らしいものになると思うわ……",
+		ship_group = 10710,
+		type = 1,
+		id = 1043,
+		flag = 2,
+		option = {
+			{
+				3,
+				"今すぐ行くよ"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1044] = {
+		param = "――今すぐ行くよ。夕焼けがあるうちに",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1044,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1045] = {
+		param = "あ。ごめんなさい…指揮官様に会いたいあまり、こんなわがままなことを言っちゃって…",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1045,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1046] = {
+		param = "こんな私を甘やかしてくれて……とても嬉しいわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1046,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1047] = {
+		param = "じゃあ、ここで待ってるわ。夕焼けに……あなたに会いたいこの気持ちを添えて",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1047,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1048] = {
+		param = "指揮官様、なんだか私、最近メッセージを送る頻度がどんどん増えてるような気がする……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1048,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1049] = {
+		param = "ほんの些細なことでも、真っ先にあなたに伝えたくなっちゃう",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1049,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1050] = {
+		param = "その……お仕事の邪魔に…なってないかしら？",
+		ship_group = 10710,
+		type = 1,
+		id = 1050,
+		flag = 0,
+		option = {
+			{
+				1,
+				"全然"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1051] = {
+		param = "――全然問題ない。むしろ仕事中でもヨークタウンからメッセージが来ないか楽しみにしてるよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1051,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1052] = {
+		param = "ふふ、そう言ってもらえて安心したわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1052,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1053] = {
+		param = "内心、送信ボタンを押す度に、少しだけ不安になってたの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1053,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1054] = {
+		param = "でも、こんなちょっとしたことでも、あなたの息抜きになるなら",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1054,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1055] = {
+		param = "やっぱりすぐ伝えたほうがいいわね",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1055,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1056] = {
+		param = "いつの間にか……あなたは、私が一番日常を分かち合いたい人になっていたのね",
+		ship_group = 10710,
+		type = 1,
+		id = 1056,
+		flag = 1,
+		option = {
+			{
+				2,
+				"じゃあ今は？"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1057] = {
+		param = "――じゃあ今は？何か分かち合いたいことは？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1057,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1058] = {
+		param = "今は……まだないの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1058,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1059] = {
+		param = "だって、まだ待っている最中だもの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1059,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1060] = {
+		param = "あなたがお仕事を終えて、私の部屋のドアを開けるのを",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1060,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1061] = {
+		param = "あなたに会えた時…それが今日一番分かち合いたい事よ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1061,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1062] = {
+		param = "指揮官様、さっき送ってくれた写真だけど",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1062,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1063] = {
+		param = "すごくきれいに私を撮ってくれたのね",
+		ship_group = 10710,
+		type = 1,
+		id = 1063,
+		flag = 0,
+		option = {
+			{
+				1,
+				"ヨークタウンが綺麗だから"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1064] = {
+		param = "――ヨークタウンが綺麗なだけで、こっちはただシャッターを押したに過ぎないよ",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1064,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1065] = {
+		param = "ふふ、指揮官様ったら、またそんな甘い言葉を",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1065,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1066] = {
+		param = "でも、写真に私しか写ってないと、やっぱり少し寂しいわ……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1066,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1067] = {
+		param = "二人で過ごした時間なのに、私の笑顔だけしかない…",
+		ship_group = 10710,
+		type = 1,
+		id = 1067,
+		flag = 1,
+		option = {
+			{
+				2,
+				"じゃあ今度は一緒に撮ろう"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1068] = {
+		param = "――じゃあ今度は一緒に撮ろう",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1068,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1069] = {
+		param = "ええ、約束よ？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1069,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1070] = {
+		param = "特別な準備なんていらないの。あなたが私の隣に立ってくれれば、それでいいわ",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1070,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1071] = {
+		param = "二人で過ごした時間を、ありのまま残しておきたいの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1071,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1072] = {
+		param = "……私に幸せをくれた人には、ちゃんと私と同じ画面に収まってほしいもの",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1072,
 		flag = 2
 	}
 end)()

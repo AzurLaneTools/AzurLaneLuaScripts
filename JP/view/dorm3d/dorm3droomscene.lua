@@ -1120,20 +1120,19 @@ slot0.DoTalk = function(slot0, slot1, slot2)
 
 	if slot5.performance_type == 0 then
 		table.insert(slot4, function (slot0)
-			uv0:emit(uv0.HIDE_BLOCK)
+			slot1 = uv0
+
+			slot1:emit(uv0.HIDE_BLOCK)
+
+			slot1 = function()
+				uv0:emit(DormIkShortTimelineSystem.STOP)
+				onDelayTick(uv1, 0.001)
+			end
 
 			if uv0.contextData.isVideoTalk then
-				slot1 = uv0.videoPlayer
-
-				slot1:ExecuteAction("Play", uv1.story, function ()
-					onDelayTick(uv0, 0.001)
-				end)
+				uv0.videoPlayer:ExecuteAction("Play", uv1.story, slot1)
 			else
-				slot1 = pg.NewStoryMgr.GetInstance()
-
-				slot1:ForceManualPlay(uv1.story, function ()
-					onDelayTick(uv0, 0.001)
-				end, true)
+				pg.NewStoryMgr.GetInstance():ForceManualPlay(uv1.story, slot1, true)
 			end
 		end)
 	elseif slot5.performance_type == 1 then
@@ -1757,12 +1756,11 @@ slot0.PopFavorTrigger = function(slot0, slot1)
 		if slot6.effect and slot6.effect ~= "" then
 			if not slot11:Find(slot6.effect .. "(Clone)") then
 				table.insert(slot10, function (slot0)
-					LoadAndInstantiateAsync("Dorm3D/Effect/Prefab/ExpressionUI", "uifx_dorm3d_yinfu01", function (slot0)
+					slot1 = uv0.dormLoader
+
+					slot1:GetPrefab("Dorm3D/Effect/Prefab/ExpressionUI/" .. uv1.effect, "", true, function (slot0)
 						setParent(slot0, uv0)
-
-						uv1 = tf(slot0)
-
-						uv2()
+						uv1()
 					end)
 				end)
 			else
@@ -1915,6 +1913,13 @@ slot0.TalkingEventHandle = function(slot0, slot1)
 				end
 
 				switch(uv0.type, {
+					timeline_prefab = function ()
+						uv0:emit(DormIkShortTimelineSystem.PLAY, uv1.name, uv2)
+					end,
+					effect = function ()
+						uv0:emit(DormEffectSystem.PLAY_EFFECT, uv1.data)
+						uv2()
+					end,
 					action = function ()
 						uv0:PlaySingleAction(uv0:GetCurrentLadyEnv(), uv1.name, uv2)
 					end,
@@ -1933,23 +1938,18 @@ slot0.TalkingEventHandle = function(slot0, slot1)
 						uv2()
 					end,
 					timeline = function ()
-						slot0 = {}
+						slot0 = uv0
 
-						uv0:emit(RoomTouchSystem.GET_TOUCH_GAME_STATE, slot0)
+						slot0:emit(RoomTouchSystem.SUSPEND_TOUCH_PANEL)
 
-						if slot0.inTouchGame then
-							uv0:emit(RoomTouchSystem.UPDATE_TOUCH_PANEL, false)
-						end
+						slot0 = uv0
 
-						slot1 = uv0
+						slot0:PlayTimeline(uv1, function (slot0, slot1)
+							uv0:emit(RoomTouchSystem.RESUME_TOUCH_PANEL)
 
-						slot1:PlayTimeline(uv1, function (slot0, slot1)
-							uv0:emit(RoomTouchSystem.GET_TOUCH_GAME_STATE, uv1)
-							uv0:emit(RoomTouchSystem.UPDATE_TOUCH_PANEL, uv1.inTouchGame)
+							uv1.notifiCallback = slot1
 
-							uv2.notifiCallback = slot1
-
-							uv3()
+							uv2()
 						end)
 					end,
 					clickOption = function ()

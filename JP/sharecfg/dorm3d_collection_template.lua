@@ -239,6 +239,32 @@ pg.dorm3d_collection_template.all = {
 	2222,
 	2223,
 	2225,
+	2301,
+	2302,
+	2303,
+	2304,
+	2305,
+	2306,
+	2307,
+	2308,
+	2309,
+	2310,
+	2311,
+	2312,
+	2313,
+	2314,
+	2315,
+	2316,
+	2317,
+	2318,
+	2319,
+	2320,
+	2321,
+	2322,
+	2323,
+	2324,
+	2325,
+	2326,
 	2601,
 	2602,
 	2603,
@@ -505,6 +531,34 @@ pg.dorm3d_collection_template.get_id_list_by_room_id = {
 		2222,
 		2223,
 		2225
+	},
+	[23] = {
+		2301,
+		2302,
+		2303,
+		2304,
+		2305,
+		2306,
+		2307,
+		2308,
+		2309,
+		2310,
+		2311,
+		2312,
+		2313,
+		2314,
+		2315,
+		2316,
+		2317,
+		2318,
+		2319,
+		2320,
+		2321,
+		2322,
+		2323,
+		2324,
+		2325,
+		2326
 	},
 	[26] = {
 		2601,
@@ -5486,6 +5540,552 @@ end)()
 		},
 		vfx_prefab = {
 			"fbx/litmap_01/pre_db_cupboard51/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2301] = {
+		name = "清らかな花の絵",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "楚々と咲く花を描いた絵。休憩中に目をやるだけでふっと肩の力が抜ける。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2301,
+		icon = "3Ddrom_yuekecheng_item1",
+		model = {
+			"fbx/litmap_01/pre_db_billboard68"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard68/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2302] = {
+		name = "ピアノ室のテーブルランプ",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "毎日の練習を照らす優しい明かり。楽譜をめくる手元もよく見える。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2302,
+		icon = "3Ddrom_yuekecheng_item2",
+		model = {
+			"fbx/litmap_01/pre_db_desklamp16"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_desklamp16/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2303] = {
+		name = "レトロラジオ",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "どこかノスタルジアを感じるラジオ。番組に耳を傾けていると、空いた時間があっという間に過ぎていく。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2303,
+		icon = "3Ddrom_yuekecheng_item3",
+		model = {
+			"fbx/litmap_01/pre_db_decoration43"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration43/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2304] = {
+		name = "遠洋の帆船画",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "帆船の姿を収めた絵。眺めていると航海に出た気分になれそう。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2304,
+		icon = "3Ddrom_yuekecheng_item4",
+		model = {
+			"fbx/litmap_01/pre_db_billboard54a"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard54a/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2305] = {
+		name = "フラワーアレンジメント",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "雅なオブジェクトと花が互いを引き立て、部屋の片隅がいきいきしてくる。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2305,
+		icon = "3Ddrom_yuekecheng_item5",
+		model = {
+			"fbx/litmap_01/pre_db_flowerpot37"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_flowerpot37/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2306] = {
+		name = "くつろぎのフロアランプ",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "くつろぎの場所に佇むフロアランプ。光を灯せば、夜の小話の時間も暖かなものに。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2306,
+		icon = "3Ddrom_yuekecheng_item6",
+		model = {
+			"fbx/litmap_01/pre_db_floorlamp01"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_floorlamp01/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2307] = {
+		name = "ポータブル蓄音機",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "持ち運べるレトロな蓄音機。旅先でも好きな曲を楽しめる。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2307,
+		icon = "3Ddrom_yuekecheng_item7",
+		model = {
+			"fbx/litmap_01/pre_db_decoration48"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration48/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2308] = {
+		name = "とっておきのレコード",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "お気に入りの一枚があれば、寂しい夜も乗り越えられる。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2308,
+		icon = "3Ddrom_yuekecheng_item8",
+		model = {
+			"fbx/litmap_01/pre_db_decoration28b"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration28b/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2309] = {
+		name = "練習用の譜面台",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "毎日のピアノ練習の相棒。楽譜を載せると背すじがすっと伸びる。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2309,
+		icon = "3Ddrom_yuekecheng_item9",
+		model = {
+			"fbx/litmap_01/pre_db_yuekecheng_shelf02"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_yuekecheng_shelf02/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2310] = {
+		name = "海辺の帆船画",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "海辺に帆影が浮かぶ、のどかな休日を描いた一枚。部屋に飾ると涼やかな印象に。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2310,
+		icon = "3Ddrom_yuekecheng_item10",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_billboard64"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_billboard64/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2311] = {
+		name = "帆船の模型",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "飾ると部屋に特別な空間といった印象を与える。客人と遠い航海の話に花が咲く。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2311,
+		icon = "3Ddrom_yuekecheng_item11",
+		model = {
+			"fbx/litmap_01/pre_db_collectibles02"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_collectibles02/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2312] = {
+		name = "ベッドサイドスツール",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "座り心地がよく、デザインも上品なスツール。ベッドのそばにしっくり収まっている。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2312,
+		icon = "3Ddrom_yuekecheng_item12",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_ykc_bed01a_0"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_ykc_bed01a_0/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2313] = {
+		name = "オフホワイトのワンピース",
+		award = 0,
+		time = 2,
+		room_id = 23,
+		desc = "ザ・清楚のワンピース。普段のお出かけにも、ちょっとしたパーティーにも安心して着ていける。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2313,
+		icon = "3Ddrom_yuekecheng_item13",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night/pre_db_coathanger06_6"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night/pre_db_coathanger06_6/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2314] = {
+		name = "エレガントなハイヒール",
+		award = 0,
+		time = 1,
+		room_id = 23,
+		desc = "優雅なハイヒール。準備に念を入れた日はいつもこの一足で。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2314,
+		icon = "3Ddrom_yuekecheng_item14",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0/pre_db_shoe08_03"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0/pre_db_shoe08_03/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2315] = {
+		name = "集いの丸テーブル",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "気ままに肘をかけられるテーブル。来訪者をもてなすのにも役立つ",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2315,
+		icon = "3Ddrom_yuekecheng_item15",
+		model = {
+			"fbx/litmap_01/pre_db_table34"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_table34/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2316] = {
+		name = "読書机のランプ",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "気持ちのいい柔らかな光。読書タイムにも、急がなくていい時間にも。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2316,
+		icon = "3Ddrom_yuekecheng_item16",
+		model = {
+			"fbx/litmap_01/pre_db_desklamp17"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_desklamp17/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2317] = {
+		name = "夜のテーブルランプ",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "夜に輝く明かり。アットホームな雰囲気を醸し出す。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2317,
+		icon = "3Ddrom_yuekecheng_item17",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_desklamp14_1"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_desklamp14_1/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2318] = {
+		name = "窓辺の風景画",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "窓の外の景色を描いた絵。ぼんやり腰かけているときに眺めると、心がなごむ。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2318,
+		icon = "3Ddrom_yuekecheng_item18",
+		model = {
+			"fbx/litmap_01/pre_db_billboard62b"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard62b/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2319] = {
+		name = "日用品キャビネット",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "キャビネットには身の回りの小物がきっちり収まっている。使いたいものを迷わず取り出せる。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2319,
+		icon = "3Ddrom_yuekecheng_item19",
+		model = {
+			"fbx/litmap_01/pre_db_table32"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_table32/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2320] = {
+		name = "軍帽コレクション",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "飾った軍帽。その置き方ひとつからも、大切にされていることがうかがえる。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2320,
+		icon = "3Ddrom_yuekecheng_item20",
+		model = {
+			"fbx/litmap_01/pre_db_jewelrybox03"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_jewelrybox03/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2321] = {
+		name = "ミニマリズムアート",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "シンプルなのに見飽きることのないミニマリズム風の絵。部屋にも生活感を一筆添えて。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2321,
+		icon = "3Ddrom_yuekecheng_item21",
+		model = {
+			"fbx/litmap_01/pre_db_decoration46_3"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration46_3/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2322] = {
+		name = "ミニ飾り皿",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "好きな飾り皿を身近に置くだけで、部屋にちょっとした自分らしさを。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2322,
+		icon = "3Ddrom_yuekecheng_item22",
+		model = {
+			"fbx/litmap_05/pre_db_decoration45"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_05/pre_db_decoration45/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2323] = {
+		name = "船鐘オブジェクト",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "航海の旅情をもたらすオブジェクト。船鐘といえど立派なオブジェのひとつになる。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2323,
+		icon = "3Ddrom_yuekecheng_item23",
+		model = {
+			"fbx/litmap_01/pre_db_yuekecheng_decoration01"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_yuekecheng_decoration01/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2324] = {
+		name = "レトロ地図の壁掛け",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "つい見入ってしまうレトロ風な地図。年季の入ったようなそれは冒険心を唆る。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2324,
+		icon = "3Ddrom_yuekecheng_item25",
+		model = {
+			"fbx/litmap_01/pre_db_billboard63"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard63/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2325] = {
+		name = "アロマキャンドル",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "ろうそくを灯し、ゆらめく灯りと香りで心と体をほぐそう。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2325,
+		icon = "3Ddrom_yuekecheng_item26",
+		model = {
+			"fbx/litmap_01/pre_db_decoration42"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration42/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2326] = {
+		name = "几帳面な立ち時計",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "端正な佇まいで毎日の暮らしにすっかりなじんでいる。ふと顔を上げて時間を確かめれば、次の予定の段取りもつく。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2326,
+		icon = "3Ddrom_yuekecheng_item27",
+		model = {
+			"fbx/litmap_01/pre_db_clock06"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_clock06/vfx_wupintishi01"
 		}
 	}
 	pg.base.dorm3d_collection_template[2601] = {

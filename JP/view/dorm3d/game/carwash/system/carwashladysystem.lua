@@ -17,6 +17,10 @@ slot0.OnInit = function(slot0)
 	slot0.waitingReactionReturnIdle = false
 	slot0.reactionLeftIdle = false
 	slot0.gameState = nil
+	slot0.extraProps = slot0:GetExtraProps() or {}
+	slot0.currentPosNode = nil
+	slot0.activeExtraProp = nil
+	slot0.isTimelineHidden = false
 end
 
 slot0.RegisterEvents = function(slot0)
@@ -44,15 +48,23 @@ slot0.RegisterEvents = function(slot0)
 		uv0:OnPlayPhase2Reaction(slot1)
 	end)
 	slot0:Bind(CarWashTimelineSystem.TIMELINE_SEQUENCE_BEGIN, function ()
+		uv0.isTimelineHidden = true
+
 		pg.ViewUtils.SetLayer(uv0.ladyTransform, Layer.UIHidden)
+		uv0:SetExtraPropTimelineHidden(uv0.activeExtraProp, true)
 	end)
 	slot0:Bind(CarWashTimelineSystem.TIMELINE_SEQUENCE_END, function ()
+		uv0.isTimelineHidden = false
+
 		pg.ViewUtils.SetLayer(uv0.ladyTransform, Layer.Character3D)
 		pg.ViewUtils.SetLayer(uv0.physicsCollider, Layer.CameraRT)
+		uv0:SetExtraPropTimelineHidden(uv0.activeExtraProp, false)
 	end)
 end
 
 slot0.OnDispose = function(slot0)
+	slot0:HideExtraProp()
+
 	slot0.hiddenReactionHitTime = nil
 	slot0.hiddenReactionConfigId = nil
 	slot0.hiddenReactionTriggered = nil
@@ -62,6 +74,10 @@ slot0.OnDispose = function(slot0)
 	slot0.reactionLeftIdle = nil
 	slot0.gameState = nil
 	slot0.colliderMap = nil
+	slot0.extraProps = nil
+	slot0.currentPosNode = nil
+	slot0.activeExtraProp = nil
+	slot0.isTimelineHidden = nil
 end
 
 slot0.OnUpdate = function(slot0, slot1)
@@ -129,8 +145,15 @@ slot0.OnLadyPosChanged = function(slot0, slot1)
 	slot2 = slot0.ladyPositionRoot:Find(slot0.posConfig.pos)
 
 	assert(slot2, "CarWash lady position node not found: " .. slot0.posConfig.pos)
+
+	slot0.currentPosNode = slot2
+
 	setParent(slot0.ladyTransform, slot2)
 	slot0:PlayAnim(slot0.posConfig.idle_anim, 0)
+
+	slot3, slot4 = slot0:GetPosExtraItem(slot0.posConfig)
+
+	slot0:SyncExtraProp(slot3, slot4, 0)
 
 	if slot0.hitReactionTF and slot0.hitReactionComp then
 		setActive(slot0.hitReactionTF, false)
@@ -185,13 +208,17 @@ slot0.GetCharacterHitConfig = function(slot0, slot1)
 end
 
 slot0.OnCharacterHit = function(slot0, slot1, slot2, slot3)
-	if (slot3 or slot0:GetCharacterHitConfig(slot1.collider.gameObject.name)) and slot0:CanTriggerReactionAnim() and slot0:GetTriggerAnim(slot3) ~= "" then
-		slot0:PlayReactionAnim(slot5, function ()
-			uv0:Emit(CarWashGameFlowSystem.MODIFY_HEART_BEAT_VALUE, uv1.mood_value_plus)
-			uv0:Emit(CarWashMainPage.SHOW_EXPRESSION_HUD, uv1.mood_value_plus > 0 and CarWashMainPage.EXPRESSION_TYPE.LIKE or CarWashMainPage.EXPRESSION_TYPE.HATE)
-		end)
+	if (slot3 or slot0:GetCharacterHitConfig(slot1.collider.gameObject.name)) and slot0:CanTriggerReactionAnim() then
+		slot5, slot6, slot7 = slot0:GetTriggerAnim(slot3)
 
-		return
+		if slot5 ~= "" then
+			slot0:PlayReactionAnim(slot5, function ()
+				uv0:Emit(CarWashGameFlowSystem.MODIFY_HEART_BEAT_VALUE, uv1.mood_value_plus)
+				uv0:Emit(CarWashMainPage.SHOW_EXPRESSION_HUD, uv1.mood_value_plus > 0 and CarWashMainPage.EXPRESSION_TYPE.LIKE or CarWashMainPage.EXPRESSION_TYPE.HATE)
+			end, slot6, slot7)
+
+			return
+		end
 	end
 
 	if slot0.hitReactionComp then
@@ -254,11 +281,14 @@ slot0.OnPlayPhase2Reaction = function(slot0, slot1)
 	slot3 = pg.dorm3d_carwash_animation[slot2]
 
 	assert(slot3, "CarWash phase2 animation config not found: " .. tostring(slot2))
-	assert(slot0:GetTriggerAnim(slot3) ~= "", "CarWash phase2 reaction animation not found: " .. tostring(slot2))
+
+	slot4, slot5, slot6 = slot0:GetTriggerAnim(slot3)
+
+	assert(slot4 ~= "", "CarWash phase2 reaction animation not found: " .. tostring(slot2))
 	warning("Play phase2 reaction anim: " .. slot4)
 	slot0:PlayReactionAnim(slot4, function ()
 		existCall(uv0.callback, true)
-	end)
+	end, slot5, slot6)
 end
 
 slot0.TryHandleHiddenReaction = function(slot0, slot1, slot2)
@@ -311,27 +341,28 @@ end
 
 slot0.GetTriggerAnim = function(slot0, slot1)
 	if slot1.anim ~= "" then
-		return slot1.anim
+		slot2, slot3 = slot0:GetAnimExtraItem(slot1, false)
+
+		return slot1.anim, slot2, slot3
 	end
 
 	if slot1.anim_l ~= "" and slot1.anim_r ~= "" then
-		if slot0:IsMainCameraOnLeftSide() then
-			return slot1.anim_l
-		else
-			return slot1.anim_r
-		end
+		slot4, slot5 = slot0:GetAnimExtraItem(slot1, true, slot2)
+
+		return slot0:IsMainCameraOnLeftSide() and slot1.anim_l or slot1.anim_r, slot4, slot5
 	end
 
-	return ""
+	return "", nil, 
 end
 
-slot0.PlayReactionAnim = function(slot0, slot1, slot2)
+slot0.PlayReactionAnim = function(slot0, slot1, slot2, slot3, slot4)
 	slot0.reactionAnim = slot1
 	slot0.reactionCallback = slot2
 	slot0.waitingReactionReturnIdle = true
 	slot0.reactionLeftIdle = false
 
 	slot0:PlayAnim(slot1)
+	slot0:SyncExtraProp(slot3, slot4)
 end
 
 slot0.UpdateReactionState = function(slot0)
@@ -350,6 +381,7 @@ slot0.UpdateReactionState = function(slot0)
 	end
 
 	slot0:ResetReactionState()
+	slot0:RestoreIdleExtraProp()
 	existCall(slot0.reactionCallback)
 end
 
@@ -402,6 +434,148 @@ slot0.PlayFaceAnim = function(slot0, slot1)
 	end
 
 	slot0.ladyAnimator:CrossFadeInFixedTime(slot1, 0, slot0.ladyAnimFaceLayerIndex)
+end
+
+slot0.GetPosExtraItem = function(slot0, slot1)
+	if type(slot1 and slot1.extra_item) ~= "table" or #slot2 == 0 then
+		return nil, 
+	end
+
+	assert(#slot2 == 2 and slot2[1] ~= "" and slot2[2] ~= "", "CarWash pos extra_item must be {ab, anim}: posId=" .. tostring(slot1.id))
+
+	return slot2[1], slot2[2]
+end
+
+slot0.GetAnimExtraItem = function(slot0, slot1, slot2, slot3)
+	if type(slot1 and slot1.extra_item) ~= "table" or #slot4 == 0 then
+		return nil, 
+	end
+
+	if slot2 then
+		assert(#slot4 == 3 and slot4[1] ~= "" and slot4[2] ~= "" and slot4[3] ~= "", "CarWash directional animation extra_item must be {ab, anim_l, anim_r}: animId=" .. tostring(slot1.id))
+
+		return slot4[1], slot3 and slot4[2] or slot4[3]
+	end
+
+	assert(#slot4 == 2 and slot4[1] ~= "" and slot4[2] ~= "", "CarWash animation extra_item must be {ab, anim}: animId=" .. tostring(slot1.id))
+
+	return slot4[1], slot4[2]
+end
+
+slot0.SyncExtraProp = function(slot0, slot1, slot2, slot3)
+	if not slot1 or slot1 == "" then
+		slot0:HideExtraProp()
+
+		return
+	end
+
+	assert(slot2 and slot2 ~= "", "CarWash extra prop anim is empty for ab: " .. tostring(slot1))
+	assert(slot0.currentPosNode, "CarWash current pos node is nil")
+
+	slot4 = slot0.extraProps and slot0.extraProps[slot1]
+
+	assert(slot4, "CarWash extra prop not preloaded: " .. tostring(slot1))
+
+	if not (slot0.activeExtraProp == slot4) then
+		slot0:HideExtraProp()
+
+		slot0.activeExtraProp = slot4
+	end
+
+	if slot4.tf.parent ~= slot0.currentPosNode or not slot5 then
+		setParent(slot4.tf, slot0.currentPosNode)
+
+		slot4.tf.localPosition = Vector3.zero
+		slot4.tf.localRotation = Quaternion.identity
+	end
+
+	if not slot5 then
+		setActive(slot4.go, true)
+
+		if slot0.isTimelineHidden then
+			slot0:SetExtraPropTimelineHidden(slot4, true)
+		end
+	end
+
+	slot7 = slot4.animator
+
+	if IsUnityEditor and not slot7:HasState(0, Animator.StringToHash(slot2)) then
+		errorMsg("！！！！！！！！道具动画不存在>>>>>>>>>>>>>", slot1, slot2)
+	end
+
+	slot3 = slot3 or 0.5
+
+	if not slot5 or slot6 or slot3 <= 0 then
+		slot7:Play(slot2, 0, 0)
+		slot7:Update(0)
+	elseif not slot7:GetCurrentAnimatorStateInfo(0):IsName(slot2) then
+		slot7:CrossFadeInFixedTime(slot2, slot3, 0)
+	end
+end
+
+slot0.RestoreIdleExtraProp = function(slot0)
+	slot1, slot2 = slot0:GetPosExtraItem(slot0.posConfig)
+
+	if not slot1 then
+		slot0:HideExtraProp()
+
+		return
+	end
+
+	if slot0.activeExtraProp == (slot0.extraProps and slot0.extraProps[slot1]) and slot3 and slot3.animator and (slot3.animator:IsInTransition(0) or slot4:GetCurrentAnimatorStateInfo(0):IsName(slot2)) then
+		return
+	end
+
+	slot0:SyncExtraProp(slot1, slot2, 0)
+end
+
+slot0.HideExtraProp = function(slot0)
+	if not slot0.activeExtraProp then
+		return
+	end
+
+	slot0.activeExtraProp = nil
+
+	slot0:SetExtraPropTimelineHidden(slot1, false)
+
+	if not IsNil(slot1.go) then
+		setActive(slot1.go, false)
+	end
+end
+
+slot0.SetExtraPropTimelineHidden = function(slot0, slot1, slot2)
+	if not slot1 or IsNil(slot1.tf) then
+		return
+	end
+
+	if slot2 then
+		if slot1.savedLayers then
+			return
+		end
+
+		slot5 = slot1.tf
+
+		table.IpairsCArray(slot5:GetComponentsInChildren(typeof(Transform), true), function (slot0, slot1)
+			uv0[slot1] = slot1.gameObject.layer
+			slot1.gameObject.layer = Layer.UIHidden
+		end)
+
+		slot1.savedLayers = {}
+
+		return
+	end
+
+	if not slot1.savedLayers then
+		return
+	end
+
+	for slot6, slot7 in pairs(slot1.savedLayers) do
+		if not IsNil(slot6) then
+			slot6.gameObject.layer = slot7
+		end
+	end
+
+	slot1.savedLayers = nil
 end
 
 return slot0
