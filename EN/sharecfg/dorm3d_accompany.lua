@@ -19,12 +19,18 @@ pg.dorm3d_accompany.all = {
 	211,
 	212,
 	221,
-	222
+	222,
+	231,
+	232
 }
 pg.dorm3d_accompany.get_id_list_by_ship_id = {
 	[10517] = {
 		111,
 		112
+	},
+	[10710] = {
+		231,
+		232
 	},
 	[19903] = {
 		31,
@@ -62,7 +68,7 @@ pg.base.dorm3d_accompany = {}
 (function ()
 	pg.base.dorm3d_accompany[1] = {
 		sceneInfo = "map_siriushostel_01|Tianlangxing_DB/SiriusHostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "tianlangxing_accompany_room",
 		ship_id = 20220,
@@ -82,7 +88,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[2] = {
 		sceneInfo = "map_beach_01|Beach",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "tianlangxing_accompany_beach",
 		ship_id = 20220,
@@ -106,7 +112,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[3] = {
 		sceneInfo = "map_publiccafe_01|Publiccafe",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "cafe_accompany",
 		ship_id = 20220,
@@ -130,7 +136,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[21] = {
 		sceneInfo = "map_noshirohostel_01|Nengdai_DB/NoshiroHostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "nengdai_accompany_room",
 		ship_id = 30221,
@@ -150,7 +156,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[22] = {
 		sceneInfo = "map_beach_01|Beach",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "tianlangxing_accompany_beach",
 		ship_id = 30221,
@@ -174,7 +180,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[31] = {
 		sceneInfo = "map_anchoragehostel_01|Ankeleiqi_DB/Anchoragehostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "ankeleiqi_accompany_room",
 		ship_id = 19903,
@@ -194,7 +200,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[32] = {
 		sceneInfo = "map_beach_01|Beach",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "tianlangxing_accompany_beach",
 		ship_id = 19903,
@@ -218,7 +224,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[111] = {
 		sceneInfo = "map_newjerseyhostel_01|Xinzexi_DB/Newjerseyhostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "xinzexi_accompany_room",
 		ship_id = 10517,
@@ -238,7 +244,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[112] = {
 		sceneInfo = "map_publiccafe_01|Publiccafe",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "cafe_accompany",
 		ship_id = 10517,
@@ -262,7 +268,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[121] = {
 		sceneInfo = "map_dafeng_01|Dafeng_DB/Dafenghostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "dafeng_accompany_room",
 		ship_id = 30707,
@@ -282,7 +288,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[122] = {
 		sceneInfo = "map_publiccafe_01|Publiccafe",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "cafe_accompany",
 		ship_id = 30707,
@@ -306,7 +312,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[141] = {
 		sceneInfo = "map_aijier_01|Aijier_DB/Aijierhostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "aijier_accompany_room",
 		ship_id = 49905,
@@ -326,7 +332,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[142] = {
 		sceneInfo = "map_publiccafe_01|Publiccafe",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "cafe_accompany",
 		ship_id = 49905,
@@ -350,7 +356,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[211] = {
 		sceneInfo = "map_naximofu_01|Naximofu_DB/Naximofuhostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "naximofu_accompany_room",
 		ship_id = 79902,
@@ -370,7 +376,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[212] = {
 		sceneInfo = "map_carwash_01|Carwash",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "carwash_accompany",
 		ship_id = 79902,
@@ -394,7 +400,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[221] = {
 		sceneInfo = "map_yuanchou_01|Yuanchou_DB/Yuanchouhostel",
-		name = "日常相伴",
+		name = "Beach",
 		performance_time = 20,
 		image = "yuanchou_accompany_room",
 		ship_id = 20707,
@@ -414,7 +420,7 @@ pg.base.dorm3d_accompany = {}
 	}
 	pg.base.dorm3d_accompany[222] = {
 		sceneInfo = "map_carwash_01|Carwash",
-		name = "休闲相伴",
+		name = "Bedroom",
 		performance_time = 20,
 		image = "carwash_accompany",
 		ship_id = 20707,
@@ -434,6 +440,50 @@ pg.base.dorm3d_accompany = {}
 			5,
 			26,
 			20707
+		}
+	}
+	pg.base.dorm3d_accompany[231] = {
+		sceneInfo = "map_yuekecheng_01|Yuekecheng_DB/Yuekechenghostel",
+		name = "Beach",
+		performance_time = 20,
+		image = "yuekecheng2_accompany_room",
+		ship_id = 10710,
+		resource_room = 23,
+		timeline = "Xiangban_personal_10710",
+		id = 231,
+		favor = {
+			300,
+			{
+				1015,
+				1016,
+				1017
+			}
+		},
+		jump_trigger = {},
+		unlock = {}
+	}
+	pg.base.dorm3d_accompany[232] = {
+		sceneInfo = "map_carwash_01|Carwash",
+		name = "Bedroom",
+		performance_time = 20,
+		image = "carwash_accompany",
+		ship_id = 10710,
+		resource_room = 26,
+		timeline = "Xiangban_carwash_10710",
+		id = 232,
+		favor = {
+			300,
+			{
+				1015,
+				1016,
+				1017
+			}
+		},
+		jump_trigger = {},
+		unlock = {
+			5,
+			26,
+			10710
 		}
 	}
 end)()

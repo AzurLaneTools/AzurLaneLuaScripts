@@ -9,7 +9,7 @@ slot0.Init = function(slot0)
 
 	setText(slot0.songText, slot0.gameConfig.song_name)
 
-	slot1 = ShipGroup.getDefaultShipNameByGroupID(slot0.contextData.groupId)
+	slot1 = Apartment.GetName(slot0.contextData.groupId)
 
 	setText(slot0.performerText, i18n("dorm3d_cafe_minigame1", slot1))
 	setText(slot0.hintText, i18n("dorm3d_cafe_minigame2", slot1))

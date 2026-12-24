@@ -681,6 +681,11 @@ pg.activity_ins_template.all = {
 	686,
 	687,
 	688,
+	689,
+	690,
+	691,
+	692,
+	693,
 	20001,
 	20002,
 	20003,
@@ -699,7 +704,8 @@ pg.activity_ins_template.all = {
 	20016,
 	20017,
 	20018,
-	20019
+	20019,
+	20020
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_template = {}
@@ -29411,6 +29417,146 @@ end)()
 		time_persist = {},
 		npc_discuss_persist = {}
 	}
+	pg.base.activity_ins_template[689] = {
+		ship_group = 29906,
+		name = "Duncan",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "dengken",
+		id = 689,
+		group_id = 689,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
+			},
+			{
+				16,
+				0,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[690] = {
+		ship_group = 39908,
+		name = "Takahashi",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "gaoliang",
+		id = 690,
+		group_id = 690,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				25
+			},
+			{
+				11,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[691] = {
+		ship_group = 89905,
+		name = "Orage",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "baofengyu",
+		id = 691,
+		group_id = 691,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				26
+			},
+			{
+				10,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[692] = {
+		ship_group = 49911,
+		name = "Max Immelmann",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "makesi",
+		id = 692,
+		group_id = 692,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				27
+			},
+			{
+				18,
+				30,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[693] = {
+		ship_group = 129901,
+		name = "Valparaíso",
+		type = 1,
+		picture_persist = "",
+		title = "",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "waerpalaisuo",
+		id = 693,
+		group_id = 693,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				28
+			},
+			{
+				10,
+				17,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
 	pg.base.activity_ins_template[20001] = {
 		ship_group = 0,
 		name = "",
@@ -29887,6 +30033,8 @@ end)()
 		time_persist = {},
 		npc_discuss_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_template[20018] = {
 		ship_group = 0,
 		name = "",
@@ -29936,6 +30084,34 @@ end)()
 			},
 			{
 				14,
+				0,
+				0
+			}
+		},
+		time_persist = {},
+		npc_discuss_persist = {}
+	}
+	pg.base.activity_ins_template[20020] = {
+		ship_group = 0,
+		name = "",
+		type = 2,
+		picture_persist = "",
+		title = "[Exclusive from the Port] How Will YOU Spend New Year's Eve?",
+		message_persist = "",
+		is_active = 1,
+		official_type = 0,
+		sculpture = "",
+		id = 20020,
+		group_id = 20020,
+		oalist_pic_persist = "",
+		time = {
+			{
+				2026,
+				12,
+				24
+			},
+			{
+				15,
 				0,
 				0
 			}

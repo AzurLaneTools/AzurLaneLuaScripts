@@ -4465,11 +4465,21 @@ pg.memory_template.all = {
 	5736,
 	5741,
 	5742,
+	5743,
+	5744,
 	5745,
 	5746,
 	5747,
 	5748,
 	5749,
+	5750,
+	5751,
+	5752,
+	5753,
+	5754,
+	5755,
+	5756,
+	5757,
 	10011,
 	10012,
 	10013,
@@ -85138,6 +85148,42 @@ end)()
 			"JINTIANQINGZHUIRUZHECHANGLANGMAN2"
 		}
 	}
+	pg.base.memory_template[5743] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "New Innovation, New Invitation",
+		condition = "Access the event page of Tonight, Let Us Fall Into Romance, Part 2.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5743,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN3"
+		}
+	}
+	pg.base.memory_template[5744] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Le Fantasque's Romance",
+		condition = "Read all the stories in Part 2 of Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN4",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5744,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN4"
+		}
+	}
 	pg.base.memory_template[5745] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85226,6 +85272,150 @@ end)()
 		is_open = 0,
 		unlock_pre = {
 			"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+		}
+	}
+	pg.base.memory_template[5750] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Co-op Strategizing at the Secret Base",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN10",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5750,
+		icon = "memory_jintianqingzhuiruzhechanglangman7",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN10"
+		}
+	}
+	pg.base.memory_template[5751] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A Dragon and Her Hoard",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN11",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5751,
+		icon = "memory_jintianqingzhuiruzhechanglangman8",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN11"
+		}
+	}
+	pg.base.memory_template[5752] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A Cheater's Slip Up",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN12",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5752,
+		icon = "memory_jintianqingzhuiruzhechanglangman9",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN12"
+		}
+	}
+	pg.base.memory_template[5753] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "One Lucky Customer",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN13",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5753,
+		icon = "memory_jintianqingzhuiruzhechanglangman10",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN13"
+		}
+	}
+	pg.base.memory_template[5754] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A Toast Under the Dancing Shadows",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN14",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5754,
+		icon = "memory_jintianqingzhuiruzhechanglangman11",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN14"
+		}
+	}
+	pg.base.memory_template[5755] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Alsace's Emergency Request",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN15",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5755,
+		icon = "memory_jintianqingzhuiruzhechanglangman12",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN15"
+		}
+	}
+	pg.base.memory_template[5756] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "A New Service Protocol",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN16",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5756,
+		icon = "memory_jintianqingzhuiruzhechanglangman13",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN16"
+		}
+	}
+	pg.base.memory_template[5757] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "Lingering Moments",
+		condition = "Unlock Yorktown II's story in Tonight, Let Us Fall Into Romance.",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN17",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5757,
+		icon = "memory_jintianqingzhuiruzhechanglangman14",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN17"
 		}
 	}
 	pg.base.memory_template[10011] = {
@@ -85660,6 +85850,8 @@ end)()
 			"NEPU_DAILY6"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[10042] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85840,8 +86032,6 @@ end)()
 			"YINGHUA1"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10052] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87462,6 +87652,8 @@ end)()
 			"LINGHANGYUANTANXIN15"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20067] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87642,8 +87834,6 @@ end)()
 			"LINGHANGYUANTANXIN25"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20077] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89264,6 +89454,8 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA18"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20168] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89444,8 +89636,6 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA28"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20178] = {
 		ship_group = 0,
 		subtitle = "",

@@ -13,6 +13,7 @@ MusicPlayer = require("Support/Helpers/MusicPlayer")
 require("Support/Helpers/AlgorithmHelper")
 
 TimelinePlayer = require("Support/Helpers/TimelinePlayer")
+EffectPlayer = require("Support/Helpers/EffectPlayer")
 ReflectionHelp = require("Support/Helpers/ReflectionHelp")
 Heap = require("Support/Helpers/Heap")
 ProxyRegister = require("Support/Helpers/ProxyRegister")

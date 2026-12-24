@@ -239,6 +239,32 @@ pg.dorm3d_collection_template.all = {
 	2222,
 	2223,
 	2225,
+	2301,
+	2302,
+	2303,
+	2304,
+	2305,
+	2306,
+	2307,
+	2308,
+	2309,
+	2310,
+	2311,
+	2312,
+	2313,
+	2314,
+	2315,
+	2316,
+	2317,
+	2318,
+	2319,
+	2320,
+	2321,
+	2322,
+	2323,
+	2324,
+	2325,
+	2326,
 	2601,
 	2602,
 	2603,
@@ -505,6 +531,34 @@ pg.dorm3d_collection_template.get_id_list_by_room_id = {
 		2222,
 		2223,
 		2225
+	},
+	[23] = {
+		2301,
+		2302,
+		2303,
+		2304,
+		2305,
+		2306,
+		2307,
+		2308,
+		2309,
+		2310,
+		2311,
+		2312,
+		2313,
+		2314,
+		2315,
+		2316,
+		2317,
+		2318,
+		2319,
+		2320,
+		2321,
+		2322,
+		2323,
+		2324,
+		2325,
+		2326
 	},
 	[26] = {
 		2601,
@@ -5457,6 +5511,552 @@ end)()
 		},
 		vfx_prefab = {
 			"fbx/litmap_01/pre_db_cupboard51/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2301] = {
+		name = "Elegant Floral Paintings",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "Paintings with a refined charm, offering a sense of ease whenever one glances at them during rest.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2301,
+		icon = "3Ddrom_yuekecheng_item1",
+		model = {
+			"fbx/litmap_01/pre_db_billboard68"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard68/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2302] = {
+		name = "Piano Room Desk Lamp",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "Gentle lighting illuminates daily practice, making sheet music easier to read.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2302,
+		icon = "3Ddrom_yuekecheng_item2",
+		model = {
+			"fbx/litmap_01/pre_db_desklamp16"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_desklamp16/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2303] = {
+		name = "Retro Radio",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A radio with a nostalgic style, perfect for putting on a program and passing the time.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2303,
+		icon = "3Ddrom_yuekecheng_item3",
+		model = {
+			"fbx/litmap_01/pre_db_decoration43"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration43/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2304] = {
+		name = "Painting of a Ship at Sea",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "This painting captures a sailboat, making the viewer want to stretch their sea legs.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2304,
+		icon = "3Ddrom_yuekecheng_item4",
+		model = {
+			"fbx/litmap_01/pre_db_billboard54a"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard54a/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2305] = {
+		name = "Flower Arrangement",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "The decor and flowers complement each other, livening up this corner of the room.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2305,
+		icon = "3Ddrom_yuekecheng_item5",
+		model = {
+			"fbx/litmap_01/pre_db_flowerpot37"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_flowerpot37/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2306] = {
+		name = "Lounge Lamp",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A floor lamp sitting in the lounge area adds warmth and intimacy to late-night conversation.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2306,
+		icon = "3Ddrom_yuekecheng_item6",
+		model = {
+			"fbx/litmap_01/pre_db_floorlamp01"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_floorlamp01/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2307] = {
+		name = "Portable Gramophone",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "This device allows you to enjoy your favorite songs even on the go.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2307,
+		icon = "3Ddrom_yuekecheng_item7",
+		model = {
+			"fbx/litmap_01/pre_db_decoration48"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration48/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2308] = {
+		name = "Vinyl Collection",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "Just one beloved record is all you need to get through lonely nights.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2308,
+		icon = "3Ddrom_yuekecheng_item8",
+		model = {
+			"fbx/litmap_01/pre_db_decoration28b"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration28b/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2309] = {
+		name = "Sheet Music Stand",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A constant companion for piano players. Adds a ritualistic touch to every practice session.",
+		text = "dorm3d_yuekecheng_table",
+		id = 2309,
+		icon = "3Ddrom_yuekecheng_item9",
+		model = {
+			"fbx/litmap_01/pre_db_yuekecheng_shelf02"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_yuekecheng_shelf02/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2310] = {
+		name = "Seaside Sailboat Painting",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "The silhouette of a ship docked by the coast evokes a sense of calm and brings a refreshing touch to the space.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2310,
+		icon = "3Ddrom_yuekecheng_item10",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_billboard64"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_billboard64/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2311] = {
+		name = "Sailboat Model",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A model sailboat. The perfect conversation starter for stories of distant travels.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2311,
+		icon = "3Ddrom_yuekecheng_item11",
+		model = {
+			"fbx/litmap_01/pre_db_collectibles02"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_collectibles02/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2312] = {
+		name = "Bedside Stool",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A comfortable, tastefully designed stool fits perfectly by the bed.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2312,
+		icon = "3Ddrom_yuekecheng_item12",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_ykc_bed01a_0"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_ykc_bed01a_0/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2313] = {
+		name = "Off-White Dress",
+		award = 0,
+		time = 2,
+		room_id = 23,
+		desc = "A dress with a time-tested design. It's perfect for both simple outings and classy parties.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2313,
+		icon = "3Ddrom_yuekecheng_item13",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night/pre_db_coathanger06_6"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night/pre_db_coathanger06_6/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2314] = {
+		name = "High Heels",
+		award = 0,
+		time = 1,
+		room_id = 23,
+		desc = "Elegant heels, always worn on special days.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2314,
+		icon = "3Ddrom_yuekecheng_item14",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0/pre_db_shoe08_03"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0/pre_db_shoe08_03/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2315] = {
+		name = "Round Table",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A table suitable for casual relaxation or hosting guests.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2315,
+		icon = "3Ddrom_yuekecheng_item15",
+		model = {
+			"fbx/litmap_01/pre_db_table34"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_table34/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2316] = {
+		name = "Reading Lamp",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A lamp with a soft, pleasant glow sets the mood for reading time and other leisurely moments.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2316,
+		icon = "3Ddrom_yuekecheng_item16",
+		model = {
+			"fbx/litmap_01/pre_db_desklamp17"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_desklamp17/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2317] = {
+		name = "Evening Desk Lamp",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "This lamp shines in the night, infusing the room with cozy tranquility.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2317,
+		icon = "3Ddrom_yuekecheng_item17",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_desklamp14_1"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_desklamp14_1/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2318] = {
+		name = "Windowside Art",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A painting showing the view outside a window. It offers a pleasant sight for one at rest.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2318,
+		icon = "3Ddrom_yuekecheng_item18",
+		model = {
+			"fbx/litmap_01/pre_db_billboard62b"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard62b/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2319] = {
+		name = "Everyday Goods Cabinet",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "This cabinet stores everyday small items, offering quick and effortless retrieval.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2319,
+		icon = "3Ddrom_yuekecheng_item19",
+		model = {
+			"fbx/litmap_01/pre_db_table32"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_table32/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2320] = {
+		name = "Military Cap",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A decorated cap. Its careful display is proof of how beloved it is.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2320,
+		icon = "3Ddrom_yuekecheng_item20",
+		model = {
+			"fbx/litmap_01/pre_db_jewelrybox03"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_jewelrybox03/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2321] = {
+		name = "Minimalist Art",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A simple, but timeless minimalistic art piece adds a lived-in feeling to the room.",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2321,
+		icon = "3Ddrom_yuekecheng_item21",
+		model = {
+			"fbx/litmap_01/pre_db_decoration46_3"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration46_3/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2322] = {
+		name = "Decorative Plate",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "Just placing a favorite decoration is enough to make a room feel truly yours.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2322,
+		icon = "3Ddrom_yuekecheng_item22",
+		model = {
+			"fbx/litmap_05/pre_db_decoration45"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_05/pre_db_decoration45/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2323] = {
+		name = "Nautical Clock",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A nautical-themed display item. Though it's a ship's bell, it fits right in.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2323,
+		icon = "3Ddrom_yuekecheng_item23",
+		model = {
+			"fbx/litmap_01/pre_db_yuekecheng_decoration01"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_yuekecheng_decoration01/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2324] = {
+		name = "Retro Map",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "A retro-style map that you can't help but stare at. Its worn-out look stirs one's adventurous spirit.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2324,
+		icon = "3Ddrom_yuekecheng_item25",
+		model = {
+			"fbx/litmap_01/pre_db_billboard63"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard63/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2325] = {
+		name = "Cozy Candle",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "Light a candle and relax in its soft glow.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2325,
+		icon = "3Ddrom_yuekecheng_item26",
+		model = {
+			"fbx/litmap_01/pre_db_decoration42"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration42/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2326] = {
+		name = "Methodical Grandfather Clock",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "Refined and seamlessly blending into everyday life. Take a quick glance at the time to keep track of your plans.",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2326,
+		icon = "3Ddrom_yuekecheng_item27",
+		model = {
+			"fbx/litmap_01/pre_db_clock06"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_clock06/vfx_wupintishi01"
 		}
 	}
 	pg.base.dorm3d_collection_template[2601] = {

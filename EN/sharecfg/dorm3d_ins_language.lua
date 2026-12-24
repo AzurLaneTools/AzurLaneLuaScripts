@@ -77,7 +77,17 @@ pg.dorm3d_ins_language.all = {
 	"yuanchou_2_1",
 	"yuanchou_2_1_1",
 	"yuanchou_2_2",
-	"yuanchou_2_2_1"
+	"yuanchou_2_2_1",
+	"yuekechengII_1",
+	"yuekechengII_1_1",
+	"yuekechengII_1_1_1",
+	"yuekechengII_1_2",
+	"yuekechengII_1_2_1",
+	"yuekechengII_2",
+	"yuekechengII_2_1",
+	"yuekechengII_2_1_1",
+	"yuekechengII_2_2",
+	"yuekechengII_2_2_1"
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_language = {}
@@ -456,6 +466,56 @@ pg.base.dorm3d_ins_language = {}
 	pg.base.dorm3d_ins_language.yuanchou_2_2_1 = {
 		value = "I set aside a cup just for you. Hurry over and give it a try!",
 		key = "yuanchou_2_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1 = {
+		value = "I swapped out the floral arrangement, and my tea is just the perfect temperature. It's an afternoon like any other, but it doesn't feel right when the seat across from me is empty.",
+		key = "yuekechengII_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_1 = {
+		value = "Did you make that second cup for me?",
+		key = "yuekechengII_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_1_1 = {
+		value = "Heehee. I made it all for you, silly.",
+		key = "yuekechengII_1_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_2 = {
+		value = "Are you waiting for me?",
+		key = "yuekechengII_1_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_1_2_1 = {
+		value = "Was it that easy to tell? You can see right through me. Come soon, okay?",
+		key = "yuekechengII_1_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2 = {
+		value = "The breeze by the window is lovely. I just hit a stopping point in my book. The only thing that could make this afternoon more perfect... is somebody to lean on.",
+		key = "yuekechengII_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_1 = {
+		value = "You're welcome to lean on me any time.",
+		key = "yuekechengII_2_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_1_1 = {
+		value = "Thank you, Commander. I'll hold you to that. The seat next to me is free, and I have a blanket right here.",
+		key = "yuekechengII_2_1_1",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_2 = {
+		value = "Don't catch a cold, alright?",
+		key = "yuekechengII_2_2",
+		is_active = "0"
+	}
+	pg.base.dorm3d_ins_language.yuekechengII_2_2_1 = {
+		value = "Of course. But if you were here, I'd just lean on you the whole time... That would keep me warm.",
+		key = "yuekechengII_2_2_1",
 		is_active = "0"
 	}
 end)()

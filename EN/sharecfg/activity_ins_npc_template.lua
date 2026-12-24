@@ -6601,6 +6601,70 @@ pg.activity_ins_npc_template.all = {
 	7754,
 	7756,
 	7758,
+	7760,
+	7761,
+	7762,
+	7763,
+	7764,
+	7765,
+	7766,
+	7767,
+	7768,
+	7769,
+	7770,
+	7772,
+	7774,
+	7776,
+	7777,
+	7778,
+	7779,
+	7780,
+	7781,
+	7782,
+	7783,
+	7784,
+	7785,
+	7787,
+	7789,
+	7791,
+	7792,
+	7793,
+	7794,
+	7795,
+	7796,
+	7797,
+	7798,
+	7799,
+	7800,
+	7802,
+	7804,
+	7806,
+	7807,
+	7808,
+	7809,
+	7810,
+	7811,
+	7812,
+	7813,
+	7814,
+	7815,
+	7816,
+	7817,
+	7819,
+	7821,
+	7823,
+	7824,
+	7825,
+	7826,
+	7827,
+	7828,
+	7829,
+	7830,
+	7831,
+	7832,
+	7833,
+	7835,
+	7837,
 	100001,
 	100002,
 	100003,
@@ -7207,7 +7271,32 @@ pg.activity_ins_npc_template.all = {
 	100667,
 	100668,
 	100669,
-	100670
+	100670,
+	100672,
+	100673,
+	100674,
+	100675,
+	100676,
+	100677,
+	100678,
+	100679,
+	100680,
+	100681,
+	100682,
+	100683,
+	100684,
+	100685,
+	100686,
+	100687,
+	100688,
+	100689,
+	100691,
+	100692,
+	100693,
+	100694,
+	100696,
+	100697,
+	100698
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_npc_template = {}
@@ -130815,6 +130904,456 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
+	pg.base.activity_ins_npc_template[7760] = {
+		ship_group = 10655,
+		message_persist = "",
+		id = 7760,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7761] = {
+		ship_group = 10711,
+		message_persist = "",
+		id = 7761,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+end)()
+(function ()
+	pg.base.activity_ins_npc_template[7762] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7762,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7763] = {
+		ship_group = 20208,
+		message_persist = "",
+		id = 7763,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7764] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7764,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7765] = {
+		ship_group = 20208,
+		message_persist = "",
+		id = 7765,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7766] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7766,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7767] = {
+		ship_group = 31201,
+		message_persist = "",
+		id = 7767,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7768] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7768,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7769] = {
+		ship_group = 31201,
+		message_persist = "",
+		id = 7769,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7770] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7770,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7772] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7772,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7774] = {
+		ship_group = 29906,
+		message_persist = "",
+		id = 7774,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7776] = {
+		ship_group = 30127,
+		message_persist = "",
+		id = 7776,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7777] = {
+		ship_group = 30192,
+		message_persist = "",
+		id = 7777,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7778] = {
+		ship_group = 30128,
+		message_persist = "",
+		id = 7778,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7779] = {
+		ship_group = 30320,
+		message_persist = "",
+		id = 7779,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7780] = {
+		ship_group = 30516,
+		message_persist = "",
+		id = 7780,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7781] = {
+		ship_group = 80205,
+		message_persist = "",
+		id = 7781,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7782] = {
+		ship_group = 70203,
+		message_persist = "",
+		id = 7782,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7783] = {
+		ship_group = 80205,
+		message_persist = "",
+		id = 7783,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7784] = {
+		ship_group = 70203,
+		message_persist = "",
+		id = 7784,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7785] = {
+		ship_group = 80205,
+		message_persist = "",
+		id = 7785,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7787] = {
+		ship_group = 39908,
+		message_persist = "",
+		id = 7787,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7789] = {
+		ship_group = 39908,
+		message_persist = "",
+		id = 7789,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7791] = {
+		ship_group = 70202,
+		message_persist = "",
+		id = 7791,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7792] = {
+		ship_group = 89905,
+		message_persist = "",
+		id = 7792,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7793] = {
+		ship_group = 70202,
+		message_persist = "",
+		id = 7793,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7794] = {
+		ship_group = 30221,
+		message_persist = "",
+		id = 7794,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7795] = {
+		ship_group = 89905,
+		message_persist = "",
+		id = 7795,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7796] = {
+		ship_group = 30221,
+		message_persist = "",
+		id = 7796,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7797] = {
+		ship_group = 10601,
+		message_persist = "",
+		id = 7797,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7798] = {
+		ship_group = 89905,
+		message_persist = "",
+		id = 7798,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7799] = {
+		ship_group = 10601,
+		message_persist = "",
+		id = 7799,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7800] = {
+		ship_group = 89905,
+		message_persist = "",
+		id = 7800,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7802] = {
+		ship_group = 89905,
+		message_persist = "",
+		id = 7802,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7804] = {
+		ship_group = 89905,
+		message_persist = "",
+		id = 7804,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7806] = {
+		ship_group = 30111,
+		message_persist = "",
+		id = 7806,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7807] = {
+		ship_group = 30112,
+		message_persist = "",
+		id = 7807,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7808] = {
+		ship_group = 30184,
+		message_persist = "",
+		id = 7808,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7809] = {
+		ship_group = 49911,
+		message_persist = "",
+		id = 7809,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7810] = {
+		ship_group = 30184,
+		message_persist = "",
+		id = 7810,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7811] = {
+		ship_group = 49906,
+		message_persist = "",
+		id = 7811,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7812] = {
+		ship_group = 49907,
+		message_persist = "",
+		id = 7812,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7813] = {
+		ship_group = 49911,
+		message_persist = "",
+		id = 7813,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7814] = {
+		ship_group = 80401,
+		message_persist = "",
+		id = 7814,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7815] = {
+		ship_group = 30116,
+		message_persist = "",
+		id = 7815,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7816] = {
+		ship_group = 960019,
+		message_persist = "",
+		id = 7816,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7817] = {
+		ship_group = 30116,
+		message_persist = "",
+		id = 7817,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7819] = {
+		ship_group = 49911,
+		message_persist = "",
+		id = 7819,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7821] = {
+		ship_group = 49911,
+		message_persist = "",
+		id = 7821,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7823] = {
+		ship_group = 20211,
+		message_persist = "",
+		id = 7823,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7824] = {
+		ship_group = 20226,
+		message_persist = "",
+		id = 7824,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7825] = {
+		ship_group = 20211,
+		message_persist = "",
+		id = 7825,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7826] = {
+		ship_group = 31201,
+		message_persist = "",
+		id = 7826,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7827] = {
+		ship_group = 10235,
+		message_persist = "",
+		id = 7827,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7828] = {
+		ship_group = 129901,
+		message_persist = "",
+		id = 7828,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7829] = {
+		ship_group = 10703,
+		message_persist = "",
+		id = 7829,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7830] = {
+		ship_group = 10723,
+		message_persist = "",
+		id = 7830,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7831] = {
+		ship_group = 10212,
+		message_persist = "",
+		id = 7831,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7832] = {
+		ship_group = 40304,
+		message_persist = "",
+		id = 7832,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7833] = {
+		ship_group = 129901,
+		message_persist = "",
+		id = 7833,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7835] = {
+		ship_group = 129901,
+		message_persist = "",
+		id = 7835,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[7837] = {
+		ship_group = 129901,
+		message_persist = "",
+		id = 7837,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
 	pg.base.activity_ins_npc_template[100001] = {
 		ship_group = 30201,
 		message_persist = "ins_discuss_20001_1",
@@ -130854,8 +131393,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100003] = {
 		ship_group = 60112,
 		npc_reply_persist = "",
@@ -131516,6 +132053,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_npc_template[100042] = {
 		ship_group = 10208,
 		message_persist = "ins_discuss_20002_7",
@@ -132205,8 +132744,6 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100082] = {
 		ship_group = 10716,
 		message_persist = "",
@@ -132459,6 +132996,8 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_npc_template[100191] = {
 		ship_group = 40113,
 		message_persist = "",
@@ -132907,8 +133446,6 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100230] = {
 		ship_group = 40814,
 		message_persist = "",
@@ -133161,6 +133698,8 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_npc_template[100331] = {
 		ship_group = 40152,
 		message_persist = "",
@@ -133609,8 +134148,6 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100297] = {
 		ship_group = 10808,
 		message_persist = "",
@@ -133863,6 +134400,8 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_npc_template[100379] = {
 		ship_group = 20236,
 		message_persist = "",
@@ -134311,8 +134850,6 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100402] = {
 		ship_group = 10111,
 		message_persist = "",
@@ -134565,6 +135102,8 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_npc_template[100523] = {
 		ship_group = 60103,
 		message_persist = "",
@@ -135013,8 +135552,6 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100594] = {
 		ship_group = 40143,
 		message_persist = "",
@@ -135267,6 +135804,8 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
+end)()
+(function ()
 	pg.base.activity_ins_npc_template[100559] = {
 		ship_group = 40703,
 		message_persist = "",
@@ -135715,8 +136254,6 @@ end)()
 		time_persist = {},
 		npc_reply_persist = {}
 	}
-end)()
-(function ()
 	pg.base.activity_ins_npc_template[100665] = {
 		ship_group = 30701,
 		message_persist = "",
@@ -135749,6 +136286,181 @@ end)()
 		ship_group = 49910,
 		message_persist = "",
 		id = 100670,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100672] = {
+		ship_group = 30701,
+		message_persist = "",
+		id = 100672,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100673] = {
+		ship_group = 70203,
+		message_persist = "",
+		id = 100673,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100674] = {
+		ship_group = 40301,
+		message_persist = "",
+		id = 100674,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100675] = {
+		ship_group = 10158,
+		message_persist = "",
+		id = 100675,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100676] = {
+		ship_group = 80110,
+		message_persist = "",
+		id = 100676,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100677] = {
+		ship_group = 50108,
+		message_persist = "",
+		id = 100677,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100678] = {
+		ship_group = 80504,
+		message_persist = "",
+		id = 100678,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100679] = {
+		ship_group = 20119,
+		message_persist = "",
+		id = 100679,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100680] = {
+		ship_group = 50212,
+		message_persist = "",
+		id = 100680,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100681] = {
+		ship_group = 20202,
+		message_persist = "",
+		id = 100681,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100682] = {
+		ship_group = 30166,
+		message_persist = "",
+		id = 100682,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100683] = {
+		ship_group = 20701,
+		message_persist = "",
+		id = 100683,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100684] = {
+		ship_group = 50202,
+		message_persist = "",
+		id = 100684,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100685] = {
+		ship_group = 50203,
+		message_persist = "",
+		id = 100685,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100686] = {
+		ship_group = 900939,
+		message_persist = "",
+		id = 100686,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100687] = {
+		ship_group = 10131,
+		message_persist = "",
+		id = 100687,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100688] = {
+		ship_group = 10151,
+		message_persist = "",
+		id = 100688,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100689] = {
+		ship_group = 80205,
+		message_persist = "",
+		id = 100689,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100691] = {
+		ship_group = 20135,
+		message_persist = "",
+		id = 100691,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100692] = {
+		ship_group = 20703,
+		message_persist = "",
+		id = 100692,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100693] = {
+		ship_group = 40507,
+		message_persist = "",
+		id = 100693,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100694] = {
+		ship_group = 90107,
+		message_persist = "",
+		id = 100694,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100696] = {
+		ship_group = 39908,
+		message_persist = "",
+		id = 100696,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100697] = {
+		ship_group = 20516,
+		message_persist = "",
+		id = 100697,
+		time_persist = {},
+		npc_reply_persist = {}
+	}
+	pg.base.activity_ins_npc_template[100698] = {
+		ship_group = 29905,
+		message_persist = "",
+		id = 100698,
 		time_persist = {},
 		npc_reply_persist = {}
 	}

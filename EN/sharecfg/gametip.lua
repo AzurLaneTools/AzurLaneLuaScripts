@@ -33244,100 +33244,120 @@ cs.gametip = {
 		1491869,
 		94
 	},
-	["261210_story_title"] = {
-		1491963,
-		105
-	},
-	["261210_story_title_en"] = {
-		1492068,
-		85
-	},
 	npc_time_tip = {
-		1492153,
+		1491963,
 		210
 	},
 	npc_time_over = {
-		1492363,
+		1492173,
 		167
 	},
 	npc_time_skip_btn_txt = {
-		1492530,
+		1492340,
 		93
 	},
 	npc_time_over_and_replace = {
-		1492623,
+		1492433,
 		155
 	},
 	cg_skin_shop_buy_time_out = {
-		1492778,
+		1492588,
 		134
 	},
 	cg_skin_toggle_item = {
-		1492912,
+		1492722,
 		92
 	},
 	cg_skin_title = {
-		1493004,
+		1492814,
 		86
 	},
 	chapter_tip_change_special_on = {
-		1493090,
+		1492900,
 		124
 	},
 	chapter_tip_change_special_off = {
-		1493214,
+		1493024,
 		192
 	},
 	chapter_tip_change_special_ban = {
-		1493406,
+		1493216,
 		163
 	},
 	kongxiang_activity_end_prompt = {
-		1493569,
+		1493379,
 		112
 	},
 	CarRacingGame_Pause_Text = {
-		1493681,
+		1493491,
 		94
 	},
 	CarRacingGame_Leave_Text = {
-		1493775,
+		1493585,
 		171
 	},
 	CarRacingGame_Settlement_This_Text = {
-		1493946,
+		1493756,
 		111
 	},
 	CarRacingGame_Settlement_best_Text = {
-		1494057,
+		1493867,
 		111
 	},
 	CarRacingGame_Settlement_Time_Text = {
-		1494168,
+		1493978,
 		109
 	},
 	carracing_minigame_ranktext = {
-		1494277,
+		1494087,
 		104
 	},
 	carracing_minigame_timetext = {
-		1494381,
+		1494191,
 		107
 	},
 	carracing_minigame_ranktip = {
-		1494488,
+		1494298,
 		133
 	},
 	carracing_minigame_help = {
-		1494621,
+		1494431,
 		574
 	},
 	carracing_minigame_own_rank = {
-		1495195,
+		1495005,
 		98
 	},
 	BlackSunSkinMagazinePage_tip = {
-		1495293,
+		1495103,
 		106
+	},
+	BlackSunSkinMagazinePage_tip_readAll = {
+		1495209,
+		132
+	},
+	main_buy_skin_give_gift_tip = {
+		1495341,
+		183
+	},
+	common_stop_remind = {
+		1495524,
+		103
+	},
+	buy_skin_give_gift_title = {
+		1495627,
+		107
+	},
+	dorm3d_yuekecheng_chair = {
+		1495734,
+		98
+	},
+	dorm3d_yuekecheng_bed = {
+		1495832,
+		92
+	},
+	dorm3d_yuekecheng_table = {
+		1495924,
+		97
 	}
 }

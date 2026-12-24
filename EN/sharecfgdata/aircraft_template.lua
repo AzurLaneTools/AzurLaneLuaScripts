@@ -69623,6 +69623,239 @@ _G.pg.base.aircraft_template[86173] = {
 }
 
 
+_G.pg.base.aircraft_template[86180] = {
+	name = "Re.2001 OR",
+	max_hp = 38,
+	accuracy = 23,
+	model_ID = "re2001or",
+	ACC_growth = 0,
+	crash_DMG = 196,
+	dodge = 0.33,
+	attack_power = 2,
+	dodge_limit = 10,
+	type = 1,
+	AP_growth = 2000,
+	icon = "re2001or",
+	spawn_brownian = 1,
+	funnel_behavior = "",
+	nationality = 6,
+	hp_growth = 1459,
+	speed = 46,
+	id = 86180,
+	scale = 1,
+	weapon_ID = {
+		50740
+	},
+	position_offset = {
+		0,
+		5,
+		0
+	},
+	cld_box = {
+		1,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.68,
+				-0.667,
+				0
+			},
+			{
+				0.97,
+				0.584,
+				0
+			}
+		}
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		}
+	}
+}
+
+
+_G.pg.base.aircraft_template[86181] = {
+	id = 86181,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 44,
+	hp_growth = 1678,
+	weapon_ID = {
+		50741
+	}
+}
+
+
+_G.pg.base.aircraft_template[86182] = {
+	id = 86182,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 49,
+	hp_growth = 1897,
+	weapon_ID = {
+		50742
+	}
+}
+
+
+_G.pg.base.aircraft_template[86183] = {
+	id = 86183,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 55,
+	hp_growth = 2116,
+	weapon_ID = {
+		50743
+	}
+}
+
+
+_G.pg.base.aircraft_template[86184] = {
+	id = 86184,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 61,
+	hp_growth = 2335,
+	weapon_ID = {
+		50744
+	}
+}
+
+
+_G.pg.base.aircraft_template[86185] = {
+	id = 86185,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 66,
+	hp_growth = 2554,
+	weapon_ID = {
+		50745
+	}
+}
+
+
+_G.pg.base.aircraft_template[86186] = {
+	id = 86186,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 72,
+	hp_growth = 2772,
+	weapon_ID = {
+		50746
+	}
+}
+
+
+_G.pg.base.aircraft_template[86187] = {
+	id = 86187,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 78,
+	hp_growth = 2991,
+	weapon_ID = {
+		50747
+	}
+}
+
+
+_G.pg.base.aircraft_template[86188] = {
+	id = 86188,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 83,
+	hp_growth = 3210,
+	weapon_ID = {
+		50748
+	}
+}
+
+
+_G.pg.base.aircraft_template[86189] = {
+	id = 86189,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 89,
+	hp_growth = 3429,
+	weapon_ID = {
+		50749
+	}
+}
+
+
+_G.pg.base.aircraft_template[86190] = {
+	id = 86190,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 95,
+	hp_growth = 3648,
+	weapon_ID = {
+		50750
+	}
+}
+
+
+_G.pg.base.aircraft_template[86191] = {
+	id = 86191,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 101,
+	hp_growth = 3867,
+	weapon_ID = {
+		50751
+	}
+}
+
+
+_G.pg.base.aircraft_template[86192] = {
+	id = 86192,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 106,
+	hp_growth = 4086,
+	weapon_ID = {
+		50752
+	}
+}
+
+
+_G.pg.base.aircraft_template[86193] = {
+	id = 86193,
+	spawn_brownian = 1,
+	base = 86180,
+	max_hp = 112,
+	hp_growth = 4305,
+	weapon_ID = {
+		50753
+	}
+}
+
+
 _G.pg.base.aircraft_template[88000] = {
 	name = "GL.2舰载战斗机T0",
 	max_hp = 31,
@@ -73263,6 +73496,151 @@ _G.pg.base.aircraft_template[95771] = {
 }
 
 
+_G.pg.base.aircraft_template[95780] = {
+	name = "SAIMAN 200",
+	max_hp = 35,
+	accuracy = 23,
+	model_ID = "SAIMAN200",
+	ACC_growth = 0,
+	crash_DMG = 76,
+	dodge = 0.3,
+	attack_power = 2,
+	dodge_limit = 9,
+	type = 1,
+	AP_growth = 2000,
+	icon = "SAIMAN200",
+	spawn_brownian = 1,
+	funnel_behavior = "",
+	nationality = 6,
+	hp_growth = 1344,
+	speed = 42,
+	id = 95780,
+	scale = 1,
+	weapon_ID = {},
+	position_offset = {
+		0,
+		5,
+		0
+	},
+	cld_box = {
+		1,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.69,
+				-2.62,
+				0
+			},
+			{
+				0.85,
+				0.17,
+				0
+			}
+		}
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0.62,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		}
+	}
+}
+
+
+_G.pg.base.aircraft_template[95781] = {
+	id = 95781,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 40,
+	hp_growth = 1546,
+	weapon_ID = {}
+}
+
+
+_G.pg.base.aircraft_template[95782] = {
+	id = 95782,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 45,
+	hp_growth = 1747,
+	weapon_ID = {}
+}
+
+
+_G.pg.base.aircraft_template[95783] = {
+	id = 95783,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 51,
+	hp_growth = 1949,
+	weapon_ID = {}
+}
+
+
+_G.pg.base.aircraft_template[95784] = {
+	id = 95784,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 56,
+	hp_growth = 2150,
+	weapon_ID = {}
+}
+
+
+_G.pg.base.aircraft_template[95785] = {
+	id = 95785,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 61,
+	hp_growth = 2352,
+	weapon_ID = {}
+}
+
+
+_G.pg.base.aircraft_template[95786] = {
+	id = 95786,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 66,
+	hp_growth = 2554,
+	weapon_ID = {}
+}
+
+
+_G.pg.base.aircraft_template[95787] = {
+	id = 95787,
+	spawn_brownian = 1,
+	base = 95780,
+	max_hp = 72,
+	hp_growth = 2755,
+	weapon_ID = {}
+}
+
+
 _G.pg.base.aircraft_template[95800] = {
 	name = "Re.2001公羊T1",
 	max_hp = 30,
@@ -73776,6 +74154,500 @@ _G.pg.base.aircraft_template[95851] = {
 		50051,
 		50751,
 		52251
+	}
+}
+
+
+_G.pg.base.aircraft_template[95860] = {
+	name = "Re.2001 OR",
+	max_hp = 38,
+	accuracy = 23,
+	model_ID = "re2001or",
+	ACC_growth = 0,
+	crash_DMG = 196,
+	dodge = 0.33,
+	attack_power = 2,
+	dodge_limit = 10,
+	type = 1,
+	AP_growth = 2000,
+	icon = "re2001or",
+	spawn_brownian = 1,
+	funnel_behavior = "",
+	nationality = 6,
+	hp_growth = 1459,
+	speed = 46,
+	id = 95860,
+	scale = 1,
+	weapon_ID = {
+		50740,
+		53520
+	},
+	position_offset = {
+		0,
+		5,
+		0
+	},
+	cld_box = {
+		1,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.68,
+				-0.667,
+				0
+			},
+			{
+				0.97,
+				0.584,
+				0
+			}
+		}
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		}
+	}
+}
+
+
+_G.pg.base.aircraft_template[95861] = {
+	id = 95861,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 44,
+	hp_growth = 1678,
+	weapon_ID = {
+		50741,
+		53521
+	}
+}
+
+
+_G.pg.base.aircraft_template[95862] = {
+	id = 95862,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 49,
+	hp_growth = 1897,
+	weapon_ID = {
+		50742,
+		53522
+	}
+}
+
+
+_G.pg.base.aircraft_template[95863] = {
+	id = 95863,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 55,
+	hp_growth = 2116,
+	weapon_ID = {
+		50743,
+		53523
+	}
+}
+
+
+_G.pg.base.aircraft_template[95864] = {
+	id = 95864,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 61,
+	hp_growth = 2335,
+	weapon_ID = {
+		50744,
+		53524
+	}
+}
+
+
+_G.pg.base.aircraft_template[95865] = {
+	id = 95865,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 66,
+	hp_growth = 2554,
+	weapon_ID = {
+		50745,
+		53525
+	}
+}
+
+
+_G.pg.base.aircraft_template[95866] = {
+	id = 95866,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 72,
+	hp_growth = 2772,
+	weapon_ID = {
+		50746,
+		53526
+	}
+}
+
+
+_G.pg.base.aircraft_template[95867] = {
+	id = 95867,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 78,
+	hp_growth = 2991,
+	weapon_ID = {
+		50747,
+		53527
+	}
+}
+
+
+_G.pg.base.aircraft_template[95868] = {
+	id = 95868,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 83,
+	hp_growth = 3210,
+	weapon_ID = {
+		50748,
+		53528
+	}
+}
+
+
+_G.pg.base.aircraft_template[95869] = {
+	id = 95869,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 89,
+	hp_growth = 3429,
+	weapon_ID = {
+		50749,
+		53529
+	}
+}
+
+
+_G.pg.base.aircraft_template[95870] = {
+	id = 95870,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 95,
+	hp_growth = 3648,
+	weapon_ID = {
+		50750,
+		53530
+	}
+}
+
+
+_G.pg.base.aircraft_template[95871] = {
+	id = 95871,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 101,
+	hp_growth = 3867,
+	weapon_ID = {
+		50751,
+		53531
+	}
+}
+
+
+_G.pg.base.aircraft_template[95872] = {
+	id = 95872,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 106,
+	hp_growth = 4086,
+	weapon_ID = {
+		50752,
+		53532
+	}
+}
+
+
+_G.pg.base.aircraft_template[95873] = {
+	id = 95873,
+	spawn_brownian = 1,
+	base = 95860,
+	max_hp = 112,
+	hp_growth = 4305,
+	weapon_ID = {
+		50753,
+		53533
+	}
+}
+
+
+_G.pg.base.aircraft_template[95880] = {
+	name = "试作舰载型Re.2001G",
+	max_hp = 44,
+	accuracy = 23,
+	model_ID = "re2001g",
+	ACC_growth = 0,
+	crash_DMG = 208,
+	dodge = 1.05,
+	attack_power = 2,
+	dodge_limit = 5.5,
+	type = 2,
+	AP_growth = 2000,
+	icon = "re2001g",
+	spawn_brownian = 1,
+	funnel_behavior = "",
+	nationality = 6,
+	hp_growth = 1690,
+	speed = 46,
+	id = 95880,
+	scale = 1,
+	weapon_ID = {
+		50740,
+		53540
+	},
+	position_offset = {
+		0,
+		5,
+		0
+	},
+	cld_box = {
+		1,
+		1,
+		1
+	},
+	cld_offset = {
+		0,
+		0,
+		0
+	},
+	bound_bone = {
+		weapon = {
+			{
+				0.68,
+				-0.667,
+				0
+			},
+			{
+				0.97,
+				0.584,
+				0
+			}
+		}
+	},
+	fx_container = {
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0.26,
+			0,
+			0
+		},
+		{
+			0,
+			0,
+			0
+		}
+	}
+}
+
+
+_G.pg.base.aircraft_template[95881] = {
+	id = 95881,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 51,
+	hp_growth = 1943,
+	weapon_ID = {
+		50741,
+		53541
+	}
+}
+
+
+_G.pg.base.aircraft_template[95882] = {
+	id = 95882,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 57,
+	hp_growth = 2196,
+	weapon_ID = {
+		50742,
+		53542
+	}
+}
+
+
+_G.pg.base.aircraft_template[95883] = {
+	id = 95883,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 64,
+	hp_growth = 2450,
+	weapon_ID = {
+		50743,
+		53543
+	}
+}
+
+
+_G.pg.base.aircraft_template[95884] = {
+	id = 95884,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 70,
+	hp_growth = 2703,
+	weapon_ID = {
+		50744,
+		53544
+	}
+}
+
+
+_G.pg.base.aircraft_template[95885] = {
+	id = 95885,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 77,
+	hp_growth = 2957,
+	weapon_ID = {
+		50745,
+		53545
+	}
+}
+
+
+_G.pg.base.aircraft_template[95886] = {
+	id = 95886,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 83,
+	hp_growth = 3210,
+	weapon_ID = {
+		50746,
+		53546
+	}
+}
+
+
+_G.pg.base.aircraft_template[95887] = {
+	id = 95887,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 90,
+	hp_growth = 3464,
+	weapon_ID = {
+		50747,
+		53547
+	}
+}
+
+
+_G.pg.base.aircraft_template[95888] = {
+	id = 95888,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 97,
+	hp_growth = 3717,
+	weapon_ID = {
+		50748,
+		53548
+	}
+}
+
+
+_G.pg.base.aircraft_template[95889] = {
+	id = 95889,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 103,
+	hp_growth = 3971,
+	weapon_ID = {
+		50749,
+		53549
+	}
+}
+
+
+_G.pg.base.aircraft_template[95890] = {
+	id = 95890,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 110,
+	hp_growth = 4224,
+	weapon_ID = {
+		50750,
+		53550
+	}
+}
+
+
+_G.pg.base.aircraft_template[95891] = {
+	id = 95891,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 116,
+	hp_growth = 4477,
+	weapon_ID = {
+		50751,
+		53551
+	}
+}
+
+
+_G.pg.base.aircraft_template[95892] = {
+	id = 95892,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 123,
+	hp_growth = 4731,
+	weapon_ID = {
+		50752,
+		53552
+	}
+}
+
+
+_G.pg.base.aircraft_template[95893] = {
+	id = 95893,
+	spawn_brownian = 1,
+	base = 95880,
+	max_hp = 130,
+	hp_growth = 4984,
+	weapon_ID = {
+		50753,
+		53553
 	}
 }
 

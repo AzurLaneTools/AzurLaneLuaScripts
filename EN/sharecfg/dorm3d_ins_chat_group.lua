@@ -65,7 +65,15 @@ pg.dorm3d_ins_chat_group.all = {
 	20707107,
 	20707108,
 	20707109,
-	20707110
+	20707110,
+	10710101,
+	10710102,
+	10710103,
+	10710104,
+	10710105,
+	10710106,
+	10710107,
+	10710108
 }
 pg.dorm3d_ins_chat_group.get_id_list_by_ship_group = {
 	[10517] = {
@@ -73,6 +81,16 @@ pg.dorm3d_ins_chat_group.get_id_list_by_ship_group = {
 		10517102,
 		10517103,
 		10517104
+	},
+	[10710] = {
+		10710101,
+		10710102,
+		10710103,
+		10710104,
+		10710105,
+		10710106,
+		10710107,
+		10710108
 	},
 	[19903] = {
 		19903101,
@@ -1673,6 +1691,185 @@ pg.base.dorm3d_ins_chat_group = {}
 			963,
 			964,
 			965
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710101] = {
+		ship_group = 10710,
+		name = "First Impressions",
+		unlock_desc = "Visit Yorktown's private quarters 1 time.",
+		type = "1",
+		id = 10710101,
+		content = {
+			966,
+			967,
+			968,
+			969,
+			970,
+			971,
+			972,
+			973,
+			974,
+			975,
+			976,
+			977,
+			978,
+			979,
+			980
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710102] = {
+		ship_group = 10710,
+		name = "Misshapen Snacks",
+		unlock_desc = "Visit Yorktown's private quarters over 2 days.",
+		type = "1",
+		id = 10710102,
+		content = {
+			981,
+			982,
+			983,
+			984,
+			985,
+			986,
+			987,
+			988,
+			989,
+			990,
+			991,
+			992
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710103] = {
+		ship_group = 10710,
+		name = "Treasured Items",
+		unlock_desc = "Collect 20 items in Yorktown's private quarters.",
+		type = "1",
+		id = 10710103,
+		content = {
+			993,
+			994,
+			995,
+			996,
+			997,
+			998,
+			999,
+			1000,
+			1001,
+			1002,
+			1003,
+			1004,
+			1005
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710104] = {
+		ship_group = 10710,
+		name = "To Be Spoiled",
+		unlock_desc = "Interact with Yorktown 3 times in her private quarters.",
+		type = "1",
+		id = 10710104,
+		content = {
+			1006,
+			1007,
+			1008,
+			1009,
+			1010,
+			1011,
+			1012,
+			1013,
+			1014,
+			1015,
+			1016,
+			1017,
+			1018,
+			1019,
+			1020
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710105] = {
+		ship_group = 10710,
+		name = "Card Games",
+		unlock_desc = "Give Yorktown 5 gifts.",
+		type = "1",
+		id = 10710105,
+		content = {
+			1021,
+			1022,
+			1023,
+			1024,
+			1025,
+			1026,
+			1027,
+			1028,
+			1029,
+			1030,
+			1031,
+			1032,
+			1033
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710106] = {
+		ship_group = 10710,
+		name = "Sunset Outside the Window",
+		unlock_desc = "Visit Yorktown's private quarters over 7 days.",
+		type = "1",
+		id = 10710106,
+		content = {
+			1034,
+			1035,
+			1036,
+			1037,
+			1038,
+			1039,
+			1040,
+			1041,
+			1042,
+			1043,
+			1044,
+			1045,
+			1046,
+			1047
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710107] = {
+		ship_group = 10710,
+		name = "Things We Share",
+		unlock_desc = "Talk to Yorktown in her private quarters 15 times.",
+		type = "1",
+		id = 10710107,
+		content = {
+			1048,
+			1049,
+			1050,
+			1051,
+			1052,
+			1053,
+			1054,
+			1055,
+			1056,
+			1057,
+			1058,
+			1059,
+			1060,
+			1061
+		}
+	}
+	pg.base.dorm3d_ins_chat_group[10710108] = {
+		ship_group = 10710,
+		name = "A Lonely Photo",
+		unlock_desc = "Give Yorktown 10 gifts.",
+		type = "1",
+		id = 10710108,
+		content = {
+			1062,
+			1063,
+			1064,
+			1065,
+			1066,
+			1067,
+			1068,
+			1069,
+			1070,
+			1071,
+			1072
 		}
 	}
 end)()

@@ -435,7 +435,7 @@ slot0.DeleteRoom = function(slot0, slot1)
 		slot1 = slot0:getConfig("room")
 
 		if slot0:isPersonalRoom() then
-			slot1 = ShipGroup.getDefaultShipNameByGroupID(slot0:getPersonalGroupId())
+			slot1 = Apartment.GetName(slot0:getPersonalGroupId())
 		end
 
 		slot2 = nil

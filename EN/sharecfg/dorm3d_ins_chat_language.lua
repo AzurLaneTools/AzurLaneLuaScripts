@@ -968,7 +968,114 @@ pg.dorm3d_ins_chat_language.all = {
 	962,
 	963,
 	964,
-	965
+	965,
+	966,
+	967,
+	968,
+	969,
+	970,
+	971,
+	972,
+	973,
+	974,
+	975,
+	976,
+	977,
+	978,
+	979,
+	980,
+	981,
+	982,
+	983,
+	984,
+	985,
+	986,
+	987,
+	988,
+	989,
+	990,
+	991,
+	992,
+	993,
+	994,
+	995,
+	996,
+	997,
+	998,
+	999,
+	1000,
+	1001,
+	1002,
+	1003,
+	1004,
+	1005,
+	1006,
+	1007,
+	1008,
+	1009,
+	1010,
+	1011,
+	1012,
+	1013,
+	1014,
+	1015,
+	1016,
+	1017,
+	1018,
+	1019,
+	1020,
+	1021,
+	1022,
+	1023,
+	1024,
+	1025,
+	1026,
+	1027,
+	1028,
+	1029,
+	1030,
+	1031,
+	1032,
+	1033,
+	1034,
+	1035,
+	1036,
+	1037,
+	1038,
+	1039,
+	1040,
+	1041,
+	1042,
+	1043,
+	1044,
+	1045,
+	1046,
+	1047,
+	1048,
+	1049,
+	1050,
+	1051,
+	1052,
+	1053,
+	1054,
+	1055,
+	1056,
+	1057,
+	1058,
+	1059,
+	1060,
+	1061,
+	1062,
+	1063,
+	1064,
+	1065,
+	1066,
+	1067,
+	1068,
+	1069,
+	1070,
+	1071,
+	1072
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_chat_language = {}
@@ -9470,6 +9577,949 @@ end)()
 		option = "",
 		type = 1,
 		id = 965,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[966] = {
+		param = "Commander. This is your first time seeing my room, isn't it?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 966,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[967] = {
+		param = "What do you think... Is it what you expected?",
+		ship_group = 10710,
+		type = 1,
+		id = 967,
+		flag = 0,
+		option = {
+			{
+				1,
+				"It's definitely your style…"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[968] = {
+		param = "It's definitely your style. It's tidy, it's comfy, and it smells nice.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 968,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[969] = {
+		param = "I almost don't want to leave.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 969,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[970] = {
+		param = "Heehee. That makes all the deep cleaning I've been doing worthwhile.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 970,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[971] = {
+		param = "Before, I used to think that any room was fine with me as long as I could rest there.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 971,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[972] = {
+		param = "But today, having you next to me... makes this place feel more special.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 972,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[973] = {
+		param = "As if it's taken on a new purpose: a place to wait for someone's return.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 973,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[974] = {
+		param = "Like it's become a home.",
+		ship_group = 10710,
+		type = 1,
+		id = 974,
+		flag = 1,
+		option = {
+			{
+				2,
+				"I'll be sure to visit often, if you'd like."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[975] = {
+		param = "I'll be sure to visit often, if you'd like.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 975,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[976] = {
+		param = "Of course I'd love that!",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 976,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[977] = {
+		param = "If you DON'T come and visit, you'll make me worry that I did something wrong.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 977,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[978] = {
+		param = "So I'll set aside time for you on my day off next week, okay?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 978,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[979] = {
+		param = "I'll make your favorite tea and snacks.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 979,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[980] = {
+		param = "In fact... why don't I make dinner for us, too?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 980,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[981] = {
+		param = "Are you busy today, Commander?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 981,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[982] = {
+		param = "I tried following a recipe to bake some sweets today.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 982,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[983] = {
+		param = "They're done... While they're not too pretty, I wanted you to try them...",
+		ship_group = 10710,
+		type = 1,
+		id = 983,
+		flag = 0,
+		option = {
+			{
+				1,
+				"I'd love to…"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[984] = {
+		param = "I'd love to. I'm happy to eat anything you make.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 984,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[985] = {
+		param = "Now you're making me blush...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 985,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[986] = {
+		param = "They're simple butter cookies. Nothing too special.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 986,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[987] = {
+		param = "If you don't mind that they're a little misshapen...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 987,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[988] = {
+		param = "I'd love it if you stopped by my room later.",
+		ship_group = 10710,
+		type = 1,
+		id = 988,
+		flag = 1,
+		option = {
+			{
+				2,
+				"I'll be there shortly."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[989] = {
+		param = "I'll be there shortly.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 989,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[990] = {
+		param = "Then I'd better brew tea to go with the cookies.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 990,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[991] = {
+		param = "Appearance aside, they taste pretty good.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 991,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[992] = {
+		param = "I'll be waiting... Let's have a lovely tea time together.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 992,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[993] = {
+		param = "You've been spending a lot more time in my room lately.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 993,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[994] = {
+		param = "I even saw you looking at the old photos on my shelf.",
+		ship_group = 10710,
+		type = 1,
+		id = 994,
+		flag = 0,
+		option = {
+			{
+				1,
+				"Being here is calming."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[995] = {
+		param = "Being here is calming.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 995,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[996] = {
+		param = "Heehee. I'm glad that you find my home relaxing.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 996,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[997] = {
+		param = "All of these things might seem ordinary, but they're all part of the path I've walked.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 997,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[998] = {
+		param = "And since you've explored every corner of the room...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 998,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[999] = {
+		param = "Doesn't that mean you've wiggled your way into my life a little more?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 999,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1000] = {
+		param = "Maybe... to the point where I never want you to leave again.",
+		ship_group = 10710,
+		type = 1,
+		id = 1000,
+		flag = 1,
+		option = {
+			{
+				2,
+				"If they're all a part of you, then I'll treasure them all."
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.dorm3d_ins_chat_language[1001] = {
+		param = "If they're all a part of you, then I'll treasure them all.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1001,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1002] = {
+		param = "It warms my heart that you care so deeply about me.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1002,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1003] = {
+		param = "If you want to know more of the stories behind them...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1003,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1004] = {
+		param = "Ask me any time. I'm happy to share everything.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1004,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1005] = {
+		param = "It'll feel like entrusting myself to you, little by little.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1005,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1006] = {
+		param = "I can't help but notice... you seem a little fond of patting my head.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1006,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1007] = {
+		param = "I should be the one petting you and saying \"there, there, you're doing great.\"",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1007,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1008] = {
+		param = "But you always do it to me instead, like you're soothing a small animal...",
+		ship_group = 10710,
+		type = 1,
+		id = 1008,
+		flag = 0,
+		option = {
+			{
+				1,
+				"It just feels nice to touch you."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1009] = {
+		param = "It just feels nice to touch you.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1009,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1010] = {
+		param = "If you don't like it, I can stop.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1010,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1011] = {
+		param = "Oh... No, not at all.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1011,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1012] = {
+		param = "It's just that you're so kind to me all the time... It gives me strange thoughts.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1012,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1013] = {
+		param = "As if... when I'm with you, I don't have to be so serious all the time...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1013,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1014] = {
+		param = "When you spoil me, it makes me want to be self-indulgent...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1014,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1015] = {
+		param = "So much that I might take your kindness for granted before long.",
+		ship_group = 10710,
+		type = 1,
+		id = 1015,
+		flag = 1,
+		option = {
+			{
+				2,
+				"It's fine to indulge once in a while."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1016] = {
+		param = "It's fine to indulge once in a while.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1016,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1017] = {
+		param = "You always spoil me, Commander...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1017,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1018] = {
+		param = "In that case... Tonight, could I lay my head in your lap?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1018,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1019] = {
+		param = "And would you brush my hair with your hands?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1019,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1020] = {
+		param = "I do love the sense of peace that comes with your touch.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1020,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1021] = {
+		param = "Old Maid is more profound than I thought...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1021,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1022] = {
+		param = "No matter how hard I try, I can't beat you.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1022,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1023] = {
+		param = "It's not like you're peeking at my cards, either. How do you keep winning?",
+		ship_group = 10710,
+		type = 1,
+		id = 1023,
+		flag = 0,
+		option = {
+			{
+				1,
+				"You're easy to read."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1024] = {
+		param = "You're easy to read.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1024,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1025] = {
+		param = "Whenever you draw a Joker, your eyes dart around like you have a guilty conscience.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1025,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1026] = {
+		param = "Huh?! Is it that easy to tell...? I thought I was hiding it better.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1026,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1027] = {
+		param = "Honestly... If you'd figured me out, you should have told me sooner.",
+		ship_group = 10710,
+		type = 1,
+		id = 1027,
+		flag = 1,
+		option = {
+			{
+				2,
+				"You're just too cute when you're trying that hard."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1028] = {
+		param = "You're just too cute when you're trying that hard.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1028,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1029] = {
+		param = "Commander... You always know just how to make me blush.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1029,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1030] = {
+		param = "If you've figured out my weakness, then I will have to come up with a new strategy.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1030,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1031] = {
+		param = "For example... I could stare straight at you the whole time, so that you don't get the chance to see through me...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1031,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1032] = {
+		param = "But in that case, I might just get too distracted to focus on the game...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1032,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1033] = {
+		param = "Can we play a few more practice rounds tonight? I want to learn to read your mind, too.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1033,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1034] = {
+		param = "Commander, are you looking out the window right now?",
+		ship_group = 10710,
+		type = 1,
+		id = 1034,
+		flag = 0,
+		option = {
+			{
+				1,
+				"No…"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1035] = {
+		param = "No, I'm focused on paperwork. What's up?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1035,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1036] = {
+		param = "Take a quick break and look outside.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1036,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1037] = {
+		param = "The sunset is just beautiful.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1037,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1038] = {
+		param = "I was out on the balcony getting some fresh air, and I found myself entranced by the view.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1038,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1039] = {
+		param = "It's so beautiful that I wanted to share it with you.",
+		ship_group = 10710,
+		type = 1,
+		id = 1039,
+		flag = 1,
+		option = {
+			{
+				2,
+				"It really is pretty…"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1040] = {
+		param = "It really is pretty. Catching a glimpse of it fills me with energy.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1040,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1041] = {
+		param = "Heehee. If it could help even you relax, then this sunset was something special.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1041,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1042] = {
+		param = "But... If only you were here next to me...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1042,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1043] = {
+		param = "I think it would be even more special.",
+		ship_group = 10710,
+		type = 1,
+		id = 1043,
+		flag = 2,
+		option = {
+			{
+				3,
+				"I'm on my way. I'll be there before it ends."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1044] = {
+		param = "I'm on my way. I'll be there before it ends.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1044,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1045] = {
+		param = "Ah. I'm sorry... I wanted to see you so badly that I said something selfish.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1045,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1046] = {
+		param = "Your indulgence makes me happy.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1046,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1047] = {
+		param = "I'll be here waiting for you... longing to see you and the sunset together.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1047,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1048] = {
+		param = "Commander, we've been chatting a lot more lately...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1048,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1049] = {
+		param = "I find myself wanting to share even the smallest things with you.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1049,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1050] = {
+		param = "I hope... I'm not interrupting your work?",
+		ship_group = 10710,
+		type = 1,
+		id = 1050,
+		flag = 0,
+		option = {
+			{
+				1,
+				"Not at all…"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1051] = {
+		param = "Not at all. In fact, I look forward to your messages even while I'm working.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1051,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1052] = {
+		param = "Heehee. That's a relief.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1052,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1053] = {
+		param = "To be honest, I'm always a little nervous when I hit the Send button.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1053,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1054] = {
+		param = "But if it helps you relax a little...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1054,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1055] = {
+		param = "Then I'll send every message with confidence.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1055,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1056] = {
+		param = "At some point... you became the person I want to share my daily life with the most.",
+		ship_group = 10710,
+		type = 1,
+		id = 1056,
+		flag = 1,
+		option = {
+			{
+				2,
+				"What should we share right now?"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1057] = {
+		param = "What should we share right now?",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1057,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1058] = {
+		param = "Hmm... Nothing, yet.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1058,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1059] = {
+		param = "I'm still waiting, after all.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1059,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1060] = {
+		param = "For you to finish your work and open the door to my room.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1060,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1061] = {
+		param = "The moment I see you... is the one I want to share most of all.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1061,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1062] = {
+		param = "About that photo you just sent me...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1062,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1063] = {
+		param = "It's such a pretty picture of me!",
+		ship_group = 10710,
+		type = 1,
+		id = 1063,
+		flag = 0,
+		option = {
+			{
+				1,
+				"Well, you are pretty, yourself…"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1064] = {
+		param = "Well, you are pretty, yourself. All I did was click the shutter.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1064,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1065] = {
+		param = "Heehee. You're too sweet to me.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1065,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1066] = {
+		param = "But it does feel a little lonely when I'm the only one in the photo...",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1066,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1067] = {
+		param = "We spent that time together, but only my smile has been captured.",
+		ship_group = 10710,
+		type = 1,
+		id = 1067,
+		flag = 1,
+		option = {
+			{
+				2,
+				"Then let's take one together next time."
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1068] = {
+		param = "Then let's take one together next time.",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1068,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1069] = {
+		param = "I'll hold you to that.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1069,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1070] = {
+		param = "We don't need any special preparations. Just stand next to me, and I'll be happy.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1070,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1071] = {
+		param = "I want to preserve the time we've shared, in its most natural state.",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1071,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1072] = {
+		param = "The person who brought me happiness... belongs in the same picture as me, don't you think?",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1072,
 		flag = 2
 	}
 end)()

@@ -236,7 +236,7 @@ pg.base.shop_banner_template = {}
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 20,
-		order = 99,
+		order = 91,
 		time = {
 			{
 				{
@@ -281,7 +281,7 @@ pg.base.shop_banner_template = {}
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 21,
-		order = 98,
+		order = 90,
 		time = {
 			{
 				{
@@ -343,7 +343,7 @@ pg.base.shop_banner_template = {}
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 23,
-		order = 92,
+		order = 99,
 		time = {
 			{
 				{
@@ -388,7 +388,7 @@ pg.base.shop_banner_template = {}
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
 		id = 24,
-		order = 91,
+		order = 98,
 		time = {
 			{
 				{
@@ -423,7 +423,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9026
+			9034
 		}
 	}
 	pg.base.shop_banner_template[25] = {

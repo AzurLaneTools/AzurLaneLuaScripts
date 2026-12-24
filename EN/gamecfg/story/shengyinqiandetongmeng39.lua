@@ -710,7 +710,7 @@ return {
 			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900479,
-			actorName = "Unknown time - Unknown location",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "Hello? Excuse me...",
 			typewriter = {
@@ -725,7 +725,7 @@ return {
 			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900479,
-			actorName = "Unknown time - Unknown location",
+			actorName = "???",
 			hidePaintObj = true,
 			say = "I heard that class was being held here today...",
 			typewriter = {

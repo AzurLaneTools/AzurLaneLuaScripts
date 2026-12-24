@@ -24,6 +24,7 @@ slot0.Battle.BattleAirFighterCharacterFactory.MakeModel = function(slot0, slot1)
 		uv1:MakePopNumPool(uv0)
 		uv1:MakeBloodBar(uv0)
 		uv1:MakeShadow(uv0)
+		uv0:SyncStrikeState()
 	end
 
 	slot0:GetCharacterPool():InstAirCharacter(slot1:GetModleID(), function (slot0)

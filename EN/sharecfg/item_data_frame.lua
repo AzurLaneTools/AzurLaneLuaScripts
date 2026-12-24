@@ -110,6 +110,8 @@ pg.item_data_frame.all = {
 	1014,
 	1015,
 	1016,
+	1017,
+	1018,
 	10001,
 	10002,
 	10003,
@@ -1081,6 +1083,24 @@ end)()
 		id = 1016,
 		time_limit_type = 0,
 		desc = "Rays from the rose window scatter amidst the shadows, blending light and dark in perfect harmony beneath the vaulted ceiling.\nCan be obtained by raising Implacable's Intimacy in the Private Quarters.",
+		scene = {}
+	}
+	pg.base.item_data_frame[1017] = {
+		name = "With Sea and Sky",
+		gain_by = "",
+		time_second = 0,
+		id = 1017,
+		time_limit_type = 0,
+		desc = "A fleet glides over the sea surface. The familiar sea and sky become the backdrop of new, shared memories.",
+		scene = {}
+	}
+	pg.base.item_data_frame[1018] = {
+		name = "With Starlight and Feathers",
+		gain_by = "",
+		time_second = 0,
+		id = 1018,
+		time_limit_type = 0,
+		desc = "A frame adorned with stardust and feathers, capturing the joy of every encounter.",
 		scene = {}
 	}
 	pg.base.item_data_frame[10001] = {

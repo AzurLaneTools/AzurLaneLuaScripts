@@ -302,7 +302,45 @@ pg.dorm3d_subtitle.all = {
 	22035,
 	22036,
 	22037,
-	22038
+	22038,
+	23001,
+	23002,
+	23003,
+	23004,
+	23005,
+	23006,
+	23007,
+	23008,
+	23009,
+	23010,
+	23011,
+	23012,
+	23013,
+	23014,
+	23015,
+	23016,
+	23021,
+	23022,
+	23023,
+	23024,
+	23025,
+	23026,
+	23027,
+	23028,
+	23029,
+	23030,
+	23031,
+	23032,
+	23033,
+	23034,
+	23035,
+	23036,
+	23037,
+	23038,
+	23039,
+	23040,
+	23041,
+	23042
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_subtitle = {}
@@ -1507,5 +1545,159 @@ end)()
 	pg.base.dorm3d_subtitle[22038] = {
 		id = 22038,
 		subtitle = "And now... it's my turn to write on you♥"
+	}
+	pg.base.dorm3d_subtitle[23001] = {
+		id = 23001,
+		subtitle = "I thought you'd come later."
+	}
+end)()
+(function ()
+	pg.base.dorm3d_subtitle[23002] = {
+		id = 23002,
+		subtitle = "Ah!"
+	}
+	pg.base.dorm3d_subtitle[23003] = {
+		id = 23003,
+		subtitle = "I'm sorry... I was hoping to greet you properly."
+	}
+	pg.base.dorm3d_subtitle[23004] = {
+		id = 23004,
+		subtitle = "But now that things have come to this..."
+	}
+	pg.base.dorm3d_subtitle[23005] = {
+		id = 23005,
+		subtitle = "We can... hold on for a little longer, can't we?"
+	}
+	pg.base.dorm3d_subtitle[23006] = {
+		id = 23006,
+		subtitle = "Mm... There's still some static."
+	}
+	pg.base.dorm3d_subtitle[23007] = {
+		id = 23007,
+		subtitle = "I could hear it more clearly a moment ago."
+	}
+	pg.base.dorm3d_subtitle[23008] = {
+		id = 23008,
+		subtitle = "Okay... Much better."
+	}
+	pg.base.dorm3d_subtitle[23009] = {
+		id = 23009,
+		subtitle = "Your touch can even tame an unruly radio."
+	}
+	pg.base.dorm3d_subtitle[23010] = {
+		id = 23010,
+		subtitle = "Let me lean on you while I finish listening to this song... please?"
+	}
+	pg.base.dorm3d_subtitle[23011] = {
+		id = 23011,
+		subtitle = "This phone... is dedicated to the Commander's private line..."
+	}
+	pg.base.dorm3d_subtitle[23012] = {
+		id = 23012,
+		subtitle = "Hello, Commander?"
+	}
+	pg.base.dorm3d_subtitle[23013] = {
+		id = 23013,
+		subtitle = "Oh... So you're here already."
+	}
+	pg.base.dorm3d_subtitle[23014] = {
+		id = 23014,
+		subtitle = "Honestly... Are you TRYING to see me flustered?"
+	}
+	pg.base.dorm3d_subtitle[23015] = {
+		id = 23015,
+		subtitle = "Since you started this..."
+	}
+	pg.base.dorm3d_subtitle[23016] = {
+		id = 23016,
+		subtitle = "You'd better prepare yourself for my punishment."
+	}
+	pg.base.dorm3d_subtitle[23021] = {
+		id = 23021,
+		subtitle = "I'm usually the one taking care of others..."
+	}
+	pg.base.dorm3d_subtitle[23022] = {
+		id = 23022,
+		subtitle = "It's rare for me to be the one getting pampered~"
+	}
+	pg.base.dorm3d_subtitle[23023] = {
+		id = 23023,
+		subtitle = "Ah... It's chilly..."
+	}
+	pg.base.dorm3d_subtitle[23024] = {
+		id = 23024,
+		subtitle = "Mm... Yeah, I am a little tense there..."
+	}
+	pg.base.dorm3d_subtitle[23025] = {
+		id = 23025,
+		subtitle = "Phew... I had no idea it felt so nice to be taken care of."
+	}
+	pg.base.dorm3d_subtitle[23026] = {
+		id = 23026,
+		subtitle = "That feels good... I feel much more relaxed."
+	}
+	pg.base.dorm3d_subtitle[23027] = {
+		id = 23027,
+		subtitle = "Eep... I'm sensitive there..."
+	}
+	pg.base.dorm3d_subtitle[23028] = {
+		id = 23028,
+		subtitle = "Mmmnh... That's perfect..."
+	}
+	pg.base.dorm3d_subtitle[23029] = {
+		id = 23029,
+		subtitle = "Commander, are you treating me like a child right now?"
+	}
+	pg.base.dorm3d_subtitle[23030] = {
+		id = 23030,
+		subtitle = "Then... can I act spoiled like one?"
+	}
+	pg.base.dorm3d_subtitle[23031] = {
+		id = 23031,
+		subtitle = "If you'll indulge me a little more..."
+	}
+	pg.base.dorm3d_subtitle[23032] = {
+		id = 23032,
+		subtitle = "I've never seen a machine like that before... Is that for massaging me?"
+	}
+	pg.base.dorm3d_subtitle[23033] = {
+		id = 23033,
+		subtitle = "Mm... So that's how it feels. It's more stimulating than I thought... but it is nice."
+	}
+	pg.base.dorm3d_subtitle[23034] = {
+		id = 23034,
+		subtitle = "Next is... my shoulders?"
+	}
+	pg.base.dorm3d_subtitle[23035] = {
+		id = 23035,
+		subtitle = "Mm, right there... Aah... You can keep going... *sigh*..."
+	}
+	pg.base.dorm3d_subtitle[23036] = {
+		id = 23036,
+		subtitle = "I've been standing for so long recently... My legs do feel a little sore."
+	}
+	pg.base.dorm3d_subtitle[23037] = {
+		id = 23037,
+		subtitle = "Mm... Commander, you're good at this..."
+	}
+	pg.base.dorm3d_subtitle[23038] = {
+		id = 23038,
+		subtitle = "Mm, aah! It's a little... too intense, right there..."
+	}
+	pg.base.dorm3d_subtitle[23039] = {
+		id = 23039,
+		subtitle = "*pant*... That really drained me..."
+	}
+	pg.base.dorm3d_subtitle[23040] = {
+		id = 23040,
+		subtitle = "We can keep going, if you want... but aren't you tired?"
+	}
+	pg.base.dorm3d_subtitle[23041] = {
+		id = 23041,
+		subtitle = "Okay... Let's lie down for a while."
+	}
+	pg.base.dorm3d_subtitle[23042] = {
+		id = 23042,
+		subtitle = "What do you say?"
 	}
 end)()

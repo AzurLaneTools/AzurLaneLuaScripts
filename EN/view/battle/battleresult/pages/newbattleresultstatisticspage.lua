@@ -567,7 +567,7 @@ slot0.UpdateFailedPainting = function(slot0, slot1)
 
 		slot1 = slot0
 
-		setParent(slot1.transform, uv0.paintingTr, true)
+		setParent(slot1.transform, uv0.paintingTr)
 		slot1.transform:SetAsFirstSibling()
 		uv1()
 	end)

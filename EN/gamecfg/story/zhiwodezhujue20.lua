@@ -348,7 +348,7 @@ return {
 			portrait = 202350,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actorName = "KABOOOOM!",
+			actorName = "Cleopatra",
 			dir = 1,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,

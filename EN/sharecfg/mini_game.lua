@@ -92,6 +92,8 @@ pg.mini_game.all = {
 	88,
 	89,
 	91,
+	90,
+	92,
 	1001,
 	1002,
 	1003,
@@ -3498,6 +3500,63 @@ pg.base.mini_game = {}
 		},
 		config_data = {}
 	}
+	pg.base.mini_game[90] = {
+		is_ranking = 0,
+		view_name = "WinterFestival2026ShrineView",
+		game_room = 0,
+		type = 5,
+		mediator_name = "MiniHubMediator",
+		config_csv_key = "",
+		name = "2026神社舰娘许愿",
+		config_csv = "",
+		id = 90,
+		hub_id = 81,
+		request_data = 1,
+		simple_config_data = {
+			8,
+			68775,
+			1
+		},
+		config_data = {
+			0,
+			{
+				151,
+				155,
+				153,
+				154,
+				152,
+				157,
+				156
+			},
+			1
+		}
+	}
+	pg.base.mini_game[92] = {
+		is_ranking = 0,
+		view_name = "WinterFestival2026ShrineView",
+		game_room = 0,
+		type = 3,
+		mediator_name = "MiniHubMediator",
+		config_csv_key = "",
+		name = "2026神社指挥官许愿",
+		config_csv = "",
+		id = 92,
+		hub_id = 81,
+		request_data = 1,
+		simple_config_data = {
+			target = 100000,
+			shipGameID = 90
+		},
+		config_data = {
+			5,
+			{
+				143,
+				144,
+				145
+			},
+			2
+		}
+	}
 	pg.base.mini_game[1001] = {
 		is_ranking = 0,
 		view_name = "GameRoomFushun3View",
@@ -3739,6 +3798,8 @@ pg.base.mini_game = {}
 		hub_id = 45,
 		request_data = 1
 	}
+end)()
+(function ()
 	pg.base.mini_game[1010] = {
 		is_ranking = 0,
 		view_name = "GameRoomRollingView",
@@ -3769,8 +3830,6 @@ pg.base.mini_game = {}
 		hub_id = 45,
 		request_data = 1
 	}
-end)()
-(function ()
 	pg.base.mini_game[1012] = {
 		is_ranking = 0,
 		view_name = "GameRoomSnowballView",

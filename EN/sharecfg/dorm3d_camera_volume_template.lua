@@ -22,7 +22,7 @@ pg.base.dorm3d_camera_volume_template = {}
 		unlock = {}
 	}
 	pg.base.dorm3d_camera_volume_template[3] = {
-		unlock_text = "Unlocked at Intimacy Lv. 9.",
+		unlock_text = "Reach Sirius Intimacy Lv. 9",
 		name = "Twilight",
 		volume = "dusk_volume",
 		id = 3,
@@ -36,7 +36,7 @@ pg.base.dorm3d_camera_volume_template = {}
 		}
 	}
 	pg.base.dorm3d_camera_volume_template[4] = {
-		unlock_text = "Unlocked at Intimacy Lv. 13.",
+		unlock_text = "Reach Sirius Intimacy Lv. 13",
 		name = "Soft Light",
 		volume = "soft_volume",
 		id = 4,

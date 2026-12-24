@@ -92,7 +92,7 @@ slot0.FlushCamera = function(slot0)
 end
 
 slot0.Flush = function(slot0)
-	setText(slot0._tf:Find("main/hint"), i18n("dorm3d_cafe_minigame2", ShipGroup.getDefaultShipNameByGroupID(slot0.contextData.groupId)))
+	setText(slot0._tf:Find("main/hint"), i18n("dorm3d_cafe_minigame2", Apartment.GetName(slot0.contextData.groupId)))
 
 	slot3 = Dorm3dDanceConst.PHOTO_TIMES <= #slot0.contextData.photoData
 

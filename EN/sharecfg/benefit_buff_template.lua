@@ -139,6 +139,13 @@ pg.benefit_buff_template.all = {
 	143,
 	144,
 	145,
+	151,
+	152,
+	153,
+	154,
+	155,
+	156,
+	157,
 	300001,
 	300002,
 	300003,
@@ -288,6 +295,9 @@ pg.benefit_buff_template.get_id_list_by_benefit_type = {
 		116,
 		117,
 		144,
+		152,
+		154,
+		157,
 		300001,
 		300002,
 		300003,
@@ -415,6 +425,8 @@ pg.benefit_buff_template.get_id_list_by_benefit_type = {
 		123,
 		124,
 		125,
+		153,
+		155,
 		300096,
 		300097,
 		300098,
@@ -466,6 +478,8 @@ pg.benefit_buff_template.get_id_list_by_benefit_type = {
 		111,
 		112,
 		113,
+		151,
+		156,
 		300061,
 		300062,
 		300063,
@@ -2860,6 +2874,125 @@ end)()
 		type_priority = 0,
 		benefit_type = "intimacy_up_extra"
 	}
+	pg.base.benefit_buff_template[151] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "Albion's Wish",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "Albion's Wish – Increases EXP gained from Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+		benefit_effect = "3",
+		id = 151,
+		type_priority = 0,
+		benefit_type = "ship_battle_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[152] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "贝尔法斯特的祈愿",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "Belfast's Wish – Reduces DMG taken in Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+		benefit_effect = "520",
+		id = 152,
+		type_priority = 0,
+		benefit_type = "battle_buff",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[153] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "Kuybyshev's Wish",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "Kuybyshev's Wish – Increases EXP gained from the Dorm by 3.0%\nTime Remaining: $1",
+		benefit_effect = "3",
+		id = 153,
+		type_priority = 0,
+		benefit_type = "dorm_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[154] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "Regensburg's Wish",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "Regensburg's Wish – Reduces DMG taken in Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+		benefit_effect = "520",
+		id = 154,
+		type_priority = 0,
+		benefit_type = "battle_buff",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[155] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "South Dakota's Wish",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "South Dakota's Wish – Increases EXP gained from the Dorm by 3.0%\nTime Remaining: $1",
+		benefit_effect = "3",
+		id = 155,
+		type_priority = 0,
+		benefit_type = "dorm_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[156] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "Graf Zeppelin's Wish",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "Graf Zeppelin's Wish – Increases EXP gained from Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+		benefit_effect = "3",
+		id = 156,
+		type_priority = 0,
+		benefit_type = "ship_battle_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[157] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "Jeanne d'Arc's Wish",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "Jeanne d'Arc's Wish – Reduces DMG taken in Main Campaign, Event, and War Archives stages by 3.0%\nTime Remaining: $1",
+		benefit_effect = "520",
+		id = 157,
+		type_priority = 0,
+		benefit_type = "battle_buff",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
 	pg.base.benefit_buff_template[300001] = {
 		icon = "Props/300001",
 		name = "Offense Boost Lv.1",
@@ -4036,6 +4169,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.benefit_buff_template[300205] = {
 		icon = "Props/buff_yumia_1",
 		name = "Core Level 1",
@@ -4162,8 +4297,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.benefit_buff_template[300212] = {
 		icon = "Props/buff_yumia_4",
 		name = "Core Level 4",

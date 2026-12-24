@@ -288,11 +288,13 @@ pg.furniture_data_template.all = {
 	100081,
 	100083,
 	100084,
+	100085,
 	100086,
 	100088,
 	100089,
 	100091,
 	100090,
+	100093,
 	200001,
 	200002,
 	200003,
@@ -4042,11 +4044,13 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		100081,
 		100083,
 		100084,
+		100085,
 		100086,
 		100088,
 		100089,
 		100091,
 		100090,
+		100093,
 		200001,
 		200002,
 		200003,
@@ -11227,11 +11231,13 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		100081,
 		100083,
 		100084,
+		100085,
 		100086,
 		100088,
 		100089,
 		100091,
 		100090,
+		100093,
 		31101,
 		54104,
 		54105
@@ -15199,7 +15205,9 @@ pg.furniture_data_template.get_id_list_by_type = {
 		100080,
 		100081,
 		100084,
-		100088
+		100085,
+		100088,
+		100093
 	},
 	{
 		17121
@@ -31163,6 +31171,75 @@ end)()
 		},
 		interAction_group = {}
 	}
+	pg.base.furniture_data_template[100085] = {
+		advice = 0,
+		name = "Megapowered★Fountain",
+		count = 1,
+		type = 7,
+		dir = 0,
+		rarity = 4,
+		belong = 1,
+		is_get_time_note = 0,
+		is_3d_obj = 0,
+		gain_by = "",
+		themeId = 0,
+		icon = "qianglipenquanicon",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		effect = "",
+		spine_combine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		id = 100085,
+		comfortable = 0,
+		describe = "A high-powered fountain. It can launch anything, no matter how heavy, straight up into the sky!",
+		dorm_id = 0,
+		tag = 6,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			4,
+			4
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"qianglipenquan",
+				"normal"
+			},
+			{},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"dance"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{},
+			{
+				0,
+				0
+			}
+		},
+		followBone = {
+			"char",
+			1
+		},
+		interAction_group = {}
+	}
 	pg.base.furniture_data_template[100086] = {
 		advice = 0,
 		name = "Fantastic Unicycle",
@@ -31504,6 +31581,91 @@ end)()
 					true
 				}
 			}
+		},
+		interAction_group = {}
+	}
+	pg.base.furniture_data_template[100093] = {
+		advice = 0,
+		name = "Relaxing Stone Onsen",
+		count = 1,
+		type = 7,
+		dir = 0,
+		rarity = 4,
+		belong = 1,
+		is_get_time_note = 0,
+		is_3d_obj = 0,
+		gain_by = "",
+		themeId = 0,
+		icon = "shuiliuwenquanicon",
+		deblocking = 1,
+		level = 1,
+		can_rotate = 0,
+		effect = "",
+		spine_combine_action_replace = "",
+		picture = "",
+		canputon = 0,
+		id = 100093,
+		comfortable = 0,
+		describe = "The perfect scenery, the perfect temperature. Let all your worries be washed away!",
+		dorm_id = 0,
+		tag = 6,
+		spine_extra = "",
+		spine_action_replace = "",
+		size = {
+			6,
+			6
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"shuiliuwenquanB",
+				"normal"
+			},
+			{
+				"shuiliuwenquanT"
+			},
+			{
+				{
+					0,
+					0
+				},
+				{
+					{
+						"wash"
+					}
+				},
+				{},
+				{
+					1
+				}
+			},
+			{
+				{
+					27.6,
+					92.9
+				},
+				{
+					296,
+					277
+				},
+				"chuanmo/shuiliuwenquan_mask"
+			},
+			{
+				-28,
+				-91
+			},
+			{
+				1,
+				1
+			}
+		},
+		followBone = {
+			"char",
+			1
 		},
 		interAction_group = {}
 	}
@@ -32266,6 +32428,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[1001] = {
 		can_rotate = 0,
 		name = "Broken Floor",
@@ -32336,8 +32500,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[1101] = {
 		can_rotate = 0,
 		name = "Tattered Mat",
@@ -36319,6 +36481,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[5102] = {
 		can_rotate = 0,
 		name = "Office Chair 1",
@@ -36444,8 +36608,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[5105] = {
 		can_rotate = 0,
 		name = "Repair Station",
@@ -40740,6 +40902,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[10105] = {
 		can_rotate = 0,
 		name = "Large Maple Bed",
@@ -40830,8 +40994,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[11001] = {
 		can_rotate = 0,
 		name = "Tea Time Floor",
@@ -45057,6 +45219,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[14104] = {
 		can_rotate = 0,
 		name = "Cloud Lounger",
@@ -45160,8 +45324,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[14106] = {
 		can_rotate = 0,
 		name = "Star Screen",
@@ -49951,6 +50113,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[18120] = {
 		advice = 0,
 		name = "Histy-Style Furniture",
@@ -50153,8 +50317,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[18122] = {
 		can_rotate = 0,
 		name = "CPU Barrier",
@@ -54706,6 +54868,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[22115] = {
 		can_rotate = 0,
 		name = "Big Postbox",
@@ -54796,8 +54960,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[22117] = {
 		can_rotate = 0,
 		name = "Royal Crown",
@@ -59560,6 +59722,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[27124] = {
 		advice = 0,
 		name = "Shark Slide",
@@ -59689,8 +59853,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[27126] = {
 		can_rotate = 0,
 		name = "Unrestricted Pool Area",
@@ -64196,6 +64358,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[30114] = {
 		can_rotate = 0,
 		name = "Green Puffy Marshmallow",
@@ -64272,8 +64436,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[30116] = {
 		can_rotate = 0,
 		name = "Pretty Balloons",
@@ -68808,6 +68970,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[37108] = {
 		can_rotate = 1,
 		name = "Christmas Gate",
@@ -68922,8 +69086,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[37110] = {
 		can_rotate = 0,
 		name = "Chocolate Fountain",
@@ -73217,6 +73379,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[40105] = {
 		can_rotate = 0,
 		name = "Kerosene Lantern",
@@ -73306,8 +73470,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[40107] = {
 		can_rotate = 0,
 		name = "Baked Potato Grill",
@@ -77808,6 +77970,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[43304] = {
 		can_rotate = 0,
 		name = "Portal To Anywhere",
@@ -77884,8 +78048,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[43306] = {
 		can_rotate = 0,
 		name = "Heart-Shaped Shelf",
@@ -81987,6 +82149,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[46120] = {
 		can_rotate = 1,
 		name = "Stop Sign",
@@ -82089,8 +82253,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[46122] = {
 		can_rotate = 0,
 		name = "Purple Air Cube",
@@ -86418,6 +86580,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[49115] = {
 		can_rotate = 0,
 		name = "Cabinet with Mirror",
@@ -86494,8 +86658,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[49117] = {
 		can_rotate = 0,
 		name = "New Office Chair",
@@ -90751,6 +90913,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[53117] = {
 		can_rotate = 0,
 		name = "Manjuu Glowstick Waver",
@@ -90904,8 +91068,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[53301] = {
 		can_rotate = 1,
 		name = "Decorative Light Sign",
@@ -95122,6 +95284,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[58107] = {
 		can_rotate = 1,
 		name = "Spring Reunion Liquor",
@@ -95198,8 +95362,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[58109] = {
 		can_rotate = 0,
 		name = "Porcelain Plate",
@@ -99476,6 +99638,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[62101] = {
 		can_rotate = 0,
 		name = "Purple Lavender",
@@ -99552,8 +99716,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[62103] = {
 		can_rotate = 0,
 		name = "City Merchant",
@@ -103879,6 +104041,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[68106] = {
 		can_rotate = 0,
 		name = "Manjuu Popcorn Cart",
@@ -103955,8 +104119,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[68108] = {
 		can_rotate = 1,
 		name = "Studio Landmarks Sign",
@@ -108653,6 +108815,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[72107] = {
 		can_rotate = 0,
 		name = "Venus Tea Table",
@@ -108729,8 +108893,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[72109] = {
 		can_rotate = 0,
 		name = "Lounge Light Fixture",
@@ -113001,6 +113163,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[76109] = {
 		can_rotate = 0,
 		name = "Panda Paradise Pond",
@@ -113104,8 +113268,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[76111] = {
 		can_rotate = 0,
 		name = "Panda Paradise Table",
@@ -117424,6 +117586,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[80111] = {
 		can_rotate = 0,
 		name = "Mojito Bathtub",
@@ -117527,8 +117691,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[80113] = {
 		advice = 0,
 		name = "Bar Stage",
@@ -121648,6 +121810,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[84164] = {
 		can_rotate = 0,
 		name = "Papier Mache Hills",
@@ -121724,8 +121888,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[84166] = {
 		can_rotate = 0,
 		name = "Flood Gate Chair",
@@ -126145,6 +126307,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[88102] = {
 		can_rotate = 0,
 		name = "Count's Castle Dining Table",
@@ -126221,8 +126385,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[88105] = {
 		can_rotate = 0,
 		name = "Count's Castle Piano",
@@ -130273,6 +130435,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[91125] = {
 		can_rotate = 0,
 		name = "Yoga Mat",
@@ -130349,8 +130513,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[91127] = {
 		can_rotate = 0,
 		name = "Yellow Yoga Ball",
@@ -134391,6 +134553,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[95127] = {
 		can_rotate = 0,
 		name = "Atelier Workbench",
@@ -134481,8 +134645,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[95129] = {
 		can_rotate = 0,
 		name = "Atelier Potted Plant",
@@ -138846,6 +139008,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[98142] = {
 		advice = 0,
 		name = "Manjuu Statue",
@@ -138969,8 +139133,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[98202] = {
 		can_rotate = 0,
 		name = "Small Candelabra",
@@ -143572,6 +143734,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[302106] = {
 		can_rotate = 0,
 		name = "Palais Royal Sofa",
@@ -143661,8 +143825,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[302108] = {
 		can_rotate = 0,
 		name = "Javelin Statue",
@@ -148213,6 +148375,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[305108] = {
 		can_rotate = 0,
 		name = "Floor Trapdoor",
@@ -148289,8 +148453,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[305110] = {
 		can_rotate = 0,
 		name = "Shinobi Bookcase",
@@ -153007,6 +153169,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[310104] = {
 		can_rotate = 0,
 		name = "Outfit Mannequin",
@@ -153093,8 +153257,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[310106] = {
 		can_rotate = 0,
 		name = "Backstage Floor Mirror",
@@ -157722,6 +157884,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[315106] = {
 		can_rotate = 0,
 		name = "Shadowy House 2",
@@ -157804,8 +157968,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[315108] = {
 		can_rotate = 0,
 		name = "Shadowy Signboard",
@@ -162404,6 +162566,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[319301] = {
 		can_rotate = 0,
 		name = "Royal Tomb Wall",
@@ -162494,8 +162658,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[319303] = {
 		can_rotate = 0,
 		name = "Pyramid Wall Ornaments",
@@ -167175,6 +167337,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[325110] = {
 		can_rotate = 1,
 		name = "Barrel",
@@ -167266,8 +167430,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[325112] = {
 		can_rotate = 0,
 		name = "Houseplant",
@@ -171740,6 +171902,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[332002] = {
 		can_rotate = 0,
 		name = "Temple Wallpaper",
@@ -171819,8 +171983,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[332102] = {
 		can_rotate = 0,
 		name = "Temple Magic Carpet",
@@ -176436,6 +176598,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[335107] = {
 		can_rotate = 0,
 		name = "Flowering Plum Tree",
@@ -176532,8 +176696,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[335109] = {
 		can_rotate = 0,
 		name = "Spring Auction Guest Table",
@@ -181121,6 +181283,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[341106] = {
 		can_rotate = 0,
 		name = "Abandoned Bedside Table",
@@ -181203,8 +181367,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[341108] = {
 		can_rotate = 0,
 		name = "Torn Cubicle Curtains",
@@ -185614,6 +185776,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[345106] = {
 		can_rotate = 0,
 		name = "Manga Club Chair",
@@ -185703,8 +185867,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[345108] = {
 		advice = 0,
 		name = "Sparkling Angels' Stage",

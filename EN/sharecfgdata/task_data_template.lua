@@ -337294,6 +337294,302 @@ _G.pg.base.task_data_template[27426] = {
 }
 
 
+_G.pg.base.task_data_template[27430] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700520,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务1",
+	desc = "Sortie and obtain 15 victories.",
+	sub_type = 20,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27430,
+	target_num = 15,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27431] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700521,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务2",
+	desc = "Clear any Hard Mode stage 3 times.",
+	sub_type = 185,
+	task_fold = 0,
+	story_icon = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27431,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "10101",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			1
+		}
+	},
+	scene = {
+		"HARD_MAP"
+	}
+}
+
+
+_G.pg.base.task_data_template[27432] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700522,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务3",
+	desc = "Complete 3 Daily Challenges.",
+	sub_type = 186,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27432,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27433] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700523,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务4",
+	desc = "Defeat 20 enemies.",
+	sub_type = 11,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27433,
+	target_num = 20,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27434] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700524,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务5",
+	desc = "Conduct tactical training 2 times.",
+	sub_type = 71,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27434,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27435] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700525,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务6",
+	desc = "Complete 2 commissions.",
+	sub_type = 80,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27435,
+	target_num = 2,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[27436] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 1700526,
+	type = 26,
+	is_head = 0,
+	count_inherit = 0,
+	name = "『20261224』宿舍活跃任务7",
+	desc = "Sortie and defeat 3 Boss fleets.",
+	sub_type = 21,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 27436,
+	target_num = 3,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			27,
+			1071061,
+			2
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[27450] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -345281,6 +345577,342 @@ _G.pg.base.task_data_template[28885] = {
 }
 
 
+_G.pg.base.task_data_template[28886] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911486,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28886,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28887] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911487,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28887,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28888] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911488,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28888,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28889] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911489,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28889,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28890] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911490,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28890,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28891] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911491,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28891,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28892] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911492,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28892,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[28893] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 911493,
+	type = 14,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『诺曼底活动』』皮肤剧情签到活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 0,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 28893,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			2,
+			68763,
+			1
+		}
+	}
+}
+
+
 _G.pg.base.task_data_template[29001] = {
 	target_id_2 = "",
 	guild_coin_award = 0,
@@ -347434,6 +348066,48 @@ _G.pg.base.task_data_template[29215] = {
 	tutorial_handbook_pic = "",
 	activity_client_config = "",
 	id = 29215,
+	target_num = 1,
+	fix_task = 0,
+	target_id = "0",
+	open_need = {},
+	award_display = {
+		{
+			1,
+			794,
+			3
+		}
+	}
+}
+
+
+_G.pg.base.task_data_template[29216] = {
+	target_id_2 = "",
+	guild_coin_award = 0,
+	award = 88693,
+	type = 6,
+	is_head = 1,
+	count_inherit = 0,
+	name = "『20261224』登录送皮肤体验券活动",
+	desc = "Log in to the game.",
+	sub_type = 1011,
+	task_fold = 0,
+	story_icon = "",
+	scene = "",
+	quick_finish = 0,
+	level = 1,
+	award_choice = "",
+	priority_type = 0,
+	auto_commit = 0,
+	added_tip = 0,
+	next_task = "0",
+	visibility = 1,
+	story_icon_shift = "",
+	ryza_type = 0,
+	story_id = "",
+	ryza_icon = "",
+	tutorial_handbook_pic = "",
+	activity_client_config = "",
+	id = 29216,
 	target_num = 1,
 	fix_task = 0,
 	target_id = "0",

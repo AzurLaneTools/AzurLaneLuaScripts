@@ -760,7 +760,35 @@ pg.dorm3d_ik.all = {
 	81043000,
 	81044000,
 	81044001,
-	81044002
+	81044002,
+	90011000,
+	90012000,
+	90013000,
+	90021000,
+	90022000,
+	90023000,
+	90031000,
+	90032000,
+	90033000,
+	90041000,
+	90042000,
+	90043000,
+	90044000,
+	90044001,
+	91011000,
+	91012000,
+	91013000,
+	91021000,
+	91022000,
+	91023000,
+	91031000,
+	91032000,
+	91033000,
+	91041000,
+	91042000,
+	91043000,
+	91044000,
+	91044001
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ik = {}
@@ -55319,6 +55347,2078 @@ end)()
 			{
 				0.1180465,
 				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90011000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableLeftThighIK",
+		action_emote = "Face_smile_start",
+		id = 90011000,
+		trigger_param = {
+			2,
+			"LeftThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"LeftThigh"
+			},
+			{
+				"LeftFoot"
+			}
+		},
+		rect = {
+			-450,
+			-160,
+			800,
+			500
+		},
+		trigger_rect = {
+			-550,
+			-230,
+			1000,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.03772205,
+				0.2301582,
+				0.1050624,
+				0.9667296
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90012000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 90012000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90013000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaHeadIK",
+		action_emote = "Face_shy_start",
+		id = 90013000,
+		trigger_param = {
+			2,
+			"Head"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-250,
+			-300,
+			500,
+			500
+		},
+		trigger_rect = {
+			-300,
+			-350,
+			700,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.6695746,
+				0.02865933,
+				0.04076818,
+				0.7410712
+			},
+			{
+				-0.6522505,
+				0.2750113,
+				-0.2676717,
+				-0.6536741
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.1665905,
+				0.08352619,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90021000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableButtIK",
+		action_emote = "Face_shy_start",
+		id = 90021000,
+		trigger_param = {
+			2,
+			"Butt"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"RightThigh"
+			},
+			{
+				"LeftThigh"
+			}
+		},
+		rect = {
+			-600,
+			-600,
+			1200,
+			800
+		},
+		trigger_rect = {
+			-650,
+			-700,
+			1300,
+			1000
+		},
+		plane_rotation = {
+			{
+				-0.05446094,
+				0.9963413,
+				0.06476028,
+				-0.01200428
+			},
+			{
+				0.0365624,
+				-0.9979193,
+				-0.02681134,
+				0.04584184
+			},
+			{
+				0.384562,
+				0.6208125,
+				0.597621,
+				-0.3309881
+			}
+		},
+		plane_scale = {
+			{
+				0.5158758,
+				0.3048987,
+				0.3936299
+			},
+			{
+				0.3471213,
+				0.05211236,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90022000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaRightThighIK",
+		action_emote = "Face_shy_start",
+		id = 90022000,
+		trigger_param = {
+			2,
+			"RightThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"RightThigh"
+			},
+			{
+				"RightFoot"
+			}
+		},
+		rect = {
+			-200,
+			-130,
+			600,
+			600
+		},
+		trigger_rect = {
+			-300,
+			-230,
+			750,
+			750
+		},
+		plane_rotation = {
+			{
+				-7.100544e-08,
+				0.2907661,
+				-6.045717e-08,
+				0.9567942
+			},
+			{
+				-0.102433,
+				-0.2705797,
+				-0.1301688,
+				-0.9483408
+			}
+		},
+		plane_scale = {
+			{
+				0.1076006,
+				0.1247637,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90023000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 90023000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90031000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 90031000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90032000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableButtIK",
+		action_emote = "Face_shy_start",
+		id = 90032000,
+		trigger_param = {
+			2,
+			"Butt"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"RightThigh"
+			},
+			{
+				"LeftThigh"
+			}
+		},
+		rect = {
+			-600,
+			-600,
+			1200,
+			800
+		},
+		trigger_rect = {
+			-650,
+			-700,
+			1300,
+			1000
+		},
+		plane_rotation = {
+			{
+				-0.05446094,
+				0.9963413,
+				0.06476028,
+				-0.01200428
+			},
+			{
+				0.0365624,
+				-0.9979193,
+				-0.02681134,
+				0.04584184
+			},
+			{
+				0.384562,
+				0.6208125,
+				0.597621,
+				-0.3309881
+			}
+		},
+		plane_scale = {
+			{
+				0.5158758,
+				0.3048987,
+				0.3936299
+			},
+			{
+				0.3471213,
+				0.05211236,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90033000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaLeftHandIK",
+		action_emote = "Face_smile_start",
+		id = 90033000,
+		trigger_param = {
+			2,
+			"LeftHand"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"LeftHand"
+			},
+			{
+				"LeftUpperArm"
+			}
+		},
+		rect = {
+			-200,
+			0,
+			600,
+			300
+		},
+		trigger_rect = {
+			-250,
+			0,
+			800,
+			500
+		},
+		plane_rotation = {
+			{
+				0.03605693,
+				0.9950993,
+				-0.05978212,
+				-0.07002493
+			},
+			{
+				-0.02535084,
+				-0.08509991,
+				-0.03758971,
+				-0.9953404
+			}
+		},
+		plane_scale = {
+			{
+				0.3247071,
+				0.4256923,
+				0.3936299
+			},
+			{
+				0.1816312,
+				0.05211236,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90041000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 90041000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90042000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaHeadIK",
+		action_emote = "Face_shy_start",
+		id = 90042000,
+		trigger_param = {
+			2,
+			"Head"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-250,
+			-300,
+			500,
+			500
+		},
+		trigger_rect = {
+			-300,
+			-350,
+			700,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.6695746,
+				0.02865933,
+				0.04076818,
+				0.7410712
+			},
+			{
+				-0.6522505,
+				0.2750113,
+				-0.2676717,
+				-0.6536741
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.1665905,
+				0.08352619,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90043000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableLeftThighIK",
+		action_emote = "Face_smile_start",
+		id = 90043000,
+		trigger_param = {
+			2,
+			"LeftThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"LeftThigh"
+			},
+			{
+				"LeftFoot"
+			}
+		},
+		rect = {
+			-450,
+			-160,
+			800,
+			500
+		},
+		trigger_rect = {
+			-550,
+			-230,
+			1000,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.03772205,
+				0.2301582,
+				0.1050624,
+				0.9667296
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90044000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableButtIK",
+		action_emote = "Face_shy_start",
+		id = 90044000,
+		trigger_param = {
+			2,
+			"Butt"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"RightThigh"
+			},
+			{
+				"LeftThigh"
+			}
+		},
+		rect = {
+			-600,
+			-600,
+			1200,
+			800
+		},
+		trigger_rect = {
+			-650,
+			-700,
+			1300,
+			1000
+		},
+		plane_rotation = {
+			{
+				-0.05446094,
+				0.9963413,
+				0.06476028,
+				-0.01200428
+			},
+			{
+				0.0365624,
+				-0.9979193,
+				-0.02681134,
+				0.04584184
+			},
+			{
+				0.384562,
+				0.6208125,
+				0.597621,
+				-0.3309881
+			}
+		},
+		plane_scale = {
+			{
+				0.5158758,
+				0.3048987,
+				0.3936299
+			},
+			{
+				0.3471213,
+				0.05211236,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[90044001] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaRightThighIK",
+		action_emote = "Face_shy_start",
+		id = 90044001,
+		trigger_param = {
+			2,
+			"RightThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"RightThigh"
+			},
+			{
+				"RightFoot"
+			}
+		},
+		rect = {
+			-200,
+			-130,
+			600,
+			600
+		},
+		trigger_rect = {
+			-300,
+			-230,
+			750,
+			750
+		},
+		plane_rotation = {
+			{
+				-7.100544e-08,
+				0.2907661,
+				-6.045717e-08,
+				0.9567942
+			},
+			{
+				-0.102433,
+				-0.2705797,
+				-0.1301688,
+				-0.9483408
+			}
+		},
+		plane_scale = {
+			{
+				0.1076006,
+				0.1247637,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91011000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableLeftThighIK",
+		action_emote = "Face_smile_start",
+		id = 91011000,
+		trigger_param = {
+			2,
+			"LeftThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"LeftThigh"
+			},
+			{
+				"LeftFoot"
+			}
+		},
+		rect = {
+			-450,
+			-160,
+			800,
+			500
+		},
+		trigger_rect = {
+			-550,
+			-230,
+			1000,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.03772205,
+				0.2301582,
+				0.1050624,
+				0.9667296
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91012000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 91012000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91013000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaHeadIK",
+		action_emote = "Face_shy_start",
+		id = 91013000,
+		trigger_param = {
+			2,
+			"Head"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-250,
+			-300,
+			500,
+			500
+		},
+		trigger_rect = {
+			-300,
+			-350,
+			700,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.6695746,
+				0.02865933,
+				0.04076818,
+				0.7410712
+			},
+			{
+				-0.6522505,
+				0.2750113,
+				-0.2676717,
+				-0.6536741
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.1665905,
+				0.08352619,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91021000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableButtIK",
+		action_emote = "Face_shy_start",
+		id = 91021000,
+		trigger_param = {
+			2,
+			"Butt"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"RightThigh"
+			},
+			{
+				"LeftThigh"
+			}
+		},
+		rect = {
+			-600,
+			-600,
+			1200,
+			800
+		},
+		trigger_rect = {
+			-650,
+			-700,
+			1300,
+			1000
+		},
+		plane_rotation = {
+			{
+				-0.05446094,
+				0.9963413,
+				0.06476028,
+				-0.01200428
+			},
+			{
+				0.0365624,
+				-0.9979193,
+				-0.02681134,
+				0.04584184
+			},
+			{
+				0.384562,
+				0.6208125,
+				0.597621,
+				-0.3309881
+			}
+		},
+		plane_scale = {
+			{
+				0.5158758,
+				0.3048987,
+				0.3936299
+			},
+			{
+				0.3471213,
+				0.05211236,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91022000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaRightThighIK",
+		action_emote = "Face_shy_start",
+		id = 91022000,
+		trigger_param = {
+			2,
+			"RightThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"RightThigh"
+			},
+			{
+				"RightFoot"
+			}
+		},
+		rect = {
+			-200,
+			-130,
+			600,
+			600
+		},
+		trigger_rect = {
+			-300,
+			-230,
+			750,
+			750
+		},
+		plane_rotation = {
+			{
+				-7.100544e-08,
+				0.2907661,
+				-6.045717e-08,
+				0.9567942
+			},
+			{
+				-0.102433,
+				-0.2705797,
+				-0.1301688,
+				-0.9483408
+			}
+		},
+		plane_scale = {
+			{
+				0.1076006,
+				0.1247637,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91023000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 91023000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91031000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 91031000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91032000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableButtIK",
+		action_emote = "Face_shy_start",
+		id = 91032000,
+		trigger_param = {
+			2,
+			"Butt"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"RightThigh"
+			},
+			{
+				"LeftThigh"
+			}
+		},
+		rect = {
+			-600,
+			-600,
+			1200,
+			800
+		},
+		trigger_rect = {
+			-650,
+			-700,
+			1300,
+			1000
+		},
+		plane_rotation = {
+			{
+				-0.05446094,
+				0.9963413,
+				0.06476028,
+				-0.01200428
+			},
+			{
+				0.0365624,
+				-0.9979193,
+				-0.02681134,
+				0.04584184
+			},
+			{
+				0.384562,
+				0.6208125,
+				0.597621,
+				-0.3309881
+			}
+		},
+		plane_scale = {
+			{
+				0.5158758,
+				0.3048987,
+				0.3936299
+			},
+			{
+				0.3471213,
+				0.05211236,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91033000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaLeftHandIK",
+		action_emote = "Face_smile_start",
+		id = 91033000,
+		trigger_param = {
+			2,
+			"LeftHand"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"LeftHand"
+			},
+			{
+				"LeftUpperArm"
+			}
+		},
+		rect = {
+			-200,
+			0,
+			600,
+			300
+		},
+		trigger_rect = {
+			-250,
+			0,
+			800,
+			500
+		},
+		plane_rotation = {
+			{
+				0.03605693,
+				0.9950993,
+				-0.05978212,
+				-0.07002493
+			},
+			{
+				-0.02535084,
+				-0.08509991,
+				-0.03758971,
+				-0.9953404
+			}
+		},
+		plane_scale = {
+			{
+				0.3247071,
+				0.4256923,
+				0.3936299
+			},
+			{
+				0.1816312,
+				0.05211236,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91041000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaChestIK",
+		action_emote = "Face_shy_start",
+		id = 91041000,
+		trigger_param = {
+			2,
+			"Chest"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-350,
+			-200,
+			600,
+			500
+		},
+		trigger_rect = {
+			-400,
+			-300,
+			700,
+			620
+		},
+		plane_rotation = {
+			{
+				0.01365788,
+				-0.994932,
+				0.03713229,
+				0.09243929
+			},
+			{
+				-0.04533571,
+				0.7854667,
+				0.000571066,
+				-0.617241
+			},
+			{
+				0.5956174,
+				-0.6010711,
+				-0.3793606,
+				0.374218
+			}
+		},
+		plane_scale = {
+			{
+				0.2585227,
+				0.2379306,
+				0.3936299
+			},
+			{
+				0.2163399,
+				0.05211236,
+				1
+			},
+			{
+				0.07628826,
+				0.08270419,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91042000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.5,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaHeadIK",
+		action_emote = "Face_shy_start",
+		id = 91042000,
+		trigger_param = {
+			2,
+			"Head"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"LeftUpperArm"
+			},
+			{
+				"RightUpperArm"
+			}
+		},
+		rect = {
+			-250,
+			-300,
+			500,
+			500
+		},
+		trigger_rect = {
+			-300,
+			-350,
+			700,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.6695746,
+				0.02865933,
+				0.04076818,
+				0.7410712
+			},
+			{
+				-0.6522505,
+				0.2750113,
+				-0.2676717,
+				-0.6536741
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.1665905,
+				0.08352619,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91043000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.6,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableLeftThighIK",
+		action_emote = "Face_smile_start",
+		id = 91043000,
+		trigger_param = {
+			2,
+			"LeftThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"LeftThigh"
+			},
+			{
+				"LeftFoot"
+			}
+		},
+		rect = {
+			-450,
+			-160,
+			800,
+			500
+		},
+		trigger_rect = {
+			-550,
+			-230,
+			1000,
+			600
+		},
+		plane_rotation = {
+			{
+				0.108287,
+				-0.8532434,
+				0.2645511,
+				-0.4361907
+			},
+			{
+				0.03772205,
+				0.2301582,
+				0.1050624,
+				0.9667296
+			}
+		},
+		plane_scale = {
+			{
+				0.1591991,
+				0.1629937,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91044000] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeTableButtIK",
+		action_emote = "Face_shy_start",
+		id = 91044000,
+		trigger_param = {
+			2,
+			"Butt"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"Pelvis"
+			},
+			{
+				"RightThigh"
+			},
+			{
+				"LeftThigh"
+			}
+		},
+		rect = {
+			-600,
+			-600,
+			1200,
+			800
+		},
+		trigger_rect = {
+			-650,
+			-700,
+			1300,
+			1000
+		},
+		plane_rotation = {
+			{
+				-0.05446094,
+				0.9963413,
+				0.06476028,
+				-0.01200428
+			},
+			{
+				0.0365624,
+				-0.9979193,
+				-0.02681134,
+				0.04584184
+			},
+			{
+				0.384562,
+				0.6208125,
+				0.597621,
+				-0.3309881
+			}
+		},
+		plane_scale = {
+			{
+				0.5158758,
+				0.3048987,
+				0.3936299
+			},
+			{
+				0.3471213,
+				0.05211236,
+				1
+			},
+			{
+				0.1180465,
+				0.1432278,
+				1
+			}
+		}
+	}
+	pg.base.dorm3d_ik[91044001] = {
+		action_back_time = 0,
+		tip_offset = "",
+		tip_text = "",
+		char_id = 10710,
+		back_time = 0.4,
+		head_track = "",
+		timeline_action = "",
+		controller = "YkcFreeSofaRightThighIK",
+		action_emote = "Face_shy_start",
+		id = 91044001,
+		trigger_param = {
+			2,
+			"RightThigh"
+		},
+		action_trigger = {
+			3
+		},
+		sub_targets = {
+			{
+				"RightThigh"
+			},
+			{
+				"RightFoot"
+			}
+		},
+		rect = {
+			-200,
+			-130,
+			600,
+			600
+		},
+		trigger_rect = {
+			-300,
+			-230,
+			750,
+			750
+		},
+		plane_rotation = {
+			{
+				-7.100544e-08,
+				0.2907661,
+				-6.045717e-08,
+				0.9567942
+			},
+			{
+				-0.102433,
+				-0.2705797,
+				-0.1301688,
+				-0.9483408
+			}
+		},
+		plane_scale = {
+			{
+				0.1076006,
+				0.1247637,
+				0.3936299
+			},
+			{
+				0.283272,
+				0.33396,
 				1
 			}
 		}

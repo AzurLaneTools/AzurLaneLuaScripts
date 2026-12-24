@@ -245,18 +245,16 @@ pg.ship_skin_newmainui_shift.all = {
 	807023,
 	11800011,
 	11800021,
-	107104,
 	702131,
 	202352,
 	408043,
 	705101,
-	801100,
-	801101,
-	805041,
-	206074,
-	802051,
-	901161,
-	802023
+	805034,
+	499111,
+	399081,
+	899051,
+	1299011,
+	299061
 }
 pg.base = pg.base or {}
 pg.base.ship_skin_newmainui_shift = {}
@@ -11818,54 +11816,6 @@ end)()
 			0
 		}
 	}
-	pg.base.ship_skin_newmainui_shift[107104] = {
-		skin = 107104,
-		skin_shift = {
-			-296,
-			1.8,
-			0,
-			1
-		},
-		l2d_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		spine_shift = {
-			296,
-			-1.8,
-			0,
-			1
-		},
-		battle_result_display_shift = {
-			-111,
-			-142,
-			0,
-			1.7,
-			325.9
-		},
-		skin_shop_shift = {
-			24.3,
-			-94.5,
-			0,
-			1.2
-		},
-		formation_shift = {
-			0,
-			0,
-			0,
-			1,
-			347.71
-		},
-		skin_card_shift = {
-			0,
-			0,
-			0,
-			1,
-			347.71
-		}
-	}
 	pg.base.ship_skin_newmainui_shift[702131] = {
 		skin = 702131,
 		skin_shift = {
@@ -12058,16 +12008,64 @@ end)()
 			0
 		}
 	}
-	pg.base.ship_skin_newmainui_shift[801100] = {
-		skin = 801100,
+	pg.base.ship_skin_newmainui_shift[805034] = {
+		skin = 805034,
 		skin_shift = {
-			0,
-			0,
+			42.7,
+			-110.9,
 			0,
 			1
 		},
 		l2d_shift = {
 			0,
+			0,
+			0,
+			1
+		},
+		spine_shift = {
+			-42.7,
+			110.9,
+			0,
+			1
+		},
+		battle_result_display_shift = {
+			0,
+			0,
+			0,
+			1,
+			37.93
+		},
+		skin_shop_shift = {
+			229.51,
+			0,
+			0,
+			1
+		},
+		formation_shift = {
+			0,
+			0,
+			0,
+			1,
+			52.7
+		},
+		skin_card_shift = {
+			0,
+			0,
+			0,
+			1,
+			52.7
+		}
+	}
+	pg.base.ship_skin_newmainui_shift[499111] = {
+		skin = 499111,
+		skin_shift = {
+			-135.4,
+			0,
+			0,
+			1
+		},
+		l2d_shift = {
+			135.4,
 			0,
 			0,
 			1
@@ -12079,11 +12077,11 @@ end)()
 			1
 		},
 		battle_result_display_shift = {
-			-16.21,
-			-113.15,
+			-73.32,
+			0,
 			0,
 			1,
-			0
+			336.81
 		},
 		skin_shop_shift = {
 			0,
@@ -12096,20 +12094,20 @@ end)()
 			0,
 			0,
 			1,
-			28.49999
+			344.18
 		},
 		skin_card_shift = {
 			0,
 			0,
 			0,
 			1,
-			31.79999
+			342.77
 		}
 	}
-	pg.base.ship_skin_newmainui_shift[801101] = {
-		skin = 801101,
+	pg.base.ship_skin_newmainui_shift[399081] = {
+		skin = 399081,
 		skin_shift = {
-			0,
+			-205.01,
 			0,
 			0,
 			1
@@ -12121,112 +12119,16 @@ end)()
 			1
 		},
 		spine_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		battle_result_display_shift = {
-			33,
-			48.00004,
-			0,
-			1.05,
-			330.46
-		},
-		skin_shop_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		formation_shift = {
-			0,
-			0,
-			0,
-			1,
-			321.96
-		},
-		skin_card_shift = {
-			0,
-			0,
-			0,
-			1,
-			326.15
-		}
-	}
-	pg.base.ship_skin_newmainui_shift[805041] = {
-		skin = 805041,
-		skin_shift = {
-			-154.06,
-			0,
-			0,
-			1
-		},
-		l2d_shift = {
-			154.06,
-			0,
-			0,
-			1
-		},
-		spine_shift = {
-			0,
+			205.01,
 			0,
 			0,
 			1
 		},
 		battle_result_display_shift = {
+			-10.5,
+			-20.99996,
 			0,
-			0,
-			0,
-			1,
-			0
-		},
-		skin_shop_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		formation_shift = {
-			0,
-			0,
-			0,
-			1,
-			0
-		},
-		skin_card_shift = {
-			0,
-			0,
-			0,
-			1,
-			0
-		}
-	}
-	pg.base.ship_skin_newmainui_shift[206074] = {
-		skin = 206074,
-		skin_shift = {
-			-215.72,
-			0,
-			0,
-			1
-		},
-		l2d_shift = {
-			215.72,
-			0,
-			0,
-			1
-		},
-		spine_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		battle_result_display_shift = {
-			0,
-			0,
-			0,
-			1,
+			1.1,
 			0
 		},
 		skin_shop_shift = {
@@ -12250,8 +12152,8 @@ end)()
 			0
 		}
 	}
-	pg.base.ship_skin_newmainui_shift[802051] = {
-		skin = 802051,
+	pg.base.ship_skin_newmainui_shift[899051] = {
+		skin = 899051,
 		skin_shift = {
 			0,
 			0,
@@ -12271,15 +12173,15 @@ end)()
 			1
 		},
 		battle_result_display_shift = {
+			21,
+			-113,
 			0,
-			0,
-			0,
-			1.22,
-			20.7
+			1.3,
+			0
 		},
 		skin_shop_shift = {
-			141,
-			-44,
+			129.39,
+			-17,
 			0,
 			1.1
 		},
@@ -12288,66 +12190,18 @@ end)()
 			0,
 			0,
 			1,
-			33.37
+			0
 		},
 		skin_card_shift = {
 			0,
 			0,
 			0,
 			1,
-			29.89
+			0
 		}
 	}
-	pg.base.ship_skin_newmainui_shift[901161] = {
-		skin = 901161,
-		skin_shift = {
-			-132.76,
-			0,
-			0,
-			1
-		},
-		l2d_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		spine_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		battle_result_display_shift = {
-			-4,
-			-21.99996,
-			0,
-			1.27,
-			310.7
-		},
-		skin_shop_shift = {
-			0,
-			0,
-			0,
-			1
-		},
-		formation_shift = {
-			0,
-			0,
-			0,
-			1,
-			329.05
-		},
-		skin_card_shift = {
-			0,
-			0,
-			0,
-			1,
-			328.1
-		}
-	}
-	pg.base.ship_skin_newmainui_shift[802023] = {
-		skin = 802023,
+	pg.base.ship_skin_newmainui_shift[1299011] = {
+		skin = 1299011,
 		skin_shift = {
 			0,
 			0,
@@ -12367,10 +12221,10 @@ end)()
 			1
 		},
 		battle_result_display_shift = {
+			35.7,
 			0,
-			14.10004,
 			0,
-			1.05,
+			1,
 			0
 		},
 		skin_shop_shift = {
@@ -12392,6 +12246,54 @@ end)()
 			0,
 			1,
 			0
+		}
+	}
+	pg.base.ship_skin_newmainui_shift[299061] = {
+		skin = 299061,
+		skin_shift = {
+			-153.49,
+			0,
+			0,
+			1
+		},
+		l2d_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		spine_shift = {
+			153.49,
+			0,
+			0,
+			1
+		},
+		battle_result_display_shift = {
+			-64,
+			30.00004,
+			0,
+			1.1,
+			304.9
+		},
+		skin_shop_shift = {
+			0,
+			0,
+			0,
+			1
+		},
+		formation_shift = {
+			0,
+			0,
+			0,
+			1,
+			329.41
+		},
+		skin_card_shift = {
+			0,
+			0,
+			0,
+			1,
+			320.1
 		}
 	}
 end)()

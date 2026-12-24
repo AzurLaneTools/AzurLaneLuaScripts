@@ -960,7 +960,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 9707080,
-			actorName = "To You, My Hero\n\n<size=45>33 Epilogue</size>",
+			actorName = "Yorktown META & Clemenceau META",
 			hidePaintObj = true,
 			say = ".........",
 			typewriter = {
@@ -988,7 +988,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 9707080,
-			actorName = "To You, My Hero\n\n<size=45>33 Epilogue</size>",
+			actorName = "Yorktown META & Clemenceau META",
 			hidePaintObj = true,
 			say = "Pfft...",
 			typewriter = {

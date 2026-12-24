@@ -396,6 +396,7 @@ pg.skill_data_template.all = {
 	61170,
 	61180,
 	61190,
+	61200,
 	7000,
 	9010,
 	9020,
@@ -14120,6 +14121,20 @@ When equipped by Yumia Liessfeldt: adds a special Anti-Air Gun and, 25s after th
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61200] = {
+		desc_get = "",
+		name = "Takeoff and Landing Training",
+		type = 0,
+		max_level = 0,
+		desc = "At the start of battle: increases the efficiency of all the equipper's aircraft by 5.0% (this effect does not stack; only the highest value is applied).",
+		id = 61200,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "Rhine Drill",
@@ -14218,6 +14233,8 @@ When equipped by Yumia Liessfeldt: adds a special Anti-Air Gun and, 25s after th
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[9036] = {
 		desc_get = "",
 		name = "Ultra Rainbow Hammer!",
@@ -14232,8 +14249,6 @@ When equipped by Yumia Liessfeldt: adds a special Anti-Air Gun and, 25s after th
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[9037] = {
 		desc_get = "",
 		name = "Shining Ultra Rainbow Hammer!",
@@ -21190,6 +21205,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[10870] = {
 		desc_get = "",
 		name = "2nd Torpedo Squadron",
@@ -21251,8 +21268,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[10880] = {
 		desc_get = "",
 		name = "Lucky Lou",
@@ -29576,6 +29591,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[11860] = {
 		desc_get = "",
 		name = "Mark of Sirius",
@@ -29682,8 +29699,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[11870] = {
 		desc_get = "10s after the battle begins and every 35s (15s when fully upgraded) after that: fires a special guaranteed Critical Hit barrage towards the enemy farthest away from this ship. When your Royal Navy ships automatically fire their Main Guns, they have a higher chance of targetting the enemy hit by this barrage. The first time each battle the barrage is fired, its damage is increased by 80.0% (130.0% when fully upgraded.)",
 		name = "Divine Marksman ®",
@@ -39061,6 +39076,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[12930] = {
 		desc_get = "",
 		name = "Dido's Aria",
@@ -39122,8 +39139,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[12940] = {
 		desc_get = "",
 		name = "For the Queen",
@@ -48500,6 +48515,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[13930] = {
 		desc_get = "",
 		name = "Westward Trident",
@@ -48644,8 +48661,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[13940] = {
 		desc_get = "",
 		name = "Wolf Pack Formation - U-37",
@@ -59898,6 +59913,8 @@ Increases this ship's EVA and AA by $1. Activates one of the following effects b
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[14940] = {
 		desc_get = "",
 		name = "I'll Give You A Head Start~",
@@ -60040,8 +60057,6 @@ Increases this ship's EVA and AA by $1. Activates one of the following effects b
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[14950] = {
 		desc_get = "",
 		name = "Templar's Holy Advance",
@@ -71675,6 +71690,8 @@ Once per battle, when a ship in your Vanguard (other than this ship) falls below
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[15940] = {
 		desc_get = "",
 		name = "Unstoppable Love",
@@ -71826,8 +71843,6 @@ Once per battle, when a ship in your Vanguard (other than this ship) falls below
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[15950] = {
 		desc_get = "",
 		name = "Urd's Fate-Piercer",
@@ -83364,6 +83379,8 @@ When this ship launches an airstrike: launches an additional $1 special airstrik
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[16950] = {
 		desc_get = "",
 		name = "Leyte Gulf's Witness",
@@ -83470,8 +83487,6 @@ When this ship launches an airstrike: launches an additional $1 special airstrik
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[16960] = {
 		desc_get = "",
 		name = "Will of the Tribunal",
@@ -94752,6 +94767,8 @@ When the stabbing attack activates, if Mogador is NOT affected by Burn, the atta
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[150010] = {
 		desc_get = "",
 		name = "Sword of a New Era",
@@ -94854,8 +94871,6 @@ Every 20s:
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[150020] = {
 		desc_get = "",
 		name = "Attack Command: Holy Judgment",
@@ -106132,6 +106147,8 @@ If any enemies are affected by Jet-Black Paint, the Crit Rate of this special ba
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[151000] = {
 		desc_get = "",
 		name = "Rule of Cool!",
@@ -106238,8 +106255,6 @@ If any enemies are affected by Jet-Black Paint, the Crit Rate of this special ba
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[151010] = {
 		desc_get = "",
 		name = "Bad Girls in the House!",
@@ -117750,6 +117765,8 @@ During battle, when this ship has taken DMG totaling to 25.0% of her max HP, or 
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[152090] = {
 		desc_get = "",
 		name = "Brilliance Through Refinement",
@@ -117892,8 +117909,6 @@ During battle, when this ship has taken DMG totaling to 25.0% of her max HP, or 
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[152120] = {
 		desc_get = "",
 		name = "Dazzling Fan Dance",
@@ -129561,6 +129576,8 @@ At the start of battle, applies [Blazing Bastion] to all Main Fleet ships. Ships
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[153030] = {
 		desc_get = "",
 		name = "Superheavy Firepower Network+",
@@ -129748,8 +129765,6 @@ At the start of battle, applies [Blazing Bastion] to all Main Fleet ships. Ships
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[153060] = {
 		desc_get = "",
 		name = "Explosions are my Art",
@@ -139813,6 +139828,8 @@ When this ship fires her Main Guns: spends all Charge and increases this ship's 
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[19370] = {
 		desc_get = "",
 		name = "Future Content ",
@@ -139827,8 +139844,6 @@ When this ship fires her Main Guns: spends all Charge and increases this ship's 
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[19380] = {
 		desc_get = "",
 		name = "Sky-Rending Retribution",
@@ -148061,6 +148076,8 @@ Once per battle, this ship gains the following effects upon falling below 40.0% 
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[20221] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -148075,8 +148092,6 @@ Once per battle, this ship gains the following effects upon falling below 40.0% 
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[20222] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -149463,6 +149478,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[22221] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -149477,8 +149494,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[22222] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -150865,6 +150880,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[26122] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -150879,8 +150896,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[26211] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -152267,6 +152282,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29311] = {
 		desc_get = "",
 		name = "All Out Assault Ⅰ",
@@ -152281,8 +152298,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29312] = {
 		desc_get = "",
 		name = "All Out Assault Ⅱ",
@@ -153677,6 +153692,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29822] = {
 		desc_get = "",
 		name = "All Out Assault II ",
@@ -153691,8 +153708,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29831] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -155079,6 +155094,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[30352] = {
 		desc_get = "",
 		name = "All Out Assault II",
@@ -155093,8 +155110,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[30361] = {
 		desc_get = "",
 		name = "All Out Assault I",
@@ -157691,6 +157706,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[104010] = {
 		desc_get = "",
 		name = "Kizuna Beam",
@@ -157743,8 +157760,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[104020] = {
 		desc_get = "",
 		name = "Crisis Prevention!",
@@ -166675,6 +166690,8 @@ At the start of battle and every 20s after that: performs a feat of mixology and
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[108010] = {
 		desc_get = "",
 		name = "Grid Beam",
@@ -166781,8 +166798,6 @@ At the start of battle and every 20s after that: performs a feat of mixology and
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[108020] = {
 		desc_get = "",
 		name = "Slash & Circus",
@@ -174608,6 +174623,8 @@ When this ship's Main or Secondary Gun hits an enemy: $1 chance to increase this
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[110370] = {
 		desc_get = "",
 		name = "Tachis - Hankane",
@@ -174622,8 +174639,6 @@ When this ship's Main or Secondary Gun hits an enemy: $1 chance to increase this
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[111010] = {
 		desc_get = "",
 		name = "Go Go Vacuum-Kun!",
@@ -183727,6 +183742,8 @@ Berserk Mode lasts for up to 40s, or until this character's HP falls to 0 as a r
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[180000] = {
 		desc_get = "",
 		name = "Steelsurge Concerto+",
@@ -183914,8 +183931,6 @@ Berserk Mode lasts for up to 40s, or until this character's HP falls to 0 as a r
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[190000] = {
 		desc_get = "",
 		name = "Steelsurge Concerto",
@@ -189440,6 +189455,8 @@ At the start of battle, this ship gains the following effects if equipping any p
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800510] = {
 		desc_get = "",
 		name = "Fury of Shattered Dreams",
@@ -189546,8 +189563,6 @@ At the start of battle, this ship gains the following effects if equipping any p
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800520] = {
 		desc_get = "",
 		name = "Bulwark of Shattered Dreams",
@@ -194657,6 +194672,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801052] = {
 		desc_get = "",
 		name = "Cinders of Hope - Kirov",
@@ -194673,8 +194690,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801055] = {
 		desc_get = "",
 		name = "Cinders of Hope - Kirov",
@@ -200052,6 +200067,8 @@ Activates one of the following 2 effects based on what weapon this ship has equi
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801597] = {
 		desc_get = "",
 		name = "Cinders of Hope - Bolzano II",
@@ -200068,8 +200085,6 @@ Activates one of the following 2 effects based on what weapon this ship has equi
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801600] = {
 		desc_get = "",
 		name = "Shadow of Eternal Night",
@@ -205525,6 +205540,8 @@ Additionally, once per battle each, the following effects activate based on the 
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[802160] = {
 		desc_get = "",
 		name = "Firepower Assessment",
@@ -205622,8 +205639,6 @@ Additionally, once per battle each, the following effects activate based on the 
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[802171] = {
 		desc_get = "",
 		name = "Cinders of Hope - Köln I",
@@ -209697,6 +209712,8 @@ Whenever this ship launches an airstrike: launches an additional $1 special airs
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[902300] = {
 		desc_get = "",
 		name = "Torpedo Boost - Critical",
@@ -209711,8 +209728,6 @@ Whenever this ship launches an airstrike: launches an additional $1 special airs
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[902310] = {
 		desc_get = "",
 		name = "A Royal's Glory",
@@ -221333,6 +221348,8 @@ When this ship's Divine Marksman barrage activates, if there is an enemy with th
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1011250] = {
 		desc_get = "",
 		name = "Leyte Gulf's Blitz+",
@@ -221520,8 +221537,6 @@ When this ship's Divine Marksman barrage activates, if there is an enemy with th
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1010790] = {
 		desc_get = "",
 		name = "Fifth Carrier Division+",

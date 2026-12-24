@@ -29137,6 +29137,171 @@ _G.pg.base.ship_skin_template[102331] = {
 }
 
 
+_G.pg.base.ship_skin_template[102332] = {
+	name = "Fargo's Special Service",
+	change_skin = "",
+	desc = "Welcome back, Commander. Ah, though I suppose I should call you \"Master\" under the new directive? Yes, your heart rate spiked by 10.57% when I said that. Looks like the test was a success.",
+	illustrator2 = -1,
+	ship_group = 10233,
+	group_index = 2,
+	purchase_offset = "",
+	painting = "fage_3",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "313",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 102332,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "fage_3",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71445,
+	voice_actor = 423,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		7,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		112,
+		35,
+		0,
+		0.58
+	},
+	spine_offset_profile = {
+		112,
+		35,
+		0,
+		0.58
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.21,
+				1.28,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.44,
+				2.26,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.65,
+						2.39,
+						-0.15
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		119,
+		63,
+		0,
+		0.58
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				582,
+				949,
+				2,
+				-112,
+				0,
+				2
+			},
+			{
+				-24,
+				200,
+				2,
+				0,
+				-130,
+				2
+			},
+			{
+				-37,
+				-230,
+				2,
+				-141,
+				0,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[102340] = {
 	name = "Santa Fe",
 	change_skin = "",
@@ -262643,6 +262808,447 @@ _G.pg.base.ship_skin_template[805032] = {
 }
 
 
+_G.pg.base.ship_skin_template[805033] = {
+	name = "Hands Bound, Fantasy Unbound",
+	desc = "In this bound holy site, a servant awaits liberation... Battleship Alsace begs for freedom. C-Commander, please extend a helping hand! Aah...♡",
+	illustrator2 = -1,
+	ship_group = 80503,
+	group_index = 3,
+	purchase_offset = "",
+	painting = "aersasi_4",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 805033,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "aersasi_4",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71439,
+	voice_actor = 405,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	tag = {
+		8,
+		1,
+		2
+	},
+	change_skin = {
+		group = 80503,
+		action = "changeBlack",
+		next = 805034,
+		state = 4,
+		index = 1,
+		hide_shop = 1
+	},
+	live2d_offset = {
+		9,
+		0,
+		0,
+		35
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.949,
+				1.996,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.58,
+				1.49,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.565,
+				3.698,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.64,
+						2.49,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		80503301,
+		80503302,
+		80503303,
+		80503304,
+		80503305,
+		80503306,
+		80503307,
+		80503308,
+		80503309,
+		80503310,
+		80503311,
+		80503312,
+		80503313,
+		80503314,
+		80503315,
+		80503316,
+		80503317,
+		80503318,
+		80503319,
+		80503320,
+		80503321,
+		80503322,
+		80503323,
+		80503324,
+		80503325,
+		80503326,
+		80503327,
+		80503328,
+		80503329,
+		80503330,
+		80503331,
+		80503332,
+		80503333,
+		80503334,
+		80503335,
+		80503336,
+		80503337,
+		80503338,
+		80503339,
+		80503340,
+		80503341,
+		80503342,
+		80503343,
+		80503344,
+		80503345,
+		80503346,
+		80503347,
+		80503348,
+		80503349,
+		80503350,
+		80503351,
+		80503352,
+		80503353,
+		80503354,
+		80503355,
+		80503356,
+		80503357,
+		80503358,
+		80503359,
+		80503360,
+		80503361,
+		80503362,
+		80503363,
+		80503364,
+		80503365,
+		80503366,
+		80503367,
+		80503368,
+		80503369,
+		80503370,
+		80503371,
+		80503372,
+		80503373,
+		80503374,
+		80503375,
+		80503376,
+		80503377,
+		80503378,
+		80503379,
+		80503380
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-992,
+				56,
+				2,
+				0,
+				161,
+				2
+			},
+			{
+				-213,
+				419,
+				2,
+				111,
+				0,
+				2
+			},
+			{
+				94,
+				-310,
+				2,
+				0,
+				-111,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[805034] = {
+	name = "Hands Bound, Fantasy Unbound",
+	desc = "My sensors' sensitivity is maxed out... Emergency cooling protocol has been initiated to protect my emotion module from sustained overload... Haah...",
+	illustrator2 = -1,
+	ship_group = 80503,
+	group_index = 4,
+	purchase_offset = "",
+	painting = "aersasi_5",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 805034,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "aersasi_4",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 405,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	tag = {
+		8,
+		6,
+		2
+	},
+	change_skin = {
+		group = 80503,
+		action = "changeBlack",
+		next = 805033,
+		state = 4,
+		index = 2,
+		hide_shop = 1
+	},
+	live2d_offset = {
+		0,
+		64,
+		0
+	},
+	shop_offset = {
+		-147,
+		103,
+		0,
+		0.85
+	},
+	spine_offset_profile = {
+		-147,
+		103,
+		0,
+		0.85
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.47,
+				1.37,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.58,
+				1.49,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				1.66,
+				1.44,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.64,
+						2.49,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	spine_offset = {
+		194,
+		-75,
+		0,
+		1.1
+	},
+	ship_l2d_id = {
+		80503101,
+		80503102,
+		80503103,
+		80503104,
+		80503105,
+		80503106,
+		80503107,
+		80503108,
+		80503109,
+		80503110,
+		80503111
+	}
+}
+
+
 _G.pg.base.ship_skin_template[805040] = {
 	name = "Normandie",
 	change_skin = "",
@@ -378912,6 +379518,211 @@ _G.pg.base.ship_skin_template[899050] = {
 }
 
 
+_G.pg.base.ship_skin_template[899051] = {
+	name = "Somebunny's Secret Spot",
+	change_skin = "",
+	desc = "Commander? How did you find this spot? It's supposed to be my secret base, but if you want to relax between work, you're welcome to come over.",
+	illustrator2 = -1,
+	ship_group = 89905,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "baofengyu_2",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 13,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "193",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	special_effects = "",
+	id = 899051,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "baofengyu_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71444,
+	voice_actor = 514,
+	shop_dynamic_hx = 0,
+	illustrator = -1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	show_skin = "stand",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		-470,
+		70,
+		0
+	},
+	shop_offset = {
+		-105,
+		121,
+		0,
+		1.3
+	},
+	live2d_offset_profile = {
+		-105,
+		121,
+		0,
+		1.3
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.39,
+				1.84,
+				0
+			}
+		},
+		vicegun = {
+			{
+				1.48,
+				1.28,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.52,
+				2.29,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			50,
+			{
+				{
+					"smoke",
+					{
+						-0.71,
+						2.4,
+						-0.16
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	spine_offset = {
+		149,
+		64,
+		0,
+		1.8
+	},
+	ship_l2d_id = {
+		89903101,
+		89903102,
+		89903103,
+		89903104,
+		89903105,
+		89903106,
+		89903107,
+		89903108,
+		89903109,
+		89903110,
+		89903111,
+		89903112,
+		89903113,
+		89903114,
+		89903115,
+		89903116,
+		89903117
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				247,
+				-693,
+				2,
+				0,
+				125,
+				2
+			},
+			{
+				-196,
+				622,
+				2,
+				-152,
+				0,
+				2
+			},
+			{
+				-988,
+				-288,
+				2,
+				0,
+				-119,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[199040] = {
 	name = "Kearsarge",
 	change_skin = "",
@@ -383444,6 +384255,161 @@ _G.pg.base.ship_skin_template[399080] = {
 }
 
 
+_G.pg.base.ship_skin_template[399081] = {
+	name = "A Toast Under the Dancing Shadows",
+	change_skin = "",
+	desc = "Such a cold and dank daytime place makes for a perfect meditation spot. Though now it's more than warmed up thanks to me... Heheh, why don't you come in and feel for yourself?",
+	illustrator2 = -1,
+	ship_group = 39908,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "gaoliang_2",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 2,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "608",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 399081,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "gaoliang_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71443,
+	voice_actor = 513,
+	shop_dynamic_hx = 0,
+	illustrator = 1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		6,
+		2
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.67,
+				1.59,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.82,
+				2.06,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			40,
+			{
+				{
+					"smoke",
+					{
+						-0.67,
+						2.35,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		87,
+		-165,
+		0,
+		0.45
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1543,
+				-83,
+				2,
+				0,
+				150,
+				2
+			},
+			{
+				-21,
+				373,
+				2,
+				131,
+				0,
+				2
+			},
+			{
+				116,
+				-219,
+				2,
+				0,
+				-131,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[499110] = {
 	name = "Max Immelmann",
 	change_skin = "",
@@ -383569,6 +384535,260 @@ _G.pg.base.ship_skin_template[499110] = {
 		-252.8,
 		0,
 		0.73
+	}
+}
+
+
+_G.pg.base.ship_skin_template[499111] = {
+	name = "Treasure-Guarding Dragon",
+	change_skin = "",
+	desc = "Tonight, I, Max Immelmann, shall personally guard the Dragon's Vault. If you seek the treasure hidden within, you'll have to prove your prowess to me, Dragonspeaker♪",
+	illustrator2 = -1,
+	ship_group = 49911,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "makesi_2",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "145",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 499111,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "makesi_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71440,
+	voice_actor = 512,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = 1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	tag = {
+		9,
+		2
+	},
+	live2d_offset = {
+		0,
+		12,
+		0,
+		66
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.3,
+				1.71,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.68,
+				2.27,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			40,
+			{
+				{
+					"smoke",
+					{
+						-0.31,
+						2.37,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		49911101,
+		49911102,
+		49911103,
+		49911104,
+		49911105,
+		49911106,
+		49911107,
+		49911108,
+		49911109,
+		49911110,
+		49911111,
+		49911112,
+		49911113,
+		49911114,
+		49911115,
+		49911116,
+		49911117,
+		49911118,
+		49911119,
+		49911120,
+		49911121,
+		49911122,
+		49911123,
+		49911124,
+		49911125,
+		49911126,
+		49911127,
+		49911128,
+		49911129,
+		49911130,
+		49911131,
+		49911132,
+		49911133,
+		49911134,
+		49911135,
+		49911136,
+		49911137,
+		49911138,
+		49911139,
+		49911140,
+		49911141,
+		49911142,
+		49911143,
+		49911144,
+		49911145,
+		49911146,
+		49911147,
+		49911148,
+		49911149,
+		49911150,
+		49911151,
+		49911152,
+		49911153,
+		49911154,
+		49911155,
+		49911156,
+		49911157,
+		49911158,
+		49911159,
+		49911160,
+		49911161,
+		49911162,
+		49911163,
+		49911164,
+		49911165,
+		49911166,
+		49911167,
+		49911168,
+		49911169,
+		49911170,
+		49911171,
+		49911172,
+		49911173,
+		49911174,
+		49911175,
+		49911176,
+		49911177,
+		49911178,
+		49911179,
+		49911180,
+		49911181,
+		49911182,
+		49911183,
+		49911184,
+		49911185,
+		49911186,
+		49911187
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1148,
+				950,
+				2,
+				0,
+				165,
+				1
+			},
+			{
+				-149,
+				551,
+				2,
+				130,
+				0,
+				2
+			},
+			{
+				557,
+				-123,
+				2,
+				0,
+				-139,
+				2
+			}
+		}
 	}
 }
 
@@ -383709,6 +384929,249 @@ _G.pg.base.ship_skin_template[1299010] = {
 }
 
 
+_G.pg.base.ship_skin_template[1299011] = {
+	name = "Customer Hogger",
+	change_skin = "",
+	desc = "Ring-a-ding♪ Welcome, Commander! The ruby has chosen you as today's lucky guest. Now, come closer. I'll show you the special care prepared just for you... Now, shall we begin?",
+	illustrator2 = -1,
+	ship_group = 129901,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "waerpalaisuo_3",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 17,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "663",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	spine_offset_profile = "",
+	shop_offset = "",
+	special_effects = "",
+	id = 1299011,
+	voice_actor_2 = -1,
+	gyro = 0,
+	l2d_drag_rate = "",
+	prefab = "waerpalaisuo_3",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71441,
+	voice_actor = 315,
+	shop_dynamic_hx = 0,
+	spine_offset = "",
+	illustrator = 1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	tag = {
+		9,
+		2
+	},
+	live2d_offset = {
+		81,
+		-89,
+		0,
+		58
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				0.07,
+				3.44,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.52,
+				2.35,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			40,
+			{
+				{
+					"smoke",
+					{
+						-0.75,
+						2.49,
+						0
+					}
+				}
+			}
+		}
+	},
+	l2d_animations = {
+		"idle",
+		"main_1",
+		"main_2",
+		"main_3",
+		"mission",
+		"mission_complete",
+		"complete",
+		"login",
+		"home",
+		"mail",
+		"touch_body",
+		"touch_head"
+	},
+	l2d_voice_calibrate = {
+		use_event = true
+	},
+	ship_l2d_id = {
+		129901101,
+		129901102,
+		129901103,
+		129901104,
+		129901105,
+		129901106,
+		129901107,
+		129901108,
+		129901109,
+		129901110,
+		129901111,
+		129901112,
+		129901113,
+		129901114,
+		129901115,
+		129901116,
+		129901117,
+		129901118,
+		129901119,
+		129901120,
+		129901121,
+		129901122,
+		129901123,
+		129901124,
+		129901125,
+		129901126,
+		129901127,
+		129901128,
+		129901129,
+		129901130,
+		129901131,
+		129901132,
+		129901133,
+		129901134,
+		129901135,
+		129901136,
+		129901137,
+		129901138,
+		129901139,
+		129901140,
+		129901141,
+		129901142,
+		129901143,
+		129901144,
+		129901145,
+		129901146,
+		129901147,
+		129901148,
+		129901149,
+		129901150,
+		129901151,
+		129901152,
+		129901153,
+		129901154,
+		129901155,
+		129901156,
+		129901157,
+		129901158,
+		129901159,
+		129901160,
+		129901161,
+		129901162,
+		129901163,
+		129901164,
+		129901165,
+		129901166,
+		129901167,
+		129901168,
+		129901169,
+		129901170,
+		129901171,
+		129901172,
+		129901173,
+		129901174,
+		129901175,
+		129901176
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1169,
+				616,
+				2,
+				0,
+				128,
+				2
+			},
+			{
+				471,
+				1445,
+				2,
+				183,
+				0,
+				2
+			},
+			{
+				-28,
+				-232,
+				2,
+				0,
+				-144,
+				2
+			}
+		}
+	}
+}
+
+
 _G.pg.base.ship_skin_template[299060] = {
 	name = "Duncan",
 	change_skin = "",
@@ -383831,5 +385294,326 @@ _G.pg.base.ship_skin_template[299060] = {
 				}
 			}
 		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[299061] = {
+	name = "Bunny Spy on the Trail of Secrets",
+	desc = "The jammer is operational, Commander. Any surrounding bugs will be inactive for the next five minutes, so let us make our next move swiftly... You wish to know where the jammer is hidden? It is... somewhere that bunnies are highly sensitive.",
+	illustrator2 = -1,
+	ship_group = 29906,
+	group_index = 1,
+	purchase_offset = "",
+	painting = "dengken_2",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "608",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 299061,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "dengken_2",
+	l2d_se = "",
+	part_scale = "",
+	main_UI_FX = "",
+	shop_id = 71442,
+	voice_actor = 179,
+	shop_dynamic_hx = 0,
+	illustrator = 1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		11,
+		6,
+		2
+	},
+	change_skin = {
+		group = 29906,
+		action = "changeAsmr",
+		next = 299062,
+		state = 4,
+		index = 1,
+		finish_delay = 0.2,
+		hide_shop = 1
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		112,
+		17,
+		0,
+		0.35
+	},
+	spine_offset_profile = {
+		112,
+		17,
+		0,
+		0.35
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.28,
+				1.22,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.6,
+				2.23,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			40,
+			{
+				{
+					"smoke",
+					{
+						-0.58,
+						2.48,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-8,
+		-6,
+		0,
+		0.45
+	},
+	get_showing = {
+		show = 1,
+		data = {
+			{
+				-1574,
+				-45,
+				2,
+				0,
+				117,
+				2
+			},
+			{
+				-445,
+				616,
+				2,
+				195,
+				0,
+				2
+			},
+			{
+				403,
+				-151,
+				2,
+				0,
+				-176,
+				2
+			}
+		}
+	}
+}
+
+
+_G.pg.base.ship_skin_template[299062] = {
+	name = "Bunny Spy on the Trail of Secrets",
+	desc = "The jammer is operational, Commander. Any surrounding bugs will be inactive for the next five minutes, so let us make our next move swiftly... You wish to know where the jammer is hidden? It is... somewhere that bunnies are highly sensitive.",
+	illustrator2 = -1,
+	ship_group = 29906,
+	group_index = 2,
+	purchase_offset = "",
+	painting = "dengken_2_asmr",
+	lover_hand = "hand_1_02",
+	skin_type = 0,
+	shop_type_id = 16,
+	l2d_ignore_drag = 0,
+	hand_id = 1,
+	lip_smoothing = 0,
+	l2d_animations = "",
+	lover_kiss = "lip03",
+	bg_sp = "",
+	bg = "608",
+	bgm = "",
+	spine_use_live2d = 0,
+	spine_action_offset = false,
+	special_effects = "",
+	id = 299062,
+	voice_actor_2 = -1,
+	gyro = 0,
+	ship_l2d_id = "",
+	l2d_drag_rate = "",
+	prefab = "dengken_2",
+	l2d_se = "",
+	part_scale = "",
+	get_showing = "",
+	main_UI_FX = "",
+	shop_id = 0,
+	voice_actor = 179,
+	shop_dynamic_hx = 0,
+	illustrator = 1,
+	rarity_bg = "",
+	double_char = 0,
+	skeleton_default_skin = "",
+	voice_lang = "",
+	time = "",
+	l2d_para_range = "",
+	lip_sync_gain = 0,
+	live2d_offset_profile = "",
+	show_skin = "stand",
+	l2d_voice_calibrate = "",
+	tag = {
+		11,
+		6,
+		2
+	},
+	change_skin = {
+		group = 29906,
+		action = "changeAsmr",
+		next = 299061,
+		state = 4,
+		index = 2,
+		finish_delay = 0.2,
+		asmr = 1,
+		hide_shop = 1
+	},
+	live2d_offset = {
+		0,
+		0,
+		0
+	},
+	shop_offset = {
+		112,
+		17,
+		0,
+		0.35
+	},
+	spine_offset_profile = {
+		112,
+		17,
+		0,
+		0.35
+	},
+	fx_container = {
+		{
+			0,
+			1.99185,
+			1.15
+		},
+		{
+			0,
+			0,
+			0
+		},
+		{
+			0,
+			0.75,
+			-1.299
+		},
+		{
+			0,
+			0,
+			0
+		}
+	},
+	bound_bone = {
+		cannon = {
+			{
+				1.28,
+				1.22,
+				0
+			}
+		},
+		torpedo = {
+			{
+				0,
+				0,
+				0
+			}
+		},
+		antiaircraft = {
+			{
+				0.6,
+				2.23,
+				0
+			}
+		}
+	},
+	smoke = {
+		{
+			40,
+			{
+				{
+					"smoke",
+					{
+						-0.58,
+						2.48,
+						0
+					}
+				}
+			}
+		}
+	},
+	spine_offset = {
+		-8,
+		-6,
+		0,
+		0.45
 	}
 }

@@ -230,7 +230,7 @@ return {
 			dir = 1,
 			nameColor = "#A9F548FF",
 			actor = 202370,
-			actorName = "To You, My Hero\n\n<size=45>23 Antiochus Tactics</size>",
+			actorName = "Cleopatra & Superb",
 			hidePaintObj = true,
 			say = "......",
 			typewriter = {

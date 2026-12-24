@@ -53124,16 +53124,6 @@ _G.pg.base.gametip.world_shop_purchase_count = {
 }
 
 
-_G.pg.base.gametip["261210_story_title"] = {
-	tip = "Prelude of the Entombed"
-}
-
-
-_G.pg.base.gametip["261210_story_title_en"] = {
-	tip = ""
-}
-
-
 _G.pg.base.gametip.npc_time_tip = {
 	tip = "You have set a provisional character as your secretary ship.\nShe will be removed in $1 days unless she permanently joins your fleet."
 }
@@ -53287,4 +53277,39 @@ _G.pg.base.gametip.carracing_minigame_own_rank = {
 
 _G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
 	tip = "Unlocks 12/24."
+}
+
+
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip_readAll = {
+	tip = "Read all the stories in Part 1."
+}
+
+
+_G.pg.base.gametip.main_buy_skin_give_gift_tip = {
+	tip = "Purchase $2 eligible skins to obtain 1x Promise Ring. Current: <color=#953D3A>$1</color>/$2"
+}
+
+
+_G.pg.base.gametip.common_stop_remind = {
+	tip = "Don't remind me again"
+}
+
+
+_G.pg.base.gametip.buy_skin_give_gift_title = {
+	tip = "A Melodious Message"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_chair = {
+	tip = "Living Room"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_bed = {
+	tip = "Bedroom"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_table = {
+	tip = "Piano Room"
 }

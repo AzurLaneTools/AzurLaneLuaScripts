@@ -100,6 +100,8 @@ pg.pay_data_display.all = {
 	9024,
 	9031,
 	9032,
+	9033,
+	9034,
 	100,
 	101,
 	102,
@@ -314,6 +316,7 @@ pg.pay_data_display.all = {
 	70001,
 	70002,
 	70003,
+	70004,
 	80001
 }
 pg.pay_data_display.get_id_list_by_extra_service = {
@@ -418,6 +421,8 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9024,
 		9031,
 		9032,
+		9033,
+		9034,
 		100,
 		101,
 		102,
@@ -636,6 +641,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		70001,
 		70002,
 		70003,
+		70004,
 		80001
 	}
 }
@@ -12586,6 +12592,276 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
+	pg.base.pay_data_display[9033] = {
+		picture = "fudai43",
+		name = "Bunny Blessings Lucky Bag B",
+		type = 1,
+		second_text = "Many rewards",
+		tag = 2,
+		subject = "Bunny Blessings Lucky Bag B",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 2999,
+		descrip_extra = "*After your purchase, the Lucky Bag will be sent to your mailbox.\n*If you receive a ship skin that you already own, you will instead be given the corresponding skin's value in Gems.",
+		limit_group = 0,
+		id = 9033,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.luckybag102",
+		extra_gem = 0,
+		descrip = "Contains a random Bunny Blessings Lucky Box B skin and Gems x2027.",
+		airijp_id = "com.yostaren.azurlane.luckybag102",
+		name_display = "Bunny Blessings Lucky Bag B",
+		first_text = "Random Skin & Abundant Gems",
+		akashi_pick = 1,
+		skin_inquire_relation = 86236,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86236,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81251,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86236,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			}
+		}
+	}
+	pg.base.pay_data_display[9034] = {
+		picture = "fudai31",
+		name = "Maidly Service Lucky Box B Rerun",
+		type = 1,
+		second_text = "Many rewards",
+		tag = 2,
+		subject = "Maidly Service Lucky Box B Rerun",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 2999,
+		descrip_extra = "*After your purchase, the Lucky Bag will be sent to your mailbox.\n*If you receive a ship skin that you already own, you will instead be given the corresponding skin's value in Gems.",
+		limit_group = 0,
+		id = 9034,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.yostaren.azurlane.luckybag103",
+		extra_gem = 0,
+		descrip = "Contains a random Maidly Service Lucky Box B skin and Gems x2026.",
+		airijp_id = "com.yostaren.azurlane.luckybag103",
+		name_display = "Maidly Service Lucky Box B Rerun",
+		first_text = "Random Skin & Abundant Gems",
+		akashi_pick = 1,
+		skin_inquire_relation = 86223,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86223,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81231,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86223,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
 	pg.base.pay_data_display[100] = {
 		picture = "usfudai1",
 		name = "Nep's Lucky Bag ",
@@ -12822,6 +13098,8 @@ pg.base.pay_data_display = {}
 		limit_args = {},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[102] = {
 		picture = "fudai",
 		name = "Christmas Lucky Bag ",
@@ -13038,8 +13316,6 @@ pg.base.pay_data_display = {}
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[104] = {
 		picture = "fudai50",
 		name = "Santa's Lucky Sack (Daily)",
@@ -24169,6 +24445,8 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[1025] = {
 		picture = "battlepass_1",
 		name = "Fair Winds Cruise Pass (2025.12)",
@@ -24341,8 +24619,6 @@ end)()
 		limit_args = {},
 		drop_item = {}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[1027] = {
 		picture = "battlepass_1",
 		name = "Fair Winds Cruise Pass (2026.4)",
@@ -32942,6 +33218,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[5016] = {
 		picture = "pack_day6",
 		name = "Daily Paid Pack (Day 6)",
@@ -33130,8 +33408,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[5021] = {
 		picture = "fengfanv4_day1",
 		name = "Tempesta Building Pack (Day 1)",
@@ -33963,6 +34239,78 @@ end)()
 					2026,
 					12,
 					16
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[70004] = {
+		picture = "",
+		name = "Hands Bound, Fantasy Unbound",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "Hands Bound, Fantasy Unbound",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 1999,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 70004,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 2799,
+		id_str = "com.yostaren.azurlane.pack69",
+		extra_gem = 0,
+		descrip = "Hands Bound, Fantasy Unbound",
+		airijp_id = "com.yostaren.azurlane.pack69",
+		display = "",
+		name_display = "Hands Bound, Fantasy Unbound",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				7,
+				805033,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
 				},
 				{
 					0,

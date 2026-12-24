@@ -20,7 +20,9 @@ pg.dorm3d_camera_photo_frame.all = {
 	1014,
 	1015,
 	1016,
-	1017
+	1017,
+	1018,
+	1019
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_camera_photo_frame = {}
@@ -359,6 +361,46 @@ pg.base.dorm3d_camera_photo_frame = {}
 		unlock = {
 			1,
 			20707,
+			13
+		},
+		watermark_location = {
+			0,
+			0
+		}
+	}
+	pg.base.dorm3d_camera_photo_frame[1018] = {
+		name = "Star Trails",
+		rarity = 3,
+		farme_path = "photo_blackframe",
+		frameTfName = "BlackFrame",
+		desc = "Unlocks the Star Trails frame for the camera feature.",
+		unlock_text = "Reach Yorktown Intimacy Lv. 5",
+		id = 1018,
+		icon = "Props/drom3d_camera1002",
+		farme_small_path = "photo_blackframe_small",
+		unlock = {
+			1,
+			10710,
+			5
+		},
+		watermark_location = {
+			0,
+			0
+		}
+	}
+	pg.base.dorm3d_camera_photo_frame[1019] = {
+		name = "Front Page",
+		rarity = 3,
+		farme_path = "photo_coverframe",
+		frameTfName = "CoverFrame",
+		desc = "Unlocks the Front Page frame for the camera feature.",
+		unlock_text = "Reach Yorktown Intimacy Lv. 13",
+		id = 1019,
+		icon = "Props/drom3d_camera1002",
+		farme_small_path = "photo_coverframe_small",
+		unlock = {
+			1,
+			10710,
 			13
 		},
 		watermark_location = {
