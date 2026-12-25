@@ -53124,6 +53124,16 @@ _G.pg.base.gametip.world_shop_purchase_count = {
 }
 
 
+_G.pg.base.gametip["261210_story_title"] = {
+	tip = "Prelude of the Entombed"
+}
+
+
+_G.pg.base.gametip["261210_story_title_en"] = {
+	tip = ""
+}
+
+
 _G.pg.base.gametip.npc_time_tip = {
 	tip = "You have set a provisional character as your secretary ship.\nShe will be removed in $1 days unless she permanently joins your fleet."
 }

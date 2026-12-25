@@ -33244,120 +33244,128 @@ cs.gametip = {
 		1491872,
 		94
 	},
-	npc_time_tip = {
+	["261210_story_title"] = {
 		1491966,
+		105
+	},
+	["261210_story_title_en"] = {
+		1492071,
+		85
+	},
+	npc_time_tip = {
+		1492156,
 		210
 	},
 	npc_time_over = {
-		1492176,
+		1492366,
 		167
 	},
 	npc_time_skip_btn_txt = {
-		1492343,
+		1492533,
 		93
 	},
 	npc_time_over_and_replace = {
-		1492436,
+		1492626,
 		155
 	},
 	cg_skin_shop_buy_time_out = {
-		1492591,
+		1492781,
 		134
 	},
 	cg_skin_toggle_item = {
-		1492725,
+		1492915,
 		92
 	},
 	cg_skin_title = {
-		1492817,
+		1493007,
 		86
 	},
 	chapter_tip_change_special_on = {
-		1492903,
+		1493093,
 		124
 	},
 	chapter_tip_change_special_off = {
-		1493027,
+		1493217,
 		192
 	},
 	chapter_tip_change_special_ban = {
-		1493219,
+		1493409,
 		163
 	},
 	kongxiang_activity_end_prompt = {
-		1493382,
+		1493572,
 		112
 	},
 	CarRacingGame_Pause_Text = {
-		1493494,
+		1493684,
 		94
 	},
 	CarRacingGame_Leave_Text = {
-		1493588,
+		1493778,
 		171
 	},
 	CarRacingGame_Settlement_This_Text = {
-		1493759,
+		1493949,
 		111
 	},
 	CarRacingGame_Settlement_best_Text = {
-		1493870,
+		1494060,
 		111
 	},
 	CarRacingGame_Settlement_Time_Text = {
-		1493981,
+		1494171,
 		109
 	},
 	carracing_minigame_ranktext = {
-		1494090,
+		1494280,
 		104
 	},
 	carracing_minigame_timetext = {
-		1494194,
+		1494384,
 		107
 	},
 	carracing_minigame_ranktip = {
-		1494301,
+		1494491,
 		133
 	},
 	carracing_minigame_help = {
-		1494434,
+		1494624,
 		574
 	},
 	carracing_minigame_own_rank = {
-		1495008,
+		1495198,
 		98
 	},
 	BlackSunSkinMagazinePage_tip = {
-		1495106,
+		1495296,
 		106
 	},
 	BlackSunSkinMagazinePage_tip_readAll = {
-		1495212,
+		1495402,
 		132
 	},
 	main_buy_skin_give_gift_tip = {
-		1495344,
+		1495534,
 		183
 	},
 	common_stop_remind = {
-		1495527,
+		1495717,
 		103
 	},
 	buy_skin_give_gift_title = {
-		1495630,
+		1495820,
 		107
 	},
 	dorm3d_yuekecheng_chair = {
-		1495737,
+		1495927,
 		98
 	},
 	dorm3d_yuekecheng_bed = {
-		1495835,
+		1496025,
 		92
 	},
 	dorm3d_yuekecheng_table = {
-		1495927,
+		1496117,
 		97
 	}
 }
