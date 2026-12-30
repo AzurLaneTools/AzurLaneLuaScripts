@@ -19,7 +19,9 @@ pg.dorm3d_gift.all = {
 	7990201,
 	7990261,
 	2070701,
-	2070761
+	2070761,
+	1071001,
+	1071061
 }
 pg.dorm3d_gift.get_id_list_by_ship_group_id = {
 	[0] = {
@@ -30,6 +32,10 @@ pg.dorm3d_gift.get_id_list_by_ship_group_id = {
 	[10517] = {
 		1051701,
 		1051702
+	},
+	[10710] = {
+		1071001,
+		1071061
 	},
 	[19903] = {
 		1990301
@@ -67,6 +73,7 @@ pg.base.dorm3d_gift = {}
 		name = "絨兔布偶",
 		unlock_dialogue_id = 0,
 		rarity = 2,
+		shop_id = "",
 		ship_group_id = 0,
 		time = "always",
 		hide_if_not_owned = 0,
@@ -105,9 +112,12 @@ pg.base.dorm3d_gift = {}
 			{
 				20707,
 				220301
+			},
+			{
+				10710,
+				230301
 			}
 		},
-		shop_id = {},
 		unlock_tips = {},
 		unlock_banners = {
 			{
@@ -157,6 +167,12 @@ pg.base.dorm3d_gift = {}
 				{
 					"banner_yuanchou"
 				}
+			},
+			{
+				10710,
+				{
+					"banner_yuekecheng"
+				}
 			}
 		}
 	}
@@ -203,6 +219,10 @@ pg.base.dorm3d_gift = {}
 			{
 				20707,
 				220302
+			},
+			{
+				10710,
+				230302
 			}
 		},
 		shop_id = {
@@ -261,6 +281,12 @@ pg.base.dorm3d_gift = {}
 				{
 					"banner_yuanchou"
 				}
+			},
+			{
+				10710,
+				{
+					"banner_yuekecheng"
+				}
 			}
 		}
 	}
@@ -307,6 +333,10 @@ pg.base.dorm3d_gift = {}
 			{
 				20707,
 				220303
+			},
+			{
+				10710,
+				230303
 			}
 		},
 		shop_id = {
@@ -361,6 +391,12 @@ pg.base.dorm3d_gift = {}
 				20707,
 				{
 					"banner_yuanchou"
+				}
+			},
+			{
+				10710,
+				{
+					"banner_yuekecheng"
 				}
 			}
 		}
@@ -846,6 +882,89 @@ pg.base.dorm3d_gift = {}
 					2026,
 					11,
 					12
+				},
+				{
+					14,
+					59,
+					59
+				}
+			}
+		}
+	}
+	pg.base.dorm3d_gift[1071001] = {
+		display = "按摩器與精油組成的居家套裝，忙碌一天後，正好享受放鬆。 \n今天，也輪到她接受你的照顧了。",
+		name = "溫養按摩套裝",
+		unlock_dialogue_id = 230541,
+		rarity = 4,
+		ship_group_id = 10710,
+		time = "always",
+		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1071001,
+		icon = "dorm3dicon/3Ddrom_yuekecheng_FancyGift1",
+		reply_dialogue_id = {
+			{
+				10710,
+				230304
+			}
+		},
+		shop_id = {
+			260901
+		},
+		unlock_tips = {
+			4
+		},
+		unlock_banners = {
+			{
+				10710,
+				{
+					"banner_gift1071001"
+				}
+			}
+		}
+	}
+	pg.base.dorm3d_gift[1071061] = {
+		display = "以蝴蝶為造型的精緻胸針，金屬蝶翼間點綴著珍珠與藍寶石，搭配外套或禮服都很合適。（失效時間：2027年2月1日維護）",
+		name = "蝴蝶胸針",
+		unlock_dialogue_id = 0,
+		rarity = 4,
+		ship_group_id = 10710,
+		hide_if_not_owned = 1,
+		favor_trigger_id = 1099,
+		id = 1071061,
+		icon = "dorm3dicon/3Ddrom_yuekecheng_FancyGift9",
+		reply_dialogue_id = {
+			{
+				10710,
+				230302
+			}
+		},
+		shop_id = {},
+		unlock_tips = {},
+		unlock_banners = {
+			{
+				10710,
+				{}
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					2,
+					1
 				},
 				{
 					14,

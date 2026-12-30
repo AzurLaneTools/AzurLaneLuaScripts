@@ -61,6 +61,9 @@ slot0.init = function(slot0)
 					setActive(slot5, slot6)
 				end
 
+				slot7 = uv0
+
+				slot7:OnToggleUpdate(slot2, slot3)
 				onToggle(uv0, slot2, function (slot0)
 					if slot0 then
 						uv0:selectActivity(uv1)
@@ -309,6 +312,9 @@ end
 
 slot0.getActClass = function(slot0, slot1)
 	return _G[slot1]
+end
+
+slot0.OnToggleUpdate = function(slot0, slot1, slot2)
 end
 
 return slot0

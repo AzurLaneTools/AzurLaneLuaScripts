@@ -52,7 +52,7 @@ slot0.InitUI = function(slot0)
 
 		if slot0 == UIItemList.EventUpdate then
 			GetImageSpriteFromAtlasAsync(pg.dorm3d_resource[pg.dorm3d_resource.get_id_list_by_ship_group[slot4][2]].head_Icon, "", slot2:Find("icon"), true)
-			setText(slot2:Find("name"), ShipGroup.getDefaultShipNameByGroupID(slot4))
+			setText(slot2:Find("name"), Apartment.GetName(slot4))
 			onButton(uv0, slot2, function ()
 				uv0:emit(FurnitureSlideExtraMediator.GO_SLIDE_PERFORMANCE, uv1)
 			end, SFX_DORM_CLICK)

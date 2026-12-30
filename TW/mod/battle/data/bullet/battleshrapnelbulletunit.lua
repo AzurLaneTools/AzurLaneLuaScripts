@@ -82,6 +82,10 @@ slot5.Update = function(slot0, slot1)
 end
 
 slot5.ChangeShrapnelState = function(slot0, slot1)
+	if slot0._disposed then
+		return
+	end
+
 	if uv0.STATE_PRIORITY[slot0._currentState] and uv0.STATE_PRIORITY[slot1] <= slot2 then
 		return
 	end

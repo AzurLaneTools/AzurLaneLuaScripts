@@ -40,7 +40,11 @@ pg.dorm3d_recall.all = {
 	221,
 	222,
 	223,
-	224
+	224,
+	231,
+	232,
+	233,
+	234
 }
 pg.dorm3d_recall.get_id_list_by_story_id = {
 	[10010] = {
@@ -156,6 +160,18 @@ pg.dorm3d_recall.get_id_list_by_story_id = {
 	},
 	[220541] = {
 		224
+	},
+	[230510] = {
+		231
+	},
+	[230520] = {
+		232
+	},
+	[230530] = {
+		233
+	},
+	[230541] = {
+		234
 	}
 }
 pg.base = pg.base or {}
@@ -680,6 +696,61 @@ pg.base.dorm3d_recall = {}
 		unlock = {
 			3,
 			2070701
+		}
+	}
+	pg.base.dorm3d_recall[231] = {
+		story_id = 230510,
+		name = "接得住的幸福",
+		type = 1,
+		id = 231,
+		image = "recall_231",
+		unlock_text = "契合度4級後解鎖",
+		desc = "急著迎接你的她，意外跌進懷裡。這次擁抱，可以再久一點～",
+		unlock = {
+			1,
+			10710,
+			4
+		}
+	}
+	pg.base.dorm3d_recall[232] = {
+		story_id = 230520,
+		name = "收音機的旋律",
+		type = 1,
+		id = 232,
+		image = "recall_232",
+		unlock_text = "契合度8級後解鎖",
+		desc = "熟悉的旋律再次響起，就這樣靠在一起，聽完這一曲吧~",
+		unlock = {
+			1,
+			10710,
+			8
+		}
+	}
+	pg.base.dorm3d_recall[233] = {
+		story_id = 230530,
+		name = "鈴聲之後",
+		type = 1,
+		id = 233,
+		image = "recall_233",
+		unlock_text = "契合度12級後解鎖",
+		desc = "電話那頭的人就在身後，捉弄她的「懲罰」，是什麼呢？",
+		unlock = {
+			1,
+			10710,
+			12
+		}
+	}
+	pg.base.dorm3d_recall[234] = {
+		story_id = 230541,
+		name = "溫養按摩套裝",
+		type = 1,
+		id = 234,
+		image = "recall_234",
+		unlock_text = "贈送溫養按摩套裝後解鎖",
+		desc = "總是照顧你的她，今天也想靠著你，放心撒個嬌～",
+		unlock = {
+			3,
+			1071001
 		}
 	}
 end)()

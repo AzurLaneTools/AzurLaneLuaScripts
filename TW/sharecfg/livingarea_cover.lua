@@ -28,7 +28,10 @@ pg.livingarea_cover.all = {
 	102103,
 	102201,
 	102202,
-	102203
+	102203,
+	102301,
+	102302,
+	102303
 }
 pg.base = pg.base or {}
 pg.base.livingarea_cover = {}
@@ -333,5 +336,41 @@ pg.base.livingarea_cover = {}
 		id = 102203,
 		icon = "Props/drom3d_camera1003",
 		icon_res = "102203_icon"
+	}
+	pg.base.livingarea_cover[102301] = {
+		get_tips = "獲得了新的契合度封面",
+		name = "客廳閒談",
+		nighttime_res = "102301_bg_night",
+		daytime_res = "102301_bg_day",
+		rarity = 3,
+		desc = "獲得後可以在生活區封面功能中解鎖客廳閒談封面",
+		unlock_text = "約克鎮宿舍契合度2級解鎖",
+		id = 102301,
+		icon = "Props/drom3d_camera1003",
+		icon_res = "102301_icon"
+	}
+	pg.base.livingarea_cover[102302] = {
+		get_tips = "獲得了新的契合度封面",
+		name = "海邊琴聲",
+		nighttime_res = "102302_bg_night",
+		daytime_res = "102302_bg_day",
+		rarity = 3,
+		desc = "獲得後可在生活區封面功能中解鎖海邊琴聲封面",
+		unlock_text = "約克鎮宿舍契合度7級解鎖",
+		id = 102302,
+		icon = "Props/drom3d_camera1003",
+		icon_res = "102302_icon"
+	}
+	pg.base.livingarea_cover[102303] = {
+		get_tips = "獲得了新的契合度封面",
+		name = "枕畔等你",
+		nighttime_res = "102303_bg_night",
+		daytime_res = "102303_bg_day",
+		rarity = 3,
+		desc = "獲得後可以在生活區封面功能中解鎖枕畔等你封面",
+		unlock_text = "約克鎮宿舍契合度10級解鎖",
+		id = 102303,
+		icon = "Props/drom3d_camera1003",
+		icon_res = "102303_icon"
 	}
 end)()

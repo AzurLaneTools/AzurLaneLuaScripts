@@ -33,7 +33,7 @@ return {
 		{
 			type = "BattleBuffCastSkill",
 			trigger = {
-				"onStartGame"
+				"onInitGame"
 			},
 			arg_list = {
 				skill_id = 118010

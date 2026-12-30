@@ -14,6 +14,7 @@ pg.dorm3d_rooms.all = {
 	16,
 	21,
 	22,
+	23,
 	26
 }
 pg.dorm3d_rooms.get_id_list_by_in_map = {
@@ -33,6 +34,7 @@ pg.dorm3d_rooms.get_id_list_by_in_map = {
 	floor_3 = {
 		21,
 		22,
+		23,
 		26
 	}
 }
@@ -1045,6 +1047,62 @@ pg.base.dorm3d_rooms = {}
 			}
 		}
 	}
+	pg.base.dorm3d_rooms[23] = {
+		assets_prefix = "Yuekecheng2",
+		resource_name = "Yuekecheng2_DB",
+		type = 2,
+		id = 23,
+		invite_cost = "",
+		in_map = "floor_3",
+		room = "約克鎮",
+		invite_mark = "",
+		tag = "",
+		room_bgm = "story-room-yorktown",
+		invite_icon = "",
+		invite_banner = "",
+		room_des = "",
+		scene_info = "map_yuekecheng_01|Yuekecheng_DB/Yuekechenghostel",
+		is_common = 0,
+		character = {
+			10710
+		},
+		character_pay = {},
+		character_welcome = {
+			{
+				10710,
+				0
+			}
+		},
+		character_range = {
+			1
+		},
+		unlock_item = {},
+		default_zone = {
+			{
+				10710,
+				"Chair"
+			}
+		},
+		furniture_zones = {
+			23001,
+			23002,
+			23003
+		},
+		recall_list = {
+			231,
+			232,
+			233,
+			234
+		},
+		ar_anim = {
+			{
+				10710,
+				{
+					23001
+				}
+			}
+		}
+	}
 	pg.base.dorm3d_rooms[26] = {
 		assets_prefix = "Carwash",
 		resource_name = "Carwash",
@@ -1060,7 +1118,8 @@ pg.base.dorm3d_rooms = {}
 		character = {},
 		character_pay = {
 			79902,
-			20707
+			20707,
+			10710
 		},
 		character_welcome = {
 			{
@@ -1069,6 +1128,10 @@ pg.base.dorm3d_rooms = {}
 			},
 			{
 				20707,
+				0
+			},
+			{
+				10710,
 				0
 			}
 		},
@@ -1091,6 +1154,10 @@ pg.base.dorm3d_rooms = {}
 			{
 				20707,
 				"Relax"
+			},
+			{
+				10710,
+				"Train"
 			}
 		},
 		furniture_zones = {},
@@ -1103,6 +1170,10 @@ pg.base.dorm3d_rooms = {}
 			{
 				20707,
 				270122
+			},
+			{
+				10710,
+				270123
 			}
 		},
 		invite_banner = {
@@ -1117,6 +1188,12 @@ pg.base.dorm3d_rooms = {}
 				{
 					"banner_carwash2"
 				}
+			},
+			{
+				10710,
+				{
+					"banner_carwash3"
+				}
 			}
 		},
 		invite_icon = {
@@ -1126,6 +1203,10 @@ pg.base.dorm3d_rooms = {}
 			},
 			{
 				20707,
+				"dorm3dicon/3Ddrom_invitation"
+			},
+			{
+				10710,
 				"dorm3dicon/3Ddrom_invitation"
 			}
 		},
@@ -1139,6 +1220,13 @@ pg.base.dorm3d_rooms = {}
 			},
 			{
 				20707,
+				{
+					5,
+					6
+				}
+			},
+			{
+				10710,
 				{
 					5,
 					6
@@ -1164,6 +1252,16 @@ pg.base.dorm3d_rooms = {}
 					26008,
 					26009,
 					26010
+				}
+			},
+			{
+				10710,
+				{
+					26011,
+					26012,
+					26013,
+					26014,
+					26015
 				}
 			}
 		}

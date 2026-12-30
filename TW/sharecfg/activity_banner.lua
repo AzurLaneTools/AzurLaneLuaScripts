@@ -66,7 +66,7 @@ pg.activity_banner.get_id_list_by_type = {
 		5,
 		6,
 		7,
-		9,
+		8,
 		1000,
 		1001,
 		1002,
@@ -94,7 +94,7 @@ pg.activity_banner.get_id_list_by_type = {
 		1064
 	},
 	[3] = {
-		8,
+		9,
 		301,
 		302
 	},
@@ -143,7 +143,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					24
+					30
 				},
 				{
 					0,
@@ -390,16 +390,18 @@ pg.base.activity_banner = {}
 		}
 	}
 	pg.base.activity_banner[8] = {
-		param = "51226",
-		type = 3,
+		type = 2,
 		id = 8,
 		pic = "temp8",
+		param = {
+			"dorm 3d select"
+		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					24
+					30
 				},
 				{
 					0,
@@ -414,26 +416,24 @@ pg.base.activity_banner = {}
 					14
 				},
 				{
-					15,
-					0,
-					0
+					14,
+					59,
+					59
 				}
 			}
 		}
 	}
 	pg.base.activity_banner[9] = {
-		type = 2,
+		param = "51229",
+		type = 3,
 		id = 9,
 		pic = "temp9",
-		param = {
-			"scene court yard"
-		},
 		time = {
 			{
 				{
 					2026,
 					12,
-					24
+					30
 				},
 				{
 					0,

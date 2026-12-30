@@ -22,7 +22,7 @@ pg.base.dorm3d_camera_volume_template = {}
 		unlock = {}
 	}
 	pg.base.dorm3d_camera_volume_template[3] = {
-		unlock_text = "契合度9級解鎖",
+		unlock_text = "天狼星契合度9級解鎖",
 		name = "黃昏",
 		volume = "dusk_volume",
 		id = 3,
@@ -36,7 +36,7 @@ pg.base.dorm3d_camera_volume_template = {}
 		}
 	}
 	pg.base.dorm3d_camera_volume_template[4] = {
-		unlock_text = "契合度13級解鎖",
+		unlock_text = "天狼星契合度13級解鎖",
 		name = "柔光",
 		volume = "soft_volume",
 		id = 4,

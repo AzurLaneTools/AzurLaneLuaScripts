@@ -616,4 +616,18 @@ pg.base.ship_spine_shift = {}
 			-85.6
 		}
 	}
+	pg.base.ship_spine_shift.aersasi_4 = {
+		spine = "aersasi_4",
+		mainui_shift = {
+			3,
+			-98
+		}
+	}
+	pg.base.ship_spine_shift.aersasi_5 = {
+		spine = "aersasi_5",
+		mainui_shift = {
+			3,
+			-98
+		}
+	}
 end)()

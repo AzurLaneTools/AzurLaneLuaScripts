@@ -396,6 +396,7 @@ pg.skill_data_template.all = {
 	61170,
 	61180,
 	61190,
+	61200,
 	7000,
 	9010,
 	9020,
@@ -14097,6 +14098,20 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+	pg.base.skill_data_template[61200] = {
+		desc_get = "",
+		name = "起降練習",
+		type = 0,
+		max_level = 0,
+		desc = "裝備後，戰鬥開始時提升自身所有艦載機5%武器效率，同類效果取最大值，不可疊加",
+		id = 61200,
+		system_transform = {},
+		world_death_mark = {
+			1
+		},
+		desc_get_add = {},
+		desc_add = {}
+	}
 	pg.base.skill_data_template[7000] = {
 		desc_get = "",
 		name = "萊茵演習",
@@ -14195,6 +14210,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[9036] = {
 		desc_get = "",
 		name = "超級彩虹錘1號！",
@@ -14209,8 +14226,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[9037] = {
 		desc_get = "",
 		name = "發光的超級彩虹錘1號！",
@@ -21167,6 +21182,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[10870] = {
 		desc_get = "",
 		name = "華之二水戰",
@@ -21228,8 +21245,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[10880] = {
 		desc_get = "",
 		name = "LuckyLou",
@@ -29554,6 +29569,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[11860] = {
 		desc_get = "",
 		name = "蒼狼之印",
@@ -29660,8 +29677,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[11870] = {
 		desc_get = "開場10秒觸發神射手·改彈幕，隨後每35秒(滿級15秒)觸發該彈幕；每場戰鬥第一輪該彈幕傷害提高80%(滿級130%)；該彈幕必定暴擊，選擇最遠目標，我方皇家主力編隊自動跨射瞄準其目標單位機率提高(彈幕威力樣式依據技能等級)",
 		name = "神射手·改",
@@ -39039,6 +39054,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[12930] = {
 		desc_get = "",
 		name = "Arias of Dido",
@@ -39100,8 +39117,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[12940] = {
 		desc_get = "",
 		name = "For The Queen",
@@ -48478,6 +48493,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[13930] = {
 		desc_get = "",
 		name = "西進之戟",
@@ -48622,8 +48639,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[13940] = {
 		desc_get = "",
 		name = "狼群戰術-U37",
@@ -59872,6 +59887,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[14940] = {
 		desc_get = "",
 		name = "一起競速吧！",
@@ -60014,8 +60031,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[14950] = {
 		desc_get = "",
 		name = "正義之姿",
@@ -71631,6 +71646,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[15940] = {
 		desc_get = "",
 		name = "無所畏懼的愛",
@@ -71782,8 +71799,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[15950] = {
 		desc_get = "",
 		name = "命運的槍火",
@@ -83327,6 +83342,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[16950] = {
 		desc_get = "",
 		name = "萊特灣的見證者",
@@ -83433,8 +83450,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[16960] = {
 		desc_get = "",
 		name = "審判庭的意志",
@@ -94702,6 +94717,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[150010] = {
 		desc_get = "",
 		name = "變革世界之劍",
@@ -94799,8 +94816,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[150020] = {
 		desc_get = "",
 		name = "攻擊指示『裁決降臨』",
@@ -106059,6 +106074,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[151000] = {
 		desc_get = "",
 		name = "最酷最厲害",
@@ -106165,8 +106182,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[151010] = {
 		desc_get = "",
 		name = "不良少女登場",
@@ -117671,6 +117686,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[152090] = {
 		desc_get = "",
 		name = "精雕顯芒",
@@ -117813,8 +117830,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[152120] = {
 		desc_get = "",
 		name = "扇舞驚鴻",
@@ -129455,6 +129470,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[153030] = {
 		desc_get = "",
 		name = "超重型火力網 +",
@@ -129642,8 +129659,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[153060] = {
 		desc_get = "",
 		name = "藝術就是爆炸！",
@@ -139690,6 +139705,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[19370] = {
 		desc_get = "",
 		name = "奥丁更换鱼雷弹幕形态效果ID占位",
@@ -139704,8 +139721,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[19380] = {
 		desc_get = "",
 		name = "天雷罪滅",
@@ -147917,6 +147932,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[20221] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -147931,8 +147948,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[20222] = {
 		desc_get = "",
 		name = "全彈發射II",
@@ -149319,6 +149334,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[22221] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -149333,8 +149350,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[22222] = {
 		desc_get = "",
 		name = "全彈發射II",
@@ -150721,6 +150736,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[26122] = {
 		desc_get = "",
 		name = "全彈發射II",
@@ -150735,8 +150752,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[26211] = {
 		desc_get = "",
 		name = "全彈發射I",
@@ -152123,6 +152138,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29311] = {
 		desc_get = "",
 		name = "專屬彈幕-U-47I",
@@ -152137,8 +152154,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29312] = {
 		desc_get = "",
 		name = "專屬彈幕-U-47II",
@@ -153533,6 +153548,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[29822] = {
 		desc_get = "",
 		name = "專屬彈幕-基輔II",
@@ -153547,8 +153564,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[29831] = {
 		desc_get = "",
 		name = "專屬彈幕-龐培·馬格諾I",
@@ -154935,6 +154950,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[30352] = {
 		desc_get = "",
 		name = "專屬彈幕-和睦號II",
@@ -154949,8 +154966,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[30361] = {
 		desc_get = "",
 		name = "專屬彈幕-幻想號I",
@@ -157547,6 +157562,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[103010] = {
 		desc_get = "",
 		name = "四神變幻",
@@ -157608,8 +157625,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[103020] = {
 		desc_get = "",
 		name = "十姊妹",
@@ -166252,6 +166267,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[107060] = {
 		desc_get = "",
 		name = "協行的海之翼",
@@ -166358,8 +166375,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[107070] = {
 		desc_get = "",
 		name = "伊織Strike!",
@@ -174847,6 +174862,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[110170] = {
 		desc_get = "",
 		name = "禍魂紫舞",
@@ -174908,8 +174925,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[110180] = {
 		desc_get = "",
 		name = "禍魂紫舞 +",
@@ -183529,6 +183544,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[117020] = {
 		desc_get = "",
 		name = "信念",
@@ -183635,8 +183652,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[117030] = {
 		desc_get = "",
 		name = "壓制：戰線構築+",
@@ -189592,6 +189607,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800430] = {
 		desc_get = "",
 		name = "目標與共識",
@@ -189653,8 +189670,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800440] = {
 		desc_get = "",
 		name = "看破與協作",
@@ -194917,6 +194932,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[800981] = {
 		desc_get = "",
 		name = "破敵之炬·普林斯頓I",
@@ -194933,8 +194950,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[800982] = {
 		desc_get = "",
 		name = "破敵之炬·普林斯頓II",
@@ -200128,6 +200143,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[801525] = {
 		desc_get = "",
 		name = "搖曳之火·{namecode:97}I",
@@ -200144,8 +200161,6 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[801527] = {
 		desc_get = "",
 		name = "搖曳之火·{namecode:97}II",
@@ -205599,6 +205614,8 @@ end)()
 		desc_get_add = {},
 		desc_add = {}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[802080] = {
 		desc_get = "",
 		name = "為戰鬥獻上禮炮",
@@ -205696,8 +205713,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[802090] = {
 		desc_get = "",
 		name = "守疆禦敵",
@@ -209976,6 +209991,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1011380] = {
 		desc_get = "",
 		name = "謝幕演出 +",
@@ -210084,8 +210101,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1011540] = {
 		desc_get = "",
 		name = "最後的炮火 +",
@@ -223459,6 +223474,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.skill_data_template[1012580] = {
 		desc_get = "",
 		name = "机关禁止兵装占坑",
@@ -223565,8 +223582,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.skill_data_template[1014990] = {
 		desc_get = "",
 		name = "火舌飛舞 +",

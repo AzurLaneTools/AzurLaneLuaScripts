@@ -200,8 +200,11 @@ slot0.setCharSit = function(slot0, slot1, slot2)
 		return
 	end
 
-	slot1.model:SetLocalScale(uv0)
-	slot0:setCharAction(slot1.model, "sit", 0, nil)
+	slot3 = slot1.model
+	slot1.curScale.x = uv0.x
+
+	slot3:SetLocalScale(slot1.curScale)
+	slot0:setCharAction(slot3, "sit", 0, nil)
 	slot0:setAnimAction(slot2.anim, "sit", 0, nil)
 
 	slot1.curAction = "sit"

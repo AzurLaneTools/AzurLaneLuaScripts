@@ -51528,3 +51528,38 @@ _G.pg.base.gametip.carracing_minigame_own_rank = {
 _G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
 	tip = "後續內容將於30日維修後解鎖"
 }
+
+
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip_readAll = {
+	tip = "閱讀全部內容後解鎖"
+}
+
+
+_G.pg.base.gametip.main_buy_skin_give_gift_tip = {
+	tip = "獲得<color=#953D3A>$1</color>/$2件指定換裝後可獲得誓約之戒*1"
+}
+
+
+_G.pg.base.gametip.common_stop_remind = {
+	tip = "不再提醒"
+}
+
+
+_G.pg.base.gametip.buy_skin_give_gift_title = {
+	tip = "鈴音寄語"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_chair = {
+	tip = "客廳"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_bed = {
+	tip = "臥室"
+}
+
+
+_G.pg.base.gametip.dorm3d_yuekecheng_table = {
+	tip = "琴房"
+}

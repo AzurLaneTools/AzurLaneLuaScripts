@@ -968,7 +968,114 @@ pg.dorm3d_ins_chat_language.all = {
 	962,
 	963,
 	964,
-	965
+	965,
+	966,
+	967,
+	968,
+	969,
+	970,
+	971,
+	972,
+	973,
+	974,
+	975,
+	976,
+	977,
+	978,
+	979,
+	980,
+	981,
+	982,
+	983,
+	984,
+	985,
+	986,
+	987,
+	988,
+	989,
+	990,
+	991,
+	992,
+	993,
+	994,
+	995,
+	996,
+	997,
+	998,
+	999,
+	1000,
+	1001,
+	1002,
+	1003,
+	1004,
+	1005,
+	1006,
+	1007,
+	1008,
+	1009,
+	1010,
+	1011,
+	1012,
+	1013,
+	1014,
+	1015,
+	1016,
+	1017,
+	1018,
+	1019,
+	1020,
+	1021,
+	1022,
+	1023,
+	1024,
+	1025,
+	1026,
+	1027,
+	1028,
+	1029,
+	1030,
+	1031,
+	1032,
+	1033,
+	1034,
+	1035,
+	1036,
+	1037,
+	1038,
+	1039,
+	1040,
+	1041,
+	1042,
+	1043,
+	1044,
+	1045,
+	1046,
+	1047,
+	1048,
+	1049,
+	1050,
+	1051,
+	1052,
+	1053,
+	1054,
+	1055,
+	1056,
+	1057,
+	1058,
+	1059,
+	1060,
+	1061,
+	1062,
+	1063,
+	1064,
+	1065,
+	1066,
+	1067,
+	1068,
+	1069,
+	1070,
+	1071,
+	1072
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_chat_language = {}
@@ -9465,6 +9572,949 @@ end)()
 		option = "",
 		type = 1,
 		id = 965,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[966] = {
+		param = "指揮官，今天是你第一次來到我的房間",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 966,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[967] = {
+		param = "怎麼樣，這裡……跟你想像中的一樣嗎？",
+		ship_group = 10710,
+		type = 1,
+		id = 967,
+		flag = 0,
+		option = {
+			{
+				1,
+				"很有約克鎮的風格"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[968] = {
+		param = "很有約克鎮的風格，整齊、舒適，還帶著淡淡的香氣",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 968,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[969] = {
+		param = "讓人一坐下來，就不太想離開了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 969,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[970] = {
+		param = "呵呵，聽你這麼說，這幾天特地整理房間就值得呢",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 970,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[971] = {
+		param = "以前總覺得，房間只是休息的地方，能住就好",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 971,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[972] = {
+		param = "但今天看著你坐在我身邊，我忽然覺得……這裡變得不一樣了",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 972,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[973] = {
+		param = "像是真的有了「等誰回來」的意義",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 973,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[974] = {
+		param = "就像是……一個家",
+		ship_group = 10710,
+		type = 1,
+		id = 974,
+		flag = 1,
+		option = {
+			{
+				2,
+				"以後我會常來的"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[975] = {
+		param = "只要約克鎮不介意，以後我會常來的",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 975,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[976] = {
+		param = "怎麼會介意呢",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 976,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[977] = {
+		param = "倒不如說，要是你以後不來了，我大概會忍不住一直想著……是不是哪裡沒把你照顧好",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 977,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[978] = {
+		param = "既然你都這麼說了，那下週休息日的時間，我就先替你留出來了哦？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 978,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[979] = {
+		param = "到時候，我會準備好你喜歡的茶點",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 979,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[980] = {
+		param = "如果你願意待久一點的話，晚餐我也可以一起準備",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 980,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[981] = {
+		param = "指揮官，今天忙嗎？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 981,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[982] = {
+		param = "我剛剛試著按照食譜做了一些烘焙點心",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 982,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[983] = {
+		param = "原本想當作下午茶送去給你，但烤出來的樣子……稍微有些與預想不符",
+		ship_group = 10710,
+		type = 1,
+		id = 983,
+		flag = 0,
+		option = {
+			{
+				1,
+				"沒關係"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[984] = {
+		param = "沒關係，約克鎮親手做的點心，我倒是很想嘗試一下",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 984,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[985] = {
+		param = "被你這麼說，我反而有些不好意思了……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 985,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[986] = {
+		param = "並不是什麼特別貴重的甜點，只是簡單的奶油餅乾而已",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 986,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[987] = {
+		param = "如果你不介意它們長得有些奇怪的話……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 987,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[988] = {
+		param = "等下有空的時候，來我房間坐坐吧",
+		ship_group = 10710,
+		type = 1,
+		id = 988,
+		flag = 1,
+		option = {
+			{
+				2,
+				"我等下就過去"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[989] = {
+		param = "我等下就過去",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 989,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[990] = {
+		param = "那……我現在就去準備適合的紅茶",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 990,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[991] = {
+		param = "雖然外表不算成功，但味道應該還不錯",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 991,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[992] = {
+		param = "我在房間裡等你……趁它們還熱的時候，跟我一起分掉吧~",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 992,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[993] = {
+		param = "指揮官，你最近在我房間待的時間越來越長了呢~",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 993,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[994] = {
+		param = "連我放在架上的那些舊照片，都被你認真看過了",
+		ship_group = 10710,
+		type = 1,
+		id = 994,
+		flag = 0,
+		option = {
+			{
+				1,
+				"因為這裡讓人感到很平靜"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[995] = {
+		param = "總覺得待在這裡的時候，心裡會很平靜",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 995,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[996] = {
+		param = "呵呵，能成為指揮官心靈的避風港，我很高興",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 996,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[997] = {
+		param = "這些東西雖然都很普通，但每一件都紀錄著我一路走來的痕跡",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 997,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[998] = {
+		param = "既然你已經把這裡的每個角落都看過了……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 998,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[999] = {
+		param = "那是不是也說明，你已經慢慢走進我的生活裡了？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 999,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1000] = {
+		param = "而且，還是那種……再也不想讓你離開的程度",
+		ship_group = 10710,
+		type = 1,
+		id = 1000,
+		flag = 1,
+		option = {
+			{
+				2,
+				"我會一直珍惜它們的"
+			}
+		}
+	}
+end)()
+(function ()
+	pg.base.dorm3d_ins_chat_language[1001] = {
+		param = "有關約克鎮的東西，我都會珍惜的",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1001,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1002] = {
+		param = "這種被你放在心上的感覺，真是無比溫暖呢……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1002,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1003] = {
+		param = "如果你想了解更多關於它們的故事的話",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1003,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1004] = {
+		param = "可以找我一件一件地講給你聽",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1004,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1005] = {
+		param = "就像把我自己，也一點一點交給你保管一樣",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1005,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1006] = {
+		param = "指揮官，你最近……是不是特別喜歡摸我的頭？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1006,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1007] = {
+		param = "明明我才是那個想摸你的頭，對你說「好孩子好孩子」的人",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1007,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1008] = {
+		param = "但你每次都反過來，像在安撫小動物一樣揉我的頭髮……",
+		ship_group = 10710,
+		type = 1,
+		id = 1008,
+		flag = 0,
+		option = {
+			{
+				1,
+				"因為摸起來很舒服"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1009] = {
+		param = "因為約克鎮的頭髮摸起來很舒服，所以忍不住就……",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1009,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1010] = {
+		param = "如果你不喜歡，我下次會注意",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1010,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1011] = {
+		param = "啊……其實，我並沒有不喜歡",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1011,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1012] = {
+		param = "只是，指揮官總是這麼溫柔的話……會讓我有種很危險的錯覺",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1012,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1013] = {
+		param = "覺得自己在你面前，可以不用一直那麼認真",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1013,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1014] = {
+		param = "可以像個被寵著的人一樣，稍微任性一點……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1014,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1015] = {
+		param = "甚至會忍不住把撒嬌也當成理所當然的事",
+		ship_group = 10710,
+		type = 1,
+		id = 1015,
+		flag = 1,
+		option = {
+			{
+				2,
+				"偶爾撒個嬌也沒關係"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1016] = {
+		param = "在我面前，偶爾撒個嬌沒關係",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1016,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1017] = {
+		param = "你總是這樣縱容我呢……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1017,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1018] = {
+		param = "那今晚來我這裡的時候，換我枕在你的腿上，好嗎？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1018,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1019] = {
+		param = "順便……請你再溫柔地幫我把頭髮重新梳理整齊吧",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1019,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1020] = {
+		param = "我很喜歡被你碰觸時，那種安心下來的感覺",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1020,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1021] = {
+		param = "抽鬼牌遊戲……果然還是太深奧了",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1021,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1022] = {
+		param = "不管我怎麼努力，都贏不了指揮官呢……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1022,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1023] = {
+		param = "明明你也沒有偷看，到底是為什麼？",
+		ship_group = 10710,
+		type = 1,
+		id = 1023,
+		flag = 0,
+		option = {
+			{
+				1,
+				"因為妳的表情太好懂了"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1024] = {
+		param = "因為妳的表情太好懂了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1024,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1025] = {
+		param = "每次抽到鬼牌的時候，眼神都會心虛地往旁邊飄",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1025,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1026] = {
+		param = "哎？！有這麼明顯嗎……我還以為自己掩飾得很好",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1026,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1027] = {
+		param = "真是的……既然早就發現了，為什麼不早點提醒我呢？",
+		ship_group = 10710,
+		type = 1,
+		id = 1027,
+		flag = 1,
+		option = {
+			{
+				2,
+				"因為非常可愛"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1028] = {
+		param = "因為拼命想隱藏心思的妳，非常可愛",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1028,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1029] = {
+		param = "指揮官也真是的……突然這麼自然地說出讓人害羞的話",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1029,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1030] = {
+		param = "既然弱點都被你看穿了，看來下次我必須換個戰術才行",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1030,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1031] = {
+		param = "例如……從頭到尾都盯著你，不給你觀察我的機會",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1031,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1032] = {
+		param = "不過，那樣的話，我可能會先因為離你太近而分心呢",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1032,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1033] = {
+		param = "今晚再陪我練習幾局，好不好？我也想努力看穿指揮官的心思",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1033,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1034] = {
+		param = "指揮官，你現在在看窗外嗎？",
+		ship_group = 10710,
+		type = 1,
+		id = 1034,
+		flag = 0,
+		option = {
+			{
+				1,
+				"沒有注意窗外"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1035] = {
+		param = "剛才一直在看文件，沒有注意窗外。怎麼了？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1035,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1036] = {
+		param = "請稍微停一下手上的工作，往窗外看一眼吧",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1036,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1037] = {
+		param = "現在的晚霞，真的非常漂亮",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1037,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1038] = {
+		param = "我原本只是在陽台上吹風，結果一不小心就看入迷了",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1038,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1039] = {
+		param = "因為實在太美了，所以第一時間就想跟你分享",
+		ship_group = 10710,
+		type = 1,
+		id = 1039,
+		flag = 1,
+		option = {
+			{
+				2,
+				"確實很美"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1040] = {
+		param = "確實很美。只看這一眼，今天好像都沒那麼累了",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1040,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1041] = {
+		param = "呵呵，能讓你放鬆下來，這片晚霞也算沒有被辜負呢",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1041,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1042] = {
+		param = "不過……如果此刻你正站在我身邊的話",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1042,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1043] = {
+		param = "我大概會覺得，眼前的景色還要美一點",
+		ship_group = 10710,
+		type = 1,
+		id = 1043,
+		flag = 2,
+		option = {
+			{
+				3,
+				"我現在就過去"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1044] = {
+		param = "趁晚霞還沒散，我現在就過去",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1044,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1045] = {
+		param = "明明只是我一時有些想你，才說了這樣任性的話",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1045,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1046] = {
+		param = "但你還是這麼縱容我，我真的……很高興",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1046,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1047] = {
+		param = "那，那我就在這裡等你，和晚霞一起，也和想見你的心情一起",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1047,
+		flag = 3
+	}
+	pg.base.dorm3d_ins_chat_language[1048] = {
+		param = "指揮官，我發現我傳訊息給你的頻率，好像越來越高了",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1048,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1049] = {
+		param = "有時候就算只是很小的事，我第一時間想到的，也是告訴你",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1049,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1050] = {
+		param = "那個……會不會打擾到你的工作呢？",
+		ship_group = 10710,
+		type = 1,
+		id = 1050,
+		flag = 0,
+		option = {
+			{
+				1,
+				"完全不會"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1051] = {
+		param = "完全不會。倒不如說，就算在工作，我也很期待妳的消息",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1051,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1052] = {
+		param = "嗯，聽到你這麼說，我就安心了",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1052,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1053] = {
+		param = "其實每次按下傳送鍵之前，心裡都會稍微有些忐忑",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1053,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1054] = {
+		param = "但一想到，如果這些小事能讓你稍微放鬆一下",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1054,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1055] = {
+		param = "又覺得，應該立刻告訴你才對",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1055,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1056] = {
+		param = "我不知道從什麼時候開始……你已經成了我最想分享日常的人了",
+		ship_group = 10710,
+		type = 1,
+		id = 1056,
+		flag = 1,
+		option = {
+			{
+				2,
+				"那現在呢？"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1057] = {
+		param = "那現在呢？有什麼想分享的開心事？",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1057,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1058] = {
+		param = "現在的話……其實還沒有",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1058,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1059] = {
+		param = "因為我還在等",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1059,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1060] = {
+		param = "等你忙完工作，推開我房間的門",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1060,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1061] = {
+		param = "只要能見到你，對我來說，就是今天最值得分享的好事了哦~",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1061,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1062] = {
+		param = "指揮官，你剛才寄來的照片我收到了",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1062,
+		flag = 0
+	}
+	pg.base.dorm3d_ins_chat_language[1063] = {
+		param = "把我拍得很好看哦~",
+		ship_group = 10710,
+		type = 1,
+		id = 1063,
+		flag = 0,
+		option = {
+			{
+				1,
+				"妳本來就很美"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1064] = {
+		param = "妳本來就很美，我只是按下快門而已",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1064,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1065] = {
+		param = "呵呵，指揮官的嘴巴還是一如既往地甜呢~",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1065,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1066] = {
+		param = "不過，照片裡只有我一個人的話，還是會稍微有點寂寞……",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1066,
+		flag = 1
+	}
+	pg.base.dorm3d_ins_chat_language[1067] = {
+		param = "明明那是屬於我們兩個人的時光，最後卻只留下了我一個人的笑臉",
+		ship_group = 10710,
+		type = 1,
+		id = 1067,
+		flag = 1,
+		option = {
+			{
+				2,
+				"那下次我們一起拍一張吧"
+			}
+		}
+	}
+	pg.base.dorm3d_ins_chat_language[1068] = {
+		param = "那下次我們一起拍一張吧",
+		ship_group = 0,
+		option = "",
+		type = 1,
+		id = 1068,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1069] = {
+		param = "那就說好了哦？",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1069,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1070] = {
+		param = "不需要特地準備什麼，只要你站在我身邊就好",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1070,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1071] = {
+		param = "我想把這份屬於我們的時光，完完整整地保留下來",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1071,
+		flag = 2
+	}
+	pg.base.dorm3d_ins_chat_language[1072] = {
+		param = "畢竟……給予我這份幸福的人，當然也該在畫面裡才對呀~",
+		ship_group = 10710,
+		option = "",
+		type = 1,
+		id = 1072,
 		flag = 2
 	}
 end)()

@@ -628,25 +628,43 @@ slot7.updateCardAim = function(slot0)
 end
 
 slot7.AddBullet = function(slot0, slot1)
-	slot0._bulletList[slot1:GetBulletData():GetUniqueID()] = slot1
+	slot2 = slot1:GetBulletData()
+
+	if slot1.__name == uv0.Battle.BattleScaleBullet.__name then
+		slot1:TraceLifecycle("scene.add.begin", slot0)
+	end
+
+	slot0._bulletList[slot2:GetUniqueID()] = slot1
+
+	if slot1.__name == uv0.Battle.BattleScaleBullet.__name then
+		slot1:TraceLifecycle("scene.add.registered", slot0)
+	end
 
 	if slot1:GetGO() and slot3:GetComponent(typeof(ParticleSystem)) then
 		slot0._particleBulletList[slot1] = true
 	end
 
-	if uv0.focusExemptList[slot2:GetSpeedExemptKey()] then
+	if uv1.focusExemptList[slot2:GetSpeedExemptKey()] then
 		slot1:SetAnimaSpeed(1 / slot0._state:GetTimeScaleRate())
 	end
 end
 
 slot7.RemoveBullet = function(slot0, slot1)
 	if slot0._bulletList[slot1] then
+		if slot2.__name == uv0.Battle.BattleScaleBullet.__name then
+			slot2:TraceLifecycle("scene.remove.begin", slot0)
+		end
+
 		slot0._particleBulletList[slot2] = nil
 
 		slot2:GetFactory():RemoveBullet(slot2)
 	end
 
 	slot0._bulletList[slot1] = nil
+
+	if slot2 and slot2.__name == uv0.Battle.BattleScaleBullet.__name then
+		slot2:TraceLifecycle("scene.remove.end", slot0)
+	end
 end
 
 slot7.GetBulletRoot = function(slot0)

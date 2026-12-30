@@ -70,6 +70,7 @@ slot0.EXTRA_TRIGGER_LADY_DISTANCE = "Dorm3dRoomTemplateScene.EXTRA_TRIGGER_LADY_
 slot0.EXTRA_CHECK_IN_SECTOR = "Dorm3dRoomTemplateScene.EXTRA_CHECK_IN_SECTOR"
 slot0.ART_SCENE_WILL_CHANGE = "Dorm3dRoomTemplateScene.ART_SCENE_WILL_CHANGE"
 slot0.ART_SCENE_CHANGED = "Dorm3dRoomTemplateScene.ART_SCENE_CHANGED"
+slot0.GLOBAL_BLACKBOARD_NAME = "Dorm3dGlobal"
 slot0.POV_CLOSE_DISTANCE = 1.5
 slot0.POV_PENDING_CLOSE_DISTANCE = 2
 
@@ -155,6 +156,8 @@ slot0.SetRoom = function(slot0, slot1)
 end
 
 slot0.preload = function(slot0, slot1)
+	slot0.dormLoader = Dorm3dLoader.New(slot0)
+
 	tolua.loadassembly("MagicaClothV2")
 	tolua.loadassembly("ParadoxNotion")
 	tolua.loadassembly("Yongshi.BLRP.Runtime")
@@ -633,7 +636,7 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 		configId = slot7
 	}):GetModelName())
 	table.insert(slot3, function (slot0)
-		uv0.hxHelper:LoadMaterials(uv0._loader, uv1, slot0)
+		uv0.hxHelper:LoadMaterials(uv0.dormLoader, uv1, slot0)
 	end)
 
 	slot4.skinId = slot7
@@ -642,7 +645,7 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 	}
 
 	table.insert(slot3, function (slot0)
-		uv2._loader:GetPrefab(string.format("dorm3d/character/%s/prefabs/%s", uv0, uv1), "", true, function (slot0)
+		uv2.dormLoader:GetPrefab(string.format("dorm3d/character/%s/prefabs/%s", uv0, uv1), "", true, function (slot0)
 			uv0:MoveObjectToBaseScene(slot0)
 
 			uv1.ladyGameObject = slot0
@@ -662,7 +665,7 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 				if checkABExist(string.format("dorm3d/character/%s/prefabs/%s", slot6, slot8:GetModelName())) then
 					table.insert(slot4.skinIdList, slot14)
 					table.insert(slot3, function (slot0)
-						slot1 = uv0._loader
+						slot1 = uv0.dormLoader
 
 						slot1:GetPrefab(uv1, "", true, function (slot0)
 							uv0:MoveObjectToBaseScene(slot0)
@@ -684,7 +687,7 @@ slot0.LoadSingleCharacter = function(slot0, slot1, slot2)
 	if slot0.contextData.pendingDic[slot1] then
 		if pg.dorm3d_welcome[slot0.contextData.pendingDic[slot1]].item_prefab ~= "" then
 			table.insert(slot3, function (slot0)
-				slot2 = uv1._loader
+				slot2 = uv1.dormLoader
 
 				slot2:GetPrefab(string.lower("dorm3d/furniture/item/" .. uv0.item_prefab), "", true, function (slot0)
 					uv0:MoveObjectToBaseScene(slot0)
@@ -753,6 +756,23 @@ slot0.initNodeCanvas = function(slot0)
 	slot1:RegisterFunc("ChangeWatch", function (slot0)
 		uv0:emit(uv1.CHANGE_WATCH, slot0)
 	end)
+
+	if IsNil(NodeCanvas.Framework.GlobalBlackboard.Find(uv0.GLOBAL_BLACKBOARD_NAME)) then
+		slot2 = GameObject.New(uv0.GLOBAL_BLACKBOARD_NAME):AddComponent(typeof(NodeCanvas.Framework.GlobalBlackboard))
+	end
+
+	slot0.globalBlackboard = slot2
+
+	slot0:SetGlobalBlackboardValue("currentZone", slot0.contextData.currentZoneNodeName)
+	slot0:SetGlobalBlackboardValue("inTimeline", false)
+end
+
+slot0.SetGlobalBlackboardValue = function(slot0, slot1, slot2)
+	if IsNil(slot0.globalBlackboard) then
+		return
+	end
+
+	pg.NodeCanvasMgr.GetInstance():SetBlackboradValue(slot1, slot2, slot0.globalBlackboard)
 end
 
 slot0.SetAllBlackbloardValue = function(slot0, slot1, slot2)
@@ -1229,6 +1249,8 @@ slot0.ShiftZone = function(slot0, slot1, slot2)
 		function (slot0)
 			uv0.contextData.currentZoneNodeName = uv1.name
 
+			uv0:SetGlobalBlackboardValue("currentZone", uv1.name)
+
 			if SlideExtraSystem.IsOpen(uv0.room) and uv0.contextData.currentZoneNodeName == SlideConst.SLIDE_ZONE then
 				uv0:SyncInterestTransformByTf(uv1.transform:Find("StayPoint"))
 			elseif not uv0.apartment then
@@ -1630,20 +1652,24 @@ slot0.ExitFurnitureWatchMode = function(slot0, slot1)
 end
 
 slot0.SwitchFurnitureZone = function(slot0, slot1)
-	if not slot0.cameraRoot:Find("FurnitureWatch" .. slot1:GetWatchCameraName()) then
-		errorMsg(slot2 .. " Not Find Under CM Cameras")
+	slot0:SwitchFurnitureCamera("FurnitureWatch" .. slot1:GetWatchCameraName())
+end
+
+slot0.SwitchFurnitureCamera = function(slot0, slot1)
+	if not slot0.cameraRoot:Find(slot1) then
+		errorMsg(slot1 .. " Not Find Under CM Cameras")
 
 		return
 	end
 
-	slot4 = slot3:GetComponent(typeof(Cinemachine.CinemachineVirtualCamera))
+	slot3 = slot2:GetComponent(typeof(Cinemachine.CinemachineVirtualCamera))
 
-	if slot0.cameraFurnitureWatch and slot0.cameraFurnitureWatch ~= slot4 then
+	if slot0.cameraFurnitureWatch and slot0.cameraFurnitureWatch ~= slot3 then
 		slot0:UnRegisterCameraBlendFinished(slot0.cameraFurnitureWatch)
 		setActive(slot0.cameraFurnitureWatch, false)
 	end
 
-	slot0.cameraFurnitureWatch = slot4
+	slot0.cameraFurnitureWatch = slot3
 	slot0.cameras[uv0.CAMERA.FURNITURE_WATCH] = slot0.cameraFurnitureWatch
 	slot0.furniturePOV = slot0.cameraFurnitureWatch:GetCinemachineComponent(Cinemachine.CinemachineCore.Stage.Aim)
 
@@ -1897,6 +1923,10 @@ slot0.PlayTimeline = function(slot0, slot1, slot2)
 	table.insert(slot3, function (slot0)
 		uv0:ChangeArtScene(uv1, slot0)
 	end)
+	table.insert(slot3, function (slot0)
+		uv0:SetGlobalBlackboardValue("inTimeline", true)
+		slot0()
+	end)
 
 	if slot6 then
 		table.insert(slot3, function (slot0)
@@ -2046,6 +2076,7 @@ slot0.PlayTimeline = function(slot0, slot1, slot2)
 		end)
 	end)
 	table.insert(slot3, function (slot0)
+		uv0:SetGlobalBlackboardValue("inTimeline", false)
 		uv0:RevertArtScene(uv1, slot0, uv2)
 	end)
 	seriesAsync(slot3, function ()
@@ -2201,49 +2232,53 @@ slot0.LoadCharacterExtraItem = function(slot0, slot1, slot2, slot3, slot4, slot5
 		return
 	end
 
-	if slot0.extraItems[slot2] then
-		if slot0.extraItems[slot2].handler == slot10 then
-			slot9(slot11.trans)
+	if slot0.requestDic[slot2] and slot11.handler == slot10 and slot11.trans then
+		slot9(slot11.trans)
 
-			return
-		else
-			slot0._loader:RemoveInst(slot11.trans.gameObject)
-
-			slot0.extraItems[slot2] = nil
-			slot0.requestDic[slot2] = nil
-		end
-	elseif slot0.requestDic[slot2] then
-		if slot0.requestDic[slot2].handler ~= slot10 then
-			slot0._loader:CancelRequest(slot0.requestDic[slot2].request)
-
-			slot0.requestDic[slot2] = nil
-		end
+		return
 	end
 
-	slot11 = slot0._loader
-	slot0.requestDic[slot2] = {
-		request = slot11:GetPrefab(string.lower("dorm3d/" .. slot2), "", true, function (slot0, slot1)
-			setParent(slot0, uv0)
+	slot12 = function(slot0)
+		setParent(slot0, uv0)
 
-			if uv1 then
-				setLocalPosition(slot0, uv1)
-			end
+		if uv1 then
+			setLocalPosition(slot0, uv1)
+		end
 
-			if uv2 then
-				setLocalRotation(slot0, uv2)
-			end
+		if uv2 then
+			setLocalRotation(slot0, uv2)
+		end
 
-			uv3(slot0)
+		uv3(slot0)
+	end
 
-			uv4.extraItems[uv5] = {
-				trans = slot0.transform,
-				handler = uv0
-			}
+	if slot11 then
+		if slot11.handler == slot10 then
+			slot11.attach = slot12
 
-			uv4._loader:RegisterInst(slot0, slot1)
-		end),
-		handler = slot10
+			return
+		end
+
+		slot0.dormLoader:CancelRequest(slot11.request)
+
+		slot0.extraItems[slot2] = nil
+	end
+
+	slot11 = {
+		handler = slot10,
+		attach = slot12
 	}
+	slot0.requestDic[slot2] = slot11
+	slot13 = slot0.dormLoader
+	slot11.request = slot13:GetPrefab(string.lower("dorm3d/" .. slot2), "", true, function (slot0, slot1)
+		uv0.request = slot1
+		uv0.trans = slot0.transform
+		uv1.extraItems[uv2] = uv0
+
+		uv0.attach(slot0)
+
+		uv0.attach = nil
+	end)
 end
 
 slot0.ResetCharacterExtraItem = function(slot0, slot1)
@@ -2251,12 +2286,12 @@ slot0.ResetCharacterExtraItem = function(slot0, slot1)
 		return
 	end
 
-	table.Foreach(slot0.extraItems, function (slot0, slot1)
+	table.Foreach(slot0.requestDic, function (slot0, slot1)
 		if uv0 and table.contains(uv0, slot0) then
 			return
 		end
 
-		uv1._loader:RemoveInst(slot1.trans.gameObject)
+		uv1.dormLoader:CancelRequest(slot1.request)
 
 		uv1.extraItems[slot0] = nil
 		uv1.requestDic[slot0] = nil
@@ -2291,12 +2326,10 @@ slot0.PlayExpression = function(slot0, slot1)
 	slot4 = 5
 
 	if slot0.expressionDict[slot1.name] then
-		slot5 = slot3.timer
-
-		slot5:Reset(nil, slot4)
-		slot5:Start()
-
 		if slot3.instance then
+			slot3.timer:Stop()
+			slot3.timer:Reset(nil, slot4)
+			slot3.timer:Start()
 			setActive(slot3.instance, false)
 			setActive(slot3.instance, true)
 		end
@@ -2304,30 +2337,29 @@ slot0.PlayExpression = function(slot0, slot1)
 		return
 	end
 
-	slot0.expressionDict[slot2] = {
+	slot5 = {
 		name = slot2,
 		timer = Timer.New(function ()
 			uv0:RemoveExpression(uv1)
 		end, slot4, 1, true)
 	}
-	slot0.expressionRequestDict = slot0.expressionRequestDict or {}
-
-	if slot0.expressionRequestDict[slot2] then
-		slot0._loader:CancelRequest(slot0.expressionRequestDict[slot2])
-
-		slot0.expressionRequestDict[slot2] = nil
-	end
-
-	slot7 = slot0._loader
-	slot0.expressionRequestDict[slot2] = slot7:GetPrefab("dorm3D/effect/prefab/expression/" .. slot2, "", true, function (slot0)
+	slot0.expressionDict[slot2] = slot5
+	slot6 = slot0.dormLoader
+	slot5.request = slot6:GetPrefab("dorm3D/effect/prefab/expression/" .. slot2, "", true, function (slot0, slot1)
+		uv0.request = slot1
 		uv0.instance = slot0
 
 		onNextTick(function ()
-			setParent(uv1, uv0:GetCurrentLadyEnv().ladyHeadCenter)
+			if uv0.expressionDict[uv1] ~= uv2 then
+				return
+			end
+
+			setParent(uv3, uv0:GetCurrentLadyEnv().ladyHeadCenter)
 		end)
 		setLocalPosition(slot0, Vector3(0, 0, -0.2))
 		setActive(slot0, false)
 		setActive(slot0, true)
+		uv0.timer:Start()
 	end)
 end
 
@@ -2336,13 +2368,10 @@ slot0.RemoveExpression = function(slot0, slot1)
 		return
 	end
 
-	if slot0.expressionRequestDict[slot1] then
-		slot0._loader:CancelRequest(slot0.expressionRequestDict[slot1])
-
-		slot0.expressionRequestDict[slot1] = nil
-	end
-
 	slot0.expressionDict[slot1] = nil
+
+	slot2.timer:Stop()
+	slot0.dormLoader:CancelRequest(slot2.request)
 end
 
 slot0.ShowOrHideCanWatchMark = function(slot0, slot1, slot2)
@@ -2578,10 +2607,18 @@ slot0.willExit = function(slot0)
 	table.Foreach(slot0.expressionDict, function (slot0)
 		uv0:RemoveExpression(slot0)
 	end)
+	slot0.dormLoader:Dispose()
 
 	slot0.hxHelper = nil
 
 	pg.ClickEffectMgr.GetInstance():SetClickEffect("NORMAL")
+
+	if not IsNil(slot0.globalBlackboard) then
+		Destroy(slot0.globalBlackboard.gameObject)
+
+		slot0.globalBlackboard = nil
+	end
+
 	pg.NodeCanvasMgr.GetInstance():Clear()
 	slot0.dormSceneMgr:Dispose()
 

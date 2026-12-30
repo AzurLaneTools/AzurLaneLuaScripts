@@ -10,7 +10,8 @@ pg.dorm3d_ins_ship_group_template.all = {
 	30707,
 	49905,
 	79902,
-	20707
+	20707,
+	10710
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_ship_group_template = {}
@@ -77,6 +78,14 @@ pg.base.dorm3d_ins_ship_group_template = {}
 		name = "Implacable",
 		background = "",
 		sculpture = "yuanchou",
+		nationality = 0,
+		type = 1
+	}
+	pg.base.dorm3d_ins_ship_group_template[10710] = {
+		ship_group = 10710,
+		name = "Yorktown",
+		background = "",
+		sculpture = "yuekechengII",
 		nationality = 0,
 		type = 1
 	}

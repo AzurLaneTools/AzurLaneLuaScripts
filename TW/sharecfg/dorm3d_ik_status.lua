@@ -442,7 +442,33 @@ pg.dorm3d_ik_status.all = {
 	810410,
 	810420,
 	810430,
-	810440
+	810440,
+	900110,
+	900120,
+	900130,
+	900210,
+	900220,
+	900230,
+	900310,
+	900320,
+	900330,
+	900410,
+	900420,
+	900430,
+	900440,
+	910110,
+	910120,
+	910130,
+	910210,
+	910220,
+	910230,
+	910310,
+	910320,
+	910330,
+	910410,
+	910420,
+	910430,
+	910440
 }
 pg.dorm3d_ik_status.get_id_list_by_camera_group = {
 	{
@@ -1222,6 +1248,48 @@ pg.dorm3d_ik_status.get_id_list_by_camera_group = {
 		810420,
 		810430,
 		810440
+	},
+	[90010] = {
+		900110,
+		900120,
+		900130
+	},
+	[90020] = {
+		900210,
+		900220,
+		900230
+	},
+	[90030] = {
+		900310,
+		900320,
+		900330
+	},
+	[90040] = {
+		900410,
+		900420,
+		900430,
+		900440
+	},
+	[91010] = {
+		910110,
+		910120,
+		910130
+	},
+	[91020] = {
+		910210,
+		910220,
+		910230
+	},
+	[91030] = {
+		910310,
+		910320,
+		910330
+	},
+	[91040] = {
+		910410,
+		910420,
+		910430,
+		910440
 	}
 }
 pg.dorm3d_ik_status.get_id_list_by_base = {
@@ -2102,6 +2170,58 @@ pg.dorm3d_ik_status.get_id_list_by_base = {
 		800440,
 		810430,
 		810440
+	},
+	[900110] = {
+		900110,
+		910110
+	},
+	[900120] = {
+		900120,
+		910120
+	},
+	[900130] = {
+		900130,
+		910130
+	},
+	[900210] = {
+		900210,
+		910210
+	},
+	[900220] = {
+		900220,
+		910220
+	},
+	[900230] = {
+		900230,
+		910230
+	},
+	[900310] = {
+		900310,
+		910310
+	},
+	[900320] = {
+		900320,
+		910320
+	},
+	[900330] = {
+		900330,
+		910330
+	},
+	[900410] = {
+		900410,
+		910410
+	},
+	[900420] = {
+		900420,
+		910420
+	},
+	[900430] = {
+		900430,
+		910430
+	},
+	[900440] = {
+		900440,
+		910440
 	}
 }
 pg.base = pg.base or {}
@@ -2109,14 +2229,14 @@ pg.base.dorm3d_ik_status = {}
 
 (function ()
 	pg.base.dorm3d_ik_status[2] = {
-		ik_camera = "StoolIKCamera4",
-		character_action = "SitH",
-		base = 2,
-		camera_group = 1,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera4",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 1,
+		base = 2,
 		id = 2,
 		character_id = 20220,
 		ik_id = {
@@ -2173,17 +2293,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[3] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 3,
-		camera_group = 1,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 1,
+		base = 3,
 		id = 3,
 		character_id = 20220,
 		ik_id = {
@@ -2239,17 +2360,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[4] = {
-		ik_camera = "StoolIKCamera3",
-		character_action = "SitH",
-		base = 4,
-		camera_group = 1,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera3",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 1,
+		base = 4,
 		id = 4,
 		character_id = 20220,
 		ik_id = {
@@ -2304,17 +2426,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[5] = {
-		ik_camera = "BedIKCamera",
-		character_action = "GoToBedL",
-		base = 5,
-		camera_group = 2,
-		skin_id = 202201,
-		character_position = "BedIK",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "BedIKCamera",
+		character_position = "BedIK",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 2,
+		base = 5,
 		id = 5,
 		character_id = 20220,
 		ik_id = {
@@ -2371,17 +2494,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[6] = {
-		ik_camera = "BedIKCamera",
-		character_action = "shui_idle_L_loop",
-		base = 6,
-		camera_group = 2,
-		skin_id = 202201,
-		character_position = "BedIK",
 		hide_scene_item = "",
+		character_action = "shui_idle_L_loop",
+		ik_camera = "BedIKCamera",
+		character_position = "BedIK",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 2,
+		base = 6,
 		id = 6,
 		character_id = 20220,
 		ik_id = {
@@ -2438,17 +2562,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[7] = {
-		ik_camera = "BedIKCamera",
-		character_action = "sikao_loop",
-		base = 7,
-		camera_group = 3,
-		skin_id = 202201,
-		character_position = "dormitorycorridor",
 		hide_scene_item = "",
+		character_action = "sikao_loop",
+		ik_camera = "BedIKCamera",
+		character_position = "dormitorycorridor",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 3,
+		base = 7,
 		id = 7,
 		character_id = 20220,
 		ik_id = {
@@ -2495,17 +2620,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[8] = {
-		ik_camera = "ChairIKCamera",
-		character_action = "Sit",
-		base = 8,
-		camera_group = 4,
-		skin_id = 202201,
-		character_position = "ChairIK",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "ChairIKCamera",
+		character_position = "ChairIK",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 4,
+		base = 8,
 		id = 8,
 		character_id = 20220,
 		ik_id = {
@@ -2562,17 +2688,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[9] = {
-		ik_camera = "Cam200411",
-		character_action = "ND_IK_FF_chuang_ZJD_idle_01",
-		base = 9,
-		camera_group = 20,
-		skin_id = 302211,
-		character_position = "Pos200411",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_ZJD_idle_01",
+		ik_camera = "Cam200411",
+		character_position = "Pos200411",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20,
+		base = 9,
 		id = 9,
 		character_id = 30221,
 		ik_id = {
@@ -2616,17 +2743,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 100,
-		camera_group = 6,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 6,
+		base = 100,
 		id = 100,
 		character_id = 20220,
 		ik_id = {
@@ -2682,17 +2810,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[101] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 101,
-		camera_group = 7,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 7,
+		base = 101,
 		id = 101,
 		character_id = 20220,
 		ik_id = {
@@ -2748,17 +2877,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[102] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 102,
-		camera_group = 8,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 8,
+		base = 102,
 		id = 102,
 		character_id = 20220,
 		ik_id = {
@@ -2814,17 +2944,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[103] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 103,
-		camera_group = 9,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 9,
+		base = 103,
 		id = 103,
 		character_id = 20220,
 		ik_id = {
@@ -2880,17 +3011,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[104] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 104,
-		camera_group = 10,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10,
+		base = 104,
 		id = 104,
 		character_id = 20220,
 		ik_id = {
@@ -2946,17 +3078,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[105] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 105,
-		camera_group = 11,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 11,
+		base = 105,
 		id = 105,
 		character_id = 20220,
 		ik_id = {
@@ -3012,17 +3145,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[106] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 106,
-		camera_group = 12,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 12,
+		base = 106,
 		id = 106,
 		character_id = 20220,
 		ik_id = {
@@ -3078,17 +3212,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[107] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 107,
-		camera_group = 13,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 13,
+		base = 107,
 		id = 107,
 		character_id = 20220,
 		ik_id = {
@@ -3144,17 +3279,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[108] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 108,
-		camera_group = 14,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 14,
+		base = 108,
 		id = 108,
 		character_id = 20220,
 		ik_id = {
@@ -3210,17 +3346,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[109] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 109,
-		camera_group = 15,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 15,
+		base = 109,
 		id = 109,
 		character_id = 20220,
 		ik_id = {
@@ -3276,17 +3413,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 110,
-		camera_group = 16,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 16,
+		base = 110,
 		id = 110,
 		character_id = 20220,
 		ik_id = {
@@ -3342,17 +3480,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[111] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 111,
-		camera_group = 17,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 17,
+		base = 111,
 		id = 111,
 		character_id = 20220,
 		ik_id = {
@@ -3408,17 +3547,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[112] = {
-		ik_camera = "StoolIKCamera2",
-		character_action = "SitH",
-		base = 112,
-		camera_group = 18,
-		skin_id = 202201,
-		character_position = "Stool",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "StoolIKCamera2",
+		character_position = "Stool",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 18,
+		base = 112,
 		id = 112,
 		character_id = 20220,
 		ik_id = {
@@ -3474,17 +3614,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100110] = {
-		ik_camera = "Cam100110",
-		character_action = "SitH",
-		base = 100110,
-		camera_group = 10010,
-		skin_id = 202201,
-		character_position = "Pos100110",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100110",
+		character_position = "Pos100110",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10010,
+		base = 100110,
 		id = 100110,
 		character_id = 20220,
 		ik_id = {
@@ -3542,17 +3683,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100120] = {
-		ik_camera = "Cam100120",
-		character_action = "SitH",
-		base = 100120,
-		camera_group = 10010,
-		skin_id = 202201,
-		character_position = "Pos100120",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100120",
+		character_position = "Pos100120",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10010,
+		base = 100120,
 		id = 100120,
 		character_id = 20220,
 		ik_id = {
@@ -3600,17 +3742,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100130] = {
-		ik_camera = "Cam100130",
-		character_action = "SitH",
-		base = 100130,
-		camera_group = 10010,
-		skin_id = 202201,
-		character_position = "Pos100130",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100130",
+		character_position = "Pos100130",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10010,
+		base = 100130,
 		id = 100130,
 		character_id = 20220,
 		ik_id = {
@@ -3677,17 +3820,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100210] = {
-		ik_camera = "Cam100210",
-		character_action = "PayGoToSofaLoop",
-		base = 100210,
-		camera_group = 10020,
-		skin_id = 202201,
-		character_position = "Pos100210",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100210",
+		character_position = "Pos100210",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100210,
 		id = 100210,
 		character_id = 20220,
 		ik_id = {
@@ -3745,17 +3889,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100220] = {
-		ik_camera = "Cam100220",
-		character_action = "PayGoToSofaLoop",
-		base = 100220,
-		camera_group = 10020,
-		skin_id = 202201,
-		character_position = "Pos100220",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100220",
+		character_position = "Pos100220",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100220,
 		id = 100220,
 		character_id = 20220,
 		ik_id = {
@@ -3814,17 +3959,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100230] = {
-		ik_camera = "Cam100230",
-		character_action = "PayGoToSofaLoop",
-		base = 100230,
-		camera_group = 10020,
-		skin_id = 202201,
-		character_position = "Pos100230",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100230",
+		character_position = "Pos100230",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100230,
 		id = 100230,
 		character_id = 20220,
 		ik_id = {
@@ -3854,17 +4000,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100211] = {
-		ik_camera = "Cam100211",
-		character_action = "zuo_FF_2_hudong_jianbang_1_loop",
-		base = 100211,
-		camera_group = 10021,
-		skin_id = 202201,
-		character_position = "Pos100211",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_jianbang_1_loop",
+		ik_camera = "Cam100211",
+		character_position = "Pos100211",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10021,
+		base = 100211,
 		id = 100211,
 		character_id = 20220,
 		ik_id = {
@@ -3913,17 +4060,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100221] = {
-		ik_camera = "Cam100221",
-		character_action = "zuo_FF_2_hudong_xiong_1_loop",
-		base = 100221,
-		camera_group = 10022,
-		skin_id = 202201,
-		character_position = "Pos100221",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_xiong_1_loop",
+		ik_camera = "Cam100221",
+		character_position = "Pos100221",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10022,
+		base = 100221,
 		id = 100221,
 		character_id = 20220,
 		ik_id = {
@@ -3972,17 +4120,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100231] = {
-		ik_camera = "Cam100231",
-		character_action = "zuo_FF_2_hudong_jiao_2_loop",
-		base = 100231,
-		camera_group = 10023,
-		skin_id = 202201,
-		character_position = "Pos100231",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_jiao_2_loop",
+		ik_camera = "Cam100231",
+		character_position = "Pos100231",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10023,
+		base = 100231,
 		id = 100231,
 		character_id = 20220,
 		ik_id = {
@@ -4031,17 +4180,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100250] = {
-		ik_camera = "Cam100250",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100250,
-		camera_group = 10025,
-		skin_id = 202201,
-		character_position = "Pos100250",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100250",
+		character_position = "Pos100250",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10025,
+		base = 100250,
 		id = 100250,
 		character_id = 20220,
 		ik_id = {
@@ -4104,17 +4254,18 @@ pg.base.dorm3d_ik_status = {}
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100260] = {
-		ik_camera = "Cam100260",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100260,
-		camera_group = 10025,
-		skin_id = 202201,
-		character_position = "Pos100260",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100260",
+		character_position = "Pos100260",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10025,
+		base = 100260,
 		id = 100260,
 		character_id = 20220,
 		ik_id = {
@@ -4168,17 +4319,18 @@ pg.base.dorm3d_ik_status = {}
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100270] = {
-		ik_camera = "Cam100270",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100270,
-		camera_group = 10025,
-		skin_id = 202201,
-		character_position = "Pos100270",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100270",
+		character_position = "Pos100270",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10025,
+		base = 100270,
 		id = 100270,
 		character_id = 20220,
 		ik_id = {
@@ -4240,17 +4392,18 @@ pg.base.dorm3d_ik_status = {}
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100280] = {
-		ik_camera = "Cam100280",
-		character_action = "TLX_TD_shafa_idle_03",
-		base = 100280,
-		camera_group = 10026,
-		skin_id = 202201,
-		character_position = "Pos100280",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_03",
+		ik_camera = "Cam100280",
+		character_position = "Pos100280",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10026,
+		base = 100280,
 		id = 100280,
 		character_id = 20220,
 		ik_id = {
@@ -4317,17 +4470,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100251] = {
-		ik_camera = "Cam100251",
-		character_action = "TLX_TD_shafa_idle_02",
-		base = 100251,
-		camera_group = 10027,
-		skin_id = 202201,
-		character_position = "Pos100251",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_02",
+		ik_camera = "Cam100251",
+		character_position = "Pos100251",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10027,
+		base = 100251,
 		id = 100251,
 		character_id = 20220,
 		ik_id = {
@@ -4385,17 +4539,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100310] = {
-		ik_camera = "Cam100310",
-		character_action = "Sit",
-		base = 100310,
-		camera_group = 10030,
-		skin_id = 202201,
-		character_position = "Pos100310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100310",
+		character_position = "Pos100310",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10030,
+		base = 100310,
 		id = 100310,
 		character_id = 20220,
 		ik_id = {
@@ -4452,17 +4607,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100320] = {
-		ik_camera = "Cam100320",
-		character_action = "Sit",
-		base = 100320,
-		camera_group = 10030,
-		skin_id = 202201,
-		character_position = "Pos100320",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100320",
+		character_position = "Pos100320",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10030,
+		base = 100320,
 		id = 100320,
 		character_id = 20220,
 		ik_id = {
@@ -4510,17 +4666,18 @@ pg.base.dorm3d_ik_status = {}
 			0.3,
 			0.5
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100330] = {
-		ik_camera = "Cam100330",
-		character_action = "Sit",
-		base = 100330,
-		camera_group = 10030,
-		skin_id = 202201,
-		character_position = "Pos100330",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100330",
+		character_position = "Pos100330",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10030,
+		base = 100330,
 		id = 100330,
 		character_id = 20220,
 		ik_id = {
@@ -4577,17 +4734,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100410] = {
-		ik_camera = "Cam100410",
-		character_action = "GoToBedL",
-		base = 100410,
-		camera_group = 10040,
-		skin_id = 202201,
-		character_position = "Pos100410",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100410",
+		character_position = "Pos100410",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10040,
+		base = 100410,
 		id = 100410,
 		character_id = 20220,
 		ik_id = {
@@ -4645,17 +4803,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100420] = {
-		ik_camera = "Cam100420",
-		character_action = "GoToBedL",
-		base = 100420,
-		camera_group = 10040,
-		skin_id = 202201,
-		character_position = "Pos100420",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100420",
+		character_position = "Pos100420",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10040,
+		base = 100420,
 		id = 100420,
 		character_id = 20220,
 		ik_id = {
@@ -4703,17 +4862,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100430] = {
-		ik_camera = "Cam100430",
-		character_action = "GoToBedL",
-		base = 100430,
-		camera_group = 10040,
-		skin_id = 202201,
-		character_position = "Pos100430",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100430",
+		character_position = "Pos100430",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10040,
+		base = 100430,
 		id = 100430,
 		character_id = 20220,
 		ik_id = {
@@ -4770,17 +4930,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100710] = {
-		ik_camera = "Cam100710",
-		character_action = "PayGoToBed",
-		base = 100710,
-		camera_group = 10070,
-		skin_id = 202201,
-		character_position = "Pos100710",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100710",
+		character_position = "Pos100710",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10070,
+		base = 100710,
 		id = 100710,
 		character_id = 20220,
 		ik_id = {
@@ -4847,17 +5008,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100720] = {
-		ik_camera = "Cam100720",
-		character_action = "PayGoToBed",
-		base = 100720,
-		camera_group = 10070,
-		skin_id = 202201,
-		character_position = "Pos100720",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100720",
+		character_position = "Pos100720",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10070,
+		base = 100720,
 		id = 100720,
 		character_id = 20220,
 		ik_id = {
@@ -4905,17 +5067,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100730] = {
-		ik_camera = "Cam100730",
-		character_action = "PayGoToBed",
-		base = 100730,
-		camera_group = 10070,
-		skin_id = 202201,
-		character_position = "Pos100730",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100730",
+		character_position = "Pos100730",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10070,
+		base = 100730,
 		id = 100730,
 		character_id = 20220,
 		ik_id = {
@@ -4963,17 +5126,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100711] = {
-		ik_camera = "Cam100711",
-		character_action = "chuang_beibu_1_idle",
-		base = 100711,
-		camera_group = 10071,
-		skin_id = 202201,
-		character_position = "Pos100711",
 		hide_scene_item = "",
+		character_action = "chuang_beibu_1_idle",
+		ik_camera = "Cam100711",
+		character_position = "Pos100711",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10071,
+		base = 100711,
 		id = 100711,
 		character_id = 20220,
 		ik_id = {
@@ -5030,17 +5194,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100721] = {
-		ik_camera = "Cam100721",
-		character_action = "chuang_2_pigu_2_idle",
-		base = 100721,
-		camera_group = 10072,
-		skin_id = 202201,
-		character_position = "Pos100721",
 		hide_scene_item = "",
+		character_action = "chuang_2_pigu_2_idle",
+		ik_camera = "Cam100721",
+		character_position = "Pos100721",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10072,
+		base = 100721,
 		id = 100721,
 		character_id = 20220,
 		ik_id = {
@@ -5088,17 +5253,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[100731] = {
-		ik_camera = "Cam100731",
-		character_action = "chuang_jiao_1_idle",
-		base = 100731,
-		camera_group = 10073,
-		skin_id = 202201,
-		character_position = "Pos100731",
 		hide_scene_item = "",
+		character_action = "chuang_jiao_1_idle",
+		ik_camera = "Cam100731",
+		character_position = "Pos100731",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 10073,
+		base = 100731,
 		id = 100731,
 		character_id = 20220,
 		ik_id = {
@@ -5146,17 +5312,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115010] = {
-		ik_camera = "Cam115010",
-		character_action = "swim01_idle",
-		base = 115010,
-		camera_group = 5,
-		skin_id = 202202,
-		character_position = "Pos115010",
 		hide_scene_item = "",
+		character_action = "swim01_idle",
+		ik_camera = "Cam115010",
+		character_position = "Pos115010",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 5,
+		base = 115010,
 		id = 115010,
 		character_id = 20220,
 		ik_id = {
@@ -5195,17 +5362,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115020] = {
-		ik_camera = "Cam115010",
-		character_action = "swim01_idle",
-		base = 115020,
-		camera_group = 55,
-		skin_id = 202202,
-		character_position = "Pos115010",
 		hide_scene_item = "",
+		character_action = "swim01_idle",
+		ik_camera = "Cam115010",
+		character_position = "Pos115010",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 55,
+		base = 115020,
 		id = 115020,
 		character_id = 20220,
 		ik_id = {
@@ -5244,17 +5412,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115030] = {
-		ik_camera = "Cam115010",
-		character_action = "swim01_idle",
-		base = 115030,
-		camera_group = 55,
-		skin_id = 202202,
-		character_position = "Pos115010",
 		hide_scene_item = "",
+		character_action = "swim01_idle",
+		ik_camera = "Cam115010",
+		character_position = "Pos115010",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 55,
+		base = 115030,
 		id = 115030,
 		character_id = 20220,
 		ik_id = {
@@ -5293,17 +5462,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115040] = {
-		ik_camera = "Cam115010",
-		character_action = "swim01_idle",
-		base = 115040,
-		camera_group = 55,
-		skin_id = 202202,
-		character_position = "Pos115010",
 		hide_scene_item = "",
+		character_action = "swim01_idle",
+		ik_camera = "Cam115010",
+		character_position = "Pos115010",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 55,
+		base = 115040,
 		id = 115040,
 		character_id = 20220,
 		ik_id = {
@@ -5342,17 +5512,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115050] = {
-		ik_camera = "Cam115050",
-		character_action = "swim02_idle",
-		base = 115050,
-		camera_group = 5,
-		skin_id = 202202,
-		character_position = "Pos115050",
 		hide_scene_item = "",
+		character_action = "swim02_idle",
+		ik_camera = "Cam115050",
+		character_position = "Pos115050",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 5,
+		base = 115050,
 		id = 115050,
 		character_id = 20220,
 		ik_id = {
@@ -5391,17 +5562,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115060] = {
-		ik_camera = "Cam115050",
-		character_action = "swim02_idle",
-		base = 115060,
-		camera_group = 55,
-		skin_id = 202202,
-		character_position = "Pos115050",
 		hide_scene_item = "",
+		character_action = "swim02_idle",
+		ik_camera = "Cam115050",
+		character_position = "Pos115050",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 55,
+		base = 115060,
 		id = 115060,
 		character_id = 20220,
 		ik_id = {
@@ -5440,17 +5612,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115070] = {
-		ik_camera = "Cam115050",
-		character_action = "swim02_idle",
-		base = 115070,
-		camera_group = 55,
-		skin_id = 202202,
-		character_position = "Pos115050",
 		hide_scene_item = "",
+		character_action = "swim02_idle",
+		ik_camera = "Cam115050",
+		character_position = "Pos115050",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 55,
+		base = 115070,
 		id = 115070,
 		character_id = 20220,
 		ik_id = {
@@ -5489,17 +5662,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[115080] = {
-		ik_camera = "Cam115050",
-		character_action = "swim02_idle",
-		base = 115080,
-		camera_group = 55,
-		skin_id = 202202,
-		character_position = "Pos115050",
 		hide_scene_item = "",
+		character_action = "swim02_idle",
+		ik_camera = "Cam115050",
+		character_position = "Pos115050",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 55,
+		base = 115080,
 		id = 115080,
 		character_id = 20220,
 		ik_id = {
@@ -5538,17 +5712,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110110] = {
-		ik_camera = "Cam100110",
-		character_action = "SitH",
-		base = 100110,
-		camera_group = 11010,
-		skin_id = 202202,
-		character_position = "Pos100110",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100110",
+		character_position = "Pos100110",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11010,
+		base = 100110,
 		id = 110110,
 		character_id = 20220,
 		ik_id = {
@@ -5588,17 +5763,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110120] = {
-		ik_camera = "Cam100120",
-		character_action = "SitH",
-		base = 100120,
-		camera_group = 11010,
-		skin_id = 202202,
-		character_position = "Pos100120",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100120",
+		character_position = "Pos100120",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11010,
+		base = 100120,
 		id = 110120,
 		character_id = 20220,
 		ik_id = {
@@ -5628,17 +5804,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110130] = {
-		ik_camera = "Cam100130",
-		character_action = "SitH",
-		base = 100130,
-		camera_group = 11010,
-		skin_id = 202202,
-		character_position = "Pos100130",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100130",
+		character_position = "Pos100130",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11010,
+		base = 100130,
 		id = 110130,
 		character_id = 20220,
 		ik_id = {
@@ -5687,17 +5864,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110210] = {
-		ik_camera = "Cam100210",
-		character_action = "PayGoToSofaLoop",
-		base = 100210,
-		camera_group = 10020,
-		skin_id = 202202,
-		character_position = "Pos100210",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100210",
+		character_position = "Pos100210",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100210,
 		id = 110210,
 		character_id = 20220,
 		ik_id = {
@@ -5756,17 +5934,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110220] = {
-		ik_camera = "Cam100220",
-		character_action = "PayGoToSofaLoop",
-		base = 100220,
-		camera_group = 10020,
-		skin_id = 202202,
-		character_position = "Pos100220",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100220",
+		character_position = "Pos100220",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100220,
 		id = 110220,
 		character_id = 20220,
 		ik_id = {
@@ -5826,17 +6005,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110230] = {
-		ik_camera = "Cam100230",
-		character_action = "PayGoToSofaLoop",
-		base = 100230,
-		camera_group = 10020,
-		skin_id = 202202,
-		character_position = "Pos100230",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100230",
+		character_position = "Pos100230",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100230,
 		id = 110230,
 		character_id = 20220,
 		ik_id = {
@@ -5885,17 +6065,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110211] = {
-		ik_camera = "Cam100211",
-		character_action = "zuo_FF_2_hudong_jianbang_1_loop",
-		base = 100211,
-		camera_group = 10021,
-		skin_id = 202202,
-		character_position = "Pos100211",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_jianbang_1_loop",
+		ik_camera = "Cam100211",
+		character_position = "Pos100211",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 10021,
+		base = 100211,
 		id = 110211,
 		character_id = 20220,
 		ik_id = {
@@ -5945,17 +6126,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110221] = {
-		ik_camera = "Cam100221",
-		character_action = "zuo_FF_2_hudong_xiong_1_loop",
-		base = 100221,
-		camera_group = 10022,
-		skin_id = 202202,
-		character_position = "Pos100221",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_xiong_1_loop",
+		ik_camera = "Cam100221",
+		character_position = "Pos100221",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 10022,
+		base = 100221,
 		id = 110221,
 		character_id = 20220,
 		ik_id = {
@@ -6005,17 +6187,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110231] = {
-		ik_camera = "Cam100231",
-		character_action = "zuo_FF_2_hudong_jiao_2_loop",
-		base = 100231,
-		camera_group = 10023,
-		skin_id = 202202,
-		character_position = "Pos100231",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_jiao_2_loop",
+		ik_camera = "Cam100231",
+		character_position = "Pos100231",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 10023,
+		base = 100231,
 		id = 110231,
 		character_id = 20220,
 		ik_id = {
@@ -6065,17 +6248,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110310] = {
-		ik_camera = "Cam100310",
-		character_action = "Sit",
-		base = 100310,
-		camera_group = 11030,
-		skin_id = 202202,
-		character_position = "Pos110310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100310",
+		character_position = "Pos110310",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11030,
+		base = 100310,
 		id = 110310,
 		character_id = 20220,
 		ik_id = {
@@ -6114,17 +6298,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110320] = {
-		ik_camera = "Cam100320",
-		character_action = "Sit",
-		base = 100320,
-		camera_group = 11030,
-		skin_id = 202202,
-		character_position = "Pos110310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100320",
+		character_position = "Pos110310",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11030,
+		base = 100320,
 		id = 110320,
 		character_id = 20220,
 		ik_id = {
@@ -6154,17 +6339,18 @@ pg.base.dorm3d_ik_status = {}
 			0.3,
 			0.5
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110330] = {
-		ik_camera = "Cam100330",
-		character_action = "Sit",
-		base = 100330,
-		camera_group = 11030,
-		skin_id = 202202,
-		character_position = "Pos110310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100330",
+		character_position = "Pos110310",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11030,
+		base = 100330,
 		id = 110330,
 		character_id = 20220,
 		ik_id = {
@@ -6203,17 +6389,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110410] = {
-		ik_camera = "Cam100410",
-		character_action = "GoToBedL",
-		base = 100410,
-		camera_group = 11040,
-		skin_id = 202202,
-		character_position = "Pos100410",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100410",
+		character_position = "Pos100410",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11040,
+		base = 100410,
 		id = 110410,
 		character_id = 20220,
 		ik_id = {
@@ -6253,17 +6440,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110420] = {
-		ik_camera = "Cam100420",
-		character_action = "GoToBedL",
-		base = 100420,
-		camera_group = 11040,
-		skin_id = 202202,
-		character_position = "Pos100420",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100420",
+		character_position = "Pos100420",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11040,
+		base = 100420,
 		id = 110420,
 		character_id = 20220,
 		ik_id = {
@@ -6293,17 +6481,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110430] = {
-		ik_camera = "Cam100430",
-		character_action = "GoToBedL",
-		base = 100430,
-		camera_group = 11040,
-		skin_id = 202202,
-		character_position = "Pos100430",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100430",
+		character_position = "Pos100430",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11040,
+		base = 100430,
 		id = 110430,
 		character_id = 20220,
 		ik_id = {
@@ -6342,17 +6531,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110710] = {
-		ik_camera = "Cam100710",
-		character_action = "PayGoToBed",
-		base = 100710,
-		camera_group = 11070,
-		skin_id = 202202,
-		character_position = "Pos100710",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100710",
+		character_position = "Pos100710",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11070,
+		base = 100710,
 		id = 110710,
 		character_id = 20220,
 		ik_id = {
@@ -6401,17 +6591,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110720] = {
-		ik_camera = "Cam100720",
-		character_action = "PayGoToBed",
-		base = 100720,
-		camera_group = 11070,
-		skin_id = 202202,
-		character_position = "Pos100720",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100720",
+		character_position = "Pos100720",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11070,
+		base = 100720,
 		id = 110720,
 		character_id = 20220,
 		ik_id = {
@@ -6445,17 +6636,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110730] = {
-		ik_camera = "Cam100730",
-		character_action = "PayGoToBed",
-		base = 100730,
-		camera_group = 11070,
-		skin_id = 202202,
-		character_position = "Pos100730",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100730",
+		character_position = "Pos100730",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11070,
+		base = 100730,
 		id = 110730,
 		character_id = 20220,
 		ik_id = {
@@ -6485,17 +6677,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110711] = {
-		ik_camera = "Cam100711",
-		character_action = "chuang_beibu_1_idle",
-		base = 100711,
-		camera_group = 11071,
-		skin_id = 202202,
-		character_position = "Pos100711",
 		hide_scene_item = "",
+		character_action = "chuang_beibu_1_idle",
+		ik_camera = "Cam100711",
+		character_position = "Pos100711",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11071,
+		base = 100711,
 		id = 110711,
 		character_id = 20220,
 		ik_id = {
@@ -6534,17 +6727,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110721] = {
-		ik_camera = "Cam100721",
-		character_action = "chuang_2_pigu_2_idle",
-		base = 100721,
-		camera_group = 11072,
-		skin_id = 202202,
-		character_position = "Pos100721",
 		hide_scene_item = "",
+		character_action = "chuang_2_pigu_2_idle",
+		ik_camera = "Cam100721",
+		character_position = "Pos100721",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11072,
+		base = 100721,
 		id = 110721,
 		character_id = 20220,
 		ik_id = {
@@ -6574,17 +6768,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110731] = {
-		ik_camera = "Cam100731",
-		character_action = "chuang_jiao_1_idle",
-		base = 100731,
-		camera_group = 11073,
-		skin_id = 202202,
-		character_position = "Pos100731",
 		hide_scene_item = "",
+		character_action = "chuang_jiao_1_idle",
+		ik_camera = "Cam100731",
+		character_position = "Pos100731",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11073,
+		base = 100731,
 		id = 110731,
 		character_id = 20220,
 		ik_id = {
@@ -6614,17 +6809,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[199999] = {
-		ik_camera = "Cam100320",
-		character_action = "Sit",
-		base = 100320,
-		camera_group = 19999,
-		skin_id = 202201,
-		character_position = "Pos100320",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100320",
+		character_position = "Pos100320",
+		skin_id = 202201,
 		enter_extra_item = "",
+		camera_group = 19999,
+		base = 100320,
 		id = 199999,
 		character_id = 20220,
 		ik_id = {
@@ -6671,17 +6867,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110250] = {
-		ik_camera = "Cam100250",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100250,
-		camera_group = 11025,
-		skin_id = 202202,
-		character_position = "Pos100250",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100250",
+		character_position = "Pos100250",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11025,
+		base = 100250,
 		id = 110250,
 		character_id = 20220,
 		ik_id = {
@@ -6726,17 +6923,18 @@ pg.base.dorm3d_ik_status = {}
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110260] = {
-		ik_camera = "Cam100260",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100260,
-		camera_group = 11025,
-		skin_id = 202202,
-		character_position = "Pos100260",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100260",
+		character_position = "Pos100260",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11025,
+		base = 100260,
 		id = 110260,
 		character_id = 20220,
 		ik_id = {
@@ -6791,17 +6989,18 @@ pg.base.dorm3d_ik_status = {}
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110270] = {
-		ik_camera = "Cam100270",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100270,
-		camera_group = 11025,
-		skin_id = 202202,
-		character_position = "Pos100270",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100270",
+		character_position = "Pos100270",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11025,
+		base = 100270,
 		id = 110270,
 		character_id = 20220,
 		ik_id = {
@@ -6845,17 +7044,18 @@ pg.base.dorm3d_ik_status = {}
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110280] = {
-		ik_camera = "Cam100280",
-		character_action = "TLX_TD_shafa_idle_03",
-		base = 100280,
-		camera_group = 11026,
-		skin_id = 202202,
-		character_position = "Pos100280",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_03",
+		ik_camera = "Cam100280",
+		character_position = "Pos100280",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11026,
+		base = 100280,
 		id = 110280,
 		character_id = 20220,
 		ik_id = {
@@ -6904,17 +7104,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[110251] = {
-		ik_camera = "Cam100251",
-		character_action = "TLX_TD_shafa_idle_02",
-		base = 100251,
-		camera_group = 11027,
-		skin_id = 202202,
-		character_position = "Pos100251",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_02",
+		ik_camera = "Cam100251",
+		character_position = "Pos100251",
+		skin_id = 202202,
 		enter_extra_item = "",
+		camera_group = 11027,
+		base = 100251,
 		id = 110251,
 		character_id = 20220,
 		ik_id = {
@@ -6954,17 +7155,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120110] = {
-		ik_camera = "Cam100110",
-		character_action = "SitH",
-		base = 100110,
-		camera_group = 12010,
-		skin_id = 202203,
-		character_position = "Pos100110",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100110",
+		character_position = "Pos100110",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12010,
+		base = 100110,
 		id = 120110,
 		character_id = 20220,
 		ik_id = {
@@ -7003,17 +7205,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120120] = {
-		ik_camera = "Cam100120",
-		character_action = "SitH",
-		base = 100120,
-		camera_group = 12010,
-		skin_id = 202203,
-		character_position = "Pos100120",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100120",
+		character_position = "Pos100120",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12010,
+		base = 100120,
 		id = 120120,
 		character_id = 20220,
 		ik_id = {
@@ -7042,17 +7245,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120130] = {
-		ik_camera = "Cam100130",
-		character_action = "SitH",
-		base = 100130,
-		camera_group = 12010,
-		skin_id = 202203,
-		character_position = "Pos100130",
 		hide_scene_item = "",
+		character_action = "SitH",
+		ik_camera = "Cam100130",
+		character_position = "Pos100130",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12010,
+		base = 100130,
 		id = 120130,
 		character_id = 20220,
 		ik_id = {
@@ -7100,17 +7304,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120210] = {
-		ik_camera = "Cam100210",
-		character_action = "PayGoToSofaLoop",
-		base = 100210,
-		camera_group = 10020,
-		skin_id = 202203,
-		character_position = "Pos100210",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100210",
+		character_position = "Pos100210",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100210,
 		id = 120210,
 		character_id = 20220,
 		ik_id = {
@@ -7149,17 +7354,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120220] = {
-		ik_camera = "Cam100220",
-		character_action = "PayGoToSofaLoop",
-		base = 100220,
-		camera_group = 10020,
-		skin_id = 202203,
-		character_position = "Pos100220",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100220",
+		character_position = "Pos100220",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100220,
 		id = 120220,
 		character_id = 20220,
 		ik_id = {
@@ -7199,17 +7405,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120230] = {
-		ik_camera = "Cam100230",
-		character_action = "PayGoToSofaLoop",
-		base = 100230,
-		camera_group = 10020,
-		skin_id = 202203,
-		character_position = "Pos100230",
 		hide_scene_item = "",
+		character_action = "PayGoToSofaLoop",
+		ik_camera = "Cam100230",
+		character_position = "Pos100230",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 10020,
+		base = 100230,
 		id = 120230,
 		character_id = 20220,
 		ik_id = {
@@ -7238,17 +7445,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120211] = {
-		ik_camera = "Cam100211",
-		character_action = "zuo_FF_2_hudong_jianbang_1_loop",
-		base = 100211,
-		camera_group = 10021,
-		skin_id = 202203,
-		character_position = "Pos100211",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_jianbang_1_loop",
+		ik_camera = "Cam100211",
+		character_position = "Pos100211",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 10021,
+		base = 100211,
 		id = 120211,
 		character_id = 20220,
 		ik_id = {
@@ -7278,17 +7486,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120221] = {
-		ik_camera = "Cam100221",
-		character_action = "zuo_FF_2_hudong_xiong_1_loop",
-		base = 100221,
-		camera_group = 10022,
-		skin_id = 202203,
-		character_position = "Pos100221",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_xiong_1_loop",
+		ik_camera = "Cam100221",
+		character_position = "Pos100221",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 10022,
+		base = 100221,
 		id = 120221,
 		character_id = 20220,
 		ik_id = {
@@ -7338,17 +7547,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120231] = {
-		ik_camera = "Cam100231",
-		character_action = "zuo_FF_2_hudong_jiao_2_loop",
-		base = 100231,
-		camera_group = 10023,
-		skin_id = 202203,
-		character_position = "Pos100231",
 		hide_scene_item = "",
+		character_action = "zuo_FF_2_hudong_jiao_2_loop",
+		ik_camera = "Cam100231",
+		character_position = "Pos100231",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 10023,
+		base = 100231,
 		id = 120231,
 		character_id = 20220,
 		ik_id = {
@@ -7398,17 +7608,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120310] = {
-		ik_camera = "Cam100310",
-		character_action = "Sit",
-		base = 100310,
-		camera_group = 12030,
-		skin_id = 202203,
-		character_position = "Pos110310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100310",
+		character_position = "Pos110310",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12030,
+		base = 100310,
 		id = 120310,
 		character_id = 20220,
 		ik_id = {
@@ -7446,17 +7657,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120320] = {
-		ik_camera = "Cam100320",
-		character_action = "Sit",
-		base = 100320,
-		camera_group = 12030,
-		skin_id = 202203,
-		character_position = "Pos110310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100320",
+		character_position = "Pos110310",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12030,
+		base = 100320,
 		id = 120320,
 		character_id = 20220,
 		ik_id = {
@@ -7485,17 +7697,18 @@ pg.base.dorm3d_ik_status = {}
 			0.3,
 			0.5
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120330] = {
-		ik_camera = "Cam100330",
-		character_action = "Sit",
-		base = 100330,
-		camera_group = 12030,
-		skin_id = 202203,
-		character_position = "Pos110310",
 		hide_scene_item = "",
+		character_action = "Sit",
+		ik_camera = "Cam100330",
+		character_position = "Pos110310",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12030,
+		base = 100330,
 		id = 120330,
 		character_id = 20220,
 		ik_id = {
@@ -7533,17 +7746,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120410] = {
-		ik_camera = "Cam100410",
-		character_action = "GoToBedL",
-		base = 100410,
-		camera_group = 12040,
-		skin_id = 202203,
-		character_position = "Pos100410",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100410",
+		character_position = "Pos100410",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12040,
+		base = 100410,
 		id = 120410,
 		character_id = 20220,
 		ik_id = {
@@ -7582,17 +7796,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120420] = {
-		ik_camera = "Cam100420",
-		character_action = "GoToBedL",
-		base = 100420,
-		camera_group = 12040,
-		skin_id = 202203,
-		character_position = "Pos100420",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100420",
+		character_position = "Pos100420",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12040,
+		base = 100420,
 		id = 120420,
 		character_id = 20220,
 		ik_id = {
@@ -7621,17 +7836,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120430] = {
-		ik_camera = "Cam100430",
-		character_action = "GoToBedL",
-		base = 100430,
-		camera_group = 12040,
-		skin_id = 202203,
-		character_position = "Pos100430",
 		hide_scene_item = "",
+		character_action = "GoToBedL",
+		ik_camera = "Cam100430",
+		character_position = "Pos100430",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12040,
+		base = 100430,
 		id = 120430,
 		character_id = 20220,
 		ik_id = {
@@ -7669,17 +7885,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120710] = {
-		ik_camera = "Cam100710",
-		character_action = "PayGoToBed",
-		base = 100710,
-		camera_group = 12070,
-		skin_id = 202203,
-		character_position = "Pos100710",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100710",
+		character_position = "Pos100710",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12070,
+		base = 100710,
 		id = 120710,
 		character_id = 20220,
 		ik_id = {
@@ -7728,17 +7945,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120720] = {
-		ik_camera = "Cam100720",
-		character_action = "PayGoToBed",
-		base = 100720,
-		camera_group = 12070,
-		skin_id = 202203,
-		character_position = "Pos100720",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100720",
+		character_position = "Pos100720",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12070,
+		base = 100720,
 		id = 120720,
 		character_id = 20220,
 		ik_id = {
@@ -7772,17 +7990,18 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120730] = {
-		ik_camera = "Cam100730",
-		character_action = "PayGoToBed",
-		base = 100730,
-		camera_group = 12070,
-		skin_id = 202203,
-		character_position = "Pos100730",
 		hide_scene_item = "",
+		character_action = "PayGoToBed",
+		ik_camera = "Cam100730",
+		character_position = "Pos100730",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12070,
+		base = 100730,
 		id = 120730,
 		character_id = 20220,
 		ik_id = {
@@ -7812,19 +8031,20 @@ pg.base.dorm3d_ik_status = {}
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 end)()
 (function ()
 	pg.base.dorm3d_ik_status[120711] = {
-		ik_camera = "Cam100711",
-		character_action = "chuang_beibu_1_idle",
-		base = 100711,
-		camera_group = 12071,
-		skin_id = 202203,
-		character_position = "Pos100711",
 		hide_scene_item = "",
+		character_action = "chuang_beibu_1_idle",
+		ik_camera = "Cam100711",
+		character_position = "Pos100711",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12071,
+		base = 100711,
 		id = 120711,
 		character_id = 20220,
 		ik_id = {
@@ -7863,17 +8083,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120721] = {
-		ik_camera = "Cam100721",
-		character_action = "chuang_2_pigu_2_idle",
-		base = 100721,
-		camera_group = 12072,
-		skin_id = 202203,
-		character_position = "Pos100721",
 		hide_scene_item = "",
+		character_action = "chuang_2_pigu_2_idle",
+		ik_camera = "Cam100721",
+		character_position = "Pos100721",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12072,
+		base = 100721,
 		id = 120721,
 		character_id = 20220,
 		ik_id = {
@@ -7903,17 +8124,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120731] = {
-		ik_camera = "Cam100731",
-		character_action = "chuang_jiao_1_idle",
-		base = 100731,
-		camera_group = 12073,
-		skin_id = 202203,
-		character_position = "Pos100731",
 		hide_scene_item = "",
+		character_action = "chuang_jiao_1_idle",
+		ik_camera = "Cam100731",
+		character_position = "Pos100731",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12073,
+		base = 100731,
 		id = 120731,
 		character_id = 20220,
 		ik_id = {
@@ -7943,17 +8165,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120250] = {
-		ik_camera = "Cam100250",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100250,
-		camera_group = 12025,
-		skin_id = 202203,
-		character_position = "Pos100250",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100250",
+		character_position = "Pos100250",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12025,
+		base = 100250,
 		id = 120250,
 		character_id = 20220,
 		ik_id = {
@@ -7998,17 +8221,18 @@ end)()
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120260] = {
-		ik_camera = "Cam100260",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100260,
-		camera_group = 12025,
-		skin_id = 202203,
-		character_position = "Pos100260",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100260",
+		character_position = "Pos100260",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12025,
+		base = 100260,
 		id = 120260,
 		character_id = 20220,
 		ik_id = {
@@ -8063,17 +8287,18 @@ end)()
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120270] = {
-		ik_camera = "Cam100270",
-		character_action = "TLX_TD_shafa_idle_01",
-		base = 100270,
-		camera_group = 12025,
-		skin_id = 202203,
-		character_position = "Pos100270",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_01",
+		ik_camera = "Cam100270",
+		character_position = "Pos100270",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12025,
+		base = 100270,
 		id = 120270,
 		character_id = 20220,
 		ik_id = {
@@ -8117,17 +8342,18 @@ end)()
 				2001,
 				"XR_TD_shafa_idle_01"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120280] = {
-		ik_camera = "Cam100280",
-		character_action = "TLX_TD_shafa_idle_03",
-		base = 100280,
-		camera_group = 12026,
-		skin_id = 202203,
-		character_position = "Pos100280",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_03",
+		ik_camera = "Cam100280",
+		character_position = "Pos100280",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12026,
+		base = 100280,
 		id = 120280,
 		character_id = 20220,
 		ik_id = {
@@ -8176,17 +8402,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120251] = {
-		ik_camera = "Cam100251",
-		character_action = "TLX_TD_shafa_idle_02",
-		base = 100251,
-		camera_group = 12027,
-		skin_id = 202203,
-		character_position = "Pos100251",
 		hide_scene_item = "",
+		character_action = "TLX_TD_shafa_idle_02",
+		ik_camera = "Cam100251",
+		character_position = "Pos100251",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12027,
+		base = 100251,
 		id = 120251,
 		character_id = 20220,
 		ik_id = {
@@ -8226,16 +8453,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120810] = {
-		ik_camera = "Cam810910",
-		character_action = "bunny_IK_cafe_idle01",
-		base = 120810,
-		camera_group = 12080,
-		skin_id = 202203,
-		character_position = "Pos810910",
 		hide_scene_item = "",
+		character_action = "bunny_IK_cafe_idle01",
+		ik_camera = "Cam810910",
+		character_position = "Pos810910",
+		skin_id = 202203,
+		camera_group = 12080,
+		base = 120810,
 		id = 120810,
 		character_id = 20220,
 		ik_id = {
@@ -8290,17 +8518,18 @@ end)()
 				},
 				"bunny_IK_cafe_idle01_baozhen"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[120820] = {
-		ik_camera = "Cam810920",
-		character_action = "bunny_IK_cafe_idle02",
-		base = 120820,
-		camera_group = 12080,
-		skin_id = 202203,
-		character_position = "Pos810920",
 		hide_scene_item = "",
+		character_action = "bunny_IK_cafe_idle02",
+		ik_camera = "Cam810920",
+		character_position = "Pos810920",
+		skin_id = 202203,
 		enter_extra_item = "",
+		camera_group = 12080,
+		base = 120820,
 		id = 120820,
 		character_id = 20220,
 		ik_id = {
@@ -8338,17 +8567,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200110] = {
-		ik_camera = "Cam200110",
-		character_action = "sofa_sit_idle",
-		base = 200110,
-		camera_group = 20010,
-		skin_id = 302211,
-		character_position = "Pos200110",
 		hide_scene_item = "",
+		character_action = "sofa_sit_idle",
+		ik_camera = "Cam200110",
+		character_position = "Pos200110",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20010,
+		base = 200110,
 		id = 200110,
 		character_id = 30221,
 		ik_id = {
@@ -8400,17 +8630,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200120] = {
-		ik_camera = "Cam200120",
-		character_action = "sofa_sit_idle",
-		base = 200120,
-		camera_group = 20010,
-		skin_id = 302211,
-		character_position = "Pos200120",
 		hide_scene_item = "",
+		character_action = "sofa_sit_idle",
+		ik_camera = "Cam200120",
+		character_position = "Pos200120",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20010,
+		base = 200120,
 		id = 200120,
 		character_id = 30221,
 		ik_id = {
@@ -8462,17 +8693,18 @@ end)()
 			0.3,
 			0.5
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200130] = {
-		ik_camera = "Cam200130",
-		character_action = "sofa_sit_idle",
-		base = 200130,
-		camera_group = 20010,
-		skin_id = 302211,
-		character_position = "Pos200130",
 		hide_scene_item = "",
+		character_action = "sofa_sit_idle",
+		ik_camera = "Cam200130",
+		character_position = "Pos200130",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20010,
+		base = 200130,
 		id = 200130,
 		character_id = 30221,
 		ik_id = {
@@ -8511,17 +8743,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200210] = {
-		ik_camera = "Cam200210",
-		character_action = "bed_lay_idle",
-		base = 200210,
-		camera_group = 20020,
-		skin_id = 302211,
-		character_position = "Pos200210",
 		hide_scene_item = "",
+		character_action = "bed_lay_idle",
+		ik_camera = "Cam200210",
+		character_position = "Pos200210",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20020,
+		base = 200210,
 		id = 200210,
 		character_id = 30221,
 		ik_id = {
@@ -8560,17 +8793,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200220] = {
-		ik_camera = "Cam200220",
-		character_action = "bed_lay_idle",
-		base = 200220,
-		camera_group = 20020,
-		skin_id = 302211,
-		character_position = "Pos200220",
 		hide_scene_item = "",
+		character_action = "bed_lay_idle",
+		ik_camera = "Cam200220",
+		character_position = "Pos200220",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20020,
+		base = 200220,
 		id = 200220,
 		character_id = 30221,
 		ik_id = {
@@ -8600,17 +8834,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200230] = {
-		ik_camera = "Cam200230",
-		character_action = "bed_lay_idle",
-		base = 200230,
-		camera_group = 20020,
-		skin_id = 302211,
-		character_position = "Pos200230",
 		hide_scene_item = "",
+		character_action = "bed_lay_idle",
+		ik_camera = "Cam200230",
+		character_position = "Pos200230",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20020,
+		base = 200230,
 		id = 200230,
 		character_id = 30221,
 		ik_id = {
@@ -8671,16 +8906,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200310] = {
-		ik_camera = "Cam200310",
-		character_action = "table_sit_idle",
-		base = 200310,
-		camera_group = 20030,
-		skin_id = 302211,
-		character_position = "Pos200310",
 		hide_scene_item = "",
+		character_action = "table_sit_idle",
+		ik_camera = "Cam200310",
+		character_position = "Pos200310",
+		skin_id = 302211,
+		camera_group = 20030,
+		base = 200310,
 		id = 200310,
 		character_id = 30221,
 		ik_id = {
@@ -8735,16 +8971,17 @@ end)()
 					-158.771
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200320] = {
-		ik_camera = "Cam200320",
-		character_action = "table_sit_idle",
-		base = 200320,
-		camera_group = 20030,
-		skin_id = 302211,
-		character_position = "Pos200320",
 		hide_scene_item = "",
+		character_action = "table_sit_idle",
+		ik_camera = "Cam200320",
+		character_position = "Pos200320",
+		skin_id = 302211,
+		camera_group = 20030,
+		base = 200320,
 		id = 200320,
 		character_id = 30221,
 		ik_id = {
@@ -8799,16 +9036,17 @@ end)()
 					-158.771
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200330] = {
-		ik_camera = "Cam200330",
-		character_action = "table_sit_idle",
-		base = 200330,
-		camera_group = 20030,
-		skin_id = 302211,
-		character_position = "Pos200330",
 		hide_scene_item = "",
+		character_action = "table_sit_idle",
+		ik_camera = "Cam200330",
+		character_position = "Pos200330",
+		skin_id = 302211,
+		camera_group = 20030,
+		base = 200330,
 		id = 200330,
 		character_id = 30221,
 		ik_id = {
@@ -8876,17 +9114,18 @@ end)()
 					-158.771
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200410] = {
-		ik_camera = "Cam200410",
-		character_action = "ND_IK_FF_chuang_idle_01",
-		base = 200410,
-		camera_group = 20040,
-		skin_id = 302211,
-		character_position = "Pos200410",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_idle_01",
+		ik_camera = "Cam200410",
+		character_position = "Pos200410",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20040,
+		base = 200410,
 		id = 200410,
 		character_id = 30221,
 		ik_id = {
@@ -8926,17 +9165,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200420] = {
-		ik_camera = "Cam200420",
-		character_action = "ND_IK_FF_chuang_idle_01",
-		base = 200420,
-		camera_group = 20040,
-		skin_id = 302211,
-		character_position = "Pos200420",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_idle_01",
+		ik_camera = "Cam200420",
+		character_position = "Pos200420",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20040,
+		base = 200420,
 		id = 200420,
 		character_id = 30221,
 		ik_id = {
@@ -8994,17 +9234,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200430] = {
-		ik_camera = "Cam200430",
-		character_action = "ND_IK_FF_chuang_idle_01",
-		base = 200430,
-		camera_group = 20040,
-		skin_id = 302211,
-		character_position = "Pos200430",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_idle_01",
+		ik_camera = "Cam200430",
+		character_position = "Pos200430",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20040,
+		base = 200430,
 		id = 200430,
 		character_id = 30221,
 		ik_id = {
@@ -9034,17 +9275,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200411] = {
-		ik_camera = "Cam200411",
-		character_action = "ND_IK_FF_chuang_ZJD_idle_01",
-		base = 200411,
-		camera_group = 20041,
-		skin_id = 302211,
-		character_position = "Pos200411",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_ZJD_idle_01",
+		ik_camera = "Cam200411",
+		character_position = "Pos200411",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20041,
+		base = 200411,
 		id = 200411,
 		character_id = 30221,
 		ik_id = {
@@ -9093,17 +9335,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200510] = {
-		ik_camera = "Cam200510",
-		character_action = "ND_TD_beilu_idle_01",
-		base = 200510,
-		camera_group = 20050,
-		skin_id = 302211,
-		character_position = "Pos200510",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_01",
+		ik_camera = "Cam200510",
+		character_position = "Pos200510",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20050,
+		base = 200510,
 		id = 200510,
 		character_id = 30221,
 		ik_id = {
@@ -9158,17 +9401,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_01_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200520] = {
-		ik_camera = "Cam200520",
-		character_action = "ND_TD_beilu_idle_01",
-		base = 200520,
-		camera_group = 20050,
-		skin_id = 302211,
-		character_position = "Pos200520",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_01",
+		ik_camera = "Cam200520",
+		character_position = "Pos200520",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20050,
+		base = 200520,
 		id = 200520,
 		character_id = 30221,
 		ik_id = {
@@ -9213,17 +9457,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_01_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200530] = {
-		ik_camera = "Cam200530",
-		character_action = "ND_TD_beilu_idle_01",
-		base = 200530,
-		camera_group = 20050,
-		skin_id = 302211,
-		character_position = "Pos200530",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_01",
+		ik_camera = "Cam200530",
+		character_position = "Pos200530",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20050,
+		base = 200530,
 		id = 200530,
 		character_id = 30221,
 		ik_id = {
@@ -9276,17 +9521,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_01_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200511] = {
-		ik_camera = "Cam200511",
-		character_action = "ND_TD_beilu_ZJD_idle_02",
-		base = 200511,
-		camera_group = 20051,
-		skin_id = 302211,
-		character_position = "Pos200511",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_ZJD_idle_02",
+		ik_camera = "Cam200511",
+		character_position = "Pos200511",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20051,
+		base = 200511,
 		id = 200511,
 		character_id = 30221,
 		ik_id = {
@@ -9341,17 +9587,18 @@ end)()
 				2002,
 				"ND_TD_beilu_ZJD_idle_02_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200512] = {
-		ik_camera = "Cam200512",
-		character_action = "ND_TD_beilu_ZJD_shou_01-loop",
-		base = 200512,
-		camera_group = 20052,
-		skin_id = 302211,
-		character_position = "Pos200512",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_ZJD_shou_01-loop",
+		ik_camera = "Cam200512",
+		character_position = "Pos200512",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20052,
+		base = 200512,
 		id = 200512,
 		character_id = 30221,
 		ik_id = {
@@ -9396,17 +9643,18 @@ end)()
 				2002,
 				"ND_TD_beilu_ZJD_shou_01_item-loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200522] = {
-		ik_camera = "Cam200522",
-		character_action = "ND_TD_beilu_dafu_01-loop",
-		base = 200522,
-		camera_group = 20053,
-		skin_id = 302211,
-		character_position = "Pos200522",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_dafu_01-loop",
+		ik_camera = "Cam200522",
+		character_position = "Pos200522",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20053,
+		base = 200522,
 		id = 200522,
 		character_id = 30221,
 		ik_id = {
@@ -9451,17 +9699,18 @@ end)()
 				2002,
 				"ND_TD_beilu_dafu_01_item-loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200540] = {
-		ik_camera = "Cam200540",
-		character_action = "ND_TD_beilu_idle_03",
-		base = 200540,
-		camera_group = 20054,
-		skin_id = 302211,
-		character_position = "Pos200540",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_03",
+		ik_camera = "Cam200540",
+		character_position = "Pos200540",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20054,
+		base = 200540,
 		id = 200540,
 		character_id = 30221,
 		ik_id = {
@@ -9514,17 +9763,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_03_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200610] = {
-		ik_camera = "Cam200610",
-		character_action = "ND_FF_IK_zhuozi_idle_01",
-		base = 200610,
-		camera_group = 20061,
-		skin_id = 302211,
-		character_position = "Pos200610",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_idle_01",
+		ik_camera = "Cam200610",
+		character_position = "Pos200610",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20061,
+		base = 200610,
 		id = 200610,
 		character_id = 30221,
 		ik_id = {
@@ -9592,17 +9842,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200620] = {
-		ik_camera = "Cam200620",
-		character_action = "ND_FF_IK_zhuozi_ZJD_loop",
-		base = 200620,
-		camera_group = 20061,
-		skin_id = 302211,
-		character_position = "Pos200620",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_ZJD_loop",
+		ik_camera = "Cam200620",
+		character_position = "Pos200620",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20061,
+		base = 200620,
 		id = 200620,
 		character_id = 30221,
 		ik_id = {
@@ -9689,17 +9940,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200630] = {
-		ik_camera = "Cam200630",
-		character_action = "ND_FF_IK_zhuozi_idle_03",
-		base = 200630,
-		camera_group = 20061,
-		skin_id = 302211,
-		character_position = "Pos200630",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_idle_03",
+		ik_camera = "Cam200630",
+		character_position = "Pos200630",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20061,
+		base = 200630,
 		id = 200630,
 		character_id = 30221,
 		ik_id = {
@@ -9784,17 +10036,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200611] = {
-		ik_camera = "Cam200611",
-		character_action = "ND_FF_IK_zhuozi_idle_02",
-		base = 200611,
-		camera_group = 20062,
-		skin_id = 302211,
-		character_position = "Pos200611",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_idle_02",
+		ik_camera = "Cam200611",
+		character_position = "Pos200611",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20062,
+		base = 200611,
 		id = 200611,
 		character_id = 30221,
 		ik_id = {
@@ -9825,17 +10078,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200621] = {
-		ik_camera = "Cam200621",
-		character_action = "ND_FF_IK_zhuozi_ZJD_xiong_01-loop",
-		base = 200621,
-		camera_group = 20063,
-		skin_id = 302211,
-		character_position = "Pos200621",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_ZJD_xiong_01-loop",
+		ik_camera = "Cam200621",
+		character_position = "Pos200621",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20063,
+		base = 200621,
 		id = 200621,
 		character_id = 30221,
 		ik_id = {
@@ -9866,17 +10120,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[200631] = {
-		ik_camera = "Cam200631",
-		character_action = "ND_FF_IK_zhuozi_ZJD_jiao_01-loop",
-		base = 200631,
-		camera_group = 20064,
-		skin_id = 302211,
-		character_position = "Pos200631",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_ZJD_jiao_01-loop",
+		ik_camera = "Cam200631",
+		character_position = "Pos200631",
+		skin_id = 302211,
 		enter_extra_item = "",
+		camera_group = 20064,
+		base = 200631,
 		id = 200631,
 		character_id = 30221,
 		ik_id = {
@@ -9907,17 +10162,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210110] = {
-		ik_camera = "Cam200110",
-		character_action = "sofa_sit_idle",
-		base = 200110,
-		camera_group = 21010,
-		skin_id = 302212,
-		character_position = "Pos200110",
 		hide_scene_item = "",
+		character_action = "sofa_sit_idle",
+		ik_camera = "Cam200110",
+		character_position = "Pos200110",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21010,
+		base = 200110,
 		id = 210110,
 		character_id = 30221,
 		ik_id = {
@@ -10004,17 +10260,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210120] = {
-		ik_camera = "Cam200120",
-		character_action = "sofa_sit_idle",
-		base = 200120,
-		camera_group = 21010,
-		skin_id = 302212,
-		character_position = "Pos200120",
 		hide_scene_item = "",
+		character_action = "sofa_sit_idle",
+		ik_camera = "Cam200120",
+		character_position = "Pos200120",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21010,
+		base = 200120,
 		id = 210120,
 		character_id = 30221,
 		ik_id = {
@@ -10101,17 +10358,18 @@ end)()
 			0.3,
 			0.5
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210130] = {
-		ik_camera = "Cam200130",
-		character_action = "sofa_sit_idle",
-		base = 200130,
-		camera_group = 21010,
-		skin_id = 302212,
-		character_position = "Pos200130",
 		hide_scene_item = "",
+		character_action = "sofa_sit_idle",
+		ik_camera = "Cam200130",
+		character_position = "Pos200130",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21010,
+		base = 200130,
 		id = 210130,
 		character_id = 30221,
 		ik_id = {
@@ -10198,17 +10456,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210210] = {
-		ik_camera = "Cam200210",
-		character_action = "bed_lay_idle",
-		base = 200210,
-		camera_group = 21020,
-		skin_id = 302212,
-		character_position = "Pos200210",
 		hide_scene_item = "",
+		character_action = "bed_lay_idle",
+		ik_camera = "Cam200210",
+		character_position = "Pos200210",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21020,
+		base = 200210,
 		id = 210210,
 		character_id = 30221,
 		ik_id = {
@@ -10295,17 +10554,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210220] = {
-		ik_camera = "Cam200220",
-		character_action = "bed_lay_idle",
-		base = 200220,
-		camera_group = 21020,
-		skin_id = 302212,
-		character_position = "Pos200220",
 		hide_scene_item = "",
+		character_action = "bed_lay_idle",
+		ik_camera = "Cam200220",
+		character_position = "Pos200220",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21020,
+		base = 200220,
 		id = 210220,
 		character_id = 30221,
 		ik_id = {
@@ -10383,17 +10643,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210230] = {
-		ik_camera = "Cam200230",
-		character_action = "bed_lay_idle",
-		base = 200230,
-		camera_group = 21020,
-		skin_id = 302212,
-		character_position = "Pos200230",
 		hide_scene_item = "",
+		character_action = "bed_lay_idle",
+		ik_camera = "Cam200230",
+		character_position = "Pos200230",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21020,
+		base = 200230,
 		id = 210230,
 		character_id = 30221,
 		ik_id = {
@@ -10489,16 +10750,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210310] = {
-		ik_camera = "Cam200310",
-		character_action = "table_sit_idle",
-		base = 200310,
-		camera_group = 21030,
-		skin_id = 302212,
-		character_position = "Pos200310",
 		hide_scene_item = "",
+		character_action = "table_sit_idle",
+		ik_camera = "Cam200310",
+		character_position = "Pos200310",
+		skin_id = 302212,
+		camera_group = 21030,
+		base = 200310,
 		id = 210310,
 		character_id = 30221,
 		ik_id = {
@@ -10554,16 +10816,17 @@ end)()
 					-158.771
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210320] = {
-		ik_camera = "Cam200320",
-		character_action = "table_sit_idle",
-		base = 200320,
-		camera_group = 21030,
-		skin_id = 302212,
-		character_position = "Pos200320",
 		hide_scene_item = "",
+		character_action = "table_sit_idle",
+		ik_camera = "Cam200320",
+		character_position = "Pos200320",
+		skin_id = 302212,
+		camera_group = 21030,
+		base = 200320,
 		id = 210320,
 		character_id = 30221,
 		ik_id = {
@@ -10666,16 +10929,17 @@ end)()
 					-158.771
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210330] = {
-		ik_camera = "Cam200330",
-		character_action = "table_sit_idle",
-		base = 200330,
-		camera_group = 21030,
-		skin_id = 302212,
-		character_position = "Pos200330",
 		hide_scene_item = "",
+		character_action = "table_sit_idle",
+		ik_camera = "Cam200330",
+		character_position = "Pos200330",
+		skin_id = 302212,
+		camera_group = 21030,
+		base = 200330,
 		id = 210330,
 		character_id = 30221,
 		ik_id = {
@@ -10778,17 +11042,18 @@ end)()
 					-158.771
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210410] = {
-		ik_camera = "Cam200410",
-		character_action = "ND_IK_FF_chuang_idle_01",
-		base = 200410,
-		camera_group = 21040,
-		skin_id = 302212,
-		character_position = "Pos200410",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_idle_01",
+		ik_camera = "Cam200410",
+		character_position = "Pos200410",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21040,
+		base = 200410,
 		id = 210410,
 		character_id = 30221,
 		ik_id = {
@@ -10876,17 +11141,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210420] = {
-		ik_camera = "Cam200420",
-		character_action = "ND_IK_FF_chuang_idle_01",
-		base = 200420,
-		camera_group = 21040,
-		skin_id = 302212,
-		character_position = "Pos200420",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_idle_01",
+		ik_camera = "Cam200420",
+		character_position = "Pos200420",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21040,
+		base = 200420,
 		id = 210420,
 		character_id = 30221,
 		ik_id = {
@@ -10973,17 +11239,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210430] = {
-		ik_camera = "Cam200430",
-		character_action = "ND_IK_FF_chuang_idle_01",
-		base = 200430,
-		camera_group = 21040,
-		skin_id = 302212,
-		character_position = "Pos200430",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_idle_01",
+		ik_camera = "Cam200430",
+		character_position = "Pos200430",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21040,
+		base = 200430,
 		id = 210430,
 		character_id = 30221,
 		ik_id = {
@@ -11061,17 +11328,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210411] = {
-		ik_camera = "Cam200411",
-		character_action = "ND_IK_FF_chuang_ZJD_idle_01",
-		base = 200411,
-		camera_group = 21041,
-		skin_id = 302212,
-		character_position = "Pos200411",
 		hide_scene_item = "",
+		character_action = "ND_IK_FF_chuang_ZJD_idle_01",
+		ik_camera = "Cam200411",
+		character_position = "Pos200411",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21041,
+		base = 200411,
 		id = 210411,
 		character_id = 30221,
 		ik_id = {
@@ -11168,16 +11436,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[215110] = {
-		ik_camera = "Cam210110",
-		character_action = "ND_IK_swim_idle_01",
-		base = 210110,
-		camera_group = 21511,
-		skin_id = 302212,
-		character_position = "Pos210110",
 		hide_scene_item = "",
+		character_action = "ND_IK_swim_idle_01",
+		ik_camera = "Cam210110",
+		character_position = "Pos210110",
+		skin_id = 302212,
+		camera_group = 21511,
+		base = 210110,
 		id = 215110,
 		character_id = 30221,
 		ik_id = {
@@ -11233,17 +11502,18 @@ end)()
 					-212.795
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[215120] = {
-		ik_camera = "Cam210120",
-		character_action = "ND_IK_swim_idle_02",
-		base = 210120,
-		camera_group = 21511,
-		skin_id = 302212,
-		character_position = "Pos210120",
 		hide_scene_item = "",
+		character_action = "ND_IK_swim_idle_02",
+		ik_camera = "Cam210120",
+		character_position = "Pos210120",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21511,
+		base = 210120,
 		id = 215120,
 		character_id = 30221,
 		ik_id = {
@@ -11275,17 +11545,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[215130] = {
-		ik_camera = "Cam210130",
-		character_action = "ND_IK_swim_idle_03",
-		base = 210120,
-		camera_group = 21512,
-		skin_id = 302212,
-		character_position = "Pos210130",
 		hide_scene_item = "",
+		character_action = "ND_IK_swim_idle_03",
+		ik_camera = "Cam210130",
+		character_position = "Pos210130",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21512,
+		base = 210120,
 		id = 215130,
 		character_id = 30221,
 		ik_id = {
@@ -11317,17 +11588,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210510] = {
-		ik_camera = "Cam200510",
-		character_action = "ND_TD_beilu_idle_01",
-		base = 200510,
-		camera_group = 21050,
-		skin_id = 302212,
-		character_position = "Pos200510",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_01",
+		ik_camera = "Cam200510",
+		character_position = "Pos200510",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21050,
+		base = 200510,
 		id = 210510,
 		character_id = 30221,
 		ik_id = {
@@ -11430,17 +11702,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_01_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210520] = {
-		ik_camera = "Cam200520",
-		character_action = "ND_TD_beilu_idle_01",
-		base = 200520,
-		camera_group = 21050,
-		skin_id = 302212,
-		character_position = "Pos200520",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_01",
+		ik_camera = "Cam200520",
+		character_position = "Pos200520",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21050,
+		base = 200520,
 		id = 210520,
 		character_id = 30221,
 		ik_id = {
@@ -11533,17 +11806,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_01_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210530] = {
-		ik_camera = "Cam200530",
-		character_action = "ND_TD_beilu_idle_01",
-		base = 200530,
-		camera_group = 21050,
-		skin_id = 302212,
-		character_position = "Pos200530",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_01",
+		ik_camera = "Cam200530",
+		character_position = "Pos200530",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21050,
+		base = 200530,
 		id = 210530,
 		character_id = 30221,
 		ik_id = {
@@ -11644,17 +11918,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_01_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210511] = {
-		ik_camera = "Cam200511",
-		character_action = "ND_TD_beilu_ZJD_idle_02",
-		base = 200511,
-		camera_group = 21051,
-		skin_id = 302212,
-		character_position = "Pos200511",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_ZJD_idle_02",
+		ik_camera = "Cam200511",
+		character_position = "Pos200511",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21051,
+		base = 200511,
 		id = 210511,
 		character_id = 30221,
 		ik_id = {
@@ -11757,17 +12032,18 @@ end)()
 				2002,
 				"ND_TD_beilu_ZJD_idle_02_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210512] = {
-		ik_camera = "Cam200512",
-		character_action = "ND_TD_beilu_ZJD_shou_01-loop",
-		base = 200512,
-		camera_group = 21052,
-		skin_id = 302212,
-		character_position = "Pos200512",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_ZJD_shou_01-loop",
+		ik_camera = "Cam200512",
+		character_position = "Pos200512",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21052,
+		base = 200512,
 		id = 210512,
 		character_id = 30221,
 		ik_id = {
@@ -11860,17 +12136,18 @@ end)()
 				2002,
 				"ND_TD_beilu_ZJD_shou_01_item-loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210522] = {
-		ik_camera = "Cam200522",
-		character_action = "ND_TD_beilu_dafu_01-loop",
-		base = 200522,
-		camera_group = 21053,
-		skin_id = 302212,
-		character_position = "Pos200522",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_dafu_01-loop",
+		ik_camera = "Cam200522",
+		character_position = "Pos200522",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21053,
+		base = 200522,
 		id = 210522,
 		character_id = 30221,
 		ik_id = {
@@ -11963,17 +12240,18 @@ end)()
 				2002,
 				"ND_TD_beilu_dafu_01_item-loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210540] = {
-		ik_camera = "Cam200540",
-		character_action = "ND_TD_beilu_idle_03",
-		base = 200540,
-		camera_group = 21054,
-		skin_id = 302212,
-		character_position = "Pos200540",
 		hide_scene_item = "",
+		character_action = "ND_TD_beilu_idle_03",
+		ik_camera = "Cam200540",
+		character_position = "Pos200540",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21054,
+		base = 200540,
 		id = 210540,
 		character_id = 30221,
 		ik_id = {
@@ -12074,17 +12352,18 @@ end)()
 				2002,
 				"ND_TD_beilu_idle_03_item"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210610] = {
-		ik_camera = "Cam200610",
-		character_action = "ND_FF_IK_zhuozi_idle_01",
-		base = 200610,
-		camera_group = 21061,
-		skin_id = 302212,
-		character_position = "Pos200610",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_idle_01",
+		ik_camera = "Cam200610",
+		character_position = "Pos200610",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21061,
+		base = 200610,
 		id = 210610,
 		character_id = 30221,
 		ik_id = {
@@ -12163,17 +12442,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210620] = {
-		ik_camera = "Cam200620",
-		character_action = "ND_FF_IK_zhuozi_ZJD_loop",
-		base = 200620,
-		camera_group = 21061,
-		skin_id = 302212,
-		character_position = "Pos200620",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_ZJD_loop",
+		ik_camera = "Cam200620",
+		character_position = "Pos200620",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21061,
+		base = 200620,
 		id = 210620,
 		character_id = 30221,
 		ik_id = {
@@ -12271,17 +12551,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210630] = {
-		ik_camera = "Cam200630",
-		character_action = "ND_FF_IK_zhuozi_idle_03",
-		base = 200630,
-		camera_group = 21061,
-		skin_id = 302212,
-		character_position = "Pos200630",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_idle_03",
+		ik_camera = "Cam200630",
+		character_position = "Pos200630",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21061,
+		base = 200630,
 		id = 210630,
 		character_id = 30221,
 		ik_id = {
@@ -12377,17 +12658,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210611] = {
-		ik_camera = "Cam200611",
-		character_action = "ND_FF_IK_zhuozi_idle_02",
-		base = 200611,
-		camera_group = 21062,
-		skin_id = 302212,
-		character_position = "Pos200611",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_idle_02",
+		ik_camera = "Cam200611",
+		character_position = "Pos200611",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21062,
+		base = 200611,
 		id = 210611,
 		character_id = 30221,
 		ik_id = {
@@ -12466,17 +12748,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210621] = {
-		ik_camera = "Cam200621",
-		character_action = "ND_FF_IK_zhuozi_ZJD_xiong_01-loop",
-		base = 200621,
-		camera_group = 21063,
-		skin_id = 302212,
-		character_position = "Pos200621",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_ZJD_xiong_01-loop",
+		ik_camera = "Cam200621",
+		character_position = "Pos200621",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21063,
+		base = 200621,
 		id = 210621,
 		character_id = 30221,
 		ik_id = {
@@ -12555,17 +12838,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[210631] = {
-		ik_camera = "Cam200631",
-		character_action = "ND_FF_IK_zhuozi_ZJD_jiao_01-loop",
-		base = 200631,
-		camera_group = 21064,
-		skin_id = 302212,
-		character_position = "Pos200631",
 		hide_scene_item = "",
+		character_action = "ND_FF_IK_zhuozi_ZJD_jiao_01-loop",
+		ik_camera = "Cam200631",
+		character_position = "Pos200631",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 21064,
+		base = 200631,
 		id = 210631,
 		character_id = 30221,
 		ik_id = {
@@ -12644,16 +12928,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[299991] = {
-		ik_camera = "Cam299991",
-		character_action = "ND_liwu_01_01-loop",
-		base = 299991,
-		camera_group = 29991,
-		skin_id = 302211,
-		character_position = "Pos299991",
 		hide_scene_item = "",
+		character_action = "ND_liwu_01_01-loop",
+		ik_camera = "Cam299991",
+		character_position = "Pos299991",
+		skin_id = 302211,
+		camera_group = 29991,
+		base = 299991,
 		id = 299991,
 		character_id = 30221,
 		ik_id = {
@@ -12707,16 +12992,17 @@ end)()
 					0
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[299992] = {
-		ik_camera = "Cam299992",
-		character_action = "ND_liwu_01_03-loop",
-		base = 299992,
-		camera_group = 29992,
-		skin_id = 302211,
-		character_position = "Pos299992",
 		hide_scene_item = "",
+		character_action = "ND_liwu_01_03-loop",
+		ik_camera = "Cam299992",
+		character_position = "Pos299992",
+		skin_id = 302211,
+		camera_group = 29992,
+		base = 299992,
 		id = 299992,
 		character_id = 30221,
 		ik_id = {
@@ -12776,17 +13062,18 @@ end)()
 					-512.824
 				}
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[299993] = {
-		ik_camera = "Cam299992",
-		character_action = "ND_FFliwu_2_03-1-loop",
-		base = 299993,
-		camera_group = 29993,
-		skin_id = 302212,
-		character_position = "Pos299992",
 		hide_scene_item = "",
+		character_action = "ND_FFliwu_2_03-1-loop",
+		ik_camera = "Cam299992",
+		character_position = "Pos299992",
+		skin_id = 302212,
 		enter_extra_item = "",
+		camera_group = 29993,
+		base = 299993,
 		id = 299993,
 		character_id = 30221,
 		ik_id = {
@@ -12837,17 +13124,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300110] = {
-		ik_camera = "Cam300110",
-		character_action = "ab_chuang_idle_01",
-		base = 300110,
-		camera_group = 30011,
-		skin_id = 199031,
-		character_position = "Pos300110",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam300110",
+		character_position = "Pos300110",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30011,
+		base = 300110,
 		id = 300110,
 		character_id = 19903,
 		ik_id = {
@@ -12887,17 +13175,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300111] = {
-		ik_camera = "Cam300111",
-		character_action = "ab_chuang_idle_01",
-		base = 300111,
-		camera_group = 30011,
-		skin_id = 199031,
-		character_position = "Pos300111",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam300111",
+		character_position = "Pos300111",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30011,
+		base = 300111,
 		id = 300111,
 		character_id = 19903,
 		ik_id = {
@@ -12928,17 +13217,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300112] = {
-		ik_camera = "Cam300112",
-		character_action = "ab_chuang_idle_01",
-		base = 300112,
-		camera_group = 30011,
-		skin_id = 199031,
-		character_position = "Pos300112",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam300112",
+		character_position = "Pos300112",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30011,
+		base = 300112,
 		id = 300112,
 		character_id = 19903,
 		ik_id = {
@@ -12978,17 +13268,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300210] = {
-		ik_camera = "Cam300210",
-		character_action = "ab_shafa_idle_01",
-		base = 300210,
-		camera_group = 30012,
-		skin_id = 199031,
-		character_position = "Pos300210",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam300210",
+		character_position = "Pos300210",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30012,
+		base = 300210,
 		id = 300210,
 		character_id = 19903,
 		ik_id = {
@@ -13028,17 +13319,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300211] = {
-		ik_camera = "Cam300211",
-		character_action = "ab_shafa_idle_01",
-		base = 300211,
-		camera_group = 30012,
-		skin_id = 199031,
-		character_position = "Pos300211",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam300211",
+		character_position = "Pos300211",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30012,
+		base = 300211,
 		id = 300211,
 		character_id = 19903,
 		ik_id = {
@@ -13078,17 +13370,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300212] = {
-		ik_camera = "Cam300212",
-		character_action = "ab_shafa_idle_01",
-		base = 300212,
-		camera_group = 30012,
-		skin_id = 199031,
-		character_position = "Pos300212",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam300212",
+		character_position = "Pos300212",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30012,
+		base = 300212,
 		id = 300212,
 		character_id = 19903,
 		ik_id = {
@@ -13119,17 +13412,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300310] = {
-		ik_camera = "Cam300310",
-		character_action = "ab_ditan_idle_01",
-		base = 300310,
-		camera_group = 30013,
-		skin_id = 199031,
-		character_position = "Pos300310",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam300310",
+		character_position = "Pos300310",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30013,
+		base = 300310,
 		id = 300310,
 		character_id = 19903,
 		ik_id = {
@@ -13169,17 +13463,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300311] = {
-		ik_camera = "Cam300311",
-		character_action = "ab_ditan_idle_01",
-		base = 300311,
-		camera_group = 30013,
-		skin_id = 199031,
-		character_position = "Pos300311",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam300311",
+		character_position = "Pos300311",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30013,
+		base = 300311,
 		id = 300311,
 		character_id = 19903,
 		ik_id = {
@@ -13219,17 +13514,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300312] = {
-		ik_camera = "Cam300312",
-		character_action = "ab_ditan_idle_01",
-		base = 300312,
-		camera_group = 30013,
-		skin_id = 199031,
-		character_position = "Pos300312",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam300312",
+		character_position = "Pos300312",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30013,
+		base = 300312,
 		id = 300312,
 		character_id = 19903,
 		ik_id = {
@@ -13269,17 +13565,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300410] = {
-		ik_camera = "Cam300410",
-		character_action = "ab_FF_ditan_1_idle_1",
-		base = 300410,
-		camera_group = 30014,
-		skin_id = 199031,
-		character_position = "Pos300410",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_1_idle_1",
+		ik_camera = "Cam300410",
+		character_position = "Pos300410",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30014,
+		base = 300410,
 		id = 300410,
 		character_id = 19903,
 		ik_id = {
@@ -13324,17 +13621,18 @@ end)()
 				2003,
 				"ab_FF_ditan_1_xiong_01_JM_loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300411] = {
-		ik_camera = "Cam300411",
-		character_action = "ab_FF_ditan_1_idle_1",
-		base = 300411,
-		camera_group = 30014,
-		skin_id = 199031,
-		character_position = "Pos300411",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_1_idle_1",
+		ik_camera = "Cam300411",
+		character_position = "Pos300411",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30014,
+		base = 300411,
 		id = 300411,
 		character_id = 19903,
 		ik_id = {
@@ -13379,17 +13677,18 @@ end)()
 				2003,
 				"ab_FF_ditan_1_xiong_01_JM_loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300412] = {
-		ik_camera = "Cam300412",
-		character_action = "ab_FF_ditan_2_idle_1",
-		base = 300412,
-		camera_group = 30014,
-		skin_id = 199031,
-		character_position = "Pos300412",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_2_idle_1",
+		ik_camera = "Cam300412",
+		character_position = "Pos300412",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30014,
+		base = 300412,
 		id = 300412,
 		character_id = 19903,
 		ik_id = {
@@ -13429,17 +13728,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300510] = {
-		ik_camera = "Cam300510",
-		character_action = "ab_FF_chuang_1_idle_01",
-		base = 300510,
-		camera_group = 30051,
-		skin_id = 199031,
-		character_position = "Pos300510",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_1_idle_01",
+		ik_camera = "Cam300510",
+		character_position = "Pos300510",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30051,
+		base = 300510,
 		id = 300510,
 		character_id = 19903,
 		ik_id = {
@@ -13479,17 +13779,18 @@ end)()
 			0,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300511] = {
-		ik_camera = "Cam300511",
-		character_action = "ab_FF_chuang_1_idle_01",
-		base = 300511,
-		camera_group = 30051,
-		skin_id = 199031,
-		character_position = "Pos300511",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_1_idle_01",
+		ik_camera = "Cam300511",
+		character_position = "Pos300511",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30051,
+		base = 300511,
 		id = 300511,
 		character_id = 19903,
 		ik_id = {
@@ -13520,17 +13821,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300512] = {
-		ik_camera = "Cam300512",
-		character_action = "ab_FF_chuang_2_idle_01",
-		base = 300512,
-		camera_group = 30051,
-		skin_id = 199031,
-		character_position = "Pos300512",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_2_idle_01",
+		ik_camera = "Cam300512",
+		character_position = "Pos300512",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30051,
+		base = 300512,
 		id = 300512,
 		character_id = 19903,
 		ik_id = {
@@ -13580,17 +13882,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300513] = {
-		ik_camera = "Cam300513",
-		character_action = "ab_FF_chuang_2_xiong_01-loop",
-		base = 300513,
-		camera_group = 30052,
-		skin_id = 199031,
-		character_position = "Pos300513",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_2_xiong_01-loop",
+		ik_camera = "Cam300513",
+		character_position = "Pos300513",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30052,
+		base = 300513,
 		id = 300513,
 		character_id = 19903,
 		ik_id = {
@@ -13632,17 +13935,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300710] = {
-		ik_camera = "Cam300710",
-		character_action = "ab_TD_bed_idle01",
-		base = 300710,
-		camera_group = 30070,
-		skin_id = 199031,
-		character_position = "Pos300710",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle01",
+		ik_camera = "Cam300710",
+		character_position = "Pos300710",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30070,
+		base = 300710,
 		id = 300710,
 		character_id = 19903,
 		ik_id = {
@@ -13782,17 +14086,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle01_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300720] = {
-		ik_camera = "Cam300720",
-		character_action = "ab_TD_bed_idle02",
-		base = 300720,
-		camera_group = 30070,
-		skin_id = 199031,
-		character_position = "Pos300720",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle02",
+		ik_camera = "Cam300720",
+		character_position = "Pos300720",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30070,
+		base = 300720,
 		id = 300720,
 		character_id = 19903,
 		ik_id = {
@@ -13941,17 +14246,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle02_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300730] = {
-		ik_camera = "Cam300730",
-		character_action = "ab_TD_bed_idle02",
-		base = 300730,
-		camera_group = 30070,
-		skin_id = 199031,
-		character_position = "Pos300730",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle02",
+		ik_camera = "Cam300730",
+		character_position = "Pos300730",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30070,
+		base = 300730,
 		id = 300730,
 		character_id = 19903,
 		ik_id = {
@@ -14091,17 +14397,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle02_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[300740] = {
-		ik_camera = "Cam300740",
-		character_action = "ab_TD_bed_idle03",
-		base = 300740,
-		camera_group = 30070,
-		skin_id = 199031,
-		character_position = "Pos300740",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle03",
+		ik_camera = "Cam300740",
+		character_position = "Pos300740",
+		skin_id = 199031,
 		enter_extra_item = "",
+		camera_group = 30070,
+		base = 300740,
 		id = 300740,
 		character_id = 19903,
 		ik_id = {
@@ -14250,17 +14557,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle03_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310110] = {
-		ik_camera = "Cam310110",
-		character_action = "ab_chuang_idle_01",
-		base = 300110,
-		camera_group = 30011,
-		skin_id = 199032,
-		character_position = "Pos310110",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam310110",
+		character_position = "Pos310110",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30011,
+		base = 300110,
 		id = 310110,
 		character_id = 19903,
 		ik_id = {
@@ -14366,17 +14674,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310111] = {
-		ik_camera = "Cam310111",
-		character_action = "ab_chuang_idle_01",
-		base = 300111,
-		camera_group = 30011,
-		skin_id = 199032,
-		character_position = "Pos310111",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam310111",
+		character_position = "Pos310111",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30011,
+		base = 300111,
 		id = 310111,
 		character_id = 19903,
 		ik_id = {
@@ -14473,17 +14782,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310112] = {
-		ik_camera = "Cam310112",
-		character_action = "ab_chuang_idle_01",
-		base = 300112,
-		camera_group = 30011,
-		skin_id = 199032,
-		character_position = "Pos310112",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam310112",
+		character_position = "Pos310112",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30011,
+		base = 300112,
 		id = 310112,
 		character_id = 19903,
 		ik_id = {
@@ -14589,17 +14899,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310210] = {
-		ik_camera = "Cam310210",
-		character_action = "ab_shafa_idle_01",
-		base = 300210,
-		camera_group = 30012,
-		skin_id = 199032,
-		character_position = "Pos310210",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam310210",
+		character_position = "Pos310210",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30012,
+		base = 300210,
 		id = 310210,
 		character_id = 19903,
 		ik_id = {
@@ -14705,17 +15016,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310211] = {
-		ik_camera = "Cam310211",
-		character_action = "ab_shafa_idle_01",
-		base = 300211,
-		camera_group = 30012,
-		skin_id = 199032,
-		character_position = "Pos310211",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam310211",
+		character_position = "Pos310211",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30012,
+		base = 300211,
 		id = 310211,
 		character_id = 19903,
 		ik_id = {
@@ -14821,17 +15133,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310212] = {
-		ik_camera = "Cam310212",
-		character_action = "ab_shafa_idle_01",
-		base = 300212,
-		camera_group = 30012,
-		skin_id = 199032,
-		character_position = "Pos310212",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam310212",
+		character_position = "Pos310212",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30012,
+		base = 300212,
 		id = 310212,
 		character_id = 19903,
 		ik_id = {
@@ -14928,17 +15241,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310310] = {
-		ik_camera = "Cam310310",
-		character_action = "ab_ditan_idle_01",
-		base = 300310,
-		camera_group = 30013,
-		skin_id = 199032,
-		character_position = "Pos310310",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam310310",
+		character_position = "Pos310310",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30013,
+		base = 300310,
 		id = 310310,
 		character_id = 19903,
 		ik_id = {
@@ -15044,17 +15358,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310311] = {
-		ik_camera = "Cam310311",
-		character_action = "ab_ditan_idle_01",
-		base = 300311,
-		camera_group = 30013,
-		skin_id = 199032,
-		character_position = "Pos310311",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam310311",
+		character_position = "Pos310311",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30013,
+		base = 300311,
 		id = 310311,
 		character_id = 19903,
 		ik_id = {
@@ -15160,17 +15475,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310312] = {
-		ik_camera = "Cam310312",
-		character_action = "ab_ditan_idle_01",
-		base = 300312,
-		camera_group = 30013,
-		skin_id = 199032,
-		character_position = "Pos310312",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam310312",
+		character_position = "Pos310312",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30013,
+		base = 300312,
 		id = 310312,
 		character_id = 19903,
 		ik_id = {
@@ -15276,17 +15592,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310410] = {
-		ik_camera = "Cam310410",
-		character_action = "ab_FF_ditan_1_idle_1",
-		base = 300410,
-		camera_group = 30014,
-		skin_id = 199032,
-		character_position = "Pos310410",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_1_idle_1",
+		ik_camera = "Cam310410",
+		character_position = "Pos310410",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30014,
+		base = 300410,
 		id = 310410,
 		character_id = 19903,
 		ik_id = {
@@ -15397,17 +15714,18 @@ end)()
 				2003,
 				"ab_FF_ditan_1_xiong_01_JM_loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310411] = {
-		ik_camera = "Cam310411",
-		character_action = "ab_FF_ditan_1_idle_1",
-		base = 300411,
-		camera_group = 30014,
-		skin_id = 199032,
-		character_position = "Pos310411",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_1_idle_1",
+		ik_camera = "Cam310411",
+		character_position = "Pos310411",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30014,
+		base = 300411,
 		id = 310411,
 		character_id = 19903,
 		ik_id = {
@@ -15518,17 +15836,18 @@ end)()
 				2003,
 				"ab_FF_ditan_1_xiong_01_JM_loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310412] = {
-		ik_camera = "Cam310412",
-		character_action = "ab_FF_ditan_2_idle_1",
-		base = 300412,
-		camera_group = 30014,
-		skin_id = 199032,
-		character_position = "Pos310412",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_2_idle_1",
+		ik_camera = "Cam310412",
+		character_position = "Pos310412",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30014,
+		base = 300412,
 		id = 310412,
 		character_id = 19903,
 		ik_id = {
@@ -15634,19 +15953,20 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 end)()
 (function ()
 	pg.base.dorm3d_ik_status[310510] = {
-		ik_camera = "Cam310510",
-		character_action = "ab_FF_chuang_1_idle_01",
-		base = 300510,
-		camera_group = 31051,
-		skin_id = 199032,
-		character_position = "Pos310510",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_1_idle_01",
+		ik_camera = "Cam310510",
+		character_position = "Pos310510",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31051,
+		base = 300510,
 		id = 310510,
 		character_id = 19903,
 		ik_id = {
@@ -15752,17 +16072,18 @@ end)()
 			0,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310511] = {
-		ik_camera = "Cam310511",
-		character_action = "ab_FF_chuang_1_idle_01",
-		base = 300511,
-		camera_group = 31051,
-		skin_id = 199032,
-		character_position = "Pos310511",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_1_idle_01",
+		ik_camera = "Cam310511",
+		character_position = "Pos310511",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31051,
+		base = 300511,
 		id = 310511,
 		character_id = 19903,
 		ik_id = {
@@ -15859,17 +16180,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310512] = {
-		ik_camera = "Cam310512",
-		character_action = "ab_FF_chuang_2_idle_01",
-		base = 300512,
-		camera_group = 31051,
-		skin_id = 199032,
-		character_position = "Pos310512",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_2_idle_01",
+		ik_camera = "Cam310512",
+		character_position = "Pos310512",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31051,
+		base = 300512,
 		id = 310512,
 		character_id = 19903,
 		ik_id = {
@@ -15985,17 +16307,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310513] = {
-		ik_camera = "Cam310513",
-		character_action = "ab_FF_chuang_2_xiong_01-loop",
-		base = 300513,
-		camera_group = 31052,
-		skin_id = 199032,
-		character_position = "Pos310513",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_2_xiong_01-loop",
+		ik_camera = "Cam310513",
+		character_position = "Pos310513",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31052,
+		base = 300513,
 		id = 310513,
 		character_id = 19903,
 		ik_id = {
@@ -16103,17 +16426,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310710] = {
-		ik_camera = "Cam310710",
-		character_action = "ab_TD_bed_idle01",
-		base = 300710,
-		camera_group = 31070,
-		skin_id = 199032,
-		character_position = "Pos310710",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle01",
+		ik_camera = "Cam310710",
+		character_position = "Pos310710",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31070,
+		base = 300710,
 		id = 310710,
 		character_id = 19903,
 		ik_id = {
@@ -16243,17 +16567,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle01_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310720] = {
-		ik_camera = "Cam310720",
-		character_action = "ab_TD_bed_idle02",
-		base = 300720,
-		camera_group = 31070,
-		skin_id = 199032,
-		character_position = "Pos310720",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle02",
+		ik_camera = "Cam310720",
+		character_position = "Pos310720",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31070,
+		base = 300720,
 		id = 310720,
 		character_id = 19903,
 		ik_id = {
@@ -16392,17 +16717,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle02_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310730] = {
-		ik_camera = "Cam310730",
-		character_action = "ab_TD_bed_idle02",
-		base = 300730,
-		camera_group = 31070,
-		skin_id = 199032,
-		character_position = "Pos310730",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle02",
+		ik_camera = "Cam310730",
+		character_position = "Pos310730",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31070,
+		base = 300730,
 		id = 310730,
 		character_id = 19903,
 		ik_id = {
@@ -16533,17 +16859,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle02_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310740] = {
-		ik_camera = "Cam310740",
-		character_action = "ab_TD_bed_idle03",
-		base = 300740,
-		camera_group = 31070,
-		skin_id = 199032,
-		character_position = "Pos310740",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle03",
+		ik_camera = "Cam310740",
+		character_position = "Pos310740",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 31070,
+		base = 300740,
 		id = 310740,
 		character_id = 19903,
 		ik_id = {
@@ -16683,17 +17010,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle03_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320110] = {
-		ik_camera = "Cam300110",
-		character_action = "ab_chuang_idle_01",
-		base = 300110,
-		camera_group = 32011,
-		skin_id = 199033,
-		character_position = "Pos300110",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam300110",
+		character_position = "Pos300110",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32011,
+		base = 300110,
 		id = 320110,
 		character_id = 19903,
 		ik_id = {
@@ -16733,17 +17061,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320111] = {
-		ik_camera = "Cam300111",
-		character_action = "ab_chuang_idle_01",
-		base = 300111,
-		camera_group = 32011,
-		skin_id = 199033,
-		character_position = "Pos300111",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam300111",
+		character_position = "Pos300111",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32011,
+		base = 300111,
 		id = 320111,
 		character_id = 19903,
 		ik_id = {
@@ -16774,17 +17103,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320112] = {
-		ik_camera = "Cam300112",
-		character_action = "ab_chuang_idle_01",
-		base = 300112,
-		camera_group = 32011,
-		skin_id = 199033,
-		character_position = "Pos300112",
 		hide_scene_item = "",
+		character_action = "ab_chuang_idle_01",
+		ik_camera = "Cam300112",
+		character_position = "Pos300112",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32011,
+		base = 300112,
 		id = 320112,
 		character_id = 19903,
 		ik_id = {
@@ -16824,17 +17154,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320210] = {
-		ik_camera = "Cam300210",
-		character_action = "ab_shafa_idle_01",
-		base = 300210,
-		camera_group = 32012,
-		skin_id = 199033,
-		character_position = "Pos300210",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam300210",
+		character_position = "Pos300210",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32012,
+		base = 300210,
 		id = 320210,
 		character_id = 19903,
 		ik_id = {
@@ -16874,17 +17205,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320211] = {
-		ik_camera = "Cam300211",
-		character_action = "ab_shafa_idle_01",
-		base = 300211,
-		camera_group = 32012,
-		skin_id = 199033,
-		character_position = "Pos300211",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam300211",
+		character_position = "Pos300211",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32012,
+		base = 300211,
 		id = 320211,
 		character_id = 19903,
 		ik_id = {
@@ -16924,17 +17256,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320212] = {
-		ik_camera = "Cam300212",
-		character_action = "ab_shafa_idle_01",
-		base = 300212,
-		camera_group = 32012,
-		skin_id = 199033,
-		character_position = "Pos300212",
 		hide_scene_item = "",
+		character_action = "ab_shafa_idle_01",
+		ik_camera = "Cam300212",
+		character_position = "Pos300212",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32012,
+		base = 300212,
 		id = 320212,
 		character_id = 19903,
 		ik_id = {
@@ -16965,17 +17298,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320310] = {
-		ik_camera = "Cam300310",
-		character_action = "ab_ditan_idle_01",
-		base = 300310,
-		camera_group = 32013,
-		skin_id = 199033,
-		character_position = "Pos300310",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam300310",
+		character_position = "Pos300310",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32013,
+		base = 300310,
 		id = 320310,
 		character_id = 19903,
 		ik_id = {
@@ -17015,17 +17349,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320311] = {
-		ik_camera = "Cam300311",
-		character_action = "ab_ditan_idle_01",
-		base = 300311,
-		camera_group = 32013,
-		skin_id = 199033,
-		character_position = "Pos300311",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam300311",
+		character_position = "Pos300311",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32013,
+		base = 300311,
 		id = 320311,
 		character_id = 19903,
 		ik_id = {
@@ -17065,17 +17400,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320312] = {
-		ik_camera = "Cam300312",
-		character_action = "ab_ditan_idle_01",
-		base = 300312,
-		camera_group = 32013,
-		skin_id = 199033,
-		character_position = "Pos300312",
 		hide_scene_item = "",
+		character_action = "ab_ditan_idle_01",
+		ik_camera = "Cam300312",
+		character_position = "Pos300312",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32013,
+		base = 300312,
 		id = 320312,
 		character_id = 19903,
 		ik_id = {
@@ -17115,17 +17451,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320410] = {
-		ik_camera = "Cam300410",
-		character_action = "ab_FF_ditan_1_idle_1",
-		base = 300410,
-		camera_group = 32014,
-		skin_id = 199033,
-		character_position = "Pos300410",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_1_idle_1",
+		ik_camera = "Cam300410",
+		character_position = "Pos300410",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32014,
+		base = 300410,
 		id = 320410,
 		character_id = 19903,
 		ik_id = {
@@ -17170,17 +17507,18 @@ end)()
 				2003,
 				"ab_FF_ditan_1_xiong_01_JM_loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320411] = {
-		ik_camera = "Cam300411",
-		character_action = "ab_FF_ditan_1_idle_1",
-		base = 300411,
-		camera_group = 32014,
-		skin_id = 199033,
-		character_position = "Pos300411",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_1_idle_1",
+		ik_camera = "Cam300411",
+		character_position = "Pos300411",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32014,
+		base = 300411,
 		id = 320411,
 		character_id = 19903,
 		ik_id = {
@@ -17225,17 +17563,18 @@ end)()
 				2003,
 				"ab_FF_ditan_1_xiong_01_JM_loop"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320412] = {
-		ik_camera = "Cam300412",
-		character_action = "ab_FF_ditan_2_idle_1",
-		base = 300412,
-		camera_group = 32014,
-		skin_id = 199033,
-		character_position = "Pos300412",
 		hide_scene_item = "",
+		character_action = "ab_FF_ditan_2_idle_1",
+		ik_camera = "Cam300412",
+		character_position = "Pos300412",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32014,
+		base = 300412,
 		id = 320412,
 		character_id = 19903,
 		ik_id = {
@@ -17275,17 +17614,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320510] = {
-		ik_camera = "Cam300510",
-		character_action = "ab_FF_chuang_1_idle_01",
-		base = 300510,
-		camera_group = 32051,
-		skin_id = 199033,
-		character_position = "Pos300510",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_1_idle_01",
+		ik_camera = "Cam300510",
+		character_position = "Pos300510",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32051,
+		base = 300510,
 		id = 320510,
 		character_id = 19903,
 		ik_id = {
@@ -17325,17 +17665,18 @@ end)()
 			0,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320511] = {
-		ik_camera = "Cam300511",
-		character_action = "ab_FF_chuang_1_idle_01",
-		base = 300511,
-		camera_group = 32051,
-		skin_id = 199033,
-		character_position = "Pos300511",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_1_idle_01",
+		ik_camera = "Cam300511",
+		character_position = "Pos300511",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32051,
+		base = 300511,
 		id = 320511,
 		character_id = 19903,
 		ik_id = {
@@ -17366,17 +17707,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320512] = {
-		ik_camera = "Cam300512",
-		character_action = "ab_FF_chuang_2_idle_01",
-		base = 300512,
-		camera_group = 32051,
-		skin_id = 199033,
-		character_position = "Pos300512",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_2_idle_01",
+		ik_camera = "Cam300512",
+		character_position = "Pos300512",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32051,
+		base = 300512,
 		id = 320512,
 		character_id = 19903,
 		ik_id = {
@@ -17426,17 +17768,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320513] = {
-		ik_camera = "Cam300513",
-		character_action = "ab_FF_chuang_2_xiong_01-loop",
-		base = 300513,
-		camera_group = 32052,
-		skin_id = 199033,
-		character_position = "Pos300513",
 		hide_scene_item = "",
+		character_action = "ab_FF_chuang_2_xiong_01-loop",
+		ik_camera = "Cam300513",
+		character_position = "Pos300513",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32052,
+		base = 300513,
 		id = 320513,
 		character_id = 19903,
 		ik_id = {
@@ -17478,16 +17821,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320610] = {
-		ik_camera = "Cam300610",
-		character_action = "ab_FF_shafa_idle01",
-		base = 300610,
-		camera_group = 32061,
-		skin_id = 199033,
-		character_position = "Pos300610",
 		hide_scene_item = "",
+		character_action = "ab_FF_shafa_idle01",
+		ik_camera = "Cam300610",
+		character_position = "Pos300610",
+		skin_id = 199033,
+		camera_group = 32061,
+		base = 300610,
 		id = 320610,
 		character_id = 19903,
 		ik_id = {
@@ -17626,16 +17970,17 @@ end)()
 				},
 				"ab_FF_shafa_idle01_M"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320620] = {
-		ik_camera = "Cam300620",
-		character_action = "ab_FF_shafa_idle01",
-		base = 300620,
-		camera_group = 32061,
-		skin_id = 199033,
-		character_position = "Pos300620",
 		hide_scene_item = "",
+		character_action = "ab_FF_shafa_idle01",
+		ik_camera = "Cam300620",
+		character_position = "Pos300620",
+		skin_id = 199033,
+		camera_group = 32061,
+		base = 300620,
 		id = 320620,
 		character_id = 19903,
 		ik_id = {
@@ -17774,17 +18119,18 @@ end)()
 				},
 				"ab_FF_shafa_idle01_M"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320630] = {
-		ik_camera = "Cam300630",
-		character_action = "ab_FF_shafa_idle02",
-		base = 300630,
-		camera_group = 32061,
-		skin_id = 199033,
-		character_position = "Pos300630",
 		hide_scene_item = "",
+		character_action = "ab_FF_shafa_idle02",
+		ik_camera = "Cam300630",
+		character_position = "Pos300630",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32061,
+		base = 300630,
 		id = 320630,
 		character_id = 19903,
 		ik_id = {
@@ -17906,17 +18252,18 @@ end)()
 				2012,
 				"ab_FF_shafa_idle02_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320640] = {
-		ik_camera = "Cam300640",
-		character_action = "ab_FF_shafa_idle02",
-		base = 300640,
-		camera_group = 32061,
-		skin_id = 199033,
-		character_position = "Pos300640",
 		hide_scene_item = "",
+		character_action = "ab_FF_shafa_idle02",
+		ik_camera = "Cam300640",
+		character_position = "Pos300640",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32061,
+		base = 300640,
 		id = 320640,
 		character_id = 19903,
 		ik_id = {
@@ -18039,17 +18386,18 @@ end)()
 				2012,
 				"ab_FF_shafa_idle02_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320710] = {
-		ik_camera = "Cam320710",
-		character_action = "ab_TD_bed_idle01",
-		base = 300710,
-		camera_group = 32070,
-		skin_id = 199033,
-		character_position = "Pos320710",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle01",
+		ik_camera = "Cam320710",
+		character_position = "Pos320710",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32070,
+		base = 300710,
 		id = 320710,
 		character_id = 19903,
 		ik_id = {
@@ -18189,17 +18537,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle01_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320720] = {
-		ik_camera = "Cam320720",
-		character_action = "ab_TD_bed_idle02",
-		base = 300720,
-		camera_group = 32070,
-		skin_id = 199033,
-		character_position = "Pos320720",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle02",
+		ik_camera = "Cam320720",
+		character_position = "Pos320720",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32070,
+		base = 300720,
 		id = 320720,
 		character_id = 19903,
 		ik_id = {
@@ -18348,17 +18697,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle02_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320730] = {
-		ik_camera = "Cam320730",
-		character_action = "ab_TD_bed_idle02",
-		base = 300730,
-		camera_group = 32070,
-		skin_id = 199033,
-		character_position = "Pos320730",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle02",
+		ik_camera = "Cam320730",
+		character_position = "Pos320730",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32070,
+		base = 300730,
 		id = 320730,
 		character_id = 19903,
 		ik_id = {
@@ -18498,17 +18848,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle02_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[320740] = {
-		ik_camera = "Cam320740",
-		character_action = "ab_TD_bed_idle03",
-		base = 300740,
-		camera_group = 32070,
-		skin_id = 199033,
-		character_position = "Pos320740",
 		hide_scene_item = "",
+		character_action = "ab_TD_bed_idle03",
+		ik_camera = "Cam320740",
+		character_position = "Pos320740",
+		skin_id = 199033,
 		enter_extra_item = "",
+		camera_group = 32070,
+		base = 300740,
 		id = 320740,
 		character_id = 19903,
 		ik_id = {
@@ -18657,17 +19008,18 @@ end)()
 				2022,
 				"ab_TD_bed_idle03_3caiqiu"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310910] = {
-		ik_camera = "Cam310910",
-		character_action = "ab_IK_swim_1_idle_01",
-		base = 310910,
-		camera_group = 30019,
-		skin_id = 199032,
-		character_position = "Pos310910",
 		hide_scene_item = "",
+		character_action = "ab_IK_swim_1_idle_01",
+		ik_camera = "Cam310910",
+		character_position = "Pos310910",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30019,
+		base = 310910,
 		id = 310910,
 		character_id = 19903,
 		ik_id = {
@@ -18708,17 +19060,18 @@ end)()
 			0,
 			0.2
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[310911] = {
-		ik_camera = "Cam310911",
-		character_action = "ab_IK_swim_2_idle_01",
-		base = 310920,
-		camera_group = 30019,
-		skin_id = 199032,
-		character_position = "Pos310911",
 		hide_scene_item = "",
+		character_action = "ab_IK_swim_2_idle_01",
+		ik_camera = "Cam310911",
+		character_position = "Pos310911",
+		skin_id = 199032,
 		enter_extra_item = "",
+		camera_group = 30019,
+		base = 310920,
 		id = 310911,
 		character_id = 19903,
 		ik_id = {
@@ -18764,17 +19117,18 @@ end)()
 				2004,
 				"ab_IK_swim_2_idle_01_HJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400110] = {
-		ik_camera = "Cam400110",
-		character_action = "xzx_bingxiang_idle_01",
-		base = 400110,
-		camera_group = 40010,
-		skin_id = 105171,
-		character_position = "Pos400110",
 		hide_scene_item = "",
+		character_action = "xzx_bingxiang_idle_01",
+		ik_camera = "Cam400110",
+		character_position = "Pos400110",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40010,
+		base = 400110,
 		id = 400110,
 		character_id = 10517,
 		ik_id = {
@@ -18876,17 +19230,18 @@ end)()
 				2005,
 				"xzx_bingxiang_idle_01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400111] = {
-		ik_camera = "Cam400111",
-		character_action = "xzx_bingxiang_idle_01",
-		base = 400111,
-		camera_group = 40010,
-		skin_id = 105171,
-		character_position = "Pos400111",
 		hide_scene_item = "",
+		character_action = "xzx_bingxiang_idle_01",
+		ik_camera = "Cam400111",
+		character_position = "Pos400111",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40010,
+		base = 400111,
 		id = 400111,
 		character_id = 10517,
 		ik_id = {
@@ -18979,17 +19334,18 @@ end)()
 				2005,
 				"xzx_bingxiang_idle_01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400112] = {
-		ik_camera = "Cam400112",
-		character_action = "xzx_bingxiang_idle_01",
-		base = 400112,
-		camera_group = 40010,
-		skin_id = 105171,
-		character_position = "Pos400112",
 		hide_scene_item = "",
+		character_action = "xzx_bingxiang_idle_01",
+		ik_camera = "Cam400112",
+		character_position = "Pos400112",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40010,
+		base = 400112,
 		id = 400112,
 		character_id = 10517,
 		ik_id = {
@@ -19034,15 +19390,16 @@ end)()
 				2005,
 				"xzx_bingxiang_idle_01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400210] = {
-		ik_camera = "Cam400210",
 		character_action = "IK_living01_idle01",
-		base = 400210,
-		camera_group = 40020,
-		skin_id = 105171,
+		ik_camera = "Cam400210",
 		character_position = "Pos400210",
+		skin_id = 105171,
+		camera_group = 40020,
+		base = 400210,
 		id = 400210,
 		character_id = 10517,
 		ik_id = {
@@ -19160,15 +19517,16 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_desklamp05",
 			"no_bake_pay_prop/livingroom/pre_db_cosmetic16"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400211] = {
-		ik_camera = "Cam400211",
 		character_action = "IK_living01_idle01",
-		base = 400211,
-		camera_group = 40020,
-		skin_id = 105171,
+		ik_camera = "Cam400211",
 		character_position = "Pos400211",
+		skin_id = 105171,
+		camera_group = 40020,
+		base = 400211,
 		id = 400211,
 		character_id = 10517,
 		ik_id = {
@@ -19277,15 +19635,16 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_desklamp05",
 			"no_bake_pay_prop/livingroom/pre_db_cosmetic16"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400212] = {
-		ik_camera = "Cam400212",
 		character_action = "IK_living01_idle01",
-		base = 400212,
-		camera_group = 40020,
-		skin_id = 105171,
+		ik_camera = "Cam400212",
 		character_position = "Pos400212",
+		skin_id = 105171,
+		camera_group = 40020,
+		base = 400212,
 		id = 400212,
 		character_id = 10517,
 		ik_id = {
@@ -19394,17 +19753,18 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_desklamp05",
 			"no_bake_pay_prop/livingroom/pre_db_cosmetic16"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400310] = {
-		ik_camera = "Cam400310",
-		character_action = "IK_bed01_idle01",
-		base = 400310,
-		camera_group = 40030,
-		skin_id = 105171,
-		character_position = "Pos400310",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam400310",
+		character_position = "Pos400310",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40030,
+		base = 400310,
 		id = 400310,
 		character_id = 10517,
 		ik_id = {
@@ -19506,17 +19866,18 @@ end)()
 				2006,
 				"IK_bed01_idle01_C"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400311] = {
-		ik_camera = "Cam400311",
-		character_action = "IK_bed01_idle01",
-		base = 400311,
-		camera_group = 40030,
-		skin_id = 105171,
-		character_position = "Pos400311",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam400311",
+		character_position = "Pos400311",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40030,
+		base = 400311,
 		id = 400311,
 		character_id = 10517,
 		ik_id = {
@@ -19609,17 +19970,18 @@ end)()
 				2006,
 				"IK_bed01_idle01_C"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400312] = {
-		ik_camera = "Cam400312",
-		character_action = "IK_bed01_idle01",
-		base = 400312,
-		camera_group = 40030,
-		skin_id = 105171,
-		character_position = "Pos400312",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam400312",
+		character_position = "Pos400312",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40030,
+		base = 400312,
 		id = 400312,
 		character_id = 10517,
 		ik_id = {
@@ -19712,17 +20074,18 @@ end)()
 				2006,
 				"IK_bed01_idle01_C"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400410] = {
-		ik_camera = "Cam400410",
-		character_action = "IK_living02_idle01",
-		base = 400410,
-		camera_group = 40040,
-		skin_id = 105171,
-		character_position = "Pos400410",
 		hide_scene_item = "",
+		character_action = "IK_living02_idle01",
+		ik_camera = "Cam400410",
+		character_position = "Pos400410",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40040,
+		base = 400410,
 		id = 400410,
 		character_id = 10517,
 		ik_id = {
@@ -19824,17 +20187,18 @@ end)()
 				2007,
 				"IK_living02_idle01_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400411] = {
-		ik_camera = "Cam400411",
-		character_action = "IK_living02_idle01",
-		base = 400420,
-		camera_group = 40040,
-		skin_id = 105171,
-		character_position = "Pos400411",
 		hide_scene_item = "",
+		character_action = "IK_living02_idle01",
+		ik_camera = "Cam400411",
+		character_position = "Pos400411",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40040,
+		base = 400420,
 		id = 400411,
 		character_id = 10517,
 		ik_id = {
@@ -19936,17 +20300,18 @@ end)()
 				2007,
 				"IK_living02_idle01_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400412] = {
-		ik_camera = "Cam400412",
-		character_action = "IK_living02_idle02",
-		base = 400430,
-		camera_group = 40040,
-		skin_id = 105171,
-		character_position = "Pos400412",
 		hide_scene_item = "",
+		character_action = "IK_living02_idle02",
+		ik_camera = "Cam400412",
+		character_position = "Pos400412",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40040,
+		base = 400430,
 		id = 400412,
 		character_id = 10517,
 		ik_id = {
@@ -20066,17 +20431,18 @@ end)()
 				2007,
 				"IK_living02_idle02_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400510] = {
-		ik_camera = "Cam400510",
-		character_action = "IK_bed02_idle01",
-		base = 400510,
-		camera_group = 40050,
-		skin_id = 105171,
-		character_position = "Pos400510",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle01",
+		ik_camera = "Cam400510",
+		character_position = "Pos400510",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400510,
 		id = 400510,
 		character_id = 10517,
 		ik_id = {
@@ -20173,17 +20539,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400520] = {
-		ik_camera = "Cam400520",
-		character_action = "IK_bed02_idle01",
-		base = 400520,
-		camera_group = 40050,
-		skin_id = 105171,
-		character_position = "Pos400520",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle01",
+		ik_camera = "Cam400520",
+		character_position = "Pos400520",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400520,
 		id = 400520,
 		character_id = 10517,
 		ik_id = {
@@ -20303,17 +20670,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400530] = {
-		ik_camera = "Cam400530",
-		character_action = "IK_bed02_idle02",
-		base = 400530,
-		camera_group = 40050,
-		skin_id = 105171,
-		character_position = "Pos400530",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle02",
+		ik_camera = "Cam400530",
+		character_position = "Pos400530",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400530,
 		id = 400530,
 		character_id = 10517,
 		ik_id = {
@@ -20410,17 +20778,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400540] = {
-		ik_camera = "Cam400540",
-		character_action = "IK_bed02_idle03",
-		base = 400540,
-		camera_group = 40050,
-		skin_id = 105171,
-		character_position = "Pos400540",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle03",
+		ik_camera = "Cam400540",
+		character_position = "Pos400540",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400540,
 		id = 400540,
 		character_id = 10517,
 		ik_id = {
@@ -20508,16 +20877,17 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400710] = {
-		ik_camera = "Cam400710",
 		character_action = "IK_sp01_idle03",
-		base = 400710,
-		camera_group = 40070,
-		skin_id = 105171,
+		ik_camera = "Cam400710",
 		character_position = "Pos400710",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40070,
+		base = 400710,
 		id = 400710,
 		character_id = 10517,
 		ik_id = {
@@ -20645,17 +21015,18 @@ end)()
 		},
 		hide_scene_item = {
 			"fbx/litmap_04/pre_db_bonsai11"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400720] = {
-		ik_camera = "Cam400720",
-		character_action = "IK_sp01_idle02",
-		base = 400720,
-		camera_group = 40070,
-		skin_id = 105171,
-		character_position = "Pos400720",
 		hide_scene_item = "",
+		character_action = "IK_sp01_idle02",
+		ik_camera = "Cam400720",
+		character_position = "Pos400720",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40070,
+		base = 400720,
 		id = 400720,
 		character_id = 10517,
 		ik_id = {
@@ -20757,17 +21128,18 @@ end)()
 				2010,
 				"IK_sp01_idle02_DC"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400730] = {
-		ik_camera = "Cam400730",
-		character_action = "IK_sp01_idle02",
-		base = 400730,
-		camera_group = 40070,
-		skin_id = 105171,
-		character_position = "Pos400730",
 		hide_scene_item = "",
+		character_action = "IK_sp01_idle02",
+		ik_camera = "Cam400730",
+		character_position = "Pos400730",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40070,
+		base = 400730,
 		id = 400730,
 		character_id = 10517,
 		ik_id = {
@@ -20892,17 +21264,18 @@ end)()
 				2010,
 				"IK_sp01_idle02_DC"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400740] = {
-		ik_camera = "Cam400740",
-		character_action = "IK_sp01_idle01",
-		base = 400740,
-		camera_group = 40070,
-		skin_id = 105171,
-		character_position = "Pos400740",
 		hide_scene_item = "",
+		character_action = "IK_sp01_idle01",
+		ik_camera = "Cam400740",
+		character_position = "Pos400740",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40070,
+		base = 400740,
 		id = 400740,
 		character_id = 10517,
 		ik_id = {
@@ -21031,17 +21404,18 @@ end)()
 				2011,
 				"IK_sp01_idle01_dc_vfx"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400750] = {
-		ik_camera = "Cam400750",
-		character_action = "IK_sp01_idle01",
-		base = 400750,
-		camera_group = 40070,
-		skin_id = 105171,
-		character_position = "Pos400750",
 		hide_scene_item = "",
+		character_action = "IK_sp01_idle01",
+		ik_camera = "Cam400750",
+		character_position = "Pos400750",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40070,
+		base = 400750,
 		id = 400750,
 		character_id = 10517,
 		ik_id = {
@@ -21170,17 +21544,18 @@ end)()
 				2011,
 				"IK_sp01_idle01_dc_vfx"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400810] = {
-		ik_camera = "Cam400810",
-		character_action = "IK_dining02_idle01",
-		base = 400810,
-		camera_group = 40080,
-		skin_id = 105171,
-		character_position = "Pos400810",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle01",
+		ik_camera = "Cam400810",
+		character_position = "Pos400810",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400810,
 		id = 400810,
 		character_id = 10517,
 		ik_id = {
@@ -21306,17 +21681,18 @@ end)()
 				2018,
 				"IK_dining02_idle01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400820] = {
-		ik_camera = "Cam400820",
-		character_action = "IK_dining02_idle01",
-		base = 400820,
-		camera_group = 40080,
-		skin_id = 105171,
-		character_position = "Pos400820",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle01",
+		ik_camera = "Cam400820",
+		character_position = "Pos400820",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400820,
 		id = 400820,
 		character_id = 10517,
 		ik_id = {
@@ -21442,17 +21818,18 @@ end)()
 				2018,
 				"IK_dining02_idle01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400830] = {
-		ik_camera = "Cam400830",
-		character_action = "IK_dining02_idle02",
-		base = 400830,
-		camera_group = 40080,
-		skin_id = 105171,
-		character_position = "Pos400830",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle02",
+		ik_camera = "Cam400830",
+		character_position = "Pos400830",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400830,
 		id = 400830,
 		character_id = 10517,
 		ik_id = {
@@ -21586,17 +21963,18 @@ end)()
 				2018,
 				"IK_dining02_idle02_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[400840] = {
-		ik_camera = "Cam400840",
-		character_action = "IK_dining02_idle02",
-		base = 400840,
-		camera_group = 40080,
-		skin_id = 105171,
-		character_position = "Pos400840",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle02",
+		ik_camera = "Cam400840",
+		character_position = "Pos400840",
+		skin_id = 105171,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400840,
 		id = 400840,
 		character_id = 10517,
 		ik_id = {
@@ -21712,17 +22090,18 @@ end)()
 				2018,
 				"IK_dining02_idle02_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410110] = {
-		ik_camera = "Cam410110",
-		character_action = "xzx_bingxiang_idle_01",
-		base = 400110,
-		camera_group = 41010,
-		skin_id = 105173,
-		character_position = "Pos410110",
 		hide_scene_item = "",
+		character_action = "xzx_bingxiang_idle_01",
+		ik_camera = "Cam410110",
+		character_position = "Pos410110",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41010,
+		base = 400110,
 		id = 410110,
 		character_id = 10517,
 		ik_id = {
@@ -21768,17 +22147,18 @@ end)()
 				2005,
 				"xzx_bingxiang_idle_01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410111] = {
-		ik_camera = "Cam410111",
-		character_action = "xzx_bingxiang_idle_01",
-		base = 400111,
-		camera_group = 41010,
-		skin_id = 105173,
-		character_position = "Pos410111",
 		hide_scene_item = "",
+		character_action = "xzx_bingxiang_idle_01",
+		ik_camera = "Cam410111",
+		character_position = "Pos410111",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41010,
+		base = 400111,
 		id = 410111,
 		character_id = 10517,
 		ik_id = {
@@ -21815,17 +22195,18 @@ end)()
 				2005,
 				"xzx_bingxiang_idle_01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410112] = {
-		ik_camera = "Cam410112",
-		character_action = "xzx_bingxiang_idle_01",
-		base = 400112,
-		camera_group = 41010,
-		skin_id = 105173,
-		character_position = "Pos410112",
 		hide_scene_item = "",
+		character_action = "xzx_bingxiang_idle_01",
+		ik_camera = "Cam410112",
+		character_position = "Pos410112",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41010,
+		base = 400112,
 		id = 410112,
 		character_id = 10517,
 		ik_id = {
@@ -21871,15 +22252,16 @@ end)()
 				2005,
 				"xzx_bingxiang_idle_01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410210] = {
-		ik_camera = "Cam410210",
 		character_action = "IK_living01_idle01",
-		base = 400210,
-		camera_group = 41020,
-		skin_id = 105173,
+		ik_camera = "Cam410210",
 		character_position = "Pos410210",
+		skin_id = 105173,
+		camera_group = 41020,
+		base = 400210,
 		id = 410210,
 		character_id = 10517,
 		ik_id = {
@@ -21941,15 +22323,16 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_desklamp05",
 			"no_bake_pay_prop/livingroom/pre_db_cosmetic16"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410211] = {
-		ik_camera = "Cam410211",
 		character_action = "IK_living01_idle01",
-		base = 400211,
-		camera_group = 41020,
-		skin_id = 105173,
+		ik_camera = "Cam410211",
 		character_position = "Pos410211",
+		skin_id = 105173,
+		camera_group = 41020,
+		base = 400211,
 		id = 410211,
 		character_id = 10517,
 		ik_id = {
@@ -22002,15 +22385,16 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_desklamp05",
 			"no_bake_pay_prop/livingroom/pre_db_cosmetic16"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410212] = {
-		ik_camera = "Cam410212",
 		character_action = "IK_living01_idle01",
-		base = 400212,
-		camera_group = 41020,
-		skin_id = 105173,
+		ik_camera = "Cam410212",
 		character_position = "Pos410212",
+		skin_id = 105173,
+		camera_group = 41020,
+		base = 400212,
 		id = 410212,
 		character_id = 10517,
 		ik_id = {
@@ -22063,17 +22447,18 @@ end)()
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_desklamp05",
 			"no_bake_pay_prop/livingroom/pre_db_cosmetic16"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410310] = {
-		ik_camera = "Cam410310",
-		character_action = "IK_bed01_idle01",
-		base = 400310,
-		camera_group = 41030,
-		skin_id = 105173,
-		character_position = "Pos410310",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam410310",
+		character_position = "Pos410310",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41030,
+		base = 400310,
 		id = 410310,
 		character_id = 10517,
 		ik_id = {
@@ -22119,17 +22504,18 @@ end)()
 				2006,
 				"IK_bed01_idle01_C"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410311] = {
-		ik_camera = "Cam410311",
-		character_action = "IK_bed01_idle01",
-		base = 400311,
-		camera_group = 41030,
-		skin_id = 105173,
-		character_position = "Pos410311",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam410311",
+		character_position = "Pos410311",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41030,
+		base = 400311,
 		id = 410311,
 		character_id = 10517,
 		ik_id = {
@@ -22166,17 +22552,18 @@ end)()
 				2006,
 				"IK_bed01_idle01_C"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410312] = {
-		ik_camera = "Cam410312",
-		character_action = "IK_bed01_idle01",
-		base = 400312,
-		camera_group = 41030,
-		skin_id = 105173,
-		character_position = "Pos410312",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam410312",
+		character_position = "Pos410312",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41030,
+		base = 400312,
 		id = 410312,
 		character_id = 10517,
 		ik_id = {
@@ -22213,17 +22600,18 @@ end)()
 				2006,
 				"IK_bed01_idle01_C"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410410] = {
-		ik_camera = "Cam410410",
-		character_action = "IK_living02_idle01",
-		base = 400410,
-		camera_group = 41040,
-		skin_id = 105173,
-		character_position = "Pos410410",
 		hide_scene_item = "",
+		character_action = "IK_living02_idle01",
+		ik_camera = "Cam410410",
+		character_position = "Pos410410",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41040,
+		base = 400410,
 		id = 410410,
 		character_id = 10517,
 		ik_id = {
@@ -22269,17 +22657,18 @@ end)()
 				2007,
 				"IK_living02_idle01_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410411] = {
-		ik_camera = "Cam410411",
-		character_action = "IK_living02_idle01",
-		base = 400420,
-		camera_group = 41040,
-		skin_id = 105173,
-		character_position = "Pos410411",
 		hide_scene_item = "",
+		character_action = "IK_living02_idle01",
+		ik_camera = "Cam410411",
+		character_position = "Pos410411",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41040,
+		base = 400420,
 		id = 410411,
 		character_id = 10517,
 		ik_id = {
@@ -22325,17 +22714,18 @@ end)()
 				2007,
 				"IK_living02_idle01_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410412] = {
-		ik_camera = "Cam410412",
-		character_action = "IK_living02_idle02",
-		base = 400430,
-		camera_group = 41040,
-		skin_id = 105173,
-		character_position = "Pos410412",
 		hide_scene_item = "",
+		character_action = "IK_living02_idle02",
+		ik_camera = "Cam410412",
+		character_position = "Pos410412",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41040,
+		base = 400430,
 		id = 410412,
 		character_id = 10517,
 		ik_id = {
@@ -22399,17 +22789,18 @@ end)()
 				2007,
 				"IK_living02_idle02_SF"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410510] = {
-		ik_camera = "Cam410510",
-		character_action = "IK_bed02_idle01",
-		base = 400510,
-		camera_group = 40050,
-		skin_id = 105173,
-		character_position = "Pos410510",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle01",
+		ik_camera = "Cam410510",
+		character_position = "Pos410510",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400510,
 		id = 410510,
 		character_id = 10517,
 		ik_id = {
@@ -22504,17 +22895,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410520] = {
-		ik_camera = "Cam410520",
-		character_action = "IK_bed02_idle01",
-		base = 400520,
-		camera_group = 40050,
-		skin_id = 105173,
-		character_position = "Pos410520",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle01",
+		ik_camera = "Cam410520",
+		character_position = "Pos410520",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400520,
 		id = 410520,
 		character_id = 10517,
 		ik_id = {
@@ -22633,17 +23025,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410530] = {
-		ik_camera = "Cam410530",
-		character_action = "IK_bed02_idle02",
-		base = 400530,
-		camera_group = 40050,
-		skin_id = 105173,
-		character_position = "Pos410530",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle02",
+		ik_camera = "Cam410530",
+		character_position = "Pos410530",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400530,
 		id = 410530,
 		character_id = 10517,
 		ik_id = {
@@ -22738,17 +23131,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410540] = {
-		ik_camera = "Cam410540",
-		character_action = "IK_bed02_idle03",
-		base = 400540,
-		camera_group = 40050,
-		skin_id = 105173,
-		character_position = "Pos410540",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle03",
+		ik_camera = "Cam410540",
+		character_position = "Pos410540",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40050,
+		base = 400540,
 		id = 410540,
 		character_id = 10517,
 		ik_id = {
@@ -22834,17 +23228,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410910] = {
-		ik_camera = "Cam410910",
-		character_action = "bunny_IK_cafe_idle02",
-		base = 410910,
-		camera_group = 41090,
-		skin_id = 105173,
-		character_position = "Pos410910",
 		hide_scene_item = "",
+		character_action = "bunny_IK_cafe_idle02",
+		ik_camera = "Cam410910",
+		character_position = "Pos410910",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41090,
+		base = 410910,
 		id = 410910,
 		character_id = 10517,
 		ik_id = {
@@ -22885,17 +23280,18 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410911] = {
-		ik_camera = "Cam410911",
-		character_action = "bunny_IK_cafe_idle01",
-		base = 410911,
-		camera_group = 41090,
-		skin_id = 105173,
-		character_position = "Pos410911",
 		hide_scene_item = "",
+		character_action = "bunny_IK_cafe_idle01",
+		ik_camera = "Cam410911",
+		character_position = "Pos410911",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41090,
+		base = 410911,
 		id = 410911,
 		character_id = 10517,
 		ik_id = {
@@ -22936,16 +23332,17 @@ end)()
 			0.06,
 			0.6
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410710] = {
-		ik_camera = "Cam410710",
 		character_action = "bunny_IK_sp01_idle03",
-		base = 400710,
-		camera_group = 41070,
-		skin_id = 105173,
+		ik_camera = "Cam410710",
 		character_position = "Pos410710",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41070,
+		base = 400710,
 		id = 410710,
 		character_id = 10517,
 		ik_id = {
@@ -23072,17 +23469,18 @@ end)()
 		},
 		hide_scene_item = {
 			"fbx/litmap_04/pre_db_bonsai11"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410720] = {
-		ik_camera = "Cam410720",
-		character_action = "bunny_IK_sp01_idle02",
-		base = 400720,
-		camera_group = 41070,
-		skin_id = 105173,
-		character_position = "Pos410720",
 		hide_scene_item = "",
+		character_action = "bunny_IK_sp01_idle02",
+		ik_camera = "Cam410720",
+		character_position = "Pos410720",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41070,
+		base = 400720,
 		id = 410720,
 		character_id = 10517,
 		ik_id = {
@@ -23206,17 +23604,18 @@ end)()
 				2010,
 				"IK_sp01_idle02_DC"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410730] = {
-		ik_camera = "Cam410730",
-		character_action = "bunny_IK_sp01_idle02",
-		base = 400730,
-		camera_group = 41070,
-		skin_id = 105173,
-		character_position = "Pos410730",
 		hide_scene_item = "",
+		character_action = "bunny_IK_sp01_idle02",
+		ik_camera = "Cam410730",
+		character_position = "Pos410730",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41070,
+		base = 400730,
 		id = 410730,
 		character_id = 10517,
 		ik_id = {
@@ -23340,17 +23739,18 @@ end)()
 				2010,
 				"IK_sp01_idle02_DC"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410740] = {
-		ik_camera = "Cam410740",
-		character_action = "bunny_IK_sp01_idle01",
-		base = 400740,
-		camera_group = 41070,
-		skin_id = 105173,
-		character_position = "Pos410740",
 		hide_scene_item = "",
+		character_action = "bunny_IK_sp01_idle01",
+		ik_camera = "Cam410740",
+		character_position = "Pos410740",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41070,
+		base = 400740,
 		id = 410740,
 		character_id = 10517,
 		ik_id = {
@@ -23478,17 +23878,18 @@ end)()
 				2011,
 				"IK_sp01_idle01_dc_vfx"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410750] = {
-		ik_camera = "Cam410750",
-		character_action = "bunny_IK_sp01_idle01",
-		base = 400750,
-		camera_group = 41070,
-		skin_id = 105173,
-		character_position = "Pos410750",
 		hide_scene_item = "",
+		character_action = "bunny_IK_sp01_idle01",
+		ik_camera = "Cam410750",
+		character_position = "Pos410750",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 41070,
+		base = 400750,
 		id = 410750,
 		character_id = 10517,
 		ik_id = {
@@ -23616,17 +24017,18 @@ end)()
 				2011,
 				"IK_sp01_idle01_dc_vfx"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410810] = {
-		ik_camera = "Cam410810",
-		character_action = "IK_dining02_idle01",
-		base = 400810,
-		camera_group = 40080,
-		skin_id = 105173,
-		character_position = "Pos410810",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle01",
+		ik_camera = "Cam410810",
+		character_position = "Pos410810",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400810,
 		id = 410810,
 		character_id = 10517,
 		ik_id = {
@@ -23752,17 +24154,18 @@ end)()
 				2018,
 				"IK_dining02_idle01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410820] = {
-		ik_camera = "Cam410820",
-		character_action = "IK_dining02_idle01",
-		base = 400820,
-		camera_group = 40080,
-		skin_id = 105173,
-		character_position = "Pos410820",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle01",
+		ik_camera = "Cam410820",
+		character_position = "Pos410820",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400820,
 		id = 410820,
 		character_id = 10517,
 		ik_id = {
@@ -23888,17 +24291,18 @@ end)()
 				2018,
 				"IK_dining02_idle01_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410830] = {
-		ik_camera = "Cam410830",
-		character_action = "IK_dining02_idle02",
-		base = 400830,
-		camera_group = 40080,
-		skin_id = 105173,
-		character_position = "Pos410830",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle02",
+		ik_camera = "Cam410830",
+		character_position = "Pos410830",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400830,
 		id = 410830,
 		character_id = 10517,
 		ik_id = {
@@ -24032,17 +24436,18 @@ end)()
 				2018,
 				"IK_dining02_idle02_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[410840] = {
-		ik_camera = "Cam410840",
-		character_action = "IK_dining02_idle02",
-		base = 400840,
-		camera_group = 40080,
-		skin_id = 105173,
-		character_position = "Pos410840",
 		hide_scene_item = "",
+		character_action = "IK_dining02_idle02",
+		ik_camera = "Cam410840",
+		character_position = "Pos410840",
+		skin_id = 105173,
 		enter_extra_item = "",
+		camera_group = 40080,
+		base = 400840,
 		id = 410840,
 		character_id = 10517,
 		ik_id = {
@@ -24158,17 +24563,18 @@ end)()
 				2018,
 				"IK_dining02_idle02_BX"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500110] = {
-		ik_camera = "Cam500110",
-		character_action = "IK_bed01_idle01",
-		base = 500110,
-		camera_group = 50010,
-		skin_id = 307071,
-		character_position = "Pos500110",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam500110",
+		character_position = "Pos500110",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50010,
+		base = 500110,
 		id = 500110,
 		character_id = 30707,
 		ik_id = {
@@ -24228,17 +24634,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500120] = {
-		ik_camera = "Cam500120",
-		character_action = "IK_bed01_idle01",
-		base = 500120,
-		camera_group = 50010,
-		skin_id = 307071,
-		character_position = "Pos500120",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam500120",
+		character_position = "Pos500120",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50010,
+		base = 500120,
 		id = 500120,
 		character_id = 30707,
 		ik_id = {
@@ -24289,17 +24696,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500130] = {
-		ik_camera = "Cam500130",
-		character_action = "IK_bed01_idle01",
-		base = 500130,
-		camera_group = 50010,
-		skin_id = 307071,
-		character_position = "Pos500130",
 		hide_scene_item = "",
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam500130",
+		character_position = "Pos500130",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50010,
+		base = 500130,
 		id = 500130,
 		character_id = 30707,
 		ik_id = {
@@ -24350,15 +24758,16 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500210] = {
-		ik_camera = "Cam500210",
 		character_action = "IK_dining01_idle01",
-		base = 500210,
-		camera_group = 50020,
-		skin_id = 307071,
+		ik_camera = "Cam500210",
 		character_position = "Pos500210",
+		skin_id = 307071,
+		camera_group = 50020,
+		base = 500210,
 		id = 500210,
 		character_id = 30707,
 		ik_id = {
@@ -24477,15 +24886,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake/pre_db_kitchenware25/all/pre_db_kitchenware25"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500220] = {
-		ik_camera = "Cam500220",
 		character_action = "IK_dining01_idle01",
-		base = 500220,
-		camera_group = 50020,
-		skin_id = 307071,
+		ik_camera = "Cam500220",
 		character_position = "Pos500220",
+		skin_id = 307071,
+		camera_group = 50020,
+		base = 500220,
 		id = 500220,
 		character_id = 30707,
 		ik_id = {
@@ -24604,15 +25014,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake/pre_db_kitchenware25/all/pre_db_kitchenware25"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500230] = {
-		ik_camera = "Cam500230",
 		character_action = "IK_dining01_idle01",
-		base = 500230,
-		camera_group = 50020,
-		skin_id = 307071,
+		ik_camera = "Cam500230",
 		character_position = "Pos500230",
+		skin_id = 307071,
+		camera_group = 50020,
+		base = 500230,
 		id = 500230,
 		character_id = 30707,
 		ik_id = {
@@ -24740,17 +25151,18 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake/pre_db_kitchenware25/all/pre_db_kitchenware25"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500310] = {
-		ik_camera = "Cam500310",
-		character_action = "IK_living01_idle01",
-		base = 500310,
-		camera_group = 50030,
-		skin_id = 307071,
-		character_position = "Pos500310",
 		hide_scene_item = "",
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam500310",
+		character_position = "Pos500310",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50030,
+		base = 500310,
 		id = 500310,
 		character_id = 30707,
 		ik_id = {
@@ -24854,17 +25266,18 @@ end)()
 				2013,
 				"IK_living01_idle01_CJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500320] = {
-		ik_camera = "Cam500320",
-		character_action = "IK_living01_idle01",
-		base = 500320,
-		camera_group = 50030,
-		skin_id = 307071,
-		character_position = "Pos500320",
 		hide_scene_item = "",
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam500320",
+		character_position = "Pos500320",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50030,
+		base = 500320,
 		id = 500320,
 		character_id = 30707,
 		ik_id = {
@@ -24968,17 +25381,18 @@ end)()
 				2013,
 				"IK_living01_idle01_CJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500330] = {
-		ik_camera = "Cam500330",
-		character_action = "IK_living01_idle01",
-		base = 500330,
-		camera_group = 50030,
-		skin_id = 307071,
-		character_position = "Pos500330",
 		hide_scene_item = "",
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam500330",
+		character_position = "Pos500330",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50030,
+		base = 500330,
 		id = 500330,
 		character_id = 30707,
 		ik_id = {
@@ -25091,16 +25505,17 @@ end)()
 				2013,
 				"IK_living01_idle01_CJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500410] = {
-		ik_camera = "Cam500410",
-		character_action = "IK_bed02_idle01",
-		base = 500410,
-		camera_group = 50040,
-		skin_id = 307071,
-		character_position = "Pos500410",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle01",
+		ik_camera = "Cam500410",
+		character_position = "Pos500410",
+		skin_id = 307071,
+		camera_group = 50040,
+		base = 500410,
 		id = 500410,
 		character_id = 30707,
 		ik_id = {
@@ -25235,16 +25650,17 @@ end)()
 				},
 				"IK_bed02_idle01_SK"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500420] = {
-		ik_camera = "Cam500420",
-		character_action = "IK_bed02_idle01",
-		base = 500420,
-		camera_group = 50040,
-		skin_id = 307071,
-		character_position = "Pos500420",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle01",
+		ik_camera = "Cam500420",
+		character_position = "Pos500420",
+		skin_id = 307071,
+		camera_group = 50040,
+		base = 500420,
 		id = 500420,
 		character_id = 30707,
 		ik_id = {
@@ -25321,17 +25737,18 @@ end)()
 				},
 				"IK_bed02_idle01_SK"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500430] = {
-		ik_camera = "Cam500430",
-		character_action = "IK_bed02_idle02",
-		base = 500430,
-		camera_group = 50040,
-		skin_id = 307071,
-		character_position = "Pos500430",
 		hide_scene_item = "",
+		character_action = "IK_bed02_idle02",
+		ik_camera = "Cam500430",
+		character_position = "Pos500430",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50040,
+		base = 500430,
 		id = 500430,
 		character_id = 30707,
 		ik_id = {
@@ -25392,15 +25809,16 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500510] = {
-		ik_camera = "Cam500510",
 		character_action = "IK_sp01_idle01",
-		base = 500510,
-		camera_group = 50050,
-		skin_id = 307071,
+		ik_camera = "Cam500510",
 		character_position = "Pos500510",
+		skin_id = 307071,
+		camera_group = 50050,
+		base = 500510,
 		id = 500510,
 		character_id = 30707,
 		ik_id = {
@@ -25537,15 +25955,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_df_livingroom01_0"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500520] = {
-		ik_camera = "Cam500520",
 		character_action = "IK_sp01_idle02",
-		base = 500520,
-		camera_group = 50050,
-		skin_id = 307071,
+		ik_camera = "Cam500520",
 		character_position = "Pos500520",
+		skin_id = 307071,
+		camera_group = 50050,
+		base = 500520,
 		id = 500520,
 		character_id = 30707,
 		ik_id = {
@@ -25673,17 +26092,18 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_df_livingroom01_0"
-		}
+		},
+		effect = {}
 	}
 end)()
 (function ()
 	pg.base.dorm3d_ik_status[500530] = {
-		ik_camera = "Cam500530",
 		character_action = "IK_sp01_idle03",
-		base = 500530,
-		camera_group = 50050,
-		skin_id = 307071,
+		ik_camera = "Cam500530",
 		character_position = "Pos500530",
+		skin_id = 307071,
+		camera_group = 50050,
+		base = 500530,
 		id = 500530,
 		character_id = 30707,
 		ik_id = {
@@ -25811,15 +26231,16 @@ end)()
 		},
 		hide_scene_item = {
 			"FurnitureSlots/1120304/pre_db_df_tedian01(Clone)/pre_db_df_chair01/fbx_db_df_chair01"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500540] = {
-		ik_camera = "Cam500540",
 		character_action = "IK_sp01_idle03",
-		base = 500540,
-		camera_group = 50050,
-		skin_id = 307071,
+		ik_camera = "Cam500540",
 		character_position = "Pos500540",
+		skin_id = 307071,
+		camera_group = 50050,
+		base = 500540,
 		id = 500540,
 		character_id = 30707,
 		ik_id = {
@@ -25947,16 +26368,17 @@ end)()
 		},
 		hide_scene_item = {
 			"FurnitureSlots/1120304/pre_db_df_tedian01(Clone)/pre_db_df_chair01/fbx_db_df_chair01"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500610] = {
-		ik_camera = "Cam500610",
 		character_action = "IK_living02_idle01",
-		base = 500610,
-		camera_group = 50060,
-		skin_id = 307071,
+		ik_camera = "Cam500610",
 		character_position = "Pos500610",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50060,
+		base = 500610,
 		id = 500610,
 		character_id = 30707,
 		ik_id = {
@@ -26073,16 +26495,17 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500620] = {
-		ik_camera = "Cam500620",
 		character_action = "IK_living02_idle01",
-		base = 500620,
-		camera_group = 50060,
-		skin_id = 307071,
+		ik_camera = "Cam500620",
 		character_position = "Pos500620",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50060,
+		base = 500620,
 		id = 500620,
 		character_id = 30707,
 		ik_id = {
@@ -26198,16 +26621,17 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[500630] = {
-		ik_camera = "Cam500630",
 		character_action = "IK_living02_idle02",
-		base = 500630,
-		camera_group = 50060,
-		skin_id = 307071,
+		ik_camera = "Cam500630",
 		character_position = "Pos500630",
+		skin_id = 307071,
 		enter_extra_item = "",
+		camera_group = 50060,
+		base = 500630,
 		id = 500630,
 		character_id = 30707,
 		ik_id = {
@@ -26332,17 +26756,18 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510110] = {
-		ik_camera = "Cam510110",
-		character_action = "bunny_IK_bed01_idle01",
-		base = 500110,
-		camera_group = 50010,
-		skin_id = 307073,
-		character_position = "Pos510110",
 		hide_scene_item = "",
+		character_action = "bunny_IK_bed01_idle01",
+		ik_camera = "Cam510110",
+		character_position = "Pos510110",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50010,
+		base = 500110,
 		id = 510110,
 		character_id = 30707,
 		ik_id = {
@@ -26384,17 +26809,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510120] = {
-		ik_camera = "Cam510120",
-		character_action = "bunny_IK_bed01_idle01",
-		base = 500120,
-		camera_group = 50010,
-		skin_id = 307073,
-		character_position = "Pos510120",
 		hide_scene_item = "",
+		character_action = "bunny_IK_bed01_idle01",
+		ik_camera = "Cam510120",
+		character_position = "Pos510120",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50010,
+		base = 500120,
 		id = 510120,
 		character_id = 30707,
 		ik_id = {
@@ -26427,17 +26853,18 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510130] = {
-		ik_camera = "Cam510130",
-		character_action = "bunny_IK_bed01_idle01",
-		base = 500130,
-		camera_group = 50010,
-		skin_id = 307073,
-		character_position = "Pos510130",
 		hide_scene_item = "",
+		character_action = "bunny_IK_bed01_idle01",
+		ik_camera = "Cam510130",
+		character_position = "Pos510130",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50010,
+		base = 500130,
 		id = 510130,
 		character_id = 30707,
 		ik_id = {
@@ -26470,15 +26897,16 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510210] = {
-		ik_camera = "Cam510210",
 		character_action = "bunny_IK_dining01_idle01",
-		base = 500210,
-		camera_group = 50020,
-		skin_id = 307073,
+		ik_camera = "Cam510210",
 		character_position = "Pos510210",
+		skin_id = 307073,
+		camera_group = 50020,
+		base = 500210,
 		id = 510210,
 		character_id = 30707,
 		ik_id = {
@@ -26531,15 +26959,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake/pre_db_kitchenware25/all/pre_db_kitchenware25"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510220] = {
-		ik_camera = "Cam510220",
 		character_action = "bunny_IK_dining01_idle01",
-		base = 500220,
-		camera_group = 50020,
-		skin_id = 307073,
+		ik_camera = "Cam510220",
 		character_position = "Pos510220",
+		skin_id = 307073,
+		camera_group = 50020,
+		base = 500220,
 		id = 510220,
 		character_id = 30707,
 		ik_id = {
@@ -26592,15 +27021,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake/pre_db_kitchenware25/all/pre_db_kitchenware25"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510230] = {
-		ik_camera = "Cam510230",
 		character_action = "bunny_IK_dining01_idle01",
-		base = 500230,
-		camera_group = 50020,
-		skin_id = 307073,
+		ik_camera = "Cam510230",
 		character_position = "Pos510230",
+		skin_id = 307073,
+		camera_group = 50020,
+		base = 500230,
 		id = 510230,
 		character_id = 30707,
 		ik_id = {
@@ -26662,17 +27092,18 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake/pre_db_kitchenware25/all/pre_db_kitchenware25"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510310] = {
-		ik_camera = "Cam510310",
-		character_action = "bunny_IK_living01_idle01",
-		base = 500310,
-		camera_group = 50030,
-		skin_id = 307073,
-		character_position = "Pos510310",
 		hide_scene_item = "",
+		character_action = "bunny_IK_living01_idle01",
+		ik_camera = "Cam510310",
+		character_position = "Pos510310",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50030,
+		base = 500310,
 		id = 510310,
 		character_id = 30707,
 		ik_id = {
@@ -26710,17 +27141,18 @@ end)()
 				2013,
 				"IK_living01_idle01_CJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510320] = {
-		ik_camera = "Cam510320",
-		character_action = "bunny_IK_living01_idle01",
-		base = 500320,
-		camera_group = 50030,
-		skin_id = 307073,
-		character_position = "Pos510320",
 		hide_scene_item = "",
+		character_action = "bunny_IK_living01_idle01",
+		ik_camera = "Cam510320",
+		character_position = "Pos510320",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50030,
+		base = 500320,
 		id = 510320,
 		character_id = 30707,
 		ik_id = {
@@ -26758,17 +27190,18 @@ end)()
 				2013,
 				"IK_living01_idle01_CJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510330] = {
-		ik_camera = "Cam510330",
-		character_action = "bunny_IK_living01_idle01",
-		base = 500330,
-		camera_group = 50030,
-		skin_id = 307073,
-		character_position = "Pos510330",
 		hide_scene_item = "",
+		character_action = "bunny_IK_living01_idle01",
+		ik_camera = "Cam510330",
+		character_position = "Pos510330",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50030,
+		base = 500330,
 		id = 510330,
 		character_id = 30707,
 		ik_id = {
@@ -26815,16 +27248,17 @@ end)()
 				2013,
 				"IK_living01_idle01_CJ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510410] = {
-		ik_camera = "Cam510410",
-		character_action = "bunny_IK_bed02_idle01",
-		base = 500410,
-		camera_group = 50040,
-		skin_id = 307073,
-		character_position = "Pos510410",
 		hide_scene_item = "",
+		character_action = "bunny_IK_bed02_idle01",
+		ik_camera = "Cam510410",
+		character_position = "Pos510410",
+		skin_id = 307073,
+		camera_group = 50040,
+		base = 500410,
 		id = 510410,
 		character_id = 30707,
 		ik_id = {
@@ -26893,16 +27327,17 @@ end)()
 				},
 				"IK_bed02_idle01_SK"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510420] = {
-		ik_camera = "Cam510420",
-		character_action = "bunny_IK_bed02_idle01",
-		base = 500420,
-		camera_group = 50040,
-		skin_id = 307073,
-		character_position = "Pos510420",
 		hide_scene_item = "",
+		character_action = "bunny_IK_bed02_idle01",
+		ik_camera = "Cam510420",
+		character_position = "Pos510420",
+		skin_id = 307073,
+		camera_group = 50040,
+		base = 500420,
 		id = 510420,
 		character_id = 30707,
 		ik_id = {
@@ -26961,17 +27396,18 @@ end)()
 				},
 				"IK_bed02_idle01_SK"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510430] = {
-		ik_camera = "Cam510430",
-		character_action = "bunny_IK_bed02_idle02",
-		base = 500430,
-		camera_group = 50040,
-		skin_id = 307073,
-		character_position = "Pos510430",
 		hide_scene_item = "",
+		character_action = "bunny_IK_bed02_idle02",
+		ik_camera = "Cam510430",
+		character_position = "Pos510430",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50040,
+		base = 500430,
 		id = 510430,
 		character_id = 30707,
 		ik_id = {
@@ -27014,15 +27450,16 @@ end)()
 			0,
 			0.1
 		},
-		enter_scene_anim = {}
+		enter_scene_anim = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510510] = {
-		ik_camera = "Cam510510",
 		character_action = "bunny_IK_sp01_idle01",
-		base = 500510,
-		camera_group = 51050,
-		skin_id = 307073,
+		ik_camera = "Cam510510",
 		character_position = "Pos510510",
+		skin_id = 307073,
+		camera_group = 51050,
+		base = 500510,
 		id = 510510,
 		character_id = 30707,
 		ik_id = {
@@ -27145,15 +27582,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_df_livingroom01_0"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510520] = {
-		ik_camera = "Cam510520",
 		character_action = "bunny_IK_sp01_idle02",
-		base = 500520,
-		camera_group = 51050,
-		skin_id = 307073,
+		ik_camera = "Cam510520",
 		character_position = "Pos510520",
+		skin_id = 307073,
+		camera_group = 51050,
+		base = 500520,
 		id = 510520,
 		character_id = 30707,
 		ik_id = {
@@ -27276,15 +27714,16 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom/pre_db_df_livingroom01_0"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510530] = {
-		ik_camera = "Cam510530",
 		character_action = "bunny_IK_sp01_idle03",
-		base = 500530,
-		camera_group = 51050,
-		skin_id = 307073,
+		ik_camera = "Cam510530",
 		character_position = "Pos510530",
+		skin_id = 307073,
+		camera_group = 51050,
+		base = 500530,
 		id = 510530,
 		character_id = 30707,
 		ik_id = {
@@ -27407,15 +27846,16 @@ end)()
 		},
 		hide_scene_item = {
 			"FurnitureSlots/1120304/pre_db_df_tedian01(Clone)/pre_db_df_chair01/fbx_db_df_chair01"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510540] = {
-		ik_camera = "Cam510540",
 		character_action = "bunny_IK_sp01_idle03",
-		base = 500540,
-		camera_group = 51050,
-		skin_id = 307073,
+		ik_camera = "Cam510540",
 		character_position = "Pos510540",
+		skin_id = 307073,
+		camera_group = 51050,
+		base = 500540,
 		id = 510540,
 		character_id = 30707,
 		ik_id = {
@@ -27529,16 +27969,17 @@ end)()
 		},
 		hide_scene_item = {
 			"FurnitureSlots/1120304/pre_db_df_tedian01(Clone)/pre_db_df_chair01/fbx_db_df_chair01"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510610] = {
-		ik_camera = "Cam510610",
 		character_action = "IK_living02_idle01",
-		base = 500610,
-		camera_group = 50060,
-		skin_id = 307073,
+		ik_camera = "Cam510610",
 		character_position = "Pos510610",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50060,
+		base = 500610,
 		id = 510610,
 		character_id = 30707,
 		ik_id = {
@@ -27655,16 +28096,17 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510620] = {
-		ik_camera = "Cam510620",
 		character_action = "IK_living02_idle01",
-		base = 500620,
-		camera_group = 50060,
-		skin_id = 307073,
+		ik_camera = "Cam510620",
 		character_position = "Pos510620",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50060,
+		base = 500620,
 		id = 510620,
 		character_id = 30707,
 		ik_id = {
@@ -27780,16 +28222,17 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510630] = {
-		ik_camera = "Cam510630",
 		character_action = "IK_living02_idle02",
-		base = 500630,
-		camera_group = 50060,
-		skin_id = 307073,
+		ik_camera = "Cam510630",
 		character_position = "Pos510630",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50060,
+		base = 500630,
 		id = 510630,
 		character_id = 30707,
 		ik_id = {
@@ -27914,17 +28357,18 @@ end)()
 		},
 		hide_scene_item = {
 			"no_bake_pay_prop/livingroom"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510910] = {
-		ik_camera = "Cam510910",
-		character_action = "bunny_IK_cafe_idle01",
-		base = 510910,
-		camera_group = 50090,
-		skin_id = 307073,
-		character_position = "Pos510910",
 		hide_scene_item = "",
+		character_action = "bunny_IK_cafe_idle01",
+		ik_camera = "Cam510910",
+		character_position = "Pos510910",
+		skin_id = 307073,
 		enter_extra_item = "",
+		camera_group = 50090,
+		base = 510910,
 		id = 510910,
 		character_id = 30707,
 		ik_id = {
@@ -27971,16 +28415,17 @@ end)()
 				2014,
 				"bunny_IK_cafe_idle01_YZ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[510920] = {
-		ik_camera = "Cam510920",
-		character_action = "bunny_IK_cafe_idle02",
-		base = 510920,
-		camera_group = 50090,
-		skin_id = 307073,
-		character_position = "Pos510920",
 		hide_scene_item = "",
+		character_action = "bunny_IK_cafe_idle02",
+		ik_camera = "Cam510920",
+		character_position = "Pos510920",
+		skin_id = 307073,
+		camera_group = 50090,
+		base = 510920,
 		id = 510920,
 		character_id = 30707,
 		ik_id = {
@@ -28039,15 +28484,16 @@ end)()
 				},
 				"bunny_IK_cafe_idle02_BZ"
 			}
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600110] = {
-		ik_camera = "Cam600110",
 		character_action = "IK_bed01_idle01",
-		base = 600110,
-		camera_group = 60010,
-		skin_id = 499051,
+		ik_camera = "Cam600110",
 		character_position = "Pos600110",
+		skin_id = 499051,
+		camera_group = 60010,
+		base = 600110,
 		id = 600110,
 		character_id = 49905,
 		ik_id = {
@@ -28130,15 +28576,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600120] = {
-		ik_camera = "Cam600120",
 		character_action = "IK_bed01_idle01",
-		base = 600120,
-		camera_group = 60010,
-		skin_id = 499051,
+		ik_camera = "Cam600120",
 		character_position = "Pos600120",
+		skin_id = 499051,
+		camera_group = 60010,
+		base = 600120,
 		id = 600120,
 		character_id = 49905,
 		ik_id = {
@@ -28221,15 +28668,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600130] = {
-		ik_camera = "Cam600130",
 		character_action = "IK_bed01_idle01",
-		base = 600130,
-		camera_group = 60010,
-		skin_id = 499051,
+		ik_camera = "Cam600130",
 		character_position = "Pos600130",
+		skin_id = 499051,
+		camera_group = 60010,
+		base = 600130,
 		id = 600130,
 		character_id = 49905,
 		ik_id = {
@@ -28312,15 +28760,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600210] = {
-		ik_camera = "Cam600210",
 		character_action = "IK_desk01_idle01",
-		base = 600210,
-		camera_group = 60020,
-		skin_id = 499051,
+		ik_camera = "Cam600210",
 		character_position = "Pos600210",
+		skin_id = 499051,
+		camera_group = 60020,
+		base = 600210,
 		id = 600210,
 		character_id = 49905,
 		ik_id = {
@@ -28410,15 +28859,16 @@ end)()
 		enter_extra_item = {},
 		hide_scene_item = {
 			"no_bake_pay_prop/study/pre_db_aijier_study01_0/pre_db_drink13"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600220] = {
-		ik_camera = "Cam600220",
 		character_action = "IK_desk01_idle01",
-		base = 600220,
-		camera_group = 60020,
-		skin_id = 499051,
+		ik_camera = "Cam600220",
 		character_position = "Pos600220",
+		skin_id = 499051,
+		camera_group = 60020,
+		base = 600220,
 		id = 600220,
 		character_id = 49905,
 		ik_id = {
@@ -28508,15 +28958,16 @@ end)()
 		enter_extra_item = {},
 		hide_scene_item = {
 			"no_bake_pay_prop/study/pre_db_aijier_study01_0/pre_db_drink13"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600230] = {
-		ik_camera = "Cam600230",
 		character_action = "IK_desk01_idle01",
-		base = 600230,
-		camera_group = 60020,
-		skin_id = 499051,
+		ik_camera = "Cam600230",
 		character_position = "Pos600230",
+		skin_id = 499051,
+		camera_group = 60020,
+		base = 600230,
 		id = 600230,
 		character_id = 49905,
 		ik_id = {
@@ -28615,15 +29066,16 @@ end)()
 		enter_extra_item = {},
 		hide_scene_item = {
 			"no_bake_pay_prop/study/pre_db_aijier_study01_0/pre_db_drink13"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600310] = {
-		ik_camera = "Cam600310",
 		character_action = "IK_living01_idle01",
-		base = 600310,
-		camera_group = 60030,
-		skin_id = 499051,
+		ik_camera = "Cam600310",
 		character_position = "Pos600310",
+		skin_id = 499051,
+		camera_group = 60030,
+		base = 600310,
 		id = 600310,
 		character_id = 49905,
 		ik_id = {
@@ -28706,15 +29158,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600320] = {
-		ik_camera = "Cam600320",
 		character_action = "IK_living01_idle01",
-		base = 600320,
-		camera_group = 60030,
-		skin_id = 499051,
+		ik_camera = "Cam600320",
 		character_position = "Pos600320",
+		skin_id = 499051,
+		camera_group = 60030,
+		base = 600320,
 		id = 600320,
 		character_id = 49905,
 		ik_id = {
@@ -28806,15 +29259,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600330] = {
-		ik_camera = "Cam600330",
 		character_action = "IK_living01_idle01",
-		base = 600330,
-		camera_group = 60030,
-		skin_id = 499051,
+		ik_camera = "Cam600330",
 		character_position = "Pos600330",
+		skin_id = 499051,
+		camera_group = 60030,
+		base = 600330,
 		id = 600330,
 		character_id = 49905,
 		ik_id = {
@@ -28897,15 +29351,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600410] = {
-		ik_camera = "Cam600410",
 		character_action = "IK_bed02_idle01",
-		base = 600410,
-		camera_group = 60040,
-		skin_id = 499051,
+		ik_camera = "Cam600410",
 		character_position = "Pos600410",
+		skin_id = 499051,
+		camera_group = 60040,
+		base = 600410,
 		id = 600410,
 		character_id = 49905,
 		ik_id = {
@@ -29003,15 +29458,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600420] = {
-		ik_camera = "Cam600420",
 		character_action = "IK_bed02_idle01",
-		base = 600420,
-		camera_group = 60040,
-		skin_id = 499051,
+		ik_camera = "Cam600420",
 		character_position = "Pos600420",
+		skin_id = 499051,
+		camera_group = 60040,
+		base = 600420,
 		id = 600420,
 		character_id = 49905,
 		ik_id = {
@@ -29099,15 +29555,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600430] = {
-		ik_camera = "Cam600430",
 		character_action = "IK_bed02_idle02",
-		base = 600430,
-		camera_group = 60040,
-		skin_id = 499051,
+		ik_camera = "Cam600430",
 		character_position = "Pos600430",
+		skin_id = 499051,
+		camera_group = 60040,
+		base = 600430,
 		id = 600430,
 		character_id = 49905,
 		ik_id = {
@@ -29213,15 +29670,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600510] = {
-		ik_camera = "Cam600510",
 		character_action = "IK_desk02_idle01",
-		base = 600510,
-		camera_group = 60050,
-		skin_id = 499051,
+		ik_camera = "Cam600510",
 		character_position = "Pos600510",
+		skin_id = 499051,
+		camera_group = 60050,
+		base = 600510,
 		id = 600510,
 		character_id = 49905,
 		ik_id = {
@@ -29352,15 +29810,16 @@ end)()
 				"IK_desk02_idle01_book"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600520] = {
-		ik_camera = "Cam600520",
 		character_action = "IK_desk02_idle02",
-		base = 600520,
-		camera_group = 60050,
-		skin_id = 499051,
+		ik_camera = "Cam600520",
 		character_position = "Pos600520",
+		skin_id = 499051,
+		camera_group = 60050,
+		base = 600520,
 		id = 600520,
 		character_id = 49905,
 		ik_id = {
@@ -29475,15 +29934,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600530] = {
-		ik_camera = "Cam600530",
 		character_action = "IK_desk02_idle02",
-		base = 600530,
-		camera_group = 60050,
-		skin_id = 499051,
+		ik_camera = "Cam600530",
 		character_position = "Pos600530",
+		skin_id = 499051,
+		camera_group = 60050,
+		base = 600530,
 		id = 600530,
 		character_id = 49905,
 		ik_id = {
@@ -29616,15 +30076,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600610] = {
-		ik_camera = "Cam600610",
 		character_action = "IK_living02_idle01",
-		base = 600610,
-		camera_group = 60060,
-		skin_id = 499051,
+		ik_camera = "Cam600610",
 		character_position = "Pos600610",
+		skin_id = 499051,
+		camera_group = 60060,
+		base = 600610,
 		id = 600610,
 		character_id = 49905,
 		ik_id = {
@@ -29763,15 +30224,16 @@ end)()
 				"IK_living02_idle01_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600620] = {
-		ik_camera = "Cam600620",
 		character_action = "IK_living02_idle02",
-		base = 600620,
-		camera_group = 60060,
-		skin_id = 499051,
+		ik_camera = "Cam600620",
 		character_position = "Pos600620",
+		skin_id = 499051,
+		camera_group = 60060,
+		base = 600620,
 		id = 600620,
 		character_id = 49905,
 		ik_id = {
@@ -29893,15 +30355,16 @@ end)()
 				"IK_living02_idle02_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600630] = {
-		ik_camera = "Cam600630",
 		character_action = "IK_living02_idle02",
-		base = 600630,
-		camera_group = 60060,
-		skin_id = 499051,
+		ik_camera = "Cam600630",
 		character_position = "Pos600630",
+		skin_id = 499051,
+		camera_group = 60060,
+		base = 600630,
 		id = 600630,
 		character_id = 49905,
 		ik_id = {
@@ -30042,15 +30505,16 @@ end)()
 				"IK_living02_idle02_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600640] = {
-		ik_camera = "Cam600640",
 		character_action = "IK_living02_idle02",
-		base = 600640,
-		camera_group = 60060,
-		skin_id = 499051,
+		ik_camera = "Cam600640",
 		character_position = "Pos600640",
+		skin_id = 499051,
+		camera_group = 60060,
+		base = 600640,
 		id = 600640,
 		character_id = 49905,
 		ik_id = {},
@@ -30172,15 +30636,16 @@ end)()
 				"IK_living02_idle02_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600710] = {
-		ik_camera = "Cam600710",
 		character_action = "IK_sp01_idle01",
-		base = 600710,
-		camera_group = 60070,
-		skin_id = 499051,
+		ik_camera = "Cam600710",
 		character_position = "Pos600710",
+		skin_id = 499051,
+		camera_group = 60070,
+		base = 600710,
 		id = 600710,
 		character_id = 49905,
 		ik_id = {
@@ -30316,15 +30781,16 @@ end)()
 				"IK_sp01_idle01_item"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600720] = {
-		ik_camera = "Cam600720",
 		character_action = "IK_sp01_idle02",
-		base = 600720,
-		camera_group = 60070,
-		skin_id = 499051,
+		ik_camera = "Cam600720",
 		character_position = "Pos600720",
+		skin_id = 499051,
+		camera_group = 60070,
+		base = 600720,
 		id = 600720,
 		character_id = 49905,
 		ik_id = {
@@ -30465,15 +30931,16 @@ end)()
 				"IK_sp01_idle02_item"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600730] = {
-		ik_camera = "Cam600730",
 		character_action = "IK_sp01_idle03",
-		base = 600730,
-		camera_group = 60070,
-		skin_id = 499051,
+		ik_camera = "Cam600730",
 		character_position = "Pos600730",
+		skin_id = 499051,
+		camera_group = 60070,
+		base = 600730,
 		id = 600730,
 		character_id = 49905,
 		ik_id = {
@@ -30618,15 +31085,16 @@ end)()
 				"IK_sp01_idle03_item"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[600740] = {
-		ik_camera = "Cam600740",
 		character_action = "IK_sp01_idle03_fb02-loop",
-		base = 600740,
-		camera_group = 60071,
-		skin_id = 499051,
+		ik_camera = "Cam600740",
 		character_position = "Pos600740",
+		skin_id = 499051,
+		camera_group = 60071,
+		base = 600740,
 		id = 600740,
 		character_id = 49905,
 		ik_id = {
@@ -30764,15 +31232,16 @@ end)()
 				"IK_sp01_idle03_fb02_item-loop"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610110] = {
-		ik_camera = "Cam610110",
 		character_action = "IK_bed01_idle01",
-		base = 600110,
-		camera_group = 61010,
-		skin_id = 499053,
+		ik_camera = "Cam610110",
 		character_position = "Pos610110",
+		skin_id = 499053,
+		camera_group = 61010,
+		base = 600110,
 		id = 610110,
 		character_id = 49905,
 		ik_id = {
@@ -30807,15 +31276,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610120] = {
-		ik_camera = "Cam610120",
 		character_action = "IK_bed01_idle01",
-		base = 600120,
-		camera_group = 61010,
-		skin_id = 499053,
+		ik_camera = "Cam610120",
 		character_position = "Pos610120",
+		skin_id = 499053,
+		camera_group = 61010,
+		base = 600120,
 		id = 610120,
 		character_id = 49905,
 		ik_id = {
@@ -30849,15 +31319,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610130] = {
-		ik_camera = "Cam610130",
 		character_action = "IK_bed01_idle01",
-		base = 600130,
-		camera_group = 61010,
-		skin_id = 499053,
+		ik_camera = "Cam610130",
 		character_position = "Pos610130",
+		skin_id = 499053,
+		camera_group = 61010,
+		base = 600130,
 		id = 610130,
 		character_id = 49905,
 		ik_id = {
@@ -30891,15 +31362,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610210] = {
-		ik_camera = "Cam610210",
 		character_action = "IK_desk01_idle01",
-		base = 600210,
-		camera_group = 61020,
-		skin_id = 499053,
+		ik_camera = "Cam610210",
 		character_position = "Pos610210",
+		skin_id = 499053,
+		camera_group = 61020,
+		base = 600210,
 		id = 610210,
 		character_id = 49905,
 		ik_id = {
@@ -30940,15 +31412,16 @@ end)()
 		enter_extra_item = {},
 		hide_scene_item = {
 			"no_bake_pay_prop/study/pre_db_aijier_study01_0/pre_db_drink13"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610220] = {
-		ik_camera = "Cam610220",
 		character_action = "IK_desk01_idle01",
-		base = 600220,
-		camera_group = 61020,
-		skin_id = 499053,
+		ik_camera = "Cam610220",
 		character_position = "Pos610220",
+		skin_id = 499053,
+		camera_group = 61020,
+		base = 600220,
 		id = 610220,
 		character_id = 49905,
 		ik_id = {
@@ -30989,15 +31462,16 @@ end)()
 		enter_extra_item = {},
 		hide_scene_item = {
 			"no_bake_pay_prop/study/pre_db_aijier_study01_0/pre_db_drink13"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610230] = {
-		ik_camera = "Cam610230",
 		character_action = "IK_desk01_idle01",
-		base = 600230,
-		camera_group = 61020,
-		skin_id = 499053,
+		ik_camera = "Cam610230",
 		character_position = "Pos610230",
+		skin_id = 499053,
+		camera_group = 61020,
+		base = 600230,
 		id = 610230,
 		character_id = 49905,
 		ik_id = {
@@ -31047,15 +31521,16 @@ end)()
 		enter_extra_item = {},
 		hide_scene_item = {
 			"no_bake_pay_prop/study/pre_db_aijier_study01_0/pre_db_drink13"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610310] = {
-		ik_camera = "Cam610310",
 		character_action = "IK_living01_idle01",
-		base = 600310,
-		camera_group = 61030,
-		skin_id = 499053,
+		ik_camera = "Cam610310",
 		character_position = "Pos610310",
+		skin_id = 499053,
+		camera_group = 61030,
+		base = 600310,
 		id = 610310,
 		character_id = 49905,
 		ik_id = {
@@ -31090,15 +31565,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610320] = {
-		ik_camera = "Cam610320",
 		character_action = "IK_living01_idle01",
-		base = 600320,
-		camera_group = 61030,
-		skin_id = 499053,
+		ik_camera = "Cam610320",
 		character_position = "Pos610320",
+		skin_id = 499053,
+		camera_group = 61030,
+		base = 600320,
 		id = 610320,
 		character_id = 49905,
 		ik_id = {
@@ -31141,15 +31617,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610330] = {
-		ik_camera = "Cam610330",
 		character_action = "IK_living01_idle01",
-		base = 600330,
-		camera_group = 61030,
-		skin_id = 499053,
+		ik_camera = "Cam610330",
 		character_position = "Pos610330",
+		skin_id = 499053,
+		camera_group = 61030,
+		base = 600330,
 		id = 610330,
 		character_id = 49905,
 		ik_id = {
@@ -31184,15 +31661,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610410] = {
-		ik_camera = "Cam610410",
 		character_action = "IK_bed02_idle01",
-		base = 600410,
-		camera_group = 61040,
-		skin_id = 499053,
+		ik_camera = "Cam610410",
 		character_position = "Pos610410",
+		skin_id = 499053,
+		camera_group = 61040,
+		base = 600410,
 		id = 610410,
 		character_id = 49905,
 		ik_id = {
@@ -31242,15 +31720,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610420] = {
-		ik_camera = "Cam610420",
 		character_action = "IK_bed02_idle01",
-		base = 600420,
-		camera_group = 61040,
-		skin_id = 499053,
+		ik_camera = "Cam610420",
 		character_position = "Pos610420",
+		skin_id = 499053,
+		camera_group = 61040,
+		base = 600420,
 		id = 610420,
 		character_id = 49905,
 		ik_id = {
@@ -31290,15 +31769,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610430] = {
-		ik_camera = "Cam610430",
 		character_action = "IK_bed02_idle02",
-		base = 600430,
-		camera_group = 61040,
-		skin_id = 499053,
+		ik_camera = "Cam610430",
 		character_position = "Pos610430",
+		skin_id = 499053,
+		camera_group = 61040,
+		base = 600430,
 		id = 610430,
 		character_id = 49905,
 		ik_id = {
@@ -31355,15 +31835,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610910] = {
-		ik_camera = "Cam610910",
 		character_action = "bunny_IK_cafe_idle01",
-		base = 610910,
-		camera_group = 60090,
-		skin_id = 499053,
+		ik_camera = "Cam610910",
 		character_position = "Pos610910",
+		skin_id = 499053,
+		camera_group = 60090,
+		base = 610910,
 		id = 610910,
 		character_id = 49905,
 		ik_id = {
@@ -31440,15 +31921,16 @@ end)()
 		},
 		hide_scene_item = {
 			"fbx/litmap_05/pre_db_drink13_4"
-		}
+		},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610920] = {
-		ik_camera = "Cam610920",
 		character_action = "bunny_IK_cafe_idle02",
-		base = 610920,
-		camera_group = 60090,
-		skin_id = 499053,
+		ik_camera = "Cam610920",
 		character_position = "Pos610920",
+		skin_id = 499053,
+		camera_group = 60090,
+		base = 610920,
 		id = 610920,
 		character_id = 49905,
 		ik_id = {
@@ -31540,15 +32022,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610510] = {
-		ik_camera = "Cam610510",
 		character_action = "IK_desk02_idle01",
-		base = 600510,
-		camera_group = 61050,
-		skin_id = 499053,
+		ik_camera = "Cam610510",
 		character_position = "Pos610510",
+		skin_id = 499053,
+		camera_group = 61050,
+		base = 600510,
 		id = 610510,
 		character_id = 49905,
 		ik_id = {
@@ -31661,15 +32144,16 @@ end)()
 				"IK_desk02_idle01_book"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610520] = {
-		ik_camera = "Cam610520",
 		character_action = "IK_desk02_idle02",
-		base = 600520,
-		camera_group = 61050,
-		skin_id = 499053,
+		ik_camera = "Cam610520",
 		character_position = "Pos610520",
+		skin_id = 499053,
+		camera_group = 61050,
+		base = 600520,
 		id = 610520,
 		character_id = 49905,
 		ik_id = {
@@ -31766,15 +32250,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610530] = {
-		ik_camera = "Cam610530",
 		character_action = "IK_desk02_idle02",
-		base = 600530,
-		camera_group = 61050,
-		skin_id = 499053,
+		ik_camera = "Cam610530",
 		character_position = "Pos610530",
+		skin_id = 499053,
+		camera_group = 61050,
+		base = 600530,
 		id = 610530,
 		character_id = 49905,
 		ik_id = {
@@ -31889,15 +32374,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610610] = {
-		ik_camera = "Cam600610",
 		character_action = "IK_living02_idle01",
-		base = 600610,
-		camera_group = 61060,
-		skin_id = 499053,
+		ik_camera = "Cam600610",
 		character_position = "Pos600610",
+		skin_id = 499053,
+		camera_group = 61060,
+		base = 600610,
 		id = 610610,
 		character_id = 49905,
 		ik_id = {
@@ -32036,15 +32522,16 @@ end)()
 				"IK_living02_idle01_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610620] = {
-		ik_camera = "Cam600620",
 		character_action = "IK_living02_idle02",
-		base = 600620,
-		camera_group = 61060,
-		skin_id = 499053,
+		ik_camera = "Cam600620",
 		character_position = "Pos600620",
+		skin_id = 499053,
+		camera_group = 61060,
+		base = 600620,
 		id = 610620,
 		character_id = 49905,
 		ik_id = {
@@ -32166,15 +32653,16 @@ end)()
 				"IK_living02_idle02_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610630] = {
-		ik_camera = "Cam610630",
 		character_action = "IK_living02_idle02",
-		base = 600630,
-		camera_group = 61060,
-		skin_id = 499053,
+		ik_camera = "Cam610630",
 		character_position = "Pos600630",
+		skin_id = 499053,
+		camera_group = 61060,
+		base = 600630,
 		id = 610630,
 		character_id = 49905,
 		ik_id = {
@@ -32315,15 +32803,16 @@ end)()
 				"IK_living02_idle02_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610640] = {
-		ik_camera = "Cam610640",
 		character_action = "IK_living02_idle02",
-		base = 600640,
-		camera_group = 61060,
-		skin_id = 499053,
+		ik_camera = "Cam610640",
 		character_position = "Pos600640",
+		skin_id = 499053,
+		camera_group = 61060,
+		base = 600640,
 		id = 610640,
 		character_id = 49905,
 		ik_id = {},
@@ -32445,15 +32934,16 @@ end)()
 				"IK_living02_idle02_shu"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610710] = {
-		ik_camera = "Cam600710",
 		character_action = "IK_sp01_idle01",
-		base = 600710,
-		camera_group = 61070,
-		skin_id = 499053,
+		ik_camera = "Cam600710",
 		character_position = "Pos600710",
+		skin_id = 499053,
+		camera_group = 61070,
+		base = 600710,
 		id = 610710,
 		character_id = 49905,
 		ik_id = {
@@ -32589,15 +33079,16 @@ end)()
 				"IK_sp01_idle01_item"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610720] = {
-		ik_camera = "Cam600720",
 		character_action = "IK_sp01_idle02",
-		base = 600720,
-		camera_group = 61070,
-		skin_id = 499053,
+		ik_camera = "Cam600720",
 		character_position = "Pos600720",
+		skin_id = 499053,
+		camera_group = 61070,
+		base = 600720,
 		id = 610720,
 		character_id = 49905,
 		ik_id = {
@@ -32738,15 +33229,16 @@ end)()
 				"IK_sp01_idle02_item"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610730] = {
-		ik_camera = "Cam610730",
 		character_action = "IK_sp01_idle03",
-		base = 600730,
-		camera_group = 61070,
-		skin_id = 499053,
+		ik_camera = "Cam610730",
 		character_position = "Pos600730",
+		skin_id = 499053,
+		camera_group = 61070,
+		base = 600730,
 		id = 610730,
 		character_id = 49905,
 		ik_id = {
@@ -32891,15 +33383,16 @@ end)()
 				"IK_sp01_idle03_item"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[610740] = {
-		ik_camera = "Cam610740",
 		character_action = "IK_sp01_idle03_fb02-loop",
-		base = 600740,
-		camera_group = 60071,
-		skin_id = 499053,
+		ik_camera = "Cam610740",
 		character_position = "Pos600740",
+		skin_id = 499053,
+		camera_group = 60071,
+		base = 600740,
 		id = 610740,
 		character_id = 49905,
 		ik_id = {
@@ -33037,15 +33530,16 @@ end)()
 				"IK_sp01_idle03_fb02_item-loop"
 			}
 		},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700110] = {
-		ik_camera = "Cam700110",
 		character_action = "IK_bed01_idle01",
-		base = 700110,
-		camera_group = 70010,
-		skin_id = 799021,
+		ik_camera = "Cam700110",
 		character_position = "Pos700110",
+		skin_id = 799021,
+		camera_group = 70010,
+		base = 700110,
 		id = 700110,
 		character_id = 79902,
 		ik_id = {
@@ -33159,15 +33653,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700120] = {
-		ik_camera = "Cam700120",
 		character_action = "IK_bed01_idle01",
-		base = 700120,
-		camera_group = 70010,
-		skin_id = 799021,
+		ik_camera = "Cam700120",
 		character_position = "Pos700120",
+		skin_id = 799021,
+		camera_group = 70010,
+		base = 700120,
 		id = 700120,
 		character_id = 79902,
 		ik_id = {
@@ -33281,15 +33776,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700130] = {
-		ik_camera = "Cam700130",
 		character_action = "IK_bed01_idle01",
-		base = 700130,
-		camera_group = 70010,
-		skin_id = 799021,
+		ik_camera = "Cam700130",
 		character_position = "Pos700130",
+		skin_id = 799021,
+		camera_group = 70010,
+		base = 700130,
 		id = 700130,
 		character_id = 79902,
 		ik_id = {
@@ -33403,15 +33899,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700210] = {
-		ik_camera = "Cam700210",
 		character_action = "IK_desk01_idle01",
-		base = 700210,
-		camera_group = 70020,
-		skin_id = 799021,
+		ik_camera = "Cam700210",
 		character_position = "Pos700210",
+		skin_id = 799021,
+		camera_group = 70020,
+		base = 700210,
 		id = 700210,
 		character_id = 79902,
 		ik_id = {
@@ -33525,15 +34022,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700220] = {
-		ik_camera = "Cam700220",
 		character_action = "IK_desk01_idle01",
-		base = 700220,
-		camera_group = 70020,
-		skin_id = 799021,
+		ik_camera = "Cam700220",
 		character_position = "Pos700220",
+		skin_id = 799021,
+		camera_group = 70020,
+		base = 700220,
 		id = 700220,
 		character_id = 79902,
 		ik_id = {
@@ -33647,15 +34145,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700230] = {
-		ik_camera = "Cam700230",
 		character_action = "IK_desk01_idle01",
-		base = 700230,
-		camera_group = 70020,
-		skin_id = 799021,
+		ik_camera = "Cam700230",
 		character_position = "Pos700230",
+		skin_id = 799021,
+		camera_group = 70020,
+		base = 700230,
 		id = 700230,
 		character_id = 79902,
 		ik_id = {
@@ -33778,15 +34277,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700310] = {
-		ik_camera = "Cam700310",
 		character_action = "IK_living01_idle01",
-		base = 700310,
-		camera_group = 70030,
-		skin_id = 799021,
+		ik_camera = "Cam700310",
 		character_position = "Pos700310",
+		skin_id = 799021,
+		camera_group = 70030,
+		base = 700310,
 		id = 700310,
 		character_id = 79902,
 		ik_id = {
@@ -33900,15 +34400,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700320] = {
-		ik_camera = "Cam700320",
 		character_action = "IK_living01_idle01",
-		base = 700320,
-		camera_group = 70030,
-		skin_id = 799021,
+		ik_camera = "Cam700320",
 		character_position = "Pos700320",
+		skin_id = 799021,
+		camera_group = 70030,
+		base = 700320,
 		id = 700320,
 		character_id = 79902,
 		ik_id = {
@@ -34031,15 +34532,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700330] = {
-		ik_camera = "Cam700330",
 		character_action = "IK_living01_idle01",
-		base = 700330,
-		camera_group = 70030,
-		skin_id = 799021,
+		ik_camera = "Cam700330",
 		character_position = "Pos700330",
+		skin_id = 799021,
+		camera_group = 70030,
+		base = 700330,
 		id = 700330,
 		character_id = 79902,
 		ik_id = {
@@ -34153,15 +34655,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700410] = {
-		ik_camera = "Cam700410",
 		character_action = "IK_desk02_idle01",
-		base = 700410,
-		camera_group = 70040,
-		skin_id = 799021,
+		ik_camera = "Cam700410",
 		character_position = "Pos700410",
+		skin_id = 799021,
+		camera_group = 70040,
+		base = 700410,
 		id = 700410,
 		character_id = 79902,
 		ik_id = {
@@ -34289,15 +34792,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700411] = {
-		ik_camera = "Cam700411",
 		character_action = "IK_desk02_idle01_fb01-1-loop",
-		base = 700411,
-		camera_group = 70041,
-		skin_id = 799021,
+		ik_camera = "Cam700411",
 		character_position = "Pos700410",
+		skin_id = 799021,
+		camera_group = 70041,
+		base = 700411,
 		id = 700411,
 		character_id = 79902,
 		ik_id = {},
@@ -34392,15 +34896,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700412] = {
-		ik_camera = "Cam700412",
 		character_action = "IK_desk02_idle01_fb01-2-loop",
-		base = 700412,
-		camera_group = 70042,
-		skin_id = 799021,
+		ik_camera = "Cam700412",
 		character_position = "Pos700410",
+		skin_id = 799021,
+		camera_group = 70042,
+		base = 700412,
 		id = 700412,
 		character_id = 79902,
 		ik_id = {},
@@ -34495,15 +35000,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700420] = {
-		ik_camera = "Cam700420",
 		character_action = "IK_desk02_idle02",
-		base = 700420,
-		camera_group = 70040,
-		skin_id = 799021,
+		ik_camera = "Cam700420",
 		character_position = "Pos700420",
+		skin_id = 799021,
+		camera_group = 70040,
+		base = 700420,
 		id = 700420,
 		character_id = 79902,
 		ik_id = {
@@ -34622,15 +35128,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700421] = {
-		ik_camera = "Cam700421",
 		character_action = "IK_desk02_idle02_fb01-2-loop",
-		base = 700421,
-		camera_group = 70043,
-		skin_id = 799021,
+		ik_camera = "Cam700421",
 		character_position = "Pos700420",
+		skin_id = 799021,
+		camera_group = 70043,
+		base = 700421,
 		id = 700421,
 		character_id = 79902,
 		ik_id = {
@@ -34719,15 +35226,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700430] = {
-		ik_camera = "Cam700430",
 		character_action = "IK_desk02_idle02",
-		base = 700430,
-		camera_group = 70040,
-		skin_id = 799021,
+		ik_camera = "Cam700430",
 		character_position = "Pos700430",
+		skin_id = 799021,
+		camera_group = 70040,
+		base = 700430,
 		id = 700430,
 		character_id = 79902,
 		ik_id = {
@@ -34845,15 +35353,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700440] = {
-		ik_camera = "Cam700440",
 		character_action = "IK_desk02_idle02",
-		base = 700440,
-		camera_group = 70040,
-		skin_id = 799021,
+		ik_camera = "Cam700440",
 		character_position = "Pos700440",
+		skin_id = 799021,
+		camera_group = 70040,
+		base = 700440,
 		id = 700440,
 		character_id = 79902,
 		ik_id = {
@@ -34980,15 +35489,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700510] = {
-		ik_camera = "Cam700510",
 		character_action = "IK_bed02_idle01",
-		base = 700510,
-		camera_group = 70050,
-		skin_id = 799021,
+		ik_camera = "Cam700510",
 		character_position = "Pos700510",
+		skin_id = 799021,
+		camera_group = 70050,
+		base = 700510,
 		id = 700510,
 		character_id = 79902,
 		ik_id = {
@@ -35102,15 +35612,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700520] = {
-		ik_camera = "Cam700520",
 		character_action = "IK_bed02_idle01",
-		base = 700520,
-		camera_group = 70050,
-		skin_id = 799021,
+		ik_camera = "Cam700520",
 		character_position = "Pos700520",
+		skin_id = 799021,
+		camera_group = 70050,
+		base = 700520,
 		id = 700520,
 		character_id = 79902,
 		ik_id = {},
@@ -35224,15 +35735,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700530] = {
-		ik_camera = "Cam700530",
 		character_action = "IK_bed02_idle02",
-		base = 700530,
-		camera_group = 70050,
-		skin_id = 799021,
+		ik_camera = "Cam700530",
 		character_position = "Pos700530",
+		skin_id = 799021,
+		camera_group = 70050,
+		base = 700530,
 		id = 700530,
 		character_id = 79902,
 		ik_id = {
@@ -35364,15 +35876,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[700540] = {
-		ik_camera = "Cam700540",
 		character_action = "IK_bed02_idle02",
-		base = 700540,
-		camera_group = 70050,
-		skin_id = 799021,
+		ik_camera = "Cam700540",
 		character_position = "Pos700540",
+		skin_id = 799021,
+		camera_group = 70050,
+		base = 700540,
 		id = 700540,
 		character_id = 79902,
 		ik_id = {
@@ -35496,15 +36009,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710110] = {
-		ik_camera = "Cam700110",
 		character_action = "IK_bed01_idle01",
-		base = 700110,
-		camera_group = 71010,
-		skin_id = 799023,
+		ik_camera = "Cam700110",
 		character_position = "Pos700110",
+		skin_id = 799023,
+		camera_group = 71010,
+		base = 700110,
 		id = 710110,
 		character_id = 79902,
 		ik_id = {
@@ -35544,15 +36058,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710120] = {
-		ik_camera = "Cam700120",
 		character_action = "IK_bed01_idle01",
-		base = 700120,
-		camera_group = 71010,
-		skin_id = 799023,
+		ik_camera = "Cam700120",
 		character_position = "Pos700120",
+		skin_id = 799023,
+		camera_group = 71010,
+		base = 700120,
 		id = 710120,
 		character_id = 79902,
 		ik_id = {
@@ -35592,15 +36107,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710130] = {
-		ik_camera = "Cam700130",
 		character_action = "IK_bed01_idle01",
-		base = 700130,
-		camera_group = 71010,
-		skin_id = 799023,
+		ik_camera = "Cam700130",
 		character_position = "Pos700130",
+		skin_id = 799023,
+		camera_group = 71010,
+		base = 700130,
 		id = 710130,
 		character_id = 79902,
 		ik_id = {
@@ -35640,15 +36156,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710210] = {
-		ik_camera = "Cam700210",
 		character_action = "IK_desk01_idle01",
-		base = 700210,
-		camera_group = 71020,
-		skin_id = 799023,
+		ik_camera = "Cam700210",
 		character_position = "Pos700210",
+		skin_id = 799023,
+		camera_group = 71020,
+		base = 700210,
 		id = 710210,
 		character_id = 79902,
 		ik_id = {
@@ -35688,15 +36205,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710220] = {
-		ik_camera = "Cam700220",
 		character_action = "IK_desk01_idle01",
-		base = 700220,
-		camera_group = 71020,
-		skin_id = 799023,
+		ik_camera = "Cam700220",
 		character_position = "Pos700220",
+		skin_id = 799023,
+		camera_group = 71020,
+		base = 700220,
 		id = 710220,
 		character_id = 79902,
 		ik_id = {
@@ -35736,15 +36254,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710230] = {
-		ik_camera = "Cam700230",
 		character_action = "IK_desk01_idle01",
-		base = 700230,
-		camera_group = 71020,
-		skin_id = 799023,
+		ik_camera = "Cam700230",
 		character_position = "Pos700230",
+		skin_id = 799023,
+		camera_group = 71020,
+		base = 700230,
 		id = 710230,
 		character_id = 79902,
 		ik_id = {
@@ -35793,17 +36312,18 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 end)()
 (function ()
 	pg.base.dorm3d_ik_status[710310] = {
-		ik_camera = "Cam700310",
 		character_action = "IK_living01_idle01",
-		base = 700310,
-		camera_group = 71030,
-		skin_id = 799023,
+		ik_camera = "Cam700310",
 		character_position = "Pos700310",
+		skin_id = 799023,
+		camera_group = 71030,
+		base = 700310,
 		id = 710310,
 		character_id = 79902,
 		ik_id = {
@@ -35843,15 +36363,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710320] = {
-		ik_camera = "Cam700320",
 		character_action = "IK_living01_idle01",
-		base = 700320,
-		camera_group = 71030,
-		skin_id = 799023,
+		ik_camera = "Cam700320",
 		character_position = "Pos700320",
+		skin_id = 799023,
+		camera_group = 71030,
+		base = 700320,
 		id = 710320,
 		character_id = 79902,
 		ik_id = {
@@ -35900,15 +36421,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710330] = {
-		ik_camera = "Cam700330",
 		character_action = "IK_living01_idle01",
-		base = 700330,
-		camera_group = 71030,
-		skin_id = 799023,
+		ik_camera = "Cam700330",
 		character_position = "Pos700330",
+		skin_id = 799023,
+		camera_group = 71030,
+		base = 700330,
 		id = 710330,
 		character_id = 79902,
 		ik_id = {
@@ -35948,15 +36470,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710410] = {
-		ik_camera = "Cam700410",
 		character_action = "IK_desk02_idle01",
-		base = 700410,
-		camera_group = 71040,
-		skin_id = 799023,
+		ik_camera = "Cam700410",
 		character_position = "Pos700410",
+		skin_id = 799023,
+		camera_group = 71040,
+		base = 700410,
 		id = 710410,
 		character_id = 79902,
 		ik_id = {
@@ -36010,15 +36533,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710411] = {
-		ik_camera = "Cam700411",
 		character_action = "IK_desk02_idle01_fb01-1-loop",
-		base = 700411,
-		camera_group = 71041,
-		skin_id = 799023,
+		ik_camera = "Cam700411",
 		character_position = "Pos700410",
+		skin_id = 799023,
+		camera_group = 71041,
+		base = 700411,
 		id = 710411,
 		character_id = 79902,
 		ik_id = {},
@@ -36112,15 +36636,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710412] = {
-		ik_camera = "Cam700412",
 		character_action = "IK_desk02_idle01_fb01-2-loop",
-		base = 700412,
-		camera_group = 71042,
-		skin_id = 799023,
+		ik_camera = "Cam700412",
 		character_position = "Pos700410",
+		skin_id = 799023,
+		camera_group = 71042,
+		base = 700412,
 		id = 710412,
 		character_id = 79902,
 		ik_id = {},
@@ -36214,15 +36739,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710420] = {
-		ik_camera = "Cam700420",
 		character_action = "IK_desk02_idle02",
-		base = 700420,
-		camera_group = 71040,
-		skin_id = 799023,
+		ik_camera = "Cam700420",
 		character_position = "Pos700420",
+		skin_id = 799023,
+		camera_group = 71040,
+		base = 700420,
 		id = 710420,
 		character_id = 79902,
 		ik_id = {
@@ -36267,15 +36793,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710421] = {
-		ik_camera = "Cam700421",
 		character_action = "IK_desk02_idle02_fb01-2-loop",
-		base = 700421,
-		camera_group = 71043,
-		skin_id = 799023,
+		ik_camera = "Cam700421",
 		character_position = "Pos700420",
+		skin_id = 799023,
+		camera_group = 71043,
+		base = 700421,
 		id = 710421,
 		character_id = 79902,
 		ik_id = {
@@ -36363,15 +36890,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710430] = {
-		ik_camera = "Cam710430",
 		character_action = "IK_desk02_idle02",
-		base = 700430,
-		camera_group = 71040,
-		skin_id = 799023,
+		ik_camera = "Cam710430",
 		character_position = "Pos700430",
+		skin_id = 799023,
+		camera_group = 71040,
+		base = 700430,
 		id = 710430,
 		character_id = 79902,
 		ik_id = {
@@ -36415,15 +36943,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710440] = {
-		ik_camera = "Cam710440",
 		character_action = "IK_desk02_idle02",
-		base = 700440,
-		camera_group = 71040,
-		skin_id = 799023,
+		ik_camera = "Cam710440",
 		character_position = "Pos700440",
+		skin_id = 799023,
+		camera_group = 71040,
+		base = 700440,
 		id = 710440,
 		character_id = 79902,
 		ik_id = {
@@ -36476,15 +37005,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710510] = {
-		ik_camera = "Cam700510",
 		character_action = "IK_bed02_idle01",
-		base = 700510,
-		camera_group = 71050,
-		skin_id = 799023,
+		ik_camera = "Cam700510",
 		character_position = "Pos700510",
+		skin_id = 799023,
+		camera_group = 71050,
+		base = 700510,
 		id = 710510,
 		character_id = 79902,
 		ik_id = {
@@ -36521,15 +37051,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710520] = {
-		ik_camera = "Cam710520",
 		character_action = "IK_bed02_idle01",
-		base = 700520,
-		camera_group = 71050,
-		skin_id = 799023,
+		ik_camera = "Cam710520",
 		character_position = "Pos700520",
+		skin_id = 799023,
+		camera_group = 71050,
+		base = 700520,
 		id = 710520,
 		character_id = 79902,
 		ik_id = {},
@@ -36566,15 +37097,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710530] = {
-		ik_camera = "Cam700530",
 		character_action = "IK_bed02_idle02",
-		base = 700530,
-		camera_group = 71050,
-		skin_id = 799023,
+		ik_camera = "Cam700530",
 		character_position = "Pos700530",
+		skin_id = 799023,
+		camera_group = 71050,
+		base = 700530,
 		id = 710530,
 		character_id = 79902,
 		ik_id = {
@@ -36629,15 +37161,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[710540] = {
-		ik_camera = "Cam700540",
 		character_action = "IK_bed02_idle02",
-		base = 700540,
-		camera_group = 71050,
-		skin_id = 799023,
+		ik_camera = "Cam700540",
 		character_position = "Pos700540",
+		skin_id = 799023,
+		camera_group = 71050,
+		base = 700540,
 		id = 710540,
 		character_id = 79902,
 		ik_id = {
@@ -36684,15 +37217,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800110] = {
-		ik_camera = "Cam800110",
 		character_action = "IK_bed01_idle01",
-		base = 800110,
-		camera_group = 80010,
-		skin_id = 207071,
+		ik_camera = "Cam800110",
 		character_position = "Pos800110",
+		skin_id = 207071,
+		camera_group = 80010,
+		base = 800110,
 		id = 800110,
 		character_id = 20707,
 		ik_id = {
@@ -36725,15 +37259,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800120] = {
-		ik_camera = "Cam800120",
 		character_action = "IK_bed01_idle01",
-		base = 800120,
-		camera_group = 80010,
-		skin_id = 207071,
+		ik_camera = "Cam800120",
 		character_position = "Pos800120",
+		skin_id = 207071,
+		camera_group = 80010,
+		base = 800120,
 		id = 800120,
 		character_id = 20707,
 		ik_id = {
@@ -36766,15 +37301,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800130] = {
-		ik_camera = "Cam800130",
 		character_action = "IK_bed01_idle01",
-		base = 800130,
-		camera_group = 80010,
-		skin_id = 207071,
+		ik_camera = "Cam800130",
 		character_position = "Pos800130",
+		skin_id = 207071,
+		camera_group = 80010,
+		base = 800130,
 		id = 800130,
 		character_id = 20707,
 		ik_id = {},
@@ -36807,15 +37343,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800210] = {
-		ik_camera = "Cam800210",
 		character_action = "IK_desk01_idle01",
-		base = 800210,
-		camera_group = 80020,
-		skin_id = 207071,
+		ik_camera = "Cam800210",
 		character_position = "Pos800210",
+		skin_id = 207071,
+		camera_group = 80020,
+		base = 800210,
 		id = 800210,
 		character_id = 20707,
 		ik_id = {
@@ -36848,15 +37385,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800220] = {
-		ik_camera = "Cam800220",
 		character_action = "IK_desk01_idle01",
-		base = 800220,
-		camera_group = 80020,
-		skin_id = 207071,
+		ik_camera = "Cam800220",
 		character_position = "Pos800220",
+		skin_id = 207071,
+		camera_group = 80020,
+		base = 800220,
 		id = 800220,
 		character_id = 20707,
 		ik_id = {
@@ -36889,15 +37427,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800230] = {
-		ik_camera = "Cam800230",
 		character_action = "IK_desk01_idle01",
-		base = 800230,
-		camera_group = 80020,
-		skin_id = 207071,
+		ik_camera = "Cam800230",
 		character_position = "Pos800230",
+		skin_id = 207071,
+		camera_group = 80020,
+		base = 800230,
 		id = 800230,
 		character_id = 20707,
 		ik_id = {
@@ -36930,15 +37469,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800310] = {
-		ik_camera = "Cam800320",
 		character_action = "IK_living01_idle01",
-		base = 800310,
-		camera_group = 80030,
-		skin_id = 207071,
+		ik_camera = "Cam800320",
 		character_position = "Pos800320",
+		skin_id = 207071,
+		camera_group = 80030,
+		base = 800310,
 		id = 800310,
 		character_id = 20707,
 		ik_id = {
@@ -36976,15 +37516,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800320] = {
-		ik_camera = "Cam800310",
 		character_action = "IK_living01_idle01",
-		base = 800320,
-		camera_group = 80030,
-		skin_id = 207071,
+		ik_camera = "Cam800310",
 		character_position = "Pos800310",
+		skin_id = 207071,
+		camera_group = 80030,
+		base = 800320,
 		id = 800320,
 		character_id = 20707,
 		ik_id = {
@@ -37022,15 +37563,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800330] = {
-		ik_camera = "Cam800330",
 		character_action = "IK_living01_idle01",
-		base = 800330,
-		camera_group = 80030,
-		skin_id = 207071,
+		ik_camera = "Cam800330",
 		character_position = "Pos800330",
+		skin_id = 207071,
+		camera_group = 80030,
+		base = 800330,
 		id = 800330,
 		character_id = 20707,
 		ik_id = {
@@ -37068,15 +37610,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800410] = {
-		ik_camera = "Cam800410",
 		character_action = "IK_desk02_idle01",
-		base = 800410,
-		camera_group = 80040,
-		skin_id = 207071,
+		ik_camera = "Cam800410",
 		character_position = "Pos800410",
+		skin_id = 207071,
+		camera_group = 80040,
+		base = 800410,
 		id = 800410,
 		character_id = 20707,
 		ik_id = {
@@ -37135,15 +37678,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800420] = {
-		ik_camera = "Cam800420",
 		character_action = "IK_desk02_idle01",
-		base = 800420,
-		camera_group = 80040,
-		skin_id = 207071,
+		ik_camera = "Cam800420",
 		character_position = "Pos800420",
+		skin_id = 207071,
+		camera_group = 80040,
+		base = 800420,
 		id = 800420,
 		character_id = 20707,
 		ik_id = {},
@@ -37193,15 +37737,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800430] = {
-		ik_camera = "Cam800430",
 		character_action = "IK_desk02_idle02",
-		base = 800430,
-		camera_group = 80040,
-		skin_id = 207071,
+		ik_camera = "Cam800430",
 		character_position = "Pos800430",
+		skin_id = 207071,
+		camera_group = 80040,
+		base = 800430,
 		id = 800430,
 		character_id = 20707,
 		ik_id = {
@@ -37247,15 +37792,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[800440] = {
-		ik_camera = "Cam800440",
 		character_action = "IK_desk02_idle02",
-		base = 800430,
-		camera_group = 80040,
-		skin_id = 207071,
+		ik_camera = "Cam800440",
 		character_position = "Pos800440",
+		skin_id = 207071,
+		camera_group = 80040,
+		base = 800430,
 		id = 800440,
 		character_id = 20707,
 		ik_id = {
@@ -37311,15 +37857,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810110] = {
-		ik_camera = "Cam800110",
 		character_action = "IK_bed01_idle01",
-		base = 800110,
-		camera_group = 81010,
-		skin_id = 207073,
+		ik_camera = "Cam800110",
 		character_position = "Pos800110",
+		skin_id = 207073,
+		camera_group = 81010,
+		base = 800110,
 		id = 810110,
 		character_id = 20707,
 		ik_id = {
@@ -37350,15 +37897,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810120] = {
-		ik_camera = "Cam800120",
 		character_action = "IK_bed01_idle01",
-		base = 800120,
-		camera_group = 81010,
-		skin_id = 207073,
+		ik_camera = "Cam800120",
 		character_position = "Pos800120",
+		skin_id = 207073,
+		camera_group = 81010,
+		base = 800120,
 		id = 810120,
 		character_id = 20707,
 		ik_id = {
@@ -37389,15 +37937,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810130] = {
-		ik_camera = "Cam800130",
 		character_action = "IK_bed01_idle01",
-		base = 800130,
-		camera_group = 81010,
-		skin_id = 207073,
+		ik_camera = "Cam800130",
 		character_position = "Pos800130",
+		skin_id = 207073,
+		camera_group = 81010,
+		base = 800130,
 		id = 810130,
 		character_id = 20707,
 		ik_id = {},
@@ -37428,15 +37977,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810210] = {
-		ik_camera = "Cam800210",
 		character_action = "IK_desk01_idle01",
-		base = 800210,
-		camera_group = 81020,
-		skin_id = 207073,
+		ik_camera = "Cam800210",
 		character_position = "Pos800210",
+		skin_id = 207073,
+		camera_group = 81020,
+		base = 800210,
 		id = 810210,
 		character_id = 20707,
 		ik_id = {
@@ -37467,15 +38017,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810220] = {
-		ik_camera = "Cam800220",
 		character_action = "IK_desk01_idle01",
-		base = 800220,
-		camera_group = 81020,
-		skin_id = 207073,
+		ik_camera = "Cam800220",
 		character_position = "Pos800220",
+		skin_id = 207073,
+		camera_group = 81020,
+		base = 800220,
 		id = 810220,
 		character_id = 20707,
 		ik_id = {
@@ -37506,15 +38057,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810230] = {
-		ik_camera = "Cam800230",
 		character_action = "IK_desk01_idle01",
-		base = 800230,
-		camera_group = 81020,
-		skin_id = 207073,
+		ik_camera = "Cam800230",
 		character_position = "Pos800230",
+		skin_id = 207073,
+		camera_group = 81020,
+		base = 800230,
 		id = 810230,
 		character_id = 20707,
 		ik_id = {
@@ -37545,15 +38097,16 @@ end)()
 		},
 		enter_scene_anim = {},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810310] = {
-		ik_camera = "Cam800320",
 		character_action = "IK_living01_idle01",
-		base = 800310,
-		camera_group = 81030,
-		skin_id = 207073,
+		ik_camera = "Cam800320",
 		character_position = "Pos800320",
+		skin_id = 207073,
+		camera_group = 81030,
+		base = 800310,
 		id = 810310,
 		character_id = 20707,
 		ik_id = {
@@ -37589,15 +38142,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810320] = {
-		ik_camera = "Cam800310",
 		character_action = "IK_living01_idle01",
-		base = 800320,
-		camera_group = 81030,
-		skin_id = 207073,
+		ik_camera = "Cam800310",
 		character_position = "Pos800310",
+		skin_id = 207073,
+		camera_group = 81030,
+		base = 800320,
 		id = 810320,
 		character_id = 20707,
 		ik_id = {
@@ -37633,15 +38187,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810330] = {
-		ik_camera = "Cam800330",
 		character_action = "IK_living01_idle01",
-		base = 800330,
-		camera_group = 81030,
-		skin_id = 207073,
+		ik_camera = "Cam800330",
 		character_position = "Pos800330",
+		skin_id = 207073,
+		camera_group = 81030,
+		base = 800330,
 		id = 810330,
 		character_id = 20707,
 		ik_id = {
@@ -37677,15 +38232,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810410] = {
-		ik_camera = "Cam800410",
 		character_action = "IK_desk02_idle01",
-		base = 800410,
-		camera_group = 81040,
-		skin_id = 207073,
+		ik_camera = "Cam800410",
 		character_position = "Pos800410",
+		skin_id = 207073,
+		camera_group = 81040,
+		base = 800410,
 		id = 810410,
 		character_id = 20707,
 		ik_id = {
@@ -37742,15 +38298,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810420] = {
-		ik_camera = "Cam800420",
 		character_action = "IK_desk02_idle01",
-		base = 800420,
-		camera_group = 81040,
-		skin_id = 207073,
+		ik_camera = "Cam800420",
 		character_position = "Pos800420",
+		skin_id = 207073,
+		camera_group = 81040,
+		base = 800420,
 		id = 810420,
 		character_id = 20707,
 		ik_id = {},
@@ -37798,15 +38355,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810430] = {
-		ik_camera = "Cam810430",
 		character_action = "IK_desk02_idle02",
-		base = 800430,
-		camera_group = 81040,
-		skin_id = 207073,
+		ik_camera = "Cam810430",
 		character_position = "Pos800430",
+		skin_id = 207073,
+		camera_group = 81040,
+		base = 800430,
 		id = 810430,
 		character_id = 20707,
 		ik_id = {
@@ -37850,15 +38408,16 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
 	}
 	pg.base.dorm3d_ik_status[810440] = {
-		ik_camera = "Cam800440",
 		character_action = "IK_desk02_idle02",
-		base = 800430,
-		camera_group = 81040,
-		skin_id = 207073,
+		ik_camera = "Cam800440",
 		character_position = "Pos800440",
+		skin_id = 207073,
+		camera_group = 81040,
+		base = 800430,
 		id = 810440,
 		character_id = 20707,
 		ik_id = {
@@ -37912,6 +38471,2087 @@ end)()
 			}
 		},
 		enter_extra_item = {},
-		hide_scene_item = {}
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900110] = {
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam900110",
+		character_position = "Pos900110",
+		skin_id = 107101,
+		camera_group = 90010,
+		base = 900110,
+		id = 900110,
+		character_id = 10710,
+		ik_id = {
+			{
+				90011000,
+				0,
+				{
+					4,
+					0.3,
+					230201
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			0
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900120] = {
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam900120",
+		character_position = "Pos900120",
+		skin_id = 107101,
+		camera_group = 90010,
+		base = 900120,
+		id = 900120,
+		character_id = 10710,
+		ik_id = {
+			{
+				90012000,
+				0,
+				{
+					4,
+					0.3,
+					230202
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			0
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900130] = {
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam900130",
+		character_position = "Pos900130",
+		skin_id = 107101,
+		camera_group = 90010,
+		base = 900130,
+		id = 900130,
+		character_id = 10710,
+		ik_id = {
+			{
+				90013000,
+				0,
+				{
+					4,
+					0.3,
+					230203
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900210] = {
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam900210",
+		character_position = "Pos900210",
+		skin_id = 107101,
+		camera_group = 90020,
+		base = 900210,
+		id = 900210,
+		character_id = 10710,
+		ik_id = {},
+		touch_data = {
+			{
+				9001001,
+				0,
+				{
+					4,
+					0.3,
+					230205
+				}
+			}
+		},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.068,
+				0.104
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.05
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900220] = {
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam900220",
+		character_position = "Pos900220",
+		skin_id = 107101,
+		camera_group = 90020,
+		base = 900220,
+		id = 900220,
+		character_id = 10710,
+		ik_id = {
+			{
+				90022000,
+				0,
+				{
+					4,
+					0.3,
+					230206
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.05
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900230] = {
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam900230",
+		character_position = "Pos900230",
+		skin_id = 107101,
+		camera_group = 90020,
+		base = 900230,
+		id = 900230,
+		character_id = 10710,
+		ik_id = {
+			{
+				90023000,
+				0,
+				{
+					4,
+					0.3,
+					230207
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.05
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900310] = {
+		character_action = "IK_piano01_idle01",
+		ik_camera = "Cam900310",
+		character_position = "Pos900310",
+		skin_id = 107101,
+		camera_group = 90030,
+		base = 900310,
+		id = 900310,
+		character_id = 10710,
+		ik_id = {
+			{
+				90031000,
+				0,
+				{
+					4,
+					0.3,
+					230209
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900320] = {
+		character_action = "IK_piano01_idle01",
+		ik_camera = "Cam900320",
+		character_position = "Pos900320",
+		skin_id = 107101,
+		camera_group = 90030,
+		base = 900320,
+		id = 900320,
+		character_id = 10710,
+		ik_id = {
+			{
+				90032000,
+				0,
+				{
+					4,
+					0.3,
+					230210
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900330] = {
+		character_action = "IK_piano01_idle01",
+		ik_camera = "Cam900330",
+		character_position = "Pos900330",
+		skin_id = 107101,
+		camera_group = 90030,
+		base = 900330,
+		id = 900330,
+		character_id = 10710,
+		ik_id = {
+			{
+				90033000,
+				0,
+				{
+					4,
+					0.3,
+					230211
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900410] = {
+		character_action = "FFIK_closet01_idle01",
+		ik_camera = "Cam900410",
+		character_position = "Pos900410",
+		skin_id = 107101,
+		camera_group = 90040,
+		base = 900410,
+		id = 900410,
+		character_id = 10710,
+		ik_id = {
+			{
+				90041000,
+				0,
+				{
+					4,
+					0.3,
+					230220
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.068,
+				0.104
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900420] = {
+		character_action = "FFIK_closet01_idle01",
+		ik_camera = "Cam900420",
+		character_position = "Pos900420",
+		skin_id = 107101,
+		camera_group = 90040,
+		base = 900420,
+		id = 900420,
+		character_id = 10710,
+		ik_id = {
+			{
+				90042000,
+				0,
+				{
+					4,
+					0.3,
+					230221
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900430] = {
+		character_action = "FFIK_closet01_idle02",
+		ik_camera = "Cam900430",
+		character_position = "Pos900430",
+		skin_id = 107101,
+		camera_group = 90040,
+		base = 900430,
+		id = 900430,
+		character_id = 10710,
+		ik_id = {
+			{
+				90043000,
+				0,
+				{
+					4,
+					0.3,
+					230222
+				}
+			}
+		},
+		touch_data = {
+			{
+				9001002,
+				0,
+				{
+					4,
+					0.3,
+					230223
+				}
+			}
+		},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[900440] = {
+		character_action = "FFIK_closet01_idle02",
+		ik_camera = "Cam900440",
+		character_position = "Pos900440",
+		skin_id = 107101,
+		camera_group = 90040,
+		base = 900440,
+		id = 900440,
+		character_id = 10710,
+		ik_id = {
+			{
+				90044000,
+				0,
+				{
+					4,
+					0.3,
+					230224
+				}
+			},
+			{
+				90044001,
+				0,
+				{
+					4,
+					0.3,
+					230225
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			0,
+			1,
+			1,
+			0,
+			0,
+			1
+		},
+		cloth_colliders = {
+			{
+				"Magica Capsule Collider (Bip001 L Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Thigh)",
+				1,
+				0.091,
+				0.058
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 L UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Head)",
+				1,
+				0.032,
+				0.052
+			},
+			{
+				"Magica Capsule Collider (Bip001 L Forearm)",
+				1,
+				0.057,
+				0.069
+			},
+			{
+				"Magica Capsule Collider (Bip001 R UpperArm)",
+				1,
+				0.053,
+				0.06
+			},
+			{
+				"Magica Capsule Collider (Bip001 R Clavicle)",
+				1,
+				0.049,
+				0.048
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Spine2)",
+				1,
+				0.105,
+				0.075
+			},
+			{
+				"Magica Capsule Collider (Bip001 Pelvis)",
+				1,
+				0.145,
+				0.145
+			}
+		},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910110] = {
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam900110",
+		character_position = "Pos900110",
+		skin_id = 107103,
+		camera_group = 91010,
+		base = 900110,
+		id = 910110,
+		character_id = 10710,
+		ik_id = {
+			{
+				91011000,
+				0,
+				{
+					4,
+					0.3,
+					230201
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			0
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910120] = {
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam900120",
+		character_position = "Pos900120",
+		skin_id = 107103,
+		camera_group = 91010,
+		base = 900120,
+		id = 910120,
+		character_id = 10710,
+		ik_id = {
+			{
+				91012000,
+				0,
+				{
+					4,
+					0.3,
+					230202
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			0
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910130] = {
+		character_action = "IK_bed01_idle01",
+		ik_camera = "Cam900130",
+		character_position = "Pos900130",
+		skin_id = 107103,
+		camera_group = 91010,
+		base = 900130,
+		id = 910130,
+		character_id = 10710,
+		ik_id = {
+			{
+				91013000,
+				0,
+				{
+					4,
+					0.3,
+					230203
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910210] = {
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam900210",
+		character_position = "Pos900210",
+		skin_id = 107103,
+		camera_group = 91020,
+		base = 900210,
+		id = 910210,
+		character_id = 10710,
+		ik_id = {},
+		touch_data = {
+			{
+				9001001,
+				0,
+				{
+					4,
+					0.3,
+					230205
+				}
+			}
+		},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.05
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910220] = {
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam900220",
+		character_position = "Pos900220",
+		skin_id = 107103,
+		camera_group = 91020,
+		base = 900220,
+		id = 910220,
+		character_id = 10710,
+		ik_id = {
+			{
+				91022000,
+				0,
+				{
+					4,
+					0.3,
+					230206
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.05
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910230] = {
+		character_action = "IK_living01_idle01",
+		ik_camera = "Cam900230",
+		character_position = "Pos900230",
+		skin_id = 107103,
+		camera_group = 91020,
+		base = 900230,
+		id = 910230,
+		character_id = 10710,
+		ik_id = {
+			{
+				91023000,
+				0,
+				{
+					4,
+					0.3,
+					230207
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.05
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910310] = {
+		character_action = "IK_piano01_idle01",
+		ik_camera = "Cam900310",
+		character_position = "Pos900310",
+		skin_id = 107103,
+		camera_group = 91030,
+		base = 900310,
+		id = 910310,
+		character_id = 10710,
+		ik_id = {
+			{
+				91031000,
+				0,
+				{
+					4,
+					0.3,
+					230209
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910320] = {
+		character_action = "IK_piano01_idle01",
+		ik_camera = "Cam900320",
+		character_position = "Pos900320",
+		skin_id = 107103,
+		camera_group = 91030,
+		base = 900320,
+		id = 910320,
+		character_id = 10710,
+		ik_id = {
+			{
+				91032000,
+				0,
+				{
+					4,
+					0.3,
+					230210
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910330] = {
+		character_action = "IK_piano01_idle01",
+		ik_camera = "Cam900330",
+		character_position = "Pos900330",
+		skin_id = 107103,
+		camera_group = 91030,
+		base = 900330,
+		id = 910330,
+		character_id = 10710,
+		ik_id = {
+			{
+				91033000,
+				0,
+				{
+					4,
+					0.3,
+					230211
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910410] = {
+		character_action = "FFIK_closet01_idle01",
+		ik_camera = "Cam910410",
+		character_position = "Pos900410",
+		skin_id = 107103,
+		camera_group = 91040,
+		base = 900410,
+		id = 910410,
+		character_id = 10710,
+		ik_id = {
+			{
+				91041000,
+				0,
+				{
+					4,
+					0.3,
+					230220
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910420] = {
+		character_action = "FFIK_closet01_idle01",
+		ik_camera = "Cam900420",
+		character_position = "Pos900420",
+		skin_id = 107103,
+		camera_group = 91040,
+		base = 900420,
+		id = 910420,
+		character_id = 10710,
+		ik_id = {
+			{
+				91042000,
+				0,
+				{
+					4,
+					0.3,
+					230221
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle01_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910430] = {
+		character_action = "FFIK_closet01_idle02",
+		ik_camera = "Cam900430",
+		character_position = "Pos900430",
+		skin_id = 107103,
+		camera_group = 91040,
+		base = 900430,
+		id = 910430,
+		character_id = 10710,
+		ik_id = {
+			{
+				91043000,
+				0,
+				{
+					4,
+					0.3,
+					230222
+				}
+			}
+		},
+		touch_data = {
+			{
+				9001002,
+				0,
+				{
+					4,
+					0.3,
+					230223
+				}
+			}
+		},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
+	}
+	pg.base.dorm3d_ik_status[910440] = {
+		character_action = "FFIK_closet01_idle02",
+		ik_camera = "Cam900440",
+		character_position = "Pos900440",
+		skin_id = 107103,
+		camera_group = 91040,
+		base = 900440,
+		id = 910440,
+		character_id = 10710,
+		ik_id = {
+			{
+				91044000,
+				0,
+				{
+					4,
+					0.3,
+					230224
+				}
+			},
+			{
+				91044001,
+				0,
+				{
+					4,
+					0.3,
+					230225
+				}
+			}
+		},
+		touch_data = {},
+		use_cloth = {
+			1,
+			0,
+			0,
+			1,
+			1
+		},
+		cloth_colliders = {},
+		head_track = {
+			1,
+			0,
+			0,
+			0.1
+		},
+		enter_scene_anim = {
+			{
+				5001,
+				"FFIK_closet01_idle02_CG"
+			}
+		},
+		enter_extra_item = {},
+		hide_scene_item = {},
+		effect = {}
 	}
 end)()

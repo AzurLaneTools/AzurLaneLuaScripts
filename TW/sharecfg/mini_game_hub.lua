@@ -79,7 +79,8 @@ pg.mini_game_hub.all = {
 	77,
 	78,
 	79,
-	80
+	80,
+	81
 }
 pg.base = pg.base or {}
 pg.base.mini_game_hub = {}
@@ -1068,6 +1069,16 @@ pg.base.mini_game_hub = {}
 		reward_target = 0,
 		id = 80,
 		act_id = 51213,
+		signet_reward = {}
+	}
+	pg.base.mini_game_hub[81] = {
+		reward = 0,
+		reward_display = "",
+		reward_need = 7,
+		reborn_times = 1,
+		reward_target = 0,
+		id = 81,
+		act_id = 51706,
 		signet_reward = {}
 	}
 end)()

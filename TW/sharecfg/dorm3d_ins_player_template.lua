@@ -32,7 +32,11 @@ pg.dorm3d_ins_player_template.all = {
 	27,
 	28,
 	29,
-	30
+	30,
+	31,
+	32,
+	33,
+	34
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_player_template = {}
@@ -306,6 +310,42 @@ pg.base.dorm3d_ins_player_template = {}
 		},
 		npc_reply = {
 			30
+		}
+	}
+	pg.base.dorm3d_ins_player_template[31] = {
+		id = 31,
+		message = {
+			"yuekechengII_1_1"
+		},
+		npc_reply = {
+			31
+		}
+	}
+	pg.base.dorm3d_ins_player_template[32] = {
+		id = 32,
+		message = {
+			"yuekechengII_1_2"
+		},
+		npc_reply = {
+			32
+		}
+	}
+	pg.base.dorm3d_ins_player_template[33] = {
+		id = 33,
+		message = {
+			"yuekechengII_2_1"
+		},
+		npc_reply = {
+			33
+		}
+	}
+	pg.base.dorm3d_ins_player_template[34] = {
+		id = 34,
+		message = {
+			"yuekechengII_2_2"
+		},
+		npc_reply = {
+			34
 		}
 	}
 end)()

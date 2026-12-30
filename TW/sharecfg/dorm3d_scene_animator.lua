@@ -44,7 +44,8 @@ pg.dorm3d_scene_animator.all = {
 	4004,
 	4005,
 	4006,
-	4007
+	4007,
+	5001
 }
 pg.dorm3d_scene_animator.get_id_list_by_room_id = {
 	{
@@ -108,6 +109,9 @@ pg.dorm3d_scene_animator.get_id_list_by_room_id = {
 		4005,
 		4006,
 		4007
+	},
+	[23] = {
+		5001
 	}
 }
 pg.base = pg.base or {}
@@ -323,5 +327,10 @@ pg.base.dorm3d_scene_animator = {}
 		id = 4007,
 		room_id = 22,
 		item_name = "FurnitureSlots/2220202/pre_db_yuanchou01_chamber02(Clone)/pre_db_yc_table01/all/bone_all/bone_yc_cup_01/bone_yc_cup_02/bone_yc_cup_03/vfx_bomb03"
+	}
+	pg.base.dorm3d_scene_animator[5001] = {
+		id = 5001,
+		room_id = 23,
+		item_name = "FurnitureSlots/2230104/pre_db_yuekecheng_cornerward01(Clone)/pre_db_ykc_wardrobe01"
 	}
 end)()

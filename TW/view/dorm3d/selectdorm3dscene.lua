@@ -404,7 +404,7 @@ slot0.ShowIconTipWindow = function(slot0, slot1, slot2)
 	})
 	slot4, slot5 = slot3:getDownloadNeedSize()
 
-	setText(slot0.rtIconTip:Find("window/Text"), i18n("dorm3d_role_assets_download", ShipGroup.getDefaultShipNameByGroupID(slot3:getPersonalGroupId()), slot3:needDownload() and slot5 or "0B"))
+	setText(slot0.rtIconTip:Find("window/Text"), i18n("dorm3d_role_assets_download", Apartment.GetName(slot3:getPersonalGroupId()), slot3:needDownload() and slot5 or "0B"))
 	onButton(slot0, slot0.rtIconTip:Find("window/btn_confirm"), function ()
 		uv0:emit(SelectDorm3DMediator.ON_UNLOCK_DORM_ROOM, uv1)
 	end, SFX_CONFIRM)

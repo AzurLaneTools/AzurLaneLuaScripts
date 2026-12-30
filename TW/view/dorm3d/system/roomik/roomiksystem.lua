@@ -1,6 +1,7 @@
 slot0 = class("RoomIKSystem", import("view.dorm3d.Core.BaseSystem"))
 slot0.ENTER_IK = "RoomIKSystem.ENTER_IK"
 slot0.REPLACE_IK_STATUS = "RoomIKSystem.REPLACE_IK_STATUS"
+slot0.PLAY_EFFECT = "RoomIKSystem.PLAY_EFFECT"
 slot0.EXIT_IK_WITH_RETURN = "RoomIKSystem.EXIT_IK_WITH_RETURN"
 slot0.ENTER_STOCKING_IK_MODE = "RoomIKSystem.ENTER_STOCKING_IK_MODE"
 slot0.EXIT_STOCKING_IK_MODE = "RoomIKSystem.EXIT_STOCKING_IK_MODE"
@@ -134,6 +135,11 @@ end
 
 slot0.OnDispose = function(slot0)
 	slot0.transitionSerial = slot0.transitionSerial + 1
+
+	if slot0.modeState ~= uv0.MODE_STATE.IDLE then
+		slot0:Emit(DormEffectSystem.CLEAR_EFFECT)
+	end
+
 	slot1 = slot0:GetCurrentLadyEnv()
 
 	if slot0:IsInIKTimelineMode() then
@@ -712,6 +718,7 @@ slot0.SetIKStatus = function(slot0, slot1, slot2, slot3, slot4, slot5, slot6, sl
 	slot0:Emit(Dorm3dRoomTemplateScene.EXTRA_PLAY_ENTER_SCENE_ANIM, slot2.enter_scene_anim, true)
 	slot0:Emit(Dorm3dRoomTemplateScene.EXTRA_PLAY_ENTER_EXTRA_ITEM, slot1, slot2.enter_extra_item, true)
 	slot0:Emit(Dorm3dRoomTemplateScene.EXTRA_HIDE_SCENE_ITEM, slot2.hide_scene_item)
+	slot0:Emit(DormEffectSystem.PLAY_EFFECT, slot2.effect)
 	onNextTick(function ()
 		if not uv0.session:IsCurrent(uv1) then
 			return
@@ -730,6 +737,9 @@ end
 
 slot0.ClearIKStatusRuntime = function(slot0, slot1, slot2)
 	slot2 = slot2 or {}
+
+	slot0:Emit(DormEffectSystem.STOP_EFFECT)
+
 	slot0.session.enableIKTip = false
 
 	slot0:CancelControlInput()
@@ -766,6 +776,8 @@ end
 
 slot0.ClearIKRuntime = function(slot0, slot1, slot2)
 	slot2 = slot2 or {}
+
+	slot0:Emit(DormEffectSystem.CLEAR_EFFECT)
 
 	if slot0.session.ikSwitchSkinId then
 		slot1:SwitchCharacterSkin(slot0:GetApartment():GetConfigID(), slot0.session.ikSwitchSkinId)

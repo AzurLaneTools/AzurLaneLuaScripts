@@ -373,8 +373,20 @@ end
 
 slot7.HandleWallCldWithBullet = function(slot0, slot1, slot2)
 	for slot7 = 1, #slot2 do
-		if slot2[slot7].data.type == uv0.CldType.BULLET and slot8.Active == true and slot8.ImmuneCLD == false and not slot0._proxy:HandleWallHitByBullet(slot1, slot0:GetBullet(slot8.UID)) then
-			return
+		if slot2[slot7].data.type == uv0.CldType.BULLET and slot8.Active == true and slot8.ImmuneCLD == false then
+			if not slot0:GetBullet(slot8.UID) and not slot1._missingBulletTraceLogged then
+				slot1._missingBulletTraceLogged = true
+				slot10 = slot2[slot7]
+				slot11 = slot1:GetHost()
+				slot12 = slot0._proxy:GetWallList()
+
+				originalPrint(string.format("[WallBulletTrace] frame=%s wallUID=%s wall=%s host=%s hostType=%s buff=%s effect=%s remaining=%s wallMatch=%s bulletUID=%s bullet=%s node=%s nodeData=%s area=%s active=%s immune=%s iff=%s index=%s count=%s cldSystem=%s proxy=%s bulletList=%s", tostring(Time.frameCount), tostring(slot1:GetUniqueID()), tostring(slot1), tostring(slot11), tostring(slot11 and slot11.__name), tostring(slot11 and slot11._buffID), tostring(slot11 and slot11._tempData and slot11._tempData.id), tostring(slot11 and slot11._count), tostring(slot12 and slot12[slot1:GetUniqueID()] == slot1), tostring(slot8.UID), tostring(slot9), tostring(slot10), tostring(slot8), tostring(slot10.area), tostring(slot8.Active), tostring(slot8.ImmuneCLD), tostring(slot8.IFF), tostring(slot7), tostring(slot3), tostring(slot0), tostring(slot0._proxy), tostring(slot0._proxy:GetBulletList())))
+				originalPrint(debug.traceback("[WallBulletTrace] active node without bullet", 2))
+			end
+
+			if not slot0._proxy:HandleWallHitByBullet(slot1, slot9) then
+				return
+			end
 		end
 	end
 end

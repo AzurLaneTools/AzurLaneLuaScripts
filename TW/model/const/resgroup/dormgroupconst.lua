@@ -4,6 +4,34 @@ slot1 = {
 }
 slot2, slot3 = nil
 
+slot4 = function(slot0, slot1)
+	if not slot1 or #slot1 == 0 then
+		return 0
+	end
+
+	if not slot0.cachedHashPath or not PathMgr.FileExists(slot2) then
+		return 0
+	end
+
+	slot3 = {}
+
+	for slot8, slot9 in ipairs(PathMgr.ReadAllLines(slot2):ToTable()) do
+		slot10, slot11 = string.match(slot9, "^([^,]+),([^,]+)")
+
+		if slot10 and tonumber(slot11) then
+			slot3[slot10] = slot12
+		end
+	end
+
+	slot5 = 0
+
+	for slot9, slot10 in ipairs(slot1) do
+		slot5 = slot5 + (slot3[slot10] or 0)
+	end
+
+	return slot5
+end
+
 return {
 	DormGroupName = "DORM",
 	DormMgr = nil,
@@ -262,9 +290,10 @@ return {
 	end,
 	GetDelRoomSize = function (slot0, slot1)
 		slot2 = 0
+		slot3 = uv0.GetDormMgr()
 
-		for slot6, slot7 in ipairs(slot1) do
-			slot2 = slot2 + uv1.GetDormMgr():GetCacheFileSize(uv1.GetFilePathList(uv0[slot7] .. slot0))
+		for slot7, slot8 in ipairs(slot1) do
+			slot2 = slot2 + uv2(slot3, uv0.GetFilePathList(uv1[slot8] .. slot0))
 		end
 
 		return HashUtil.BytesToString(slot2)

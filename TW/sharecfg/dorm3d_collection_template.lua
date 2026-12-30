@@ -239,6 +239,32 @@ pg.dorm3d_collection_template.all = {
 	2222,
 	2223,
 	2225,
+	2301,
+	2302,
+	2303,
+	2304,
+	2305,
+	2306,
+	2307,
+	2308,
+	2309,
+	2310,
+	2311,
+	2312,
+	2313,
+	2314,
+	2315,
+	2316,
+	2317,
+	2318,
+	2319,
+	2320,
+	2321,
+	2322,
+	2323,
+	2324,
+	2325,
+	2326,
 	2601,
 	2602,
 	2603,
@@ -505,6 +531,34 @@ pg.dorm3d_collection_template.get_id_list_by_room_id = {
 		2222,
 		2223,
 		2225
+	},
+	[23] = {
+		2301,
+		2302,
+		2303,
+		2304,
+		2305,
+		2306,
+		2307,
+		2308,
+		2309,
+		2310,
+		2311,
+		2312,
+		2313,
+		2314,
+		2315,
+		2316,
+		2317,
+		2318,
+		2319,
+		2320,
+		2321,
+		2322,
+		2323,
+		2324,
+		2325,
+		2326
 	},
 	[26] = {
 		2601,
@@ -5428,6 +5482,552 @@ end)()
 		},
 		vfx_prefab = {
 			"fbx/litmap_01/pre_db_cupboard51/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2301] = {
+		name = "清雅花卉畫",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "花卉入畫清雅自然，自有一份賞心悅目的雅趣，休息時看上一眼也很舒心。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2301,
+		icon = "3Ddrom_yuekecheng_item1",
+		model = {
+			"fbx/litmap_01/pre_db_billboard68"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard68/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2302] = {
+		name = "琴房桌燈",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "柔和的燈光陪伴日常練琴，翻閱樂譜時也多了幾分便利。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2302,
+		icon = "3Ddrom_yuekecheng_item2",
+		model = {
+			"fbx/litmap_01/pre_db_desklamp16"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_desklamp16/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2303] = {
+		name = "懷舊收音機",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "帶著舊日情調的收音機，聽聽節目便能輕鬆打發閒暇。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2303,
+		icon = "3Ddrom_yuekecheng_item3",
+		model = {
+			"fbx/litmap_01/pre_db_decoration43"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration43/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2304] = {
+		name = "遠航帆船畫",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "帆船的風姿留在畫中，頗有幾分航海的趣味。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2304,
+		icon = "3Ddrom_yuekecheng_item4",
+		model = {
+			"fbx/litmap_01/pre_db_billboard54a"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard54a/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2305] = {
+		name = "裝飾插花",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "花卉與雅緻陳設相互映襯，房間的一角也顯得生動起來。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2305,
+		icon = "3Ddrom_yuekecheng_item5",
+		model = {
+			"fbx/litmap_01/pre_db_flowerpot37"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_flowerpot37/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2306] = {
+		name = "休憩落地燈",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "一盞落地燈安放在休憩處，晚間的小聚便多了幾分親切。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2306,
+		icon = "3Ddrom_yuekecheng_item6",
+		model = {
+			"fbx/litmap_01/pre_db_floorlamp01"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_floorlamp01/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2307] = {
+		name = "旅行留聲機",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "攜帶方便的復古留聲機，出遊時也能欣賞喜歡的旋律。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2307,
+		icon = "3Ddrom_yuekecheng_item7",
+		model = {
+			"fbx/litmap_01/pre_db_decoration48"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration48/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2308] = {
+		name = "珍藏唱片",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "一張喜歡的唱片，足夠陪伴一個寂寞的夜晚。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2308,
+		icon = "3Ddrom_yuekecheng_item8",
+		model = {
+			"fbx/litmap_01/pre_db_decoration28b"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration28b/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2309] = {
+		name = "練琴譜架",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "日常練琴的小幫手，既實用，又為演奏添了一份認真的儀式感。",
+		text = "dorm3d_yuekecheng_table",
+		id = 2309,
+		icon = "3Ddrom_yuekecheng_item9",
+		model = {
+			"fbx/litmap_01/pre_db_yuekecheng_shelf02"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_yuekecheng_shelf02/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2310] = {
+		name = "海濱帆船畫",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "海邊的帆影帶著悠閒出遊的情調，擺在房中頗顯清爽。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2310,
+		icon = "3Ddrom_yuekecheng_item10",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_billboard64"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_billboard64/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2311] = {
+		name = "帆船模型",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "帆船陳列在房間裡自成一景，也很適合與來客聊聊遠行的見聞。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2311,
+		icon = "3Ddrom_yuekecheng_item11",
+		model = {
+			"fbx/litmap_01/pre_db_collectibles02"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_collectibles02/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2312] = {
+		name = "休憩坐凳",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "舒適又得體的床邊坐凳，自有一份居家的妥帖。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2312,
+		icon = "3Ddrom_yuekecheng_item12",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_ykc_bed01a_0"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_ykc_bed01a_0/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2313] = {
+		name = "米白連身裙",
+		award = 0,
+		time = 2,
+		room_id = 23,
+		desc = "得體的連身裙，日常出門或赴約小聚都能穿得自在。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2313,
+		icon = "3Ddrom_yuekecheng_item13",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night/pre_db_coathanger06_6"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0_night/pre_db_coathanger06_6/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2314] = {
+		name = "優雅高跟鞋",
+		award = 0,
+		time = 1,
+		room_id = 23,
+		desc = "優雅得體的高跟鞋，陪伴每一次用心準備的出門時刻。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2314,
+		icon = "3Ddrom_yuekecheng_item14",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0/pre_db_shoe08_03"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng_cornerward01_0/pre_db_shoe08_03/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2315] = {
+		name = "小聚圓桌",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "日常的停留，也能兼顧自在與款待的周到。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2315,
+		icon = "3Ddrom_yuekecheng_item15",
+		model = {
+			"fbx/litmap_01/pre_db_table34"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_table34/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2316] = {
+		name = "閱讀檯燈",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "舒適的照明陪著閱讀，也陪著那些不急著結束的閒暇。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2316,
+		icon = "3Ddrom_yuekecheng_item16",
+		model = {
+			"fbx/litmap_01/pre_db_desklamp17"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_desklamp17/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2317] = {
+		name = "晚間桌燈",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "夜晚亮起的一盞燈，為房間添了些安穩的居家氣息",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2317,
+		icon = "3Ddrom_yuekecheng_item17",
+		model = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_desklamp14_1"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"no_bake_pay_prop/bedroom/pre_db_yuekecheng01_bedroom01_0/pre_db_desklamp14_1/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2318] = {
+		name = "窗景掛畫",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "得體的窗景掛畫裝飾著居室，閒坐時看著也很舒服。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2318,
+		icon = "3Ddrom_yuekecheng_item18",
+		model = {
+			"fbx/litmap_01/pre_db_billboard62b"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard62b/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2319] = {
+		name = "日用收納櫃",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "日常小物各得其所，取用時自​​然省心不少。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2319,
+		icon = "3Ddrom_yuekecheng_item19",
+		model = {
+			"fbx/litmap_01/pre_db_table32"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_table32/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2320] = {
+		name = "軍帽收藏",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "軍帽妥帖陳列，頗有一份鄭重珍藏的意味。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2320,
+		icon = "3Ddrom_yuekecheng_item20",
+		model = {
+			"fbx/litmap_01/pre_db_jewelrybox03"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_jewelrybox03/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2321] = {
+		name = "簡約派掛畫",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "一幅簡單耐看的鑰匙畫，為房間添一點生活趣味。",
+		text = "dorm3d_yuekecheng_bed",
+		id = 2321,
+		icon = "3Ddrom_yuekecheng_item21",
+		model = {
+			"fbx/litmap_01/pre_db_decoration46_3"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration46_3/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2322] = {
+		name = "迷你裝飾盤",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "喜歡的裝飾盤擺在身邊，房間也多了一點個人喜好。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2322,
+		icon = "3Ddrom_yuekecheng_item22",
+		model = {
+			"fbx/litmap_05/pre_db_decoration45"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_05/pre_db_decoration45/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2323] = {
+		name = "航海船鐘",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "航海情調融入居室，一件船鐘也是耐看的陳設。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2323,
+		icon = "3Ddrom_yuekecheng_item23",
+		model = {
+			"fbx/litmap_01/pre_db_yuekecheng_decoration01"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_yuekecheng_decoration01/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2324] = {
+		name = "復古地圖掛畫",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "值得欣賞的居家陳設，復古情調中仍藏著探索的趣味。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2324,
+		icon = "3Ddrom_yuekecheng_item25",
+		model = {
+			"fbx/litmap_01/pre_db_billboard63"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_billboard63/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2325] = {
+		name = "暖光燭台",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "細長的燭台托起一截白蠟，點燃後能灑下溫暖穩定的光。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2325,
+		icon = "3Ddrom_yuekecheng_item26",
+		model = {
+			"fbx/litmap_01/pre_db_decoration42"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_decoration42/vfx_wupintishi01"
+		}
+	}
+	pg.base.dorm3d_collection_template[2326] = {
+		name = "守時立鐘",
+		award = 0,
+		time = 0,
+		room_id = 23,
+		desc = "端正的陳設自有一份安穩氣息，與日常起居相處得恰如其分。偶爾抬眼確認時間，接下來的安排便有了分寸。",
+		text = "dorm3d_yuekecheng_chair",
+		id = 2326,
+		icon = "3Ddrom_yuekecheng_item27",
+		model = {
+			"fbx/litmap_01/pre_db_clock06"
+		},
+		unlock = {
+			1,
+			10710,
+			1
+		},
+		vfx_prefab = {
+			"fbx/litmap_01/pre_db_clock06/vfx_wupintishi01"
 		}
 	}
 	pg.base.dorm3d_collection_template[2601] = {

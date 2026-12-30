@@ -32,7 +32,11 @@ pg.dorm3d_ins_npc_template.all = {
 	27,
 	28,
 	29,
-	30
+	30,
+	31,
+	32,
+	33,
+	34
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_ins_npc_template = {}
@@ -247,5 +251,33 @@ pg.base.dorm3d_ins_npc_template = {}
 		time = 10,
 		npc_reply = "",
 		id = 30
+	}
+	pg.base.dorm3d_ins_npc_template[31] = {
+		ship_group = 10710,
+		message = "yuekechengII_1_1_1",
+		time = 30,
+		npc_reply = "",
+		id = 31
+	}
+	pg.base.dorm3d_ins_npc_template[32] = {
+		ship_group = 10710,
+		message = "yuekechengII_1_2_1",
+		time = 10,
+		npc_reply = "",
+		id = 32
+	}
+	pg.base.dorm3d_ins_npc_template[33] = {
+		ship_group = 10710,
+		message = "yuekechengII_2_1_1",
+		time = 30,
+		npc_reply = "",
+		id = 33
+	}
+	pg.base.dorm3d_ins_npc_template[34] = {
+		ship_group = 10710,
+		message = "yuekechengII_2_2_1",
+		time = 10,
+		npc_reply = "",
+		id = 34
 	}
 end)()

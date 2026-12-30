@@ -48,6 +48,11 @@ slot0.init = function(slot0)
 	slot0.btnZone = slot0._tf:Find("Center/Zone")
 	slot0.btnAr = slot0._tf:Find("Center/Ar")
 	slot0.ARchecker = GetComponent(slot0.btnAr.gameObject, "ARChecker")
+
+	if PLATFORM == PLATFORM_OPENHARMONY then
+		setActive(slot0.btnAr, false)
+	end
+
 	slot0.btnAnimSpeed = slot0._tf:Find("Center/AnimSpeed")
 	slot0.listAnimSpeed = slot0.btnAnimSpeed:Find("Bar")
 

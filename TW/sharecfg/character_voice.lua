@@ -217,7 +217,7 @@ pg.base.character_voice = {}
 		spine_action = "normal",
 		profile_index = 10,
 		sp_trans_l2d = 0,
-		l2d_action = "",
+		l2d_action = "main_7",
 		unlock_condition = {
 			0,
 			0

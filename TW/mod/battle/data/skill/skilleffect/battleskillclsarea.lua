@@ -113,9 +113,8 @@ slot4.doCLS = function(slot0, slot1)
 			for slot4, slot5 in ipairs(slot0) do
 				if slot5.Active then
 					slot7 = uv0:GetUnitList()[slot5.UID]
-					slot9 = math.floor(uv1._damageDiveDMGRate[slot7:GetCurrentOxyState()] * uv2)
 
-					uv0:HandleDirectDamage(slot7, uv2)
+					uv0:HandleDirectDamage(slot7, math.floor(uv1._damageDiveDMGRate[slot7:GetCurrentOxyState()] * uv2))
 					uv3.Battle.PlayBattleSFX(uv1._damageSFX)
 
 					if uv1._damageBuffID and slot7:IsAlive() then

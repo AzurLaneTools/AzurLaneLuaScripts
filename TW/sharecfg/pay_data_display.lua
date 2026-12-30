@@ -66,6 +66,8 @@ pg.pay_data_display.all = {
 	9030,
 	9031,
 	9032,
+	9033,
+	9034,
 	1305,
 	1308,
 	2022,
@@ -259,6 +261,7 @@ pg.pay_data_display.all = {
 	70001,
 	70002,
 	70003,
+	70004,
 	80001
 }
 pg.pay_data_display.get_id_list_by_extra_service = {
@@ -329,6 +332,8 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9030,
 		9031,
 		9032,
+		9033,
+		9034,
 		2022,
 		2023,
 		2024,
@@ -526,6 +531,7 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		70001,
 		70002,
 		70003,
+		70004,
 		80001
 	}
 }
@@ -8022,6 +8028,276 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
+	pg.base.pay_data_display[9033] = {
+		picture = "fudai43",
+		name = "浪漫繽紛夜禮盒·II",
+		type = 1,
+		second_text = "大量獎勵",
+		tag = 2,
+		subject = "浪漫繽紛夜禮盒·II",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 990,
+		descrip_extra = "*禮盒將發送到郵箱，請注意查收。\n*重覆獲得已擁有的換裝時，則自動置換成等價的鑽石。",
+		limit_group = 0,
+		id = 9033,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao182",
+		extra_gem = 0,
+		descrip = "可獲得一件角色換裝，2027鑽，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond220",
+		name_display = "浪漫繽紛夜禮盒·II",
+		first_text = "隨機換裝和大量鑽石",
+		akashi_pick = 1,
+		skin_inquire_relation = 86236,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86236,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					30
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81251,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86236,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			}
+		}
+	}
+	pg.base.pay_data_display[9034] = {
+		picture = "fudai31",
+		name = "慶典狂歡夜禮盒·II·復刻",
+		type = 1,
+		second_text = "大量獎勵",
+		tag = 2,
+		subject = "慶典狂歡夜禮盒·II·復刻",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 990,
+		descrip_extra = "*禮盒將發送到郵箱，請注意查收。\n*重複獲得已擁有的換裝時，則自動置換成等價的鑽石。",
+		limit_group = 0,
+		id = 9034,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "com.hkmanjuu.azurlane.libao183",
+		extra_gem = 0,
+		descrip = "可獲得一件角色換裝，2026鑽，和大量其他獎勵",
+		airijp_id = "com.yostarjp.azurlane.diamond221",
+		name_display = "慶典狂歡夜禮盒·II·復刻",
+		first_text = "隨機換裝和大量鑽石",
+		akashi_pick = 1,
+		skin_inquire_relation = 86223,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86223,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					30
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81231,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86223,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
 	pg.base.pay_data_display[1305] = {
 		picture = "battlepass_winter_1",
 		name = "春季特許巡遊憑證",
@@ -11069,6 +11345,8 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[2059] = {
 		picture = "ui6",
 		name = "忍者之城主題禮包（豪華版）",
@@ -11272,8 +11550,6 @@ pg.base.pay_data_display = {}
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[2068] = {
 		picture = "ui7",
 		name = "甜點女僕屋主題禮包",
@@ -21721,6 +21997,8 @@ end)()
 		},
 		drop_item = {}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[4863] = {
 		picture = "tech3_promotion",
 		name = "最高方案研發禮包（三期）高級版",
@@ -21859,8 +22137,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[4865] = {
 		picture = "tech3_promotion",
 		name = "最高方案研發禮包（第三期）升級版",
@@ -26437,6 +26713,78 @@ end)()
 					2026,
 					12,
 					24
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					13
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[70004] = {
+		picture = "",
+		name = "受縛的幻夢",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "受縛的幻夢",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 690,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 70004,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 168,
+		id_str = "com.hkmanjuu.azurlane.skin4",
+		extra_gem = 0,
+		descrip = "受縛的幻夢",
+		airijp_id = "com.yostarjp.azurlane.skin4",
+		display = "",
+		name_display = "受縛的幻夢",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				7,
+				805033,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					30
 				},
 				{
 					0,

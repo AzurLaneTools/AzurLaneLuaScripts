@@ -61,6 +61,7 @@ slot0.Ctor = function(slot0, ...)
 end
 
 slot0.preload = function(slot0, slot1)
+	slot0.dormLoader = Dorm3dLoader.New(slot0)
 	slot2 = getProxy(ApartmentProxy)
 	slot0.room = slot2:getRoom(slot0.contextData.roomId)
 	slot2, slot3 = unpack(string.split(uv0, "|"))
@@ -112,7 +113,7 @@ slot0.LoadCharacter = function(slot0, slot1, slot2)
 
 		assert(pg.dorm3d_resource[slot12].model_id)
 		table.insert(slot3, function (slot0)
-			uv0.hxHelper:LoadMaterials(uv0._loader, uv1, slot0)
+			uv0.hxHelper:LoadMaterials(uv0.dormLoader, uv1, slot0)
 		end)
 
 		slot9.skinId = slot12
@@ -121,7 +122,7 @@ slot0.LoadCharacter = function(slot0, slot1, slot2)
 		}
 
 		table.insert(slot3, function (slot0)
-			slot2 = uv2._loader
+			slot2 = uv2.dormLoader
 
 			slot2:GetPrefab(string.format("dorm3d/character/%s/prefabs/%s", uv0, uv1), "", true, function (slot0)
 				uv0.ladyGameObject = slot0
@@ -378,6 +379,8 @@ slot0.InitARFinish = function(slot0)
 end
 
 slot0.willExit = function(slot0)
+	slot0.dormLoader:Dispose()
+
 	slot0.hxHelper = nil
 
 	if slot0.ARCheck then

@@ -271,6 +271,7 @@ pg.furniture_data_template.all = {
 	100063,
 	100064,
 	100065,
+	100066,
 	100087,
 	100089,
 	100092,
@@ -3827,6 +3828,7 @@ pg.furniture_data_template.get_id_list_by_themeId = {
 		100063,
 		100064,
 		100065,
+		100066,
 		100087,
 		100089,
 		100092,
@@ -10642,6 +10644,7 @@ pg.furniture_data_template.get_id_list_by_tag = {
 		100063,
 		100064,
 		100065,
+		100066,
 		100087,
 		100089,
 		100092,
@@ -14466,6 +14469,7 @@ pg.furniture_data_template.get_id_list_by_type = {
 		100042,
 		100063,
 		100064,
+		100066,
 		100087,
 		100089,
 		30123,
@@ -29233,6 +29237,54 @@ end)()
 		},
 		interAction_group = {}
 	}
+	pg.base.furniture_data_template[100066] = {
+		can_rotate = 0,
+		describe = "紀錄回放，啟動！……什麼？該功能還未實裝？！",
+		gain_by = "",
+		type = 11,
+		dir = 0,
+		dorm_id = 0,
+		picture = "",
+		is_get_time_note = 0,
+		deblocking = 1,
+		effect = "",
+		is_3d_obj = 0,
+		spine_combine_action_replace = "",
+		themeId = 0,
+		spine_extra = "",
+		level = 1,
+		rarity = 4,
+		spine_action_replace = "",
+		belong = 1,
+		canputon = 0,
+		count = 1,
+		name = "DATA-857（仿製品）",
+		advice = 0,
+		id = 100066,
+		tag = 6,
+		comfortable = 0,
+		icon = "bulisituoerjiqirenicon",
+		size = {
+			2,
+			2
+		},
+		offset = {},
+		canputonGrid = {},
+		can_trigger = {
+			0
+		},
+		spine = {
+			{
+				"bulisituoerjiqiren",
+				"normal",
+				{
+					"action",
+					true
+				}
+			}
+		},
+		interAction_group = {}
+	}
 	pg.base.furniture_data_template[100087] = {
 		advice = 0,
 		name = "悠波咕嚕嚕",
@@ -29362,7 +29414,7 @@ end)()
 	}
 	pg.base.furniture_data_template[100092] = {
 		advice = 0,
-		name = "旋转啾茶杯",
+		name = "旋轉啾茶杯",
 		count = 1,
 		type = 7,
 		dir = 0,
@@ -29382,7 +29434,7 @@ end)()
 		canputon = 0,
 		id = 100092,
 		comfortable = 0,
-		describe = "转啊~转啊~转啊~转啊~啾茶杯！",
+		describe = "轉啊~轉啊~轉啊~轉啊~啾茶杯！",
 		dorm_id = 0,
 		tag = 6,
 		spine_action_replace = "",
@@ -30971,6 +31023,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[1302] = {
 		can_rotate = 0,
 		describe = "這個窗戶視野開闊，風景優美，就是，好像攔不住什麼啊",
@@ -31009,8 +31063,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[1303] = {
 		can_rotate = 0,
 		describe = "這個窗戶視野開闊，風景優美，就是，好像攔不住什麼啊",
@@ -35115,6 +35167,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[8001] = {
 		can_rotate = 0,
 		describe = "鐵血工藝製造的地板",
@@ -35150,8 +35204,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[8002] = {
 		can_rotate = 0,
 		describe = "素雅的牆壁給酒吧營造了良好的氛圍",
@@ -39560,6 +39612,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[11125] = {
 		can_rotate = 0,
 		describe = "需要園藝工經常修剪的草叢",
@@ -39598,8 +39652,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[11126] = {
 		can_rotate = 0,
 		describe = "新款式的地毯",
@@ -43901,6 +43953,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[16103] = {
 		can_rotate = 0,
 		describe = "吃飯的時候要好好坐著！",
@@ -43952,8 +44006,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[16104] = {
 		can_rotate = 0,
 		describe = "走累了就坐著休息下吧",
@@ -48715,6 +48767,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[21002] = {
 		can_rotate = 0,
 		describe = "MARIAGE D'AMOUR",
@@ -48750,8 +48804,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[21101] = {
 		can_rotate = 0,
 		describe = "在粉鑽的閃耀下做個好夢吧",
@@ -53514,6 +53566,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[24118] = {
 		can_rotate = 0,
 		describe = "好想鑽進去喵…",
@@ -53566,8 +53620,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[24119] = {
 		can_rotate = 0,
 		describe = "好想！鑽進去！喵！",
@@ -58302,6 +58354,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[29103] = {
 		can_rotate = 0,
 		describe = "大大的海螺座椅，不要鑽進去哦",
@@ -58354,8 +58408,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[29104] = {
 		can_rotate = 0,
 		describe = "將貝殼打磨成光滑的平面真是不容易啊",
@@ -63008,6 +63060,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[35110] = {
 		can_rotate = 0,
 		describe = "萬聖節要吃啥來著..",
@@ -63046,8 +63100,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[35111] = {
 		can_rotate = 0,
 		describe = "我是死而復生的啾！",
@@ -67455,6 +67507,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[39106] = {
 		can_rotate = 0,
 		describe = "精心編製的紅色手工地毯，很有節慶的氛圍",
@@ -67493,8 +67547,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[39107] = {
 		can_rotate = 0,
 		describe = "精心編製的白底手工地毯，很有節慶的氛圍",
@@ -71972,6 +72024,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[42122] = {
 		can_rotate = 0,
 		describe = "填充了優質棉花，就算怎麼拍都不會扁下去呢。",
@@ -72023,8 +72077,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[42123] = {
 		can_rotate = 0,
 		describe = "用來玩遊戲的道具，要用一些技巧才能扔好~哎咻！",
@@ -76177,6 +76229,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[46118] = {
 		can_rotate = 0,
 		describe = "出行請遵守交通規則~",
@@ -76215,8 +76269,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[46119] = {
 		can_rotate = 0,
 		describe = "「滋滋，通風不暢，警告——」",
@@ -80493,6 +80545,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[50121] = {
 		can_rotate = 0,
 		describe = "今天就在這兒睡了，晚安！",
@@ -80545,8 +80599,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[50122] = {
 		can_rotate = 1,
 		describe = "來份香噴噴的熱狗吧～",
@@ -84977,6 +85029,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[57109] = {
 		can_rotate = 0,
 		describe = "好看的手鞠球，祝願新年平安。",
@@ -85015,8 +85069,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[57110] = {
 		can_rotate = 0,
 		describe = "好看的手鞠球，祝願新年平安。",
@@ -89440,6 +89492,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[61112] = {
 		can_rotate = 0,
 		describe = "考驗的是運動員的跳躍力~！",
@@ -89478,8 +89532,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[61113] = {
 		can_rotate = 0,
 		describe = "各就各位！預備——",
@@ -93605,6 +93657,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[66117] = {
 		can_rotate = 0,
 		describe = "指示燈，用於在夜間提示選手方向。",
@@ -93649,8 +93703,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[66118] = {
 		can_rotate = 0,
 		describe = "指示燈，用於在夜間提示選手方向。",
@@ -98484,6 +98536,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[72106] = {
 		can_rotate = 0,
 		describe = "生機勃勃的鮮花裝飾",
@@ -98522,8 +98576,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[72107] = {
 		can_rotate = 0,
 		describe = "伴隨著花香享用下午茶吧~",
@@ -102819,6 +102871,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[76108] = {
 		can_rotate = 0,
 		describe = "懶洋洋的貓熊也超可愛！",
@@ -102870,8 +102924,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[76109] = {
 		can_rotate = 0,
 		describe = "當心不要落水了哦！",
@@ -107241,6 +107293,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[80110] = {
 		can_rotate = 0,
 		describe = "樓上是…VIP室啾？",
@@ -107293,8 +107347,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[80111] = {
 		can_rotate = 0,
 		describe = "好像…有點酸？",
@@ -111479,6 +111531,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[84161] = {
 		can_rotate = 0,
 		describe = "一隻腳就可以跨過的微型道路",
@@ -111517,8 +111571,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[84164] = {
 		can_rotate = 0,
 		describe = "巨大的群山模型，可惜是空心的",
@@ -115976,6 +116028,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[88101] = {
 		can_rotate = 0,
 		describe = "金幣是假的，真正的寶物是不會放在這麼顯眼的地方的！",
@@ -116014,8 +116068,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[88102] = {
 		can_rotate = 0,
 		describe = "聊天…得大聲點才能聽見了呢。",
@@ -120104,6 +120156,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[91124] = {
 		can_rotate = 0,
 		describe = "隨著旋律緩緩轉動…啾！",
@@ -120142,8 +120196,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[91125] = {
 		can_rotate = 0,
 		describe = "保持身體的柔韌度是很重要的！",
@@ -124222,6 +124274,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[95126] = {
 		can_rotate = 0,
 		describe = "只能擺下寥寥數件物品的小木桌。",
@@ -124260,8 +124314,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[95127] = {
 		can_rotate = 0,
 		describe = "放著可以去各個採取地的採取地調合器的雜物台。",
@@ -128677,6 +128729,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[98141] = {
 		can_rotate = 0,
 		describe = "重要歷史文獻原本的展示櫃",
@@ -128715,8 +128769,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[98142] = {
 		advice = 0,
 		name = "啾啾石雕",
@@ -133389,6 +133441,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[302105] = {
 		can_rotate = 0,
 		describe = "做一個古典華麗的美夢！",
@@ -133441,8 +133495,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[302106] = {
 		can_rotate = 0,
 		describe = "舒適的紅色沙發，還蠻寬敞的~",
@@ -138044,6 +138096,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[305107] = {
 		can_rotate = 0,
 		describe = "草叢的升級版，要小心帶刺的花~",
@@ -138082,8 +138136,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[305108] = {
 		can_rotate = 0,
 		describe = "誰把窗戶開在了地板上！",
@@ -142825,6 +142877,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[310103] = {
 		can_rotate = 0,
 		describe = "藍色兔子造型的化妝台，檢查好妝容準備登場吧~",
@@ -142876,8 +142930,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[310104] = {
 		can_rotate = 0,
 		describe = "好像是以Cyanidin的某位為原型設計呢！",
@@ -147553,6 +147605,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[315105] = {
 		can_rotate = 0,
 		describe = "看起來很破敗的房子，要去探險嗎？",
@@ -147591,8 +147645,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[315106] = {
 		can_rotate = 0,
 		describe = "看起來都是蛛網的房子，要去探險嗎？",
@@ -152192,6 +152244,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[319117] = {
 		advice = 0,
 		name = "翼神寶座",
@@ -152273,8 +152327,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[319301] = {
 		can_rotate = 0,
 		describe = "巨大的雕像彷彿在看著每一位訪客！",
@@ -157006,6 +157058,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[325109] = {
 		can_rotate = 0,
 		describe = "可以方便的擺放各種物品的木櫃",
@@ -157044,8 +157098,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[325110] = {
 		can_rotate = 1,
 		describe = "桶子！",
@@ -161574,6 +161626,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[332001] = {
 		can_rotate = 0,
 		describe = "推開失落的門扉，在微光閃爍間，探尋古老的密語吧~",
@@ -161609,8 +161663,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[332002] = {
 		can_rotate = 0,
 		describe = "推開失落的門扉，在微光閃爍間，探尋古老的密語吧~",
@@ -166267,6 +166319,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[335106] = {
 		can_rotate = 0,
 		describe = "客官這邊請，樓上競價視野比較好哦~",
@@ -166305,8 +166359,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[335107] = {
 		can_rotate = 0,
 		describe = "晃一晃，收下你的開年紅包~",
@@ -170939,6 +170991,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[341105] = {
 		can_rotate = 0,
 		describe = "坐下時記得放輕動作~",
@@ -170990,8 +171044,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[341106] = {
 		can_rotate = 0,
 		describe = "病房標配床頭櫃，收納些隨手可取的東西正好",
@@ -175445,6 +175497,8 @@ end)()
 		},
 		interAction_group = {}
 	}
+end)()
+(function ()
 	pg.base.furniture_data_template[345105] = {
 		can_rotate = 0,
 		describe = "箱子裡都裝了些什麼呢？",
@@ -175483,8 +175537,6 @@ end)()
 		},
 		interAction_group = {}
 	}
-end)()
-(function ()
 	pg.base.furniture_data_template[345106] = {
 		can_rotate = 0,
 		describe = "請坐請坐，鑑賞會要開始了！",

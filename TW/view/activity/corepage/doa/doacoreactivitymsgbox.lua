@@ -1,6 +1,4 @@
 slot0 = class("DOACoreActivityMsgBox", import("view.base.BaseSubView"))
-slot0.SKIP_TYPE_SCENE = 2
-slot0.SKIP_TYPE_ACTIVITY = 3
 
 slot0.Ctor = function(slot0, slot1, slot2, slot3)
 	uv0.super.Ctor(slot0, slot1, slot2, slot3)
@@ -59,9 +57,16 @@ slot0.Show = function(slot0, slot1)
 	UpdateOwnDisplay(slot0.ownTF, slot2)
 	changeToScrollText(slot0.title, slot2.cfg.name)
 	setText(slot0.desc, slot2.desc)
-	setActive(slot0.owner, false)
-	setActive(slot0.ownerLimit, true)
-	setText(slot0.ownerLimit:Find("Text"), slot1.count .. "/" .. (slot1.count_limit or 0))
+
+	if slot1.show_type == Msgbox4LinkCollectGuide.SHOW_TYPE_NORMAL then
+		setActive(slot0.owner, true)
+		setActive(slot0.ownerLimit, false)
+		setText(slot0.owner:Find("Text"), slot1.count)
+	elseif slot1.show_type == Msgbox4LinkCollectGuide.SHOW_TYPE_LIMIT then
+		setActive(slot0.owner, false)
+		setActive(slot0.ownerLimit, true)
+		setText(slot0.ownerLimit:Find("Text"), slot1.count .. "/" .. (slot1.count_limit or 0))
+	end
 
 	if #slot1.skipable_list > 1 then
 		slot0:setWindowSize(slot4 - 1)
@@ -75,15 +80,15 @@ slot0.Show = function(slot0, slot1)
 
 			changeToScrollText(slot2:Find("mask/title"), slot3[3])
 			onButton(uv1, slot2:Find("skip_btn"), function ()
-				if uv0 == uv1.SKIP_TYPE_SCENE then
-					pg.m02:sendNotification(GAME.GO_SCENE, uv2[1], uv2[2] or {})
-				elseif uv0 == uv1.SKIP_TYPE_ACTIVITY then
+				if uv0 == Msgbox4LinkCollectGuide.SKIP_TYPE_SCENE then
+					pg.m02:sendNotification(GAME.GO_SCENE, uv1[1], uv1[2] or {})
+				elseif uv0 == Msgbox4LinkCollectGuide.SKIP_TYPE_ACTIVITY then
 					pg.m02:sendNotification(GAME.GO_SCENE, SCENE.ACTIVITY, {
-						id = uv2
+						id = uv1
 					})
 				end
 
-				uv3:Hide()
+				uv2:Hide()
 			end, SFX_PANEL)
 			Canvas.ForceUpdateCanvases()
 		end

@@ -135,6 +135,13 @@ pg.benefit_buff_template.all = {
 	143,
 	144,
 	145,
+	151,
+	152,
+	153,
+	154,
+	155,
+	156,
+	157,
 	300001,
 	300002,
 	300003,
@@ -284,6 +291,9 @@ pg.benefit_buff_template.get_id_list_by_benefit_type = {
 		116,
 		117,
 		144,
+		152,
+		154,
+		157,
 		300001,
 		300002,
 		300003,
@@ -406,6 +416,8 @@ pg.benefit_buff_template.get_id_list_by_benefit_type = {
 		123,
 		124,
 		125,
+		153,
+		155,
 		300096,
 		300097,
 		300098,
@@ -456,6 +468,8 @@ pg.benefit_buff_template.get_id_list_by_benefit_type = {
 		111,
 		112,
 		113,
+		151,
+		156,
 		300061,
 		300062,
 		300063,
@@ -2794,6 +2808,125 @@ end)()
 		type_priority = 0,
 		benefit_type = "intimacy_up_extra"
 	}
+	pg.base.benefit_buff_template[151] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "阿爾比恩的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "阿爾比恩的心願——主線、困難、活動、作戰檔案關卡中，角色經驗獲得提高3%\n剩餘時間:$1",
+		benefit_effect = "3",
+		id = 151,
+		type_priority = 0,
+		benefit_type = "ship_battle_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[152] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "貝爾法斯特的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "貝爾法斯特的心願——主線、困難、活動、作戰檔案關卡中，受到的傷害減少3%\n剩餘時間:$1",
+		benefit_effect = "520",
+		id = 152,
+		type_priority = 0,
+		benefit_type = "battle_buff",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[153] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "古比雪夫的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "古比雪夫的心願——後宅經驗加成提高3%\n剩餘時間:$1",
+		benefit_effect = "3",
+		id = 153,
+		type_priority = 0,
+		benefit_type = "dorm_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[154] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "{namecode:516}的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "{namecode:516}的心願——主線、困難、活動、戰鬥檔案關卡中，受到的傷害減少3%\n剩餘時間:$1",
+		benefit_effect = "520",
+		id = 154,
+		type_priority = 0,
+		benefit_type = "battle_buff",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[155] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "南達科他的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "南達科他的心願——後宅經驗加成提高3%\n剩餘時間:$1",
+		benefit_effect = "3",
+		id = 155,
+		type_priority = 0,
+		benefit_type = "dorm_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[156] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "{namecode:437}的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "{namecode:437}的心願——主線、困難、活動、作戰檔案關卡中，角色經驗獲得提高3%\n剩餘時間:$1",
+		benefit_effect = "3",
+		id = 156,
+		type_priority = 0,
+		benefit_type = "ship_battle_exp",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
+	pg.base.benefit_buff_template[157] = {
+		icon = "Props/jianchuanxinyuan",
+		name = "聖女貞德的心願",
+		hide = 0,
+		max_time = 86400,
+		act_id = 0,
+		desc = "聖女貞德的心願——主線、困難、活動、作戰檔案關卡中，受到的傷害減少3%\n剩餘時間:$1",
+		benefit_effect = "520",
+		id = 157,
+		type_priority = 0,
+		benefit_type = "battle_buff",
+		benefit_condition = {
+			"activity",
+			51707,
+			0
+		}
+	}
 	pg.base.benefit_buff_template[300001] = {
 		icon = "Props/300001",
 		name = "輸出提升LV1",
@@ -4042,6 +4175,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.benefit_buff_template[300209] = {
 		icon = "Props/buff_yumia_1",
 		name = "核心等級LV1",
@@ -4168,8 +4303,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.benefit_buff_template[300216] = {
 		icon = "Props/buff_yumia_4",
 		name = "核心等級LV4",

@@ -2542,6 +2542,162 @@ slot0.ship_drag_datas = {
 				}
 			}
 		}
+	},
+	fage_3 = {
+		multiple_face = {},
+		hit_area = {
+			"drag"
+		},
+		drag_data = {
+			type = slot0.drag_type_normal,
+			config_client = {
+				{
+					change_idle = "ex",
+					click = false,
+					action = "drag",
+					idle = "normal",
+					is_default = true
+				},
+				{
+					change_idle = "normal",
+					click = false,
+					action = "drag_ex",
+					idle = "ex",
+					is_default = false
+				}
+			}
+		}
+	},
+	dengken_2_asmr = {
+		change_in_hit = "asmr_001",
+		multiple_face = {},
+		hit_area = {
+			"asmr_001",
+			"asmr_002",
+			"asmr_003",
+			"asmr_004",
+			"asmr_005",
+			"asmr_006",
+			"asmr_007",
+			"asmr_008",
+			"asmr_009",
+			"asmr_010"
+		},
+		drag_data = {
+			type = slot0.drag_type_normal,
+			config_client = {
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_001",
+					is_default = true,
+					action = "asmr001",
+					hit = "asmr_001"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_002",
+					is_default = true,
+					action = "asmr002",
+					hit = "asmr_005"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_003",
+					is_default = true,
+					action = "asmr003",
+					hit = "asmr_003"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_004",
+					is_default = true,
+					action = "asmr004",
+					hit = "asmr_002"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_005",
+					is_default = true,
+					action = "asmr005",
+					hit = "asmr_004"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_006",
+					is_default = true,
+					action = "asmr006",
+					hit = "asmr_006"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_007",
+					is_default = true,
+					action = "asmr007",
+					hit = "asmr_007"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_008",
+					is_default = true,
+					action = "asmr008",
+					hit = "asmr_008"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_009",
+					is_default = true,
+					action = "asmr009",
+					hit = "asmr_009"
+				},
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					event = "asmr_010",
+					is_default = true,
+					action = "asmr010",
+					hit = "asmr_010"
+				}
+			}
+		}
+	},
+	aersasi_5 = {
+		multiple_face = {},
+		hit_area = {
+			"touch_body"
+		},
+		drag_data = {
+			type = slot0.drag_type_normal,
+			config_client = {
+				{
+					change_idle = "normal",
+					click = true,
+					idle = "normal",
+					action = "touch_body",
+					event = "TouchBody",
+					is_default = true,
+					hit = "touch_body"
+				}
+			}
+		}
 	}
 }
 slot0.ship_effect_action_able = {

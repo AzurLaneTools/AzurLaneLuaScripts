@@ -523,7 +523,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			50680
+			51229
 		}
 	}
 	pg.base.activity_link_button[126] = {

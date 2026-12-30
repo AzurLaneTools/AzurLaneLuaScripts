@@ -154,37 +154,48 @@ slot0.LoadFrame = function(slot0, slot1, slot2, slot3)
 	end
 
 	if slot0.loadingDic[slot0.selectFrameId] then
+		slot0.loadingDic[slot9] = slot7
+
 		return
 	end
 
-	slot9 = slot0.selectFrameId
+	slot0.loadingDic[slot9] = slot7
 
-	LoadAnyAsync("ui/" .. slot4.frameTfName, "", nil, function (slot0)
-		uv0.loadingDic[uv1] = false
+	Dorm3dLoader.LoadFrameInstance("ui/" .. slot4.frameTfName, function (slot0)
+		slot1 = uv0.loadingDic[uv1]
+		uv0.loadingDic[uv1] = nil
+
+		if IsNil(slot0) then
+			return
+		end
+
+		if uv0.exited then
+			Object.Destroy(slot0)
+
+			return
+		end
 
 		setParent(slot0, uv0.photoAdapter)
 
 		uv0.frameDic[uv1] = slot0.transform
 
 		if uv0.selectFrameId == uv1 then
-			uv2(slot1)
+			slot1(slot2)
 		else
-			setActive(slot1, false)
+			setActive(slot2, false)
 		end
 
-		slot1:Find("mask/realImage"):GetComponent(typeof(ScrollRect)).enabled = false
-		slot1:Find("mask/realImage"):GetComponent(typeof(PinchZoom)).enabled = false
-		slot5 = slot1:Find("mask_down/realImage")
+		slot2:Find("mask/realImage"):GetComponent(typeof(ScrollRect)).enabled = false
+		slot2:Find("mask/realImage"):GetComponent(typeof(PinchZoom)).enabled = false
+		slot6 = slot2:Find("mask_down/realImage")
 
-		if slot1:Find("mask_up/realImage") then
-			slot4:GetComponent(typeof(PinchZoom)).enabled = false
-		end
-
-		if slot5 then
+		if slot2:Find("mask_up/realImage") then
 			slot5:GetComponent(typeof(PinchZoom)).enabled = false
 		end
 
-		uv2(slot1)
+		if slot6 then
+			slot6:GetComponent(typeof(PinchZoom)).enabled = false
+		end
 	end)
 end
 

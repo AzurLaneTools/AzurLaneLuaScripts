@@ -219,6 +219,31 @@ slot0.onRegister = function(slot0)
 		end
 	end
 
+	slot4 = function(slot0, slot1)
+		slot2 = {}
+
+		for slot6, slot7 in ipairs(slot0) do
+			if slot7.type == DROP_TYPE_CG and slot7.isNew and not table.contains(slot2, slot7.id) then
+				table.insert(slot2, slot7.id)
+			end
+		end
+
+		if #slot2 == 0 then
+			return
+		end
+
+		table.insert(slot1, function (slot0)
+			uv0:addSubLayers(Context.New({
+				mediator = NewCgSkinMediator,
+				viewComponent = NewCgSkinLayer,
+				data = {
+					cg_list = uv1
+				},
+				onRemoved = slot0
+			}))
+		end)
+	end
+
 	slot0:bind(BaseUI.ON_ACHIEVE, function (slot0, slot1, slot2)
 		slot3 = {}
 
@@ -233,6 +258,7 @@ slot0.onRegister = function(slot0)
 				uv0(uv1, uv2)
 				uv3(uv1, uv2)
 				uv4(uv1, uv2)
+				uv5(uv1, uv2)
 				slot0()
 			end)
 		end
@@ -254,6 +280,7 @@ slot0.onRegister = function(slot0)
 				uv0(uv1, uv2)
 				uv3(uv1, uv2)
 				uv4(uv1, uv2)
+				uv5(uv1, uv2)
 				slot0()
 			end)
 		end
@@ -275,6 +302,7 @@ slot0.onRegister = function(slot0)
 				uv0(uv1, uv2)
 				uv3(uv1, uv2)
 				uv4(uv1, uv2)
+				uv5(uv1, uv2)
 				slot0()
 			end)
 		end

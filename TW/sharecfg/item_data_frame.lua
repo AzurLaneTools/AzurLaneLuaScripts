@@ -107,6 +107,8 @@ pg.item_data_frame.all = {
 	1014,
 	1015,
 	1016,
+	1017,
+	1018,
 	10001,
 	10002,
 	10003,
@@ -1052,6 +1054,24 @@ end)()
 		id = 1016,
 		time_limit_type = 0,
 		desc = "玫瑰窗的彩光嵌在暗影裡，絢爛與幽暗正在穹頂深處和諧相融。 \n<color=#A7A7AA>透過提升「宿舍計畫」中怨仇的契合度等級取得</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[1017] = {
+		name = "海空相隨",
+		gain_by = "",
+		time_second = 0,
+		id = 1017,
+		time_limit_type = 0,
+		desc = "機群掠過海浪，熟悉的海空風景，陪伴你們留下新的回憶。",
+		scene = {}
+	}
+	pg.base.item_data_frame[1018] = {
+		name = "星羽相伴",
+		gain_by = "",
+		time_second = 0,
+		id = 1018,
+		time_limit_type = 0,
+		desc = "星點與羽飾相伴，裝飾每次見面時的好心情。",
 		scene = {}
 	}
 	pg.base.item_data_frame[10001] = {

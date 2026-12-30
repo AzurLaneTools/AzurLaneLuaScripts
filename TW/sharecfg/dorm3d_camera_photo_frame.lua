@@ -20,7 +20,9 @@ pg.dorm3d_camera_photo_frame.all = {
 	1014,
 	1015,
 	1016,
-	1017
+	1017,
+	1018,
+	1019
 }
 pg.base = pg.base or {}
 pg.base.dorm3d_camera_photo_frame = {}
@@ -359,6 +361,46 @@ pg.base.dorm3d_camera_photo_frame = {}
 		unlock = {
 			1,
 			20707,
+			13
+		},
+		watermark_location = {
+			0,
+			0
+		}
+	}
+	pg.base.dorm3d_camera_photo_frame[1018] = {
+		name = "星軌留影",
+		rarity = 3,
+		farme_path = "photo_blackframe",
+		frameTfName = "BlackFrame",
+		desc = "獲得後可以在相機功能中解鎖星軌留影相框",
+		unlock_text = "約克鎮契合度5級解鎖",
+		id = 1018,
+		icon = "Props/drom3d_camera1002",
+		farme_small_path = "photo_blackframe_small",
+		unlock = {
+			1,
+			10710,
+			5
+		},
+		watermark_location = {
+			0,
+			0
+		}
+	}
+	pg.base.dorm3d_camera_photo_frame[1019] = {
+		name = "封面人物",
+		rarity = 3,
+		farme_path = "photo_coverframe",
+		frameTfName = "CoverFrame",
+		desc = "獲得後可以在相機功能中解鎖封面人物相框",
+		unlock_text = "約克鎮契合度13級解鎖",
+		id = 1019,
+		icon = "Props/drom3d_camera1002",
+		farme_small_path = "photo_coverframe_small",
+		unlock = {
+			1,
+			10710,
 			13
 		},
 		watermark_location = {

@@ -51,6 +51,10 @@ slot3.IsOutRange = function(slot0, slot1)
 end
 
 slot3.OutRange = function(slot0)
+	if slot0._disposed then
+		return
+	end
+
 	slot0:DispatchEvent(uv0.Event.New(uv1.EXPLODE, {
 		UID = unitUniqueID
 	}))

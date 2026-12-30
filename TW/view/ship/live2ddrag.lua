@@ -962,6 +962,13 @@ slot0.setParameterValue = function(slot0, slot1, slot2)
 	if slot2 then
 		slot0.parameterSmooth = slot2
 	end
+
+	if slot0.actionTrigger.max_reset and slot0.actionTrigger.max_reset == 1 and slot0.parameterValue == slot0.range[2] then
+		slot0.parameterValue = slot0.startValue
+		slot0.parameterTargetValue = slot0.startValue
+
+		print("达到最大值，参数重设为" .. slot0.startValue)
+	end
 end
 
 slot0.updateActiveState = function(slot0)

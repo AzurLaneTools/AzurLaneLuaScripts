@@ -31,6 +31,10 @@ slot0.ClearFormulas = function(slot0)
 end
 
 slot0.HandleBulletHit = function(slot0, slot1, slot2)
+	if slot1 and (slot1._disposed or not slot0._bulletList[slot1:GetUniqueID()]) then
+		return false
+	end
+
 	if not slot2 then
 		assert(false, "HandleBulletHit, but no vehicleData")
 
