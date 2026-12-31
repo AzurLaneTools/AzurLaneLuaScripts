@@ -578,7 +578,7 @@ pg.base.activity_banner = {}
 		pic = "guihuagao"
 	}
 	pg.base.activity_banner[102] = {
-		param = "拐杖糖|据说最原始的拐杖糖是白色的呢。<color=#6dd329>（提高经验加成5%，持续60分钟）</color>",
+		param = "지팡이 사탕|최초의 지팡이 사탕은 하얀색이래요.<color=#6dd329>(60분 동안 숙소 경험치 효율 5% 상승)</color>",
 		platform = "",
 		type = 10,
 		id = 102,
@@ -589,7 +589,7 @@ pg.base.activity_banner = {}
 				{
 					2026,
 					12,
-					16
+					31
 				},
 				{
 					0,
@@ -599,9 +599,9 @@ pg.base.activity_banner = {}
 			},
 			{
 				{
-					2026,
-					12,
-					31
+					2027,
+					1,
+					15
 				},
 				{
 					23,
