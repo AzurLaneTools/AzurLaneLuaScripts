@@ -24,6 +24,7 @@ slot0.Ctor = function(slot0, slot1)
 	slot0.timelimitTag = findTF(slot0.tr, "bg/timelimit")
 	slot0.timelimitTimeTxt = findTF(slot0.tr, "bg/timelimit_time")
 	slot0.shareFlag = findTF(slot0.tr, "bg/share")
+	slot0.npcFlag = findTF(slot0.tr, "bg/npc")
 	slot0.changeSkinTF = findTF(slot0.tr, "bg/change_skin")
 	slot0.changeSkinToggle = ChangeSkinToggle.New(findTF(slot0.changeSkinTF, "ToggleUI"))
 
@@ -182,6 +183,8 @@ slot0.updateData = function(slot0, slot1, slot2, slot3)
 			slot0.skinTimer.func()
 		end
 	end
+
+	UpdateNpcTag(slot0.npcFlag, slot0.ship)
 end
 
 slot0.updateSelected = function(slot0, slot1)

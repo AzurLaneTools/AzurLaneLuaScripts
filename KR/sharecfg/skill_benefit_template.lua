@@ -475,7 +475,27 @@ pg.skill_benefit_template.all = {
 	19012007,
 	19012008,
 	19012009,
-	19012010
+	19012010,
+	15318001,
+	15318002,
+	15318003,
+	15318004,
+	15318005,
+	15318006,
+	15318007,
+	15318008,
+	15318009,
+	15318010,
+	15320001,
+	15320002,
+	15320003,
+	15320004,
+	15320005,
+	15320006,
+	15320007,
+	15320008,
+	15320009,
+	15320010
 }
 pg.base = pg.base or {}
 pg.base.skill_benefit_template = {}
@@ -6976,6 +6996,266 @@ end)()
 		limit = {},
 		effect = {
 			190150
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318001] = {
+		lv = 1,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318001,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318002] = {
+		lv = 2,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318002,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318003] = {
+		lv = 3,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318003,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318004] = {
+		lv = 4,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318004,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318005] = {
+		lv = 5,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318005,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318006] = {
+		lv = 6,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318006,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318007] = {
+		lv = 7,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318007,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318008] = {
+		lv = 8,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318008,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318009] = {
+		lv = 9,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318009,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15318010] = {
+		lv = 10,
+		skill_group_level = 0,
+		type = 5,
+		id = 15318010,
+		skill_id = 153180,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153190
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320001] = {
+		lv = 1,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320001,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320002] = {
+		lv = 2,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320002,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320003] = {
+		lv = 3,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320003,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320004] = {
+		lv = 4,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320004,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320005] = {
+		lv = 5,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320005,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320006] = {
+		lv = 6,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320006,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320007] = {
+		lv = 7,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320007,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320008] = {
+		lv = 8,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320008,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320009] = {
+		lv = 9,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320009,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
+		},
+		world_extra_effect = {}
+	}
+	pg.base.skill_benefit_template[15320010] = {
+		lv = 10,
+		skill_group_level = 0,
+		type = 5,
+		id = 15320010,
+		skill_id = 153200,
+		skill_group = 0,
+		limit = {},
+		effect = {
+			153210
 		},
 		world_extra_effect = {}
 	}

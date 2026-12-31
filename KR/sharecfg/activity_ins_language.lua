@@ -8332,6 +8332,82 @@ pg.activity_ins_language.all = {
 	"op_reply_683_1_1",
 	"ins_op_683_1_2",
 	"op_reply_683_1_2",
+	"ins_684",
+	"ins_discuss_684_1",
+	"ins_reply_684_1_1",
+	"ins_reply_684_1_2",
+	"ins_reply_684_1_3",
+	"ins_reply_684_1_4",
+	"ins_reply_684_1_5",
+	"ins_discuss_684_2",
+	"ins_reply_684_2_1",
+	"ins_discuss_684_3",
+	"ins_reply_684_3_1",
+	"ins_reply_684_3_2",
+	"ins_reply_684_3_3",
+	"ins_op_684_1_1",
+	"op_reply_684_1_1",
+	"ins_op_684_1_2",
+	"op_reply_684_1_2",
+	"ins_685",
+	"ins_discuss_685_1",
+	"ins_reply_685_1_1",
+	"ins_reply_685_1_2",
+	"ins_reply_685_1_3",
+	"ins_discuss_685_2",
+	"ins_reply_685_2_1",
+	"ins_reply_685_2_2",
+	"ins_reply_685_2_3",
+	"ins_op_685_1_1",
+	"op_reply_685_1_1",
+	"ins_op_685_1_2",
+	"op_reply_685_1_2",
+	"ins_686",
+	"ins_discuss_686_1",
+	"ins_reply_686_1_1",
+	"ins_discuss_686_2",
+	"ins_reply_686_2_1",
+	"ins_reply_686_2_2",
+	"ins_discuss_686_3",
+	"ins_reply_686_3_1",
+	"ins_reply_686_3_2",
+	"ins_reply_686_3_3",
+	"ins_op_686_1_1",
+	"op_reply_686_1_1",
+	"ins_op_686_1_2",
+	"op_reply_686_1_2",
+	"ins_687",
+	"ins_discuss_687_1",
+	"ins_reply_687_1_1",
+	"ins_discuss_687_2",
+	"ins_reply_687_2_1",
+	"ins_discuss_687_3",
+	"ins_reply_687_3_1",
+	"ins_reply_687_3_2",
+	"ins_reply_687_3_3",
+	"ins_reply_687_3_4",
+	"ins_reply_687_3_5",
+	"ins_reply_687_3_6",
+	"ins_op_687_1_1",
+	"op_reply_687_1_1",
+	"ins_op_687_1_2",
+	"op_reply_687_1_2",
+	"ins_688",
+	"ins_discuss_688_1",
+	"ins_reply_688_1_1",
+	"ins_reply_688_1_2",
+	"ins_discuss_688_2",
+	"ins_reply_688_2_1",
+	"ins_reply_688_2_2",
+	"ins_reply_688_2_3",
+	"ins_reply_688_2_4",
+	"ins_discuss_688_3",
+	"ins_reply_688_3_1",
+	"ins_reply_688_3_2",
+	"ins_op_688_1_1",
+	"op_reply_688_1_1",
+	"ins_op_688_1_2",
+	"op_reply_688_1_2",
 	"ins_20001",
 	"ins_discuss_20001_1",
 	"ins_reply_20001_1_1",
@@ -8951,7 +9027,51 @@ pg.activity_ins_language.all = {
 	"ins_op_20017_1_2",
 	"op_reply_20017_2_1",
 	"op_reply_20017_2_2",
-	"op_reply_20017_2_3"
+	"op_reply_20017_2_3",
+	"ins_20019",
+	"ins_discuss_20019_1",
+	"ins_reply_20019_1_1",
+	"ins_reply_20019_1_2",
+	"ins_reply_20019_1_3",
+	"ins_reply_20019_1_4",
+	"ins_discuss_20019_2",
+	"ins_reply_20019_2_1",
+	"ins_reply_20019_2_2",
+	"ins_reply_20019_2_3",
+	"ins_reply_20019_2_4",
+	"ins_discuss_20019_3",
+	"ins_reply_20019_3_1",
+	"ins_reply_20019_3_2",
+	"ins_reply_20019_3_3",
+	"ins_discuss_20019_4",
+	"ins_reply_20019_4_1",
+	"ins_reply_20019_4_2",
+	"ins_discuss_20019_5",
+	"ins_reply_20019_5_1",
+	"ins_reply_20019_5_2",
+	"ins_reply_20019_5_3",
+	"ins_discuss_20019_6",
+	"ins_reply_20019_6_1",
+	"ins_reply_20019_6_2",
+	"ins_reply_20019_6_3",
+	"ins_discuss_20019_7",
+	"ins_reply_20019_7_1",
+	"ins_reply_20019_7_2",
+	"ins_reply_20019_7_3",
+	"ins_discuss_20019_8",
+	"ins_reply_20019_8_1",
+	"ins_reply_20019_8_2",
+	"ins_op_20019_1_1",
+	"op_reply_20019_1_1",
+	"op_reply_20019_1_2",
+	"op_reply_20019_1_3",
+	"op_reply_20019_1_4",
+	"op_reply_20019_1_5",
+	"ins_op_20019_1_2",
+	"op_reply_20019_2_1",
+	"op_reply_20019_2_2",
+	"op_reply_20019_2_3",
+	"op_reply_20019_2_4"
 }
 pg.base = pg.base or {}
 pg.base.activity_ins_language = {}
@@ -33639,472 +33759,702 @@ end)()
 		value = "응, 문밖 풀숲에 수상한 그림자가 몇 개 보이더라. 나갈 때는 내 뒤에 바짝 붙어있어."
 	}
 	pg.base.activity_ins_language.ins_674 = {
-		value = ""
+		value = "쉬고 있는데 바다가 부르는 목소리가 들린 것 같아서……"
 	}
 	pg.base.activity_ins_language.ins_discuss_674_1 = {
-		value = ""
+		value = "내 점괘에 따르면, 그 목소리는 꽤 위험한 모양이야~ 가까이 가면 안 된대."
 	}
 	pg.base.activity_ins_language.ins_reply_674_1_1 = {
-		value = ""
+		value = "그래도 위험 속에 기회가 있다고 하잖아? 어쩌면 바닷속 보물도 같이 떠밀려 왔을지 모르지~"
 	}
 	pg.base.activity_ins_language.ins_reply_674_1_2 = {
-		value = ""
+		value = "그럴 수도 있겠네. 그럼 점쳐 볼게! 보물을 찾으면 똑같이 나누는 거야!"
 	}
 	pg.base.activity_ins_language.ins_reply_674_1_3 = {
-		value = ""
+		value = "으음…… 보물 중에 감자칩도 있어?"
 	}
 	pg.base.activity_ins_language.ins_reply_674_1_4 = {
-		value = ""
+		value = "음…… 바닷속에 가라앉아 있던 감자칩은 못 먹지 않을까……?"
 	}
 	pg.base.activity_ins_language.ins_discuss_674_2 = {
-		value = ""
+		value = "바다가 부르는 소리라니…… 엄청나게 큰 파도가 몰아치는 거 아니야?! 어서 도망쳐!"
 	}
 	pg.base.activity_ins_language.ins_reply_674_2_1 = {
-		value = ""
+		value = "바다 괴물이 아니었구나…… 다행이다…… 바다가 거칠어지면 위험해! 조심해!"
 	}
 	pg.base.activity_ins_language.ins_reply_674_2_2 = {
-		value = ""
+		value = "후후후…… 이미 돌아왔답니다……"
 	}
 	pg.base.activity_ins_language.ins_discuss_674_3 = {
-		value = ""
+		value = "바다를 정복하려고? 재밌겠군…… 나도 끼워줘!"
 	}
 	pg.base.activity_ins_language.ins_reply_674_3_1 = {
-		value = ""
+		value = "재밌겠다! 나도 끼워 주라!"
 	}
 	pg.base.activity_ins_language.ins_reply_674_3_2 = {
-		value = ""
+		value = "어휴…… 저녁 밥은 남겨 둘까요?"
 	}
 	pg.base.activity_ins_language.ins_op_674_1_1 = {
-		value = ""
+		value = "답장이 없던데, 괜찮아?"
 	}
 	pg.base.activity_ins_language.op_reply_674_1_1 = {
-		value = ""
+		value = "걱정해 주셔서 감사합니다, 지휘관님. 저는 아주 멀쩡하답니다…… 다만 휴대폰이 고장 나서 방금 새로 샀어요……"
 	}
 	pg.base.activity_ins_language.ins_op_674_1_2 = {
-		value = ""
+		value = "휴식을 취하기에 좋은 해변을 알고 있어."
 	}
 	pg.base.activity_ins_language.op_reply_674_1_2 = {
-		value = ""
+		value = "그거 좋네요…… 지휘관님, 다음에 선크림 좀 발라 주실 수 있나요?"
 	}
 	pg.base.activity_ins_language.ins_675 = {
-		value = ""
+		value = "갑자기 빙하가 보고 싶어서 다녀왔어."
 	}
 	pg.base.activity_ins_language.ins_discuss_675_1 = {
-		value = ""
+		value = "반대 방향으로 오긴 했는데, 계속 걷다 보면 언젠가는 도착한다잖아? 별문제는 없을 거야."
 	}
 	pg.base.activity_ins_language.ins_reply_675_1_1 = {
-		value = ""
+		value = "새로운 길을 개척하는 중인가? 가는 길에 보물을 발견할지도 몰라~"
 	}
 	pg.base.activity_ins_language.ins_reply_675_1_2 = {
-		value = ""
+		value = "꽤 멀리 돌아갈 것 같은데…… 보급품은 제대로 챙겼어?"
 	}
 	pg.base.activity_ins_language.ins_reply_675_1_3 = {
-		value = ""
+		value = "가는 길에 잡히는 건 뭐든 먹을 생각이야."
 	}
 	pg.base.activity_ins_language.ins_discuss_675_2 = {
-		value = ""
+		value = "기념품은 반짝반짝한 걸로 부탁해. 모항에서는 볼 수 없는 걸로."
 	}
 	pg.base.activity_ins_language.ins_reply_675_2_1 = {
-		value = ""
+		value = "모항에서 볼 수 없는 거라…… 북극곰 같은 거?"
 	}
 	pg.base.activity_ins_language.ins_reply_675_2_2 = {
-		value = ""
+		value = "그건 필요 없어. 방에 안 들어가잖아."
 	}
 	pg.base.activity_ins_language.ins_discuss_675_3 = {
-		value = ""
+		value = "정했어! 자유 여행 영상의 다음 목적지는――빙하야!"
 	}
 	pg.base.activity_ins_language.ins_reply_675_3_1 = {
-		value = ""
+		value = "오오! 좋네♪"
 	}
 	pg.base.activity_ins_language.ins_reply_675_3_2 = {
-		value = ""
+		value = "자유로운 여행이라…… 뭔가 되게 멋진 느낌인데…… 나도 할 수 있으려나?"
 	}
 end)()
 (function ()
 	pg.base.activity_ins_language.ins_reply_675_3_3 = {
-		value = ""
+		value = "물론이지! 아직 자리 남았으니까 같이 출발하자!♪"
 	}
 	pg.base.activity_ins_language.ins_reply_675_3_4 = {
-		value = ""
+		value = "당장 짐 챙겨 올게!"
 	}
 	pg.base.activity_ins_language.ins_reply_675_3_5 = {
-		value = ""
+		value = "저기…… 로저스? 저녁 밥 만들러 돌아오긴 할 거지?"
 	}
 	pg.base.activity_ins_language.ins_op_675_1_1 = {
-		value = ""
+		value = "빙하 풍경은 분명 아름답겠지."
 	}
 	pg.base.activity_ins_language.op_reply_675_1_1 = {
-		value = ""
+		value = "그래. 크고, 하얗고…… 조금 딱딱해. 지휘관, 같이 가지 않을래?"
 	}
 	pg.base.activity_ins_language.ins_op_675_1_2 = {
-		value = ""
+		value = "혼자 보면 쓸쓸하지 않아?"
 	}
 	pg.base.activity_ins_language.op_reply_675_1_2 = {
-		value = ""
+		value = "지금까지는 그런 생각 안 했는데, 네 말을 들으니 조금 쓸쓸해졌어. 그러니 다음엔 같이 가자."
 	}
 	pg.base.activity_ins_language.ins_676 = {
-		value = ""
+		value = "헤헤헤~ 보인다, 보여~ 네 운명이~"
 	}
 	pg.base.activity_ins_language.ins_discuss_676_1 = {
-		value = ""
+		value = "머리가 잘 됐네. 무슨 제품 쓴 거야?"
 	}
 	pg.base.activity_ins_language.ins_reply_676_1_1 = {
-		value = ""
+		value = "딱히 뭘 쓰지는 않았어~ 이건 타고난 거야~"
 	}
 	pg.base.activity_ins_language.ins_reply_676_1_2 = {
-		value = ""
+		value = "그보다 점괘는 안 궁금해?! 이 포즈 유지하느라 엄청 힘들단 말이야!"
 	}
 	pg.base.activity_ins_language.ins_reply_676_1_3 = {
-		value = ""
+		value = "점괘에 뭐라고 나왔나요?"
 	}
 	pg.base.activity_ins_language.ins_reply_676_1_4 = {
-		value = ""
+		value = "그건 비밀이야, 헤헷~"
 	}
 	pg.base.activity_ins_language.ins_reply_676_1_5 = {
-		value = ""
+		value = "그냥 헤어 제품이나 추천해 줘."
 	}
 	pg.base.activity_ins_language.ins_discuss_676_2 = {
-		value = ""
+		value = "그 포즈는 나일강 문화에도 기록이 있답니다! 그 타로 카드에 나온 구도 맞죠~?"
 	}
 	pg.base.activity_ins_language.ins_reply_676_2_1 = {
-		value = ""
+		value = "그걸 맞추다니……"
 	}
 	pg.base.activity_ins_language.ins_reply_676_2_2 = {
-		value = ""
+		value = "응, 맞아! 잘 아네♪ 바로 그 카드야!"
 	}
 	pg.base.activity_ins_language.ins_discuss_676_3 = {
-		value = ""
+		value = "덫에 걸려 매달린 것 같은데. 어떻게 내려올 거야?"
 	}
 	pg.base.activity_ins_language.ins_reply_676_3_1 = {
-		value = ""
+		value = "……어, 어떻게든 내려갈 거야!"
 	}
 	pg.base.activity_ins_language.ins_reply_676_3_2 = {
-		value = ""
+		value = "괜찮으세요? 또 우쭐대다가 사고 치신 거 맞죠?"
 	}
 	pg.base.activity_ins_language.ins_reply_676_3_3 = {
-		value = ""
+		value = "아니, 절대 아니거든! 100% 아니야! 그냥 조금 오래 매달려 보고 싶었을 뿐이라고!"
 	}
 	pg.base.activity_ins_language.ins_op_676_1_1 = {
-		value = ""
+		value = "이해가 잘 안 가네. 무슨 뜻이야?"
 	}
 	pg.base.activity_ins_language.op_reply_676_1_1 = {
-		value = ""
+		value = "DM으로 위치 보냈으니까 빨리 와. 내가 직접 운명을 설명해 줄게~"
 	}
 	pg.base.activity_ins_language.ins_op_676_1_2 = {
-		value = ""
+		value = "아무래도 도움이 필요해 보이는데……"
 	}
 	pg.base.activity_ins_language.op_reply_676_1_2 = {
-		value = ""
+		value = "……따, 딱히 필요 없거든! 그래도 점을 보고 싶으면 DM으로 위치 보내 줄게~ 빨리 와야 해!"
 	}
 	pg.base.activity_ins_language.ins_677 = {
-		value = ""
+		value = "여기 정말 편안하네. 눅눅하면서도 서늘하고, 맛있는 것도 잔뜩 있어."
 	}
 	pg.base.activity_ins_language.ins_discuss_677_1 = {
-		value = ""
+		value = "물고기들이 전부 맛있어 보여."
 	}
 	pg.base.activity_ins_language.ins_reply_677_1_1 = {
-		value = ""
+		value = "어디인지는 안 알려줄 거야. 팬시가 물고기를 모조리 먹어 치울 게 뻔하니까."
 	}
 	pg.base.activity_ins_language.ins_reply_677_1_2 = {
-		value = ""
+		value = "배경만 봐도 알겠어. grhhhh…… 지금 갈게~ 물고기들아~"
 	}
 	pg.base.activity_ins_language.ins_reply_677_1_3 = {
-		value = ""
+		value = "오지 마!"
 	}
 	pg.base.activity_ins_language.ins_discuss_677_2 = {
-		value = ""
+		value = "그 낚싯대, 탄력이 부족한 것 같은데? 큰 물고기랑 힘겨루기하려면 꽤 고생하겠어."
 	}
 	pg.base.activity_ins_language.ins_reply_677_2_1 = {
-		value = ""
+		value = "괜찮아. 미끼를 물면 팍하고 한 대 쳐서 해결하면 되니까."
 	}
 	pg.base.activity_ins_language.ins_reply_677_2_2 = {
-		value = ""
+		value = "재밌겠다! 내 마르텔로도 할 수 있으려나?"
 	}
 	pg.base.activity_ins_language.ins_reply_677_2_3 = {
-		value = ""
+		value = "하하하! 강자는 장비 탓을 하지 않는 법이지!"
 	}
 	pg.base.activity_ins_language.ins_op_677_1_1 = {
-		value = ""
+		value = "보고 있으니 배가 고파졌어."
 	}
 	pg.base.activity_ins_language.op_reply_677_1_1 = {
-		value = ""
+		value = "이번엔 내가 주인한테 먹여 줄까? 그것도 나쁘지 않겠네…… 응, 입으로 직접 먹여 줄게."
 	}
 	pg.base.activity_ins_language.ins_op_677_1_2 = {
-		value = ""
+		value = "낚싯대 챙겨서 지금 갈게!"
 	}
 	pg.base.activity_ins_language.op_reply_677_1_2 = {
-		value = ""
+		value = "어서 와~ 이제 난 먹기만 하면 되겠네!"
 	}
 	pg.base.activity_ins_language.ins_678 = {
-		value = ""
+		value = "시련…… 원코인으로 클리어해 볼게요! (방금 배운 표현인데, 제대로 쓴 거 맞나요?)"
 	}
 	pg.base.activity_ins_language.ins_discuss_678_1 = {
-		value = ""
+		value = "전사 직업 기준으로 보면, 장비가 너무 부실해 보이는데."
 	}
 	pg.base.activity_ins_language.ins_reply_678_1_1 = {
-		value = ""
+		value = "저기…… 원래 쓰던 장비는 유원지 직원에게 맡겨둬서…… 이 「초기 장비」로만 도전하는 중이에요."
 	}
 	pg.base.activity_ins_language.ins_reply_678_1_2 = {
-		value = ""
+		value = "진짜 재밌겠다! 저도 해 보고 싶어요!"
 	}
 	pg.base.activity_ins_language.ins_discuss_678_2 = {
-		value = ""
+		value = "비디오 게임 같다~!"
 	}
 	pg.base.activity_ins_language.ins_reply_678_2_1 = {
-		value = ""
+		value = "정말이네. 체력 게이지까지 있어!"
 	}
 	pg.base.activity_ins_language.ins_reply_678_2_2 = {
-		value = ""
+		value = "비디오 게임이…… 뭔가요?"
 	}
 	pg.base.activity_ins_language.ins_reply_678_2_3 = {
-		value = ""
+		value = "엄청나게 재밌는 거야~ 다음에 같이 해 보면 알아~"
 	}
 	pg.base.activity_ins_language.ins_discuss_678_3 = {
-		value = ""
+		value = "체력 게이지가 텅 비었네요. 일단 고기를 먹어서 회복해야 해요!"
 	}
 	pg.base.activity_ins_language.ins_reply_678_3_1 = {
-		value = ""
+		value = "조언 감사합니다. 명심할게요! 그럼 바로 사냥하러 미궁으로 출발하겠습니다!"
 	}
 	pg.base.activity_ins_language.ins_reply_678_3_2 = {
-		value = ""
+		value = "그런 미궁에 사는 생물의 고기를 그냥 먹어도 되는 거야……?"
 	}
 	pg.base.activity_ins_language.ins_reply_678_3_3 = {
-		value = ""
+		value = "그러게요…… 「미궁 요리 가이드북」 같은 걸 만드는 편이 좋을지도요."
 	}
 	pg.base.activity_ins_language.ins_op_678_1_1 = {
-		value = ""
+		value = "이번 시련은 성공했어?"
 	}
 	pg.base.activity_ins_language.op_reply_678_1_1 = {
-		value = ""
+		value = "방패 내구도가 다 닳아서 아쉽게도 실패했어요…… 지휘관님이 파트너가 되어 주셨으면 좋았을 텐데♪"
 	}
 	pg.base.activity_ins_language.ins_op_678_1_2 = {
-		value = ""
+		value = "다음에는 도와줄게."
 	}
 	pg.base.activity_ins_language.op_reply_678_1_2 = {
-		value = ""
+		value = "지휘관님이 도와주시면 분명 쉽게 클리어할 수 있을 거예요!"
 	}
 	pg.base.activity_ins_language.ins_679 = {
-		value = ""
+		value = "모항은 의상 디자인이 참 멋져요! 체셔 씨 덕분에 옷을 한 상자 가득 사 버렸네요. 고맙습니다! @Cheshire"
 	}
 	pg.base.activity_ins_language.ins_discuss_679_1 = {
-		value = ""
+		value = "별거 아니라냥~ 체셔도 같이 돌아다니다 보니 새로운 영감이 떠올랐거든!"
 	}
 	pg.base.activity_ins_language.ins_reply_679_1_1 = {
-		value = ""
+		value = "새로운 영감이요? 귀여운 고양이 의상 같은 건가요?"
 	}
 	pg.base.activity_ins_language.ins_reply_679_1_2 = {
-		value = ""
+		value = "후후후, 맞아~ 하지만 아직 대략적인 구상만 잡은 단계야~"
 	}
 	pg.base.activity_ins_language.ins_reply_679_1_3 = {
-		value = ""
+		value = "기대하고 있을게요!"
 	}
 	pg.base.activity_ins_language.ins_discuss_679_2 = {
-		value = ""
+		value = "항상 사줘서 고맙다냥~! 다음 방문도 기다리고 있겠다냥~! 열 벌을 한꺼번에 사면 2% 할인해 주겠다냥!"
 	}
 	pg.base.activity_ins_language.ins_reply_679_2_1 = {
-		value = ""
+		value = "아하하하……역시 아카시 점장님이시네요. 또 올게요!"
 	}
 	pg.base.activity_ins_language.ins_discuss_679_3 = {
-		value = ""
+		value = "꽤 귀엽네…… 나도 몇 벌 사 볼까? 모델 일에 쓸 수 있을지도 모르고."
 	}
 	pg.base.activity_ins_language.ins_reply_679_3_1 = {
-		value = ""
+		value = "다 요즘 유행하는 거잖아……이러면 지갑이 열릴 수밖에 없겠는걸!"
 	}
 	pg.base.activity_ins_language.ins_reply_679_3_2 = {
-		value = ""
+		value = "예쁜 옷……입어 보고 싶다. 「(o°▿°)o」"
 	}
 	pg.base.activity_ins_language.ins_reply_679_3_3 = {
-		value = ""
+		value = "다들 옷 사는 걸 좋아하시는군요! 다음에 같이 가요♪"
 	}
 	pg.base.activity_ins_language.ins_op_679_1_1 = {
-		value = ""
+		value = "사이즈 같은 게 꽤 까다로울 것 같은데……"
 	}
 	pg.base.activity_ins_language.op_reply_679_1_1 = {
-		value = ""
+		value = "확실히 옷마다 어울리는 체형이 따로 있긴 해요…… 실제로는 여기서 일부만 입을 거고, 나머지는 참고용이니까 괜찮아요!"
 	}
 	pg.base.activity_ins_language.ins_op_679_1_2 = {
-		value = ""
+		value = "할인율이 더 높은 가게도 몇 군데 알아."
 	}
 	pg.base.activity_ins_language.op_reply_679_1_2 = {
-		value = ""
+		value = "네? 그런 숨은 명소가……? 지휘관님, 꼭 알려 주세요!"
 	}
 	pg.base.activity_ins_language.ins_680 = {
-		value = ""
+		value = "서점에서 패션 잡지를 봤는데, 모항 모델들은 왜 다들 이렇게 수준이 높은 거야?!"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_1 = {
-		value = ""
+		value = "우와! 다들 코디든 포즈든 정말 대단하네요! 배울 점이 많아 보여요!"
 	}
 	pg.base.activity_ins_language.ins_reply_680_1_1 = {
-		value = ""
+		value = "열심히 배우면……나도 모항 사람들처럼 될 수 있을까?"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_2 = {
-		value = ""
+		value = "나도 그 잡지 모델로 실린 적 있어. 그때 입었던 의상도 아직 가지고 있는데, 한번 입어 볼래?"
 	}
 	pg.base.activity_ins_language.ins_reply_680_2_1 = {
-		value = ""
+		value = "마음 써 줘서 고맙지만, 사양할게……"
 	}
 	pg.base.activity_ins_language.ins_discuss_680_3 = {
-		value = ""
+		value = "새러토가도 잡지 표지를 장식한 적 있어!"
 	}
 	pg.base.activity_ins_language.ins_reply_680_3_1 = {
-		value = ""
+		value = "새러토가 선배가 실린 호는 발매일에 바로 사서 지금도 생생하게 기억하고 있답니다!"
 	}
 	pg.base.activity_ins_language.ins_reply_680_3_2 = {
-		value = ""
+		value = "나도 보고 싶어! 빌려주면 안 될까……? 조심해서 읽을게!"
 	}
 	pg.base.activity_ins_language.ins_reply_680_3_3 = {
-		value = ""
+		value = "물론 좋아요. 다음에 시간 나면 이글 유니온 기숙사에 놀러 오세요."
 	}
 	pg.base.activity_ins_language.ins_discuss_680_4 = {
-		value = ""
+		value = "미카리, 잡지 모델에 관심 있어? 사실 전부터 표지 사진을 찍어 보고 싶었는데, 좀처럼 기회가 없었거든……"
 	}
 	pg.base.activity_ins_language.ins_reply_680_4_1 = {
-		value = ""
+		value = "응? 그래도 돼? 나 시간 많아! 요즘은 계속 한가하거든!"
 	}
 	pg.base.activity_ins_language.ins_reply_680_4_2 = {
-		value = ""
+		value = "그럼 일정을 맞춰 보자~"
 	}
 	pg.base.activity_ins_language.ins_op_680_1_1 = {
-		value = ""
+		value = "이벤트 시즌이 되면 특별 기획으로 특집호도 나와."
 	}
 	pg.base.activity_ins_language.op_reply_680_1_1 = {
-		value = ""
+		value = "특집호?! 꼭 구해서 새로운 시각을 배워 볼게."
 	}
 	pg.base.activity_ins_language.ins_op_680_1_2 = {
-		value = ""
+		value = "어떤 의상을 입을지 조금 궁금한데."
 	}
 	pg.base.activity_ins_language.op_reply_680_1_2 = {
-		value = ""
+		value = "아직 비밀이야. 기대하고 있어!"
 	}
 	pg.base.activity_ins_language.ins_681 = {
-		value = ""
+		value = "「마트료시카 보석 달걀」을 샀는데, 아직도 안에 더 들어 있을 것 같아……"
 	}
 	pg.base.activity_ins_language.ins_discuss_681_1 = {
-		value = ""
+		value = "정말 너무 예쁜 마트료시카 야이초!"
 	}
 	pg.base.activity_ins_language.ins_reply_681_1_1 = {
-		value = ""
+		value = "너무 예쁜 마트료시카 야이초!"
 	}
 	pg.base.activity_ins_language.ins_reply_681_1_2 = {
-		value = ""
+		value = "예쁜 마트료시카 야이초!"
 	}
 	pg.base.activity_ins_language.ins_reply_681_1_3 = {
-		value = ""
+		value = "마트료시카 야이초!"
 	}
 	pg.base.activity_ins_language.ins_reply_681_1_4 = {
-		value = ""
+		value = "야이초!"
 	}
 	pg.base.activity_ins_language.ins_reply_681_1_5 = {
-		value = ""
+		value = "!(문장 부호만 쓰면 게시가 안 돼서, 괄호 안에 글 써서 추가했어)"
 	}
 	pg.base.activity_ins_language.ins_reply_681_1_6 = {
-		value = ""
+		value = "플레처급 마트료시카 릴레이는 대성공인 것 같네."
 	}
 	pg.base.activity_ins_language.ins_discuss_681_2 = {
-		value = ""
+		value = "만듦새가 굉장히 정교해… 딱 봐도 비싸 보여……"
 	}
 	pg.base.activity_ins_language.ins_reply_681_2_1 = {
-		value = ""
+		value = "스포츠카 한 대 정도니까, 그럭저럭 저렴하게 샀지, 뭐."
 	}
 	pg.base.activity_ins_language.ins_reply_681_2_2 = {
-		value = ""
+		value = "역시 사는 세계가 달라……"
 	}
 	pg.base.activity_ins_language.ins_op_681_1_1 = {
-		value = ""
+		value = "마지막에는 뭐가 나오려나…?"
 	}
 	pg.base.activity_ins_language.op_reply_681_1_1 = {
-		value = ""
+		value = "「가지고 놀아 주셔서 감사합니다」라고 적힌……종잇조각이네……"
 	}
 	pg.base.activity_ins_language.ins_op_681_1_2 = {
-		value = ""
+		value = "꽤 재미있는 장식품이네."
 	}
 	pg.base.activity_ins_language.op_reply_681_1_2 = {
-		value = ""
+		value = "마음에 들면 집무실에 장식해 둘까? 아니, 이미 책상 위에 올려뒀어."
 	}
 end)()
 (function ()
 	pg.base.activity_ins_language.ins_682 = {
-		value = ""
+		value = "일이 쌓여 있긴 하지만, 일단 한숨 자야지. 지휘관은 땡땡이치는 나한테 어떤 벌을 줄까?"
 	}
 	pg.base.activity_ins_language.ins_discuss_682_1 = {
-		value = ""
+		value = "역시 땡땡이는 일할 때 쳐야 제맛이지~"
 	}
 	pg.base.activity_ins_language.ins_reply_682_1_1 = {
-		value = ""
+		value = "일이 산더미처럼 쌓여 있을수록 잠도 더 잘 오잖아~"
 	}
 	pg.base.activity_ins_language.ins_discuss_682_2 = {
-		value = ""
+		value = "책상 위에 있는 그 채찍, 꽤 괜찮아 보이는걸."
 	}
 	pg.base.activity_ins_language.ins_reply_682_2_1 = {
-		value = ""
+		value = "안목이 있네~ 지휘관을 위해 특별히 준비한 거야."
 	}
 	pg.base.activity_ins_language.ins_discuss_682_3 = {
-		value = ""
+		value = "서류를 이렇게 쌓아 두다니……정말, 대체 얼마나 땡땡이를 친 거야?"
 	}
 	pg.base.activity_ins_language.ins_reply_682_3_1 = {
-		value = ""
+		value = "이틀……아니, 사흘 정도?"
 	}
 	pg.base.activity_ins_language.ins_reply_682_3_2 = {
-		value = ""
+		value = "무슨 일을 맡고 있는 거야? 내가 대신해 줄 테니까 어서 말해!"
 	}
 	pg.base.activity_ins_language.ins_reply_682_3_3 = {
-		value = ""
+		value = "조급한 마음은 알겠지만, 자자, 진정해……"
 	}
 	pg.base.activity_ins_language.ins_op_682_1_1 = {
-		value = ""
+		value = "뭔가 기대하는 것 같은데…?"
 	}
 	pg.base.activity_ins_language.op_reply_682_1_1 = {
-		value = ""
+		value = "당연하지…… 자, 지휘관. 이 채찍으로 가차 없이 날 벌해 줘!"
 	}
 	pg.base.activity_ins_language.ins_op_682_1_2 = {
-		value = ""
+		value = "나중에 같이 처리하자."
 	}
 	pg.base.activity_ins_language.op_reply_682_1_2 = {
-		value = ""
+		value = "알겠어……가 아니라, 그게 아니잖아! 정말, 더 엄하게 벌을 줘야지!"
 	}
 	pg.base.activity_ins_language.ins_683 = {
-		value = ""
+		value = "오늘 마셔 보고 맛있었던 술 기록용 (개인적인 메모)"
 	}
 	pg.base.activity_ins_language.ins_discuss_683_1 = {
-		value = ""
+		value = "아, 「앱솔루트 스노우」 보드카네요! 저도 좋아해요~"
 	}
 	pg.base.activity_ins_language.ins_reply_683_1_1 = {
-		value = ""
+		value = "응. 목 넘김이나 자극 모두 딱 적당하고, 가격도 부담 없지."
 	}
 	pg.base.activity_ins_language.ins_reply_683_1_2 = {
-		value = ""
+		value = "얼음을 넣으면 더 맛있어져요."
 	}
 	pg.base.activity_ins_language.ins_reply_683_1_3 = {
-		value = ""
+		value = "음… 조언 고마워. 한 잔 더 마시고 싶어지네."
 	}
 	pg.base.activity_ins_language.ins_discuss_683_2 = {
-		value = ""
+		value = "뒤에 있는 (개인적인 메모)는 무슨 뜻이지?"
 	}
 	pg.base.activity_ins_language.ins_reply_683_2_1 = {
-		value = ""
+		value = "일기처럼 나만 볼 수 있는 게시물이라는 뜻이야."
 	}
 	pg.base.activity_ins_language.ins_reply_683_2_2 = {
-		value = ""
+		value = "자, 잠깐! 왜 내 게시물이… 어? 설마 다들 보고 있는 거야!?"
 	}
 	pg.base.activity_ins_language.ins_reply_683_2_3 = {
-		value = ""
+		value = "이제야 술이 깼어?"
 	}
 	pg.base.activity_ins_language.ins_reply_683_2_4 = {
-		value = ""
+		value = "괜찮다, 못 본 걸로 해 주마."
 	}
 	pg.base.activity_ins_language.ins_reply_683_2_5 = {
-		value = ""
+		value = "……"
 	}
 	pg.base.activity_ins_language.ins_op_683_1_1 = {
-		value = ""
+		value = "난 아무것도 못 봤어~"
 	}
 	pg.base.activity_ins_language.op_reply_683_1_1 = {
-		value = ""
+		value = "지휘관 동지…… 봤으면 끝까지 책임을 져 줘…!"
 	}
 	pg.base.activity_ins_language.ins_op_683_1_2 = {
-		value = ""
+		value = "조심해서 가. 아니, 내가 데리러 갈게."
 	}
 	pg.base.activity_ins_language.op_reply_683_1_2 = {
+		value = "지휘관 동지에게 그렇게까지 폐를 끼칠 수는…… 아니, 호의를 받아들일게…!"
+	}
+	pg.base.activity_ins_language.ins_684 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_684_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_1_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_684_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_684_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_684_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_684_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_684_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_684_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_684_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_685 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_685_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_685_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_685_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_685_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_685_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_685_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_685_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_686 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_686_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_686_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_686_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_686_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_686_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_686_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_686_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_686_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_687 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_687_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_687_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_687_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_687_3_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_687_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_687_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_687_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_687_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_688 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_688_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_688_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_2_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_688_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_688_3_2 = {
+		value = ""
+	}
+end)()
+(function ()
+	pg.base.activity_ins_language.ins_op_688_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_688_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_688_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_688_1_2 = {
 		value = ""
 	}
 	pg.base.activity_ins_language.ins_20001 = {
@@ -34323,8 +34673,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20004_2_1 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20004_2_2 = {
 		value = ""
 	}
@@ -34397,6 +34745,8 @@ end)()
 	pg.base.activity_ins_language.ins_20003 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20003_1 = {
 		value = ""
 	}
@@ -34625,8 +34975,6 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20005_11 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_discuss_20005_12 = {
 		value = ""
 	}
@@ -34699,6 +35047,8 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20007_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_discuss_20007_3 = {
 		value = ""
 	}
@@ -34927,8 +35277,6 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20011_6 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20011_6_1 = {
 		value = ""
 	}
@@ -35001,6 +35349,8 @@ end)()
 	pg.base.activity_ins_language.op_reply_20011_2_2 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.op_reply_20011_2_3 = {
 		value = ""
 	}
@@ -35229,8 +35579,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20010_6_1 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_discuss_20010_7 = {
 		value = ""
 	}
@@ -35303,6 +35651,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20015_1_1 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20015_1_2 = {
 		value = ""
 	}
@@ -35531,8 +35881,6 @@ end)()
 	pg.base.activity_ins_language.op_reply_20013_2_2 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.op_reply_20013_2_3 = {
 		value = ""
 	}
@@ -35605,6 +35953,8 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20016_10_1 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20016_10_2 = {
 		value = ""
 	}
@@ -35833,8 +36183,6 @@ end)()
 	pg.base.activity_ins_language.ins_reply_20018_7_6 = {
 		value = ""
 	}
-end)()
-(function ()
 	pg.base.activity_ins_language.ins_reply_20018_7_7 = {
 		value = ""
 	}
@@ -35907,6 +36255,8 @@ end)()
 	pg.base.activity_ins_language.ins_discuss_20017_3 = {
 		value = ""
 	}
+end)()
+(function ()
 	pg.base.activity_ins_language.ins_reply_20017_3_1 = {
 		value = ""
 	}
@@ -35977,6 +36327,138 @@ end)()
 		value = ""
 	}
 	pg.base.activity_ins_language.op_reply_20017_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_20019 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_2_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_3_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_3_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_3_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_4_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_4_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_5_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_5_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_5_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_6 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_6_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_6_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_6_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_7 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_7_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_7_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_7_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_discuss_20019_8 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_8_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_reply_20019_8_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_20019_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_4 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_1_5 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.ins_op_20019_1_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_1 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_2 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_3 = {
+		value = ""
+	}
+	pg.base.activity_ins_language.op_reply_20019_2_4 = {
 		value = ""
 	}
 end)()

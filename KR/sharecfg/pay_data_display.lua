@@ -118,6 +118,8 @@ pg.pay_data_display.all = {
 	9022,
 	9023,
 	9024,
+	9031,
+	9032,
 	1000,
 	1001,
 	1002,
@@ -233,6 +235,9 @@ pg.pay_data_display.all = {
 	2097,
 	2098,
 	2099,
+	2100,
+	2101,
+	2102,
 	5011,
 	5012,
 	5013,
@@ -248,7 +253,9 @@ pg.pay_data_display.all = {
 	5026,
 	5027,
 	70001,
-	70002
+	70002,
+	70003,
+	80001
 }
 pg.pay_data_display.get_id_list_by_extra_service = {
 	[0] = {
@@ -370,6 +377,8 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		9022,
 		9023,
 		9024,
+		9031,
+		9032,
 		2001,
 		2002,
 		2003,
@@ -452,6 +461,9 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 		2097,
 		2098,
 		2099,
+		2100,
+		2101,
+		2102,
 		5011,
 		5012,
 		5013,
@@ -504,7 +516,9 @@ pg.pay_data_display.get_id_list_by_extra_service = {
 	},
 	[6] = {
 		70001,
-		70002
+		70002,
+		70003,
+		80001
 	}
 }
 pg.base = pg.base or {}
@@ -14627,6 +14641,276 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[9031] = {
+		picture = "fudai42",
+		name = "로망의 밤 패키지·I",
+		type = 1,
+		second_text = "대량의 보상",
+		tag = 2,
+		subject = "로망의 밤 패키지·I",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 37000,
+		descrip_extra = "※ 복주머니는 구매 후 우편함으로 발송됩니다. \n이미 소지 중인 스킨을 획득한 경우에는 자동적으로 스킨 가치만큼의 무상 다이아로 변환됩니다.",
+		limit_group = 0,
+		id = 9031,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift221",
+		extra_gem = 0,
+		descrip = "랜덤 스킨×1, 다이아×2027 등 획득 가능",
+		airijp_id = "com.yostarjp.azurlane.diamond218",
+		name_display = "로망의 밤 패키지·I",
+		first_text = "랜덤 스킨과 다이아",
+		akashi_pick = 1,
+		skin_inquire_relation = 86235,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86235,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			},
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42086,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81250,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86235,
+				1
+			},
+			{
+				1,
+				14,
+				2027
+			}
+		}
+	}
+	pg.base.pay_data_display[9032] = {
+		picture = "fudai30",
+		name = "축제의 밤 패키지·I 복각",
+		type = 1,
+		second_text = "대량의 보상",
+		tag = 2,
+		subject = "축제의 밤 패키지·I 복각",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 37000,
+		descrip_extra = "※ 복주머니는 구매 후 우편함으로 발송됩니다. \n이미 소지 중인 스킨을 획득한 경우에는 자동적으로 스킨 가치만큼의 무상 다이아로 변환됩니다.",
+		limit_group = 0,
+		id = 9032,
+		type_order = 2,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift222",
+		extra_gem = 0,
+		descrip = "랜덤 스킨×1, 다이아×2026 등 획득 가능",
+		airijp_id = "com.yostarjp.azurlane.diamond219",
+		name_display = "축제의 밤 패키지·I 복각",
+		first_text = "랜덤 스킨과 다이아",
+		akashi_pick = 1,
+		skin_inquire_relation = 86222,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				2,
+				86222,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			},
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			},
+			{
+				2,
+				15003,
+				10
+			},
+			{
+				1,
+				6,
+				100
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				2,
+				42076,
+				2
+			},
+			{
+				2,
+				15008,
+				50
+			},
+			{
+				2,
+				20001,
+				20
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				81230,
+				1
+			}
+		},
+		first_icon = {
+			{
+				2,
+				86222,
+				1
+			},
+			{
+				1,
+				14,
+				2026
+			}
+		}
+	}
 	pg.base.pay_data_display[1000] = {
 		picture = "battlepass_1",
 		name = "특허 투어 패스",
@@ -21935,6 +22219,8 @@ end)()
 			}
 		}
 	}
+end)()
+(function ()
 	pg.base.pay_data_display[2054] = {
 		picture = "tech5_promotion",
 		name = "PR함선 Ⅴ기 교환 아이템＋강화 유닛 세트",
@@ -22073,8 +22359,6 @@ end)()
 			}
 		}
 	}
-end)()
-(function ()
 	pg.base.pay_data_display[2056] = {
 		picture = "tech5_promotion",
 		name = "PR 특별 계획함 Ⅴ기 강화 유닛 세트",
@@ -24619,6 +24903,272 @@ end)()
 			}
 		}
 	}
+	pg.base.pay_data_display[2100] = {
+		picture = "ui13",
+		name = "전투 UI·초코",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "전투 UI·초코",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 15000,
+		descrip_extra = "※ 구매한 아이템은 우편함으로 발송됩니다.",
+		limit_group = 113,
+		id = 2100,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift223",
+		extra_gem = 0,
+		descrip = "전투 UI·초코 획득 가능",
+		airijp_id = "",
+		name_display = "전투 UI·초코",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 0,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[2101] = {
+		picture = "ui13",
+		name = "전투 UI·초코(기초)",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "전투 UI·초코(기초)",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 15000,
+		descrip_extra = "※ 구매한 아이템은 우편함으로 발송됩니다.",
+		limit_group = 113,
+		id = 2101,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift223",
+		extra_gem = 0,
+		descrip = "전투 UI·초코, 물자×1000 획득 가능",
+		airijp_id = "com.yostarjp.azurlane.ui33",
+		name_display = "전투 UI·초코(기초)",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				1,
+				1000
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				1,
+				1000
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40093,
+				1
+			}
+		}
+	}
+	pg.base.pay_data_display[2102] = {
+		picture = "ui13",
+		name = "전투 UI·초코(럭셔리)",
+		type = 0,
+		second_text = "",
+		tag = 2,
+		subject = "전투 UI·초코(럭셔리)",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "uigift",
+		money = 52000,
+		descrip_extra = "※ 구매한 아이템은 우편함으로 발송됩니다.",
+		limit_group = 113,
+		id = 2102,
+		type_order = 4,
+		package_tag = "",
+		limit_type = 5,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift224",
+		extra_gem = 0,
+		descrip = "전투 UI·초코, 다이아×3060 획득 가능",
+		airijp_id = "com.yostarjp.azurlane.ui34",
+		name_display = "전투 UI·초코(럭셔리)",
+		first_text = "",
+		akashi_pick = 1,
+		skin_inquire_relation = 0,
+		extra_service = 3,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				14,
+				3060
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		display = {
+			{
+				31,
+				212,
+				1
+			},
+			{
+				1,
+				14,
+				3060
+			}
+		},
+		sub_display = {},
+		ignorePlatform = {},
+		limit_args = {},
+		drop_item = {
+			{
+				2,
+				40094,
+				1
+			}
+		}
+	}
 	pg.base.pay_data_display[5011] = {
 		picture = "pack_day1",
 		name = "할인 패키지I",
@@ -26038,5 +26588,155 @@ end)()
 		},
 		limit_args = {},
 		drop_item = {}
+	}
+	pg.base.pay_data_display[70003] = {
+		picture = "",
+		name = "공상 속 신데렐라",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "공상 속 신데렐라",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 30000,
+		descrip_extra = "이중 형태 스킨 직구 최적화",
+		limit_group = 0,
+		id = 70003,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 35000,
+		id_str = "alkrgift225",
+		extra_gem = 0,
+		descrip = "공상 속 신데렐라",
+		airijp_id = "com.yostarjp.azurlane.skin3",
+		display = "",
+		name_display = "공상 속 신데렐라",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				7,
+				801102,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {}
+	}
+	pg.base.pay_data_display[80001] = {
+		picture = "",
+		name = "아침놀의 드림 프린트",
+		ignorePlatform = "",
+		type = 0,
+		second_text = "",
+		tag = 0,
+		subject = "아침놀의 드림 프린트",
+		gem = 0,
+		first_pay_double = 0,
+		show_group = "",
+		money = 6000,
+		descrip_extra = "",
+		limit_group = 0,
+		id = 80001,
+		type_order = 0,
+		package_tag = "",
+		limit_type = 2,
+		package_sort_id = 0,
+		first_icon = "",
+		tip = "",
+		tip_open = 0,
+		cash_show = 0,
+		id_str = "alkrgift220",
+		extra_gem = 0,
+		descrip = "아침놀의 드림 프린트",
+		airijp_id = "com.yostarjp.azurlane.cgskin1",
+		display = "",
+		name_display = "아침놀의 드림 프린트",
+		first_text = "",
+		akashi_pick = 1,
+		sub_display = "",
+		skin_inquire_relation = 0,
+		extra_service = 6,
+		limit_arg = 1,
+		package_tag_open = 0,
+		extra_service_item = {
+			{
+				34,
+				1,
+				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					12,
+					31
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					20
+				},
+				{
+					23,
+					59,
+					59
+				}
+			}
+		},
+		limit_args = {},
+		drop_item = {
+			{
+				34,
+				1,
+				1
+			}
+		}
 	}
 end)()

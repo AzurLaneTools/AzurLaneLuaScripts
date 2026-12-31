@@ -46,7 +46,9 @@ end
 slot0.listNotificationInterests = function(slot0)
 	return {
 		ActivityProxy.ACTIVITY_UPDATED,
-		GAME.SUBMIT_ACTIVITY_TASK_DONE
+		GAME.SUBMIT_ACTIVITY_TASK_DONE,
+		ActivityPageSyncCommand.PAGE_ADD,
+		ActivityPageSyncCommand.PAGE_REMOVE
 	}
 end
 
@@ -59,6 +61,8 @@ slot0.handleNotification = function(slot0, slot1)
 		end
 	elseif slot2 == GAME.SUBMIT_ACTIVITY_TASK_DONE then
 		slot0.viewComponent:UpdateTaskTips()
+	elseif (slot2 == ActivityPageSyncCommand.PAGE_ADD or slot2 == ActivityPageSyncCommand.PAGE_REMOVE) and table.contains(slot3, CowboyTownBackHillScene.STORY_ACT_ID) then
+		slot0.viewComponent:UpdateStoryView()
 	end
 end
 

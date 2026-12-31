@@ -39,8 +39,7 @@ pg.activity_link_button.all = {
 	122,
 	125,
 	129,
-	130,
-	135
+	130
 }
 pg.activity_link_button.get_id_list_by_name = {
 	event_Atelier = {
@@ -104,8 +103,7 @@ pg.activity_link_button.get_id_list_by_name = {
 		111
 	},
 	event_map_sub = {
-		11,
-		135
+		11
 	},
 	event_medal = {
 		100
@@ -185,7 +183,7 @@ pg.base.activity_link_button = {}
 		order = 1,
 		time = {
 			"default",
-			51601
+			51211
 		}
 	}
 	pg.base.activity_link_button[11] = {
@@ -626,17 +624,17 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[122] = {
-		param = "ShadowCityCoreActivityUI",
+		param = "BlackSunCoreActivityUI",
 		name = "event_core",
 		text_pic = "text_event_core3",
 		type = 16,
 		pic = "event_core3",
 		id = 122,
-		group_id = 1,
+		group_id = 2,
 		order = 1,
 		time = {
 			"default",
-			51130
+			51213
 		}
 	}
 	pg.base.activity_link_button[125] = {
@@ -679,20 +677,6 @@ pg.base.activity_link_button = {}
 		time = {
 			"default",
 			50680
-		}
-	}
-	pg.base.activity_link_button[135] = {
-		param = "0",
-		name = "event_map_sub",
-		text_pic = "text_event_map_sub",
-		type = 0,
-		pic = "event_map_sub",
-		id = 135,
-		group_id = 3,
-		order = 1,
-		time = {
-			"default",
-			51402
 		}
 	}
 end)()

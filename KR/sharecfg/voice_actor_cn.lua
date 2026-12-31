@@ -2072,4 +2072,16 @@ end)()
 		actor_name = "아츠치 아야카",
 		code = 533
 	}
+	pg.base.voice_actor_CN[534] = {
+		actor_name = "아이사카 유카",
+		code = 534
+	}
+	pg.base.voice_actor_CN[535] = {
+		actor_name = "미야시타 사키",
+		code = 535
+	}
+	pg.base.voice_actor_CN[536] = {
+		actor_name = "노다 토모카",
+		code = 536
+	}
 end)()

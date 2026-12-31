@@ -96,6 +96,23 @@ slot0.execute = function(slot0, slot1)
 		})
 	end
 
+	if #slot7:GetCgSkinList() > 0 then
+		slot19 = getProxy(PlayerProxy):getRawData()
+		slot20 = {}
+
+		for slot24 = 1, #slot18 do
+			if not table.contains(slot19.cgList, slot18[slot24]) then
+				table.insert(slot20, slot18[slot24])
+				table.insert(slot19.cgList, slot18[slot24])
+			end
+		end
+
+		if slot20 and #slot20 > 0 then
+			slot0:sendNotification(GAME.CG_SKIN_CHARGE_DONE, slot20)
+			getProxy(PlayerProxy):updatePlayer(slot19)
+		end
+	end
+
 	pg.TipsMgr.GetInstance():ShowTips(i18n("charge_success"))
 end
 

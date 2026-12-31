@@ -912,21 +912,25 @@ slot0.SetAction = function(slot0, slot1, slot2, slot3)
 
 	slot0:updateEffectVisible(slot1)
 
+	if pg.ship_skin_template[slot4].double_skin_part_b and slot6 == 1 and slot0:getAnimationExist(slot1 .. "_B") then
+		slot1 = slot1 .. "_B"
+	end
+
 	if HXSet.isHx() and slot0:getAnimationExist(slot1 .. "_hx") then
 		slot1 = slot1 .. "_hx"
 	elseif HXSet.isHx() and slot0:getAnimationExist("hx/" .. slot1 .. "_hx") then
 		slot1 = "hx/" .. slot1 .. "_hx"
 	end
 
-	for slot9, slot10 in ipairs(slot0.spineAnimList) do
-		slot12 = slot10:GetComponent("SkeletonAnimation")
+	for slot10, slot11 in ipairs(slot0.spineAnimList) do
+		slot13 = slot11:GetComponent("SkeletonAnimation")
 
-		if slot0:getAnimationExist(slot1, slot10:GetComponent("SkeletonGraphic")) then
-			slot10:SetAction(slot1, slot2)
+		if slot0:getAnimationExist(slot1, slot11:GetComponent("SkeletonGraphic")) then
+			slot11:SetAction(slot1, slot2)
 		end
 
-		if slot10:GetAnimationState() then
-			slot12:Update(Time.deltaTime)
+		if slot11:GetAnimationState() then
+			slot13:Update(Time.deltaTime)
 		end
 	end
 

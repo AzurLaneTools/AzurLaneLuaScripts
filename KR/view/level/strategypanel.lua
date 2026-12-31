@@ -23,7 +23,12 @@ slot0.set = function(slot0, slot1)
 
 	GetImageSpriteFromAtlasAsync("strategyicon/" .. slot2.icon, "", slot0.icon)
 
-	if slot2.type == 1 then
+	if slot2.type == ChapterConst.StgTypeForm then
+		setText(slot0.count, "")
+		setActive(slot0.tips, true)
+		setActive(slot0.txSwitch, true)
+		setActive(slot0.txUse, false)
+	elseif slot2.type == ChapterConst.StgTypeSpecialForm then
 		setText(slot0.count, "")
 		setActive(slot0.tips, true)
 		setActive(slot0.txSwitch, true)

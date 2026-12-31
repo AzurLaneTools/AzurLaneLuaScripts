@@ -669,10 +669,12 @@ pg.ship_data_strengthen.all = {
 	80107,
 	80108,
 	80109,
+	80110,
 	80201,
 	80202,
 	80203,
 	80204,
+	80205,
 	80301,
 	80302,
 	80303,
@@ -680,6 +682,7 @@ pg.ship_data_strengthen.all = {
 	80501,
 	80502,
 	80503,
+	80504,
 	80601,
 	80602,
 	80701,
@@ -689,6 +692,7 @@ pg.ship_data_strengthen.all = {
 	90101,
 	90102,
 	90103,
+	90115,
 	90104,
 	90105,
 	90106,
@@ -697,6 +701,7 @@ pg.ship_data_strengthen.all = {
 	90112,
 	90113,
 	90114,
+	90116,
 	90201,
 	90202,
 	90301,
@@ -16872,6 +16877,30 @@ end)()
 			14
 		}
 	}
+	pg.base.ship_data_strengthen[80110] = {
+		id = 80110,
+		durability = {
+			25,
+			69,
+			0,
+			0,
+			62
+		},
+		level_exp = {
+			35,
+			20,
+			0,
+			0,
+			15
+		},
+		attr_exp = {
+			8,
+			23,
+			0,
+			0,
+			16
+		}
+	}
 	pg.base.ship_data_strengthen[80201] = {
 		id = 80201,
 		durability = {
@@ -16963,6 +16992,30 @@ end)()
 		attr_exp = {
 			14,
 			20,
+			0,
+			0,
+			13
+		}
+	}
+	pg.base.ship_data_strengthen[80205] = {
+		id = 80205,
+		durability = {
+			34,
+			54,
+			0,
+			0,
+			53
+		},
+		level_exp = {
+			35,
+			15,
+			0,
+			0,
+			15
+		},
+		attr_exp = {
+			14,
+			18,
 			0,
 			0,
 			13
@@ -17130,6 +17183,30 @@ end)()
 		},
 		attr_exp = {
 			72,
+			0,
+			0,
+			0,
+			12
+		}
+	}
+	pg.base.ship_data_strengthen[80504] = {
+		id = 80504,
+		durability = {
+			85,
+			0,
+			0,
+			0,
+			49
+		},
+		level_exp = {
+			20,
+			0,
+			0,
+			0,
+			35
+		},
+		attr_exp = {
+			71,
 			0,
 			0,
 			0,
@@ -17352,6 +17429,30 @@ end)()
 			14
 		}
 	}
+	pg.base.ship_data_strengthen[90115] = {
+		id = 90115,
+		durability = {
+			24,
+			56,
+			0,
+			0,
+			57
+		},
+		level_exp = {
+			35,
+			20,
+			0,
+			0,
+			15
+		},
+		attr_exp = {
+			8,
+			19,
+			0,
+			0,
+			14
+		}
+	}
 	pg.base.ship_data_strengthen[90104] = {
 		id = 90104,
 		durability = {
@@ -17544,6 +17645,30 @@ end)()
 			14
 		}
 	}
+	pg.base.ship_data_strengthen[90116] = {
+		id = 90116,
+		durability = {
+			25,
+			57,
+			0,
+			0,
+			57
+		},
+		level_exp = {
+			35,
+			20,
+			0,
+			0,
+			15
+		},
+		attr_exp = {
+			8,
+			19,
+			0,
+			0,
+			14
+		}
+	}
 	pg.base.ship_data_strengthen[90201] = {
 		id = 90201,
 		durability = {
@@ -17568,6 +17693,8 @@ end)()
 			12
 		}
 	}
+end)()
+(function ()
 	pg.base.ship_data_strengthen[90202] = {
 		id = 90202,
 		durability = {
@@ -17688,8 +17815,6 @@ end)()
 			11
 		}
 	}
-end)()
-(function ()
 	pg.base.ship_data_strengthen[90402] = {
 		id = 90402,
 		durability = {
@@ -19970,6 +20095,8 @@ end)()
 			12
 		}
 	}
+end)()
+(function ()
 	pg.base.ship_data_strengthen[1100006] = {
 		id = 1100006,
 		durability = {
@@ -20090,8 +20217,6 @@ end)()
 			13
 		}
 	}
-end)()
-(function ()
 	pg.base.ship_data_strengthen[1110004] = {
 		id = 1110004,
 		durability = {

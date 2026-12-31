@@ -132,6 +132,10 @@ slot0.updatePlayer = function(slot0, slot1)
 
 	slot0.data:display("updated")
 	slot0:sendNotification(uv0.UPDATED, slot1:clone())
+
+	if slot0.data and slot0.data.level and slot2 ~= slot1.level and getProxy(ActivityProxy) then
+		slot3:OnPlayerLevelChanged(slot2, slot1.level)
+	end
 end
 
 slot0.UpdatePlayerRes = function(slot0, slot1)

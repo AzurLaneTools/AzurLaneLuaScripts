@@ -177,6 +177,7 @@ pg.strategy_data_template.all = {
 	10031,
 	10032,
 	10033,
+	80110,
 	200000,
 	200003,
 	200006,
@@ -389,6 +390,11 @@ pg.strategy_data_template.all = {
 	201928,
 	201935,
 	201940,
+	201983,
+	201985,
+	201986,
+	201987,
+	201988,
 	205001,
 	205002,
 	205003,
@@ -424,7 +430,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[1] = {
 		buff_id = 100,
 		name = "단종진",
-		desc = "다음 전투에서 모든 함선의 포격, 뇌장+15%, 기동-10%",
+		desc = "다음 전투 중, 아군 선봉함대의 포격·뇌장이 15% 상승하지만, 기동은 10% 감소",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -435,7 +441,7 @@ pg.base.strategy_data_template = {}
 	pg.base.strategy_data_template[2] = {
 		buff_id = 110,
 		name = "복종진",
-		desc = "다음 전투에서 모든 함선의 기동+30%, 포격, 뇌장-5%",
+		desc = "다음 전투 중, 아군 선봉함대의 기동이 30% 상승하지만, 포격·뇌장은 5% 감소",
 		type = 1,
 		iconSize = "",
 		buff_type = 0,
@@ -2367,6 +2373,19 @@ end)()
 		icon = "10033",
 		arg = {}
 	}
+	pg.base.strategy_data_template[80110] = {
+		buff_id = 153219,
+		name = "조금 로맨틱한 이야기",
+		desc = "다음 전투 중, 아군 선봉함대의 기동이 40% 상승하지만, 포격은 8% 감소",
+		type = 11,
+		iconSize = "",
+		buff_type = 0,
+		id = 80110,
+		icon = "80110",
+		arg = {
+			80110
+		}
+	}
 	pg.base.strategy_data_template[200000] = {
 		buff_id = 200000,
 		name = "공중 전함 지원",
@@ -2653,6 +2672,8 @@ end)()
 		icon = "200082",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[200083] = {
 		buff_id = 0,
 		name = "핵심 구역",
@@ -2664,8 +2685,6 @@ end)()
 		icon = "200083",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[200084] = {
 		buff_id = 0,
 		name = "보유 중-사일런트 시클",
@@ -3818,6 +3837,8 @@ META 캐릭터는 침식 등급에 따라 공격 데미지만 증가하며 디�
 		icon = "201194",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[201197] = {
 		buff_id = 201197,
 		name = "이터널 스타",
@@ -3829,8 +3850,6 @@ META 캐릭터는 침식 등급에 따라 공격 데미지만 증가하며 디�
 		icon = "201197",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[201198] = {
 		buff_id = 0,
 		name = "외부 짐승 무리",
@@ -4915,6 +4934,71 @@ META 함선: [침식] 1개당 자신이 <color=#92fc63>받는 피해량과 주�
 		icon = "200908",
 		arg = {}
 	}
+	pg.base.strategy_data_template[201983] = {
+		buff_id = 201983,
+		name = "합류점 지원",
+		desc = "「합류점」 전개, 지원 체제 확립 완료. 전투 중, 아군 함대 함선의 모든 능력치가 3% 상승한다. 로열 네이비·아이리스 리브레·비시아 성좌 함선은 추가로 모든 능력치가 2% 상승하며, 전투 시작 시 내구를 최대치의 1%만큼 회복한다.",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201983,
+		icon = "201983",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201985] = {
+		buff_id = 0,
+		name = "ÄâĚŹÎďR",
+		desc = "「R형 위상체」가 격파될 경우, 「R형 위상체」가 방출되어 주변의 「R형 위상체」에게 「R형 위상체」를 제공한다. \n\n——「R형 위상체」의 존재를 눈치챘구나. 어때? 귀여워?",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201985,
+		icon = "201985",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201986] = {
+		buff_id = 201986,
+		name = "판도라의 선물",
+		desc = "정체불명의 충격의 영향으로 아군 META 함선의 모든 능력치가 3% 감소하고, 적 META 함선이 가하는 피해량·받는 피해량이 3% 증가하며, R형 위상체의 모든 능력치가 3% 상승한다. \n——받아 줘. 판도라의 선물을.",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201986,
+		icon = "201986",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201987] = {
+		buff_id = 0,
+		name = "챌린지 모드",
+		desc = "전투 중, 노르망디가 창으로 2종류의 공격을 구사한다. \n직접 투사: 창이 한 번 목표를 향해 직선으로 꿰뚫고 지나가 <color=#92fc63>시야 밖으로 벗어난 뒤, 되돌아온 후</color> 목표를 공격한다. 낙하 공격: 창이 하늘에서 <color=#92fc63>낙하하여 공격을 가하고, 이후 지속 피해 영역을 생성한다</color>. 이 공격들에 명중한 함선은 [질서 재창조] 상태가 되어, <color=#92fc63>8초간 항속이 30% 저하하고, 추가로 받는 피해량이 40% 증가한다</color>. \n투사 공격과 지속 피해 영역은 <color=#ffff00>적에게도 유효하다</color>.",
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201987,
+		icon = "200908",
+		arg = {}
+	}
+	pg.base.strategy_data_template[201988] = {
+		buff_id = 0,
+		name = "챌린지 모드",
+		desc = [[
+전투 중, 노르망디가 창으로 2종류의 공격을 구사한다. 
+직접 투사: 창이 한 번 목표를 향해 직선으로 꿰뚫고 지나가 <color=#92fc63>시야 밖으로 벗어난 뒤, 되돌아온 후</color> 목표를 공격한다. 낙하 공격: 창이 하늘에서 <color=#92fc63>낙하하여 공격을 가하고, 이후 지속 피해 영역을 생성한다</color>. 이 공격들에 명중한 함선은 [질서 재창조] 상태가 되어, <color=#92fc63>8초간 항속이 30% 저하하고, 추가로 받는 피해량이 40% 증가한다</color>. 
+투사 공격과 지속 피해 영역은 <color=#ffff00>적에게도 유효하다</color>. 
+어려움 모드 특징:
+아군 선봉함대의 <color=#92fc63>명중 판정이 선봉함대의 선두 함선만으로 한정되어, 명중 판정 범위가 대폭 감소한다</color>. 
+함선이 피격되면 일정 시간 무적 상태가 된다. 
+
+적이 주는 피해가 <color=#ffc038>극대화</color>되며, 적탄은 일부 방법으로 사라지지 않게 된다. 단, 아군이 항공 공격을 발동할 때 선봉함대의 선두 함선에 3초 동안 지속되는 「모든 피해 무효화 강화」를 부여한다. 
+다음 장비 및 스킬은 무효화된다.
+[래빗 라스트 스탠드], [레인보우 프로젝트], [절체절명], [불굴의 의지 ]]],
+		type = 10,
+		iconSize = "",
+		buff_type = 0,
+		id = 201988,
+		icon = "200908",
+		arg = {}
+	}
 	pg.base.strategy_data_template[205001] = {
 		buff_id = 205001,
 		name = "活动关卡标志A",
@@ -5014,6 +5098,8 @@ META 함선: [침식] 1개당 자신이 <color=#92fc63>받는 피해량과 주�
 		icon = "buff_yumia_2",
 		arg = {}
 	}
+end)()
+(function ()
 	pg.base.strategy_data_template[300003] = {
 		buff_id = 0,
 		name = "코어 레벨 Lv3",
@@ -5080,8 +5166,6 @@ META 함선: [침식] 1개당 자신이 <color=#92fc63>받는 피해량과 주�
 		icon = "buff_yumia_4",
 		arg = {}
 	}
-end)()
-(function ()
 	pg.base.strategy_data_template[300009] = {
 		buff_id = 0,
 		name = "코어 레벨 Lv1",

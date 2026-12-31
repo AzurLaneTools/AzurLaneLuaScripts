@@ -601,6 +601,7 @@ slot0.LoadDressObjectItem = function(slot0, slot1, slot2, slot3)
 				uv1.transform.rotation = slot1
 				slot2 = GetOrAddComponent(uv1, typeof(DressFlow))
 				slot3 = pg.island_set.island_dress_follow_param.key_value_varchar
+				slot2.target = uv2.roleTF
 				slot2.delayTime = slot3[1]
 				slot2.lerpSpeed = slot3[2]
 				slot2.recordInterval = slot3[3]

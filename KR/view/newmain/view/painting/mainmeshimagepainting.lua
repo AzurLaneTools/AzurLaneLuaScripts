@@ -408,7 +408,6 @@ slot0.GetOffset = function(slot0)
 end
 
 slot0.OnResume = function(slot0)
-	checkCullResume(slot0._paintingGO)
 	slot0:Breath()
 	slot0:emit(NewMainScene.PAINTING_LOAD_COMPLETE)
 end

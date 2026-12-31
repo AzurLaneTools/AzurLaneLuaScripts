@@ -101,7 +101,8 @@ pg.memory_storyline.all = {
 	96,
 	97,
 	98,
-	99
+	99,
+	100
 }
 pg.base = pg.base or {}
 pg.base.memory_storyline = {}
@@ -2666,18 +2667,47 @@ pg.base.memory_storyline = {}
 		}
 	}
 	pg.base.memory_storyline[99] = {
-		description = "敬请期待",
-		name = "敬请期待",
+		description = "「처음 뵙겠습니다, 나의 주인공님♪ 다시 한번 소개할게. 나는 르 팡타스크! 너는? 」",
+		name = "나의 주인공에게",
+		column = 63,
+		world_id = "",
+		bgm = "theme-lefantasque-dream",
+		row = 0,
+		chapter = 5,
+		memory_lock = 0,
+		id = 99,
+		icon = "InterludeOne_6",
+		sort = 1,
+		memory_id = {
+			1,
+			388
+		},
+		shipnation = {
+			97,
+			1,
+			2,
+			3,
+			4,
+			8,
+			9
+		},
+		link_event = {
+			100
+		}
+	}
+	pg.base.memory_storyline[100] = {
+		description = "기대해주세요",
+		name = "기대해주세요",
 		shipnation = 0,
 		memory_id = "",
 		link_event = "",
-		column = 63,
+		column = 64,
 		world_id = "",
 		bgm = "",
 		row = 0,
 		chapter = 0,
 		memory_lock = 1,
-		id = 99,
+		id = 100,
 		icon = "",
 		sort = 0
 	}

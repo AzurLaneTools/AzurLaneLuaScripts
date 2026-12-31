@@ -20,7 +20,7 @@ pg.base.activity_secret_template = {}
 		effect = "maozhuatexiao",
 		resource = "caidantexiao",
 		id = 68771,
-		page = "",
+		page = "출격 화면",
 		resource_transform = {
 			{
 				100,
@@ -71,7 +71,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68772,
-		page = "",
+		page = "창고 화면",
 		resource_transform = {
 			{
 				-1280,
@@ -122,7 +122,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68773,
-		page = "",
+		page = "JUUs 화면",
 		resource_transform = {
 			{
 				-1335,
@@ -173,7 +173,7 @@ pg.base.activity_secret_template = {}
 		effect = "",
 		resource = "caidantexiao",
 		id = 68774,
-		page = "",
+		page = "회상 화면",
 		resource_transform = {
 			{
 				-320,

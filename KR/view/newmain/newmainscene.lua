@@ -623,6 +623,12 @@ slot0.OnPlayerUpdated = function(slot0)
 	end
 end
 
+slot0.OnActivityEntranceChanged = function(slot0)
+	if slot0.theme and slot0.theme:GetLoaded() then
+		slot0.theme:RefreshActivityEntrance()
+	end
+end
+
 slot0.ShowOrHideBtnEffect = function(slot0, slot1)
 	if slot0.theme then
 		slot0.theme:ShowOrHideBtnEffect(slot1)

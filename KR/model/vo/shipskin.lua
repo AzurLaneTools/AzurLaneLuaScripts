@@ -128,6 +128,16 @@ slot0.bindConfigTable = function(slot0)
 	return pg.ship_skin_template
 end
 
+slot0.AvailableForNpc = function(slot0)
+	for slot6, slot7 in ipairs(getProxy(BayProxy):findShipsByGroup(slot0:getConfig("ship_group"))) do
+		if slot7:isActivityNpc() then
+			return true, slot7
+		end
+	end
+
+	return false
+end
+
 slot0.isExpireType = function(slot0)
 	return slot0.endTime > 0
 end
@@ -250,9 +260,13 @@ slot0.IsLive2dPlus = function(slot0)
 end
 
 slot0.CantUse = function(slot0)
-	slot3 = slot0:getConfig("ship_group")
+	if slot0:AvailableForNpc() then
+		return false
+	end
 
-	return not getProxy(BayProxy):_ExistGroupShip(slot3, slot0:IsTransSkin(), slot0:IsProposeSkin()) or getProxy(CollectionProxy).shipGroups[slot3] == nil
+	slot4 = slot0:getConfig("ship_group")
+
+	return not getProxy(BayProxy):_ExistGroupShip(slot4, slot0:IsTransSkin(), slot0:IsProposeSkin()) or getProxy(CollectionProxy).shipGroups[slot4] == nil
 end
 
 slot0.OwnShip = function(slot0)

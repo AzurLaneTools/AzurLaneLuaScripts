@@ -33,6 +33,7 @@ pg.ship_data_create_exchange.all = {
 	50614,
 	51037,
 	51147,
+	51214,
 	8034,
 	8044,
 	8056,
@@ -304,6 +305,14 @@ pg.base.ship_data_create_exchange = {}
 		id = 51147,
 		exchange_ship_id = {
 			304091
+		}
+	}
+	pg.base.ship_data_create_exchange[51214] = {
+		exchange_request = 200,
+		exchange_available_times = 4,
+		id = 51214,
+		exchange_ship_id = {
+			805041
 		}
 	}
 	pg.base.ship_data_create_exchange[8034] = {

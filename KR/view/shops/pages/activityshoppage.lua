@@ -84,6 +84,12 @@ slot0.OnUpdateAll = function(slot0)
 end
 
 slot0.OnUpdateCommodity = function(slot0, slot1)
+	if slot0.shop:HasNpcLimit() then
+		slot0:OnUpdateAll()
+
+		return
+	end
+
 	slot2 = nil
 
 	for slot6, slot7 in pairs(slot0.cards) do

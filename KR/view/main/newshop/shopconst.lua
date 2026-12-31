@@ -21,6 +21,7 @@ ChargeScene.TYPE_DIAMOND = 1
 ChargeScene.TYPE_GIFT = 2
 ChargeScene.TYPE_ITEM = 3
 ChargeScene.TYPE_PICK = 4
+ChargeScene.TYPE_CG = 5
 slot0.SHOP_LIST = {
 	[slot0.SHOP_TYPE.CHARGE] = {
 		[ChargeScene.TYPE_DIAMOND] = 1,

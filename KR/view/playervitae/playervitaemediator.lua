@@ -10,6 +10,7 @@ slot0.GO_SCENE = "PlayerVitaeMediator:GO_SCENE"
 slot0.ON_SWITCH_RANDOM_FLAG_SHIP_BTN = "PlayerVitaeMediator:ON_SWITCH_RANDOM_FLAG_SHIP_BTN"
 slot0.OPEN_CRYPTOLALIA = "PlayerVitaeMediator:OPEN_CRYPTOLALIA"
 slot0.ON_SEL_EDUCATE_CHAR = "PlayerVitaeMediator:ON_SEL_EDUCATE_CHAR"
+slot0.ON_SEL_CG_CHAR = "PlayerVitaeMediator:ON_SEL_CG_CHAR"
 slot0.ON_GET_LOVE_LETTER_MAIL = "PlayerVitaeMediator.ON_GET_LOVE_LETTER_MAIL"
 
 slot0.register = function(slot0)
@@ -22,6 +23,16 @@ slot0.register = function(slot0)
 					uv0:sendNotification(GAME.CHANGE_EDUCATE, {
 						id = slot0
 					})
+				end
+			}
+		}))
+	end)
+	slot0:bind(uv0.ON_SEL_CG_CHAR, function (slot0)
+		uv0:addSubLayers(Context.New({
+			mediator = CGPaintingCollectionMediator,
+			viewComponent = CGPaintingCollectionScene,
+			data = {
+				OnSelected = function (slot0)
 				end
 			}
 		}))
@@ -95,9 +106,7 @@ slot0.register = function(slot0)
 				hideTagFlags = ShipStatus.TAG_HIDE_ADMIRAL,
 				selectedIds = slot2,
 				selectedMarks = slot4,
-				ignoredIds = pg.ShipFlagMgr.GetInstance():FilterShips({
-					isActivityNpc = true
-				}),
+				ignoredIds = {},
 				onSelected = function (slot0, slot1)
 					uv0.contextData.showSelectCharacters = false
 
@@ -168,7 +177,8 @@ slot0.listNotificationInterests = function(slot0)
 		GAME.CHANGE_EDUCATE_DONE,
 		GAME.CLEAR_EDUCATE_TIP,
 		GAME.CHANGE_SKIN_UPDATE,
-		GAME.ACCEPT_LOVE_LETTER_MAIL_DONE
+		GAME.ACCEPT_LOVE_LETTER_MAIL_DONE,
+		PlayerProxy.UPDATED
 	}
 end
 
@@ -203,8 +213,12 @@ slot0.handleNotification = function(slot0, slot1)
 		slot0.viewComponent:OnShipSkinChanged(slot3)
 		slot0.viewComponent:RefreshShips()
 		slot0.viewComponent:UpdatePainting(true)
-	elseif slot2 == GAME.ACCEPT_LOVE_LETTER_MAIL_DONE and slot0.viewComponent.shipsPage and slot0.viewComponent.shipsPage:GetLoaded() then
-		slot0.viewComponent.shipsPage:UpdateGetMailBtn()
+	elseif slot2 == GAME.ACCEPT_LOVE_LETTER_MAIL_DONE then
+		if slot0.viewComponent.shipsPage and slot0.viewComponent.shipsPage:GetLoaded() then
+			slot0.viewComponent.shipsPage:UpdateGetMailBtn()
+		end
+	elseif slot2 == PlayerProxy.UPDATED then
+		slot0.viewComponent:RefreshShips()
 	end
 end
 

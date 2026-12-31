@@ -221,6 +221,11 @@ slot0.initNotificationHandleDic = function(slot0)
 				end
 			end
 		end,
+		[GAME.REFRESH_MAIN_SCENE_FLAGSHIP] = function (slot0, slot1)
+			if getProxy(PlayerProxy):getRawData():GetFlagShip().id ~= slot0.viewComponent.bgView.ship.id then
+				slot0.viewComponent:UpdateFlagShip(slot3, {})
+			end
+		end,
 		[NewMainMediator.ON_DROP] = function (slot0, slot1)
 			slot0.viewComponent:emit(BaseUI.ON_DROP, slot1:getBody())
 		end,
@@ -284,6 +289,12 @@ slot0.initNotificationHandleDic = function(slot0)
 		end,
 		[PlayerProxy.UPDATED] = function (slot0, slot1)
 			slot0.viewComponent:OnPlayerUpdated()
+		end,
+		[ActivityPageSyncCommand.PAGE_ADD] = function (slot0, slot1)
+			slot0.viewComponent:OnActivityEntranceChanged()
+		end,
+		[ActivityPageSyncCommand.PAGE_REMOVE] = function (slot0, slot1)
+			slot0.viewComponent:OnActivityEntranceChanged()
 		end,
 		[GAME.END_REFLUX_CG] = function (slot0, slot1)
 			slot0.viewComponent:ShowOrHideBtnEffect(true)

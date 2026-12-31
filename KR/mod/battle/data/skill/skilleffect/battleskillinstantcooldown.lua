@@ -24,7 +24,9 @@ slot1._GetWeapon = function(slot0, slot1)
 	slot2 = nil
 
 	if slot0._weaponType == "AirAssist" then
-		slot2 = slot1:GetAirAssistQueue():GetQueueHead()
+		slot2 = slot1:GetAirAssistQueue() and slot3:GetQueueHead()
+	elseif slot0._weaponType == "ChargeWeapon" then
+		slot2 = slot1:GetChargeQueue() and slot3:GetQueueHead()
 	end
 
 	return slot2

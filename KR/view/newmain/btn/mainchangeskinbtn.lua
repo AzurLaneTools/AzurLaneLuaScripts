@@ -26,13 +26,17 @@ slot0.UpdateChangeSkinBtn = function(slot0)
 		slot1 = getProxy(PlayerProxy):getRawData().characters
 	end
 
-	slot3 = getProxy(SettingsProxy):GetFlagShipDisplayMode() == FlAG_SHIP_DISPLAY_ONLY_EDUCATECHAR and 0 or #slot1
+	slot4 = (getProxy(SettingsProxy):GetFlagShipDisplayMode() == FlAG_SHIP_DISPLAY_ONLY_EDUCATECHAR or getProxy(SettingsProxy):GetFlagCgShipDisplayMode() == FlAG_SHIP_DISPLAY_ONLY_CG) and 0 or #slot1
 
-	if getProxy(PlayerProxy):getRawData():ExistEducateChar() and slot2 ~= FlAG_SHIP_DISPLAY_ONLY_SHIP then
-		slot3 = slot3 + 1
+	if getProxy(PlayerProxy):getRawData():ExistEducateChar() and slot2 ~= FlAG_SHIP_DISPLAY_NO_EDUCATECHAR then
+		slot4 = slot4 + 1
 	end
 
-	setActive(slot0._tf, slot3 > 1)
+	if getProxy(PlayerProxy):getRawData():ExistCgChar() and slot3 ~= FlAG_SHIP_DISPLAY_NO_CG then
+		slot4 = slot4 + 1
+	end
+
+	setActive(slot0._tf, slot4 > 1)
 end
 
 return slot0

@@ -493,6 +493,40 @@ slot0.initNotificationHandleDic = function(slot0)
 		[ActivityProxy.ACTIVITY_DELETED] = function (slot0, slot1)
 			slot0.viewComponent:removeActivity(slot1:getBody())
 		end,
+		[ActivityPageSyncCommand.PAGE_ADD] = function (slot0, slot1)
+			slot2 = getProxy(ActivityProxy)
+
+			for slot6, slot7 in ipairs(slot1:getBody()) do
+				if slot2:getActivityById(slot7) then
+					slot0.viewComponent:updateActivity(slot8)
+				end
+			end
+		end,
+		[ActivityPageSyncCommand.PAGE_REMOVE] = function (slot0, slot1)
+			slot2 = getProxy(ActivityProxy)
+			slot3 = {}
+
+			for slot7, slot8 in ipairs(slot1:getBody()) do
+				if not slot2:getActivityById(ActivityConst.PageIdLink[slot8] or slot8) or not slot10:isShow() then
+					table.insert(slot3, slot9)
+				end
+			end
+
+			slot4 = slot0.viewComponent.activities or {}
+			slot5 = underscore.reduce(slot4, 0, function (slot0, slot1)
+				return table.contains(uv0, slot1.id) and slot0 or slot0 + 1
+			end)
+
+			if #slot4 > 0 and slot5 == 0 then
+				slot0:sendNotification(GAME.FORCE_RETURN_HOME)
+
+				return
+			end
+
+			for slot9, slot10 in ipairs(slot3) do
+				slot0.viewComponent:removeActivity(slot10)
+			end
+		end,
 		[ActivityProxy.ACTIVITY_OPERATION_DONE] = function (slot0, slot1)
 			if getProxy(ActivityProxy):getActivityById(slot1:getBody()):getConfig("type") == ActivityConst.ACTIVITY_TYPE_HOTSPRING_2 then
 				slot0.viewComponent:updateActivity()

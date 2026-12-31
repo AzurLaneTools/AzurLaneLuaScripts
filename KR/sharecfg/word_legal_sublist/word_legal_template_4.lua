@@ -219,6 +219,9 @@ temp = function()
 						this = true
 					}
 				}
+			},
+			["르"] = {
+				this = true
 			}
 		},
 		["우"] = {

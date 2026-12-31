@@ -860,7 +860,18 @@ temp = function()
 			},
 			["망"] = {
 				["소"] = {
-					this = true
+					this = true,
+					["·"] = {
+						M = {
+							E = {
+								T = {
+									A = {
+										this = true
+									}
+								}
+							}
+						}
+					}
 				}
 			}
 		},

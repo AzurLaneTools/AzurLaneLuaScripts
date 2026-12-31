@@ -362,6 +362,14 @@ slot0.GetEducateCharSlotMaxCnt = function()
 	end
 end
 
+slot0.GetCGCharSlotMaxCnt = function()
+	if getProxy(PlayerProxy):getRawData():ExistCgChar() then
+		return 1
+	else
+		return 0
+	end
+end
+
 slot0.ReqDataForServer = function()
 	slot0 = {}
 

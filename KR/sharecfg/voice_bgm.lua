@@ -3725,4 +3725,44 @@ end)()
 		special_bgm = "",
 		bgm = "story-niceship-soft"
 	}
+	pg.base.voice_bgm.BlackSunMainPage = {
+		default_bgm = "theme-lefantasque-dream",
+		special_bgm = "",
+		bgm = "theme-lefantasque-dream"
+	}
+	pg.base.voice_bgm.CarRacingGamePage = {
+		default_bgm = "story-cardrive-stand",
+		special_bgm = "",
+		bgm = "story-cardrive-stand"
+	}
+	pg.base.voice_bgm.BlackSunPtPage = {
+		default_bgm = "theme-normandy",
+		special_bgm = "",
+		bgm = "theme-normandy"
+	}
+	pg.base.voice_bgm.BlackSunCollectPage = {
+		default_bgm = "theme-lefantasque-dream",
+		special_bgm = "",
+		bgm = "theme-lefantasque-dream"
+	}
+	pg.base.voice_bgm.BlackSunURExchangePage = {
+		default_bgm = "theme-lefantasque-dream",
+		special_bgm = "",
+		bgm = "theme-lefantasque-dream"
+	}
+	pg.base.voice_bgm.BlackSunSkinMagazinePage = {
+		default_bgm = "story-normandy-richang-pv",
+		special_bgm = "",
+		bgm = "story-normandy-richang-pv"
+	}
+	pg.base.voice_bgm.BlackSunMedalAlbumView = {
+		default_bgm = "theme-normandy",
+		special_bgm = "",
+		bgm = "theme-normandy"
+	}
+	pg.base.voice_bgm.CarRacingGameView = {
+		default_bgm = "story-cardrive-racing",
+		special_bgm = "",
+		bgm = "story-cardrive-racing"
+	}
 end)()

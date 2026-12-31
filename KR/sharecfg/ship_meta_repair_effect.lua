@@ -342,7 +342,12 @@ pg.ship_meta_repair_effect.all = {
 	6802,
 	6803,
 	6804,
-	6805
+	6805,
+	6901,
+	6902,
+	6903,
+	6904,
+	6905
 }
 pg.base = pg.base or {}
 pg.base.ship_meta_repair_effect = {}
@@ -8170,6 +8175,121 @@ end)()
 			{
 				"dodge",
 				49
+			}
+		},
+		effect_dialog = {}
+	}
+	pg.base.ship_meta_repair_effect[6901] = {
+		id = 6901,
+		effect_desc = "",
+		effect_attr = {
+			{
+				"durability",
+				130
+			},
+			{
+				"antiaircraft",
+				5
+			},
+			{
+				"hit",
+				0
+			},
+			{
+				"dodge",
+				0
+			}
+		},
+		effect_dialog = {}
+	}
+	pg.base.ship_meta_repair_effect[6902] = {
+		id = 6902,
+		effect_desc = "",
+		effect_attr = {
+			{
+				"durability",
+				195
+			},
+			{
+				"antiaircraft",
+				7
+			},
+			{
+				"hit",
+				0
+			},
+			{
+				"dodge",
+				0
+			}
+		},
+		effect_dialog = {}
+	}
+	pg.base.ship_meta_repair_effect[6903] = {
+		id = 6903,
+		effect_desc = "",
+		effect_attr = {
+			{
+				"durability",
+				260
+			},
+			{
+				"antiaircraft",
+				10
+			},
+			{
+				"hit",
+				8
+			},
+			{
+				"dodge",
+				3
+			}
+		},
+		effect_dialog = {}
+	}
+	pg.base.ship_meta_repair_effect[6904] = {
+		id = 6904,
+		effect_desc = "",
+		effect_attr = {
+			{
+				"durability",
+				326
+			},
+			{
+				"antiaircraft",
+				12
+			},
+			{
+				"hit",
+				0
+			},
+			{
+				"dodge",
+				0
+			}
+		},
+		effect_dialog = {}
+	}
+	pg.base.ship_meta_repair_effect[6905] = {
+		id = 6905,
+		effect_desc = "",
+		effect_attr = {
+			{
+				"durability",
+				391
+			},
+			{
+				"antiaircraft",
+				14
+			},
+			{
+				"hit",
+				11
+			},
+			{
+				"dodge",
+				4
 			}
 		},
 		effect_dialog = {}

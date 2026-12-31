@@ -156,6 +156,20 @@ end
 temp()
 
 temp = function()
+	uv0["奇"] = {
+		["尔"] = {
+			["沙"] = {
+				["治"] = {
+					this = true
+				}
+			}
+		}
+	}
+end
+
+temp()
+
+temp = function()
 	uv0["펠"] = {
 		["릭"] = {
 			["스"] = {

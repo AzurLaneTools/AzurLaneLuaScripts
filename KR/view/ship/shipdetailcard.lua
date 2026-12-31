@@ -61,7 +61,10 @@ slot0.flush = function(slot0)
 		end
 
 		flushShipCard(slot0.tr, slot1)
-		setActive(slot0.npc, slot1:isActivityNpc())
+
+		slot4 = slot1:isActivityNpc()
+
+		UpdateNpcTag(slot0.npc, slot1)
 
 		if slot0.lock then
 			slot0.lock.gameObject:SetActive(slot1:GetLockState() == Ship.LOCK_STATE_LOCK)

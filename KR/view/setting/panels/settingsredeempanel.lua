@@ -32,17 +32,11 @@ slot0.OnInit = function(slot0)
 				slot3 = false
 
 				if not ((type(slot2.active_time) ~= "string" and type(slot2.active_time[1][1]) ~= "table" or pg.TimeMgr.GetInstance():inTime(slot2.active_time)) and pg.TimeMgr.GetInstance():passTime(slot2.active_time)) then
-					slot4 = nil
+					assert(type(slot2.active_time[1][1]) == "table", "必须配置开始和结束时间")
 
-					if type(slot2.active_time) ~= "string" then
-						slot4 = (type(slot2.active_time[1][1]) == "table" or pg.TimeMgr.GetInstance():passTime(slot2.active_time)) and pg.TimeMgr.GetInstance():passTime(slot2.active_time[2])
-					end
+					slot4 = pg.TimeMgr.GetInstance()
 
-					if slot4 then
-						pg.TipsMgr.GetInstance():ShowTips(i18n("exchange_code_after_time"))
-					else
-						pg.TipsMgr.GetInstance():ShowTips(i18n("exchange_code_before_time"))
-					end
+					pg.TipsMgr.GetInstance():ShowTips(i18n("exchange_code_outside_valid_period", slot4:STimeDescS(slot4:parseTimeFromConfig(slot2.active_time[1])), slot4:STimeDescS(slot4:parseTimeFromConfig(slot2.active_time[2]))))
 
 					return
 				end

@@ -252,7 +252,7 @@ slot0.GetDockYardShipAndNotInRandom = function(slot0)
 		slot0.dockyardShips = {}
 
 		for slot7, slot8 in pairs(getProxy(BayProxy):getRawData()) do
-			if not slot2[slot8.id] and not slot8:isActivityNpc() then
+			if not slot2[slot8.id] then
 				table.insert(slot0.dockyardShips, slot8)
 			end
 		end

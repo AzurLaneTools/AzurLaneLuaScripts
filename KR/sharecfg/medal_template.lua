@@ -138,7 +138,8 @@ pg.medal_template.all = {
 	200221,
 	200231,
 	200241,
-	200251
+	200251,
+	200261
 }
 pg.base = pg.base or {}
 pg.base.medal_template = {}
@@ -3116,6 +3117,27 @@ end)()
 		rank = 1,
 		id = 200251,
 		explain1 = "「진리 학원의 전학생」",
+		explain2 = "이벤트"
+	}
+	pg.base.medal_template[200261] = {
+		target_id = "51227",
+		name = "합류점 전역 기념 훈장",
+		target_num = 8,
+		type = 0,
+		is_out_of_print = 0,
+		count_inherit = 0,
+		desc = "실험장 SQ-3770에서 거둔 위대한 승리를 기념하기 위해 벽람항로에서 수여한 기념 훈장. 주인공과 그 동료들은 결국 이야기의 결말에서 승리를 거두었다.",
+		next = 0,
+		icon = "9261",
+		page = 2,
+		target_type = 131,
+		start = 0,
+		hide = 0,
+		label = "l_9261",
+		condition = "「나의 주인공에게」 스티커 8개 수집",
+		rank = 1,
+		id = 200261,
+		explain1 = "「나의 주인공에게」",
 		explain2 = "이벤트"
 	}
 end)()

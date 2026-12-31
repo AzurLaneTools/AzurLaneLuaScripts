@@ -1045,15 +1045,21 @@ slot0.updateStageStrategy = function(slot0)
 end
 
 slot0.updateStageStrategyAfterDownload = function(slot0)
-	slot3 = findTF(findTF(slot0.rightStage, "event"), "detail")
-	findTF(slot3, "items"):GetComponent(typeof(GridLayoutGroup)).cellSize = slot0._showStrategyDetail and uv0 or uv1
-	slot7 = findTF(slot5, "item")
+	if slot0.contextData.chapterVO and slot1.fleet and slot2.pendingSpecialFormOffTipName then
+		slot2.pendingSpecialFormOffTipName = nil
 
-	setActive(slot7, false)
+		pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_off", slot2.pendingSpecialFormOffTipName))
+	end
 
-	slot10 = nil
+	slot4 = findTF(findTF(slot0.rightStage, "event"), "detail")
+	findTF(slot4, "items"):GetComponent(typeof(GridLayoutGroup)).cellSize = slot0._showStrategyDetail and uv0 or uv1
+	slot8 = findTF(slot6, "item")
 
-	UIItemList.StaticAlign(slot5, slot7, #slot0.contextData.chapterVO:GetInteractableStrategies(), function (slot0, slot1, slot2)
+	setActive(slot8, false)
+
+	slot11 = nil
+
+	UIItemList.StaticAlign(slot6, slot8, #slot1:GetInteractableStrategies(), function (slot0, slot1, slot2)
 		if slot0 ~= UIItemList.EventUpdate then
 			return
 		end
@@ -1144,10 +1150,24 @@ slot0.updateStageStrategyAfterDownload = function(slot0)
 					uv1:SwitchBottomStagePanel(true)
 					uv1.grid:updateQuadCells(ChapterConst.QuadStateExpel)
 				elseif uv7 == ChapterConst.StgTypeForm then
+					slot2 = nil
+
 					uv1:emit(LevelMediator2.ON_OP, {
 						type = ChapterConst.OpStrategy,
-						id = uv6.fleet.id,
-						arg1 = ChapterConst.StrategyForms[table.indexof(ChapterConst.StrategyForms, uv0.id) % #ChapterConst.StrategyForms + 1]
+						id = slot0.id,
+						arg1 = (not (uv0.id == uv6.fleet:getActiveFormationStg()) or ChapterConst.StrategyForms[table.indexof(ChapterConst.StrategyForms, uv0.id) % #ChapterConst.StrategyForms + 1]) and uv0.id
+					})
+				elseif uv7 == ChapterConst.StgTypeSpecialForm then
+					if slot0:getSpecialFormClickTarget(uv0.id, uv0.id == uv6.fleet:getActiveFormationStg()) == 0 then
+						pg.TipsMgr.GetInstance():ShowTips(i18n("chapter_tip_change_special_ban"))
+
+						return
+					end
+
+					uv1:emit(LevelMediator2.ON_OP, {
+						type = ChapterConst.OpStrategy,
+						id = slot0.id,
+						arg1 = slot2
 					})
 				else
 					uv1:emit(LevelUIConst.DISPLAY_STRATEGY_INFO, uv0)
@@ -1155,21 +1175,26 @@ slot0.updateStageStrategyAfterDownload = function(slot0)
 			end
 		end, SFX_PANEL)
 
-		if slot6 == ChapterConst.StgTypeForm then
+		if slot6 == ChapterConst.StgTypeForm or slot6 == ChapterConst.StgTypeSpecialForm then
 			setText(slot4:Find("nums"), "")
-			setActive(slot4:Find("mask"), false)
-			setActive(slot4:Find("selected"), true)
+			setActive(slot4:Find("selected"), slot5.id == uv2.fleet:getActiveFormationStg())
+
+			if slot6 == ChapterConst.StgTypeSpecialForm then
+				setActive(slot4:Find("mask"), not slot8:canActivateSpecialForm(slot5.id))
+			else
+				setActive(slot4:Find("mask"), false)
+			end
 		else
 			setText(slot4:Find("nums"), slot5.count or "")
 			setActive(slot4:Find("mask"), slot5.count == 0)
 			setActive(slot4:Find("selected"), false)
 		end
 	end)
-	onButton(slot0, findTF(slot3, "click"), function ()
+	onButton(slot0, findTF(slot4, "click"), function ()
 		shiftPanel(uv0, uv0.rect.width + 200, nil, 0.3, 0, true, nil, LeanTweenType.easeOutSine)
 		shiftPanel(uv1, -30, nil, 0.3, 0, true, nil, LeanTweenType.easeOutSine)
 	end, SFX_PANEL)
-	onButton(slot0, findTF(slot2, "collapse"), function ()
+	onButton(slot0, findTF(slot3, "collapse"), function ()
 		shiftPanel(uv0, 35, nil, 0.3, 0, true, nil, LeanTweenType.easeOutSine)
 		shiftPanel(uv1, uv1.rect.width + 200, nil, 0.3, 0, true, nil, LeanTweenType.easeOutSine)
 	end, SFX_PANEL)

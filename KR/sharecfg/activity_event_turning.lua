@@ -18,7 +18,8 @@ pg.activity_event_turning.all = {
 	13,
 	14,
 	15,
-	16
+	16,
+	17
 }
 pg.base = pg.base or {}
 pg.base.activity_event_turning = {}
@@ -925,6 +926,61 @@ pg.base.activity_event_turning = {}
 			},
 			{
 				10000552
+			}
+		},
+		story_list = {},
+		story_task = {}
+	}
+	pg.base.activity_event_turning[17] = {
+		type = 1,
+		id = 17,
+		total_num = 0,
+		groupid_list = {},
+		task_table = {
+			{
+				27853
+			},
+			{
+				27854
+			},
+			{
+				27855
+			},
+			{
+				27856
+			},
+			{
+				27857
+			},
+			{
+				27858
+			},
+			{
+				27859
+			},
+			{
+				27860
+			},
+			{
+				27861
+			},
+			{
+				27862
+			},
+			{
+				27863
+			},
+			{
+				27864
+			},
+			{
+				27865
+			},
+			{
+				27866
+			},
+			{
+				27867
 			}
 		},
 		story_list = {},

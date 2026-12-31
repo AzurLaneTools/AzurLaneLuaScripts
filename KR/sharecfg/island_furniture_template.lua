@@ -219,7 +219,8 @@ pg.island_furniture_template.all = {
 	50377,
 	50380,
 	50381,
-	50382
+	50382,
+	50385
 }
 pg.base = pg.base or {}
 pg.base.island_furniture_template = {}
@@ -5456,5 +5457,28 @@ end)()
 				{}
 			}
 		}
+	}
+	pg.base.island_furniture_template[50385] = {
+		setNum = 999,
+		describe = "심플한 외형의 러닝머신. 휴대가 간편하고 설치가 쉬워, 언제 어디서나 기분 좋게 땀을 흘릴 수 있다.",
+		name = "간이 러닝머신",
+		type = 3,
+		hierarchy = 5,
+		rarity = 4,
+		icon = "furniture_50385",
+		prosperity = 0,
+		capacityCost = 20,
+		model = "island/item/05/50385/prefab/pre_item_05_50385",
+		bt = "",
+		id = 50385,
+		tech_id = 0,
+		size = {
+			2,
+			2
+		},
+		interact_point = {
+			34
+		},
+		jump_page = {}
 	}
 end)()

@@ -66,7 +66,7 @@ pg.base.shop_banner_template = {}
 				{
 					2026,
 					12,
-					10
+					31
 				},
 				{
 					0,
@@ -76,9 +76,9 @@ pg.base.shop_banner_template = {}
 			},
 			{
 				{
-					2026,
-					12,
-					23
+					2027,
+					1,
+					20
 				},
 				{
 					23,
@@ -199,8 +199,8 @@ pg.base.shop_banner_template = {}
 			{
 				{
 					2026,
-					9,
-					30
+					12,
+					31
 				},
 				{
 					0,
@@ -210,9 +210,9 @@ pg.base.shop_banner_template = {}
 			},
 			{
 				{
-					2026,
-					10,
-					16
+					2027,
+					1,
+					20
 				},
 				{
 					23,
@@ -229,7 +229,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9023
+			9031
 		}
 	}
 	pg.base.shop_banner_template[21] = {
@@ -244,8 +244,8 @@ pg.base.shop_banner_template = {}
 			{
 				{
 					2026,
-					9,
-					30
+					12,
+					31
 				},
 				{
 					0,
@@ -255,9 +255,9 @@ pg.base.shop_banner_template = {}
 			},
 			{
 				{
-					2026,
-					10,
-					16
+					2027,
+					1,
+					20
 				},
 				{
 					23,
@@ -274,7 +274,7 @@ pg.base.shop_banner_template = {}
 		},
 		relation_param = {
 			1,
-			9024
+			9032
 		}
 	}
 	pg.base.shop_banner_template[22] = {
@@ -508,8 +508,8 @@ pg.base.shop_banner_template = {}
 			{
 				{
 					2026,
-					11,
-					5
+					12,
+					31
 				},
 				{
 					0,
@@ -519,9 +519,9 @@ pg.base.shop_banner_template = {}
 			},
 			{
 				{
-					2026,
-					11,
-					25
+					2027,
+					1,
+					27
 				},
 				{
 					23,

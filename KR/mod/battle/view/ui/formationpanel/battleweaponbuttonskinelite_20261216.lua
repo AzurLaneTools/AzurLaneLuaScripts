@@ -1,0 +1,5 @@
+ys = ys or {}
+slot0 = ys
+slot1 = class("BattleWeaponButtonSkinElite_20261216", slot0.Battle.BattleWeaponButtonSkinElite_20261112)
+slot0.Battle.BattleWeaponButtonSkinElite_20261216 = slot1
+slot1.__name = "BattleWeaponButtonSkinElite_20261216"

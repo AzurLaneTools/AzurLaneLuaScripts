@@ -20,4 +20,14 @@ slot0.GetPicturePuzzleIds = function(slot0)
 	return slot3
 end
 
+slot0.readyToAchieve = function(slot0)
+	slot2 = pg.activity_event_picturepuzzle[slot0.id]
+
+	if slot0:getConfig("config_id") == PuzzleActivity.CONFIG_ID_TYPE.EASTER_EGG then
+		return slot0.data1 == 0 and #slot0.data2_list >= #slot2.pickup_picturepuzzle
+	end
+
+	return uv0.super.readyToAchieve(slot0)
+end
+
 return slot0

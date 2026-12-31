@@ -31,7 +31,8 @@ pg.item_data_battleui.all = {
 	208,
 	209,
 	210,
-	211
+	211,
+	212
 }
 pg.base = pg.base or {}
 pg.base.item_data_battleui = {}
@@ -485,6 +486,23 @@ pg.base.item_data_battleui = {}
 		desc = "깃털이 빛과 함께 흩날리고, 후광이 무대를 찬란하게 비춘다. 무대 뒤에서도 무대 위에서도, 강림하는 천사들을 놓치지 마시라!",
 		id = 211,
 		icon = "211",
+		scene = {},
+		rare_display = {
+			1,
+			2,
+			3
+		}
+	}
+	pg.base.item_data_battleui[212] = {
+		name = "초코",
+		key = "SkinElite_20261216",
+		display_icon = "ui_212",
+		unlock = "상점 구매 (전투 UI·초코)",
+		is_unlock = 1,
+		rare = 4,
+		desc = "진한 초코 향기가 가득한 화면 속에서 다정한 설렘과 달콤한 분위기가 포근하게 퍼져 나간다. 두근거리는 마음이 금방이라도 녹아버릴 것 같다.",
+		id = 212,
+		icon = "212",
 		scene = {},
 		rare_display = {
 			1,

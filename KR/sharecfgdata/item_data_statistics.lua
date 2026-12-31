@@ -17152,6 +17152,37 @@ _G.pg.base.item_data_statistics[21068] = {
 }
 
 
+_G.pg.base.item_data_statistics[21069] = {
+	open_directly = 0,
+	name = "결정: 클레망소·META",
+	type = 4,
+	display = "클레망소·META의 능력을 상승시키는 아이템. META 연구실의 한계돌파에서 사용 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_undefined",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/21069",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "[]",
+	id = 21069,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[21101] = {
 	open_directly = 0,
 	name = "결정화 내열강",
@@ -31134,6 +31165,131 @@ _G.pg.base.item_data_statistics[30390] = {
 		{
 			9,
 			4491,
+			1
+		}
+	},
+	price = {
+		1,
+		7000
+	},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[30391] = {
+	open_directly = 1,
+	name = "장비스킨 상자(로망 하트)",
+	type = 11,
+	display = "장비스킨(로망 하트) 중 하나를 무작위로 획득할 수 있습니다.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyi",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "30388",
+	id = 30391,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
 			1
 		}
 	},
@@ -48663,6 +48819,219 @@ _G.pg.base.item_data_statistics[30574] = {
 }
 
 
+_G.pg.base.item_data_statistics[30575] = {
+	open_directly = 0,
+	name = "선택 장비스킨 상자(로망 하트)",
+	type = 13,
+	display = "사용하면 장비스킨(로망 하트) 중 하나를 선택해서 획득할 수 있습니다.",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop_appointed",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/appearanceboxlangmanxinyizixuan",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	id = 30575,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	usage_arg = {
+		{
+			9,
+			4493,
+			1
+		},
+		{
+			9,
+			4494,
+			1
+		},
+		{
+			9,
+			4495,
+			1
+		},
+		{
+			9,
+			4496,
+			1
+		},
+		{
+			9,
+			4497,
+			1
+		},
+		{
+			9,
+			4498,
+			1
+		},
+		{
+			9,
+			4499,
+			1
+		},
+		{
+			9,
+			4500,
+			1
+		},
+		{
+			9,
+			4501,
+			1
+		},
+		{
+			9,
+			4502,
+			1
+		},
+		{
+			9,
+			4503,
+			1
+		},
+		{
+			9,
+			4504,
+			1
+		},
+		{
+			9,
+			4505,
+			1
+		},
+		{
+			9,
+			4506,
+			1
+		},
+		{
+			9,
+			4507,
+			1
+		},
+		{
+			9,
+			4508,
+			1
+		},
+		{
+			9,
+			4509,
+			1
+		},
+		{
+			9,
+			4510,
+			1
+		}
+	},
+	limit = {}
+}
+
+
 _G.pg.base.item_data_statistics[30900] = {
 	open_directly = 0,
 	name = "지향형 부속T4",
@@ -53278,6 +53647,90 @@ _G.pg.base.item_data_statistics[40092] = {
 		{
 			31,
 			211,
+			1
+		},
+		{
+			1,
+			14,
+			3060
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40093] = {
+	open_directly = 1,
+	name = "전투 UI·초코(기초)",
+	type = 17,
+	display = "구매하면 전투 UI 테마·초코, 물자×1000 획득 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4093",
+	id = 40093,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
+			1
+		},
+		{
+			1,
+			1,
+			1000
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[40094] = {
+	open_directly = 1,
+	name = "전투 UI·초코(럭셔리)",
+	type = 17,
+	display = "구매하면 전투 UI 테마·초코, 다이아×3060 획득 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "OpenBox",
+	link_id = 0,
+	is_world = 0,
+	icon = "ChargeIcon/ui13",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "4094",
+	id = 40094,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			31,
+			212,
 			1
 		},
 		{
@@ -116395,6 +116848,73 @@ _G.pg.base.item_data_statistics[81239] = {
 			1,
 			14,
 			2026
+		},
+		{
+			2,
+			42086,
+			2
+		},
+		{
+			2,
+			15008,
+			50
+		},
+		{
+			2,
+			20001,
+			20
+		},
+		{
+			2,
+			15003,
+			10
+		},
+		{
+			1,
+			6,
+			100
+		}
+	},
+	price = {},
+	index = {},
+	shiptrans_id = {},
+	combination_display = {},
+	limit = {}
+}
+
+
+_G.pg.base.item_data_statistics[81250] = {
+	open_directly = 1,
+	name = "로망의 밤 패키지·I",
+	type = 17,
+	display = "구매하면 랜덤 스킨×1, 다이아×2027, 고급 지향형 강화 유닛·9기×2, 성정 유닛×50, 큐브×20, 고속건조재×10, 가구 코인×100 획득 가능",
+	other_resource_cost = "[]",
+	replace_item = 0,
+	usage = "usage_drop",
+	display_effect = "",
+	link_id = 0,
+	is_world = 0,
+	icon = "Props/fudai42",
+	order = 0,
+	rarity = 4,
+	max_num = 0,
+	time_limit = 0,
+	virtual_type = 0,
+	other_item_cost = "[]",
+	usage_arg = "998341",
+	id = 81250,
+	compose_number = 0,
+	target_id = 0,
+	display_icon = {
+		{
+			2,
+			86235,
+			1
+		},
+		{
+			1,
+			14,
+			2027
 		},
 		{
 			2,

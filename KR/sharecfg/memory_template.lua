@@ -4471,6 +4471,49 @@ pg.memory_template.all = {
 	5695,
 	5696,
 	5697,
+	5701,
+	5702,
+	5703,
+	5704,
+	5705,
+	5706,
+	5707,
+	5708,
+	5709,
+	5710,
+	5711,
+	5712,
+	5713,
+	5714,
+	5715,
+	5716,
+	5717,
+	5718,
+	5719,
+	5720,
+	5721,
+	5722,
+	5723,
+	5724,
+	5725,
+	5726,
+	5727,
+	5728,
+	5729,
+	5730,
+	5731,
+	5732,
+	5733,
+	5734,
+	5735,
+	5736,
+	5741,
+	5742,
+	5745,
+	5746,
+	5747,
+	5748,
+	5749,
 	10000,
 	10001,
 	10002,
@@ -85261,6 +85304,782 @@ end)()
 			"XIAZHONGXUMU7"
 		}
 	}
+	pg.base.memory_template[5701] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "제1막",
+		condition = "EPS-1 시작",
+		story = "ZHIWODEZHUJUE1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5701,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE1"
+		}
+	}
+	pg.base.memory_template[5702] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "아이리스의 신광",
+		condition = "EP1-1 시작",
+		story = "ZHIWODEZHUJUE2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5702,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE2"
+		}
+	}
+	pg.base.memory_template[5703] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "메세케테트 출항",
+		condition = "EP2-1 시작",
+		story = "ZHIWODEZHUJUE3",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5703,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE3"
+		}
+	}
+	pg.base.memory_template[5704] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "잇따르는 이상 현상",
+		condition = "EP1-2 시작",
+		story = "2086001",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5704,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086001"
+		}
+	}
+	pg.base.memory_template[5705] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "기묘한 조합",
+		condition = "EP2-2 시작",
+		story = "2086002",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5705,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086002"
+		}
+	}
+	pg.base.memory_template[5706] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "흑일의 빛",
+		condition = "EPS-2 시작",
+		story = "ZHIWODEZHUJUE6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5706,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE6"
+		}
+	}
+	pg.base.memory_template[5707] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "학교로 가는 지름길",
+		condition = "EPS-3 시작",
+		story = "ZHIWODEZHUJUE7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5707,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE7"
+		}
+	}
+	pg.base.memory_template[5708] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "첫 번째 연결고리",
+		condition = "EPS-4 시작",
+		story = "ZHIWODEZHUJUE8",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5708,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE8"
+		}
+	}
+	pg.base.memory_template[5709] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "영원한 태양의 연결",
+		condition = "EPS-5 시작",
+		story = "ZHIWODEZHUJUE9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5709,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE9"
+		}
+	}
+	pg.base.memory_template[5710] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "선정복 후조사",
+		condition = "EP3-1 시작",
+		story = "ZHIWODEZHUJUE10",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5710,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE10"
+		}
+	}
+	pg.base.memory_template[5711] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "다중층 투영",
+		condition = "EP4-1 시작",
+		story = "ZHIWODEZHUJUE11",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5711,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE11"
+		}
+	}
+	pg.base.memory_template[5712] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "모형 정원 너머",
+		condition = "EP3-2 시작",
+		story = "2086003",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5712,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"2086003"
+		}
+	}
+	pg.base.memory_template[5713] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "도전장",
+		condition = "EP4-2 시작",
+		story = "ZHIWODEZHUJUE13",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5713,
+		icon = "memory_zhiwodezhujue1",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE13"
+		}
+	}
+	pg.base.memory_template[5714] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "재정비",
+		condition = "EP5-1 시작",
+		story = "ZHIWODEZHUJUE14",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5714,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE14"
+		}
+	}
+	pg.base.memory_template[5715] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "합류 지점",
+		condition = "EP5-2 시작",
+		story = "ZHIWODEZHUJUE15",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5715,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE15"
+		}
+	}
+	pg.base.memory_template[5716] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "레지스탕스의 지원",
+		condition = "EP5-3 시작",
+		story = "ZHIWODEZHUJUE16",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5716,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE16"
+		}
+	}
+	pg.base.memory_template[5717] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "헤엄치는 물고기와 나는 새",
+		condition = "EP6-1 시작",
+		story = "ZHIWODEZHUJUE17",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5717,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE17"
+		}
+	}
+	pg.base.memory_template[5718] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "정벌의 주군",
+		condition = "EP6-2 시작",
+		story = "2086004",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5718,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"2086004"
+		}
+	}
+	pg.base.memory_template[5719] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "죄 먹는 수녀",
+		condition = "EP6-3 시작",
+		story = "2086005",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5719,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"2086005"
+		}
+	}
+	pg.base.memory_template[5720] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "운명의 경계선",
+		condition = "EP6-4 시작",
+		story = "ZHIWODEZHUJUE20",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5720,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE20"
+		}
+	}
+	pg.base.memory_template[5721] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "미광이 횃불이 되어",
+		condition = "EPS-6 시작",
+		story = "ZHIWODEZHUJUE21",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5721,
+		icon = "memory_zhiwodezhujue2",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE21"
+		}
+	}
+	pg.base.memory_template[5722] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "각자의 진전",
+		condition = "EP7-1 시작",
+		story = "ZHIWODEZHUJUE22",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5722,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE22"
+		}
+	}
+	pg.base.memory_template[5723] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "ANTI-X의 전술",
+		condition = "EP7-2 시작",
+		story = "ZHIWODEZHUJUE23",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5723,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE23"
+		}
+	}
+	pg.base.memory_template[5724] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "R형 위상체",
+		condition = "EP7-3 시작",
+		story = "2086006",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5724,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"2086006"
+		}
+	}
+	pg.base.memory_template[5725] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "약속의 땅으로",
+		condition = "EP8-1 시작",
+		story = "ZHIWODEZHUJUE25",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5725,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE25"
+		}
+	}
+	pg.base.memory_template[5726] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 2,
+		number = 0,
+		title = "이름에 담긴 의미",
+		condition = "EP8-2 시작",
+		story = "2086007",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5726,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"2086007"
+		}
+	}
+	pg.base.memory_template[5727] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "세 번째 만남",
+		condition = "EPS-7 시작",
+		story = "ZHIWODEZHUJUE27",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5727,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE27"
+		}
+	}
+	pg.base.memory_template[5728] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "이름을 묻고, 마음을 증명하다",
+		condition = "EP8-3 시작",
+		story = "ZHIWODEZHUJUE28",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5728,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE28"
+		}
+	}
+	pg.base.memory_template[5729] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "공상의 정원에서 꾸는 꿈",
+		condition = "EP9-1 클리어",
+		story = "ZHIWODEZHUJUE29",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5729,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE29"
+		}
+	}
+	pg.base.memory_template[5730] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "회귀",
+		condition = "EP9-2 클리어",
+		story = "ZHIWODEZHUJUE30",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5730,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE30"
+		}
+	}
+	pg.base.memory_template[5731] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "잿더미 속의 꽃",
+		condition = "EP9-3 클리어",
+		story = "ZHIWODEZHUJUE31",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5731,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE31"
+		}
+	}
+	pg.base.memory_template[5732] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "여파",
+		condition = "EP9-4 시작",
+		story = "ZHIWODEZHUJUE32",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5732,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE32"
+		}
+	}
+	pg.base.memory_template[5733] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "에필로그",
+		condition = "EP9-5 시작",
+		story = "ZHIWODEZHUJUE33",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5733,
+		icon = "memory_zhiwodezhujue3",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE33"
+		}
+	}
+end)()
+(function ()
+	pg.base.memory_template[5734] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "제2막 흑행",
+		condition = "EX-1 시작",
+		story = "ZHIWODEZHUJUE34",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5734,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE34"
+		}
+	}
+	pg.base.memory_template[5735] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "제2막 백행",
+		condition = "EX-2 시작",
+		story = "ZHIWODEZHUJUE35",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5735,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE35"
+		}
+	}
+	pg.base.memory_template[5736] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "전조",
+		condition = "EX-3 시작",
+		story = "ZHIWODEZHUJUE36",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5736,
+		icon = "memory_zhiwodezhujue4",
+		is_open = 0,
+		unlock_pre = {
+			"ZHIWODEZHUJUE36"
+		}
+	}
+	pg.base.memory_template[5741] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "조금 로맨틱한 초대장",
+		condition = "「오늘 이 로망에 빠져 줘」 상편 이벤트 페이지로 이동",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN1",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5741,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN1"
+		}
+	}
+	pg.base.memory_template[5742] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "오늘도 두근두근",
+		condition = "「오늘 이 로망에 빠져 줘」 상편의 모든 스토리 감상",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN2",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5742,
+		icon = "memory_jintianqingzhuiruzhechanglangman1",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN2"
+		}
+	}
+	pg.base.memory_template[5745] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "성녀의 바니걸 스테이지",
+		condition = "「오늘 이 로망에 빠져 줘」의 잔 다르크 스토리 오픈",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN5",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5745,
+		icon = "memory_jintianqingzhuiruzhechanglangman2",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN5"
+		}
+	}
+	pg.base.memory_template[5746] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "어색한 플레이 타임",
+		condition = "「오늘 이 로망에 빠져 줘」의 알비온 스토리 오픈",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN6",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5746,
+		icon = "memory_jintianqingzhuiruzhechanglangman3",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN6"
+		}
+	}
+	pg.base.memory_template[5747] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "두근두근 로맨틱!",
+		condition = "「오늘 이 로망에 빠져 줘」의 르 팡타스크 스토리 오픈",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN7",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5747,
+		icon = "memory_jintianqingzhuiruzhechanglangman4",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN7"
+		}
+	}
+	pg.base.memory_template[5748] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "통제 불능",
+		condition = "「오늘 이 로망에 빠져 줘」의 조르주 레그 스토리 오픈",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN8",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5748,
+		icon = "memory_jintianqingzhuiruzhechanglangman5",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN8"
+		}
+	}
+	pg.base.memory_template[5749] = {
+		ship_group = 0,
+		subtitle = "",
+		type = 1,
+		number = 0,
+		title = "주도권을 되찾기 위해",
+		condition = "「오늘 이 로망에 빠져 줘」의 노르망디 스토리 오픈",
+		story = "JINTIANQINGZHUIRUZHECHANGLANGMAN9",
+		mask = "bg/bg_memory",
+		task = 0,
+		year = 0,
+		id = 5749,
+		icon = "memory_jintianqingzhuiruzhechanglangman6",
+		is_open = 0,
+		unlock_pre = {
+			"JINTIANQINGZHUIRUZHECHANGLANGMAN9"
+		}
+	}
 	pg.base.memory_template[10000] = {
 		ship_group = 0,
 		subtitle = "",
@@ -85855,8 +86674,6 @@ end)()
 			"NEPU_DAILY4"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[10040] = {
 		ship_group = 0,
 		subtitle = "",
@@ -86883,6 +87700,8 @@ end)()
 			"LINGHANGYUANYANGCHENGJIHUA20"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20020] = {
 		ship_group = 0,
 		subtitle = "",
@@ -87657,8 +88476,6 @@ end)()
 			"LINGHANGYUANTANXIN11"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20063] = {
 		ship_group = 0,
 		subtitle = "",
@@ -88685,6 +89502,8 @@ end)()
 			"LINGYANGZHEYANGCHENGJIHUA39"
 		}
 	}
+end)()
+(function ()
 	pg.base.memory_template[20120] = {
 		ship_group = 0,
 		subtitle = "",
@@ -89459,8 +90278,6 @@ end)()
 			"TANSUOZHEYANGCHENGJIHUA14"
 		}
 	}
-end)()
-(function ()
 	pg.base.memory_template[20164] = {
 		ship_group = 0,
 		subtitle = "",

@@ -29843,6 +29843,11 @@ _G.pg.base.gametip.battle_text_benningdun_2 = {
 }
 
 
+_G.pg.base.gametip.battle_text_kongxiang_1 = {
+	tip = "전술 시뮬레이션 - 주력함대 장전 가속"
+}
+
+
 _G.pg.base.gametip.series_enemy_mood = {
 	tip = "감정 부족"
 }
@@ -32204,6 +32209,21 @@ _G.pg.base.gametip.flagship_display_mode_2 = {
 
 
 _G.pg.base.gametip.flagship_display_mode_3 = {
+	tip = "모두 표시"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_1 = {
+	tip = "기념 비표시 "
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_2 = {
+	tip = "기념만 표시"
+}
+
+
+_G.pg.base.gametip.flagship_display_mode_cg_3 = {
 	tip = "모두 표시"
 }
 
@@ -35221,6 +35241,15 @@ _G.pg.base.gametip.UrExchange_Pt_help = {
 	tip = {
 		{
 			info = "이벤트 배너를 통한 교환 및 이벤트 상점과 동일하게 카운트됩니다.\n총 2회까지 교환할 수 있습니다.\n1회차: 심판정 사건 보고서×200；2회차: 심판정 사건 보고서×300."
+		}
+	}
+}
+
+
+_G.pg.base.gametip.UrExchange_Pt_NPC_help = {
+	tip = {
+		{
+			info = "「정식 가입」 버튼을 탭하면 UR 교환 티켓을 사용하여 「르 팡타스크」를 정식 가입시킬 수 있습니다. \n「정식 가입」에는 영감을 200장 소모합니다. 또한, 정식 가입이 완료된 「르 팡타스크」를 보유한 상태로「정식 가입」을 탭하면, 1회에 한해 추가로 영감을 300장 소모하여 「르 팡타스크」를 1명 더 추가로 획득할 수 있습니다. \n본 페이지에서 「정식 가입」을 탭하면, 이벤트 상점에서 「르 팡타스크」를 교환한 것과 동일하게 취급됩니다. "
 		}
 	}
 }
@@ -48805,6 +48834,11 @@ _G.pg.base.gametip.exchange_code_skin_tip = {
 }
 
 
+_G.pg.base.gametip.exchange_code_outside_valid_period = {
+	tip = "이 교환 코드는 $1부터 $2까지 사용할 수 있습니다."
+}
+
+
 _G.pg.base.gametip.battlepass_main_tip_2606 = {
 	tip = "2026/6/8 ~ 2026/8/7 이벤트 기간 중에 월드 투어 <icon name=pt w=0.5 h=0.5/>획득 합계 보상으로<color=#854747> 「쾨니히스베르크·META」</color> 등 획득 가능"
 }
@@ -52484,12 +52518,12 @@ _G.pg.base.gametip.auto_chapter_unlock_tip_series = {
 
 
 _G.pg.base.gametip.easter_egg_complate = {
-	tip = ""
+	tip = "수집 진행도 "
 }
 
 
 _G.pg.base.gametip.easter_egg_tips = {
-	tip = ""
+	tip = "르 팡타스크가 남긴 로망 흔적을 수집하면 「수호의 마음」 장비 보상으로 교환할 수 있습니다. "
 }
 
 
@@ -52578,4 +52612,160 @@ _G.pg.base.gametip["261210_story_title"] = {
 
 _G.pg.base.gametip["261210_story_title_en"] = {
 	tip = "Prelude of the Entombed"
+}
+
+
+_G.pg.base.gametip.npc_time_tip = {
+	tip = "임시 가입 캐릭터가 비서함 슬롯에 설정되어 있습니다.\n정식 가입 기한은 $1일 후까지입니다."
+}
+
+
+_G.pg.base.gametip.npc_time_over = {
+	tip = "비서함 슬롯에 설정되어 있던 $1(임시 가입)의 정식 가입 기한이 만료되어\n비서함 슬롯에서 해제되었습니다."
+}
+
+
+_G.pg.base.gametip.npc_time_skip_btn_txt = {
+	tip = "이벤트"
+}
+
+
+_G.pg.base.gametip.npc_time_over_and_replace = {
+	tip = "비서함 슬롯에 설정되어 있던 $1(임시 가입)의 정식 가입 기한이 만료되어\n$2(으)로 변경되었습니다."
+}
+
+
+_G.pg.base.gametip.cg_skin_shop_buy_time_out = {
+	tip = "해당 기념은 판매 기간이 아닙니다."
+}
+
+
+_G.pg.base.gametip.cg_skin_toggle_item = {
+	tip = "기념"
+}
+
+
+_G.pg.base.gametip.cg_skin_title = {
+	tip = "기념"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_on = {
+	tip = "특수 진형으로 변경: $1"
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_off = {
+	tip = "진형 변경 조건을 충족하지 않아 $1(으)로 변경되었습니다."
+}
+
+
+_G.pg.base.gametip.chapter_tip_change_special_ban = {
+	tip = "진형 변경 조건을 충족하지 못했습니다."
+}
+
+
+_G.pg.base.gametip.kongxiang_activity_end_prompt = {
+	tip = "스킨 「공상 속 신데렐라」 획득 완료"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Pause_Text = {
+	tip = "게임 재개"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Leave_Text = {
+	tip = "게임을 종료하면 플레이 진행 상황이 소실됩니다. \n게임을 종료하시겠습니까?"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_This_Text = {
+	tip = "현재 기록"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_best_Text = {
+	tip = "최고 기록"
+}
+
+
+_G.pg.base.gametip.CarRacingGame_Settlement_Time_Text = {
+	tip = "카메라 자동 추적"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_ranktext = {
+	tip = "현재 순위"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_timetext = {
+	tip = "클리어 시간"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_ranktip = {
+	tip = "친구와 대함대 멤버에게만 공개"
+}
+
+
+_G.pg.base.gametip.carracing_minigame_help = {
+	tip = {
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help1"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help2"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help3"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help4"
+			}
+		},
+		{
+			icon = {
+				path = "",
+				atlas = "helpbg/carracing_minigame_help5"
+			}
+		},
+		disableScroll = true,
+		pageMode = true,
+		defaultpage = 1,
+		ImageMode = true,
+		windowSize = {
+			x = 1263,
+			y = 873
+		},
+		windowPos = {
+			y = -70
+		},
+		helpSize = {
+			x = 1176,
+			y = 1024
+		}
+	}
+}
+
+
+_G.pg.base.gametip.carracing_minigame_own_rank = {
+	tip = "자기 순위"
+}
+
+
+_G.pg.base.gametip.BlackSunSkinMagazinePage_tip = {
+	tip = "1/7(목) 점검 후 개방"
 }

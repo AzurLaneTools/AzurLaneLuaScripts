@@ -737,6 +737,9 @@ slot0.execute = function(slot0, slot1)
 	slot0.facade:registerCommand(GAME.ACT_REMASTER_ACTIVE, ActiveActReamsterCommand)
 	slot0.facade:registerCommand(GAME.JUMP_TO_SCENE, JumpToSceneCommand)
 	slot0.facade:registerCommand(GAME.RECORD_ACTIVITY_PERMANENT_PROGRESS, RecordActivityPermanentProgressCommand)
+	slot0.facade:registerCommand(GAME.FORCE_RETURN_HOME, ForceReturnHomeCommand)
+	slot0.facade:registerCommand(GAME.ACTIVITY_PAGE_SYNC, ActivityPageSyncCommand)
+	slot0.facade:registerCommand(GAME.CHANGE_CG_PAINTING, ChangeCgPaintingCommand)
 end
 
 return slot0

@@ -12,14 +12,65 @@ slot0.Execute = function(slot0, slot1)
 				slot0:CheckChapters(slot9)
 				slot0:CheckFormations(slot9)
 				slot0:CheckNavTactics(slot9)
+				slot0:CheckFlagShip(slot9)
 				slot2:removeShipById(slot9.id)
+
+				slot2.isClearNpc = true
 			end
 		end
-
-		slot2.isClearNpc = true
 	end
 
 	slot1()
+end
+
+slot0.CheckFlagShip = function(slot0, slot1)
+	slot0:RemoveNpcFromRandomFlagShips(slot1)
+	slot0:RemoveNpcFromFlagShips(slot1)
+end
+
+slot0.RemoveNpcFromRandomFlagShips = function(slot0, slot1)
+	slot3 = {}
+
+	for slot7, slot8 in ipairs(getProxy(SettingsProxy):GetRandomFlagShipList()) do
+		slot9, slot10 = ShipPhantom.UnpackMark(slot8)
+
+		if slot9 ~= slot1.id then
+			table.insert(slot3, slot8)
+		end
+	end
+
+	getProxy(SettingsProxy):UpdateRandomFlagShipList(slot3)
+end
+
+GetMinIdShip = function()
+	slot1 = math.huge
+
+	for slot5, slot6 in pairs(getProxy(BayProxy):getRawData()) do
+		if slot6.id < slot1 then
+			slot1 = slot6.id
+		end
+	end
+
+	return slot1
+end
+
+slot0.RemoveNpcFromFlagShips = function(slot0, slot1)
+	slot4 = {}
+	slot5 = 0
+
+	for slot9, slot10 in ipairs(getProxy(PlayerProxy):getRawData():GetCharacters()) do
+		if slot10 == slot1.id then
+			slot5 = slot9
+		else
+			table.insert(slot4, slot10)
+		end
+	end
+
+	if slot5 > 0 and #slot4 == 0 then
+		table.insert(slot4, slot5, GetMinIdShip())
+	end
+
+	slot2:UpdateCharacters(slot4)
 end
 
 slot0.UnloadEquipments = function(slot0, slot1)

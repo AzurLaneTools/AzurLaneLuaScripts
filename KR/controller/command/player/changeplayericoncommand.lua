@@ -80,6 +80,8 @@ slot0.UpdayePlayerCharas = function(slot0, slot1)
 	slot2 = ShipPhantom.Change(getProxy(BayProxy):getShipById(slot0.character), slot0.phantoms[1])
 	slot0.icon = slot2.configId
 	slot0.skinId = slot2:getSkinId()
+
+	getProxy(SettingsProxy):SetNpcFlagShipRecord(slot0.characters)
 end
 
 return slot0

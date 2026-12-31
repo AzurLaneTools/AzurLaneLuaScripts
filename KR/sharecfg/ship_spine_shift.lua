@@ -602,4 +602,18 @@ pg.base.ship_spine_shift = {}
 			19
 		}
 	}
+	pg.base.ship_spine_shift.nuomandi = {
+		spine = "nuomandi",
+		mainui_shift = {
+			0,
+			-85.6
+		}
+	}
+	pg.base.ship_spine_shift.nuomandi_2 = {
+		spine = "nuomandi_2",
+		mainui_shift = {
+			0,
+			-85.6
+		}
+	}
 end)()

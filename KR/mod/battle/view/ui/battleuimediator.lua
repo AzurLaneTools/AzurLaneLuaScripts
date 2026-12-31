@@ -314,6 +314,7 @@ slot8.AddUIEvent = function(slot0)
 	slot0._dataProxy:RegisterEventListener(slot0, uv0.ADD_UI_FX, slot0.OnAddUIFX)
 	slot0._dataProxy:RegisterEventListener(slot0, uv0.EDIT_CUSTOM_WARNING_LABEL, slot0.onEditCustomWarning)
 	slot0._dataProxy:RegisterEventListener(slot0, uv0.GRIDMAN_SKILL_FLOAT, slot0.onGridmanSkillFloat)
+	slot0._dataProxy:RegisterEventListener(slot0, uv0.SKILL_FLOAT_SPECIAL, slot0.onSkillFloatSpecial)
 	slot0._dataProxy:RegisterEventListener(slot0, uv1.CARD_PUZZLE_INIT, slot0.OnCardPuzzleInit)
 end
 
@@ -348,6 +349,7 @@ slot8.RemoveUIEvent = function(slot0)
 	slot0._dataProxy:UnregisterEventListener(slot0, uv0.ADD_UI_FX)
 	slot0._dataProxy:UnregisterEventListener(slot0, uv0.EDIT_CUSTOM_WARNING_LABEL)
 	slot0._dataProxy:UnregisterEventListener(slot0, uv0.GRIDMAN_SKILL_FLOAT)
+	slot0._dataProxy:UnregisterEventListener(slot0, uv0.SKILL_FLOAT_SPECIAL)
 	slot0._dataProxy:UnregisterEventListener(slot0, uv2.CARD_PUZZLE_INIT)
 	slot0._dataProxy:UnregisterEventListener(slot0, uv2.UPDATE_FLEET_SHIP)
 	slot0._dataProxy:UnregisterEventListener(slot0, uv2.COMMON_BUTTON_ENABLE)
@@ -805,6 +807,19 @@ slot8.onGridmanSkillFloat = function(slot0, slot1)
 	end
 end
 
+slot8.onSkillFloatSpecial = function(slot0, slot1)
+	if not slot0._skillFloatSpecial then
+		slot3 = uv0.Battle.BattleResourceManager.GetInstance():InstSkillFloatSpecialUI("CombatSkillFloatSpecial")
+		slot0._skillFloatSpecial = uv0.Battle.BattleSkillFloatSpecialView.New(slot3)
+
+		setParent(slot3, slot0._ui.uiCanvas, false)
+	end
+
+	slot2 = slot1.Data
+
+	slot0._skillFloatSpecial:DoSkillFloat(slot2.prefabName, slot2.IFF)
+end
+
 slot8.registerUnitEvent = function(slot0, slot1)
 	slot1:RegisterEventListener(slot0, uv0.SKILL_FLOAT, slot0.onSkillFloat)
 	slot1:RegisterEventListener(slot0, uv0.CUT_INT, slot0.onShowPainting)
@@ -911,6 +926,12 @@ slot8.Dispose = function(slot0)
 
 	if slot0._gridmanSkillFloat then
 		slot0._gridmanSkillFloat:Dispose()
+	end
+
+	if slot0._skillFloatSpecial then
+		slot0._skillFloatSpecial:Dispose()
+
+		slot0._skillFloatSpecial = nil
 	end
 
 	if go(slot0._ui._tf:Find("CardPuzzleConsole")).activeSelf then

@@ -12,6 +12,20 @@ slot0.CheckCntLimit = function(slot0)
 	return slot0:GetPurchasableCnt() > 0
 end
 
+slot0.ShouldShow = function(slot0)
+	if type(slot0:getConfig("limit_args")) ~= "table" then
+		return true
+	end
+
+	for slot5, slot6 in ipairs(slot1) do
+		if slot6[1] == ShopArgs.LIMIT_ARGS_NPC and getProxy(BayProxy):getActivityNPCShipByActId(slot6[2]) ~= nil ~= (slot6[3] == ShopArgs.NPC_REQUIRED) then
+			return false
+		end
+	end
+
+	return true
+end
+
 slot0.CheckArgLimit = function(slot0)
 	if not slot0:getConfig("limit_args") or slot1 == "" or #slot1 == 0 then
 		return true
@@ -34,6 +48,10 @@ slot0.CheckArgLimit = function(slot0)
 		elseif slot8 == ShopArgs.LIMIT_ARGS_UNIQUE_SHIP then
 			if not (getProxy(BayProxy):findShipByGroup(slot9) == nil) then
 				return slot2, slot8, i18n("quota_shop_good_limit"), slot9
+			end
+		elseif slot8 == ShopArgs.LIMIT_ARGS_NPC then
+			if not slot0:ShouldShow() then
+				return false, slot8, nil, slot9
 			end
 		elseif slot8 == "pass" and not (getProxy(ChapterProxy):getChapterById(slot9) and slot11:isClear()) then
 			return slot2, slot8, slot10, slot9

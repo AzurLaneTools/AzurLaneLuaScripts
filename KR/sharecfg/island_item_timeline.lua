@@ -40,7 +40,8 @@ pg.island_item_timeline.all = {
 	35,
 	36,
 	37,
-	38
+	38,
+	39
 }
 pg.base = pg.base or {}
 pg.base.island_item_timeline = {}
@@ -553,6 +554,21 @@ pg.base.island_item_timeline = {}
 		binding_path = {
 			"fbx_item_05_50371",
 			"vfx_item_05_50371"
+		},
+		binding_track = {
+			1,
+			2
+		},
+		control_binding = {}
+	}
+	pg.base.island_item_timeline[39] = {
+		name = "island/timeline/04/interactive_50385/pla_interactive_50385_01",
+		model = "Assets/Island/Item/05/50385/Prefab/pre_item_05_50385.prefab",
+		is_loop = 1,
+		id = 39,
+		binding_path = {
+			"",
+			"all/Bone004/Bone005/Bone009/vfx_keep_02"
 		},
 		binding_track = {
 			1,

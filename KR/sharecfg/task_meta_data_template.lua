@@ -409,6 +409,11 @@ pg.task_meta_data_template.all = {
 	100633,
 	100634,
 	100635,
+	100641,
+	100642,
+	100643,
+	100644,
+	100645,
 	200001,
 	200002,
 	200003,
@@ -624,7 +629,11 @@ pg.task_meta_data_template.all = {
 	200541,
 	200542,
 	200543,
-	200544
+	200544,
+	200551,
+	200552,
+	200553,
+	200554
 }
 pg.base = pg.base or {}
 pg.base.task_meta_data_template = {}
@@ -3878,6 +3887,46 @@ end)()
 		target_num = 1,
 		desc = "르 테리블·META를 편성한 함대로 Lv100 이상의 적 함대 격파"
 	}
+	pg.base.task_meta_data_template[100641] = {
+		target_id = "0",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100641,
+		target_num = 1,
+		desc = "클레망소·META를 편성한 함대로 전투에서 1회 승리"
+	}
+	pg.base.task_meta_data_template[100642] = {
+		target_id = "30",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100642,
+		target_num = 1,
+		desc = "클레망소·META를 편성한 함대로 Lv30 이상의 적 함대 격파"
+	}
+	pg.base.task_meta_data_template[100643] = {
+		target_id = "55",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100643,
+		target_num = 1,
+		desc = "클레망소·META를 편성한 함대로 Lv55 이상의 적 함대 격파"
+	}
+	pg.base.task_meta_data_template[100644] = {
+		target_id = "80",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100644,
+		target_num = 1,
+		desc = "클레망소·META를 편성한 함대로 Lv80 이상의 적 함대 격파"
+	}
+	pg.base.task_meta_data_template[100645] = {
+		target_id = "100",
+		sub_type = 180,
+		target_id_2 = "970511",
+		id = 100645,
+		target_num = 1,
+		desc = "클레망소·META를 편성한 함대로 Lv100 이상의 적 함대 격파"
+	}
 	pg.base.task_meta_data_template[200001] = {
 		target_id = "0",
 		sub_type = 302,
@@ -4598,6 +4647,8 @@ end)()
 		target_num = 1,
 		desc = "대형작전에서 나가토·META를 포함한 함대로 Lv70 이상의 적 격파"
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200233] = {
 		target_id = "90",
 		sub_type = 302,
@@ -4638,8 +4689,6 @@ end)()
 		target_num = 1,
 		desc = "대형작전에서 히에이·META를 포함한 함대로 Lv90 이상의 적 격파"
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200244] = {
 		target_id = "100",
 		sub_type = 302,
@@ -5400,6 +5449,8 @@ end)()
 		target_num = 1,
 		desc = "대형작전에서 브리스톨·META를 포함한 함대로 Lv70 이상의 적 격파"
 	}
+end)()
+(function ()
 	pg.base.task_meta_data_template[200483] = {
 		target_id = "90",
 		sub_type = 302,
@@ -5440,8 +5491,6 @@ end)()
 		target_num = 1,
 		desc = "대형작전에서 뉘른베르크·META를 포함한 함대로 Lv90 이상의 적 격파"
 	}
-end)()
-(function ()
 	pg.base.task_meta_data_template[200494] = {
 		target_id = "100",
 		sub_type = 302,
@@ -5609,5 +5658,37 @@ end)()
 		id = 200544,
 		target_num = 1,
 		desc = "대형작전에서 르 테리블·META를 포함한 함대로 Lv100 이상의 적 격파"
+	}
+	pg.base.task_meta_data_template[200551] = {
+		target_id = "0",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200551,
+		target_num = 1,
+		desc = "대형작전에서 클레망소·META를 포함한 함대로 전투에서 1회 승리"
+	}
+	pg.base.task_meta_data_template[200552] = {
+		target_id = "70",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200552,
+		target_num = 1,
+		desc = "대형작전에서 클레망소·META를 포함한 함대로 Lv70 이상의 적 격파"
+	}
+	pg.base.task_meta_data_template[200553] = {
+		target_id = "90",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200553,
+		target_num = 1,
+		desc = "대형작전에서 클레망소·META를 포함한 함대로 Lv90 이상의 적 격파"
+	}
+	pg.base.task_meta_data_template[200554] = {
+		target_id = "100",
+		sub_type = 302,
+		target_id_2 = "970511",
+		id = 200554,
+		target_num = 1,
+		desc = "대형작전에서 클레망소·META를 포함한 함대로 Lv100 이상의 적 격파"
 	}
 end)()

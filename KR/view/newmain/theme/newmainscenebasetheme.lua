@@ -49,6 +49,7 @@ slot0.init = function(slot0, slot1)
 	slot0.tagView:Init()
 	slot0.changeView:Init(slot1)
 	slot0.asmrChatView:Init(slot1)
+	slot0:UpdateNpcFlag(slot1)
 	slot0:OverlayPanel(slot0._tf, {
 		stopTop = true,
 		pbList = slot0:GetPbList()
@@ -114,11 +115,21 @@ slot0.OnSwitchToNextShip = function(slot0, slot1)
 	for slot5, slot6 in ipairs(slot0.panels) do
 		slot6:Refresh()
 	end
+
+	slot0:UpdateNpcFlag(slot1)
 end
 
 slot0.OnPlayerUpdated = function(slot0)
 	if slot0:GetTopPanel() then
 		slot1:Refresh()
+	end
+end
+
+slot0.RefreshActivityEntrance = function(slot0)
+	slot0.actBtnView:Refresh()
+
+	if slot0.bannerView.banners then
+		slot0.bannerView:Refresh()
 	end
 end
 
@@ -134,7 +145,12 @@ slot0.Refresh = function(slot0, slot1)
 	slot0.bannerView:Refresh()
 	slot0.tagView:Refresh()
 	slot0.changeView:Refresh(slot1)
+	slot0:UpdateNpcFlag(slot1)
 	setActiveViaLayer(slot0._tf, true)
+end
+
+slot0.UpdateNpcFlag = function(slot0, slot1)
+	UpdateNpcTag(slot0:GetNpcFlag(), slot1)
 end
 
 slot0.Disable = function(slot0)
@@ -311,6 +327,10 @@ slot0.GetChangeSkinView = function(slot0)
 end
 
 slot0.GetAsmrChatView = function(slot0)
+	assert(false)
+end
+
+slot0.GetNpcFlag = function(slot0)
 	assert(false)
 end
 
