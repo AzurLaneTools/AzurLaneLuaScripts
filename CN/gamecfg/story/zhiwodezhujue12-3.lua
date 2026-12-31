@@ -82,7 +82,7 @@ return {
 			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
-			say = "而后，又是一阵刺耳的空间碎裂声。这一次，诺曼底一行人清晰地感受到了一阵短暂的失踪感。",
+			say = "而后，又是一阵刺耳的空间碎裂声。这一次，诺曼底一行人清晰地感受到了一阵短暂的失重感。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -41465,8 +41465,8 @@ end)()
 		},
 		config_client = {
 			buildLinkActID = 51147,
+			medal_group_id = 51143,
 			fightLinkActID = 51141,
-			medalGroupId = 51143,
 			shopItemID = 71397,
 			task_id = 27542,
 			entrance_bg = "activitybanner/temp10",
@@ -43639,11 +43639,11 @@ end)()
 			ui_name = "BlackSunMainPage"
 		},
 		config_client = {
+			medal_group_id = 51227,
 			shopItemID = 71431,
 			PT_ACT = 51217,
 			task_id = 27873,
-			entrance_bg = "activitybanner/temp10",
-			medalGroupId = 51227
+			entrance_bg = "activitybanner/temp10"
 		}
 	}
 	pg.base.activity_template[51212] = {

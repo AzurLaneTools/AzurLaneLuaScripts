@@ -22,7 +22,7 @@ slot0.OnUpdateFlush = function(slot0)
 end
 
 slot0.updateTip = function(slot0)
-	setActive(slot0.rpManual, getProxy(ActivityProxy):getActivityById(slot0.activity:getConfig("config_client").medalGroupId):readyToAchieve())
+	setActive(slot0.rpManual, getProxy(ActivityProxy):getActivityById(slot0.activity:getConfig("config_client").medal_group_id):readyToAchieve())
 end
 
 return slot0

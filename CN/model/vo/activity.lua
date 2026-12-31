@@ -829,7 +829,7 @@ end
 slot0.IsShowTipByClient = function(slot0)
 	if slot0:getConfig("config_client").sub_act_id then
 		return getProxy(ActivityProxy):getActivityById(slot1.sub_act_id) and not slot2:isEnd() and slot2:readyToAchieve()
-	elseif slot1.is_showMedal then
+	elseif slot1.medal_group_id then
 		return ActivityMedalGroup.showTip(slot1.medal_group_id)
 	elseif slot1.is_clickOnce then
 		return PlayerPrefs.GetInt(Activity.GetPlayerActivyIDKey(slot0:getConfig("id")), 0) == 0

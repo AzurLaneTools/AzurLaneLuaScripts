@@ -63,9 +63,7 @@ slot0.SetPainting = function(slot0)
 	slot0._loader:GetPaintingPrefab({
 		slot0.painting,
 		slot2,
-		"jiesuan",
-		nil,
-		"commanderpainting/"
+		"jiesuan"
 	}, true, nil)
 end
 

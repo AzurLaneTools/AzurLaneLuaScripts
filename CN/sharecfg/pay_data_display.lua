@@ -29126,7 +29126,6 @@ end)()
 		name_display = "午夜的瑰色电梯",
 		first_text = "",
 		akashi_pick = 1,
-		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -29137,6 +29136,32 @@ end)()
 				7,
 				304091,
 				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					9,
+					8
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					9,
+					16
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		},
 		limit_args = {},
@@ -29173,7 +29198,6 @@ end)()
 		name_display = "微笑的白色魅影",
 		first_text = "",
 		akashi_pick = 1,
-		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -29184,6 +29208,32 @@ end)()
 				7,
 				9600033,
 				1
+			}
+		},
+		time = {
+			{
+				{
+					2026,
+					9,
+					17
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2026,
+					9,
+					23
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		},
 		limit_args = {},
@@ -29220,7 +29270,6 @@ end)()
 		name_display = "怦然心动！",
 		first_text = "",
 		akashi_pick = 1,
-		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -29231,6 +29280,32 @@ end)()
 				7,
 				801102,
 				1
+			}
+		},
+		time = {
+			{
+				{
+					2027,
+					1,
+					5
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					5
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		},
 		limit_args = {},
@@ -29267,7 +29342,6 @@ end)()
 		name_display = "受缚的幻梦",
 		first_text = "",
 		akashi_pick = 1,
-		time = "always",
 		sub_display = "",
 		skin_inquire_relation = 0,
 		extra_service = 6,
@@ -29278,6 +29352,32 @@ end)()
 				7,
 				805033,
 				1
+			}
+		},
+		time = {
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					0,
+					0,
+					0
+				}
+			},
+			{
+				{
+					2027,
+					1,
+					6
+				},
+				{
+					23,
+					59,
+					59
+				}
 			}
 		},
 		limit_args = {},
